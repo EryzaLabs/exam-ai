@@ -96,7 +96,7 @@ export default function ProfileScreen() {
   const { user, isSubscribed } = useAuth();
   const { colors, isDark } = useTheme();
   const { startWalkthrough } = useWalkthrough();
-  const { t } = useLanguage();
+  const { lang, setLang, t } = useLanguage();
 
   const [loading, setLoading] = useState(true);
   const [seriesList, setSeriesList] = useState(DEFAULT_SERIES);
@@ -226,6 +226,7 @@ export default function ProfileScreen() {
 
   const handleToggleLanguage = async (nextLang: 'English' | 'Hindi') => {
     setLanguage(nextLang);
+    setLang(nextLang === 'Hindi' ? 'hi' : 'en');
     if (user) {
       try {
         await UserService.updateUserProfile({ languagePreference: nextLang });
@@ -365,12 +366,12 @@ export default function ProfileScreen() {
                 <View style={styles.langToggleRow}>
                   <Chip
                     label="English"
-                    selected={language === 'English'}
+                    selected={lang === 'en'}
                     onPress={() => handleToggleLanguage('English')}
                   />
                   <Chip
                     label="हिन्दी"
-                    selected={language === 'Hindi'}
+                    selected={lang === 'hi'}
                     onPress={() => handleToggleLanguage('Hindi')}
                   />
                 </View>

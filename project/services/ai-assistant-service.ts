@@ -25,6 +25,25 @@ export interface AIResponse {
   };
 }
 
+function classifyAIError(status: number, rawText: string): string {
+  const lower = (rawText || '').toLowerCase();
+  if (status === 429 || lower.includes('rate limit') || lower.includes('429')) {
+    return 'RATE_LIMIT: Vidya is receiving many requests right now. Please wait a few seconds and try again.';
+  }
+  if (
+    status === 402 ||
+    lower.includes('402') ||
+    lower.includes('payment required') ||
+    lower.includes('spending limit')
+  ) {
+    return 'CREDITS_EXHAUSTED: AI service is temporarily busy. Please try again in a moment.';
+  }
+  if (status === 401 || lower.includes('authentication failed')) {
+    return 'AUTH_ERROR: AI service authentication is temporarily unavailable.';
+  }
+  return 'SERVICE_UNAVAILABLE: Unable to reach Vidya AI right now. Please try again shortly.';
+}
+
 /**
  * Send a chat message to the AI assistant
  */
@@ -75,25 +94,6 @@ export async function sendChatMessage(
   }
 
   let lastError: Error | null = null;
-
-function classifyAIError(status: number, rawText: string): string {
-  const lower = (rawText || '').toLowerCase();
-  if (status === 429 || lower.includes('rate limit') || lower.includes('429')) {
-    return 'RATE_LIMIT: Vidya is receiving many requests right now. Please wait a few seconds and try again.';
-  }
-  if (
-    status === 402 ||
-    lower.includes('402') ||
-    lower.includes('payment required') ||
-    lower.includes('spending limit')
-  ) {
-    return 'CREDITS_EXHAUSTED: AI service is temporarily busy. Please try again in a moment.';
-  }
-  if (status === 401 || lower.includes('authentication failed')) {
-    return 'AUTH_ERROR: AI service authentication is temporarily unavailable.';
-  }
-  return 'SERVICE_UNAVAILABLE: Unable to reach Vidya AI right now. Please try again shortly.';
-}
 
   for (const endpoint of endpointsToTry) {
     try {
