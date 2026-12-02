@@ -53,6 +53,12 @@ interface BookmarkItem {
   testTitle?: string;
   createdAt: string;
   notes?: string;
+  explanation?: string;
+  options?: string[];
+  correctAnswerIndex?: number;
+  questionTextHindi?: string;
+  optionsHindi?: string[];
+  explanationHindi?: string;
   topic?: string;
 }
 
@@ -96,7 +102,7 @@ export default function ProfileScreen() {
   const { user, isSubscribed } = useAuth();
   const { colors, isDark } = useTheme();
   const { startWalkthrough } = useWalkthrough();
-  const { lang, setLang, t } = useLanguage();
+  const { lang, setLang, isHindi, t } = useLanguage();
 
   const [loading, setLoading] = useState(true);
   const [seriesList, setSeriesList] = useState(DEFAULT_SERIES);
@@ -516,32 +522,124 @@ export default function ProfileScreen() {
                     </TouchableOpacity>
 
                     {/* Expanded details */}
-                    {isExpanded && (
-                      <View style={[styles.bookmarkDetails, { backgroundColor: colors.surface2 }]}>
-                        {b.notes ? (
-                          <View style={styles.explanationBox}>
-                            <Text style={[styles.explanationLabel, { color: colors.text }]}>
-                              Explanation & Notes:
-                            </Text>
+                    {isExpanded && (() => {
+                      const opts =
+                        isHindi && Array.isArray(b.optionsHindi) && b.optionsHindi.length > 0
+                          ? b.optionsHindi
+                          : b.options;
+                      const expText =
+                        (isHindi && b.explanationHindi) ||
+                        b.explanation ||
+                        b.notes ||
+                        '';
+                      const qText = (isHindi && b.questionTextHindi) || b.questionText;
+
+                      return (
+                        <View style={[styles.bookmarkDetails, { backgroundColor: colors.surface2 }]}>
+                          {Array.isArray(opts) && opts.length > 0 && (
+                            <View style={{ gap: 6 }}>
+                              {opts.map((opt, optIdx) => {
+                                const isCorrectOpt = b.correctAnswerIndex === optIdx;
+                                return (
+                                  <View
+                                    key={optIdx}
+                                    style={{
+                                      flexDirection: 'row',
+                                      alignItems: 'center',
+                                      gap: 8,
+                                      paddingHorizontal: 10,
+                                      paddingVertical: 7,
+                                      borderRadius: 8,
+                                      borderWidth: 1,
+                                      borderColor: isCorrectOpt ? colors.success : colors.line,
+                                      backgroundColor: isCorrectOpt
+                                        ? colors.successBg
+                                        : colors.surface,
+                                    }}
+                                  >
+                                    <Text
+                                      style={{
+                                        fontSize: 12,
+                                        fontWeight: '700',
+                                        color: isCorrectOpt ? colors.success : colors.muted,
+                                      }}
+                                    >
+                                      {String.fromCharCode(65 + optIdx)}.
+                                    </Text>
+                                    <Text
+                                      style={{
+                                        flex: 1,
+                                        fontSize: 13,
+                                        color: isCorrectOpt ? colors.success : colors.text,
+                                        fontWeight: isCorrectOpt ? '600' : '400',
+                                      }}
+                                    >
+                                      {opt}
+                                    </Text>
+                                    {isCorrectOpt && (
+                                      <CheckCircle2 size={14} color={colors.success} />
+                                    )}
+                                  </View>
+                                );
+                              })}
+                            </View>
+                          )}
+
+                          {expText ? (
+                            <View style={styles.explanationBox}>
+                              <Text style={[styles.explanationLabel, { color: colors.text }]}>
+                                {t('Explanation & Notes:', 'व्याख्या और नोट्स:')}
+                              </Text>
+                              <Text style={[styles.explanationText, { color: colors.muted }]}>
+                                {expText}
+                              </Text>
+                            </View>
+                          ) : (
                             <Text style={[styles.explanationText, { color: colors.muted }]}>
-                              {b.notes}
+                              {t(
+                                'Tap "Ask Vidya AI" below for a detailed step-by-step explanation of this question.',
+                                'इस प्रश्न की विस्तृत व्याख्या के लिए नीचे "विद्या AI से पूछें" पर टैप करें।'
+                              )}
                             </Text>
+                          )}
+
+                          <View style={[styles.bookmarkFooterRow, { gap: 10, flexWrap: 'wrap' }]}>
+                            <Button
+                              label={t('Ask Vidya AI', 'विद्या AI से पूछें')}
+                              variant="primary"
+                              size="small"
+                              onPress={() => {
+                                const prompt = isHindi
+                                  ? `कृपया इस प्रश्न का सही उत्तर और विस्तृत व्याख्या बताएं:\n\nप्रश्न: ${qText}${
+                                      Array.isArray(opts) && opts.length > 0
+                                        ? `\nविकल्प:\n${opts
+                                            .map((o, i) => `${String.fromCharCode(65 + i)}. ${o}`)
+                                            .join('\n')}`
+                                        : ''
+                                    }`
+                                  : `Please solve and explain this bookmarked exam question in detail:\n\nQuestion: ${qText}${
+                                      Array.isArray(opts) && opts.length > 0
+                                        ? `\nOptions:\n${opts
+                                            .map((o, i) => `${String.fromCharCode(65 + i)}. ${o}`)
+                                            .join('\n')}`
+                                        : ''
+                                    }`;
+                                router.push({
+                                  pathname: '/assistant',
+                                  params: { prefill: prompt },
+                                } as any);
+                              }}
+                            />
+                            <Button
+                              label={t('Remove Bookmark', 'बुकमार्क हटाएं')}
+                              variant="danger"
+                              size="small"
+                              onPress={() => handleDeleteBookmark(b.id)}
+                            />
                           </View>
-                        ) : (
-                          <Text style={[styles.explanationText, { color: colors.muted }]}>
-                            No detailed explanation attached to this bookmark.
-                          </Text>
-                        )}
-                        <View style={styles.bookmarkFooterRow}>
-                          <Button
-                            label="Remove Bookmark"
-                            variant="danger"
-                            size="small"
-                            onPress={() => handleDeleteBookmark(b.id)}
-                          />
                         </View>
-                      </View>
-                    )}
+                      );
+                    })()}
                   </View>
                 );
               })}

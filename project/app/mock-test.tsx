@@ -33,7 +33,7 @@ import SSCCGLService, {
   UserAnswer,
 } from '@/services/ssc-cgl-service';
 import { TestProgressService, SavedTestState } from '@/services/test-progress-service';
-import { addBookmark } from '@/services/bookmark-service';
+import { addBookmark, buildBookmarkPayload } from '@/services/bookmark-service';
 import { formatCleanTestTitle } from '@/utils/topic-resolver';
 import { useAuth } from '@/context/auth-context';
 import { useLanguage } from '@/context/language-context';
@@ -1198,13 +1198,14 @@ export default function MockTestScreen() {
                       },
                     ]}
                     onPress={() => {
-                      setIsBookmarked(!isBookmarked);
-                      if (user?.uid) {
-                        addBookmark({
-                          questionId: currentQuestion.id,
-                          questionText: currentQuestion.questionText,
-                          testTitle: formatCleanTestTitle(test.title, (params.filename as string) || (test as any)?.filename),
-                        }).catch(() => {});
+                      const nextState = !isBookmarked;
+                      setIsBookmarked(nextState);
+                      if (nextState && user?.uid) {
+                        const cleanTitle = formatCleanTestTitle(
+                          test.title,
+                          (params.filename as string) || (test as any)?.filename
+                        );
+                        addBookmark(buildBookmarkPayload(currentQuestion, cleanTitle)).catch(() => {});
                       }
                     }}
                     accessibilityLabel="Bookmark question"

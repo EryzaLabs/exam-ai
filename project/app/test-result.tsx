@@ -34,7 +34,7 @@ import SSCCGLService, {
   ParsedQuestion,
 } from '@/services/ssc-cgl-service';
 import { TestProgressService, TestResult } from '@/services/test-progress-service';
-import { addBookmark } from '@/services/bookmark-service';
+import { addBookmark, buildBookmarkPayload } from '@/services/bookmark-service';
 import { useAuth } from '@/context/auth-context';
 import { useSub } from '@/context/subscription-context';
 import { useExam } from '@/context/exam-context';
@@ -247,11 +247,9 @@ export default function TestResultScreen() {
     } else {
       next.add(q.id);
       if (user?.uid) {
-        addBookmark({
-          questionId: q.id,
-          questionText: q.questionText,
-          testTitle: result?.testTitle || 'Mock Exam',
-        }).catch(() => {});
+        addBookmark(
+          buildBookmarkPayload(q, displayTestTitle || result?.testTitle || 'Mock Exam')
+        ).catch(() => {});
       }
     }
     setBookmarkedSet(next);
