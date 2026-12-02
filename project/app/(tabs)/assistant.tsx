@@ -118,7 +118,28 @@ export default function AssistantScreen() {
         const saved = await AsyncStorage.getItem(CHAT_HISTORY_KEY);
         if (saved) {
           const parsed = JSON.parse(saved);
-          setMessages(parsed);
+          const cleaned = Array.isArray(parsed)
+            ? parsed.filter(
+                (m: any) =>
+                  typeof m?.content === 'string' &&
+                  !m.content.includes('AI API Error') &&
+                  !m.content.includes('Sorry, I encountered an issue:') &&
+                  !m.content.includes('openrouter_free_tier_per_minute') &&
+                  !m.content.includes('"limit_source"')
+              )
+            : [];
+          if (cleaned.length > 0) {
+            setMessages(cleaned);
+          } else {
+            setMessages([
+              {
+                id: 'initial',
+                role: 'assistant',
+                content: getWelcomeText(isHindi),
+                timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
+              },
+            ]);
+          }
         } else {
           setMessages([
             {
@@ -807,6 +828,19 @@ export default function AssistantScreen() {
               multiline
               maxLength={1500}
               editable={!isLoading}
+              blurOnSubmit={false}
+              onKeyPress={(e: any) => {
+                if (Platform.OS === 'web') {
+                  const key = e?.nativeEvent?.key;
+                  const shift = e?.nativeEvent?.shiftKey;
+                  if (key === 'Enter' && !shift) {
+                    e.preventDefault?.();
+                    if (inputText.trim() && !isLoading) {
+                      handleSendMessage();
+                    }
+                  }
+                }
+              }}
               onSubmitEditing={() => handleSendMessage()}
             />
             <TouchableOpacity
