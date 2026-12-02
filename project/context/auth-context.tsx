@@ -1,4 +1,5 @@
 import React, { createContext, useContext, useEffect, useState } from 'react';
+import { Platform } from 'react-native';
 import { onAuthStateChanged, User } from 'firebase/auth';
 import { auth, db } from '@/services/firebaseConfig';
 import { doc, onSnapshot, getDoc } from 'firebase/firestore';
@@ -8,6 +9,29 @@ import AuthPromptModal from '@/components/AuthPromptModal';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
 const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/api';
+const CACHED_AUTH_USER_KEY = '@astra_cached_auth_user_v1';
+
+function readCachedWebUser(): User | null {
+  if (Platform.OS !== 'web' || typeof window === 'undefined' || !window.localStorage) return null;
+  try {
+    const raw = window.localStorage.getItem(CACHED_AUTH_USER_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    if (parsed && typeof parsed.uid === 'string' && parsed.uid.length > 0) {
+      return parsed as User;
+    }
+  } catch {}
+  return null;
+}
+
+function readCachedWebSubscribed(uid?: string): boolean {
+  if (!uid || Platform.OS !== 'web' || typeof window === 'undefined' || !window.localStorage) return false;
+  try {
+    return window.localStorage.getItem(`@user_subscribed_${uid}`) === 'true';
+  } catch {
+    return false;
+  }
+}
 
 export interface AuthPromptOptions {
   title?: string;
@@ -40,9 +64,12 @@ const AuthContext = createContext<AuthContextType>({
 export const useAuth = () => useContext(AuthContext);
 
 export function AuthProvider({ children }: { children: React.ReactNode }) {
-  const [user, setUser] = useState<User | null>(null);
-  const [isLoading, setIsLoading] = useState(true);
-  const [isSubscribed, setIsSubscribed] = useState(false);
+  const initialCachedUser = readCachedWebUser();
+  const [user, setUser] = useState<User | null>(initialCachedUser);
+  const [isLoading, setIsLoading] = useState<boolean>(!initialCachedUser);
+  const [isSubscribed, setIsSubscribed] = useState<boolean>(() =>
+    readCachedWebSubscribed(initialCachedUser?.uid)
+  );
   const [isSubscriptionLoading, setIsSubscriptionLoading] = useState(true);
   const segments = useSegments();
   const router = useRouter();
@@ -105,6 +132,19 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       setUser(authUser);
 
       if (authUser) {
+        try {
+          const cachedPayload = JSON.stringify({
+            uid: authUser.uid,
+            email: authUser.email,
+            displayName: authUser.displayName,
+            photoURL: authUser.photoURL,
+          });
+          if (Platform.OS === 'web' && typeof window !== 'undefined' && window.localStorage) {
+            window.localStorage.setItem(CACHED_AUTH_USER_KEY, cachedPayload);
+          }
+          AsyncStorage.setItem(CACHED_AUTH_USER_KEY, cachedPayload).catch(() => {});
+        } catch {}
+
         setIsSubscriptionLoading(true);
 
         // Parallel verification with backend
@@ -133,6 +173,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
 
             if (snap.exists() && active) {
               setIsSubscribed(true);
+              AsyncStorage.setItem(`@user_subscribed_${authUser.uid}`, 'true').catch(() => {});
               setIsSubscriptionLoading(false);
               setIsLoading(false);
             } else {
@@ -140,7 +181,11 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
               getDoc(doc(db, 'users', authUser.uid))
                 .then((uSnap) => {
                   const uData = uSnap.data();
-                  setIsSubscribed(uData?.isSubscribed === true);
+                  const subbed = uData?.isSubscribed === true;
+                  setIsSubscribed(subbed);
+                  if (subbed) {
+                    AsyncStorage.setItem(`@user_subscribed_${authUser.uid}`, 'true').catch(() => {});
+                  }
                 })
                 .catch(() => {
                   setIsSubscribed(false);
@@ -159,6 +204,12 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
           }
         );
       } else {
+        try {
+          if (Platform.OS === 'web' && typeof window !== 'undefined' && window.localStorage) {
+            window.localStorage.removeItem(CACHED_AUTH_USER_KEY);
+          }
+          AsyncStorage.removeItem(CACHED_AUTH_USER_KEY).catch(() => {});
+        } catch {}
         setIsSubscribed(false);
         setIsSubscriptionLoading(false);
         setIsLoading(false);

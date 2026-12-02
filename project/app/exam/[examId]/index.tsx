@@ -37,6 +37,12 @@ export default function ExamScreen() {
   const { isSubscribed } = useSub();
   const { startWalkthrough } = useWalkthrough();
 
+  useEffect(() => {
+    if (user) {
+      router.replace('/');
+    }
+  }, [user]);
+
   const [loading, setLoading] = useState(true);
   const [tests, setTests] = useState<TestRowItem[]>([]);
   const [sampleQuestion, setSampleQuestion] = useState<SampleQuestionData | null>(null);
