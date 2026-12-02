@@ -54,7 +54,7 @@ import { extractTestTopicAndSubject } from '@/utils/topic-resolver';
 const WEEK_DAYS = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
 
 export default function HomeScreen() {
-  const { user } = useAuth();
+  const { user, isLoading: authLoading } = useAuth();
   const { isSubscribed } = useSub();
   const { examMode, examInfo } = useExam();
   const { startWalkthrough } = useWalkthrough();
@@ -70,6 +70,10 @@ export default function HomeScreen() {
   const [profile, setProfile] = useState<any>(null);
 
   const loadData = useCallback(async () => {
+    if (authLoading) {
+      return;
+    }
+
     try {
       setLoading(true);
 
@@ -112,7 +116,7 @@ export default function HomeScreen() {
     } finally {
       setLoading(false);
     }
-  }, [user]);
+  }, [user, authLoading]);
 
   useEffect(() => {
     loadData();
@@ -254,20 +258,20 @@ export default function HomeScreen() {
     return topicBreakdown.filter((t) => t.accuracy < 50);
   }, [topicBreakdown]);
 
-  // 1. GUEST STATE
-  if (showFirstVisitPicker) {
-    return <ExamPicker />;
-  }
-
-  if (loading) {
+  if (authLoading || loading) {
     return (
       <View style={[styles.centerLoading, { backgroundColor: colors.bg }]}>
         <ActivityIndicator size="large" color={colors.accent} />
         <Text style={[styles.loadingText, { color: colors.muted }]}>
-          Loading your exam dashboard...
+          {t('Loading your exam dashboard...', 'आपका परीक्षा डैशबोर्ड लोड हो रहा है...')}
         </Text>
       </View>
     );
+  }
+
+  // 1. GUEST STATE
+  if (showFirstVisitPicker) {
+    return <ExamPicker />;
   }
 
   const hasPastAttempts = testHistory.length > 0;
