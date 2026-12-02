@@ -35,6 +35,7 @@ import ExamSwitcher from './ExamSwitcher';
 import ThemeToggle from './ThemeToggle';
 import LanguageToggle from './LanguageToggle';
 import AstraLogo from './AstraLogo';
+import UserAvatar from './UserAvatar';
 import SpotlightTarget from '@/components/SpotlightTarget';
 import { INITIAL_TGT_PGT_PAPERS } from '@/services/paper-service';
 
@@ -226,7 +227,11 @@ export default function TopBar({ onMenuToggle, showLogo = false }: TopBarProps) 
                 activeOpacity={0.7}
                 accessibilityLabel="Account menu"
               >
-                <UserIcon size={15} color={colors.text} />
+                <UserAvatar
+                  uri={user.photoURL}
+                  name={user.displayName || user.email}
+                  size={22}
+                />
                 {width >= 640 && (
                   <Text
                     style={[styles.accountName, { color: colors.text }]}
@@ -257,13 +262,30 @@ export default function TopBar({ onMenuToggle, showLogo = false }: TopBarProps) 
                           },
                         ]}
                       >
-                        <View style={[styles.accountDropdownHeader, { borderBottomColor: colors.line }]}>
-                          <Text style={[styles.accountUserTitle, { color: colors.text }]}>
-                            {user.displayName || 'Candidate'}
-                          </Text>
-                          <Text style={[styles.accountUserEmail, { color: colors.muted }]}>
-                            {user.email}
-                          </Text>
+                        <View
+                          style={[
+                            styles.accountDropdownHeader,
+                            {
+                              borderBottomColor: colors.line,
+                              flexDirection: 'row',
+                              alignItems: 'center',
+                              gap: 10,
+                            },
+                          ]}
+                        >
+                          <UserAvatar
+                            uri={user.photoURL}
+                            name={user.displayName || user.email}
+                            size={34}
+                          />
+                          <View style={{ flex: 1 }}>
+                            <Text style={[styles.accountUserTitle, { color: colors.text }]} numberOfLines={1}>
+                              {user.displayName || 'Candidate'}
+                            </Text>
+                            <Text style={[styles.accountUserEmail, { color: colors.muted }]} numberOfLines={1}>
+                              {user.email}
+                            </Text>
+                          </View>
                         </View>
 
                         <TouchableOpacity

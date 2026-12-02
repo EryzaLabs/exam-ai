@@ -41,6 +41,7 @@ import {
   LanguageToggle,
   ExamSwitcher,
   EmptyState,
+  UserAvatar,
 } from '@/components/chalkboard';
 import { useWalkthrough } from '@/context/walkthrough-context';
 import { useLanguage } from '@/context/language-context';
@@ -334,11 +335,11 @@ export default function ProfileScreen() {
         ) : (
           <Card>
             <View style={styles.profileRow}>
-              <View style={[styles.avatarBox, { backgroundColor: colors.surface2, borderColor: colors.line }]}>
-                <Text style={[styles.avatarInitials, { color: colors.text }]}>
-                  {displayName.slice(0, 2).toUpperCase()}
-                </Text>
-              </View>
+              <UserAvatar
+                uri={user?.photoURL || profile?.photoURL}
+                name={displayName}
+                size={52}
+              />
               <View style={styles.profileDetails}>
                 <View style={styles.nameRow}>
                   <Text style={[styles.profileName, { color: colors.text }]}>{displayName}</Text>

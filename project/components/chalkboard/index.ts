@@ -23,5 +23,6 @@ export { default as TestRow } from './TestRow';
 export { default as SeriesCard } from './SeriesCard';
 export { default as OfferCard } from './OfferCard';
 export { default as AstraLogo, AstraMark } from './AstraLogo';
+export { default as UserAvatar } from './UserAvatar';
 
 

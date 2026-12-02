@@ -6,7 +6,7 @@ import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import { useAuth } from '@/context/auth-context';
 import { useWalkthrough } from '@/context/walkthrough-context';
 import { useLanguage } from '@/context/language-context';
-import { AstraLogo, LanguageToggle } from '@/components/chalkboard';
+import { AstraLogo, LanguageToggle, UserAvatar } from '@/components/chalkboard';
 import SpotlightTarget from '@/components/SpotlightTarget';
 
 interface FirstVisitHeaderProps {
@@ -103,7 +103,11 @@ export default function FirstVisitHeader({
               onPress={() => router.push('/profile')}
               activeOpacity={0.7}
             >
-              <UserIcon size={14} color={colors.text} />
+              <UserAvatar
+                uri={user.photoURL}
+                name={user.displayName || user.email}
+                size={20}
+              />
               <Text style={[styles.authButtonText, { color: colors.text }]}>
                 {user.displayName?.split(' ')[0] || user.email?.split('@')[0] || 'Account'}
               </Text>
