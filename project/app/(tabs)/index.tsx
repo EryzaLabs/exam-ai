@@ -194,6 +194,62 @@ export default function HomeScreen() {
       .sort((a, b) => a.accuracy - b.accuracy); // weakest first
   }, [testHistory]);
 
+  // Real Study Streak & Current Week (Mon..Sun) calculation
+  const streakInfo = useMemo(() => {
+    const toLocalDateKey = (d: Date) => {
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, '0');
+      const day = String(d.getDate()).padStart(2, '0');
+      return `${y}-${m}-${day}`;
+    };
+
+    const practicedKeys = new Set<string>();
+    testHistory.forEach((item: any) => {
+      const rawDate = item.date || item.completedAt || item.timestamp;
+      if (!rawDate) return;
+      const d = new Date(rawDate);
+      if (!isNaN(d.getTime())) {
+        practicedKeys.add(toLocalDateKey(d));
+      }
+    });
+    activeTests.forEach((item: any) => {
+      if (!item.lastUpdated) return;
+      const d = new Date(item.lastUpdated);
+      if (!isNaN(d.getTime())) {
+        practicedKeys.add(toLocalDateKey(d));
+      }
+    });
+
+    const now = new Date();
+    const todayStart = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    const todayKey = toLocalDateKey(todayStart);
+
+    // Consecutive days streak ending today (or yesterday if not yet practiced today)
+    let currentStreak = 0;
+    const cursor = new Date(todayStart);
+    if (!practicedKeys.has(todayKey)) {
+      cursor.setDate(cursor.getDate() - 1);
+    }
+    while (practicedKeys.has(toLocalDateKey(cursor))) {
+      currentStreak++;
+      cursor.setDate(cursor.getDate() - 1);
+    }
+
+    // Current week Monday..Sunday (0 = Mon .. 6 = Sun)
+    const jsDay = todayStart.getDay(); // 0=Sun, 1=Mon..6=Sat
+    const todayWeekIdx = jsDay === 0 ? 6 : jsDay - 1;
+    const monday = new Date(todayStart);
+    monday.setDate(todayStart.getDate() - todayWeekIdx);
+
+    const weeklyStreakDays = WEEK_DAYS.map((_, idx) => {
+      const d = new Date(monday);
+      d.setDate(monday.getDate() + idx);
+      return practicedKeys.has(toLocalDateKey(d));
+    });
+
+    return { currentStreak, weeklyStreakDays, todayWeekIdx };
+  }, [testHistory, activeTests]);
+
   const weakTopics = useMemo(() => {
     return topicBreakdown.filter((t) => t.accuracy < 50);
   }, [topicBreakdown]);
@@ -503,10 +559,10 @@ export default function HomeScreen() {
 
                     <View style={styles.progressStripCell}>
                       <Text style={[styles.progressStripVal, { color: colors.accent }]}>
-                        {profile?.stats?.streak || 1}d
+                        {streakInfo.currentStreak}d
                       </Text>
                       <Text style={[styles.progressStripLbl, { color: colors.muted }]}>
-                        Streak
+                        {t('Streak', 'स्ट्रीक')}
                       </Text>
                     </View>
                   </View>
@@ -600,14 +656,22 @@ export default function HomeScreen() {
             <View style={styles.desktopRailColumn}>
               {/* 7-Day Streak Week Dots */}
               <Card style={styles.railCard}>
-                <View style={styles.railHeaderRow}>
-                  <Calendar size={15} color={colors.accent} />
-                  <Text style={[styles.railTitle, { color: colors.text }]}>Study Streak</Text>
+                <View style={[styles.railHeaderRow, { justifyContent: 'space-between' }]}>
+                  <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+                    <Calendar size={15} color={colors.accent} />
+                    <Text style={[styles.railTitle, { color: colors.text }]}>
+                      {t('Study Streak', 'स्टडी स्ट्रीक')}
+                    </Text>
+                  </View>
+                  <Text style={{ fontSize: 12, fontWeight: '700', color: colors.accent }}>
+                    {streakInfo.currentStreak}d
+                  </Text>
                 </View>
 
                 <View style={styles.streakDotsRow}>
                   {WEEK_DAYS.map((day, idx) => {
-                    const isDone = idx === 0 || idx === 1 || idx === 2; // Active mock week
+                    const isDone = streakInfo.weeklyStreakDays[idx];
+                    const isToday = idx === streakInfo.todayWeekIdx;
                     return (
                       <View key={idx} style={styles.streakDayColumn}>
                         <View
@@ -615,13 +679,25 @@ export default function HomeScreen() {
                             styles.streakDot,
                             {
                               backgroundColor: isDone ? colors.success : colors.surface2,
-                              borderColor: isDone ? colors.success : colors.line,
+                              borderColor: isDone
+                                ? colors.success
+                                : isToday
+                                ? colors.accent
+                                : colors.line,
                             },
                           ]}
                         >
                           {isDone && <CheckCircle2 size={10} color={colors.white} />}
                         </View>
-                        <Text style={[styles.streakDayLabel, { color: colors.muted }]}>
+                        <Text
+                          style={[
+                            styles.streakDayLabel,
+                            {
+                              color: isToday ? colors.accent : colors.muted,
+                              fontWeight: isToday ? '700' : '500',
+                            },
+                          ]}
+                        >
                           {day}
                         </Text>
                       </View>
