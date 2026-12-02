@@ -65,7 +65,11 @@ const ReportService = {
         ? `${API_URL}/reports?status=${status}`
         : `${API_URL}/reports`;
 
-      const response = await fetch(url);
+      const headers: Record<string, string> = {};
+      const idToken = await auth.currentUser?.getIdToken().catch(() => null);
+      if (idToken) headers.Authorization = `Bearer ${idToken}`;
+
+      const response = await fetch(url, { headers });
 
       if (!response.ok) {
         throw new Error('Failed to fetch reports');
@@ -84,7 +88,11 @@ const ReportService = {
    */
   async getReportStats(): Promise<any> {
     try {
-      const response = await fetch(`${API_URL}/reports/stats`);
+      const headers: Record<string, string> = {};
+      const idToken = await auth.currentUser?.getIdToken().catch(() => null);
+      if (idToken) headers.Authorization = `Bearer ${idToken}`;
+
+      const response = await fetch(`${API_URL}/reports/stats`, { headers });
 
       if (!response.ok) {
         throw new Error('Failed to fetch report stats');
@@ -107,11 +115,15 @@ const ReportService = {
     adminNotes?: string
   ): Promise<void> {
     try {
+      const headers: Record<string, string> = {
+        'Content-Type': 'application/json',
+      };
+      const idToken = await auth.currentUser?.getIdToken().catch(() => null);
+      if (idToken) headers.Authorization = `Bearer ${idToken}`;
+
       const response = await fetch(`${API_URL}/reports/${reportId}`, {
         method: 'PATCH',
-        headers: {
-          'Content-Type': 'application/json',
-        },
+        headers,
         body: JSON.stringify({ status, adminNotes }),
       });
 

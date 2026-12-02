@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import {
   View,
   Text,
@@ -11,6 +11,7 @@ import { router } from 'expo-router';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { ChevronRight, Sparkles, BookOpen, GraduationCap, School } from 'lucide-react-native';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
+import { trackFunnelEvent } from '@/services/analytics-service';
 import FirstVisitHeader from './FirstVisitHeader';
 
 export interface ExamCardItem {
@@ -61,6 +62,10 @@ export const FIRST_VISIT_EXAM_STORAGE_KEY = '@astra_first_visit_exam';
 
 export default function ExamPicker() {
   const { colors, typography, radii } = useChalkboardTheme();
+
+  useEffect(() => {
+    trackFunnelEvent('landing_page_view', { exam_category: 'all' }).catch(() => {});
+  }, []);
 
   const handleSelectExam = async (examId: 'upsc' | 'uppsc' | 'tgt' | 'pgt') => {
     try {

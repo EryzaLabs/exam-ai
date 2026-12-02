@@ -4,8 +4,10 @@ import path from 'path';
 import { spawn } from 'child_process';
 import zlib from 'zlib';
 import { promisify } from 'util';
+import { requireAdmin } from '../middleware/auth';
 
 const router = Router();
+router.use(requireAdmin);
 const gzip = promisify(zlib.gzip);
 const gunzip = promisify(zlib.gunzip);
 
@@ -247,7 +249,7 @@ router.get('/status/:testId', (req: Request, res: Response) => {
 /**
  * GET /api/answers/:testFileName - Get generated answers (supports both .json and .json.gz)
  */
-router.get('/:testFileName', async (req: Request, res: Response) => {
+router.get('/:testFileName', requireAdmin, async (req: Request, res: Response) => {
   try {
     const { testFileName } = req.params;
     

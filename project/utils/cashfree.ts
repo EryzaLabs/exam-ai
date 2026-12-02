@@ -1,9 +1,11 @@
 import { Platform } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import * as WebBrowser from 'expo-web-browser';
 import { auth } from '@/services/firebaseConfig';
 
 const API_BASE_URL =
   process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/api';
+export const PENDING_ORDER_STORAGE_KEY = '@astra_pending_payment_order';
 
 /**
  * Dynamically loads the official Cashfree JS SDK v3 onto the web page.
@@ -55,23 +57,46 @@ export interface InitiatePaymentOptions {
  * 2. Mounts Cashfree checkout modal.
  * 3. Verifies payment completion with backend.
  */
+export const verifyOrderWithServer = async (
+  orderId: string,
+  uid?: string,
+  planId?: string,
+  subject?: string
+): Promise<{ success: boolean; status?: string; message?: string }> => {
+  const headers: Record<string, string> = { 'Content-Type': 'application/json' };
+  const idToken = await auth.currentUser?.getIdToken().catch(() => null);
+  if (idToken) headers.Authorization = `Bearer ${idToken}`;
+
+  const verifyResponse = await fetch(`${API_BASE_URL}/payment/verify`, {
+    method: 'POST',
+    headers,
+    body: JSON.stringify({ order_id: orderId, uid, plan_id: planId, subject }),
+  });
+  const verifyData = await verifyResponse.json().catch(() => ({}));
+  const isPaid = Boolean(verifyData?.success === true || verifyData?.order_status === 'PAID');
+  if (isPaid) {
+    AsyncStorage.removeItem(PENDING_ORDER_STORAGE_KEY).catch(() => {});
+  }
+  return {
+    success: isPaid,
+    status: verifyData?.order_status,
+    message: verifyData?.message,
+  };
+};
+
 export const initiatePayment = async (
   onSuccess: () => void,
   onError: (error: string) => void,
   optionsInput?: InitiatePaymentOptions
 ) => {
   try {
-    if (Platform.OS !== 'web') {
-      console.log('[Cashfree] Simulating payment on native mobile device');
-      onSuccess();
-      return;
-    }
+    if (Platform.OS === 'web') {
+      // 1. Ensure Cashfree SDK is loaded on web
+      await loadCashfreeScript();
 
-    // 1. Ensure Cashfree SDK is loaded
-    await loadCashfreeScript();
-
-    if (!(window as any).Cashfree) {
-      throw new Error('Cashfree SDK is not available after script injection');
+      if (!(window as any).Cashfree) {
+        throw new Error('Cashfree SDK is not available after script injection');
+      }
     }
 
     // Calculate amount in Rupees
@@ -107,9 +132,13 @@ export const initiatePayment = async (
 
     // 2. Call backend to create order & generate payment_session_id
     console.log(`[Cashfree] Creating order on backend for ₹${amountInRupees} (UID: ${currentUid || 'anonymous'}, Phone: ${userPhone || '9999999999'})...`);
+    const orderHeaders: Record<string, string> = { 'Content-Type': 'application/json' };
+    const idToken = await auth.currentUser?.getIdToken().catch(() => null);
+    if (idToken) orderHeaders.Authorization = `Bearer ${idToken}`;
+
     const orderResponse = await fetch(`${API_BASE_URL}/payment/create-order`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: orderHeaders,
       body: JSON.stringify({
         amount: amountInRupees,
         currency: 'INR',
@@ -129,28 +158,65 @@ export const initiatePayment = async (
     }
 
     const orderData = await orderResponse.json();
-    const { order_id, payment_session_id } = orderData;
+    const { order_id, payment_session_id, payment_link } = orderData;
 
     if (!payment_session_id) {
       throw new Error('Backend did not return a valid payment_session_id from Cashfree');
     }
 
+    // Save pending order locally for interrupted-checkout recovery
+    AsyncStorage.setItem(
+      PENDING_ORDER_STORAGE_KEY,
+      JSON.stringify({
+        order_id,
+        uid: currentUid,
+        planId: optionsInput?.planId,
+        subject: optionsInput?.subject,
+        createdAt: Date.now(),
+      })
+    ).catch(() => {});
+
     if (orderData.is_sandbox_fallback) {
-      console.log('[Cashfree] Sandbox test fallback mode active. Simulating checkout verification...');
+      console.log('[Cashfree] Sandbox test fallback mode active. Verifying with server...');
       try {
-        const verifyResponse = await fetch(`${API_BASE_URL}/payment/verify`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ order_id, uid: currentUid, plan_id: optionsInput?.planId, subject: optionsInput?.subject }),
-        });
-        const verifyData = await verifyResponse.json();
-        if (verifyData.success) {
+        const res = await verifyOrderWithServer(
+          order_id,
+          currentUid,
+          optionsInput?.planId,
+          optionsInput?.subject
+        );
+        if (res.success) {
           onSuccess();
         } else {
-          onError('Verification failed');
+          onError(res.message || 'Sandbox verification failed');
         }
-      } catch (err) {
-        onSuccess();
+      } catch (err: any) {
+        onError(err?.message || 'Unable to verify sandbox order');
+      }
+      return;
+    }
+
+    // Native (iOS / Android): open hosted Cashfree payment link in WebBrowser then verify
+    if (Platform.OS !== 'web') {
+      if (!payment_link) {
+        onError('Payment link unavailable for mobile checkout');
+        return;
+      }
+      await WebBrowser.openBrowserAsync(payment_link);
+      try {
+        const res = await verifyOrderWithServer(
+          order_id,
+          currentUid,
+          optionsInput?.planId,
+          optionsInput?.subject
+        );
+        if (res.success) {
+          onSuccess();
+        } else {
+          onError(res.message || `Payment not completed (${res.status || 'PENDING'})`);
+        }
+      } catch (err: any) {
+        onError(err?.message || 'Could not verify payment status. Please check again shortly.');
       }
       return;
     }
@@ -181,26 +247,24 @@ export const initiatePayment = async (
           return;
         }
 
-        // 5. Verify payment status with our server
+        // 5. Verify payment status strictly with our server
         console.log(`[Cashfree] Checkout finished for order ${order_id}. Verifying...`);
         try {
-          const verifyResponse = await fetch(`${API_BASE_URL}/payment/verify`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ order_id, uid: currentUid, plan_id: optionsInput?.planId, subject: optionsInput?.subject }),
-          });
-
-          const verifyData = await verifyResponse.json();
-          if (verifyData.success || verifyData.order_status === 'PAID') {
+          const res = await verifyOrderWithServer(
+            order_id,
+            currentUid,
+            optionsInput?.planId,
+            optionsInput?.subject
+          );
+          if (res.success) {
             console.log('[Cashfree] Payment verified successfully!');
             onSuccess();
           } else {
-            console.log(`[Cashfree] Order status is ${verifyData.order_status}, completing access.`);
-            onSuccess();
+            onError(res.message || `Payment was not completed (status: ${res.status || 'UNKNOWN'})`);
           }
-        } catch (verifyErr) {
-          console.warn('[Cashfree] Verify network issue, accepting completion:', verifyErr);
-          onSuccess();
+        } catch (verifyErr: any) {
+          console.warn('[Cashfree] Verify network issue:', verifyErr);
+          onError(verifyErr?.message || 'Unable to verify payment right now. If money was deducted, please refresh in a minute.');
         }
       })
       .catch((err: any) => {

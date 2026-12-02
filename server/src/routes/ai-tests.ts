@@ -2,6 +2,8 @@ import { Router, Request, Response } from 'express';
 import fs from 'fs';
 import path from 'path';
 import { getFirestoreAdmin } from '../firebase-admin';
+import { getOrderRecord } from '../services/payment-ledger';
+import { AuthenticatedRequest, requireAuth } from '../middleware/auth';
 
 const router = Router();
 
@@ -184,16 +186,24 @@ async function recordUserDailyGeneration(userId: string): Promise<void> {
  * POST /api/ai-tests/unlock-paid
  * Grants 1 paid AI test generation credit after a successful ₹9 payment
  */
-router.post('/unlock-paid', (req: Request, res: Response) => {
+router.post('/unlock-paid', requireAuth, async (req: AuthenticatedRequest, res: Response) => {
   try {
-    const { userId = 'anonymous', orderId } = req.body;
-    addPaidAiCredit(userId, 1);
-    const credits = getPaidAiCredits(userId);
-    console.log(`[AI Test] Added 1 paid AI test credit for user: ${userId} (Order: ${orderId || 'direct'}), total: ${credits}`);
-    res.json({
+    const { orderId } = req.body || {};
+    if (!orderId || typeof orderId !== 'string') {
+      return res.status(400).json({ error: 'Verified orderId is required' });
+    }
+    const order = await getOrderRecord(orderId);
+    if (!order || order.status !== 'PAID' || !order.entitlementGranted) {
+      return res.status(403).json({ error: 'Order is not verified as PAID' });
+    }
+    if (req.authUid && order.uid !== req.authUid && !req.isAdmin) {
+      return res.status(403).json({ error: 'Forbidden: Order belongs to another user' });
+    }
+    const credits = getPaidAiCredits(order.uid);
+    return res.json({
       success: true,
       paidCredits: credits,
-      message: '1 Paid AI mock test credit unlocked successfully!',
+      message: 'Paid AI test credits synced from verified order.',
     });
   } catch (e: any) {
     res.status(500).json({ error: e.message });

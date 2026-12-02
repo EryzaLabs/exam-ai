@@ -29,6 +29,8 @@ import Svg, { Path } from 'react-native-svg';
 import { useTheme } from '@/context/theme-context';
 import { useAuth } from '@/context/auth-context';
 import UserService from '@/services/user-service';
+import { trackFunnelEvent } from '@/services/analytics-service';
+import { attributePendingReferral } from '@/services/referral-service';
 import { Button, Card, ThemeToggle, AstraLogo } from '@/components/chalkboard';
 
 WebBrowser.maybeCompleteAuthSession();
@@ -72,6 +74,11 @@ export default function SignupScreen() {
   const emailRef = useRef<TextInput>(null);
   const passwordRef = useRef<TextInput>(null);
   const confirmPasswordRef = useRef<TextInput>(null);
+
+  // Track signup_started on mount
+  useEffect(() => {
+    trackFunnelEvent('signup_started').catch(() => {});
+  }, []);
 
   // If already logged in, redirect home
   useEffect(() => {
@@ -124,7 +131,11 @@ export default function SignupScreen() {
       if (Platform.OS === 'web') {
         const provider = new GoogleAuthProvider();
         provider.setCustomParameters({ prompt: 'select_account' });
-        await signInWithPopup(auth, provider);
+        const cred = await signInWithPopup(auth, provider);
+        trackFunnelEvent('signup_completed').catch(() => {});
+        if (cred?.user?.uid) {
+          attributePendingReferral(cred.user.uid).catch(() => {});
+        }
         router.replace('/');
       } else {
         if (request) {
@@ -181,6 +192,9 @@ export default function SignupScreen() {
           languagePreference: 'English',
           notificationsEnabled: true,
         }).catch(() => {});
+
+        trackFunnelEvent('signup_completed').catch(() => {});
+        attributePendingReferral(userCredential.user.uid).catch(() => {});
       }
       router.replace('/');
     } catch (error: any) {

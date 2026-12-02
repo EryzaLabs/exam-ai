@@ -1,6 +1,7 @@
 import { Router, Request, Response } from 'express';
 import fs from 'fs';
 import path from 'path';
+import { requireAdmin } from '../middleware/auth';
 
 const router = Router();
 
@@ -88,7 +89,7 @@ router.post('/question', async (req: Request, res: Response) => {
 /**
  * GET /api/reports - Get all reports (admin only)
  */
-router.get('/', (req: Request, res: Response) => {
+router.get('/', requireAdmin, (req: Request, res: Response) => {
   try {
     const status = req.query.status as string;
     
@@ -126,10 +127,13 @@ router.get('/', (req: Request, res: Response) => {
 /**
  * PATCH /api/reports/:reportId - Update report status (admin only)
  */
-router.patch('/:reportId', (req: Request, res: Response) => {
+router.patch('/:reportId', requireAdmin, (req: Request, res: Response) => {
   try {
     const { reportId } = req.params;
     const { status, adminNotes } = req.body;
+    if (!reportId || !/^[a-zA-Z0-9_-]+$/.test(reportId)) {
+      return res.status(400).json({ error: 'Invalid reportId format' });
+    }
 
     const reportFilePath = path.join(REPORTS_DIR, `${reportId}.json`);
 
@@ -164,7 +168,7 @@ router.patch('/:reportId', (req: Request, res: Response) => {
 /**
  * GET /api/reports/stats - Get report statistics (admin only)
  */
-router.get('/stats', (req: Request, res: Response) => {
+router.get('/stats', requireAdmin, (req: Request, res: Response) => {
   try {
     const reportFiles = fs.readdirSync(REPORTS_DIR)
       .filter(f => f.endsWith('.json') && f !== 'reports_log.jsonl');

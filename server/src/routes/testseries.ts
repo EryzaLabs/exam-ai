@@ -3,9 +3,13 @@ import fs from 'fs';
 import path from 'path';
 import zlib from 'zlib';
 import { promisify } from 'util';
+import { AuthenticatedRequest, requireAuth } from '../middleware/auth';
+import { hasActiveSubscription } from '../services/free-test-session';
+import { stripAnswerKeysFromPaper } from '../services/paper-security';
 
 const router = Router();
 const gunzip = promisify(zlib.gunzip);
+router.use(requireAuth, async (req: AuthenticatedRequest, res, next) => { if (req.isAdmin) return next(); if (!(await hasActiveSubscription(req.authUid))) return res.status(403).json({ error: 'Active pass required', code: 'SUBSCRIPTION_REQUIRED' }); return next(); });
 
 // Root directory containing testseries folder
 const DATA_ROOT = path.resolve(__dirname, '../../../');

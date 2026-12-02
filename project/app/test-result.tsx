@@ -27,7 +27,9 @@ import {
   Zap,
   BookOpen,
   BarChart2,
+  Share2,
 } from 'lucide-react-native';
+import { shareScoreOnWhatsApp } from '@/utils/whatsapp-share';
 import SSCCGLService, {
   TestAnalytics,
   ParsedMockTest,
@@ -511,6 +513,21 @@ export default function TestResultScreen() {
               style={{ flex: 1 }}
             />
           )}
+
+          <Button
+            title="Share on WhatsApp"
+            variant="secondary"
+            size="md"
+            onPress={() =>
+              shareScoreOnWhatsApp({
+                testTitle: displayTestTitle || 'Mock Test',
+                percentage: accuracy,
+                examCategory: examMode === 'all' ? 'upsc' : examMode,
+              })
+            }
+            icon={<Share2 size={15} color={colors.success} />}
+            style={{ flex: 1 }}
+          />
         </View>
 
         {/* Section 3: Navigation Switcher between Question Review & Topic Analytics */}

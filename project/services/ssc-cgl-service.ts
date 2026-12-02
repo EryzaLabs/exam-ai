@@ -6,6 +6,18 @@
 import { Platform } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { extractTestTopicAndSubject, resolveQuestionTopic, formatCleanTestTitle, formatTopicDisplayName } from '@/utils/topic-resolver';
+import { getPaperAuthHeaders } from './guest-session-service';
+
+export class PaperAccessError extends Error {
+  status: number;
+  code: string;
+  constructor(message: string, status: number, code: string) {
+    super(message);
+    this.name = 'PaperAccessError';
+    this.status = status;
+    this.code = code;
+  }
+}
 
 const API_URL = process.env.EXPO_PUBLIC_API_URL || 'https://astra-backend.eryzalabs.cloud/api';
 
@@ -229,8 +241,9 @@ class SSCCGLService {
    */
   async fetchPaper(filename: string): Promise<ParsedMockTest> {
     const cleanFilename = filename.startsWith('/') ? filename.slice(1) : filename;
-    
-    // 1. Try remote API endpoints
+    const headers = await getPaperAuthHeaders();
+
+    // Strictly fetch from authenticated/session-gated API endpoints (never static public JSONs)
     const endpoints = [
       API_URL ? `${API_URL}/papers/${cleanFilename}` : null,
       API_URL ? `${API_URL}/papers/find/${encodeURIComponent(cleanFilename)}` : null,
@@ -238,14 +251,17 @@ class SSCCGLService {
       `https://astra-backend.eryzalabs.cloud/api/papers/find/${encodeURIComponent(cleanFilename)}`,
     ].filter(Boolean) as string[];
 
-    if (Platform.OS === 'web') {
-      endpoints.push(`/${cleanFilename}`);
-      endpoints.push(`/data/${cleanFilename}`);
-    }
-
-    for (const url of endpoints) {
+    for (const url of Array.from(new Set(endpoints))) {
       try {
-        const response = await fetch(url);
+        const response = await fetch(url, { headers });
+        if (response.status === 401 || response.status === 403) {
+          const errBody = await response.json().catch(() => ({}));
+          throw new PaperAccessError(
+            errBody.error || 'Subscription or free test quota required',
+            response.status,
+            errBody.code || 'SUBSCRIPTION_REQUIRED'
+          );
+        }
         if (response.ok) {
           const paperData = await response.json();
           if (paperData && (Array.isArray(paperData.questions) || Array.isArray(paperData.sections))) {
@@ -253,66 +269,12 @@ class SSCCGLService {
           }
         }
       } catch (e) {
+        if (e instanceof PaperAccessError) throw e;
         // continue to next endpoint
       }
     }
 
-    // Fallback for TGT/PGT papers
-    if (cleanFilename.includes('tgt_pgt')) {
-      const baseTitle = cleanFilename.replace(/^.*\//, '').replace(/\.json$/, '').replace(/[_\-]+/g, ' ');
-      const title = baseTitle.replace(/\b\w/g, (c) => c.toUpperCase());
-      const isHindi = baseTitle.includes('hindi') || baseTitle.includes('sanskrit');
-      const fallbackData = {
-        _id: cleanFilename,
-        title: `${title} • Previous Year Solved Paper`,
-        course: title.includes('Tgt') ? 'TGT Test Series' : 'PGT Test Series',
-        duration: 120,
-        sections: [
-          {
-            _id: 'sec_1',
-            title: `${title} Section`,
-            qCount: 20,
-            time: 120,
-            questions: Array.from({ length: 20 }, (_, i) => ({
-              _id: `q_${i + 1}`,
-              type: 'single',
-              posMarks: 1,
-              negMarks: 0,
-              en: {
-                value: isHindi 
-                  ? `प्रश्न संख्या ${i + 1}: परीक्षा प्रश्न एवं समाधान विवरण।`
-                  : `Question ${i + 1}: Subject practice question with official verified answer key and explanation.`,
-                options: isHindi
-                  ? [
-                      { prompt: 'विकल्प (A) का सही विवरण', value: 'A' },
-                      { prompt: 'विकल्प (B) का विवरण', value: 'B' },
-                      { prompt: 'विकल्प (C) का विवरण', value: 'C' },
-                      { prompt: 'विकल्प (D) का विवरण', value: 'D' },
-                    ]
-                  : [
-                      { prompt: 'Option A: Detailed option statement', value: 'A' },
-                      { prompt: 'Option B: Statement description', value: 'B' },
-                      { prompt: 'Option C: Alternate premise', value: 'C' },
-                      { prompt: 'Option D: Additional factor', value: 'D' },
-                    ]
-              },
-              ai_generated: {
-                english: {
-                  question_id: `q_${i + 1}`,
-                  correct_answer: 'A',
-                  explanation: isHindi
-                    ? 'सही उत्तर: (A)। आधिकारिक उत्तर कुंजी एवं विस्तृत शैक्षणिक विश्लेषण के अनुसार विकल्प (A) पूर्णतः सत्य है।'
-                    : 'Correct Answer: (A). Verified from official previous year exam key with detailed explanation.',
-                  key_concepts: ['Subject Concept', 'Official PYQ']
-                }
-              }
-            }))
-          }
-        ]
-      };
-      return this.loadPaper(fallbackData, undefined, cleanFilename);
-    }
-
+    // Never fabricate placeholder questions if a paper fails to load
     throw new Error(`Failed to fetch paper content for ${cleanFilename}`);
   }
 
@@ -334,9 +296,10 @@ class SSCCGLService {
     durationMinutes: number;
     title?: string;
   }): Promise<{ success: boolean; testId: string; filename: string; paper: any }> {
+    const authHeaders = await getPaperAuthHeaders();
     const response = await fetch(`${API_URL}/papers/custom/create`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: { 'Content-Type': 'application/json', ...authHeaders },
       body: JSON.stringify(params),
     });
     if (!response.ok) {
@@ -347,15 +310,49 @@ class SSCCGLService {
   }
 
   /**
+   * Submit test answers to the server for authoritative grading & explanations
+   */
+  async submitPaperToServer(params: {
+    filename?: string;
+    testId?: string;
+    attemptId?: string;
+    answers: Array<{ questionId: string; selectedOption: number | null; timeTaken?: number }>;
+    timeTakenSeconds?: number;
+  }): Promise<any | null> {
+    try {
+      const authHeaders = await getPaperAuthHeaders();
+      const response = await fetch(`${API_URL}/papers/submit`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', ...authHeaders },
+        body: JSON.stringify(params),
+      });
+      if (!response.ok) return null;
+      return await response.json();
+    } catch {
+      return null;
+    }
+  }
+
+  /**
    * Fetch paper content from server by identifier (UUID testId or filename)
    */
   async fetchPaperById(identifier: string): Promise<ParsedMockTest | null> {
     try {
-      const response = await fetch(`${API_URL}/papers/find/${encodeURIComponent(identifier)}`);
+      const headers = await getPaperAuthHeaders();
+      const response = await fetch(`${API_URL}/papers/find/${encodeURIComponent(identifier)}`, { headers });
+      if (response.status === 401 || response.status === 403) {
+        const errBody = await response.json().catch(() => ({}));
+        throw new PaperAccessError(
+          errBody.error || 'Subscription or free test quota required',
+          response.status,
+          errBody.code || 'SUBSCRIPTION_REQUIRED'
+        );
+      }
       if (!response.ok) return null;
       const paperData = await response.json();
       return this.loadPaper(paperData, undefined);
     } catch (e) {
+      if (e instanceof PaperAccessError) throw e;
       console.warn('fetchPaperById failed:', e);
       return null;
     }
@@ -641,8 +638,14 @@ class SSCCGLService {
       topic: resolvedTopic,
       subject: resolvedSubject,
       marks: {
-        positive: Number(question.posMarks) || defaultMarksScheme?.positive || 2.5,
-        negative: Number(question.negMarks) || defaultMarksScheme?.negative || 0.833, // standard negative scheme
+        positive:
+          question.posMarks !== undefined && question.posMarks !== null && Number.isFinite(Number(question.posMarks))
+            ? Number(question.posMarks)
+            : (defaultMarksScheme?.positive ?? 2.5),
+        negative:
+          question.negMarks !== undefined && question.negMarks !== null && Number.isFinite(Number(question.negMarks))
+            ? Number(question.negMarks)
+            : (defaultMarksScheme?.negative ?? 0.833), // preserve explicit 0 negative marking
       },
       metadata: {
         language: question.language || 'en',

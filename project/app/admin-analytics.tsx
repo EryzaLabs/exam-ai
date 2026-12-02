@@ -1,0 +1,294 @@
+import React, { useState, useEffect, useCallback } from 'react';
+import {
+  View,
+  Text,
+  ScrollView,
+  StyleSheet,
+  ActivityIndicator,
+  TouchableOpacity,
+  Platform,
+} from 'react-native';
+import { router } from 'expo-router';
+import { ArrowLeft, BarChart2, RefreshCw, TrendingUp, Users, IndianRupee } from 'lucide-react-native';
+import { useChalkboardTheme } from '@/constants/chalkboard-theme';
+import { fetchAnalyticsSummary } from '@/services/analytics-service';
+import AppShell from '@/components/chalkboard/AppShell';
+import Card from '@/components/chalkboard/Card';
+import Chip from '@/components/chalkboard/Chip';
+import Pill from '@/components/chalkboard/Pill';
+
+export default function AdminAnalyticsScreen() {
+  const { colors, typography } = useChalkboardTheme();
+  const [days, setDays] = useState<7 | 30 | 90>(30);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+  const [data, setData] = useState<any>(null);
+
+  const loadSummary = useCallback(async () => {
+    try {
+      setLoading(true);
+      setError(null);
+      const res = await fetchAnalyticsSummary(days);
+      setData(res);
+    } catch (e: any) {
+      setError(e?.message || 'Unable to load analytics summary');
+    } finally {
+      setLoading(false);
+    }
+  }, [days]);
+
+  useEffect(() => {
+    loadSummary();
+  }, [loadSummary]);
+
+  const fmtPct = (v: number | null | undefined) =>
+    typeof v === 'number' ? `${v}%` : 'Unavailable';
+
+  const m = data?.metrics || {};
+  const c = data?.conversions || {};
+
+  return (
+    <AppShell maxWidth={960}>
+      <ScrollView contentContainerStyle={styles.scrollContent} showsVerticalScrollIndicator={false}>
+        <View style={styles.topRow}>
+          <TouchableOpacity onPress={() => router.back()} style={styles.backBtn}>
+            <ArrowLeft size={16} color={colors.muted} />
+            <Text style={[styles.backText, { color: colors.muted }]}>Back</Text>
+          </TouchableOpacity>
+
+          <TouchableOpacity
+            onPress={loadSummary}
+            style={[styles.refreshBtn, { backgroundColor: colors.surface, borderColor: colors.line }]}
+          >
+            <RefreshCw size={14} color={colors.text} />
+            <Text style={{ fontSize: 12.5, fontWeight: '600', color: colors.text }}>Refresh</Text>
+          </TouchableOpacity>
+        </View>
+
+        <View style={styles.headerBlock}>
+          <Pill label="INTERNAL GROWTH INTELLIGENCE" variant="accent" />
+          <Text
+            style={[
+              styles.title,
+              {
+                color: colors.text,
+                fontFamily: Platform.OS === 'web' ? typography.headingFamily : undefined,
+              },
+            ]}
+          >
+            Acquisition & Conversion Funnel
+          </Text>
+          <View style={styles.filterRow}>
+            <Chip label="Last 7 Days" active={days === 7} onPress={() => setDays(7)} />
+            <Chip label="Last 30 Days" active={days === 30} onPress={() => setDays(30)} />
+            <Chip label="Last 90 Days" active={days === 90} onPress={() => setDays(90)} />
+          </View>
+        </View>
+
+        {loading ? (
+          <View style={styles.centerBox}>
+            <ActivityIndicator size="large" color={colors.accent} />
+          </View>
+        ) : error ? (
+          <Card>
+            <Text style={{ color: colors.danger, fontSize: 14 }}>{error}</Text>
+          </Card>
+        ) : (
+          <>
+            {/* Top KPI Grid */}
+            <View style={styles.kpiGrid}>
+              <Card style={styles.kpiCard}>
+                <Users size={16} color={colors.accent} />
+                <Text style={[styles.kpiVal, { color: colors.text }]}>
+                  {m.uniqueVisitors ?? 0}
+                </Text>
+                <Text style={[styles.kpiLbl, { color: colors.muted }]}>
+                  Unique Visitors ({m.totalPageViews ?? 0} views)
+                </Text>
+              </Card>
+
+              <Card style={styles.kpiCard}>
+                <BarChart2 size={16} color={colors.accent} />
+                <Text style={[styles.kpiVal, { color: colors.text }]}>
+                  {m.freeTestStarts ?? 0} / {m.freeTestCompletions ?? 0}
+                </Text>
+                <Text style={[styles.kpiLbl, { color: colors.muted }]}>
+                  Free Test Starts / Completions
+                </Text>
+              </Card>
+
+              <Card style={styles.kpiCard}>
+                <TrendingUp size={16} color={colors.success} />
+                <Text style={[styles.kpiVal, { color: colors.text }]}>
+                  {m.signupCompleted ?? 0} / {m.paymentSuccess ?? 0}
+                </Text>
+                <Text style={[styles.kpiLbl, { color: colors.muted }]}>
+                  Signups / Paid Passes
+                </Text>
+              </Card>
+
+              <Card style={styles.kpiCard}>
+                <IndianRupee size={16} color={colors.success} />
+                <Text style={[styles.kpiVal, { color: colors.success }]}>
+                  ₹{m.totalRevenue ?? 0}
+                </Text>
+                <Text style={[styles.kpiLbl, { color: colors.muted }]}>
+                  Total Verified Revenue
+                </Text>
+              </Card>
+            </View>
+
+            {/* Funnel Conversion Rates */}
+            <Card style={{ gap: 10 }}>
+              <Text style={[styles.sectionTitle, { color: colors.text }]}>
+                Funnel Conversion Rates
+              </Text>
+              {[
+                { label: 'Landing → Free Test Start', val: fmtPct(c.landingToTestStartPct) },
+                { label: 'Test Start → Completion', val: fmtPct(c.testStartToCompletionPct) },
+                { label: 'Completion → Signup', val: fmtPct(c.completionToSignupPct) },
+                { label: 'Signup → Paid Pass', val: fmtPct(c.signupToPaidPct) },
+                { label: 'Overall Visitor → Paid', val: fmtPct(c.overallVisitorToPaidPct) },
+                {
+                  label: 'Revenue per Visitor',
+                  val: typeof c.revenuePerVisitor === 'number' ? `₹${c.revenuePerVisitor}` : 'Unavailable',
+                },
+              ].map((row) => (
+                <View
+                  key={row.label}
+                  style={[styles.funnelRow, { borderBottomColor: colors.line }]}
+                >
+                  <Text style={{ fontSize: 13.5, color: colors.text }}>{row.label}</Text>
+                  <Text style={{ fontSize: 13.5, fontWeight: '700', color: colors.accent }}>
+                    {row.val}
+                  </Text>
+                </View>
+              ))}
+            </Card>
+
+            {/* Exam-Wise Breakdown */}
+            <Card style={{ gap: 10 }}>
+              <Text style={[styles.sectionTitle, { color: colors.text }]}>
+                Exam-Wise Funnel
+              </Text>
+              {Object.keys(data?.examBreakdown || {}).length === 0 ? (
+                <Text style={{ fontSize: 13, color: colors.muted }}>
+                  No exam-tagged events recorded in this window yet.
+                </Text>
+              ) : (
+                Object.entries(data.examBreakdown).map(([exam, stats]: [string, any]) => (
+                  <View key={exam} style={[styles.funnelRow, { borderBottomColor: colors.line }]}>
+                    <Text style={{ fontSize: 13.5, fontWeight: '700', color: colors.text }}>
+                      {exam.toUpperCase()}
+                    </Text>
+                    <Text style={{ fontSize: 12.5, color: colors.muted }}>
+                      {stats.views} views · {stats.starts} starts · {stats.completions} done · {stats.paid} paid
+                    </Text>
+                  </View>
+                ))
+              )}
+            </Card>
+
+            {/* Traffic Source Attribution */}
+            <Card style={{ gap: 10 }}>
+              <Text style={[styles.sectionTitle, { color: colors.text }]}>
+                Traffic Sources (UTM)
+              </Text>
+              {(!data?.sourceBreakdown || data.sourceBreakdown.length === 0) ? (
+                <Text style={{ fontSize: 13, color: colors.muted }}>
+                  No traffic attribution events recorded yet.
+                </Text>
+              ) : (
+                data.sourceBreakdown.map((src: any) => (
+                  <View key={src.source} style={[styles.funnelRow, { borderBottomColor: colors.line }]}>
+                    <Text style={{ fontSize: 13.5, fontWeight: '600', color: colors.text }}>
+                      {src.source}
+                    </Text>
+                    <Text style={{ fontSize: 12.5, color: colors.muted }}>
+                      {src.uniqueVisitors} visitors · {src.starts} starts · {src.paid} paid (₹{src.revenue})
+                    </Text>
+                  </View>
+                ))
+              )}
+            </Card>
+          </>
+        )}
+      </ScrollView>
+    </AppShell>
+  );
+}
+
+const styles = StyleSheet.create({
+  scrollContent: {
+    padding: 18,
+    gap: 16,
+    paddingBottom: 48,
+  },
+  topRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+  },
+  backBtn: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+  },
+  backText: {
+    fontSize: 14,
+    fontWeight: '600',
+  },
+  refreshBtn: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    paddingHorizontal: 12,
+    paddingVertical: 6,
+    borderRadius: 8,
+    borderWidth: 1,
+  },
+  headerBlock: {
+    gap: 8,
+  },
+  title: {
+    fontSize: 24,
+    fontWeight: '700',
+  },
+  filterRow: {
+    flexDirection: 'row',
+    gap: 8,
+    marginTop: 4,
+  },
+  centerBox: {
+    padding: 40,
+    alignItems: 'center',
+  },
+  kpiGrid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: 12,
+  },
+  kpiCard: {
+    flex: 1,
+    minWidth: 180,
+    gap: 6,
+  },
+  kpiVal: {
+    fontSize: 22,
+    fontWeight: '700',
+  },
+  kpiLbl: {
+    fontSize: 12,
+  },
+  sectionTitle: {
+    fontSize: 16,
+    fontWeight: '700',
+  },
+  funnelRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingVertical: 8,
+    borderBottomWidth: 1,
+  },
+});

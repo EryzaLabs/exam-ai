@@ -13,6 +13,7 @@ import { SSCCGLService } from '@/services/ssc-cgl-service';
 import { INITIAL_PAPERS_CATALOG } from '@/services/paper-service';
 import { ExamTarget } from '@/context/exam-context';
 import { resolveQuestionTopic } from '@/utils/topic-resolver';
+import { trackFunnelEvent } from '@/services/analytics-service';
 import FirstVisitHeader from '@/components/first-visit/FirstVisitHeader';
 import QuizView, { QuizQuestionItem } from '@/components/first-visit/QuizView';
 import ResultView, {
@@ -31,6 +32,7 @@ export default function SampleTestScreen() {
   const [loading, setLoading] = useState(true);
   const [testTitle, setTestTitle] = useState('Free Sample Mock Test');
   const [questions, setQuestions] = useState<QuizQuestionItem[]>([]);
+  const [resolvedFilename, setResolvedFilename] = useState<string>('');
   const [isCompleted, setIsCompleted] = useState(false);
   const [userAnswers, setUserAnswers] = useState<Record<number, number>>({});
 
@@ -122,6 +124,7 @@ export default function SampleTestScreen() {
 
         let parsed = null;
         if (filename) {
+          setResolvedFilename(filename);
           parsed = await SSCCGLService.fetchPaper(filename);
         }
 
@@ -192,7 +195,39 @@ export default function SampleTestScreen() {
   const handleFinishTest = useCallback(
     async (finalAnswers: Record<number, number>) => {
       setUserAnswers(finalAnswers);
+
+      // Fetch authoritative answer keys & explanations from server upon submission
+      const serverGrade = await SSCCGLService.submitPaperToServer({
+        filename: resolvedFilename || undefined,
+        testId,
+        answers: questions.map((q, idx) => ({
+          questionId: q.id,
+          selectedOption: finalAnswers[idx] !== undefined ? finalAnswers[idx] : null,
+        })),
+      });
+
+      if (serverGrade?.success && Array.isArray(serverGrade.gradedAnswers)) {
+        const gradedByQId = new Map<string, any>(
+          serverGrade.gradedAnswers.map((g: any) => [String(g.questionId), g])
+        );
+        setQuestions((prev) =>
+          prev.map((q) => {
+            const g = gradedByQId.get(String(q.id));
+            if (!g) return q;
+            return {
+              ...q,
+              correctAnswerIndex: g.correctAnswerIndex,
+              explanation:
+                g.explanation?.english ||
+                g.explanation?.hindi ||
+                q.explanation,
+            };
+          })
+        );
+      }
+
       setIsCompleted(true);
+      trackFunnelEvent('free_test_completed', { exam_category: examId, testId }).catch(() => {});
       try {
         await AsyncStorage.setItem(
           storageKey,

@@ -35,16 +35,34 @@ function DynamicWebTitle() {
     if (Platform.OS !== 'web' || typeof document === 'undefined') return;
 
     let pageTitle = 'Astra Exam AI';
+    let pageDescription =
+      'Astra Exam AI is a specialized CBT mock test & AI preparation platform for UPSC Principal, UP Principal, DSSSB TGT, and DSSSB PGT exams with bilingual English & Hindi explanations.';
 
     if (!pathname || pathname === '/' || pathname === '/index') {
       pageTitle = `Astra Exam AI • ${examInfo.shortName} Mocks & CBT Practice`;
+    } else if (pathname.startsWith('/exam/upsc')) {
+      pageTitle = 'UPSC Principal & Vice-Principal CBT Mock Tests | Astra Exam AI';
+      pageDescription =
+        'Prepare for the UPSC Principal Examination with focused CBT mock tests covering CCS Rules, GFR 2017, DSEA 1973, RTE, NEP 2020, and school leadership. Try 2 free tests.';
+    } else if (pathname.startsWith('/exam/uppsc')) {
+      pageTitle = 'UP Principal & Headmaster CBT Mock Tests | Astra Exam AI';
+      pageDescription =
+        'Practice UP Principal & Headmaster CBT mock tests and bilingual topic sets covering school administration, education policy, and service rules.';
+    } else if (pathname.startsWith('/exam/tgt')) {
+      pageTitle = 'DSSSB TGT Solved Previous-Year Papers & CBT Mocks | Astra Exam AI';
+      pageDescription =
+        'Practice DSSSB TGT previous-year solved papers and full-length CBT mock tests across subjects with bilingual English & Hindi explanations.';
+    } else if (pathname.startsWith('/exam/pgt')) {
+      pageTitle = 'DSSSB PGT Subject-Wise Solved Papers & CBT Mocks | Astra Exam AI';
+      pageDescription =
+        'Strengthen your DSSSB PGT preparation with subject-specific solved papers, full-length CBT simulation, and detailed bilingual explanations.';
     } else if (pathname.includes('/test-list')) {
       pageTitle = `Test Center • ${examInfo.shortName} Mocks | Astra Exam AI`;
     } else if (pathname.includes('/mock-test')) {
       pageTitle = `Live Mock Exam • Astra Exam AI`;
     } else if (pathname.includes('/test-instructions')) {
       pageTitle = `Exam Instructions • ${examInfo.shortName} | Astra Exam AI`;
-    } else if (pathname.includes('/test-results')) {
+    } else if (pathname.includes('/test-result')) {
       pageTitle = `Performance Analytics • Astra Exam AI`;
     } else if (pathname.includes('/progress')) {
       pageTitle = `Analytics & Weaknesses • Astra Exam AI`;
@@ -53,7 +71,7 @@ function DynamicWebTitle() {
     } else if (pathname.includes('/custom-test') || pathname.includes('/custom-ai-test')) {
       pageTitle = `AI Custom Test Generator • Astra Exam AI`;
     } else if (pathname.includes('/premium')) {
-      pageTitle = `Pass 2026 • Unlimited CBT Mocks | Astra Exam AI`;
+      pageTitle = `Pass 2026 • ₹199 CBT Mock Test Pass | Astra Exam AI`;
     } else if (pathname.includes('/profile')) {
       pageTitle = `User Profile & Settings • Astra Exam AI`;
     } else if (pathname.includes('/login')) {
@@ -83,15 +101,50 @@ function DynamicWebTitle() {
       }
     };
 
-    setMetaTag('name', 'description', 'Astra Exam AI is your all-in-one AI-driven preparation platform for competitive exams. Practice full mocks, analyze your weaknesses, and master your syllabus.');
-    setMetaTag('name', 'keywords', 'Astra Exam AI, UPSC Principal, UP Principal, UPPSC, competitive exams, mock tests, AI study assistant, question bank');
+    const canonicalUrl = `https://exambc.alaotach.com${pathname === '/index' ? '/' : pathname || '/'}`;
+    try {
+      let canonicalEl = document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
+      if (!canonicalEl) {
+        canonicalEl = document.createElement('link');
+        canonicalEl.rel = 'canonical';
+        document.head.appendChild(canonicalEl);
+      }
+      canonicalEl.href = canonicalUrl;
+    } catch {}
+
+    setMetaTag('name', 'description', pageDescription);
+    setMetaTag('name', 'keywords', 'Astra Exam AI, UPSC Principal, UP Principal, DSSSB TGT, DSSSB PGT, CCS Conduct Rules, GFR 2017, DSEA 1973, NEP 2020, RTE Act');
     setMetaTag('name', 'author', 'Eryza Labs');
     setMetaTag('property', 'og:title', pageTitle);
-    setMetaTag('property', 'og:description', 'Master competitive exams with AI-powered mock tests, performance analytics, and personalized learning.');
+    setMetaTag('property', 'og:description', pageDescription);
+    setMetaTag('property', 'og:url', canonicalUrl);
     setMetaTag('property', 'og:type', 'website');
     setMetaTag('property', 'og:site_name', 'Astra Exam AI');
     setMetaTag('name', 'twitter:title', pageTitle);
-    setMetaTag('name', 'twitter:description', 'Master competitive exams with AI-powered mock tests, performance analytics, and personalized learning.');
+    setMetaTag('name', 'twitter:description', pageDescription);
+
+    // BreadcrumbList JSON-LD on exam landing routes
+    try {
+      const existingLd = document.getElementById('astra-breadcrumb-ld');
+      if (pathname && pathname.startsWith('/exam/')) {
+        const slug = pathname.split('/')[2] || 'upsc';
+        const ld = {
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://exambc.alaotach.com/' },
+            { '@type': 'ListItem', position: 2, name: slug.toUpperCase(), item: canonicalUrl },
+          ],
+        };
+        const scriptEl = existingLd || document.createElement('script');
+        scriptEl.id = 'astra-breadcrumb-ld';
+        scriptEl.setAttribute('type', 'application/ld+json');
+        scriptEl.textContent = JSON.stringify(ld);
+        if (!existingLd) document.head.appendChild(scriptEl);
+      } else if (existingLd) {
+        existingLd.remove();
+      }
+    } catch {}
 
     // Ensure favicon is present and linked
     try {

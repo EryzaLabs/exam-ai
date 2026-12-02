@@ -27,6 +27,7 @@ import {
   useWalkthrough,
   hasCompletedWalkthrough,
 } from '@/context/walkthrough-context';
+import { trackFunnelEvent } from '@/services/analytics-service';
 import { resolveQuestionTopic } from '@/utils/topic-resolver';
 
 export default function ExamScreen() {
@@ -276,9 +277,15 @@ export default function ExamScreen() {
     };
   }, [examId, isSubscribed]);
 
+  useEffect(() => {
+    trackFunnelEvent('exam_page_view', { exam_category: examId }).catch(() => {});
+    trackFunnelEvent('free_test_view', { exam_category: examId }).catch(() => {});
+  }, [examId]);
+
   const handleStartSample = (targetTestId?: string) => {
     const tid = targetTestId || sampleTestId || (tests[0] && tests[0].id);
     if (!tid) return;
+    trackFunnelEvent('free_test_started', { exam_category: examId, testId: tid }).catch(() => {});
     router.push(`/exam/${examId}/sample/${tid}` as any);
   };
 
@@ -386,6 +393,99 @@ export default function ExamScreen() {
               isSubscribed={isSubscribed}
             />
           </SpotlightTarget>
+
+          {/* Verified Syllabus Coverage, Topic Links & FAQ */}
+          <View
+            style={{
+              backgroundColor: colors.surface,
+              borderColor: colors.line,
+              borderWidth: 1,
+              borderRadius: 14,
+              padding: 18,
+              gap: 14,
+            }}
+          >
+            <Text
+              style={{
+                fontSize: 18,
+                fontWeight: '700',
+                color: colors.text,
+                fontFamily: Platform.OS === 'web' ? typography.headingFamily : undefined,
+              }}
+            >
+              {examDisplayName} Syllabus & Verified Coverage
+            </Text>
+            <Text style={{ fontSize: 13.5, lineHeight: 20, color: colors.muted }}>
+              {examId === 'tgt'
+                ? 'Practice official DSSSB TGT previous-year solved papers and subject-wise CBT tests with bilingual English & Hindi explanations.'
+                : examId === 'pgt'
+                ? 'Strengthen your DSSSB PGT preparation with subject-specific solved papers, full-length CBT simulation, and detailed explanations.'
+                : `Prepare for the ${examDisplayName} examination with focused CBT mock tests covering school administration, education policy, financial rules, and service regulations.`}
+            </Text>
+
+            <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+              {(examId === 'tgt' || examId === 'pgt'
+                ? [
+                    'General Awareness',
+                    'Reasoning & Mental Ability',
+                    'Arithmetical & Numerical Ability',
+                    'Hindi & English Comprehension',
+                    'Teaching Methodology & Pedagogy',
+                    'Subject-Specific Official Papers',
+                  ]
+                : [
+                    'CCS (Conduct) Rules, 1964',
+                    'CCS (Leave) & CCA Rules',
+                    'General Financial Rules (GFR) 2017',
+                    'DSEA 1973 & RTE Act 2009',
+                    'NEP 2020 & NCF 2023',
+                    'School Leadership & Pedagogy',
+                  ]
+              ).map((topic) => (
+                <Text
+                  key={topic}
+                  onPress={() =>
+                    router.push({ pathname: '/practice', params: { topic } } as any)
+                  }
+                  style={{
+                    fontSize: 12.5,
+                    fontWeight: '600',
+                    color: colors.text,
+                    backgroundColor: colors.surface2,
+                    borderColor: colors.line,
+                    borderWidth: 1,
+                    borderRadius: 999,
+                    paddingHorizontal: 11,
+                    paddingVertical: 6,
+                  }}
+                >
+                  {topic}
+                </Text>
+              ))}
+            </View>
+
+            <View style={{ borderTopWidth: 1, borderTopColor: colors.line, paddingTop: 12, gap: 10 }}>
+              <Text style={{ fontSize: 14.5, fontWeight: '700', color: colors.text }}>
+                Frequently Asked Questions
+              </Text>
+              <View style={{ gap: 4 }}>
+                <Text style={{ fontSize: 13, fontWeight: '600', color: colors.text }}>
+                  Can I try full tests before paying?
+                </Text>
+                <Text style={{ fontSize: 12.5, lineHeight: 18, color: colors.muted }}>
+                  Yes. You can attempt 2 free sample tests immediately with no sign-up required, including full explanations and topic analytics.
+                </Text>
+              </View>
+              <View style={{ gap: 4 }}>
+                <Text style={{ fontSize: 13, fontWeight: '600', color: colors.text }}>
+                  Are questions available in both English and Hindi?
+                </Text>
+                <Text style={{ fontSize: 12.5, lineHeight: 18, color: colors.muted }}>
+                  Yes. Bilingual English and Hindi support is built into the CBT test interface, explanations, and app navigation.
+                </Text>
+              </View>
+            </View>
+          </View>
 
           {/* Conversion Offer Card Section (Only for non-subscribers) */}
           {!isSubscribed && (

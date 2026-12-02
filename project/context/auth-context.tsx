@@ -5,6 +5,7 @@ import { auth, db } from '@/services/firebaseConfig';
 import { doc, onSnapshot, getDoc } from 'firebase/firestore';
 import { useRouter, useSegments, useRootNavigationState } from 'expo-router';
 import UserService from '@/services/user-service';
+import { linkGuestSessionIfNeeded } from '@/services/guest-session-service';
 import AuthPromptModal from '@/components/AuthPromptModal';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
@@ -146,6 +147,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         } catch {}
 
         setIsSubscriptionLoading(true);
+        linkGuestSessionIfNeeded().catch(() => {});
 
         // Parallel verification with backend
         fetch(`${API_BASE_URL}/payment/subscription-status/${authUser.uid}`)

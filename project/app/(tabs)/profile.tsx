@@ -45,6 +45,8 @@ import {
 } from '@/components/chalkboard';
 import { useWalkthrough } from '@/context/walkthrough-context';
 import { useLanguage } from '@/context/language-context';
+import { getReferralStats, ReferralStats } from '@/services/referral-service';
+import { shareReferralOnWhatsApp } from '@/utils/whatsapp-share';
 
 interface BookmarkItem {
   id: string;
@@ -108,6 +110,7 @@ export default function ProfileScreen() {
   const [seriesList, setSeriesList] = useState(DEFAULT_SERIES);
   const [profile, setProfile] = useState<UserProfile | null>(null);
   const [language, setLanguage] = useState<'English' | 'Hindi'>('English');
+  const [referralStats, setReferralStats] = useState<ReferralStats | null>(null);
 
   // Bookmarks
   const [bookmarks, setBookmarks] = useState<BookmarkItem[]>([]);
@@ -119,6 +122,7 @@ export default function ProfileScreen() {
     if (user) {
       loadProfile();
       loadBookmarks();
+      getReferralStats(user.uid).then(setReferralStats).catch(() => {});
     } else {
       setLoading(false);
     }
@@ -643,6 +647,31 @@ export default function ProfileScreen() {
                   </View>
                 );
               })}
+            </View>
+          </Card>
+        )}
+
+        {/* Referral Card */}
+        {user && referralStats && (
+          <Card>
+            <View style={styles.appearanceRow}>
+              <View style={{ flex: 1, gap: 4 }}>
+                <Text style={[styles.appearanceTitle, { color: colors.text }]}>
+                  {t('Invite Fellow Educators', 'साथी शिक्षकों को आमंत्रित करें')}
+                </Text>
+                <Text style={[styles.appearanceSub, { color: colors.muted }]}>
+                  {t(
+                    `Code: ${referralStats.code} · ${referralStats.totalReferrals} joined`,
+                    `कोड: ${referralStats.code} · ${referralStats.totalReferrals} जुड़े`
+                  )}
+                </Text>
+              </View>
+              <Button
+                label={t('Share on WhatsApp', 'WhatsApp पर भेजें')}
+                variant="primary"
+                size="small"
+                onPress={() => shareReferralOnWhatsApp(referralStats.code)}
+              />
             </View>
           </Card>
         )}

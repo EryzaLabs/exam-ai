@@ -17,7 +17,9 @@ import {
   AlertTriangle,
   Award,
   ChevronDown,
+  Share2,
 } from 'lucide-react-native';
+import { shareScoreOnWhatsApp } from '@/utils/whatsapp-share';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import { useAuth } from '@/context/auth-context';
 import FirstVisitHeader from './FirstVisitHeader';
@@ -221,6 +223,35 @@ export default function ResultView({
                 </TouchableOpacity>
               </View>
             )}
+
+            <TouchableOpacity
+              style={{
+                flexDirection: 'row',
+                alignItems: 'center',
+                justifyContent: 'center',
+                gap: 8,
+                marginTop: 14,
+                paddingVertical: 10,
+                paddingHorizontal: 14,
+                borderRadius: radii.button,
+                borderWidth: 1,
+                borderColor: colors.success + '55',
+                backgroundColor: colors.successBg,
+              }}
+              onPress={() =>
+                shareScoreOnWhatsApp({
+                  testTitle: `${examName} Sample Test`,
+                  percentage,
+                  examCategory: examId,
+                })
+              }
+              activeOpacity={0.75}
+            >
+              <Share2 size={14} color={colors.success} />
+              <Text style={{ fontSize: 13, fontWeight: '700', color: colors.success }}>
+                Share Score & Challenge on WhatsApp
+              </Text>
+            </TouchableOpacity>
           </View>
 
           {/* Section 2: Your Topics Breakdown */}

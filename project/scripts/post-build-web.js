@@ -133,50 +133,113 @@ if (fs.existsSync(distIndexPath)) {
 
   fs.writeFileSync(distIndexPath, html, 'utf8');
   console.log('✅ Successfully updated Astra Exam AI title, favicon links, and meta tags in dist/index.html');
-}
 
-// Copy TGT/PGT and mock papers into dist/ for direct static web serving
-const dataTgtPgtDir = path.resolve(__dirname, '..', 'data', 'tgt_pgt');
-if (fs.existsSync(dataTgtPgtDir) && fs.existsSync(distDir)) {
-  try {
-    const distTgtPgt = path.resolve(distDir, 'tgt_pgt');
-    const distDataTgtPgt = path.resolve(distDir, 'data', 'tgt_pgt');
-    fs.mkdirSync(distTgtPgt, { recursive: true });
-    fs.mkdirSync(distDataTgtPgt, { recursive: true });
+  // Generate static crawlable HTML landing pages for core exam routes
+  const SITE_ORIGIN = 'https://astra.eryzalabs.cloud';
+  const EXAM_SEO_PAGES = [
+    {
+      slug: 'upsc',
+      title: 'UPSC Principal Mock Tests & PYQs (CCS, GFR, NEP 2020) | Astra Exam AI',
+      description:
+        'Prepare for the UPSC Principal Examination with focused CBT mock tests covering school administration, CCS Conduct & Leave Rules, GFR 2017, RTE, and NEP 2020.',
+      h1: 'UPSC Principal Mock Tests & Previous Year Papers',
+      summary:
+        'Practice full-length CBT mock tests and topic-wise drills covering CCS Conduct Rules 1964, CCS Leave Rules 1972, GFR 2017, DSEA 1973, RTE Act, and NEP 2020 with bilingual English/Hindi explanations.',
+    },
+    {
+      slug: 'uppsc',
+      title: 'UPPSC / UP Principal Mock Tests & Practice Series | Astra Exam AI',
+      description:
+        'Prepare for UP Principal & UPPSC Principal exams with bilingual full-length CBT mocks, education policy tests, and school administration practice sets.',
+      h1: 'UP Principal (UPPSC) Mock Tests & Practice Sets',
+      summary:
+        'Focused CBT mock tests and topic-wise practice covering educational leadership, service regulations, NEP 2020, and school administration.',
+    },
+    {
+      slug: 'tgt',
+      title: 'DSSSB TGT Previous Year Papers & Mock Tests | Astra Exam AI',
+      description:
+        'Practice DSSSB TGT Previous-Year Papers and Full-Length CBT Mock Tests with bilingual English and Hindi explanations across TGT subjects.',
+      h1: 'DSSSB TGT Previous-Year Papers & CBT Mock Tests',
+      summary:
+        'Attempt authentic DSSSB TGT previous-year solved papers and subject-specific mock tests with instant analytics and bilingual explanations.',
+    },
+    {
+      slug: 'pgt',
+      title: 'DSSSB PGT Subject Mock Tests & Solved Papers | Astra Exam AI',
+      description:
+        'Strengthen your DSSSB PGT preparation with subject-specific tests, previous-year solved papers, and detailed bilingual explanations.',
+      h1: 'DSSSB PGT Subject-Wise Mock Tests & Previous Year Papers',
+      summary:
+        'Practice official DSSSB PGT previous-year papers and subject tests with topic-level accuracy analytics and bilingual explanations.',
+    },
+  ];
 
-    const files = fs.readdirSync(dataTgtPgtDir).filter((f) => f.endsWith('.json'));
-    for (const f of files) {
-      fs.copyFileSync(path.join(dataTgtPgtDir, f), path.join(distTgtPgt, f));
-      fs.copyFileSync(path.join(dataTgtPgtDir, f), path.join(distDataTgtPgt, f));
-    }
-    console.log(`✅ Copied ${files.length} official TGT/PGT papers to dist/tgt_pgt/ and dist/data/tgt_pgt/`);
-  } catch (err) {
-    console.warn('⚠️ Warning copying papers to dist:', err.message);
+  for (const page of EXAM_SEO_PAGES) {
+    const pageUrl = `${SITE_ORIGIN}/exam/${page.slug}`;
+    const breadcrumbLd = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_ORIGIN },
+        { '@type': 'ListItem', position: 2, name: page.h1, item: pageUrl },
+      ],
+    });
+
+    let pageHtml = html
+      .replace(/<title>.*?<\/title>/i, `<title>${page.title}</title>`)
+      .replace(
+        /<meta name="description" content="[^"]*"\s*\/?>/i,
+        `<meta name="description" content="${page.description}" />`
+      )
+      .replace(
+        /<meta property="og:title" content="[^"]*"\s*\/?>/i,
+        `<meta property="og:title" content="${page.title}" />`
+      )
+      .replace(
+        /<meta property="og:description" content="[^"]*"\s*\/?>/i,
+        `<meta property="og:description" content="${page.description}" />`
+      )
+      .replace(
+        /<meta property="og:url" content="[^"]*"\s*\/?>/i,
+        `<meta property="og:url" content="${pageUrl}" />`
+      )
+      .replace(
+        /<meta name="twitter:title" content="[^"]*"\s*\/?>/i,
+        `<meta name="twitter:title" content="${page.title}" />`
+      )
+      .replace(
+        /<meta name="twitter:description" content="[^"]*"\s*\/?>/i,
+        `<meta name="twitter:description" content="${page.description}" />`
+      )
+      .replace(
+        '</head>',
+        `    <link rel="canonical" href="${pageUrl}" />\n    <script type="application/ld+json">${breadcrumbLd}</script>\n  </head>`
+      )
+      .replace(
+        '<div id="root"></div>',
+        `<div id="root"></div><noscript><main style="max-width:760px;margin:40px auto;font-family:sans-serif;padding:16px"><h1>${page.h1}</h1><p>${page.summary}</p><p><a href="${pageUrl}">Attempt 2 Free Full Tests — No Sign-Up Required</a></p></main></noscript>`
+      );
+
+    const examOutDir = path.join(distDir, 'exam', page.slug);
+    fs.mkdirSync(examOutDir, { recursive: true });
+    fs.writeFileSync(path.join(examOutDir, 'index.html'), pageHtml, 'utf8');
   }
+  console.log('✅ Generated static SEO HTML pages for /exam/upsc, /exam/uppsc, /exam/tgt, /exam/pgt');
 }
 
-// Copy Full Mocks and Topic Wise papers from tests_json into dist/
-const testsJsonDir = path.resolve(__dirname, '..', '..', 'tests_json');
-if (fs.existsSync(testsJsonDir) && fs.existsSync(distDir)) {
-  const folders = ['full_mocks', 'topic_wise'];
-  for (const folder of folders) {
-    const srcDir = path.join(testsJsonDir, folder);
-    if (fs.existsSync(srcDir)) {
-      try {
-        const destDir = path.resolve(distDir, folder);
-        const destDataDir = path.resolve(distDir, 'data', folder);
-        fs.mkdirSync(destDir, { recursive: true });
-        fs.mkdirSync(destDataDir, { recursive: true });
-
-        const files = fs.readdirSync(srcDir).filter((f) => f.endsWith('.json'));
-        for (const f of files) {
-          fs.copyFileSync(path.join(srcDir, f), path.join(destDir, f));
-          fs.copyFileSync(path.join(srcDir, f), path.join(destDataDir, f));
-        }
-        console.log(`✅ Copied ${files.length} ${folder} papers to dist/${folder}/ and dist/data/${folder}/`);
-      } catch (err) {
-        console.warn(`⚠️ Warning copying ${folder} to dist:`, err.message);
-      }
-    }
+// Security (SEC-06): Ensure NO protected question bank JSONs are exposed in dist/
+const protectedDirsInDist = [
+  path.resolve(distDir, 'tgt_pgt'),
+  path.resolve(distDir, 'full_mocks'),
+  path.resolve(distDir, 'topic_wise'),
+  path.resolve(distDir, 'data', 'tgt_pgt'),
+  path.resolve(distDir, 'data', 'full_mocks'),
+  path.resolve(distDir, 'data', 'topic_wise'),
+];
+for (const dir of protectedDirsInDist) {
+  if (fs.existsSync(dir)) {
+    fs.rmSync(dir, { recursive: true, force: true });
+    console.log(`🔒 Removed protected static paper directory from dist: ${path.relative(distDir, dir)}`);
   }
 }

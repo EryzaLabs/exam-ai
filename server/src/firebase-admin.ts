@@ -70,7 +70,19 @@ export function getFirebaseAdmin(): App | null {
   }
 }
 
+let firestoreDisabledForTesting = false;
+let localSubFileOverride: string | null = null;
+
+export function setFirestoreDisabledForTesting(disabled: boolean) {
+  firestoreDisabledForTesting = disabled;
+}
+
+export function setLocalSubFileForTesting(filePath: string | null) {
+  localSubFileOverride = filePath;
+}
+
 export function getFirestoreAdmin(): Firestore | null {
+  if (firestoreDisabledForTesting) return null;
   try {
     getFirebaseAdmin();
     if (!hasExplicitCredentials || !firestoreDb) {
@@ -82,12 +94,16 @@ export function getFirestoreAdmin(): Firestore | null {
   }
 }
 
-const LOCAL_SUB_FILE = path.resolve(process.cwd(), 'data/subscriptions.json');
+const DEFAULT_LOCAL_SUB_FILE = path.resolve(process.cwd(), 'data/subscriptions.json');
+function getLocalSubFile(): string {
+  return localSubFileOverride || DEFAULT_LOCAL_SUB_FILE;
+}
 
 export function getLocalSubscriptions(): Record<string, any> {
   try {
-    if (fs.existsSync(LOCAL_SUB_FILE)) {
-      return JSON.parse(fs.readFileSync(LOCAL_SUB_FILE, 'utf8'));
+    const file = getLocalSubFile();
+    if (fs.existsSync(file)) {
+      return JSON.parse(fs.readFileSync(file, 'utf8'));
     }
   } catch (e) {}
   return {};
@@ -95,7 +111,8 @@ export function getLocalSubscriptions(): Record<string, any> {
 
 export function saveLocalSubscription(uid: string, data: any) {
   try {
-    const dir = path.dirname(LOCAL_SUB_FILE);
+    const file = getLocalSubFile();
+    const dir = path.dirname(file);
     if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
     const subs = getLocalSubscriptions();
     subs[uid] = {
@@ -105,7 +122,7 @@ export function saveLocalSubscription(uid: string, data: any) {
       updatedAt: new Date().toISOString(),
       ...data,
     };
-    fs.writeFileSync(LOCAL_SUB_FILE, JSON.stringify(subs, null, 2), 'utf8');
+    fs.writeFileSync(file, JSON.stringify(subs, null, 2), 'utf8');
     console.log(`[Subscription Registry] Saved subscription for ${uid} to local disk`);
   } catch (e) {
     console.error('[Subscription Registry] Error saving to disk:', e);
@@ -154,6 +171,7 @@ export async function recordBackendSubscription({
       periodDays,
       planId,
       planName,
+      currentPeriodEnd: periodEnd,
       expiresAt,
     });
 
@@ -219,6 +237,71 @@ export async function recordBackendSubscription({
     return true;
   } catch (err: any) {
     console.error(`[Firebase Admin] Error writing subscription:`, err);
+    return false;
+  }
+}
+
+/**
+ * Revokes an active subscription when an order is refunded or charged back,
+ * only if the stored subscription belongs to the refunded orderId.
+ */
+export async function revokeBackendSubscription(
+  uid: string,
+  orderId: string,
+  reason: string = 'refunded'
+): Promise<boolean> {
+  try {
+    const subs = getLocalSubscriptions();
+    if (subs[uid] && subs[uid].orderId === orderId) {
+      subs[uid] = {
+        ...subs[uid],
+        isSubscribed: false,
+        status: reason,
+        revokedAt: new Date().toISOString(),
+        updatedAt: new Date().toISOString(),
+      };
+      const file = getLocalSubFile();
+      const dir = path.dirname(file);
+      if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
+      fs.writeFileSync(file, JSON.stringify(subs, null, 2), 'utf8');
+    }
+
+    const db = getFirestoreAdmin();
+    if (db) {
+      await db.runTransaction(async (tx) => {
+        const subRef = db.doc(`subscriptions/${uid}`);
+        const userRef = db.doc(`users/${uid}`);
+        // All reads must happen before any writes in Firestore transactions
+        const [subSnap, userSnap] = await Promise.all([tx.get(subRef), tx.get(userRef)]);
+
+        if (subSnap.exists && subSnap.data()?.orderId === orderId) {
+          tx.set(
+            subRef,
+            {
+              isSubscribed: false,
+              status: reason,
+              revokedAt: FieldValue.serverTimestamp(),
+              updatedAt: FieldValue.serverTimestamp(),
+            },
+            { merge: true }
+          );
+        }
+        if (userSnap.exists && userSnap.data()?.subscriptionOrderId === orderId) {
+          tx.set(
+            userRef,
+            {
+              isSubscribed: false,
+              subscriptionStatus: reason,
+              updatedAt: FieldValue.serverTimestamp(),
+            },
+            { merge: true }
+          );
+        }
+      });
+    }
     return true;
+  } catch (err: any) {
+    console.error('[Firebase Admin] Error revoking subscription:', err);
+    return false;
   }
 }

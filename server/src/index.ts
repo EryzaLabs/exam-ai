@@ -28,6 +28,10 @@ import reportsRoutes from './routes/reports';
 import paymentRoutes from './routes/payment';
 import aiTestRoutes from './routes/ai-tests';
 import aiChatRoutes from './routes/ai-chat';
+import analyticsRoutes from './routes/analytics';
+import referralRoutes from './routes/referrals';
+import guestSessionRoutes from './routes/guest-session';
+import { validateProductionConfig } from './config/validate-env';
 
 // Initialize Express app
 const app: Express = express();
@@ -90,6 +94,38 @@ app.use(
 app.use(express.urlencoded({ extended: true, limit: '10mb' }));
 app.use(morgan(process.env.LOG_LEVEL || 'dev'));
 
+// Lightweight per-IP rate limiter for sensitive endpoints
+function createRateLimiter(maxRequests: number, windowMs: number) {
+  const hits = new Map<string, { count: number; resetAt: number }>();
+  return (req: express.Request, res: express.Response, next: express.NextFunction) => {
+    if (req.path === "/webhook") return next();
+    const ip =
+      (req.headers["x-forwarded-for"] as string)?.split(",")[0]?.trim() ||
+      req.ip ||
+      "unknown";
+    const now = Date.now();
+    const entry = hits.get(ip);
+    if (!entry || now > entry.resetAt) {
+      hits.set(ip, { count: 1, resetAt: now + windowMs });
+      return next();
+    }
+    entry.count++;
+    if (entry.count > maxRequests) {
+      return res.status(429).json({
+        error: "Too many requests. Please slow down and try again shortly.",
+      });
+    }
+    next();
+  };
+}
+
+const paymentLimiter = createRateLimiter(30, 60 * 1000);
+const aiLimiter = createRateLimiter(25, 60 * 1000);
+const reportLimiter = createRateLimiter(20, 60 * 1000);
+const analyticsLimiter = createRateLimiter(120, 60 * 1000);
+const referralLimiter = createRateLimiter(30, 60 * 1000);
+const guestLimiter = createRateLimiter(60, 60 * 1000);
+
 // API Routes
 app.use('/api/upload', uploadRoutes);
 app.use('/api/questions', questionRoutes);
@@ -99,11 +135,14 @@ app.use('/api/processing', processingRoutes);
 app.use('/api/papers', paperRoutes);
 app.use('/api/testseries', testseriesRoutes);
 app.use('/api/answers', answerGenerationRoutes);
-app.use('/api/reports', reportsRoutes);
-app.use('/api/payment', paymentRoutes);
-app.use('/api/ai-tests', aiTestRoutes);
-app.use('/api/ai-chat', aiChatRoutes);
-app.use('/api/ai', aiChatRoutes);
+app.use('/api/reports', reportLimiter, reportsRoutes);
+app.use('/api/payment', paymentLimiter, paymentRoutes);
+app.use('/api/ai-tests', aiLimiter, aiTestRoutes);
+app.use('/api/ai-chat', aiLimiter, aiChatRoutes);
+app.use('/api/ai', aiLimiter, aiChatRoutes);
+app.use('/api/analytics', analyticsLimiter, analyticsRoutes);
+app.use('/api/referrals', referralLimiter, referralRoutes);
+app.use('/api/guest', guestLimiter, guestSessionRoutes);
 
 // Health check
 app.get('/health', (req, res) => {
@@ -143,13 +182,21 @@ app.use((err: any, req: express.Request, res: express.Response, next: express.Ne
 });
 
 // Start server
-app.listen(PORT, () => {
+if (require.main === module) {
+  const envCheck = validateProductionConfig();
+  if (!envCheck.valid) {
+    console.error('❌ FATAL: Production configuration validation failed:');
+    envCheck.errors.forEach((e) => console.error(`   - ${e}`));
+    process.exit(1);
+  }
+  app.listen(PORT, () => {
   console.log(`🚀 Server running on port ${PORT}`);
   console.log(`📝 Environment: ${process.env.NODE_ENV || 'development'}`);
   console.log(`🔑 VLM Provider: ${process.env.VLM_PROVIDER || 'qwen'}`);
   console.log(`📁 Upload directory: ${process.env.UPLOAD_DIR || './uploads'}`);
   console.log(`💾 Database: ${process.env.DB_PATH || './data/questions.db'}`);
   console.log(`\n✅ Server ready to process PDFs!\n`);
-});
+  });
+}
 
 export default app;

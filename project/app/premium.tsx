@@ -46,7 +46,8 @@ import {
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useAuth } from '@/context/auth-context';
 import userService from '@/services/user-service';
-import { initiatePayment } from '@/utils/cashfree';
+import { initiatePayment, PENDING_ORDER_STORAGE_KEY, verifyOrderWithServer } from '@/utils/cashfree';
+import { trackFunnelEvent } from '@/services/analytics-service';
 import DesktopDashboard from '@/components/DesktopDashboard';
 import { AstraMark } from '@/components/chalkboard/AstraLogo';
 
@@ -348,9 +349,22 @@ export default function PremiumScreen() {
 
     const finalAmount = appliedCoupon ? appliedCoupon.finalAmount : selectedPlan.price;
 
+    trackFunnelEvent('checkout_started', {
+      planId: selectedPlan.id,
+      amount: finalAmount,
+    }).catch(() => {});
+
     initiatePayment(
       async () => {
         try {
+          trackFunnelEvent('payment_success', {
+            planId: selectedPlan.id,
+            amount: finalAmount,
+          }).catch(() => {});
+          trackFunnelEvent('pass_activated', {
+            planId: selectedPlan.id,
+            amount: finalAmount,
+          }).catch(() => {});
           await refreshSubscription();
           setLocalSubscribed(true);
           setLoading(false);
@@ -367,6 +381,10 @@ export default function PremiumScreen() {
 
       (error) => {
         setLoading(false);
+        trackFunnelEvent('payment_failed', {
+          planId: selectedPlan.id,
+          amount: finalAmount,
+        }).catch(() => {});
         if (error !== 'Payment cancelled by user') {
           const errMsg = `Payment could not be completed: ${error}`;
           if (Platform.OS === 'web') {

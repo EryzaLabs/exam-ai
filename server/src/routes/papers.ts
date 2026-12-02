@@ -1,10 +1,36 @@
 import { Router, Request, Response } from 'express';
 import fs from 'fs';
 import path from 'path';
+import { AuthenticatedRequest, optionalAuth, requireAdmin } from '../middleware/auth';
+import {
+  authorizeAndConsumePaperAccess,
+  hasActiveSubscription,
+  recordSubmittedAttempt,
+} from '../services/free-test-session';
+import {
+  markFreeSamplePapers,
+  stripAnswerKeysFromPaper,
+  gradeSubmittedPaper,
+  GradingValidationError,
+} from '../services/paper-security';
 
 const router = Router();
 
-const DATA_ROOT = path.resolve(__dirname, '../../../'); 
+function getClientIp(req: Request): string {
+  return (
+    (req.headers['x-forwarded-for'] as string)?.split(',')[0]?.trim() ||
+    req.ip ||
+    'unknown'
+  );
+}
+
+const DATA_ROOT = [
+  path.resolve(process.cwd(), '..'),
+  process.cwd(),
+  path.resolve(__dirname, '../../../'),
+  path.resolve(__dirname, '../../../../'),
+  path.resolve(__dirname, '../../../../../'),
+].find((p) => fs.existsSync(path.join(p, 'tests_json'))) || path.resolve(__dirname, '../../../');
 const TESTS_DIR = path.join(DATA_ROOT, 'tests_json');
 const ANSWERS_DIR = path.join(DATA_ROOT, 'ai_generated_answers');
 
@@ -296,15 +322,30 @@ function loadAllPapersList(): any[] {
   });
 }
 
+let cachedFreeSamples: Set<string> = new Set();
+
+function ensurePapersCatalog(): any[] {
+  const now = Date.now();
+  if (!cachedPapersList || (now - lastPapersCacheTime > PAPERS_CACHE_TTL)) {
+    cachedPapersList = loadAllPapersList();
+    cachedFreeSamples = markFreeSamplePapers(cachedPapersList);
+    lastPapersCacheTime = now;
+  }
+  return cachedPapersList;
+}
+
 // GET /api/papers - List all available papers (Instant in-memory cached response)
 router.get('/', (req: Request, res: Response) => {
   try {
-    const now = Date.now();
-    if (!cachedPapersList || (now - lastPapersCacheTime > PAPERS_CACHE_TTL)) {
-      cachedPapersList = loadAllPapersList();
-      lastPapersCacheTime = now;
+    const list = ensurePapersCatalog();
+    const limitParam = req.query.limit ? parseInt(String(req.query.limit), 10) : 0;
+    const offsetParam = req.query.offset ? parseInt(String(req.query.offset), 10) : 0;
+    if (limitParam > 0) {
+      const safeOffset = Math.max(0, offsetParam || 0);
+      const safeLimit = Math.min(500, limitParam);
+      return res.json(list.slice(safeOffset, safeOffset + safeLimit));
     }
-    res.json(cachedPapersList);
+    res.json(list);
   } catch (error: any) {
     console.error('Error listing papers:', error);
     res.status(500).json({ error: error.message });
@@ -377,9 +418,16 @@ router.get('/custom/topics', (req: Request, res: Response) => {
   }
 });
 
-// POST /api/papers/custom/create - Generate a custom mock test from selected topics, question count, and duration
-router.post('/custom/create', (req: Request, res: Response) => {
+// POST /api/papers/custom/create - Generate a custom mock test (requires active subscription)
+router.post('/custom/create', optionalAuth, async (req: AuthenticatedRequest, res: Response) => {
   try {
+    const subscribed = await hasActiveSubscription(req.authUid);
+    if (!subscribed && !req.isAdmin) {
+      return res.status(403).json({
+        error: 'Active pass required to generate custom mock tests',
+        code: 'SUBSCRIPTION_REQUIRED',
+      });
+    }
     const { topics = [], questionCount = 30, durationMinutes = 45, title = '' } = req.body;
 
     const targetCount = Math.max(5, Math.min(120, parseInt(questionCount) || 30));
@@ -486,16 +534,14 @@ router.post('/custom/create', (req: Request, res: Response) => {
 });
 
 // GET /api/papers/find/:identifier - Find paper content by test_id or filename
-router.get('/find/:identifier', (req: Request, res: Response) => {
+router.get('/find/:identifier', optionalAuth, async (req: AuthenticatedRequest, res: Response) => {
   try {
     const identifier = decodeURIComponent(req.params.identifier);
-    const fullMockDir = path.join(TESTS_DIR, 'full_mocks');
-    const topicWiseDir = path.join(TESTS_DIR, 'topic_wise');
-    const customMockDir = path.join(TESTS_DIR, 'custom_mocks');
-    const tgtPgtDir = path.join(TESTS_DIR, 'tgt_pgt');
+    ensurePapersCatalog();
 
-    const searchDirs = [fullMockDir, topicWiseDir, customMockDir, tgtPgtDir];
-    for (const dir of searchDirs) {
+    const searchFolders = ['full_mocks', 'topic_wise', 'custom_mocks', 'tgt_pgt'];
+    for (const folder of searchFolders) {
+      const dir = path.join(TESTS_DIR, folder);
       if (!fs.existsSync(dir)) continue;
       const files = fs.readdirSync(dir).filter(f => f.endsWith('.json'));
       for (const file of files) {
@@ -508,8 +554,25 @@ router.get('/find/:identifier', (req: Request, res: Response) => {
             file === identifier ||
             file.replace('.json', '') === identifier
           ) {
-            res.setHeader('Content-Type', 'application/json');
-            return res.send(content);
+            const paperKey = `${folder}/${file}`;
+            const guestToken = (req.headers['x-guest-session'] as string) || null;
+            const access = await authorizeAndConsumePaperAccess({
+              paperKey,
+              isFreeSample: cachedFreeSamples.has(paperKey),
+              uid: req.authUid,
+              guestToken,
+              ip: getClientIp(req),
+              consumeQuota: true,
+            });
+            if (!access.allowed && !req.isAdmin) {
+              return res.status(access.statusCode).json({
+                error: access.message,
+                code: access.code,
+                remainingFreeTests: access.remainingFreeTests,
+              });
+            }
+            const parsed = JSON.parse(content);
+            return res.json(stripAnswerKeysFromPaper(parsed, paperKey));
           }
         } catch (e) {}
       }
@@ -521,29 +584,159 @@ router.get('/find/:identifier', (req: Request, res: Response) => {
   }
 });
 
-// GET /api/papers/:folder/:filename - Get paper content
-router.get('/:folder/:filename', (req: Request, res: Response) => {
+// POST /api/papers/submit - Authoritative server-side scoring & explanation delivery
+router.post('/submit', optionalAuth, async (req: AuthenticatedRequest, res: Response) => {
   try {
-    const filename = path.join(req.params.folder, req.params.filename);
-    const filePath = path.join(TESTS_DIR, filename);
+    const { filename, testId, answers, attemptId, timeTakenSeconds } = req.body || {};
+    if (!Array.isArray(answers)) {
+      return res.status(400).json({ error: 'answers array is required' });
+    }
+
+    ensurePapersCatalog();
+    let targetFolder = '';
+    let targetFile = '';
+    let resolvedPath: string | null = null;
+
+    if (filename && typeof filename === 'string') {
+      const clean = filename.replace(/^\/+/, '');
+      const parts = clean.split('/');
+      if (parts.length === 2) {
+        resolvedPath = resolveSafePaperPath(parts[0], parts[1]);
+        targetFolder = parts[0];
+        targetFile = parts[1];
+      }
+    }
+
+    if (!resolvedPath && testId) {
+      const catalog = ensurePapersCatalog();
+      const match = catalog.find(
+        (p: any) => p.id === testId || p.testId === testId || p.filename === testId
+      );
+      if (match?.filename) {
+        const parts = String(match.filename).split('/');
+        if (parts.length === 2) {
+          resolvedPath = resolveSafePaperPath(parts[0], parts[1]);
+          targetFolder = parts[0];
+          targetFile = parts[1];
+        }
+      }
+    }
+
+    if (!resolvedPath || !fs.existsSync(resolvedPath)) {
+      return res.status(404).json({ error: 'Paper not found for scoring' });
+    }
+
+    const paperKey = `${targetFolder}/${targetFile}`;
+    const guestToken = (req.headers['x-guest-session'] as string) || null;
+    const access = await authorizeAndConsumePaperAccess({
+      paperKey,
+      isFreeSample: cachedFreeSamples.has(paperKey),
+      uid: req.authUid,
+      guestToken,
+      ip: getClientIp(req),
+      consumeQuota: false,
+    });
+
+    if (!access.allowed && !req.isAdmin) {
+      return res.status(access.statusCode).json({
+        error: access.message,
+        code: access.code,
+      });
+    }
+
+    if (attemptId && typeof attemptId === 'string') {
+      const dup = await recordSubmittedAttempt(
+        attemptId,
+        req.authUid || guestToken || getClientIp(req),
+        paperKey
+      );
+      if (dup.duplicate) {
+        return res.status(409).json({
+          error: 'This test attempt has already been submitted',
+          code: 'DUPLICATE_SUBMISSION',
+        });
+      }
+    }
+
+    const rawPaper = JSON.parse(fs.readFileSync(resolvedPath, 'utf8'));
+    const graded = gradeSubmittedPaper({
+      paperData: rawPaper,
+      filename: paperKey,
+      answers,
+      timeTakenSeconds: Number(timeTakenSeconds) || 0,
+    });
+
+    return res.json({
+      success: true,
+      paperKey,
+      ...graded,
+    });
+  } catch (error: any) {
+    if (error instanceof GradingValidationError) {
+      return res.status(400).json({ error: error.message, code: 'INVALID_SUBMISSION' });
+    }
+    console.error('Error submitting paper:', error);
+    return res.status(500).json({ error: error.message || 'Failed to grade submission' });
+  }
+});
+
+// GET /api/papers/:folder/:filename - Get paper content (protected & answer-key stripped)
+const ALLOWED_PAPER_FOLDERS = new Set(['full_mocks', 'topic_wise', 'custom_mocks', 'tgt_pgt']);
+
+function resolveSafePaperPath(folder: string, filename: string): string | null {
+  if (!ALLOWED_PAPER_FOLDERS.has(folder)) return null;
+  if (!filename || !/^[a-zA-Z0-9._-]+\.json$/.test(filename)) return null;
+  const resolved = path.resolve(TESTS_DIR, folder, filename);
+  if (!resolved.startsWith(path.resolve(TESTS_DIR, folder) + path.sep)) return null;
+  return resolved;
+}
+
+router.get('/:folder/:filename', optionalAuth, async (req: AuthenticatedRequest, res: Response) => {
+  try {
+    const filePath = resolveSafePaperPath(req.params.folder, req.params.filename);
+    if (!filePath) {
+      return res.status(400).json({ error: 'Invalid paper folder or filename' });
+    }
 
     if (!fs.existsSync(filePath)) {
       return res.status(404).json({ error: 'Paper not found' });
     }
 
-    res.setHeader('Content-Type', 'application/json');
-    fs.createReadStream(filePath).pipe(res);
+    ensurePapersCatalog();
+    const paperKey = `${req.params.folder}/${req.params.filename}`;
+    const guestToken = (req.headers['x-guest-session'] as string) || null;
+    const access = await authorizeAndConsumePaperAccess({
+      paperKey,
+      isFreeSample: cachedFreeSamples.has(paperKey),
+      uid: req.authUid,
+      guestToken,
+      ip: getClientIp(req),
+      consumeQuota: true,
+    });
+
+    if (!access.allowed && !req.isAdmin) {
+      return res.status(access.statusCode).json({
+        error: access.message,
+        code: access.code,
+        remainingFreeTests: access.remainingFreeTests,
+      });
+    }
+
+    const parsed = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+    return res.json(stripAnswerKeysFromPaper(parsed, paperKey));
   } catch (error: any) {
     console.error('Error serving paper:', error);
     res.status(500).json({ error: error.message });
   }
 });
 
-// GET /api/papers/:folder/:filename/answers - Get answers content
-router.get('/:folder/:filename/answers', (req: Request, res: Response) => {
+// GET /api/papers/:folder/:filename/answers - Get answers content (admin only; users get explanations via /submit)
+router.get('/:folder/:filename/answers', requireAdmin, (req: Request, res: Response) => {
   try {
-    const filename = path.join(req.params.folder, req.params.filename);
-    const filePath = path.join(TESTS_DIR, filename);
+    const filePath = resolveSafePaperPath(req.params.folder, req.params.filename);
+    if (!filePath) {
+      return res.status(400).json({ error: 'Invalid paper folder or filename' });
+    }
 
     if (!fs.existsSync(filePath)) {
       return res.status(404).json({ error: 'Answers not found' });

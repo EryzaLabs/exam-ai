@@ -1,7 +1,22 @@
 import { Router, Request, Response } from 'express';
 import crypto from 'crypto';
-import { recordBackendSubscription, getLocalSubscriptions, saveLocalSubscription, getFirebaseAdmin, getFirestoreAdmin } from '../firebase-admin';
+import {
+  recordBackendSubscription,
+  revokeBackendSubscription,
+  getLocalSubscriptions,
+  saveLocalSubscription,
+  getFirestoreAdmin,
+} from '../firebase-admin';
 import { addPaidAiCredit } from './ai-tests';
+import { AuthenticatedRequest, optionalAuth } from '../middleware/auth';
+import {
+  createOrderRecord,
+  getOrderRecord,
+  claimOrderForGrant,
+  markOrderRefundedOrFailed,
+} from '../services/payment-ledger';
+import { recordServerAnalyticsEvent } from './analytics';
+import { markReferralConverted } from './referrals';
 
 
 const router = Router();
@@ -138,8 +153,19 @@ export function resolvePlanAndPeriod(planId?: string, amount?: number): { plan: 
   return { plan: SUBSCRIPTION_PLANS.lifetime, periodDays: 36500 };
 }
 
-// In-memory cache for recent order plan metadata
-export const orderPlansCache: Record<string, { plan: SubscriptionPlan; periodDays: number; uid?: string; subject?: string }> = {};
+const INTERNAL_COUPON_CODES = new Set([
+  'ATROCIOUS2512',
+  'ATROCIOUS1',
+  'TEST1RS',
+  'RUPEE1',
+]);
+
+export function isCouponAllowedInEnv(code: string, env: string): boolean {
+  const clean = code.trim().toUpperCase();
+  if (!INTERNAL_COUPON_CODES.has(clean)) return true;
+  if (env !== 'PRODUCTION') return true;
+  return process.env.ALLOW_INTERNAL_COUPONS === 'true';
+}
 
 // ==============================================================================
 // COUPON CODES CONFIGURATION
@@ -248,7 +274,7 @@ router.get('/plans', (_req: Request, res: Response) => {
   });
 });
 
-router.post('/create-order', async (req: Request, res: Response) => {
+router.post('/create-order', optionalAuth, async (req: AuthenticatedRequest, res: Response) => {
   try {
     const {
       amount,
@@ -263,42 +289,55 @@ router.post('/create-order', async (req: Request, res: Response) => {
       plan_id = 'lifetime',
     } = req.body;
 
+    const requestedUid = uid || customer_id;
+    if (req.authUid && requestedUid && req.authUid !== requestedUid && !req.isAdmin) {
+      return res.status(403).json({ error: 'Forbidden: UID mismatch' });
+    }
+
+    const { appId, secretKey, env, apiVersion, baseUrl } = getCashfreeConfig();
+
+    // Always resolve authoritative price from server-side plan catalog (prevent client price tampering)
     const { plan, periodDays } = resolvePlanAndPeriod(plan_id, amount);
-    let finalAmount = Number(amount) || plan.price;
+    let finalAmount = plan.price;
+    let appliedCouponCode: string | undefined;
+
+    if (coupon_code) {
+      const cleanCoupon = String(coupon_code).trim().toUpperCase();
+      const coupon = COUPONS[cleanCoupon];
+      if (!coupon || !coupon.active || !isCouponAllowedInEnv(cleanCoupon, env)) {
+        return res.status(400).json({ error: 'Invalid or unavailable coupon code' });
+      }
+      const { finalAmount: calcAmount, isFree } = calculateDiscount(coupon, plan.price);
+      if (isFree || calcAmount <= 0) {
+        return res.status(400).json({
+          error: 'Use /api/payment/redeem-coupon for 100% free coupons',
+        });
+      }
+      finalAmount = calcAmount;
+      appliedCouponCode = cleanCoupon;
+    }
 
     if (finalAmount <= 0) {
       return res.status(400).json({ error: 'Valid order amount is required' });
     }
 
-    // Amount normalization:
-    // If frontend sends in paise (>= 10000, e.g. 49900), convert to rupees (499.00)
-    if (finalAmount >= 10000) {
-      finalAmount = Math.round((finalAmount / 100) * 100) / 100;
-    }
-
-    if (coupon_code) {
-      const cleanCoupon = String(coupon_code).trim().toUpperCase();
-      const coupon = COUPONS[cleanCoupon];
-      if (coupon && coupon.active) {
-        const { finalAmount: calcAmount } = calculateDiscount(coupon, finalAmount || plan.price);
-        finalAmount = calcAmount;
-      }
-    }
-
-    const { appId, secretKey, env, apiVersion, baseUrl } = getCashfreeConfig();
-
     const timestamp = Date.now();
     const randomSuffix = Math.random().toString(36).substring(2, 7);
     const orderId = `order_${timestamp}_${randomSuffix}`;
     const customerId =
-      uid || customer_id || `cust_${timestamp}_${Math.random().toString(36).substring(2, 6)}`;
+      req.authUid || requestedUid || `cust_${timestamp}_${Math.random().toString(36).substring(2, 6)}`;
 
-    orderPlansCache[orderId] = {
-      plan,
-      periodDays: plan.periodDays,
+    await createOrderRecord({
+      orderId,
       uid: customerId,
+      planId: plan.id,
+      planName: plan.name,
+      periodDays,
+      expectedAmount: finalAmount,
+      currency: String(currency || 'INR').toUpperCase(),
       subject: req.body.subject,
-    };
+      couponCode: appliedCouponCode,
+    });
 
     const cleanPhone = (customer_phone || '').toString().replace(/\D/g, '').slice(-10);
     const validPhone = cleanPhone.length === 10 ? cleanPhone : '9999999999';
@@ -392,7 +431,7 @@ router.post('/create-order', async (req: Request, res: Response) => {
  * POST /api/payment/verify
  * Verifies the status of an order on Cashfree and writes subscription to Firestore
  */
-router.post('/verify', async (req: Request, res: Response) => {
+router.post('/verify', optionalAuth, async (req: AuthenticatedRequest, res: Response) => {
   try {
     const { order_id, uid } = req.body;
 
@@ -401,6 +440,15 @@ router.post('/verify', async (req: Request, res: Response) => {
     }
 
     const { appId, secretKey, env, apiVersion, baseUrl } = getCashfreeConfig();
+    const persistedOrder = await getOrderRecord(String(order_id));
+
+    // Ownership check against authenticated user if available
+    if (req.authUid && persistedOrder && persistedOrder.uid !== req.authUid && !req.isAdmin) {
+      return res.status(403).json({
+        success: false,
+        message: 'Forbidden: Order belongs to a different account',
+      });
+    }
 
     console.log(`[Cashfree] Verifying order ${order_id} on ${baseUrl}`);
 
@@ -420,20 +468,34 @@ router.post('/verify', async (req: Request, res: Response) => {
 
       if (data?.type === 'authentication_error' && env !== 'PRODUCTION') {
         console.log(`[Cashfree] Sandbox verification simulated for ${order_id}`);
-        if (uid) {
-          const cachedPlan = orderPlansCache[order_id];
-          const { plan, periodDays } = cachedPlan || resolvePlanAndPeriod(req.body.plan_id, 499);
-          await recordBackendSubscription({
-            uid,
-            orderId: order_id,
-            amount: plan.price,
-            periodDays,
-            planId: plan.id,
-            planName: plan.name,
-            subject: cachedPlan?.subject || req.body.subject,
+        const ownerUid = persistedOrder?.uid || req.authUid || uid;
+        if (ownerUid) {
+          const { plan, periodDays } = persistedOrder
+            ? { plan: resolvePlanAndPeriod(persistedOrder.planId, persistedOrder.expectedAmount).plan, periodDays: persistedOrder.periodDays }
+            : resolvePlanAndPeriod(req.body.plan_id, 499);
+          const claim = await claimOrderForGrant({
+            orderId: String(order_id),
+            paidAmount: persistedOrder?.expectedAmount ?? plan.price,
+            currency: 'INR',
+            fallbackUid: ownerUid,
+            fallbackPlanId: plan.id,
+            fallbackPlanName: plan.name,
+            fallbackPeriodDays: periodDays,
+            fallbackSubject: persistedOrder?.subject || req.body.subject,
           });
-          if (plan.id === 'ai_test' || Number(plan.price) === 9) {
-            addPaidAiCredit(uid, 1);
+          if (claim.claimed && claim.order) {
+            await recordBackendSubscription({
+              uid: claim.order.uid,
+              orderId: claim.order.orderId,
+              amount: claim.order.verifiedAmount ?? claim.order.expectedAmount,
+              periodDays: claim.order.periodDays,
+              planId: claim.order.planId,
+              planName: claim.order.planName,
+              subject: claim.order.subject,
+            });
+            if (claim.order.planId === 'ai_test' || Number(claim.order.expectedAmount) === 9) {
+              addPaidAiCredit(claim.order.uid, 1);
+            }
           }
         }
         return res.json({
@@ -456,27 +518,76 @@ router.post('/verify', async (req: Request, res: Response) => {
     const isPaid = data.order_status === 'PAID';
 
     if (isPaid) {
-      const targetUid = uid || data.customer_details?.customer_id;
-      if (targetUid) {
-        const cachedPlan = orderPlansCache[data.order_id];
-        const { plan, periodDays } = cachedPlan || resolvePlanAndPeriod(req.body.plan_id, data.order_amount);
+      // Never allow client req.body.uid to hijack an order owned by another customer_id
+      const gatewayOwnerUid = data.customer_details?.customer_id;
+      const authoritativeUid = persistedOrder?.uid || gatewayOwnerUid || req.authUid || uid;
 
+      if (req.authUid && authoritativeUid && authoritativeUid !== req.authUid && !req.isAdmin) {
+        return res.status(403).json({
+          success: false,
+          message: 'Forbidden: Order ownership mismatch',
+        });
+      }
+      if (uid && authoritativeUid && uid !== authoritativeUid) {
+        return res.status(403).json({
+          success: false,
+          message: 'Forbidden: Provided UID does not match order owner',
+        });
+      }
+
+      const fallbackResolved = resolvePlanAndPeriod(req.body.plan_id, data.order_amount);
+      const claim = await claimOrderForGrant({
+        orderId: data.order_id,
+        paidAmount: Number(data.order_amount || 0),
+        currency: data.order_currency || 'INR',
+        fallbackUid: authoritativeUid,
+        fallbackPlanId: fallbackResolved.plan.id,
+        fallbackPlanName: fallbackResolved.plan.name,
+        fallbackPeriodDays: fallbackResolved.periodDays,
+        fallbackSubject: req.body.subject,
+      });
+
+      if (!claim.claimed && !claim.alreadyProcessed) {
+        return res.status(400).json({
+          success: false,
+          order_id: data.order_id,
+          order_status: data.order_status,
+          message: claim.reason || 'Order verification failed integrity check',
+        });
+      }
+
+      if (claim.claimed && claim.order) {
         await recordBackendSubscription({
-          uid: targetUid,
-          orderId: data.order_id,
-          amount: data.order_amount,
+          uid: claim.order.uid,
+          orderId: claim.order.orderId,
+          amount: claim.order.verifiedAmount ?? data.order_amount,
           currency: data.order_currency,
           customerEmail: data.customer_details?.customer_email,
           customerPhone: data.customer_details?.customer_phone,
-          periodDays,
-          planId: plan.id,
-          planName: plan.name,
-          subject: cachedPlan?.subject || req.body.subject,
+          periodDays: claim.order.periodDays,
+          planId: claim.order.planId,
+          planName: claim.order.planName,
+          subject: claim.order.subject,
         });
 
-        if (plan.id === 'ai_test' || Number(data.order_amount) === 9) {
-          addPaidAiCredit(targetUid, 1);
+        if (claim.order.planId === 'ai_test') {
+          addPaidAiCredit(claim.order.uid, 1);
         }
+
+        recordServerAnalyticsEvent({
+          event: 'payment_success',
+          visitorId: claim.order.uid,
+          uid: claim.order.uid,
+          planId: claim.order.planId,
+          amount: claim.order.verifiedAmount ?? Number(data.order_amount),
+        });
+        recordServerAnalyticsEvent({
+          event: 'pass_activated',
+          visitorId: claim.order.uid,
+          uid: claim.order.uid,
+          planId: claim.order.planId,
+        });
+        markReferralConverted(claim.order.uid);
       }
     }
 
@@ -555,8 +666,9 @@ router.post('/validate-coupon', (req: Request, res: Response) => {
 
     const cleanCode = code.trim().toUpperCase();
     const coupon = COUPONS[cleanCode];
+    const { env } = getCashfreeConfig();
 
-    if (!coupon || !coupon.active) {
+    if (!coupon || !coupon.active || !isCouponAllowedInEnv(cleanCode, env)) {
       return res.status(404).json({ valid: false, error: 'Invalid or expired coupon code' });
     }
 
@@ -588,12 +700,16 @@ router.post('/validate-coupon', (req: Request, res: Response) => {
  * POST /api/payment/redeem-coupon
  * Direct redemption for 100% free / VIP coupons (e.g. Atrocious2512)
  */
-router.post('/redeem-coupon', async (req: Request, res: Response) => {
+router.post('/redeem-coupon', optionalAuth, async (req: AuthenticatedRequest, res: Response) => {
   try {
     const { code, uid, customer_email, customer_phone, plan_id } = req.body;
 
-    if (!uid) {
+    const targetUid = req.authUid || uid;
+    if (!targetUid) {
       return res.status(400).json({ success: false, error: 'Please log in to redeem your coupon code' });
+    }
+    if (req.authUid && uid && req.authUid !== uid && !req.isAdmin) {
+      return res.status(403).json({ success: false, error: 'Forbidden: UID mismatch' });
     }
 
     if (!code || typeof code !== 'string') {
@@ -602,8 +718,9 @@ router.post('/redeem-coupon', async (req: Request, res: Response) => {
 
     const cleanCode = code.trim().toUpperCase();
     const coupon = COUPONS[cleanCode];
+    const { env } = getCashfreeConfig();
 
-    if (!coupon || !coupon.active) {
+    if (!coupon || !coupon.active || !isCouponAllowedInEnv(cleanCode, env)) {
       return res.status(404).json({ success: false, error: 'Invalid or expired coupon code' });
     }
 
@@ -614,7 +731,7 @@ router.post('/redeem-coupon', async (req: Request, res: Response) => {
       // 100% Free VIP activation directly in Firestore via Admin SDK
       const orderId = `coupon_${cleanCode.toLowerCase()}_${Date.now()}`;
       const activated = await recordBackendSubscription({
-        uid,
+        uid: targetUid,
         orderId,
         amount: 0,
         currency: 'INR',
@@ -661,31 +778,48 @@ router.post('/webhook', async (req: Request, res: Response) => {
   try {
     const signature = req.headers['x-webhook-signature'] as string;
     const timestamp = req.headers['x-webhook-timestamp'] as string;
-    const rawBody = (req as any).rawBody || JSON.stringify(req.body);
+    const rawBody = (req as any).rawBody as string | undefined;
 
-    const { secretKey } = getCashfreeConfig();
+    const { secretKey, env } = getCashfreeConfig();
 
-    if (signature && timestamp && rawBody) {
+    // Always require webhook signature verification when secretKey is configured or in PRODUCTION
+    if (secretKey || env === 'PRODUCTION') {
+      if (!signature || !timestamp || !rawBody || !secretKey) {
+        console.warn('[Cashfree Webhook] Missing webhook signature headers, rawBody, or secret key');
+        return res.status(401).json({ error: 'Missing webhook signature' });
+      }
+
+      // Replay protection: verify webhook timestamp is within +/- 5 minutes
+      const parsedTs = Number(timestamp);
+      if (!Number.isFinite(parsedTs)) {
+        return res.status(401).json({ error: 'Invalid webhook timestamp' });
+      }
+      const tsMs = parsedTs < 1e12 ? parsedTs * 1000 : parsedTs;
+      if (Math.abs(Date.now() - tsMs) > 5 * 60 * 1000) {
+        console.warn('[Cashfree Webhook] Stale webhook timestamp rejected');
+        return res.status(401).json({ error: 'Stale webhook timestamp (replay protection)' });
+      }
+
       const signatureData = timestamp + rawBody;
       const computedSignature = crypto
         .createHmac('sha256', secretKey)
         .update(signatureData)
         .digest('base64');
 
-      if (computedSignature !== signature) {
+      const sigBuf = Buffer.from(signature, 'utf8');
+      const compBuf = Buffer.from(computedSignature, 'utf8');
+      if (sigBuf.length !== compBuf.length || !crypto.timingSafeEqual(sigBuf, compBuf)) {
         console.warn('[Cashfree Webhook] Signature mismatch');
-        return res.status(400).json({ error: 'Invalid webhook signature' });
+        return res.status(401).json({ error: 'Invalid webhook signature' });
       }
 
       console.log('[Cashfree Webhook] Verified signature for event:', req.body?.type || req.body?.event);
     }
 
-    // Process webhook event payload
-    console.log('[Cashfree Webhook] Received payload:', JSON.stringify(req.body));
-
     const eventType = req.body?.type || req.body?.event;
     const orderData = req.body?.data?.order || req.body?.data;
     const paymentData = req.body?.data?.payment;
+    const refundData = req.body?.data?.refund;
 
     const isPaidEvent =
       eventType === 'PAYMENT_SUCCESS_WEBHOOK' ||
@@ -693,26 +827,102 @@ router.post('/webhook', async (req: Request, res: Response) => {
       paymentData?.payment_status === 'SUCCESS' ||
       orderData?.order_status === 'PAID';
 
+    const isRefundOrDisputeEvent =
+      eventType === 'REFUND_STATUS_WEBHOOK' ||
+      eventType === 'DISPUTE_CREATED' ||
+      eventType === 'CHARGEBACK_CREATED' ||
+      refundData?.refund_status === 'SUCCESS';
+
+    const isFailedEvent =
+      eventType === 'PAYMENT_FAILED_WEBHOOK' ||
+      eventType === 'ORDER_FAILED' ||
+      paymentData?.payment_status === 'FAILED';
+
     if (isPaidEvent) {
       const targetUid =
         req.body?.data?.customer_details?.customer_id ||
         orderData?.customer_details?.customer_id;
       const orderId = orderData?.order_id || paymentData?.order_id;
-      const amount = orderData?.order_amount || paymentData?.payment_amount || 499;
+      const amount = Number(orderData?.order_amount || paymentData?.payment_amount || 0);
+      const currency = orderData?.order_currency || paymentData?.payment_currency || 'INR';
 
-      if (targetUid && orderId) {
-        const cachedPlan = orderPlansCache[orderId];
-        const { plan, periodDays } = cachedPlan || resolvePlanAndPeriod(undefined, amount);
+      if (orderId) {
+        const persisted = await getOrderRecord(orderId);
+        const authoritativeUid = persisted?.uid || targetUid;
+        const fallback = resolvePlanAndPeriod(undefined, amount || 499);
+
+        const claim = await claimOrderForGrant({
+          orderId,
+          paidAmount: amount,
+          currency,
+          fallbackUid: authoritativeUid,
+          fallbackPlanId: fallback.plan.id,
+          fallbackPlanName: fallback.plan.name,
+          fallbackPeriodDays: fallback.periodDays,
+        });
+
+        if (claim.alreadyProcessed) {
+          return res.status(200).json({ status: 'ok', received: true, duplicate: true });
+        }
+
+        if (!claim.claimed || !claim.order) {
+          console.warn(`[Cashfree Webhook] Claim rejected for ${orderId}: ${claim.reason}`);
+          return res.status(400).json({ error: claim.reason || 'Order claim rejected' });
+        }
 
         await recordBackendSubscription({
-          uid: targetUid,
-          orderId,
-          amount,
+          uid: claim.order.uid,
+          orderId: claim.order.orderId,
+          amount: claim.order.verifiedAmount ?? amount,
+          currency,
           customerEmail: req.body?.data?.customer_details?.customer_email,
           customerPhone: req.body?.data?.customer_details?.customer_phone,
-          periodDays,
-          planId: plan.id,
-          planName: plan.name,
+          periodDays: claim.order.periodDays,
+          planId: claim.order.planId,
+          planName: claim.order.planName,
+          subject: claim.order.subject,
+        });
+
+        if (claim.order.planId === 'ai_test') {
+          addPaidAiCredit(claim.order.uid, 1);
+        }
+
+        recordServerAnalyticsEvent({
+          event: 'payment_success',
+          visitorId: claim.order.uid,
+          uid: claim.order.uid,
+          planId: claim.order.planId,
+          amount: claim.order.verifiedAmount ?? amount,
+        });
+        recordServerAnalyticsEvent({
+          event: 'pass_activated',
+          visitorId: claim.order.uid,
+          uid: claim.order.uid,
+          planId: claim.order.planId,
+        });
+        markReferralConverted(claim.order.uid);
+      }
+    } else if (isRefundOrDisputeEvent) {
+      const orderId = orderData?.order_id || paymentData?.order_id || refundData?.order_id;
+      if (orderId) {
+        const updatedOrder = await markOrderRefundedOrFailed(orderId, 'REFUNDED', eventType);
+        const ownerUid =
+          updatedOrder?.uid ||
+          req.body?.data?.customer_details?.customer_id ||
+          orderData?.customer_details?.customer_id;
+        if (ownerUid) {
+          await revokeBackendSubscription(ownerUid, orderId, 'refunded');
+        }
+      }
+    } else if (isFailedEvent) {
+      const orderId = orderData?.order_id || paymentData?.order_id;
+      if (orderId) {
+        const updatedOrder = await markOrderRefundedOrFailed(orderId, 'FAILED', eventType);
+        recordServerAnalyticsEvent({
+          event: 'payment_failed',
+          visitorId: updatedOrder?.uid || 'unknown',
+          uid: updatedOrder?.uid,
+          planId: updatedOrder?.planId,
         });
       }
     }
@@ -736,9 +946,26 @@ router.get('/subscription-status/:uid', async (req: Request, res: Response) => {
       return res.status(400).json({ isSubscribed: false, error: 'UID required' });
     }
 
-    // 1. Check local persistent disk registry
+    const isPeriodActive = (sub: any) => {
+      if (!sub) return false;
+      const isFlagActive = sub.isSubscribed === true || sub.status === 'active';
+      if (!isFlagActive) return false;
+      const rawPeriodEnd = sub.currentPeriodEnd?.toMillis
+        ? sub.currentPeriodEnd.toMillis()
+        : sub.currentPeriodEnd;
+      if (rawPeriodEnd !== undefined && rawPeriodEnd !== null) {
+        return Number(rawPeriodEnd) > Date.now();
+      }
+      if (sub.expiresAt) {
+        const parsed = Date.parse(sub.expiresAt);
+        if (!Number.isNaN(parsed)) return parsed > Date.now();
+      }
+      return false;
+    };
+
+    // 1. Check local persistent disk registry (with expiry enforcement)
     const localSubs = getLocalSubscriptions();
-    if (localSubs[uid] && (localSubs[uid].isSubscribed || localSubs[uid].status === 'active')) {
+    if (isPeriodActive(localSubs[uid])) {
       return res.json({
         isSubscribed: true,
         status: 'active',
@@ -754,7 +981,7 @@ router.get('/subscription-status/:uid', async (req: Request, res: Response) => {
         const docSnap = await db.doc(`subscriptions/${uid}`).get();
         if (docSnap.exists) {
           const d = docSnap.data();
-          if (d?.status === 'active' || d?.isSubscribed === true) {
+          if (isPeriodActive(d)) {
             saveLocalSubscription(uid, d);
             return res.json({
               isSubscribed: true,

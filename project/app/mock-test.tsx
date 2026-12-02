@@ -31,6 +31,7 @@ import SSCCGLService, {
   ParsedQuestion,
   TestAttempt,
   UserAnswer,
+  PaperAccessError,
 } from '@/services/ssc-cgl-service';
 import { TestProgressService, SavedTestState } from '@/services/test-progress-service';
 import { addBookmark, buildBookmarkPayload } from '@/services/bookmark-service';
@@ -124,7 +125,13 @@ export default function MockTestScreen() {
         if (targetFilename) {
           try {
             paper = await SSCCGLService.fetchPaper(targetFilename);
-          } catch {}
+          } catch (e) {
+            if (e instanceof PaperAccessError) {
+              Alert.alert('Upgrade Required', e.message);
+              router.replace('/premium');
+              return;
+            }
+          }
         }
 
         if (!paper && testId) {
@@ -134,7 +141,13 @@ export default function MockTestScreen() {
         if (!paper) {
           try {
             paper = await SSCCGLService.fetchPaperById(testId);
-          } catch {}
+          } catch (e) {
+            if (e instanceof PaperAccessError) {
+              Alert.alert('Upgrade Required', e.message);
+              router.replace('/premium');
+              return;
+            }
+          }
         }
 
         if (!paper) {
@@ -591,16 +604,69 @@ export default function MockTestScreen() {
 
       let analytics = SSCCGLService.submitTest(attemptId);
 
-      // Direct fallback calculation if analytics is null
-      const totalCorrect = syncedAnswers.filter((a) => a.isCorrect).length;
-      const totalAttempted = syncedAnswers.length;
-      const totalQuestions = questions.length;
-      const totalIncorrect = syncedAnswers.filter((a) => !a.isCorrect).length;
-      const totalUnattempted = Math.max(0, totalQuestions - totalAttempted);
-      const overallScore = syncedAnswers.reduce((sum, ans) => sum + ans.marksAwarded, 0);
-      const accuracy = totalAttempted > 0 ? (totalCorrect / totalAttempted) * 100 : 0;
       const totalTestSecs = test?.duration ? (test.duration <= 300 ? test.duration * 60 : test.duration) : 7200;
       const timeTaken = Math.max(0, totalTestSecs - timeRemaining);
+
+      // Authoritative server-side grading & explanation retrieval
+      const serverGrade = await SSCCGLService.submitPaperToServer({
+        filename: (params.filename as string) || (test as any)?.filename,
+        testId: effectiveTestId,
+        attemptId,
+        answers: syncedAnswers.map((a) => ({
+          questionId: a.questionId,
+          selectedOption: a.selectedOption,
+          timeTaken: a.timeTaken,
+        })),
+        timeTakenSeconds: timeTaken,
+      });
+
+      if (serverGrade?.success && Array.isArray(serverGrade.gradedAnswers)) {
+        const gradedByQId = new Map<string, any>(
+          serverGrade.gradedAnswers.map((g: any) => [String(g.questionId), g])
+        );
+        syncedAnswers.forEach((ans) => {
+          const g = gradedByQId.get(String(ans.questionId));
+          if (g) {
+            ans.isCorrect = g.isCorrect;
+            ans.marksAwarded = g.marksAwarded;
+          }
+        });
+        if (test?.sections) {
+          test.sections.forEach((sec) => {
+            sec.questions.forEach((q) => {
+              const g = gradedByQId.get(String(q.id));
+              if (g) {
+                q.correctAnswerIndex = g.correctAnswerIndex;
+                q.correctAnswerText = g.correctAnswerText;
+                q.explanation = g.explanation;
+                if (Array.isArray(g.keyConcepts)) q.keyConcepts = g.keyConcepts;
+              }
+            });
+          });
+        }
+        analytics = {
+          testId: effectiveTestId,
+          attemptId,
+          overallScore: serverGrade.overallScore,
+          totalMarks: serverGrade.totalMarks,
+          accuracy: serverGrade.accuracy,
+          timeTaken: serverGrade.timeTaken ?? timeTaken,
+          sectionAnalytics: serverGrade.sectionAnalytics || [],
+          strengthAreas: analytics?.strengthAreas || [],
+          weaknessAreas: analytics?.weaknessAreas || [],
+          recommendations: analytics?.recommendations || [],
+          answers: syncedAnswers,
+        };
+      }
+
+      // Direct fallback calculation if analytics is null
+      const totalCorrect = serverGrade?.totalCorrect ?? syncedAnswers.filter((a) => a.isCorrect).length;
+      const totalAttempted = serverGrade?.totalAttempted ?? syncedAnswers.length;
+      const totalQuestions = serverGrade?.totalQuestions ?? questions.length;
+      const totalIncorrect = serverGrade?.totalIncorrect ?? syncedAnswers.filter((a) => !a.isCorrect).length;
+      const totalUnattempted = serverGrade?.totalUnattempted ?? Math.max(0, totalQuestions - totalAttempted);
+      const overallScore = serverGrade?.overallScore ?? syncedAnswers.reduce((sum, ans) => sum + ans.marksAwarded, 0);
+      const accuracy = serverGrade?.accuracy ?? (totalAttempted > 0 ? (totalCorrect / totalAttempted) * 100 : 0);
 
       if (!analytics) {
         const sectionMap = new Map<string, { attempted: number; correct: number; incorrect: number; score: number; maxScore: number; timeTaken: number; total: number }>();

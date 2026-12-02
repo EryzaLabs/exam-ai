@@ -5,9 +5,12 @@
 
 import { Router, Request, Response } from 'express';
 import { QuestionDatabase } from '../services/database';
+import { AuthenticatedRequest, requireAuth } from '../middleware/auth';
+import { hasActiveSubscription } from '../services/free-test-session';
 
 const router = Router();
 const db = new QuestionDatabase();
+router.use(requireAuth, async (req: AuthenticatedRequest, res, next) => { if (req.isAdmin) return next(); if (!(await hasActiveSubscription(req.authUid))) return res.status(403).json({ error: 'Active pass required', code: 'SUBSCRIPTION_REQUIRED' }); return next(); });
 
 /**
  * GET /api/questions
