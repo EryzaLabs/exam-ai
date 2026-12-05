@@ -427,6 +427,7 @@ router.post('/create-order', optionalAuth, async (req: AuthenticatedRequest, res
       order_amount: data.order_amount,
       order_currency: data.order_currency,
       cf_order_id: data.cf_order_id,
+      cashfree_env: env === 'PRODUCTION' ? 'production' : 'sandbox',
     });
   } catch (error: any) {
     console.error('[Cashfree] Exception in create-order:', error);

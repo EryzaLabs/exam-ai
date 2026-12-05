@@ -224,8 +224,12 @@ export const initiatePayment = async (
       return;
     }
 
-    // 3. Initialize Cashfree instance with appropriate mode
-    const envMode = (process.env.EXPO_PUBLIC_CASHFREE_ENV || 'sandbox').toLowerCase();
+    // 3. Initialize Cashfree instance matching the backend's authoritative environment
+    const envMode = (
+      orderData.cashfree_env ||
+      process.env.EXPO_PUBLIC_CASHFREE_ENV ||
+      'sandbox'
+    ).toLowerCase();
     const mode = envMode === 'production' ? 'production' : 'sandbox';
 
     const cashfree = (window as any).Cashfree({ mode });
