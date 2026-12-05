@@ -157,9 +157,6 @@ export function resolvePlanAndPeriod(planId?: string, amount?: number): { plan: 
 
 const INTERNAL_COUPON_CODES = new Set([
   'ATROCIOUS2512',
-  'ATROCIOUS1',
-  'TEST1RS',
-  'RUPEE1',
 ]);
 
 export function isCouponAllowedInEnv(code: string, env: string): boolean {

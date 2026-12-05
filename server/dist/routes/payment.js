@@ -131,9 +131,6 @@ function resolvePlanAndPeriod(planId, amount) {
 }
 const INTERNAL_COUPON_CODES = new Set([
     'ATROCIOUS2512',
-    'ATROCIOUS1',
-    'TEST1RS',
-    'RUPEE1',
 ]);
 function isCouponAllowedInEnv(code, env) {
     const clean = code.trim().toUpperCase();

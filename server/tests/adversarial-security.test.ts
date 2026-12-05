@@ -116,12 +116,15 @@ test('1. Server enforces authoritative plan price on create-order (blocks amount
   assert.equal(res.json.order_amount, 499);
 });
 
-test('2. Production mode blocks internal/test coupons (TEST1RS, ATROCIOUS2512)', async () => {
+test('2. Production mode blocks internal/test coupons (ATROCIOUS2512) while allowing public ₹1/promo coupons', async () => {
   const prevEnv = process.env.CASHFREE_ENV;
   process.env.CASHFREE_ENV = 'PRODUCTION';
   try {
     const res1 = await api('POST', '/api/payment/validate-coupon', { code: 'TEST1RS', plan_id: 'monthly' });
-    assert.equal(res1.status, 404);
+    assert.equal(res1.status, 200);
+    assert.equal(res1.json.valid, true);
+    assert.equal(res1.json.finalAmount, 1);
+
     const res2 = await api(
       'POST',
       '/api/payment/redeem-coupon',
