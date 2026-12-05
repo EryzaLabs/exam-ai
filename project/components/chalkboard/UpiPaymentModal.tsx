@@ -9,6 +9,7 @@ import {
   Alert,
   Platform,
   Image,
+  useWindowDimensions,
 } from 'react-native';
 import QRCode from 'qrcode';
 import { Copy, Check, ExternalLink, ShieldCheck, IndianRupee } from 'lucide-react-native';
@@ -52,6 +53,8 @@ export function requestUpiPaymentModal(params: UpiPaymentParams): Promise<UpiPay
 
 export default function UpiPaymentModal() {
   const { colors, radii } = useChalkboardTheme();
+  const { width } = useWindowDimensions();
+  const isDesktop = Platform.OS === 'web' && width >= 700;
   const [visible, setVisible] = useState(false);
   const [params, setParams] = useState<UpiPaymentParams | null>(null);
   const [upiId, setUpiId] = useState<string>(process.env.EXPO_PUBLIC_UPI_ID || '');
@@ -119,7 +122,7 @@ export default function UpiPaymentModal() {
   };
 
   useEffect(() => {
-    if (Platform.OS !== 'web' || !visible || !upiId || !params) {
+    if (!isDesktop || !visible || !upiId || !params) {
       setQrDataUrl(null);
       return;
     }
@@ -139,7 +142,7 @@ export default function UpiPaymentModal() {
     return () => {
       cancelled = true;
     };
-  }, [visible, upiId, payeeName, params?.amountInRupees, params?.planId]);
+  }, [isDesktop, visible, upiId, payeeName, params?.amountInRupees, params?.planId]);
 
   const handleOpenUpiApp = () => {
     const url = buildUpiUrl();
@@ -305,7 +308,7 @@ export default function UpiPaymentModal() {
                 ) : null}
               </View>
 
-              {Platform.OS === 'web' && qrDataUrl ? (
+              {isDesktop && qrDataUrl ? (
                 <View style={{ alignItems: 'center', marginTop: 14, gap: 8 }}>
                   <View
                     style={{
@@ -327,7 +330,7 @@ export default function UpiPaymentModal() {
                 </View>
               ) : null}
 
-              {upiId ? (
+              {!isDesktop && upiId ? (
                 <TouchableOpacity
                   onPress={handleOpenUpiApp}
                   style={[
