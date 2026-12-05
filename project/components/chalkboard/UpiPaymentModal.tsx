@@ -8,7 +8,9 @@ import {
   Linking,
   Alert,
   Platform,
+  Image,
 } from 'react-native';
+import QRCode from 'qrcode';
 import { Copy, Check, ExternalLink, ShieldCheck, IndianRupee } from 'lucide-react-native';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import { auth } from '@/services/firebaseConfig';
@@ -60,6 +62,7 @@ export default function UpiPaymentModal() {
   const [submittedMsg, setSubmittedMsg] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [resolver, setResolver] = useState<Resolver | null>(null);
+  const [qrDataUrl, setQrDataUrl] = useState<string | null>(null);
 
   useEffect(() => {
     activeHandler = (p, res) => {
@@ -107,15 +110,43 @@ export default function UpiPaymentModal() {
     } catch {}
   };
 
+  const buildUpiUrl = () => {
+    if (!upiId || !params) return null;
+    const note = encodeURIComponent(`Astra Exam AI ${params.planId}`);
+    return `upi://pay?pa=${encodeURIComponent(upiId)}&pn=${encodeURIComponent(
+      payeeName
+    )}&am=${params.amountInRupees}&cu=INR&tn=${note}`;
+  };
+
+  useEffect(() => {
+    if (Platform.OS !== 'web' || !visible || !upiId || !params) {
+      setQrDataUrl(null);
+      return;
+    }
+    const url = buildUpiUrl();
+    if (!url) {
+      setQrDataUrl(null);
+      return;
+    }
+    let cancelled = false;
+    QRCode.toDataURL(url, { width: 200, margin: 2 })
+      .then((dataUrl) => {
+        if (!cancelled) setQrDataUrl(dataUrl);
+      })
+      .catch(() => {
+        if (!cancelled) setQrDataUrl(null);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [visible, upiId, payeeName, params?.amountInRupees, params?.planId]);
+
   const handleOpenUpiApp = () => {
-    if (!upiId || !params) {
+    const url = buildUpiUrl();
+    if (!url || !params) {
       Alert.alert('UPI ID Pending', 'Merchant UPI ID is not configured yet.');
       return;
     }
-    const note = encodeURIComponent(`Astra Exam AI ${params.planId}`);
-    const url = `upi://pay?pa=${encodeURIComponent(upiId)}&pn=${encodeURIComponent(
-      payeeName
-    )}&am=${params.amountInRupees}&cu=INR&tn=${note}`;
     Linking.openURL(url).catch(() => {
       Alert.alert('UPI App', `Pay ₹${params.amountInRupees} to UPI ID: ${upiId}`);
     });
@@ -273,6 +304,28 @@ export default function UpiPaymentModal() {
                   </TouchableOpacity>
                 ) : null}
               </View>
+
+              {Platform.OS === 'web' && qrDataUrl ? (
+                <View style={{ alignItems: 'center', marginTop: 14, gap: 8 }}>
+                  <View
+                    style={{
+                      backgroundColor: '#FFFFFF',
+                      padding: 10,
+                      borderRadius: 12,
+                      alignSelf: 'center',
+                    }}
+                  >
+                    <Image
+                      source={{ uri: qrDataUrl }}
+                      style={{ width: 168, height: 168 }}
+                      accessibilityLabel="UPI payment QR code"
+                    />
+                  </View>
+                  <Text style={{ fontSize: 12, color: colors.muted, textAlign: 'center' }}>
+                    Scan with GPay / PhonePe / Paytm
+                  </Text>
+                </View>
+              ) : null}
 
               {upiId ? (
                 <TouchableOpacity
