@@ -22,6 +22,7 @@ import { LanguageProvider } from '@/context/language-context';
 import { ExamProvider, useExam } from '@/context/exam-context';
 import { WalkthroughProvider } from '@/context/walkthrough-context';
 import FirstTimeWalkthrough from '@/components/FirstTimeWalkthrough';
+import PhonePromptModal from '@/components/chalkboard/PhonePromptModal';
 
 SplashScreen.preventAutoHideAsync();
 
@@ -239,6 +240,7 @@ export default function RootLayout() {
                     <StatusBar style="auto" backgroundColor="transparent" translucent={true} />
                   </ResponsiveContainer>
                   <FirstTimeWalkthrough />
+                  <PhonePromptModal />
                 </WalkthroughProvider>
               </ExamProvider>
             </LanguageProvider>

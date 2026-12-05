@@ -2,6 +2,7 @@ import { Platform } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import * as WebBrowser from 'expo-web-browser';
 import { auth } from '@/services/firebaseConfig';
+import { requestPhoneNumberModal } from '@/components/chalkboard/PhonePromptModal';
 
 const API_BASE_URL =
   process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/api';
@@ -118,13 +119,15 @@ export const initiatePayment = async (
       } catch (e) {}
     }
 
-    if ((!userPhone || userPhone.length !== 10) && typeof window !== 'undefined' && typeof window.prompt === 'function') {
-      const entered = window.prompt('Please enter your 10-digit mobile number for Cashfree payment receipt:');
-      if (entered) {
-        userPhone = entered.replace(/\D/g, '').slice(-10);
-        if (userPhone.length === 10) {
-          AsyncStorage.setItem('@user_phone_number', userPhone).catch(() => {});
-        }
+    if (!userPhone || userPhone.length !== 10) {
+      const entered = await requestPhoneNumberModal();
+      if (!entered) {
+        onError('Payment cancelled');
+        return;
+      }
+      userPhone = entered.replace(/\D/g, '').slice(-10);
+      if (userPhone.length === 10) {
+        AsyncStorage.setItem('@user_phone_number', userPhone).catch(() => {});
       }
     }
 
