@@ -129,6 +129,15 @@ test('2. Production mode blocks internal/test coupons (TEST1RS, ATROCIOUS2512)',
       { Authorization: 'Bearer bob-token' }
     );
     assert.equal(res2.status, 404);
+
+    // Public promo coupon CRACKIT49 works in PRODUCTION and lowers price to 49
+    const crackit = await api('POST', '/api/payment/validate-coupon', {
+      code: 'CRACKIT49',
+      plan_id: 'monthly',
+    });
+    assert.equal(crackit.status, 200);
+    assert.equal(crackit.json.valid, true);
+    assert.equal(crackit.json.finalAmount, 49);
   } finally {
     process.env.CASHFREE_ENV = prevEnv;
   }

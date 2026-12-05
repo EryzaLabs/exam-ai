@@ -47,35 +47,92 @@ export interface TestResult extends TestAnalytics {
   questionStates?: Record<string, any>;
 }
 
+const getUserScope = (): string => auth.currentUser?.uid || 'guest';
+
 export const TestProgressService = {
+  getScopedActiveKey(id: string): string {
+    return `@active_test_${getUserScope()}_${id}`;
+  },
+
+  getScopedActiveIdsKey(): string {
+    return `@active_test_ids_${getUserScope()}`;
+  },
+
+  getScopedResultKey(attemptId: string): string {
+    return `@test_result_${getUserScope()}_${attemptId}`;
+  },
+
+  getScopedLatestResultKey(): string {
+    return `@latest_test_result_${getUserScope()}`;
+  },
+
+  getScopedHistoryIdsKey(): string {
+    return `@test_history_ids_${getUserScope()}`;
+  },
+
+  async clearUnscopedLegacyTestCache(): Promise<void> {
+    try {
+      const legacyStaticKeys = [
+        '@active_test_ids',
+        '@test_history_ids',
+        '@latest_test_result',
+        '@profile_completed',
+        '@course_subscription_status',
+      ];
+      if (typeof window !== 'undefined' && window.localStorage) {
+        const toRemove: string[] = [...legacyStaticKeys];
+        for (let i = 0; i < window.localStorage.length; i++) {
+          const k = window.localStorage.key(i);
+          if (k && (k.startsWith('@active_test_') || k.startsWith('@test_result_'))) {
+            // Remove unscoped or guest keys on account switch/logout
+            if (!k.startsWith('@active_test_ids_') && !k.startsWith('@test_result_')) {
+              toRemove.push(k);
+            } else if (k.startsWith('@active_test_guest_') || k.startsWith('@test_result_guest_')) {
+              toRemove.push(k);
+            }
+          }
+        }
+        toRemove.forEach((k) => {
+          try { window.localStorage.removeItem(k); } catch {}
+        });
+      }
+      await AsyncStorage.multiRemove(legacyStaticKeys).catch(() => {});
+    } catch {}
+  },
+
   // --- Active Test Management ---
 
   async saveCurrentTest(state: SavedTestState): Promise<void> {
     try {
       // Ensure clean serialization
       const cleanState = JSON.parse(JSON.stringify(state));
+      const keyPrimary = this.getScopedActiveKey(state.testId);
+      const keyFilename = state.filename && state.filename !== state.testId
+        ? this.getScopedActiveKey(state.filename)
+        : null;
+      const idsKey = this.getScopedActiveIdsKey();
 
       // 1. Synchronously save to Web localStorage if available for immediate reload resilience
       if (typeof window !== 'undefined' && window.localStorage) {
         try {
           const serialized = JSON.stringify(cleanState);
-          window.localStorage.setItem(`@active_test_${state.testId}`, serialized);
-          if (state.filename && state.filename !== state.testId) {
-            window.localStorage.setItem(`@active_test_${state.filename}`, serialized);
+          window.localStorage.setItem(keyPrimary, serialized);
+          if (keyFilename) {
+            window.localStorage.setItem(keyFilename, serialized);
           }
         } catch {}
       }
 
       // 2. Always save to local AsyncStorage for cross-platform retrieval
       try {
-        await AsyncStorage.setItem(`@active_test_${state.testId}`, JSON.stringify(cleanState));
-        if (state.filename && state.filename !== state.testId) {
-          await AsyncStorage.setItem(`@active_test_${state.filename}`, JSON.stringify(cleanState));
+        await AsyncStorage.setItem(keyPrimary, JSON.stringify(cleanState));
+        if (keyFilename) {
+          await AsyncStorage.setItem(keyFilename, JSON.stringify(cleanState));
         }
-        const rawIds = await AsyncStorage.getItem('@active_test_ids');
+        const rawIds = await AsyncStorage.getItem(idsKey);
         const ids: string[] = rawIds ? JSON.parse(rawIds) : [];
         if (!ids.includes(state.testId)) {
-          await AsyncStorage.setItem('@active_test_ids', JSON.stringify([...ids, state.testId]));
+          await AsyncStorage.setItem(idsKey, JSON.stringify([...ids, state.testId]));
         }
       } catch (storageErr) {
         console.warn('AsyncStorage save failed for test progress:', storageErr);
@@ -96,11 +153,12 @@ export const TestProgressService = {
   async getTestProgress(testId: string): Promise<SavedTestState | null> {
     try {
       if (!testId) return null;
+      const scopedKey = this.getScopedActiveKey(testId);
 
       // 1. Check synchronous Web localStorage first for zero-latency reload recovery
       if (typeof window !== 'undefined' && window.localStorage) {
         try {
-          const direct = window.localStorage.getItem(`@active_test_${testId}`);
+          const direct = window.localStorage.getItem(scopedKey);
           if (direct) {
             return JSON.parse(direct) as SavedTestState;
           }
@@ -108,7 +166,7 @@ export const TestProgressService = {
       }
 
       // 2. Fallback to local AsyncStorage
-      const local = await AsyncStorage.getItem(`@active_test_${testId}`);
+      const local = await AsyncStorage.getItem(scopedKey);
       if (local) {
         return JSON.parse(local) as SavedTestState;
       }
@@ -137,22 +195,24 @@ export const TestProgressService = {
   async clearTestProgress(testId: string): Promise<void> {
     try {
       if (!testId) return;
+      const scopedKey = this.getScopedActiveKey(testId);
+      const idsKey = this.getScopedActiveIdsKey();
 
       // 1. Remove from Web localStorage
       if (typeof window !== 'undefined' && window.localStorage) {
         try {
-          window.localStorage.removeItem(`@active_test_${testId}`);
+          window.localStorage.removeItem(scopedKey);
         } catch {}
       }
 
       // 2. Remove from local AsyncStorage
       try {
-        await AsyncStorage.removeItem(`@active_test_${testId}`);
-        const rawIds = await AsyncStorage.getItem('@active_test_ids');
+        await AsyncStorage.removeItem(scopedKey);
+        const rawIds = await AsyncStorage.getItem(idsKey);
         if (rawIds) {
           const ids: string[] = JSON.parse(rawIds);
           const filtered = ids.filter((id) => id !== testId);
-          await AsyncStorage.setItem('@active_test_ids', JSON.stringify(filtered));
+          await AsyncStorage.setItem(idsKey, JSON.stringify(filtered));
         }
       } catch (storageErr) {
         console.warn('AsyncStorage clear failed:', storageErr);
@@ -171,14 +231,15 @@ export const TestProgressService = {
 
   async getSavedTests(): Promise<SavedTestState[]> {
     const testsMap = new Map<string, SavedTestState>();
+    const idsKey = this.getScopedActiveIdsKey();
 
-    // 1. Load from local AsyncStorage
+    // 1. Load from local AsyncStorage (scoped to current user)
     try {
-      const rawIds = await AsyncStorage.getItem('@active_test_ids');
+      const rawIds = await AsyncStorage.getItem(idsKey);
       if (rawIds) {
         const ids: string[] = JSON.parse(rawIds);
         for (const id of ids) {
-          const item = await AsyncStorage.getItem(`@active_test_${id}`);
+          const item = await AsyncStorage.getItem(this.getScopedActiveKey(id));
           if (item) {
             const parsed = JSON.parse(item) as SavedTestState;
             testsMap.set(parsed.testId, parsed);
@@ -218,25 +279,28 @@ export const TestProgressService = {
   async saveTestResult(result: TestResult): Promise<void> {
     try {
       const cleanResult = JSON.parse(JSON.stringify(result));
+      const resultKey = this.getScopedResultKey(result.attemptId);
+      const latestKey = this.getScopedLatestResultKey();
+      const historyIdsKey = this.getScopedHistoryIdsKey();
 
       // 1. Synchronously save to Web localStorage for instant zero-latency page transition
       if (typeof window !== 'undefined' && window.localStorage) {
         try {
           const serialized = JSON.stringify(cleanResult);
-          window.localStorage.setItem(`@test_result_${result.attemptId}`, serialized);
-          window.localStorage.setItem('@latest_test_result', serialized);
+          window.localStorage.setItem(resultKey, serialized);
+          window.localStorage.setItem(latestKey, serialized);
         } catch {}
       }
 
       // 2. Always cache in local AsyncStorage for instant loading
       try {
         const serialized = JSON.stringify(cleanResult);
-        await AsyncStorage.setItem(`@test_result_${result.attemptId}`, serialized);
-        await AsyncStorage.setItem('@latest_test_result', serialized);
-        const rawIds = await AsyncStorage.getItem('@test_history_ids');
+        await AsyncStorage.setItem(resultKey, serialized);
+        await AsyncStorage.setItem(latestKey, serialized);
+        const rawIds = await AsyncStorage.getItem(historyIdsKey);
         const ids: string[] = rawIds ? JSON.parse(rawIds) : [];
         if (!ids.includes(result.attemptId)) {
-          await AsyncStorage.setItem('@test_history_ids', JSON.stringify([result.attemptId, ...ids]));
+          await AsyncStorage.setItem(historyIdsKey, JSON.stringify([result.attemptId, ...ids]));
         }
       } catch (storageErr) {
         console.warn('AsyncStorage save error for test result:', storageErr);
@@ -272,14 +336,15 @@ export const TestProgressService = {
 
   async getTestHistory(): Promise<TestResult[]> {
     const historyMap = new Map<string, TestResult>();
+    const historyIdsKey = this.getScopedHistoryIdsKey();
 
-    // 1. Load from AsyncStorage first
+    // 1. Load from AsyncStorage first (scoped to current user)
     try {
-      const rawIds = await AsyncStorage.getItem('@test_history_ids');
+      const rawIds = await AsyncStorage.getItem(historyIdsKey);
       if (rawIds) {
         const ids: string[] = JSON.parse(rawIds);
         for (const id of ids) {
-          const item = await AsyncStorage.getItem(`@test_result_${id}`);
+          const item = await AsyncStorage.getItem(this.getScopedResultKey(id));
           if (item) {
             const parsed = JSON.parse(item) as TestResult;
             historyMap.set(parsed.attemptId, parsed);
@@ -313,8 +378,8 @@ export const TestProgressService = {
   
   async getTestResult(attemptId: string): Promise<TestResult | undefined> {
     try {
-      // 1. Check local AsyncStorage
-      const cached = await AsyncStorage.getItem(`@test_result_${attemptId}`);
+      // 1. Check local AsyncStorage (scoped to current user)
+      const cached = await AsyncStorage.getItem(this.getScopedResultKey(attemptId));
       if (cached) {
         return JSON.parse(cached) as TestResult;
       }
@@ -338,13 +403,14 @@ export const TestProgressService = {
 
   async getLatestTestResult(): Promise<TestResult | undefined> {
     try {
+      const latestKey = this.getScopedLatestResultKey();
       if (typeof window !== 'undefined' && window.localStorage) {
         try {
-          const direct = window.localStorage.getItem('@latest_test_result');
+          const direct = window.localStorage.getItem(latestKey);
           if (direct) return JSON.parse(direct) as TestResult;
         } catch {}
       }
-      const cached = await AsyncStorage.getItem('@latest_test_result');
+      const cached = await AsyncStorage.getItem(latestKey);
       if (cached) {
         return JSON.parse(cached) as TestResult;
       }

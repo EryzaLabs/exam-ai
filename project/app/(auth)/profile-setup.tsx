@@ -140,7 +140,7 @@ export default function ProfileSetupScreen() {
         },
       });
       
-      await AsyncStorage.setItem('@profile_completed', 'true');
+      await AsyncStorage.setItem(`@profile_completed_${user.uid}`, 'true');
       
       router.replace('/');
     } catch (error: any) {

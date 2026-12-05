@@ -31,6 +31,7 @@ import aiChatRoutes from './routes/ai-chat';
 import analyticsRoutes from './routes/analytics';
 import referralRoutes from './routes/referrals';
 import guestSessionRoutes from './routes/guest-session';
+import growthRoutes from './routes/growth';
 import { validateProductionConfig } from './config/validate-env';
 
 // Initialize Express app
@@ -143,6 +144,7 @@ app.use('/api/ai', aiLimiter, aiChatRoutes);
 app.use('/api/analytics', analyticsLimiter, analyticsRoutes);
 app.use('/api/referrals', referralLimiter, referralRoutes);
 app.use('/api/guest', guestLimiter, guestSessionRoutes);
+app.use('/api/growth', growthRoutes);
 
 // Health check
 app.get('/health', (req, res) => {

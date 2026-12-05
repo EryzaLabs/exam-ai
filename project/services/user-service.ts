@@ -109,12 +109,15 @@ class UserService {
    * Check if user has completed profile setup
    */
   async hasCompletedProfile(uid?: string): Promise<boolean> {
+    const userId = uid || auth.currentUser?.uid;
+    if (!userId) return false;
+    const scopedKey = `@profile_completed_${userId}`;
     try {
-      const localStatus = await AsyncStorage.getItem('@profile_completed');
+      const localStatus = await AsyncStorage.getItem(scopedKey);
       if (localStatus === 'true') return true;
     } catch(e) {}
 
-    const profile = await this.getUserProfile(uid);
+    const profile = await this.getUserProfile(userId);
     const isCompleted = profile?.profileCompleted === true || (
       !!profile?.displayName && 
       !!profile?.targetCadre && 
@@ -123,7 +126,7 @@ class UserService {
 
     if (isCompleted) {
        try {
-         await AsyncStorage.setItem('@profile_completed', 'true');
+         await AsyncStorage.setItem(scopedKey, 'true');
        } catch(e) {}
     }
 

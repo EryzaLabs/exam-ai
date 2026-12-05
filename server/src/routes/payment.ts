@@ -221,6 +221,13 @@ export const COUPONS: Record<string, CouponDefinition> = {
     description: 'Flat ₹200 OFF • Early Bird Offer',
     active: true,
   },
+  'CRACKIT49': {
+    code: 'CRACKIT49',
+    discountType: 'fixed_price',
+    value: 49,
+    description: 'Special ₹49 Access Pass • Pay ₹49 to Unlock Full Access',
+    active: true,
+  },
 };
 
 export const calculateDiscount = (coupon: CouponDefinition, basePrice: number = 499) => {
@@ -232,7 +239,7 @@ export const calculateDiscount = (coupon: CouponDefinition, basePrice: number = 
     };
   }
   if (coupon.discountType === 'fixed_price') {
-    const finalAmount = Math.max(1, coupon.value);
+    const finalAmount = Math.min(basePrice, Math.max(1, coupon.value));
     return {
       discountAmount: Math.max(0, basePrice - finalAmount),
       finalAmount,

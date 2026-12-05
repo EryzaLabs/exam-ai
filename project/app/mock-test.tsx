@@ -378,9 +378,9 @@ export default function MockTestScreen() {
 
       try {
         const serialized = JSON.stringify(saved);
-        window.localStorage.setItem(`@active_test_${saved.testId}`, serialized);
+        window.localStorage.setItem(TestProgressService.getScopedActiveKey(saved.testId), serialized);
         if (saved.filename && saved.filename !== saved.testId) {
-          window.localStorage.setItem(`@active_test_${saved.filename}`, serialized);
+          window.localStorage.setItem(TestProgressService.getScopedActiveKey(saved.filename), serialized);
         }
       } catch {}
     };
