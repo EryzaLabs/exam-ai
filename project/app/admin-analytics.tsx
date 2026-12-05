@@ -9,13 +9,16 @@ import {
   Platform,
 } from 'react-native';
 import { router } from 'expo-router';
-import { ArrowLeft, BarChart2, RefreshCw, TrendingUp, Users, IndianRupee } from 'lucide-react-native';
+import { ArrowLeft, BarChart2, RefreshCw, TrendingUp, Users, IndianRupee, Check, X } from 'lucide-react-native';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import { fetchAnalyticsSummary } from '@/services/analytics-service';
+import { auth } from '@/services/firebaseConfig';
 import AppShell from '@/components/chalkboard/AppShell';
 import Card from '@/components/chalkboard/Card';
 import Chip from '@/components/chalkboard/Chip';
 import Pill from '@/components/chalkboard/Pill';
+
+const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/api';
 
 export default function AdminAnalyticsScreen() {
   const { colors, typography } = useChalkboardTheme();
@@ -23,6 +26,8 @@ export default function AdminAnalyticsScreen() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [data, setData] = useState<any>(null);
+  const [upiClaims, setUpiClaims] = useState<any[]>([]);
+  const [actingClaimId, setActingClaimId] = useState<string | null>(null);
 
   const loadSummary = useCallback(async () => {
     try {
@@ -30,12 +35,43 @@ export default function AdminAnalyticsScreen() {
       setError(null);
       const res = await fetchAnalyticsSummary(days);
       setData(res);
+
+      const idToken = await auth.currentUser?.getIdToken().catch(() => null);
+      if (idToken) {
+        const claimsRes = await fetch(`${API_BASE_URL}/payment/manual-claims`, {
+          headers: { Authorization: `Bearer ${idToken}` },
+        });
+        if (claimsRes.ok) {
+          const claimsJson = await claimsRes.json();
+          setUpiClaims(claimsJson?.claims || []);
+        }
+      }
     } catch (e: any) {
       setError(e?.message || 'Unable to load analytics summary');
     } finally {
       setLoading(false);
     }
   }, [days]);
+
+  const handleClaimAction = async (claimId: string, action: 'approve' | 'reject') => {
+    try {
+      setActingClaimId(claimId);
+      const idToken = await auth.currentUser?.getIdToken().catch(() => null);
+      const res = await fetch(`${API_BASE_URL}/payment/manual-claims/${claimId}/${action}`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          ...(idToken ? { Authorization: `Bearer ${idToken}` } : {}),
+        },
+        body: JSON.stringify({}),
+      });
+      if (res.ok) {
+        await loadSummary();
+      }
+    } finally {
+      setActingClaimId(null);
+    }
+  };
 
   useEffect(() => {
     loadSummary();
@@ -207,6 +243,71 @@ export default function AdminAnalyticsScreen() {
                     <Text style={{ fontSize: 12.5, color: colors.muted }}>
                       {src.uniqueVisitors} visitors · {src.starts} starts · {src.paid} paid (₹{src.revenue})
                     </Text>
+                  </View>
+                ))
+              )}
+            </Card>
+
+            {/* Pending Direct UPI Claims */}
+            <Card style={{ gap: 10 }}>
+              <Text style={[styles.sectionTitle, { color: colors.text }]}>
+                Direct UPI UTR Claims ({upiClaims.filter((c) => c.status === 'pending').length} pending)
+              </Text>
+              {upiClaims.length === 0 ? (
+                <Text style={{ fontSize: 13, color: colors.muted }}>
+                  No UPI UTR claims submitted yet.
+                </Text>
+              ) : (
+                upiClaims.slice(0, 20).map((c: any) => (
+                  <View key={c.claimId} style={[styles.funnelRow, { borderBottomColor: colors.line }]}>
+                    <View style={{ flex: 1, gap: 2 }}>
+                      <Text style={{ fontSize: 13.5, fontWeight: '700', color: colors.text }}>
+                        UTR: {c.utr} · ₹{c.expectedAmount} ({c.planName})
+                      </Text>
+                      <Text style={{ fontSize: 12, color: colors.muted }}>
+                        {c.customerEmail || c.uid} · Status: {c.status.toUpperCase()}
+                      </Text>
+                    </View>
+                    {c.status === 'pending' ? (
+                      <View style={{ flexDirection: 'row', gap: 8 }}>
+                        <TouchableOpacity
+                          onPress={() => handleClaimAction(c.claimId, 'approve')}
+                          disabled={actingClaimId === c.claimId}
+                          style={{
+                            flexDirection: 'row',
+                            alignItems: 'center',
+                            gap: 4,
+                            backgroundColor: colors.success,
+                            paddingHorizontal: 10,
+                            paddingVertical: 6,
+                            borderRadius: 6,
+                          }}
+                        >
+                          <Check size={13} color="#fff" />
+                          <Text style={{ fontSize: 12, fontWeight: '700', color: '#fff' }}>
+                            Approve
+                          </Text>
+                        </TouchableOpacity>
+                        <TouchableOpacity
+                          onPress={() => handleClaimAction(c.claimId, 'reject')}
+                          disabled={actingClaimId === c.claimId}
+                          style={{
+                            flexDirection: 'row',
+                            alignItems: 'center',
+                            gap: 4,
+                            backgroundColor: colors.danger,
+                            paddingHorizontal: 10,
+                            paddingVertical: 6,
+                            borderRadius: 6,
+                          }}
+                        >
+                          <X size={13} color="#fff" />
+                          <Text style={{ fontSize: 12, fontWeight: '700', color: '#fff' }}>
+                            Reject
+                          </Text>
+                        </TouchableOpacity>
+                      </View>
+                    ) : null}
                   </View>
                 ))
               )}

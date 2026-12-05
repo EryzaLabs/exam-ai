@@ -3,6 +3,9 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import * as WebBrowser from 'expo-web-browser';
 import { auth } from '@/services/firebaseConfig';
 import { requestPhoneNumberModal } from '@/components/chalkboard/PhonePromptModal';
+import { requestUpiPaymentModal } from '@/components/chalkboard/UpiPaymentModal';
+
+const USE_DIRECT_UPI = (process.env.EXPO_PUBLIC_DIRECT_UPI ?? 'true') === 'true';
 
 const API_BASE_URL =
   process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/api';
@@ -132,6 +135,21 @@ export const initiatePayment = async (
     }
 
     const currentUid = optionsInput?.userId || auth.currentUser?.uid;
+
+    // Temporary production workaround until Razorpay API verification completes:
+    // Go directly to UPI + UTR claim flow without triggering Cashfree errors.
+    if (USE_DIRECT_UPI) {
+      await requestUpiPaymentModal({
+        uid: currentUid,
+        planId: optionsInput?.planId || 'monthly',
+        amountInRupees,
+        couponCode: optionsInput?.couponCode,
+        subject: optionsInput?.subject,
+        userEmail: optionsInput?.userEmail,
+        userPhone,
+      });
+      return;
+    }
 
     // 2. Call backend to create order & generate payment_session_id
     console.log(`[Cashfree] Creating order on backend for ₹${amountInRupees} (UID: ${currentUid || 'anonymous'}, Phone: ${userPhone || '9999999999'})...`);

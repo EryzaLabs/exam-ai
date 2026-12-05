@@ -74,8 +74,9 @@ export default function OfferCard({
         }
       );
     } catch (err: any) {
-      setLoading(false);
       console.error('Checkout error:', err);
+    } finally {
+      setLoading(false);
     }
   };
 

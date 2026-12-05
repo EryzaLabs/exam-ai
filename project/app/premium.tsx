@@ -403,7 +403,7 @@ export default function PremiumScreen() {
         couponCode: appliedCoupon?.code,
         planId: selectedPlan.id,
       }
-    );
+    ).finally(() => setLoading(false));
   };
 
   const sampleQuestion = {

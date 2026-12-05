@@ -1,5 +1,7 @@
 import { Router, Request, Response } from 'express';
 import crypto from 'crypto';
+import fs from 'fs';
+import path from 'path';
 import {
   recordBackendSubscription,
   revokeBackendSubscription,
@@ -8,7 +10,7 @@ import {
   getFirestoreAdmin,
 } from '../firebase-admin';
 import { addPaidAiCredit } from './ai-tests';
-import { AuthenticatedRequest, optionalAuth } from '../middleware/auth';
+import { AuthenticatedRequest, optionalAuth, requireAdmin } from '../middleware/auth';
 import {
   createOrderRecord,
   getOrderRecord,
@@ -1007,6 +1009,217 @@ router.get('/subscription-status/:uid', async (req: Request, res: Response) => {
     console.error('Error checking subscription status:', error);
     res.status(500).json({ isSubscribed: false, error: error.message });
   }
+});
+
+// ==============================================================================
+// DIRECT UPI + UTR CLAIM + ADMIN APPROVAL (Temporary Production Workaround)
+// ==============================================================================
+interface UpiClaimRecord {
+  claimId: string;
+  uid: string;
+  utr: string;
+  planId: string;
+  planName: string;
+  periodDays: number;
+  expectedAmount: number;
+  couponCode?: string;
+  subject?: string;
+  customerEmail?: string;
+  customerPhone?: string;
+  status: 'pending' | 'approved' | 'rejected';
+  createdAt: string;
+  reviewedAt?: string;
+  rejectionReason?: string;
+}
+
+const UPI_CLAIMS_FILE = path.resolve(process.cwd(), 'data/upi_claims.json');
+
+function loadUpiClaims(): UpiClaimRecord[] {
+  try {
+    if (fs.existsSync(UPI_CLAIMS_FILE)) {
+      const parsed = JSON.parse(fs.readFileSync(UPI_CLAIMS_FILE, 'utf8'));
+      return Array.isArray(parsed) ? parsed : [];
+    }
+  } catch {}
+  return [];
+}
+
+function saveUpiClaims(claims: UpiClaimRecord[]): void {
+  const dir = path.dirname(UPI_CLAIMS_FILE);
+  if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
+  const tmp = `${UPI_CLAIMS_FILE}.tmp.${process.pid}`;
+  fs.writeFileSync(tmp, JSON.stringify(claims, null, 2), 'utf8');
+  fs.renameSync(tmp, UPI_CLAIMS_FILE);
+}
+
+router.get('/upi-config', (_req: Request, res: Response) => {
+  const upiId = (process.env.MERCHANT_UPI_ID || '').trim();
+  return res.json({
+    enabled: true,
+    upiId,
+    payeeName: process.env.MERCHANT_UPI_NAME || 'Astra Exam AI',
+  });
+});
+
+router.post('/manual-claim', optionalAuth, async (req: AuthenticatedRequest, res: Response) => {
+  try {
+    const { uid, utr, plan_id = 'monthly', coupon_code, subject, customer_email, customer_phone } = req.body || {};
+    const targetUid = req.authUid || uid;
+    if (!targetUid || typeof targetUid !== 'string') {
+      return res.status(400).json({ error: 'Please log in before submitting a payment UTR' });
+    }
+    if (req.authUid && uid && req.authUid !== uid && !req.isAdmin) {
+      return res.status(403).json({ error: 'Forbidden: UID mismatch' });
+    }
+
+    const cleanUtr = String(utr || '').trim().toUpperCase().replace(/[^A-Z0-9]/g, '');
+    if (cleanUtr.length < 8 || cleanUtr.length > 28) {
+      return res.status(400).json({ error: 'Please enter a valid 8–28 character UPI UTR / Reference ID' });
+    }
+
+    const claims = loadUpiClaims();
+    if (claims.some((c) => c.utr === cleanUtr && c.status !== 'rejected')) {
+      return res.status(409).json({ error: 'This UTR / Reference ID has already been submitted' });
+    }
+
+    const { env } = getCashfreeConfig();
+    const { plan, periodDays } = resolvePlanAndPeriod(plan_id);
+    let expectedAmount = plan.price;
+    let appliedCoupon: string | undefined;
+
+    if (coupon_code) {
+      const cleanCoupon = String(coupon_code).trim().toUpperCase();
+      const coupon = COUPONS[cleanCoupon];
+      if (!coupon || !coupon.active || !isCouponAllowedInEnv(cleanCoupon, env)) {
+        return res.status(400).json({ error: 'Invalid or unavailable coupon code' });
+      }
+      const { finalAmount, isFree } = calculateDiscount(coupon, plan.price);
+      if (isFree || finalAmount <= 0) {
+        return res.status(400).json({ error: 'Use /api/payment/redeem-coupon for free coupons' });
+      }
+      expectedAmount = finalAmount;
+      appliedCoupon = cleanCoupon;
+    }
+
+    const claim: UpiClaimRecord = {
+      claimId: `upi_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+      uid: targetUid,
+      utr: cleanUtr,
+      planId: plan.id,
+      planName: plan.name,
+      periodDays,
+      expectedAmount,
+      couponCode: appliedCoupon,
+      subject: subject ? String(subject) : undefined,
+      customerEmail: customer_email ? String(customer_email) : undefined,
+      customerPhone: customer_phone ? String(customer_phone) : undefined,
+      status: 'pending',
+      createdAt: new Date().toISOString(),
+    };
+
+    claims.unshift(claim);
+    saveUpiClaims(claims);
+
+    return res.json({
+      success: true,
+      claimId: claim.claimId,
+      expectedAmount: claim.expectedAmount,
+      message: 'UTR submitted! Your pass will be activated shortly after verification.',
+    });
+  } catch (err: any) {
+    return res.status(500).json({ error: err.message || 'Failed to submit UPI claim' });
+  }
+});
+
+router.get('/manual-claims', requireAdmin, (_req: Request, res: Response) => {
+  const claims = loadUpiClaims();
+  return res.json({ success: true, claims });
+});
+
+router.post('/manual-claims/:claimId/approve', requireAdmin, async (req: Request, res: Response) => {
+  try {
+    const claims = loadUpiClaims();
+    const claim = claims.find((c) => c.claimId === req.params.claimId);
+    if (!claim) return res.status(404).json({ error: 'UPI claim not found' });
+    if (claim.status === 'approved') {
+      return res.json({ success: true, alreadyApproved: true, claim });
+    }
+
+    const orderId = `upi_order_${claim.utr}`;
+    await createOrderRecord({
+      orderId,
+      uid: claim.uid,
+      planId: claim.planId,
+      planName: claim.planName,
+      periodDays: claim.periodDays,
+      expectedAmount: claim.expectedAmount,
+      currency: 'INR',
+      subject: claim.subject,
+      couponCode: claim.couponCode,
+    });
+
+    const claimed = await claimOrderForGrant({
+      orderId,
+      paidAmount: claim.expectedAmount,
+      currency: 'INR',
+      fallbackUid: claim.uid,
+      fallbackPlanId: claim.planId,
+      fallbackPlanName: claim.planName,
+      fallbackPeriodDays: claim.periodDays,
+      fallbackSubject: claim.subject,
+    });
+
+    if (claimed.claimed && claimed.order) {
+      await recordBackendSubscription({
+        uid: claimed.order.uid,
+        orderId: claimed.order.orderId,
+        amount: claim.expectedAmount,
+        currency: 'INR',
+        customerEmail: claim.customerEmail,
+        customerPhone: claim.customerPhone,
+        periodDays: claim.periodDays,
+        planId: claim.planId,
+        planName: claim.planName,
+        subject: claim.subject,
+      });
+      if (claim.planId === 'ai_test') {
+        addPaidAiCredit(claim.uid, 1);
+      }
+      recordServerAnalyticsEvent({
+        event: 'payment_success',
+        visitorId: claim.uid,
+        uid: claim.uid,
+        planId: claim.planId,
+        amount: claim.expectedAmount,
+      });
+      recordServerAnalyticsEvent({
+        event: 'pass_activated',
+        visitorId: claim.uid,
+        uid: claim.uid,
+        planId: claim.planId,
+      });
+      markReferralConverted(claim.uid);
+    }
+
+    claim.status = 'approved';
+    claim.reviewedAt = new Date().toISOString();
+    saveUpiClaims(claims);
+
+    return res.json({ success: true, claim });
+  } catch (err: any) {
+    return res.status(500).json({ error: err.message || 'Failed to approve UPI claim' });
+  }
+});
+
+router.post('/manual-claims/:claimId/reject', requireAdmin, (req: Request, res: Response) => {
+  const claims = loadUpiClaims();
+  const claim = claims.find((c) => c.claimId === req.params.claimId);
+  if (!claim) return res.status(404).json({ error: 'UPI claim not found' });
+  claim.status = 'rejected';
+  claim.reviewedAt = new Date().toISOString();
+  claim.rejectionReason = req.body?.reason ? String(req.body.reason) : 'UTR could not be verified';
+  saveUpiClaims(claims);
+  return res.json({ success: true, claim });
 });
 
 export default router;

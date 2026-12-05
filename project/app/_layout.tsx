@@ -23,6 +23,7 @@ import { ExamProvider, useExam } from '@/context/exam-context';
 import { WalkthroughProvider } from '@/context/walkthrough-context';
 import FirstTimeWalkthrough from '@/components/FirstTimeWalkthrough';
 import PhonePromptModal from '@/components/chalkboard/PhonePromptModal';
+import UpiPaymentModal from '@/components/chalkboard/UpiPaymentModal';
 
 SplashScreen.preventAutoHideAsync();
 
@@ -241,6 +242,7 @@ export default function RootLayout() {
                   </ResponsiveContainer>
                   <FirstTimeWalkthrough />
                   <PhonePromptModal />
+                  <UpiPaymentModal />
                 </WalkthroughProvider>
               </ExamProvider>
             </LanguageProvider>
