@@ -8,8 +8,13 @@ const fs_1 = __importDefault(require("fs"));
 const path_1 = __importDefault(require("path"));
 const zlib_1 = __importDefault(require("zlib"));
 const util_1 = require("util");
+const auth_1 = require("../middleware/auth");
+const free_test_session_1 = require("../services/free-test-session");
 const router = (0, express_1.Router)();
 const gunzip = (0, util_1.promisify)(zlib_1.default.gunzip);
+router.use(auth_1.requireAuth, async (req, res, next) => { if (req.isAdmin)
+    return next(); if (!(await (0, free_test_session_1.hasActiveSubscription)(req.authUid)))
+    return res.status(403).json({ error: 'Active pass required', code: 'SUBSCRIPTION_REQUIRED' }); return next(); });
 // Root directory containing testseries folder
 const DATA_ROOT = path_1.default.resolve(__dirname, '../../../');
 const TESTSERIES_DIR = path_1.default.join(DATA_ROOT, 'testseries');

@@ -9,7 +9,9 @@ const path_1 = __importDefault(require("path"));
 const child_process_1 = require("child_process");
 const zlib_1 = __importDefault(require("zlib"));
 const util_1 = require("util");
+const auth_1 = require("../middleware/auth");
 const router = (0, express_1.Router)();
+router.use(auth_1.requireAdmin);
 const gzip = (0, util_1.promisify)(zlib_1.default.gzip);
 const gunzip = (0, util_1.promisify)(zlib_1.default.gunzip);
 const DATA_ROOT = path_1.default.resolve(__dirname, '../../../');
@@ -212,7 +214,7 @@ router.get('/status/:testId', (req, res) => {
 /**
  * GET /api/answers/:testFileName - Get generated answers (supports both .json and .json.gz)
  */
-router.get('/:testFileName', async (req, res) => {
+router.get('/:testFileName', auth_1.requireAdmin, async (req, res) => {
     try {
         const { testFileName } = req.params;
         // Extract testId from filename (last part after '_' or whole name)

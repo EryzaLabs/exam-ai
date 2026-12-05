@@ -73,6 +73,7 @@ jobs:
              cd /home/aloo/exam-ai
              git fetch origin main
              git reset --hard origin/main
+             cd /home/aloo/exam-ai/server && npm run build
              sudo /usr/bin/systemctl restart exam-ai.service
              sudo /usr/bin/systemctl is-active --quiet exam-ai.service'
 

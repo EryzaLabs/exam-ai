@@ -10,6 +10,8 @@ const express_1 = require("express");
 const fs_1 = __importDefault(require("fs"));
 const path_1 = __importDefault(require("path"));
 const firebase_admin_1 = require("../firebase-admin");
+const payment_ledger_1 = require("../services/payment-ledger");
+const auth_1 = require("../middleware/auth");
 const router = (0, express_1.Router)();
 const DATA_ROOT = path_1.default.resolve(__dirname, '../../../');
 const TESTS_DIR = path_1.default.join(DATA_ROOT, 'tests_json');
@@ -156,16 +158,24 @@ async function recordUserDailyGeneration(userId) {
  * POST /api/ai-tests/unlock-paid
  * Grants 1 paid AI test generation credit after a successful ₹9 payment
  */
-router.post('/unlock-paid', (req, res) => {
+router.post('/unlock-paid', auth_1.requireAuth, async (req, res) => {
     try {
-        const { userId = 'anonymous', orderId } = req.body;
-        addPaidAiCredit(userId, 1);
-        const credits = getPaidAiCredits(userId);
-        console.log(`[AI Test] Added 1 paid AI test credit for user: ${userId} (Order: ${orderId || 'direct'}), total: ${credits}`);
-        res.json({
+        const { orderId } = req.body || {};
+        if (!orderId || typeof orderId !== 'string') {
+            return res.status(400).json({ error: 'Verified orderId is required' });
+        }
+        const order = await (0, payment_ledger_1.getOrderRecord)(orderId);
+        if (!order || order.status !== 'PAID' || !order.entitlementGranted) {
+            return res.status(403).json({ error: 'Order is not verified as PAID' });
+        }
+        if (req.authUid && order.uid !== req.authUid && !req.isAdmin) {
+            return res.status(403).json({ error: 'Forbidden: Order belongs to another user' });
+        }
+        const credits = getPaidAiCredits(order.uid);
+        return res.json({
             success: true,
             paidCredits: credits,
-            message: '1 Paid AI mock test credit unlocked successfully!',
+            message: 'Paid AI test credits synced from verified order.',
         });
     }
     catch (e) {
@@ -212,6 +222,21 @@ router.post('/generate', async (req, res) => {
         const { userId = 'anonymous', topic, title, orderId, questionCount = 10, durationMinutes = 20, difficulty = 'medium', } = req.body;
         if (!topic || !topic.trim()) {
             return res.status(400).json({ error: 'Please enter a valid topic name.' });
+        }
+        const lowerTopic = topic.toLowerCase();
+        const nonStudyKeywords = [
+            'instagram', 'tiktok', 'snapchat', 'tinder', 'bumble', 'onlyfans',
+            'pubg', 'free fire', 'fortnite', 'valorant', 'minecraft', 'gta',
+            'celebrity gossip', 'bollywood gossip', 'hollywood gossip', 'kardashian',
+            'memes', 'horoscope', 'astrology', 'dating tips', 'pickup lines',
+        ];
+        if (nonStudyKeywords.some((kw) => lowerTopic.includes(kw)) &&
+            !lowerTopic.includes('education') &&
+            !lowerTopic.includes('policy') &&
+            !lowerTopic.includes('law')) {
+            return res.status(400).json({
+                error: 'Please choose an academic, syllabus, or exam-relevant study topic. Non-study topics like social media, gaming, or entertainment are not supported.',
+            });
         }
         // 1. Verify Daily Limit (1 free per account per day, or via ₹9 paid credit)
         if (orderId) {
@@ -338,7 +363,7 @@ CRITICAL REQUIREMENTS:
         updateProgress(55, 'Generating questions, options & bilingual translations...', 15);
         const controller = new AbortController();
         const timeout = setTimeout(() => controller.abort(), 50000);
-        const fetchRes = await fetch(apiUrl, {
+        let fetchRes = await fetch(apiUrl, {
             method: 'POST',
             headers: {
                 Authorization: `Bearer ${apiKey}`,
@@ -362,13 +387,49 @@ CRITICAL REQUIREMENTS:
             signal: controller.signal,
         });
         clearTimeout(timeout);
-        // If HTTP error (e.g. 402 spending limit reached, 429 rate limit, 401, 500)
+        // If HTTP 402 Payment Required / spending limit, automatically fall back to openrouter/free
         if (!fetchRes.ok) {
             const errBody = await fetchRes.text().catch(() => '');
-            console.warn(`[AI Generator] Service returned error ${fetchRes.status}: ${errBody}`);
-            job.status = 'failed';
-            job.error = 'AI generator service is currently busy or out of credits. Please try again later.';
-            return;
+            const is402 = fetchRes.status === 402 ||
+                errBody.includes('402') ||
+                errBody.toLowerCase().includes('payment required') ||
+                errBody.toLowerCase().includes('spending limit');
+            if (is402 && model !== 'openrouter/free') {
+                console.warn('[AI Generator] 402 Payment Required, retrying with openrouter/free');
+                const retryController = new AbortController();
+                const retryTimeout = setTimeout(() => retryController.abort(), 50000);
+                fetchRes = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: {
+                        Authorization: `Bearer ${apiKey}`,
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        model: 'openrouter/free',
+                        messages: [
+                            {
+                                role: 'system',
+                                content: 'You are an expert exam question creator. Always respond strictly in valid JSON.',
+                            },
+                            {
+                                role: 'user',
+                                content: prompt,
+                            },
+                        ],
+                        response_format: { type: 'json_object' },
+                        temperature: 0.6,
+                    }),
+                    signal: retryController.signal,
+                });
+                clearTimeout(retryTimeout);
+            }
+            if (!fetchRes.ok) {
+                const finalErrBody = await fetchRes.text().catch(() => '');
+                console.warn(`[AI Generator] Service returned error ${fetchRes.status}: ${finalErrBody}`);
+                job.status = 'failed';
+                job.error = 'AI generator service is currently busy or out of credits. Please try again later.';
+                return;
+            }
         }
         response = await fetchRes.json();
         if (response && response.error) {

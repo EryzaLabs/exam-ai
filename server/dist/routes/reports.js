@@ -6,6 +6,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 const express_1 = require("express");
 const fs_1 = __importDefault(require("fs"));
 const path_1 = __importDefault(require("path"));
+const auth_1 = require("../middleware/auth");
 const router = (0, express_1.Router)();
 const DATA_ROOT = path_1.default.resolve(__dirname, '../../../');
 const REPORTS_DIR = path_1.default.join(DATA_ROOT, 'user_reports');
@@ -58,7 +59,7 @@ router.post('/question', async (req, res) => {
 /**
  * GET /api/reports - Get all reports (admin only)
  */
-router.get('/', (req, res) => {
+router.get('/', auth_1.requireAdmin, (req, res) => {
     try {
         const status = req.query.status;
         const reportFiles = fs_1.default.readdirSync(REPORTS_DIR)
@@ -88,10 +89,13 @@ router.get('/', (req, res) => {
 /**
  * PATCH /api/reports/:reportId - Update report status (admin only)
  */
-router.patch('/:reportId', (req, res) => {
+router.patch('/:reportId', auth_1.requireAdmin, (req, res) => {
     try {
         const { reportId } = req.params;
         const { status, adminNotes } = req.body;
+        if (!reportId || !/^[a-zA-Z0-9_-]+$/.test(reportId)) {
+            return res.status(400).json({ error: 'Invalid reportId format' });
+        }
         const reportFilePath = path_1.default.join(REPORTS_DIR, `${reportId}.json`);
         if (!fs_1.default.existsSync(reportFilePath)) {
             return res.status(404).json({ error: 'Report not found' });
@@ -117,7 +121,7 @@ router.patch('/:reportId', (req, res) => {
 /**
  * GET /api/reports/stats - Get report statistics (admin only)
  */
-router.get('/stats', (req, res) => {
+router.get('/stats', auth_1.requireAdmin, (req, res) => {
     try {
         const reportFiles = fs_1.default.readdirSync(REPORTS_DIR)
             .filter(f => f.endsWith('.json') && f !== 'reports_log.jsonl');

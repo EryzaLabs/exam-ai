@@ -16,12 +16,7 @@ export declare function resolvePlanAndPeriod(planId?: string, amount?: number): 
     plan: SubscriptionPlan;
     periodDays: number;
 };
-export declare const orderPlansCache: Record<string, {
-    plan: SubscriptionPlan;
-    periodDays: number;
-    uid?: string;
-    subject?: string;
-}>;
+export declare function isCouponAllowedInEnv(code: string, env: string): boolean;
 export interface CouponDefinition {
     code: string;
     discountType: 'free' | 'percent' | 'flat' | 'fixed_price';

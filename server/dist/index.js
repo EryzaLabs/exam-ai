@@ -29,6 +29,11 @@ const reports_1 = __importDefault(require("./routes/reports"));
 const payment_1 = __importDefault(require("./routes/payment"));
 const ai_tests_1 = __importDefault(require("./routes/ai-tests"));
 const ai_chat_1 = __importDefault(require("./routes/ai-chat"));
+const analytics_1 = __importDefault(require("./routes/analytics"));
+const referrals_1 = __importDefault(require("./routes/referrals"));
+const guest_session_1 = __importDefault(require("./routes/guest-session"));
+const growth_1 = __importDefault(require("./routes/growth"));
+const validate_env_1 = require("./config/validate-env");
 // Initialize Express app
 const app = (0, express_1.default)();
 const PORT = process.env.PORT || 5670;
@@ -82,6 +87,36 @@ app.use(express_1.default.json({
 }));
 app.use(express_1.default.urlencoded({ extended: true, limit: '10mb' }));
 app.use((0, morgan_1.default)(process.env.LOG_LEVEL || 'dev'));
+// Lightweight per-IP rate limiter for sensitive endpoints
+function createRateLimiter(maxRequests, windowMs) {
+    const hits = new Map();
+    return (req, res, next) => {
+        if (req.path === "/webhook")
+            return next();
+        const ip = req.headers["x-forwarded-for"]?.split(",")[0]?.trim() ||
+            req.ip ||
+            "unknown";
+        const now = Date.now();
+        const entry = hits.get(ip);
+        if (!entry || now > entry.resetAt) {
+            hits.set(ip, { count: 1, resetAt: now + windowMs });
+            return next();
+        }
+        entry.count++;
+        if (entry.count > maxRequests) {
+            return res.status(429).json({
+                error: "Too many requests. Please slow down and try again shortly.",
+            });
+        }
+        next();
+    };
+}
+const paymentLimiter = createRateLimiter(30, 60 * 1000);
+const aiLimiter = createRateLimiter(25, 60 * 1000);
+const reportLimiter = createRateLimiter(20, 60 * 1000);
+const analyticsLimiter = createRateLimiter(120, 60 * 1000);
+const referralLimiter = createRateLimiter(30, 60 * 1000);
+const guestLimiter = createRateLimiter(60, 60 * 1000);
 // API Routes
 app.use('/api/upload', upload_1.default);
 app.use('/api/questions', questions_1.default);
@@ -91,11 +126,15 @@ app.use('/api/processing', processing_1.default);
 app.use('/api/papers', papers_1.default);
 app.use('/api/testseries', testseries_1.default);
 app.use('/api/answers', answer_generation_1.default);
-app.use('/api/reports', reports_1.default);
-app.use('/api/payment', payment_1.default);
-app.use('/api/ai-tests', ai_tests_1.default);
-app.use('/api/ai-chat', ai_chat_1.default);
-app.use('/api/ai', ai_chat_1.default);
+app.use('/api/reports', reportLimiter, reports_1.default);
+app.use('/api/payment', paymentLimiter, payment_1.default);
+app.use('/api/ai-tests', aiLimiter, ai_tests_1.default);
+app.use('/api/ai-chat', aiLimiter, ai_chat_1.default);
+app.use('/api/ai', aiLimiter, ai_chat_1.default);
+app.use('/api/analytics', analyticsLimiter, analytics_1.default);
+app.use('/api/referrals', referralLimiter, referrals_1.default);
+app.use('/api/guest', guestLimiter, guest_session_1.default);
+app.use('/api/growth', growth_1.default);
 // Health check
 app.get('/health', (req, res) => {
     res.json({
@@ -130,13 +169,21 @@ app.use((err, req, res, next) => {
     });
 });
 // Start server
-app.listen(PORT, () => {
-    console.log(`🚀 Server running on port ${PORT}`);
-    console.log(`📝 Environment: ${process.env.NODE_ENV || 'development'}`);
-    console.log(`🔑 VLM Provider: ${process.env.VLM_PROVIDER || 'qwen'}`);
-    console.log(`📁 Upload directory: ${process.env.UPLOAD_DIR || './uploads'}`);
-    console.log(`💾 Database: ${process.env.DB_PATH || './data/questions.db'}`);
-    console.log(`\n✅ Server ready to process PDFs!\n`);
-});
+if (require.main === module) {
+    const envCheck = (0, validate_env_1.validateProductionConfig)();
+    if (!envCheck.valid) {
+        console.error('❌ FATAL: Production configuration validation failed:');
+        envCheck.errors.forEach((e) => console.error(`   - ${e}`));
+        process.exit(1);
+    }
+    app.listen(PORT, () => {
+        console.log(`🚀 Server running on port ${PORT}`);
+        console.log(`📝 Environment: ${process.env.NODE_ENV || 'development'}`);
+        console.log(`🔑 VLM Provider: ${process.env.VLM_PROVIDER || 'qwen'}`);
+        console.log(`📁 Upload directory: ${process.env.UPLOAD_DIR || './uploads'}`);
+        console.log(`💾 Database: ${process.env.DB_PATH || './data/questions.db'}`);
+        console.log(`\n✅ Server ready to process PDFs!\n`);
+    });
+}
 exports.default = app;
 //# sourceMappingURL=index.js.map

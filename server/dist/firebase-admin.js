@@ -4,10 +4,13 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 };
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.getFirebaseAdmin = getFirebaseAdmin;
+exports.setFirestoreDisabledForTesting = setFirestoreDisabledForTesting;
+exports.setLocalSubFileForTesting = setLocalSubFileForTesting;
 exports.getFirestoreAdmin = getFirestoreAdmin;
 exports.getLocalSubscriptions = getLocalSubscriptions;
 exports.saveLocalSubscription = saveLocalSubscription;
 exports.recordBackendSubscription = recordBackendSubscription;
+exports.revokeBackendSubscription = revokeBackendSubscription;
 const app_1 = require("firebase-admin/app");
 const firestore_1 = require("firebase-admin/firestore");
 const path_1 = __importDefault(require("path"));
@@ -74,7 +77,17 @@ function getFirebaseAdmin() {
         return null;
     }
 }
+let firestoreDisabledForTesting = false;
+let localSubFileOverride = null;
+function setFirestoreDisabledForTesting(disabled) {
+    firestoreDisabledForTesting = disabled;
+}
+function setLocalSubFileForTesting(filePath) {
+    localSubFileOverride = filePath;
+}
 function getFirestoreAdmin() {
+    if (firestoreDisabledForTesting)
+        return null;
     try {
         getFirebaseAdmin();
         if (!hasExplicitCredentials || !firestoreDb) {
@@ -86,11 +99,15 @@ function getFirestoreAdmin() {
         return null;
     }
 }
-const LOCAL_SUB_FILE = path_1.default.resolve(process.cwd(), 'data/subscriptions.json');
+const DEFAULT_LOCAL_SUB_FILE = path_1.default.resolve(process.cwd(), 'data/subscriptions.json');
+function getLocalSubFile() {
+    return localSubFileOverride || DEFAULT_LOCAL_SUB_FILE;
+}
 function getLocalSubscriptions() {
     try {
-        if (fs_1.default.existsSync(LOCAL_SUB_FILE)) {
-            return JSON.parse(fs_1.default.readFileSync(LOCAL_SUB_FILE, 'utf8'));
+        const file = getLocalSubFile();
+        if (fs_1.default.existsSync(file)) {
+            return JSON.parse(fs_1.default.readFileSync(file, 'utf8'));
         }
     }
     catch (e) { }
@@ -98,7 +115,8 @@ function getLocalSubscriptions() {
 }
 function saveLocalSubscription(uid, data) {
     try {
-        const dir = path_1.default.dirname(LOCAL_SUB_FILE);
+        const file = getLocalSubFile();
+        const dir = path_1.default.dirname(file);
         if (!fs_1.default.existsSync(dir))
             fs_1.default.mkdirSync(dir, { recursive: true });
         const subs = getLocalSubscriptions();
@@ -109,7 +127,7 @@ function saveLocalSubscription(uid, data) {
             updatedAt: new Date().toISOString(),
             ...data,
         };
-        fs_1.default.writeFileSync(LOCAL_SUB_FILE, JSON.stringify(subs, null, 2), 'utf8');
+        fs_1.default.writeFileSync(file, JSON.stringify(subs, null, 2), 'utf8');
         console.log(`[Subscription Registry] Saved subscription for ${uid} to local disk`);
     }
     catch (e) {
@@ -135,6 +153,7 @@ async function recordBackendSubscription({ uid, orderId, amount, currency = 'INR
             periodDays,
             planId,
             planName,
+            currentPeriodEnd: periodEnd,
             expiresAt,
         });
         console.log(`[Subscription Registry] Active subscription recorded for UID: ${uid}, Order: ${orderId}`);
@@ -191,7 +210,59 @@ async function recordBackendSubscription({ uid, orderId, amount, currency = 'INR
     }
     catch (err) {
         console.error(`[Firebase Admin] Error writing subscription:`, err);
+        return false;
+    }
+}
+/**
+ * Revokes an active subscription when an order is refunded or charged back,
+ * only if the stored subscription belongs to the refunded orderId.
+ */
+async function revokeBackendSubscription(uid, orderId, reason = 'refunded') {
+    try {
+        const subs = getLocalSubscriptions();
+        if (subs[uid] && subs[uid].orderId === orderId) {
+            subs[uid] = {
+                ...subs[uid],
+                isSubscribed: false,
+                status: reason,
+                revokedAt: new Date().toISOString(),
+                updatedAt: new Date().toISOString(),
+            };
+            const file = getLocalSubFile();
+            const dir = path_1.default.dirname(file);
+            if (!fs_1.default.existsSync(dir))
+                fs_1.default.mkdirSync(dir, { recursive: true });
+            fs_1.default.writeFileSync(file, JSON.stringify(subs, null, 2), 'utf8');
+        }
+        const db = getFirestoreAdmin();
+        if (db) {
+            await db.runTransaction(async (tx) => {
+                const subRef = db.doc(`subscriptions/${uid}`);
+                const userRef = db.doc(`users/${uid}`);
+                // All reads must happen before any writes in Firestore transactions
+                const [subSnap, userSnap] = await Promise.all([tx.get(subRef), tx.get(userRef)]);
+                if (subSnap.exists && subSnap.data()?.orderId === orderId) {
+                    tx.set(subRef, {
+                        isSubscribed: false,
+                        status: reason,
+                        revokedAt: firestore_1.FieldValue.serverTimestamp(),
+                        updatedAt: firestore_1.FieldValue.serverTimestamp(),
+                    }, { merge: true });
+                }
+                if (userSnap.exists && userSnap.data()?.subscriptionOrderId === orderId) {
+                    tx.set(userRef, {
+                        isSubscribed: false,
+                        subscriptionStatus: reason,
+                        updatedAt: firestore_1.FieldValue.serverTimestamp(),
+                    }, { merge: true });
+                }
+            });
+        }
         return true;
+    }
+    catch (err) {
+        console.error('[Firebase Admin] Error revoking subscription:', err);
+        return false;
     }
 }
 //# sourceMappingURL=firebase-admin.js.map
