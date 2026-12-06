@@ -145,6 +145,7 @@ export async function trackFunnelEvent(
 
 export async function fetchAnalyticsSummary(days = 30): Promise<any> {
   const headers: Record<string, string> = {};
+  await auth.authStateReady?.().catch(() => {});
   const idToken = await auth.currentUser?.getIdToken().catch(() => null);
   if (idToken) {
     headers.Authorization = `Bearer ${idToken}`;

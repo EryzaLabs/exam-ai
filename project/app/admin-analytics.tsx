@@ -13,6 +13,7 @@ import { ArrowLeft, BarChart2, RefreshCw, TrendingUp, Users, IndianRupee, Check,
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import { fetchAnalyticsSummary } from '@/services/analytics-service';
 import { auth } from '@/services/firebaseConfig';
+import { useAuth } from '@/context/auth-context';
 import AppShell from '@/components/chalkboard/AppShell';
 import Card from '@/components/chalkboard/Card';
 import Chip from '@/components/chalkboard/Chip';
@@ -22,6 +23,7 @@ const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/a
 
 export default function AdminAnalyticsScreen() {
   const { colors, typography } = useChalkboardTheme();
+  const { user, isLoading: authLoading } = useAuth();
   const [days, setDays] = useState<7 | 30 | 90>(30);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -36,6 +38,7 @@ export default function AdminAnalyticsScreen() {
       const res = await fetchAnalyticsSummary(days);
       setData(res);
 
+      await auth.authStateReady?.().catch(() => {});
       const idToken = await auth.currentUser?.getIdToken().catch(() => null);
       if (idToken) {
         const claimsRes = await fetch(`${API_BASE_URL}/payment/manual-claims`, {
@@ -74,8 +77,10 @@ export default function AdminAnalyticsScreen() {
   };
 
   useEffect(() => {
-    loadSummary();
-  }, [loadSummary]);
+    if (!authLoading) {
+      loadSummary();
+    }
+  }, [authLoading, user?.uid, loadSummary]);
 
   const fmtPct = (v: number | null | undefined) =>
     typeof v === 'number' ? `${v}%` : 'Unavailable';
