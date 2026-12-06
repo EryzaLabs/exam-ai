@@ -174,6 +174,11 @@ export default function PremiumScreen() {
   const [couponLoading, setCouponLoading] = useState(false);
   const [couponError, setCouponError] = useState('');
   const [couponSuccess, setCouponSuccess] = useState('');
+  const [statusNotice, setStatusNotice] = useState<{
+    title: string;
+    message: string;
+    type: 'success' | 'error' | 'info';
+  } | null>(null);
 
   const revalidateCouponForPlan = async (code: string, planId: string, basePrice: number) => {
     try {
@@ -320,18 +325,22 @@ export default function PremiumScreen() {
           }
           await refreshSubscription();
           setLocalSubscribed(true);
-          const msg = data.message || `🎉 Coupon '${appliedCoupon.code}' applied! ${selectedPlan.name} activated.`;
-          if (Platform.OS === 'web') {
-            window.alert(msg);
-          } else {
-            alert(msg);
-          }
+          const msg = data.message || `Coupon '${appliedCoupon.code}' applied! ${selectedPlan.name} activated.`;
+          setStatusNotice({ title: 'Pass Activated', message: msg, type: 'success' });
         } else {
-          alert(data.error || 'Failed to redeem coupon code');
+          setStatusNotice({
+            title: 'Coupon Error',
+            message: data.error || 'Failed to redeem coupon code',
+            type: 'error',
+          });
         }
       } catch (err: any) {
         console.error('Error redeeming coupon:', err);
-        alert('Failed to redeem coupon. Please try again.');
+        setStatusNotice({
+          title: 'Coupon Error',
+          message: 'Failed to redeem coupon. Please try again.',
+          type: 'error',
+        });
       } finally {
         setLoading(false);
       }
@@ -372,12 +381,12 @@ export default function PremiumScreen() {
           await refreshSubscription();
           setLocalSubscribed(true);
           setLoading(false);
-          const successMsg = `🎉 Congratulations! Your ${selectedPlan.name} is now active. All UPSC Principal Mock Tests and AI Analytics are unlocked!`;
-          if (Platform.OS === 'web') {
-            window.alert(successMsg);
-          } else {
-            alert(successMsg);
-          }
+          const successMsg = `Congratulations! Your ${selectedPlan.name} is now active. All Mock Tests and AI Analytics are unlocked!`;
+          setStatusNotice({
+            title: 'Payment Successful',
+            message: successMsg,
+            type: 'success',
+          });
         } catch (e) {
           console.error('Error in subscription callback:', e);
         }
@@ -390,12 +399,11 @@ export default function PremiumScreen() {
           amount: finalAmount,
         }).catch(() => {});
         if (!/cancel/i.test(error || '')) {
-          const errMsg = `Payment could not be completed: ${error}`;
-          if (Platform.OS === 'web') {
-            window.alert(errMsg);
-          } else {
-            alert(errMsg);
-          }
+          setStatusNotice({
+            title: 'Payment Incomplete',
+            message: error || 'Payment could not be completed. Please try again.',
+            type: 'error',
+          });
         }
       },
 
@@ -1441,6 +1449,7 @@ export default function PremiumScreen() {
   const renderPhoneModal = () => {
     const isCleanPhoneValid = phoneNumber.replace(/\D/g, '').length === 10;
     return (
+      <>
       <Modal
         visible={showPhoneModal}
         transparent
@@ -1523,6 +1532,47 @@ export default function PremiumScreen() {
           </View>
         </View>
       </Modal>
+
+      <Modal
+        visible={Boolean(statusNotice)}
+        transparent
+        animationType="fade"
+        onRequestClose={() => setStatusNotice(null)}
+      >
+        <View style={styles.modalOverlay}>
+          <View style={styles.modalContent}>
+            <View
+              style={[
+                styles.modalHeaderIcon,
+                statusNotice?.type === 'success'
+                  ? { backgroundColor: '#DCFCE7' }
+                  : statusNotice?.type === 'error'
+                  ? { backgroundColor: '#FEE2E2' }
+                  : undefined,
+              ]}
+            >
+              {statusNotice?.type === 'success' ? (
+                <CheckCircle2 size={24} color="#16A34A" />
+              ) : (
+                <ShieldCheck
+                  size={24}
+                  color={statusNotice?.type === 'error' ? '#DC2626' : '#1D4ED8'}
+                />
+              )}
+            </View>
+            <Text style={styles.modalTitle}>{statusNotice?.title}</Text>
+            <Text style={styles.modalSubtitle}>{statusNotice?.message}</Text>
+            <TouchableOpacity
+              style={styles.modalSubmitBtn}
+              onPress={() => setStatusNotice(null)}
+              activeOpacity={0.88}
+            >
+              <Text style={styles.modalSubmitBtnText}>Continue</Text>
+            </TouchableOpacity>
+          </View>
+        </View>
+      </Modal>
+    </>
     );
   };
 
@@ -1614,11 +1664,13 @@ export default function PremiumScreen() {
         </View>
         <TouchableOpacity
           style={styles.mobileHelpBtn}
-          onPress={() => {
-            const msg = 'Contact Support: support@exam-ai.com';
-            if (Platform.OS === 'web') window.alert(msg);
-            else alert(msg);
-          }}
+          onPress={() =>
+            setStatusNotice({
+              title: 'Support',
+              message: 'Contact Support: support@exam-ai.com',
+              type: 'info',
+            })
+          }
         >
           <Text style={styles.mobileHelpText}>Help</Text>
         </TouchableOpacity>
