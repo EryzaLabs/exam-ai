@@ -389,7 +389,7 @@ export default function PremiumScreen() {
           planId: selectedPlan.id,
           amount: finalAmount,
         }).catch(() => {});
-        if (error !== 'Payment cancelled by user') {
+        if (!/cancel/i.test(error || '')) {
           const errMsg = `Payment could not be completed: ${error}`;
           if (Platform.OS === 'web') {
             window.alert(errMsg);

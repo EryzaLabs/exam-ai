@@ -9,7 +9,7 @@ import {
   Platform,
   Alert,
 } from 'react-native';
-import { Check, ShieldCheck, Zap, ArrowRight, Tag, X } from 'lucide-react-native';
+import { Check, ShieldCheck, Zap, ArrowRight, Tag, X, AlertCircle } from 'lucide-react-native';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import { initiatePayment } from '@/utils/cashfree';
 import { useAuth } from '@/context/auth-context';
@@ -49,6 +49,10 @@ export default function OfferCard({
   const [couponInput, setCouponInput] = useState('');
   const [couponLoading, setCouponLoading] = useState(false);
   const [couponError, setCouponError] = useState<string | null>(null);
+  const [statusBanner, setStatusBanner] = useState<{
+    type: 'success' | 'error' | 'info';
+    text: string;
+  } | null>(null);
   const [appliedCoupon, setAppliedCoupon] = useState<{
     code: string;
     finalAmount: number;
@@ -109,6 +113,7 @@ export default function OfferCard({
 
     if (appliedCoupon?.isFree || effectivePrice <= 0) {
       setLoading(true);
+      setStatusBanner(null);
       try {
         const headers: Record<string, string> = { 'Content-Type': 'application/json' };
         const idToken = await auth.currentUser?.getIdToken().catch(() => null);
@@ -125,17 +130,22 @@ export default function OfferCard({
         });
         const data = await res.json().catch(() => ({}));
         if (res.ok && data.success) {
-          const msg = data.message || 'Pass activated!';
-          if (Platform.OS === 'web') window.alert(msg);
-          else Alert.alert('Pass Activated', msg);
+          setStatusBanner({
+            type: 'success',
+            text: data.message || 'Pass activated! You now have full access.',
+          });
           if (onSuccessPurchase) onSuccessPurchase();
         } else {
-          const errMsg = data.error || 'Failed to redeem coupon';
-          if (Platform.OS === 'web') window.alert(errMsg);
-          else Alert.alert('Coupon Error', errMsg);
+          setStatusBanner({
+            type: 'error',
+            text: data.error || 'Failed to redeem coupon.',
+          });
         }
       } catch (e: any) {
-        if (Platform.OS === 'web') window.alert(e?.message || 'Failed to redeem coupon');
+        setStatusBanner({
+          type: 'error',
+          text: e?.message || 'Failed to redeem coupon.',
+        });
       } finally {
         setLoading(false);
       }
@@ -143,26 +153,33 @@ export default function OfferCard({
     }
 
     setLoading(true);
+    setStatusBanner(null);
 
     try {
       await initiatePayment(
         () => {
           setLoading(false);
-          if (Platform.OS === 'web') {
-            window.alert('Payment successful! Your series pass is now active.');
-          } else {
-            Alert.alert('Payment Successful', 'Your series pass is now active.');
-          }
+          setStatusBanner({
+            type: 'success',
+            text: 'Payment successful! Your series pass is now active.',
+          });
           if (onSuccessPurchase) onSuccessPurchase();
         },
         (errorMsg) => {
           setLoading(false);
-          console.error('Payment failed:', errorMsg);
-          if (Platform.OS === 'web') {
-            window.alert(`Payment could not be completed: ${errorMsg}`);
-          } else {
-            Alert.alert('Payment Incomplete', errorMsg);
+          const isCancelled = /cancel/i.test(errorMsg || '');
+          if (isCancelled) {
+            setStatusBanner({
+              type: 'info',
+              text: 'Checkout closed. You can complete your purchase anytime.',
+            });
+            return;
           }
+          console.error('Payment failed:', errorMsg);
+          setStatusBanner({
+            type: 'error',
+            text: errorMsg || 'Payment could not be completed. Please try again.',
+          });
         },
         {
           userId: user?.uid,
@@ -382,6 +399,56 @@ export default function OfferCard({
                 </Text>
               </TouchableOpacity>
             )}
+          </View>
+        )}
+
+        {/* Inline Payment Status Banner */}
+        {statusBanner && (
+          <View
+            style={{
+              flexDirection: 'row',
+              alignItems: 'center',
+              gap: 8,
+              paddingHorizontal: 12,
+              paddingVertical: 10,
+              marginBottom: 14,
+              borderWidth: 1,
+              borderRadius: radii.button,
+              borderColor:
+                statusBanner.type === 'success'
+                  ? colors.success
+                  : statusBanner.type === 'error'
+                  ? colors.danger
+                  : colors.line,
+              backgroundColor:
+                statusBanner.type === 'success'
+                  ? colors.successBg
+                  : statusBanner.type === 'error'
+                  ? colors.dangerBg
+                  : colors.surface2,
+            }}
+          >
+            {statusBanner.type === 'success' ? (
+              <Check size={15} color={colors.success} />
+            ) : (
+              <AlertCircle
+                size={15}
+                color={statusBanner.type === 'error' ? colors.danger : colors.muted}
+              />
+            )}
+            <Text
+              style={{
+                flex: 1,
+                fontSize: 12.5,
+                fontWeight: '600',
+                color: statusBanner.type === 'error' ? colors.danger : colors.text,
+              }}
+            >
+              {statusBanner.text}
+            </Text>
+            <TouchableOpacity onPress={() => setStatusBanner(null)} hitSlop={8}>
+              <X size={14} color={colors.muted} />
+            </TouchableOpacity>
           </View>
         )}
 
