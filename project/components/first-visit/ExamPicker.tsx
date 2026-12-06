@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   View,
   Text,
@@ -9,9 +9,10 @@ import {
 } from 'react-native';
 import { router } from 'expo-router';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { ChevronRight, Sparkles, BookOpen, GraduationCap, School } from 'lucide-react-native';
+import { ChevronRight, Sparkles, BookOpen, GraduationCap, School, Play } from 'lucide-react-native';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import { trackFunnelEvent } from '@/services/analytics-service';
+import { SSCCGLService } from '@/services/ssc-cgl-service';
 import FirstVisitHeader from './FirstVisitHeader';
 
 export interface ExamCardItem {
@@ -62,6 +63,31 @@ export const FIRST_VISIT_EXAM_STORAGE_KEY = '@astra_first_visit_exam';
 
 export default function ExamPicker() {
   const { colors, typography, radii } = useChalkboardTheme();
+  const [sampleMocks, setSampleMocks] = useState<any[]>([
+    {
+      id: 'full_mocks/mock_test_1.json',
+      testId: 'full_mocks/mock_test_1.json',
+      filename: 'full_mocks/mock_test_1.json',
+      title: 'UPSC Principal Full Mock Test 01',
+    },
+    {
+      id: 'full_mocks/mock_test_2.json',
+      testId: 'full_mocks/mock_test_2.json',
+      filename: 'full_mocks/mock_test_2.json',
+      title: 'UPSC Principal Full Mock Test 02',
+    },
+  ]);
+
+  useEffect(() => {
+    SSCCGLService.fetchPapersList()
+      .then((list) => {
+        if (!Array.isArray(list) || list.length === 0) return;
+        const full = list.filter((p: any) => p.filename?.includes('full_mocks/'));
+        const picked = (full.length >= 2 ? full : list).slice(0, 2);
+        if (picked.length > 0) setSampleMocks(picked);
+      })
+      .catch(() => {});
+  }, []);
 
   useEffect(() => {
     trackFunnelEvent('landing_page_view', { exam_category: 'all' }).catch(() => {});
@@ -192,6 +218,84 @@ export default function ExamPicker() {
               Official CBT pattern · Real previous year papers · In-depth bilingual explanations
             </Text>
           </View>
+
+          {/* 2 Free Sample Mock Tests */}
+          <View style={styles.sampleSection}>
+            <Text
+              style={[
+                styles.sampleHeading,
+                {
+                  color: colors.text,
+                  fontFamily: Platform.OS === 'web' ? typography.headingFamily : undefined,
+                },
+              ]}
+            >
+              Try 2 Free Full Mock Tests
+            </Text>
+            <Text style={[styles.sampleSub, { color: colors.muted }]}>
+              Experience the real CBT interface before signing up.
+            </Text>
+            <View style={styles.sampleList}>
+              {sampleMocks.map((paper, idx) => (
+                <TouchableOpacity
+                  key={paper.filename || paper.id || idx}
+                  style={[
+                    styles.sampleCard,
+                    {
+                      backgroundColor: colors.surface,
+                      borderColor: colors.line,
+                      borderRadius: radii.card,
+                    },
+                  ]}
+                  onPress={() =>
+                    router.push({
+                      pathname: '/test-instructions',
+                      params: {
+                        testId: paper.testId || paper.id,
+                        filename: paper.filename,
+                      },
+                    } as any)
+                  }
+                  activeOpacity={0.75}
+                >
+                  <View style={{ flex: 1, gap: 4 }}>
+                    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+                      <View
+                        style={[
+                          styles.freeBadge,
+                          { backgroundColor: colors.successBg, borderColor: colors.success },
+                        ]}
+                      >
+                        <Text style={[styles.freeBadgeText, { color: colors.success }]}>
+                          FREE MOCK #{idx + 1}
+                        </Text>
+                      </View>
+                      <Text style={{ fontSize: 12, color: colors.muted }}>
+                        {paper.totalQuestions || 120} Questions · Full CBT
+                      </Text>
+                    </View>
+                    <Text
+                      style={{ fontSize: 15, fontWeight: '700', color: colors.text }}
+                      numberOfLines={1}
+                    >
+                      {paper.title}
+                    </Text>
+                  </View>
+                  <View
+                    style={[
+                      styles.sampleStartBtn,
+                      { backgroundColor: colors.accent, borderRadius: radii.button },
+                    ]}
+                  >
+                    <Play size={13} color={colors.accentText} fill={colors.accentText} />
+                    <Text style={{ fontSize: 13, fontWeight: '700', color: colors.accentText }}>
+                      Start
+                    </Text>
+                  </View>
+                </TouchableOpacity>
+              ))}
+            </View>
+          </View>
         </View>
       </ScrollView>
     </View>
@@ -301,5 +405,35 @@ const styles = StyleSheet.create({
     fontSize: 12,
     fontWeight: '500',
     textAlign: 'center',
+  },
+  sampleSection: {
+    marginTop: 28,
+    gap: 6,
+  },
+  sampleHeading: {
+    fontSize: 20,
+    fontWeight: '700',
+    letterSpacing: -0.3,
+  },
+  sampleSub: {
+    fontSize: 13.5,
+    marginBottom: 8,
+  },
+  sampleList: {
+    gap: 10,
+  },
+  sampleCard: {
+    borderWidth: 1,
+    padding: 16,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+  },
+  sampleStartBtn: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    paddingHorizontal: 14,
+    paddingVertical: 9,
   },
 });

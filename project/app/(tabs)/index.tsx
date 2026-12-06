@@ -68,6 +68,7 @@ export default function HomeScreen() {
   const [activeTests, setActiveTests] = useState<SavedTestState[]>([]);
   const [testHistory, setTestHistory] = useState<TestResult[]>([]);
   const [profile, setProfile] = useState<any>(null);
+  const [catalogPapers, setCatalogPapers] = useState<any[]>([]);
 
   const loadData = useCallback(async () => {
     if (authLoading) {
@@ -98,13 +99,17 @@ export default function HomeScreen() {
       }
 
       // 2. Logged-in user data
-      const userProfile = await UserService.getUserProfile(user.uid);
-      const history = await TestProgressService.getTestHistory();
-      const saved = await TestProgressService.getSavedTests();
+      const [userProfile, history, saved, papersList] = await Promise.all([
+        UserService.getUserProfile(user.uid),
+        TestProgressService.getTestHistory(),
+        TestProgressService.getSavedTests(),
+        SSCCGLService.fetchPapersList().catch(() => []),
+      ]);
 
       setProfile(userProfile);
       setTestHistory(history || []);
       setActiveTests(saved || []);
+      if (Array.isArray(papersList)) setCatalogPapers(papersList);
       setShowFirstVisitPicker(false);
 
       const done = await hasCompletedWalkthrough();
@@ -393,6 +398,59 @@ export default function HomeScreen() {
                       onPress={() => router.push('/test-list')}
                     />
                   </View>
+
+                  {/* 2 Free Sample Mock Tests directly on Home for new users */}
+                  {(() => {
+                    const filtered = catalogPapers.filter((p: any) => {
+                      if (examMode === 'pgt') return p.series === 'pgt' || p.filename?.includes('pgt');
+                      if (examMode === 'tgt') return p.series === 'tgt' || p.filename?.includes('tgt');
+                      return p.filename?.includes('full_mocks/') || p.series === 'upsc';
+                    });
+                    const mocks = (filtered.length >= 2 ? filtered : catalogPapers).slice(0, 2);
+                    if (mocks.length === 0) return null;
+                    return (
+                      <View style={{ marginTop: 14, gap: 10 }}>
+                        <Text style={{ fontSize: 13.5, fontWeight: '700', color: colors.text }}>
+                          {t('2 Free Sample Mock Tests', '2 मुफ़्त सैंपल मॉक टेस्ट')}
+                        </Text>
+                        {mocks.map((paper: any, idx: number) => (
+                          <Card key={paper.filename || paper.id || idx} style={{ padding: 14 }}>
+                            <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+                              <View style={{ flex: 1, gap: 4 }}>
+                                <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+                                  <Pill label={`FREE MOCK #${idx + 1}`} variant="success" />
+                                  <Text style={{ fontSize: 12, color: colors.muted }}>
+                                    {paper.totalQuestions || 120} Qs · Full CBT
+                                  </Text>
+                                </View>
+                                <Text
+                                  style={{ fontSize: 14.5, fontWeight: '700', color: colors.text }}
+                                  numberOfLines={1}
+                                >
+                                  {paper.title}
+                                </Text>
+                              </View>
+                              <Button
+                                title={t('Start', 'शुरू करें')}
+                                variant="primary"
+                                size="sm"
+                                onPress={() =>
+                                  router.push({
+                                    pathname: '/test-instructions',
+                                    params: {
+                                      testId: paper.testId || paper.id,
+                                      filename: paper.filename,
+                                    },
+                                  } as any)
+                                }
+                                icon={<Play size={12} color={colors.accentText} />}
+                              />
+                            </View>
+                          </Card>
+                        ))}
+                      </View>
+                    );
+                  })()}
                 </View>
 
                 {/* Single Offer Card */}
