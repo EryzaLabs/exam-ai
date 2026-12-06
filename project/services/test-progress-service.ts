@@ -49,6 +49,8 @@ export interface TestResult extends TestAnalytics {
 
 const getUserScope = (): string => auth.currentUser?.uid || 'guest';
 
+const safeDocId = (id: string) => String(id).replace(/\//g, '__');
+
 export const TestProgressService = {
   getScopedActiveKey(id: string): string {
     return `@active_test_${getUserScope()}_${id}`;
@@ -141,7 +143,7 @@ export const TestProgressService = {
       // 3. Sync to Firestore if authenticated
       const user = auth.currentUser;
       if (user) {
-        const docRef = doc(db, 'users', user.uid, 'active_tests', state.testId);
+        const docRef = doc(db, 'users', user.uid, 'active_tests', safeDocId(state.testId));
         await setDoc(docRef, cleanState);
       }
     } catch (e) {
@@ -175,7 +177,7 @@ export const TestProgressService = {
       const user = auth.currentUser;
       if (user) {
         try {
-          const docRef = doc(db, 'users', user.uid, 'active_tests', testId);
+          const docRef = doc(db, 'users', user.uid, 'active_tests', safeDocId(testId));
           const docSnap = await getDoc(docRef);
           if (docSnap.exists()) {
             return docSnap.data() as SavedTestState;
@@ -221,7 +223,7 @@ export const TestProgressService = {
       // 3. Remove from Firestore
       const user = auth.currentUser;
       if (user) {
-        const docRef = doc(db, 'users', user.uid, 'active_tests', testId);
+        const docRef = doc(db, 'users', user.uid, 'active_tests', safeDocId(testId));
         await deleteDoc(docRef);
       }
     } catch (e) {
@@ -310,7 +312,7 @@ export const TestProgressService = {
       const user = auth.currentUser;
       if (user) {
         try {
-          const docRef = doc(db, 'users', user.uid, 'history', result.attemptId);
+          const docRef = doc(db, 'users', user.uid, 'history', safeDocId(result.attemptId));
           await setDoc(docRef, cleanResult);
 
           // Calculate total attempted from section analytics
@@ -387,7 +389,7 @@ export const TestProgressService = {
       // 2. Check Firestore
       const user = auth.currentUser;
       if (user) {
-        const docRef = doc(db, 'users', user.uid, 'history', attemptId);
+        const docRef = doc(db, 'users', user.uid, 'history', safeDocId(attemptId));
         const docSnap = await getDoc(docRef);
         if (docSnap.exists()) {
           return docSnap.data() as TestResult;
@@ -435,7 +437,7 @@ export const TestProgressService = {
 
       console.log(`Updating answer status for attemptId: ${attemptId} to ${status}`);
       
-      const docRef = doc(db, 'users', user.uid, 'history', attemptId);
+      const docRef = doc(db, 'users', user.uid, 'history', safeDocId(attemptId));
       const updateData: any = { 
         answerGenerationStatus: status,
         lastUpdated: Date.now()
@@ -476,7 +478,7 @@ export const TestProgressService = {
       // This would need to fetch the user's answers and compare with AI answers
       // For now, just update the status
       
-      const docRef = doc(db, 'users', user.uid, 'history', attemptId);
+      const docRef = doc(db, 'users', user.uid, 'history', safeDocId(attemptId));
       const updateData = {
         evaluationStatus: 'completed',
         answerGenerationStatus: 'completed',
