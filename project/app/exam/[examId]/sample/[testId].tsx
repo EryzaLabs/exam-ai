@@ -160,21 +160,54 @@ export default function SampleTestScreen() {
           if (!isCancelled) {
             setQuestions(questionSlice);
           }
-        }
 
-        // 2. Check saved state in AsyncStorage
-        try {
-          const savedRaw = await AsyncStorage.getItem(storageKey);
-          if (savedRaw) {
-            const savedState = JSON.parse(savedRaw);
-            if (savedState?.answers) {
-              setUserAnswers(savedState.answers);
+          // 2. Check saved state in AsyncStorage
+          try {
+            const savedRaw = await AsyncStorage.getItem(storageKey);
+            if (savedRaw) {
+              const savedState = JSON.parse(savedRaw);
+              if (savedState?.answers) {
+                setUserAnswers(savedState.answers);
+              }
+              if (savedState?.completed) {
+                if (Array.isArray(savedState.gradedQuestions) && savedState.gradedQuestions.length > 0) {
+                  if (!isCancelled) setQuestions(savedState.gradedQuestions);
+                } else {
+                  // Older completion without saved keys: fetch authoritative answers/explanations from server
+                  const grade = await SSCCGLService.submitPaperToServer({
+                    filename: filename || undefined,
+                    testId,
+                    answers: questionSlice.map((q, idx) => ({
+                      questionId: q.id,
+                      selectedOption:
+                        savedState.answers?.[idx] !== undefined ? savedState.answers[idx] : null,
+                    })),
+                  });
+                  if (grade?.success && Array.isArray(grade.gradedAnswers) && !isCancelled) {
+                    const gradedByQId = new Map<string, any>(
+                      grade.gradedAnswers.map((g: any) => [String(g.questionId), g])
+                    );
+                    setQuestions(
+                      questionSlice.map((q) => {
+                        const g = gradedByQId.get(String(q.id));
+                        if (!g) return q;
+                        return {
+                          ...q,
+                          correctAnswerIndex: g.correctAnswerIndex,
+                          explanation:
+                            g.explanation?.english ||
+                            g.explanation?.hindi ||
+                            q.explanation,
+                        };
+                      })
+                    );
+                  }
+                }
+                if (!isCancelled) setIsCompleted(true);
+              }
             }
-            if (savedState?.completed) {
-              setIsCompleted(true);
-            }
-          }
-        } catch {}
+          } catch {}
+        }
       } catch (err) {
         console.error('Failed to load sample test:', err);
       } finally {
@@ -206,24 +239,24 @@ export default function SampleTestScreen() {
         })),
       });
 
+      let updatedQuestions = questions;
       if (serverGrade?.success && Array.isArray(serverGrade.gradedAnswers)) {
         const gradedByQId = new Map<string, any>(
           serverGrade.gradedAnswers.map((g: any) => [String(g.questionId), g])
         );
-        setQuestions((prev) =>
-          prev.map((q) => {
-            const g = gradedByQId.get(String(q.id));
-            if (!g) return q;
-            return {
-              ...q,
-              correctAnswerIndex: g.correctAnswerIndex,
-              explanation:
-                g.explanation?.english ||
-                g.explanation?.hindi ||
-                q.explanation,
-            };
-          })
-        );
+        updatedQuestions = questions.map((q) => {
+          const g = gradedByQId.get(String(q.id));
+          if (!g) return q;
+          return {
+            ...q,
+            correctAnswerIndex: g.correctAnswerIndex,
+            explanation:
+              g.explanation?.english ||
+              g.explanation?.hindi ||
+              q.explanation,
+          };
+        });
+        setQuestions(updatedQuestions);
       }
 
       setIsCompleted(true);
@@ -232,16 +265,17 @@ export default function SampleTestScreen() {
         await AsyncStorage.setItem(
           storageKey,
           JSON.stringify({
-            currentIndex: questions.length - 1,
+            currentIndex: Math.max(0, updatedQuestions.length - 1),
             answers: finalAnswers,
             completed: true,
+            gradedQuestions: updatedQuestions,
           })
         );
       } catch (e) {
         console.warn('Failed to save completion state:', e);
       }
     },
-    [storageKey, questions.length]
+    [storageKey, questions, resolvedFilename, examId, testId]
   );
 
   // Retake handler
