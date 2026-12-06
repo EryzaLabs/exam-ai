@@ -28,6 +28,7 @@ import {
   BookOpen,
   BarChart2,
   Share2,
+  Globe,
 } from 'lucide-react-native';
 import { shareScoreOnWhatsApp } from '@/utils/whatsapp-share';
 import SSCCGLService, {
@@ -40,6 +41,7 @@ import { addBookmark, buildBookmarkPayload } from '@/services/bookmark-service';
 import { useAuth } from '@/context/auth-context';
 import { useSub } from '@/context/subscription-context';
 import { useExam } from '@/context/exam-context';
+import { useLanguage } from '@/context/language-context';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import {
   extractTestTopicAndSubject,
@@ -75,6 +77,7 @@ export default function TestResultScreen() {
   const { user } = useAuth();
   const { isSubscribed } = useSub();
   const { examMode } = useExam();
+  const { testLanguage } = useLanguage();
 
   const [loading, setLoading] = useState(true);
   const [result, setResult] = useState<TestResult | null>(null);
@@ -84,6 +87,9 @@ export default function TestResultScreen() {
   >('all');
   const [bookmarkedSet, setBookmarkedSet] = useState<Set<string>>(new Set());
   const [resultViewMode, setResultViewMode] = useState<'solutions' | 'topics'>('solutions');
+  const [reviewLang, setReviewLang] = useState<'english' | 'hindi'>(
+    testLanguage === 'hindi' ? 'hindi' : 'english'
+  );
 
   // Load analytics & paper
   useEffect(() => {
@@ -654,20 +660,45 @@ export default function TestResultScreen() {
               </TouchableOpacity>
             )}
 
-            <Text
-              style={[
-                styles.sectionHeading,
-                {
-                  color: colors.text,
-                  fontFamily: Platform.OS === 'web' ? typography.headingFamily : undefined,
-                },
-              ]}
-            >
-              Review Solutions & Explanations
-            </Text>
-            <Text style={[styles.sectionSub, { color: colors.muted }]}>
-              Study the official derivations and use "Ask AI" to resolve doubts on difficult questions.
-            </Text>
+            <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 12, flexWrap: 'wrap' }}>
+              <View style={{ flex: 1, minWidth: 200 }}>
+                <Text
+                  style={[
+                    styles.sectionHeading,
+                    {
+                      color: colors.text,
+                      fontFamily: Platform.OS === 'web' ? typography.headingFamily : undefined,
+                    },
+                  ]}
+                >
+                  Review Solutions & Explanations
+                </Text>
+                <Text style={[styles.sectionSub, { color: colors.muted }]}>
+                  Study the official derivations and use "Ask AI" to resolve doubts on difficult questions.
+                </Text>
+              </View>
+
+              <TouchableOpacity
+                onPress={() => setReviewLang((prev) => (prev === 'english' ? 'hindi' : 'english'))}
+                activeOpacity={0.75}
+                style={{
+                  flexDirection: 'row',
+                  alignItems: 'center',
+                  gap: 6,
+                  paddingHorizontal: 12,
+                  paddingVertical: 8,
+                  borderRadius: radii.button,
+                  borderWidth: 1,
+                  borderColor: colors.line,
+                  backgroundColor: colors.surface,
+                }}
+              >
+                <Globe size={14} color={colors.accent} />
+                <Text style={{ fontSize: 12.5, fontWeight: '700', color: colors.text }}>
+                  {reviewLang === 'english' ? 'English · हिंदी में देखें' : 'हिंदी · View in English'}
+                </Text>
+              </TouchableOpacity>
+            </View>
 
           {isLegacyPaperMismatch ? (
             <Card style={{ marginTop: 14, padding: 16 }}>
@@ -724,8 +755,16 @@ export default function TestResultScreen() {
               const exp =
                 typeof q.explanation === 'string'
                   ? q.explanation
-                  : q.explanation?.english ||
+                  : (reviewLang === 'hindi'
+                      ? q.explanation?.hindi || q.explanation?.english
+                      : q.explanation?.english || q.explanation?.hindi) ||
                     'Official answer key derivation and rationale.';
+              const displayQuestion =
+                reviewLang === 'hindi' && q.questionTextHindi ? q.questionTextHindi : q.questionText;
+              const displayOptions =
+                reviewLang === 'hindi' && q.optionsHindi && q.optionsHindi.length > 0
+                  ? q.optionsHindi
+                  : q.options;
 
               return (
                 <Card key={q.id} style={styles.reviewQuestionCard}>
@@ -814,12 +853,12 @@ export default function TestResultScreen() {
                       },
                     ]}
                   >
-                    {cleanHtml(q.questionText)}
+                    {cleanHtml(displayQuestion)}
                   </Text>
 
                   {/* Options */}
                   <View style={styles.reviewOptionsList}>
-                    {q.options.map((opt, optIdx) => {
+                    {displayOptions.map((opt, optIdx) => {
                       const letter = String.fromCharCode(65 + optIdx);
                       const isCorrect = optIdx === q.correctAnswerIndex;
                       const isUserChoice = optIdx === q.selectedOption;
