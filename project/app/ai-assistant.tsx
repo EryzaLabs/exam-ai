@@ -23,10 +23,11 @@ import {
 } from '@/services/ai-assistant-service';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useDashboardData } from '@/hooks/useDashboardData';
+import { useAuth } from '@/context/auth-context';
 import { useTheme } from '@/context/theme-context';
 import MarkdownText from '@/components/MarkdownText';
 
-const CHAT_HISTORY_KEY = '@vidya_chat_history';
+const CHAT_HISTORY_KEY_PREFIX = '@vidya_chat_history';
 
 interface Message extends ChatMessage {
   id: string;
@@ -42,16 +43,21 @@ const QUICK_ACTIONS = [
 
 export default function AIAssistantScreen() {
   const { dashboardStats, performance } = useDashboardData();
+  const { user } = useAuth();
   const { isDark, colors } = useTheme();
   const [messages, setMessages] = useState<Message[]>([]);
   const [inputText, setInputText] = useState('');
   const [isLoading, setIsLoading] = useState(false);
   const scrollViewRef = useRef<ScrollView>(null);
+  const loadedHistoryKeyRef = useRef<string | null>(null);
+  const chatHistoryKey = `${CHAT_HISTORY_KEY_PREFIX}_${user?.uid || 'guest'}`;
 
   useEffect(() => {
+    let cancelled = false;
     const loadHistory = async () => {
       try {
-        const saved = await AsyncStorage.getItem(CHAT_HISTORY_KEY);
+        const saved = await AsyncStorage.getItem(chatHistoryKey);
+        if (cancelled) return;
         if (saved) {
           const parsed = JSON.parse(saved);
           setMessages(parsed.map((m: any) => ({ ...m, timestamp: new Date(m.timestamp) })));
@@ -65,18 +71,22 @@ export default function AIAssistantScreen() {
             },
           ]);
         }
+        loadedHistoryKeyRef.current = chatHistoryKey;
       } catch (e) {
         console.error('Failed to load chat history', e);
       }
     };
     loadHistory();
-  }, []);
+    return () => {
+      cancelled = true;
+    };
+  }, [chatHistoryKey]);
 
   useEffect(() => {
-    if (messages.length > 0) {
-      AsyncStorage.setItem(CHAT_HISTORY_KEY, JSON.stringify(messages)).catch(e => console.error('Failed to save chat history', e));
+    if (messages.length > 0 && loadedHistoryKeyRef.current === chatHistoryKey) {
+      AsyncStorage.setItem(chatHistoryKey, JSON.stringify(messages)).catch(e => console.error('Failed to save chat history', e));
     }
-  }, [messages]);
+  }, [messages, chatHistoryKey]);
 
   useEffect(() => {
     // Scroll to bottom when new messages arrive
@@ -184,7 +194,7 @@ export default function AIAssistantScreen() {
                 timestamp: new Date(),
               },
             ]);
-            AsyncStorage.removeItem(CHAT_HISTORY_KEY);
+            AsyncStorage.removeItem(chatHistoryKey);
           },
         },
       ]

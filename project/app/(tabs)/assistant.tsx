@@ -38,7 +38,7 @@ import { useWalkthrough } from '@/context/walkthrough-context';
 import MarkdownText from '@/components/MarkdownText';
 import { AppShell, Pill, Button } from '@/components/chalkboard';
 
-const CHAT_HISTORY_KEY = '@vidya_chat_history_tab_v2';
+const CHAT_HISTORY_KEY_PREFIX = '@vidya_chat_history_tab_v2';
 const DAILY_LIMIT = 5;
 
 interface Message extends AIMessage {
@@ -82,6 +82,8 @@ export default function AssistantScreen() {
   const [savedTests, setSavedTests] = useState<any[]>([]);
   const scrollViewRef = useRef<ScrollView>(null);
   const initialPromptProcessed = useRef(false);
+  const loadedHistoryKeyRef = useRef<string | null>(null);
+  const chatHistoryKey = `${CHAT_HISTORY_KEY_PREFIX}_${user?.uid || 'guest'}`;
 
   const getWelcomeText = (hi: boolean) =>
     hi
@@ -96,14 +98,14 @@ export default function AssistantScreen() {
     TestProgressService.getSavedTests().then((s) => setSavedTests(s || [])).catch(() => {});
   }, [user?.uid]);
 
-  const todayKey = `@vidya_daily_queries_${new Date().toISOString().slice(0, 10)}`;
+  const todayKey = `@vidya_daily_queries_${user?.uid || 'guest'}_${new Date().toISOString().slice(0, 10)}`;
 
   // Load daily count
   useEffect(() => {
     const loadDailyCount = async () => {
       try {
         const stored = await AsyncStorage.getItem(todayKey);
-        if (stored) setQueriesUsedToday(parseInt(stored, 10) || 0);
+        setQueriesUsedToday(stored ? parseInt(stored, 10) || 0 : 0);
       } catch (e) {
         // ignore
       }
@@ -111,11 +113,13 @@ export default function AssistantScreen() {
     loadDailyCount();
   }, [todayKey]);
 
-  // Load chat history
+  // Load chat history (scoped per account)
   useEffect(() => {
+    let cancelled = false;
     const loadHistory = async () => {
       try {
-        const saved = await AsyncStorage.getItem(CHAT_HISTORY_KEY);
+        const saved = await AsyncStorage.getItem(chatHistoryKey);
+        if (cancelled) return;
         if (saved) {
           const parsed = JSON.parse(saved);
           const cleaned = Array.isArray(parsed)
@@ -150,12 +154,16 @@ export default function AssistantScreen() {
             },
           ]);
         }
+        loadedHistoryKeyRef.current = chatHistoryKey;
       } catch (e) {
         console.error('Failed to load chat history', e);
       }
     };
     loadHistory();
-  }, []);
+    return () => {
+      cancelled = true;
+    };
+  }, [chatHistoryKey]);
 
   // Update welcome message language when user toggles EN/HI before sending messages
   useEffect(() => {
@@ -167,12 +175,12 @@ export default function AssistantScreen() {
     });
   }, [isHindi]);
 
-  // Save chat history
+  // Save chat history (only after current account's history has loaded)
   useEffect(() => {
-    if (messages.length > 0) {
-      AsyncStorage.setItem(CHAT_HISTORY_KEY, JSON.stringify(messages)).catch(() => {});
+    if (messages.length > 0 && loadedHistoryKeyRef.current === chatHistoryKey) {
+      AsyncStorage.setItem(chatHistoryKey, JSON.stringify(messages)).catch(() => {});
     }
-  }, [messages]);
+  }, [messages, chatHistoryKey]);
 
   // Handle prefill or prompt from router params (e.g. from test-result "Ask AI")
   useEffect(() => {
@@ -348,7 +356,7 @@ export default function AssistantScreen() {
               timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
             };
             setMessages([resetMsg]);
-            AsyncStorage.removeItem(CHAT_HISTORY_KEY).catch(() => {});
+            AsyncStorage.removeItem(chatHistoryKey).catch(() => {});
           },
         },
       ]
