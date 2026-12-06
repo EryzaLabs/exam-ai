@@ -70,7 +70,10 @@ app.use((req, res, next) => {
   }
   res.setHeader('Access-Control-Allow-Credentials', 'true');
   res.setHeader('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE, OPTIONS, PATCH');
-  res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization, X-Requested-With, Accept, Origin, Range');
+  res.setHeader(
+    'Access-Control-Allow-Headers',
+    'Content-Type, Authorization, X-Requested-With, Accept, Origin, Range, x-guest-session, x-admin-secret, X-API-Key'
+  );
   res.setHeader('Access-Control-Expose-Headers', 'Content-Range, X-Content-Range');
 
   if (req.method === 'OPTIONS') {
