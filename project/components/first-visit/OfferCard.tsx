@@ -2,17 +2,22 @@ import React, { useState } from 'react';
 import {
   View,
   Text,
+  TextInput,
   TouchableOpacity,
   StyleSheet,
   ActivityIndicator,
   Platform,
   Alert,
 } from 'react-native';
-import { Check, ShieldCheck, Zap, ArrowRight, Lock } from 'lucide-react-native';
+import { Check, ShieldCheck, Zap, ArrowRight, Tag, X } from 'lucide-react-native';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import { initiatePayment } from '@/utils/cashfree';
 import { useAuth } from '@/context/auth-context';
+import { auth } from '@/services/firebaseConfig';
 import { AstraLogo } from '@/components/chalkboard';
+
+const API_BASE_URL =
+  process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/api';
 
 export interface OfferCardProps {
   cardHeading?: string; // "Get the full series" or "Keep going with the full series"
@@ -40,6 +45,56 @@ export default function OfferCard({
   const { colors, typography, radii } = useChalkboardTheme();
   const { user, requireAuth } = useAuth();
   const [loading, setLoading] = useState(false);
+  const [showCoupon, setShowCoupon] = useState(false);
+  const [couponInput, setCouponInput] = useState('');
+  const [couponLoading, setCouponLoading] = useState(false);
+  const [couponError, setCouponError] = useState<string | null>(null);
+  const [appliedCoupon, setAppliedCoupon] = useState<{
+    code: string;
+    finalAmount: number;
+    isFree: boolean;
+    description?: string;
+  } | null>(null);
+
+  const effectivePrice = appliedCoupon ? appliedCoupon.finalAmount : currentPrice;
+
+  const handleApplyCoupon = async () => {
+    const code = couponInput.trim();
+    if (!code) {
+      setCouponError('Please enter a coupon code.');
+      return;
+    }
+    try {
+      setCouponLoading(true);
+      setCouponError(null);
+      const res = await fetch(`${API_BASE_URL}/payment/validate-coupon`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          code,
+          plan_id: planId,
+          amount: currentPrice,
+        }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && data.valid) {
+        setAppliedCoupon({
+          code: data.code,
+          finalAmount: Number(data.finalAmount ?? 0),
+          isFree: Boolean(data.isFree),
+          description: data.description,
+        });
+        setCouponError(null);
+      } else {
+        setAppliedCoupon(null);
+        setCouponError(data.error || 'Invalid or expired coupon code.');
+      }
+    } catch {
+      setCouponError('Could not validate coupon. Please try again.');
+    } finally {
+      setCouponLoading(false);
+    }
+  };
 
   const handleUnlock = async () => {
     if (isUnlocked) return;
@@ -51,6 +106,42 @@ export default function OfferCard({
       });
       return;
     }
+
+    if (appliedCoupon?.isFree || effectivePrice <= 0) {
+      setLoading(true);
+      try {
+        const headers: Record<string, string> = { 'Content-Type': 'application/json' };
+        const idToken = await auth.currentUser?.getIdToken().catch(() => null);
+        if (idToken) headers.Authorization = `Bearer ${idToken}`;
+        const res = await fetch(`${API_BASE_URL}/payment/redeem-coupon`, {
+          method: 'POST',
+          headers,
+          body: JSON.stringify({
+            code: appliedCoupon?.code,
+            uid: user.uid,
+            customer_email: user.email || '',
+            plan_id: planId,
+          }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (res.ok && data.success) {
+          const msg = data.message || 'Pass activated!';
+          if (Platform.OS === 'web') window.alert(msg);
+          else Alert.alert('Pass Activated', msg);
+          if (onSuccessPurchase) onSuccessPurchase();
+        } else {
+          const errMsg = data.error || 'Failed to redeem coupon';
+          if (Platform.OS === 'web') window.alert(errMsg);
+          else Alert.alert('Coupon Error', errMsg);
+        }
+      } catch (e: any) {
+        if (Platform.OS === 'web') window.alert(e?.message || 'Failed to redeem coupon');
+      } finally {
+        setLoading(false);
+      }
+      return;
+    }
+
     setLoading(true);
 
     try {
@@ -77,7 +168,8 @@ export default function OfferCard({
           userId: user?.uid,
           userName: user?.displayName || (user?.email ? user.email.split('@')[0] : 'Aspirant'),
           userEmail: user?.email || '',
-          amountInRupees: currentPrice,
+          amountInRupees: effectivePrice,
+          couponCode: appliedCoupon?.code,
           planId: planId,
         }
       );
@@ -158,13 +250,13 @@ export default function OfferCard({
         {/* Pricing block */}
         <View style={styles.priceContainer}>
           <View style={styles.priceRow}>
-            {originalPrice > currentPrice && (
+            {(originalPrice > effectivePrice || (appliedCoupon && currentPrice > effectivePrice)) && (
               <Text style={[styles.strikePrice, { color: colors.muted }]}>
-                ₹{originalPrice}
+                ₹{appliedCoupon && currentPrice > effectivePrice ? currentPrice : originalPrice}
               </Text>
             )}
             <Text style={[styles.mainPrice, { color: colors.text }]}>
-              ₹{currentPrice}
+              ₹{effectivePrice}
             </Text>
             <Text style={[styles.priceNote, { color: colors.muted }]}>
               · One-time payment
@@ -191,6 +283,107 @@ export default function OfferCard({
             ))}
           </View>
         </View>
+
+        {/* Coupon Code Section */}
+        {!isUnlocked && (
+          <View style={{ marginBottom: 14 }}>
+            {appliedCoupon ? (
+              <View
+                style={{
+                  flexDirection: 'row',
+                  alignItems: 'center',
+                  gap: 8,
+                  paddingHorizontal: 12,
+                  paddingVertical: 9,
+                  borderWidth: 1,
+                  borderColor: colors.success,
+                  backgroundColor: colors.successBg,
+                  borderRadius: radii.button,
+                }}
+              >
+                <Check size={15} color={colors.success} />
+                <Text style={{ flex: 1, fontSize: 12.5, fontWeight: '600', color: colors.text }}>
+                  {appliedCoupon.description || `Coupon ${appliedCoupon.code} applied`}
+                </Text>
+                <TouchableOpacity
+                  onPress={() => {
+                    setAppliedCoupon(null);
+                    setCouponInput('');
+                    setCouponError(null);
+                    setShowCoupon(false);
+                  }}
+                  hitSlop={8}
+                >
+                  <X size={15} color={colors.muted} />
+                </TouchableOpacity>
+              </View>
+            ) : showCoupon ? (
+              <View style={{ gap: 6 }}>
+                <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+                  <TextInput
+                    style={{
+                      flex: 1,
+                      borderWidth: 1,
+                      borderColor: couponError ? colors.danger : colors.line,
+                      backgroundColor: colors.bg,
+                      color: colors.text,
+                      borderRadius: radii.button,
+                      height: 40,
+                      paddingHorizontal: 12,
+                      fontSize: 13.5,
+                      fontWeight: '600',
+                    }}
+                    placeholder="Enter coupon code"
+                    placeholderTextColor={colors.muted}
+                    value={couponInput}
+                    onChangeText={(v) => {
+                      setCouponInput(v.toUpperCase());
+                      if (couponError) setCouponError(null);
+                    }}
+                    autoCapitalize="characters"
+                    onSubmitEditing={handleApplyCoupon}
+                  />
+                  <TouchableOpacity
+                    style={{
+                      height: 40,
+                      paddingHorizontal: 16,
+                      borderRadius: radii.button,
+                      backgroundColor: colors.surface2,
+                      borderWidth: 1,
+                      borderColor: colors.line,
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      opacity: !couponInput.trim() || couponLoading ? 0.6 : 1,
+                    }}
+                    onPress={handleApplyCoupon}
+                    disabled={!couponInput.trim() || couponLoading}
+                  >
+                    {couponLoading ? (
+                      <ActivityIndicator size="small" color={colors.text} />
+                    ) : (
+                      <Text style={{ fontSize: 13, fontWeight: '700', color: colors.text }}>
+                        Apply
+                      </Text>
+                    )}
+                  </TouchableOpacity>
+                </View>
+                {couponError ? (
+                  <Text style={{ fontSize: 12, color: colors.danger }}>{couponError}</Text>
+                ) : null}
+              </View>
+            ) : (
+              <TouchableOpacity
+                onPress={() => setShowCoupon(true)}
+                style={{ flexDirection: 'row', alignItems: 'center', gap: 6, alignSelf: 'flex-start' }}
+              >
+                <Tag size={13} color={colors.accent} />
+                <Text style={{ fontSize: 13, fontWeight: '600', color: colors.accent }}>
+                  Have a coupon code?
+                </Text>
+              </TouchableOpacity>
+            )}
+          </View>
+        )}
 
         {/* CTA Button */}
         {isUnlocked ? (
@@ -223,7 +416,7 @@ export default function OfferCard({
             ) : (
               <>
                 <Text style={[styles.unlockButtonText, { color: colors.white }]}>
-                  Unlock full series • ₹{currentPrice}
+                  {effectivePrice <= 0 ? 'Redeem Free Pass' : `Unlock full series • ₹${effectivePrice}`}
                 </Text>
                 <ArrowRight size={16} color={colors.white} />
               </>
