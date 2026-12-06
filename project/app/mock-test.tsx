@@ -170,6 +170,10 @@ export default function MockTestScreen() {
         if (isCancelled) return;
         setTest(paper);
 
+        if (!savedState && paper.id && paper.id !== testId && paper.id !== params.filename) {
+          savedState = await TestProgressService.getTestProgress(paper.id);
+        }
+
         // Initialize or restore attempt
         let currentAttempt: TestAttempt;
         if (savedState && savedState.attemptId) {
@@ -305,7 +309,7 @@ export default function MockTestScreen() {
     const questionOrder = cur.test.sections.flatMap((s) => s.questions.map((q) => q.id));
 
     const state: SavedTestState = {
-      testId: cur.test.id,
+      testId: testId || cur.test.id,
       attemptId: cur.attempt.id || `attempt_${Date.now()}`,
       currentQuestionIndex: cur.currentQuestionIndex,
       timeRemaining: cur.timeRemaining,
