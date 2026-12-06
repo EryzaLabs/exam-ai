@@ -170,6 +170,39 @@ export default function QuizView({
     }
   };
 
+  useEffect(() => {
+    if (Platform.OS !== 'web' || typeof window === 'undefined') return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const target = e.target as HTMLElement | null;
+      if (
+        target instanceof HTMLInputElement ||
+        target instanceof HTMLTextAreaElement ||
+        target?.isContentEditable
+      ) {
+        return;
+      }
+      const key = e.key.toLowerCase();
+      if (['1', '2', '3', '4'].includes(key)) {
+        const opt = parseInt(key, 10) - 1;
+        if (currentQ && opt < currentQ.options.length) handleOptionSelect(opt);
+      } else if (['a', 'b', 'c', 'd'].includes(key)) {
+        const opt = ['a', 'b', 'c', 'd'].indexOf(key);
+        if (currentQ && opt < currentQ.options.length) handleOptionSelect(opt);
+      } else if (key === 'arrowright' || key === 'n' || key === 'enter') {
+        if (isAnswered) {
+          e.preventDefault();
+          handleNext();
+        }
+      } else if (key === 'arrowleft' || key === 'p') {
+        e.preventDefault();
+        handlePrevious();
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [currentIndex, isAnswered, currentQ, answers]);
+
   if (!currentQ) {
     return null;
   }

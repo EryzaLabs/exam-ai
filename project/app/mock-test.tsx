@@ -500,28 +500,98 @@ export default function MockTestScreen() {
     }
   };
 
+  const handleBookmarkToggle = () => {
+    if (!currentQuestion || !test) return;
+    const nextState = !isBookmarked;
+    setIsBookmarked(nextState);
+    if (nextState && user?.uid) {
+      const cleanTitle = formatCleanTestTitle(
+        test.title,
+        (params.filename as string) || (test as any)?.filename
+      );
+      addBookmark(buildBookmarkPayload(currentQuestion, cleanTitle)).catch(() => {});
+    }
+  };
+
   // Keyboard navigation for desktop web
   useEffect(() => {
     if (Platform.OS !== 'web' || typeof window === 'undefined') return;
 
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const target = e.target as HTMLElement | null;
+      if (
+        target instanceof HTMLInputElement ||
+        target instanceof HTMLTextAreaElement ||
+        target?.isContentEditable
+      ) {
+        return;
+      }
 
-      if (e.key === 'ArrowRight') {
-        handleNext();
-      } else if (e.key === 'ArrowLeft') {
+      const key = e.key.toLowerCase();
+
+      if (key === 'escape') {
+        if (showQuestionPalette) setShowQuestionPalette(false);
+        else if (showSubmitConfirm) setShowSubmitConfirm(false);
+        else if (showBackConfirm) setShowBackConfirm(false);
+        return;
+      }
+
+      // Do not trigger question shortcuts while confirmation modal is open
+      if (showSubmitConfirm || showBackConfirm) return;
+
+      if (key === 'q' || key === 'g') {
+        e.preventDefault();
+        setShowQuestionPalette((prev) => !prev);
+        return;
+      }
+
+      if (showQuestionPalette) return;
+
+      if (key === 'arrowright' || key === 'n' || key === 'enter') {
+        e.preventDefault();
+        if (currentQuestionIndex === questions.length - 1 && key === 'enter') {
+          setShowSubmitConfirm(true);
+        } else {
+          handleNext();
+        }
+      } else if (key === 'arrowleft' || key === 'p') {
+        e.preventDefault();
         handlePrevious();
-      } else if (['1', '2', '3', '4'].includes(e.key)) {
-        const opt = parseInt(e.key, 10) - 1;
-        handleSelectOption(opt);
-      } else if (e.key === 'm' || e.key === 'M') {
+      } else if (['1', '2', '3', '4'].includes(key)) {
+        const opt = parseInt(key, 10) - 1;
+        if (currentQuestion && opt < (currentQuestion.options?.length || 4)) {
+          handleSelectOption(opt);
+        }
+      } else if (['a', 'b', 'c', 'd'].includes(key)) {
+        const opt = ['a', 'b', 'c', 'd'].indexOf(key);
+        if (currentQuestion && opt < (currentQuestion.options?.length || 4)) {
+          handleSelectOption(opt);
+        }
+      } else if (key === 'm') {
         handleToggleMark();
+      } else if (key === 'c' || key === 'backspace' || key === 'delete') {
+        e.preventDefault();
+        handleClearResponse();
+      } else if (key === 'k') {
+        handleBookmarkToggle();
+      } else if (key === 's') {
+        setShowSubmitConfirm(true);
       }
     };
 
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [currentQuestionIndex, questions.length, currentQuestion]);
+  }, [
+    currentQuestionIndex,
+    questions.length,
+    currentQuestion,
+    questionStates,
+    showQuestionPalette,
+    showSubmitConfirm,
+    showBackConfirm,
+    isBookmarked,
+  ]);
 
   // Back confirmation
   const handleExitAttempt = () => {
@@ -1279,17 +1349,7 @@ export default function MockTestScreen() {
                         borderColor: isBookmarked ? colors.accent : colors.line,
                       },
                     ]}
-                    onPress={() => {
-                      const nextState = !isBookmarked;
-                      setIsBookmarked(nextState);
-                      if (nextState && user?.uid) {
-                        const cleanTitle = formatCleanTestTitle(
-                          test.title,
-                          (params.filename as string) || (test as any)?.filename
-                        );
-                        addBookmark(buildBookmarkPayload(currentQuestion, cleanTitle)).catch(() => {});
-                      }
-                    }}
+                    onPress={handleBookmarkToggle}
                     accessibilityLabel="Bookmark question"
                   >
                     <Bookmark
@@ -1422,6 +1482,20 @@ export default function MockTestScreen() {
                 />
               )}
             </View>
+
+            {Platform.OS === 'web' && width >= 768 && (
+              <Text
+                style={{
+                  fontSize: 11.5,
+                  color: colors.muted,
+                  textAlign: 'center',
+                  marginTop: -18,
+                  marginBottom: 24,
+                }}
+              >
+                Shortcuts: A–D / 1–4 Select · ←/→ or P/N Prev/Next · M Mark · C Clear · K Bookmark · Q Palette · S Submit
+              </Text>
+            )}
           </View>
         </ScrollView>
 
