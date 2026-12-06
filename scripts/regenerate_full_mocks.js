@@ -30,6 +30,17 @@ function isValidQuestion(q) {
   if (!q || typeof q !== 'object') return false;
   const stem = String(q.question_english || q.question_hindi || q.question || '').trim();
   if (stem.length < 15) return false;
+  // Exclude orphan reading-comprehension questions that reference a missing external passage
+  if (
+    /(in the passage|of the passage|from the passage|to the passage|the excerpt|above excerpt|paragraph '[a-z0-9]+'|the above passage|given passage|according to the passage|following passage)/i.test(stem) &&
+    stem.length < 550
+  ) {
+    return false;
+  }
+  const stemHi = String(q.question_hindi || '').trim();
+  if (/(उपर्युक्त गद्यांश|गद्यांश के अनुसार|गद्यांश में)/.test(stemHi) && stemHi.length < 550) {
+    return false;
+  }
   const opts = Array.isArray(q.options_english) && q.options_english.length >= 2
     ? q.options_english
     : Array.isArray(q.options_hindi) && q.options_hindi.length >= 2
