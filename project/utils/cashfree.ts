@@ -5,7 +5,37 @@ import { auth } from '@/services/firebaseConfig';
 import { requestPhoneNumberModal } from '@/components/chalkboard/PhonePromptModal';
 import { requestUpiPaymentModal } from '@/components/chalkboard/UpiPaymentModal';
 
-const USE_DIRECT_UPI = (process.env.EXPO_PUBLIC_DIRECT_UPI ?? 'true') === 'true';
+const USE_DIRECT_UPI =
+  process.env.EXPO_PUBLIC_DIRECT_UPI === 'true' ||
+  (!process.env.EXPO_PUBLIC_RAZORPAY_KEY_ID && process.env.EXPO_PUBLIC_DIRECT_UPI !== 'false');
+const RAZORPAY_KEY_ID = process.env.EXPO_PUBLIC_RAZORPAY_KEY_ID || '';
+
+/**
+ * Dynamically loads Razorpay Standard Checkout JS SDK onto the web page.
+ */
+const loadRazorpayScript = (): Promise<boolean> => {
+  return new Promise((resolve, reject) => {
+    if (Platform.OS !== 'web') {
+      return reject('Razorpay Web SDK is only supported on web currently');
+    }
+    if (typeof window !== 'undefined' && (window as any).Razorpay) {
+      return resolve(true);
+    }
+    const existingScript = document.getElementById('razorpay-checkout-js');
+    if (existingScript) {
+      existingScript.addEventListener('load', () => resolve(true));
+      existingScript.addEventListener('error', () => reject('Failed to load Razorpay SDK'));
+      return;
+    }
+    const script = document.createElement('script');
+    script.id = 'razorpay-checkout-js';
+    script.src = 'https://checkout.razorpay.com/v1/checkout.js';
+    script.async = true;
+    script.onload = () => resolve(true);
+    script.onerror = () => reject('Failed to load Razorpay SDK script from CDN');
+    document.body.appendChild(script);
+  });
+};
 
 const API_BASE_URL =
   process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/api';
@@ -140,7 +170,102 @@ export const initiatePayment = async (
 
     const currentUid = optionsInput?.userId || auth.currentUser?.uid;
 
-    // Temporary production workaround until Razorpay API verification completes:
+    // 1. Razorpay Standard Web Checkout (when configured and Direct UPI is off)
+    if (Platform.OS === 'web' && !USE_DIRECT_UPI && RAZORPAY_KEY_ID) {
+      await loadRazorpayScript();
+      if (!(window as any).Razorpay) {
+        throw new Error('Razorpay SDK is not available after script injection');
+      }
+
+      const orderHeaders: Record<string, string> = { 'Content-Type': 'application/json' };
+      const idToken = await auth.currentUser?.getIdToken().catch(() => null);
+      if (idToken) orderHeaders.Authorization = `Bearer ${idToken}`;
+
+      const orderRes = await fetch(`${API_BASE_URL}/payment/razorpay/create-order`, {
+        method: 'POST',
+        headers: orderHeaders,
+        body: JSON.stringify({
+          amount: amountInRupees,
+          currency: 'INR',
+          receipt: `rcpt_${Date.now()}`,
+          uid: currentUid,
+          plan_id: optionsInput?.planId || 'lifetime',
+          subject: optionsInput?.subject,
+          coupon_code: optionsInput?.couponCode,
+        }),
+      });
+
+      if (!orderRes.ok) {
+        const errData = await orderRes.json().catch(() => ({}));
+        throw new Error(errData.error || `Failed to create Razorpay order (HTTP ${orderRes.status})`);
+      }
+
+      const orderData = await orderRes.json();
+      const { order_id, amount, currency, key_id } = orderData;
+
+      const rzp = new (window as any).Razorpay({
+        key: key_id || RAZORPAY_KEY_ID,
+        amount,
+        currency: currency || 'INR',
+        name: 'Astra Exam AI',
+        description: `${optionsInput?.planId || 'Premium'} Pass`,
+        order_id,
+        prefill: {
+          name: optionsInput?.userName || 'Aspirant',
+          email: optionsInput?.userEmail || 'aspirant@exam-ai.com',
+          contact: userPhone || '9999999999',
+        },
+        theme: { color: '#f2c94c' },
+        modal: {
+          ondismiss: () => {
+            onError('Payment cancelled by user');
+          },
+        },
+        handler: async (rzpResponse: {
+          razorpay_payment_id: string;
+          razorpay_order_id: string;
+          razorpay_signature: string;
+        }) => {
+          try {
+            const verifyHeaders: Record<string, string> = { 'Content-Type': 'application/json' };
+            const freshToken = await auth.currentUser?.getIdToken().catch(() => null);
+            if (freshToken) verifyHeaders.Authorization = `Bearer ${freshToken}`;
+
+            const verifyRes = await fetch(`${API_BASE_URL}/payment/razorpay/verify-payment`, {
+              method: 'POST',
+              headers: verifyHeaders,
+              body: JSON.stringify({
+                razorpay_order_id: rzpResponse.razorpay_order_id,
+                razorpay_payment_id: rzpResponse.razorpay_payment_id,
+                razorpay_signature: rzpResponse.razorpay_signature,
+                uid: currentUid,
+                plan_id: optionsInput?.planId,
+                subject: optionsInput?.subject,
+                customer_email: optionsInput?.userEmail,
+                customer_phone: userPhone,
+              }),
+            });
+            const verifyData = await verifyRes.json().catch(() => ({}));
+            if (verifyRes.ok && verifyData?.success) {
+              onSuccess();
+            } else {
+              onError(verifyData?.error || 'Payment signature verification failed');
+            }
+          } catch (err: any) {
+            onError(err?.message || 'Error verifying Razorpay payment');
+          }
+        },
+      });
+
+      rzp.on('payment.failed', (resp: any) => {
+        onError(resp?.error?.description || 'Razorpay payment failed');
+      });
+
+      rzp.open();
+      return;
+    }
+
+    // Temporary production workaround if Direct UPI is enabled:
     // Go directly to UPI + UTR claim flow without triggering Cashfree errors.
     if (USE_DIRECT_UPI) {
       await requestUpiPaymentModal({

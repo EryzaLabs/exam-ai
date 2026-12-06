@@ -2,6 +2,7 @@ import { Router, Request, Response } from 'express';
 import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
+import Razorpay from 'razorpay';
 import {
   recordBackendSubscription,
   revokeBackendSubscription,
@@ -1218,5 +1219,231 @@ router.post('/manual-claims/:claimId/reject', requireAdmin, (req: Request, res: 
   saveUpiClaims(claims);
   return res.json({ success: true, claim });
 });
+
+export const razorpayCreateOrderHandler = async (
+  req: AuthenticatedRequest,
+  res: Response
+) => {
+  try {
+    const keyId = process.env.RAZORPAY_KEY_ID || '';
+    const keySecret = process.env.RAZORPAY_KEY_SECRET || '';
+    if (!keyId || !keySecret) {
+      return res.status(500).json({ error: 'Razorpay credentials not configured on server' });
+    }
+
+    const {
+      amount,
+      currency = 'INR',
+      receipt,
+      uid,
+      customer_id,
+      plan_id,
+      coupon_code,
+      subject,
+    } = req.body || {};
+
+    const requestedUid = uid || customer_id;
+    if (req.authUid && requestedUid && req.authUid !== requestedUid && !req.isAdmin) {
+      return res.status(403).json({ error: 'Forbidden: UID mismatch' });
+    }
+
+    const { env } = getCashfreeConfig();
+    let finalAmountRupees: number;
+    let amountPaise: number;
+    let plan = SUBSCRIPTION_PLANS.lifetime;
+    let periodDays = 36500;
+    let appliedCouponCode: string | undefined;
+
+    if (plan_id) {
+      const resolved = resolvePlanAndPeriod(plan_id, amount ? Number(amount) : undefined);
+      plan = resolved.plan;
+      periodDays = resolved.periodDays;
+      finalAmountRupees = plan.price;
+
+      if (coupon_code) {
+        const cleanCoupon = String(coupon_code).trim().toUpperCase();
+        const coupon = COUPONS[cleanCoupon];
+        if (!coupon || !coupon.active || !isCouponAllowedInEnv(cleanCoupon, env)) {
+          return res.status(400).json({ error: 'Invalid or unavailable coupon code' });
+        }
+        const { finalAmount: calcAmount, isFree } = calculateDiscount(coupon, plan.price);
+        if (isFree || calcAmount <= 0) {
+          return res.status(400).json({
+            error: 'Use /api/payment/redeem-coupon for 100% free coupons',
+          });
+        }
+        finalAmountRupees = calcAmount;
+        appliedCouponCode = cleanCoupon;
+      }
+      amountPaise = Math.round(finalAmountRupees * 100);
+    } else {
+      amountPaise = Math.round(Number(amount));
+      finalAmountRupees = Math.round((amountPaise / 100) * 100) / 100;
+    }
+
+    if (!Number.isFinite(amountPaise) || amountPaise < 100) {
+      return res.status(400).json({
+        error: 'Minimum order amount is 100 paise (₹1)',
+      });
+    }
+
+    const cleanCurrency = String(currency || 'INR').toUpperCase();
+    const customerId =
+      req.authUid || requestedUid || `cust_${Date.now()}_${Math.random().toString(36).substring(2, 6)}`;
+
+    const razorpay = new Razorpay({ key_id: keyId, key_secret: keySecret });
+    const rzpOrder = await razorpay.orders.create({
+      amount: amountPaise,
+      currency: cleanCurrency,
+      receipt: String(receipt || `rcpt_${Date.now()}`).slice(0, 40),
+      notes: {
+        uid: customerId,
+        plan_id: plan.id,
+        ...(subject ? { subject: String(subject) } : {}),
+      },
+    });
+
+    await createOrderRecord({
+      orderId: rzpOrder.id,
+      uid: customerId,
+      planId: plan.id,
+      planName: plan.name,
+      periodDays,
+      expectedAmount: finalAmountRupees,
+      currency: cleanCurrency,
+      subject,
+      couponCode: appliedCouponCode,
+    });
+
+    return res.json({
+      order_id: rzpOrder.id,
+      amount: rzpOrder.amount,
+      currency: rzpOrder.currency,
+      key_id: keyId,
+    });
+  } catch (error: any) {
+    const statusCode = error?.statusCode === 401 ? 401 : 500;
+    console.error('[Razorpay] Create order error:', error?.error || error?.message || error);
+    return res.status(statusCode).json({
+      error: error?.error?.description || error?.message || 'Failed to create Razorpay order',
+    });
+  }
+};
+
+export const razorpayVerifyPaymentHandler = async (
+  req: AuthenticatedRequest,
+  res: Response
+) => {
+  try {
+    const keySecret = process.env.RAZORPAY_KEY_SECRET || '';
+    if (!keySecret) {
+      return res.status(500).json({ success: false, error: 'Razorpay secret not configured on server' });
+    }
+
+    const {
+      razorpay_order_id,
+      razorpay_payment_id,
+      razorpay_signature,
+      uid,
+      plan_id,
+      subject,
+      customer_email,
+      customer_phone,
+    } = req.body || {};
+
+    if (!razorpay_order_id || !razorpay_payment_id || !razorpay_signature) {
+      return res.status(400).json({
+        success: false,
+        error: 'razorpay_order_id, razorpay_payment_id, and razorpay_signature are required',
+      });
+    }
+
+    const expectedSignature = crypto
+      .createHmac('sha256', keySecret)
+      .update(`${razorpay_order_id}|${razorpay_payment_id}`)
+      .digest('hex');
+
+    const providedBuf = Buffer.from(String(razorpay_signature), 'utf8');
+    const expectedBuf = Buffer.from(expectedSignature, 'utf8');
+    if (
+      providedBuf.length !== expectedBuf.length ||
+      !crypto.timingSafeEqual(providedBuf, expectedBuf)
+    ) {
+      return res.status(400).json({
+        success: false,
+        error: 'Invalid Razorpay payment signature',
+      });
+    }
+
+    const persistedOrder = await getOrderRecord(String(razorpay_order_id));
+    const authoritativeUid = persistedOrder?.uid || req.authUid || uid;
+
+    if (req.authUid && authoritativeUid && authoritativeUid !== req.authUid && !req.isAdmin) {
+      return res.status(403).json({
+        success: false,
+        error: 'Forbidden: Order ownership mismatch',
+      });
+    }
+
+    if (authoritativeUid) {
+      const fallbackResolved = resolvePlanAndPeriod(
+        plan_id || persistedOrder?.planId,
+        persistedOrder?.expectedAmount
+      );
+      const claim = await claimOrderForGrant({
+        orderId: String(razorpay_order_id),
+        paidAmount: persistedOrder?.expectedAmount ?? fallbackResolved.plan.price,
+        currency: persistedOrder?.currency || 'INR',
+        fallbackUid: authoritativeUid,
+        fallbackPlanId: fallbackResolved.plan.id,
+        fallbackPlanName: fallbackResolved.plan.name,
+        fallbackPeriodDays: fallbackResolved.periodDays,
+        fallbackSubject: subject || persistedOrder?.subject,
+      });
+
+      if (claim.claimed && claim.order && !claim.alreadyProcessed) {
+        await recordBackendSubscription({
+          uid: claim.order.uid,
+          orderId: claim.order.orderId,
+          amount: claim.order.verifiedAmount ?? claim.order.expectedAmount,
+          currency: claim.order.currency || 'INR',
+          customerEmail: customer_email || req.authEmail || '',
+          customerPhone: customer_phone || '',
+          periodDays: claim.order.periodDays,
+          planId: claim.order.planId,
+          planName: claim.order.planName,
+          subject: claim.order.subject,
+        });
+        if (claim.order.planId === 'ai_test' || Number(claim.order.expectedAmount) === 9) {
+          addPaidAiCredit(claim.order.uid, 1);
+        }
+        recordServerAnalyticsEvent({
+          event: 'payment_success',
+          visitorId: claim.order.uid,
+          uid: claim.order.uid,
+          planId: claim.order.planId,
+          amount: claim.order.verifiedAmount ?? claim.order.expectedAmount,
+        });
+        markReferralConverted(claim.order.uid);
+      }
+    }
+
+    return res.json({
+      success: true,
+      order_id: razorpay_order_id,
+      payment_id: razorpay_payment_id,
+      message: 'Payment verified and subscription activated',
+    });
+  } catch (error: any) {
+    console.error('[Razorpay] Verify payment error:', error);
+    return res.status(500).json({
+      success: false,
+      error: error?.message || 'Failed to verify Razorpay payment',
+    });
+  }
+};
+
+router.post('/razorpay/create-order', optionalAuth, razorpayCreateOrderHandler);
+router.post('/razorpay/verify-payment', optionalAuth, razorpayVerifyPaymentHandler);
 
 export default router;

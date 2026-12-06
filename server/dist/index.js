@@ -3,6 +3,39 @@
  * Main Server Entry Point
  * PDF Processing & Question Database API Server
  */
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
 var __importDefault = (this && this.__importDefault) || function (mod) {
     return (mod && mod.__esModule) ? mod : { "default": mod };
 };
@@ -26,7 +59,8 @@ const papers_1 = __importDefault(require("./routes/papers"));
 const testseries_1 = __importDefault(require("./routes/testseries"));
 const answer_generation_1 = __importDefault(require("./routes/answer-generation"));
 const reports_1 = __importDefault(require("./routes/reports"));
-const payment_1 = __importDefault(require("./routes/payment"));
+const payment_1 = __importStar(require("./routes/payment"));
+const auth_1 = require("./middleware/auth");
 const ai_tests_1 = __importDefault(require("./routes/ai-tests"));
 const ai_chat_1 = __importDefault(require("./routes/ai-chat"));
 const analytics_1 = __importDefault(require("./routes/analytics"));
@@ -128,6 +162,8 @@ app.use('/api/testseries', testseries_1.default);
 app.use('/api/answers', answer_generation_1.default);
 app.use('/api/reports', reportLimiter, reports_1.default);
 app.use('/api/payment', paymentLimiter, payment_1.default);
+app.post('/api/create-order', paymentLimiter, auth_1.optionalAuth, payment_1.razorpayCreateOrderHandler);
+app.post('/api/verify-payment', paymentLimiter, auth_1.optionalAuth, payment_1.razorpayVerifyPaymentHandler);
 app.use('/api/ai-tests', aiLimiter, ai_tests_1.default);
 app.use('/api/ai-chat', aiLimiter, ai_chat_1.default);
 app.use('/api/ai', aiLimiter, ai_chat_1.default);

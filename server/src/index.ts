@@ -25,7 +25,11 @@ import paperRoutes from './routes/papers';
 import testseriesRoutes from './routes/testseries';
 import answerGenerationRoutes from './routes/answer-generation';
 import reportsRoutes from './routes/reports';
-import paymentRoutes from './routes/payment';
+import paymentRoutes, {
+  razorpayCreateOrderHandler,
+  razorpayVerifyPaymentHandler,
+} from './routes/payment';
+import { optionalAuth } from './middleware/auth';
 import aiTestRoutes from './routes/ai-tests';
 import aiChatRoutes from './routes/ai-chat';
 import analyticsRoutes from './routes/analytics';
@@ -141,6 +145,8 @@ app.use('/api/testseries', testseriesRoutes);
 app.use('/api/answers', answerGenerationRoutes);
 app.use('/api/reports', reportLimiter, reportsRoutes);
 app.use('/api/payment', paymentLimiter, paymentRoutes);
+app.post('/api/create-order', paymentLimiter, optionalAuth, razorpayCreateOrderHandler);
+app.post('/api/verify-payment', paymentLimiter, optionalAuth, razorpayVerifyPaymentHandler);
 app.use('/api/ai-tests', aiLimiter, aiTestRoutes);
 app.use('/api/ai-chat', aiLimiter, aiChatRoutes);
 app.use('/api/ai', aiLimiter, aiChatRoutes);
