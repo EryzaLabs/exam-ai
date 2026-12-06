@@ -109,15 +109,21 @@ export default function AppShell({
 const styles = StyleSheet.create({
   root: {
     flex: 1,
+    width: '100%',
+    maxWidth: '100%',
     height: '100%',
+    overflow: 'hidden',
   },
   horizontalWrap: {
     flex: 1,
+    width: '100%',
+    minWidth: 0,
     flexDirection: 'row',
     height: '100%',
   },
   mainColumn: {
     flex: 1,
+    minWidth: 0,
     flexDirection: 'column',
     height: '100%',
     position: 'relative',

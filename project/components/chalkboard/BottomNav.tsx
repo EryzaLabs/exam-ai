@@ -1,5 +1,6 @@
 import React from 'react';
 import { View, Text, TouchableOpacity, StyleSheet, Platform } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { router, usePathname } from 'expo-router';
 import { Home, FileText, Brain, BarChart2, User } from 'lucide-react-native';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
@@ -18,6 +19,8 @@ export default function BottomNav() {
   const pathname = usePathname();
   const { colors } = useChalkboardTheme();
   const { isHindi } = useLanguage();
+  const insets = useSafeAreaInsets();
+  const bottomPad = Math.max(insets.bottom, 4);
 
   const isItemActive = (path: string) => {
     if (path === '/') {
@@ -33,6 +36,8 @@ export default function BottomNav() {
         {
           backgroundColor: colors.surface,
           borderTopColor: colors.line,
+          height: 60 + bottomPad,
+          paddingBottom: bottomPad,
         },
       ]}
     >
@@ -61,6 +66,9 @@ export default function BottomNav() {
               strokeWidth={active ? 2.4 : 1.8}
             />
             <Text
+              numberOfLines={1}
+              adjustsFontSizeToFit
+              minimumFontScale={0.85}
               style={[
                 styles.tabLabel,
                 {

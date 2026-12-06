@@ -100,8 +100,24 @@ if (fs.existsSync(distIndexPath)) {
   html = html.replace(/<link[^>]+rel=["'](?:icon|shortcut icon|apple-touch-icon|manifest)["'][^>]*>/gi, '');
   html = html.replace(/<meta[^>]+name=["']theme-color["'][^>]*>/gi, '');
 
-  // Meta tags & Favicon links to inject
+  // Ensure viewport meta uses viewport-fit=cover for mobile notch/bottom-bar safe areas
+  html = html.replace(
+    /<meta\s+name=["']viewport["'][^>]*>/i,
+    '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />'
+  );
+
+  // Meta tags, Favicon links & mobile dvh/overflow CSS to inject
   const headElements = `  <title>Astra Exam AI • Teacher & Principal Exam Prep</title>
+    <style id="astra-mobile-viewport-fix">
+      html, body, #root {
+        width: 100%;
+        max-width: 100vw;
+        height: 100vh;
+        height: 100dvh;
+        overflow-x: hidden;
+        overscroll-behavior-y: none;
+      }
+    </style>
     <link rel="icon" type="image/svg+xml" href="/astra-mark.svg" />
     <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />

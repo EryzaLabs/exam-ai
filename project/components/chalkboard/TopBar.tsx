@@ -55,6 +55,7 @@ export default function TopBar({ onMenuToggle, showLogo = false }: TopBarProps) 
 
   const isDesktop = width >= 768;
   const isCompact = width < 540;
+  const isNarrow = width < 440;
 
   const [searchQuery, setSearchQuery] = useState('');
   const [searchOpen, setSearchOpen] = useState(false);
@@ -118,17 +119,23 @@ export default function TopBar({ onMenuToggle, showLogo = false }: TopBarProps) 
   };
 
   return (
-    <View style={[styles.container, { borderBottomColor: colors.line, backgroundColor: colors.bg }]}>
-      <View style={styles.inner}>
+    <View
+      style={[
+        styles.container,
+        { borderBottomColor: colors.line, backgroundColor: colors.bg },
+        isNarrow && { paddingHorizontal: 10, paddingVertical: 8 },
+      ]}
+    >
+      <View style={[styles.inner, isNarrow && { gap: 4 }]}>
         {/* Left: Brand logo if showLogo is true, plus search trigger */}
-        <View style={styles.leftGroup}>
+        <View style={[styles.leftGroup, isNarrow && { gap: 6 }]}>
           {showLogo && (
             <TouchableOpacity
               style={styles.logoRow}
               onPress={() => router.push('/')}
               activeOpacity={0.8}
             >
-              <AstraLogo variant="auto" height={32} />
+              <AstraLogo variant="auto" height={isNarrow ? 28 : 32} />
             </TouchableOpacity>
           )}
 
@@ -163,6 +170,7 @@ export default function TopBar({ onMenuToggle, showLogo = false }: TopBarProps) 
               <TouchableOpacity
                 style={[
                   styles.searchIconBtn,
+                  isNarrow && { width: 34, height: 34 },
                   {
                     backgroundColor: colors.surface,
                     borderColor: colors.line,
@@ -180,35 +188,37 @@ export default function TopBar({ onMenuToggle, showLogo = false }: TopBarProps) 
         </View>
 
         {/* Right: Exam Switcher, Theme Toggle, Account Menu */}
-        <View style={styles.rightGroup}>
+        <View style={[styles.rightGroup, isNarrow && { gap: 5 }]}>
           <SpotlightTarget id="exam-switcher">
             <ExamSwitcher />
           </SpotlightTarget>
-          <TouchableOpacity
-            style={[
-              styles.searchIconBtn,
-              {
-                backgroundColor: colors.surface,
-                borderColor: colors.line,
-                borderRadius: radii.button,
-              },
-            ]}
-            onPress={() => {
-              const onHome = pathname === '/' || pathname === '/index';
-              if (onHome) {
-                startWalkthrough(user ? 'home' : 'guest');
-              } else {
-                router.push('/');
-                setTimeout(() => {
+          {!isNarrow && (
+            <TouchableOpacity
+              style={[
+                styles.searchIconBtn,
+                {
+                  backgroundColor: colors.surface,
+                  borderColor: colors.line,
+                  borderRadius: radii.button,
+                },
+              ]}
+              onPress={() => {
+                const onHome = pathname === '/' || pathname === '/index';
+                if (onHome) {
                   startWalkthrough(user ? 'home' : 'guest');
-                }, 350);
-              }
-            }}
-            activeOpacity={0.7}
-            accessibilityLabel="Replay interactive walkthrough"
-          >
-            <HelpCircle size={16} color={colors.accent} />
-          </TouchableOpacity>
+                } else {
+                  router.push('/');
+                  setTimeout(() => {
+                    startWalkthrough(user ? 'home' : 'guest');
+                  }, 350);
+                }
+              }}
+              activeOpacity={0.7}
+              accessibilityLabel="Replay interactive walkthrough"
+            >
+              <HelpCircle size={16} color={colors.accent} />
+            </TouchableOpacity>
+          )}
           <LanguageToggle />
           <ThemeToggle />
 
@@ -217,6 +227,7 @@ export default function TopBar({ onMenuToggle, showLogo = false }: TopBarProps) 
               <TouchableOpacity
                 style={[
                   styles.accountTrigger,
+                  isNarrow && { paddingHorizontal: 6, paddingVertical: 5, minHeight: 34 },
                   {
                     backgroundColor: colors.surface,
                     borderColor: colors.line,
@@ -334,6 +345,7 @@ export default function TopBar({ onMenuToggle, showLogo = false }: TopBarProps) 
             <TouchableOpacity
               style={[
                 styles.loginBtn,
+                isNarrow && { paddingHorizontal: 10, paddingVertical: 6, minHeight: 34, gap: 4 },
                 {
                   backgroundColor: colors.accent,
                   borderRadius: radii.button,
@@ -343,7 +355,7 @@ export default function TopBar({ onMenuToggle, showLogo = false }: TopBarProps) 
               activeOpacity={0.8}
             >
               <LogIn size={14} color={colors.accentText} />
-              <Text style={[styles.loginBtnText, { color: colors.accentText }]}>
+              <Text style={[styles.loginBtnText, isNarrow && { fontSize: 12.5 }, { color: colors.accentText }]}>
                 Log in
               </Text>
             </TouchableOpacity>

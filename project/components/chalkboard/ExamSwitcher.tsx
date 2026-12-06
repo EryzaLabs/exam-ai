@@ -17,6 +17,7 @@ export default function ExamSwitcher() {
   const { colors, radii } = useChalkboardTheme();
   const { width } = useWindowDimensions();
   const isCompact = width < 540;
+  const isNarrow = width < 440;
   const [open, setOpen] = useState(false);
 
   const examOptions: { id: ExamTarget; title: string; short: string; compact: string }[] = [
@@ -44,24 +45,30 @@ export default function ExamSwitcher() {
             borderColor: colors.line,
             borderRadius: radii.button,
           },
+          isNarrow && {
+            paddingHorizontal: 7,
+            paddingVertical: 6,
+            minHeight: 34,
+            gap: 4,
+          },
         ]}
         onPress={() => setOpen(true)}
         activeOpacity={0.7}
         accessibilityRole="button"
         accessibilityLabel={`Selected exam: ${currentExam.title}. Tap to change.`}
       >
-        <GraduationCap size={15} color={colors.accent} />
+        <GraduationCap size={isNarrow ? 14 : 15} color={colors.accent} />
         <Text
           style={[
             styles.triggerText,
             { color: colors.text },
-            isCompact && { maxWidth: 65 },
+            isCompact && { maxWidth: isNarrow ? 50 : 65, fontSize: isNarrow ? 12 : 13.5 },
           ]}
           numberOfLines={1}
         >
           {isCompact ? currentExam.compact : currentExam.short}
         </Text>
-        <ChevronDown size={14} color={colors.muted} />
+        <ChevronDown size={isNarrow ? 12 : 14} color={colors.muted} />
       </TouchableOpacity>
 
       <Modal

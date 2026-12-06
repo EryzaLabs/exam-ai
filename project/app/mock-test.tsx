@@ -67,6 +67,7 @@ export default function MockTestScreen() {
   const { colors, typography, radii } = useChalkboardTheme();
   const { width } = useWindowDimensions();
   const isDesktop = width >= 1024;
+  const isNarrow = width < 480;
 
   const params = useLocalSearchParams();
   const testId = params.testId as string;
@@ -1106,8 +1107,14 @@ export default function MockTestScreen() {
   return (
     <SafeAreaView style={[styles.container, { backgroundColor: colors.bg }]}>
       {/* Sticky Distraction-Free Top Bar */}
-      <View style={[styles.topBar, { borderBottomColor: colors.line, backgroundColor: colors.surface }]}>
-        <View style={styles.topBarLeft}>
+      <View
+        style={[
+          styles.topBar,
+          { borderBottomColor: colors.line, backgroundColor: colors.surface },
+          isNarrow && { paddingHorizontal: 10, paddingVertical: 8, gap: 6 },
+        ]}
+      >
+        <View style={[styles.topBarLeft, isNarrow && { gap: 6 }]}>
           <TouchableOpacity
             style={[styles.exitBtn, { borderColor: colors.line, backgroundColor: colors.surface2 }]}
             onPress={() => setShowBackConfirm(true)}
@@ -1138,9 +1145,9 @@ export default function MockTestScreen() {
           </View>
         </View>
 
-        <View style={styles.topBarRight}>
+        <View style={[styles.topBarRight, isNarrow && { gap: 6 }]}>
           {/* Saved indicator */}
-          {lastSavedTime && (
+          {lastSavedTime && !isNarrow && (
             <View style={styles.savedBadge}>
               <CheckCircle2 size={12} color={colors.success} />
               <Text style={[styles.savedText, { color: colors.muted }]}>Saved</Text>
@@ -1151,16 +1158,18 @@ export default function MockTestScreen() {
           <View
             style={[
               styles.timerBadge,
+              isNarrow && { paddingHorizontal: 7, paddingVertical: 5, gap: 4 },
               {
                 backgroundColor: isTimeUrgent ? colors.dangerBg : colors.surface2,
                 borderColor: isTimeUrgent ? colors.danger : colors.line,
               },
             ]}
           >
-            <Clock size={14} color={isTimeUrgent ? colors.danger : colors.muted} />
+            <Clock size={isNarrow ? 12 : 14} color={isTimeUrgent ? colors.danger : colors.muted} />
             <Text
               style={[
                 styles.timerText,
+                isNarrow && { fontSize: 12.5 },
                 {
                   color: isTimeUrgent ? colors.danger : colors.text,
                   fontWeight: isTimeUrgent ? '800' : '700',
@@ -1174,12 +1183,16 @@ export default function MockTestScreen() {
           {/* Mobile Palette Trigger */}
           {!isDesktop && (
             <TouchableOpacity
-              style={[styles.paletteTriggerBtn, { borderColor: colors.line, backgroundColor: colors.surface }]}
+              style={[
+                styles.paletteTriggerBtn,
+                isNarrow && { paddingHorizontal: 7, paddingVertical: 5, gap: 4 },
+                { borderColor: colors.line, backgroundColor: colors.surface },
+              ]}
               onPress={() => setShowQuestionPalette(true)}
               activeOpacity={0.7}
             >
-              <Grid size={15} color={colors.text} />
-              <Text style={[styles.paletteTriggerText, { color: colors.text }]}>
+              <Grid size={isNarrow ? 13 : 15} color={colors.text} />
+              <Text style={[styles.paletteTriggerText, isNarrow && { fontSize: 11.5 }, { color: colors.text }]}>
                 {stats.answered}/{questions.length}
               </Text>
             </TouchableOpacity>
@@ -1538,6 +1551,9 @@ export default function MockTestScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
+    width: '100%',
+    maxWidth: '100%',
+    overflow: 'hidden',
   },
   centerLoading: {
     flex: 1,
@@ -1564,6 +1580,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     gap: 10,
     flex: 1,
+    minWidth: 0,
   },
   exitBtn: {
     width: 36,
@@ -1572,9 +1589,11 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     alignItems: 'center',
     justifyContent: 'center',
+    flexShrink: 0,
   },
   testMetaWrap: {
     flex: 1,
+    minWidth: 0,
   },
   testTitleText: {
     fontSize: 15.5,
@@ -1588,6 +1607,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: 10,
+    flexShrink: 0,
   },
   savedBadge: {
     flexDirection: 'row',
@@ -1627,9 +1647,11 @@ const styles = StyleSheet.create({
   workspaceRow: {
     flex: 1,
     flexDirection: 'row',
+    minWidth: 0,
   },
   questionScroll: {
     flex: 1,
+    minWidth: 0,
   },
   questionScrollContent: {
     padding: 16,
