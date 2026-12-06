@@ -10,6 +10,8 @@ exports.getOrderRecord = getOrderRecord;
 exports.claimOrderForGrant = claimOrderForGrant;
 exports.markOrderRefundedOrFailed = markOrderRefundedOrFailed;
 exports.getVerifiedRevenueSummary = getVerifiedRevenueSummary;
+exports.getCouponUsedCount = getCouponUsedCount;
+exports.isCouponQuotaAvailable = isCouponQuotaAvailable;
 const fs_1 = __importDefault(require("fs"));
 const path_1 = __importDefault(require("path"));
 const firestore_1 = require("firebase-admin/firestore");
@@ -275,5 +277,37 @@ function getVerifiedRevenueSummary(cutoffMs) {
         }
     }
     return { verifiedPaidOrders, verifiedRevenueInr };
+}
+function getCouponUsedCount(couponCode) {
+    const cleanCode = couponCode.trim().toUpperCase();
+    const orders = loadOrders();
+    const uniqueUids = new Set();
+    for (const order of Object.values(orders)) {
+        if (order.status === 'PAID' &&
+            order.entitlementGranted &&
+            order.couponCode &&
+            order.couponCode.trim().toUpperCase() === cleanCode) {
+            uniqueUids.add(order.uid);
+        }
+    }
+    return uniqueUids.size;
+}
+function isCouponQuotaAvailable(couponCode, maxUsers, uid) {
+    if (!maxUsers || maxUsers <= 0)
+        return true;
+    const cleanCode = couponCode.trim().toUpperCase();
+    const orders = loadOrders();
+    const uniqueUids = new Set();
+    for (const order of Object.values(orders)) {
+        if (order.status === 'PAID' &&
+            order.entitlementGranted &&
+            order.couponCode &&
+            order.couponCode.trim().toUpperCase() === cleanCode) {
+            uniqueUids.add(order.uid);
+        }
+    }
+    if (uid && uniqueUids.has(uid))
+        return true;
+    return uniqueUids.size < maxUsers;
 }
 //# sourceMappingURL=payment-ledger.js.map

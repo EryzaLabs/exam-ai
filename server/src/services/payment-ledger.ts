@@ -343,3 +343,43 @@ export function getVerifiedRevenueSummary(cutoffMs: number): {
 
   return { verifiedPaidOrders, verifiedRevenueInr };
 }
+
+export function getCouponUsedCount(couponCode: string): number {
+  const cleanCode = couponCode.trim().toUpperCase();
+  const orders = loadOrders();
+  const uniqueUids = new Set<string>();
+  for (const order of Object.values(orders)) {
+    if (
+      order.status === 'PAID' &&
+      order.entitlementGranted &&
+      order.couponCode &&
+      order.couponCode.trim().toUpperCase() === cleanCode
+    ) {
+      uniqueUids.add(order.uid);
+    }
+  }
+  return uniqueUids.size;
+}
+
+export function isCouponQuotaAvailable(
+  couponCode: string,
+  maxUsers?: number,
+  uid?: string
+): boolean {
+  if (!maxUsers || maxUsers <= 0) return true;
+  const cleanCode = couponCode.trim().toUpperCase();
+  const orders = loadOrders();
+  const uniqueUids = new Set<string>();
+  for (const order of Object.values(orders)) {
+    if (
+      order.status === 'PAID' &&
+      order.entitlementGranted &&
+      order.couponCode &&
+      order.couponCode.trim().toUpperCase() === cleanCode
+    ) {
+      uniqueUids.add(order.uid);
+    }
+  }
+  if (uid && uniqueUids.has(uid)) return true;
+  return uniqueUids.size < maxUsers;
+}

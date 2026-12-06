@@ -188,10 +188,25 @@ exports.COUPONS = {
         code: 'CRACKIT49',
         discountType: 'fixed_price',
         value: 49,
-        description: 'Special ₹49 Access Pass • Pay ₹49 to Unlock Full Access',
+        description: 'First 49 Users • Pay ₹49 to Unlock Full Access',
         active: true,
+        maxUsers: 49,
+    },
+    'CRACKIT99': {
+        code: 'CRACKIT99',
+        discountType: 'fixed_price',
+        value: 99,
+        description: 'Special ₹99 Access Pass • First 99 Users',
+        active: true,
+        maxUsers: 99,
     },
 };
+function getCouponExhaustedMessage(coupon) {
+    if (coupon.code === 'CRACKIT49') {
+        return 'CRACKIT49 limit reached (first 49 users only). Use CRACKIT99 for ₹99!';
+    }
+    return `Coupon ${coupon.code} usage limit reached.`;
+}
 const calculateDiscount = (coupon, basePrice = 499) => {
     if (coupon.discountType === 'free') {
         return {
@@ -258,6 +273,9 @@ router.post('/create-order', auth_1.optionalAuth, async (req, res) => {
             const coupon = exports.COUPONS[cleanCoupon];
             if (!coupon || !coupon.active || !isCouponAllowedInEnv(cleanCoupon, env)) {
                 return res.status(400).json({ error: 'Invalid or unavailable coupon code' });
+            }
+            if (!(0, payment_ledger_1.isCouponQuotaAvailable)(coupon.code, coupon.maxUsers, requestedUid || req.authUid)) {
+                return res.status(400).json({ error: getCouponExhaustedMessage(coupon) });
             }
             const { finalAmount: calcAmount, isFree } = (0, exports.calculateDiscount)(coupon, plan.price);
             if (isFree || calcAmount <= 0) {
@@ -575,6 +593,9 @@ router.post('/validate-coupon', (req, res) => {
         const { env } = getCashfreeConfig();
         if (!coupon || !coupon.active || !isCouponAllowedInEnv(cleanCode, env)) {
             return res.status(404).json({ valid: false, error: 'Invalid or expired coupon code' });
+        }
+        if (!(0, payment_ledger_1.isCouponQuotaAvailable)(coupon.code, coupon.maxUsers, req.body?.uid)) {
+            return res.status(400).json({ valid: false, error: getCouponExhaustedMessage(coupon) });
         }
         const { amount, plan_id } = req.body;
         let basePrice = 499;
@@ -928,6 +949,9 @@ router.post('/manual-claim', auth_1.optionalAuth, async (req, res) => {
             if (!coupon || !coupon.active || !isCouponAllowedInEnv(cleanCoupon, env)) {
                 return res.status(400).json({ error: 'Invalid or unavailable coupon code' });
             }
+            if (!(0, payment_ledger_1.isCouponQuotaAvailable)(coupon.code, coupon.maxUsers, targetUid)) {
+                return res.status(400).json({ error: getCouponExhaustedMessage(coupon) });
+            }
             const { finalAmount, isFree } = (0, exports.calculateDiscount)(coupon, plan.price);
             if (isFree || finalAmount <= 0) {
                 return res.status(400).json({ error: 'Use /api/payment/redeem-coupon for free coupons' });
@@ -1077,6 +1101,9 @@ const razorpayCreateOrderHandler = async (req, res) => {
                 const coupon = exports.COUPONS[cleanCoupon];
                 if (!coupon || !coupon.active || !isCouponAllowedInEnv(cleanCoupon, env)) {
                     return res.status(400).json({ error: 'Invalid or unavailable coupon code' });
+                }
+                if (!(0, payment_ledger_1.isCouponQuotaAvailable)(coupon.code, coupon.maxUsers, requestedUid || req.authUid)) {
+                    return res.status(400).json({ error: getCouponExhaustedMessage(coupon) });
                 }
                 const { finalAmount: calcAmount, isFree } = (0, exports.calculateDiscount)(coupon, plan.price);
                 if (isFree || calcAmount <= 0) {
