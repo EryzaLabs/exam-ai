@@ -62,7 +62,7 @@ const DIFFICULTY_OPTIONS = [
 ];
 
 export default function CustomAiTestScreen() {
-  const { user, isSubscribed: authSubscribed, isSubscriptionLoading } = useAuth();
+  const { user, isSubscribed: authSubscribed, isSubscriptionLoading, requireAuth } = useAuth();
   const { isSubscribed: subIsSubscribed } = useSub();
   const isSubscribed = Boolean(subIsSubscribed || authSubscribed);
   const { isDark, colors, toggleTheme } = useTheme();
@@ -230,6 +230,14 @@ export default function CustomAiTestScreen() {
   const handlePaidTestCheckout = async () => {
     if (!topic.trim()) {
       Alert.alert('Topic Required', 'Please enter a topic before generating your test.');
+      return;
+    }
+    if (!user) {
+      requireAuth(() => {}, {
+        title: 'Sign in to purchase',
+        subtitle: 'Log in or create an account before buying an AI mock test.',
+        feature: 'Custom AI Test',
+      });
       return;
     }
 

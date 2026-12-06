@@ -140,7 +140,7 @@ const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/a
 export default function PremiumScreen() {
   const { width } = useWindowDimensions();
   const isDesktop = width >= 1024;
-  const { user, isSubscribed: authSubscribed, isSubscriptionLoading, refreshSubscription } = useAuth();
+  const { user, isSubscribed: authSubscribed, isSubscriptionLoading, refreshSubscription, requireAuth } = useAuth();
 
   const [loading, setLoading] = useState(false);
   const [localSubscribed, setLocalSubscribed] = useState<boolean | null>(null);
@@ -290,7 +290,11 @@ export default function PremiumScreen() {
 
   const handlePurchase = async () => {
     if (!user) {
-      router.push('/(auth)/login');
+      requireAuth(() => {}, {
+        title: 'Sign in to unlock Premium',
+        subtitle: 'Log in or create an account so your pass is saved to your profile.',
+        feature: selectedPlan.name,
+      });
       return;
     }
 

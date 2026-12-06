@@ -94,6 +94,10 @@ export const initiatePayment = async (
   optionsInput?: InitiatePaymentOptions
 ) => {
   try {
+    if (!auth.currentUser) {
+      onError('Please log in before making a purchase.');
+      return;
+    }
     if (Platform.OS === 'web') {
       // 1. Ensure Cashfree SDK is loaded on web
       await loadCashfreeScript();

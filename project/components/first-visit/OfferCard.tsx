@@ -38,11 +38,19 @@ export default function OfferCard({
   onSuccessPurchase,
 }: OfferCardProps) {
   const { colors, typography, radii } = useChalkboardTheme();
-  const { user } = useAuth();
+  const { user, requireAuth } = useAuth();
   const [loading, setLoading] = useState(false);
 
   const handleUnlock = async () => {
     if (isUnlocked) return;
+    if (!user) {
+      requireAuth(() => {}, {
+        title: 'Sign in to purchase',
+        subtitle: `Log in or create an account so your ${seriesName} pass is linked to your profile.`,
+        feature: seriesName,
+      });
+      return;
+    }
     setLoading(true);
 
     try {
