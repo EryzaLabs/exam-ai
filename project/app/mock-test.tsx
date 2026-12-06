@@ -188,15 +188,9 @@ export default function MockTestScreen() {
         if (paper.duration) {
           durationSecs = paper.duration <= 300 ? paper.duration * 60 : paper.duration;
         }
-        if (savedState) {
-          if (savedState.endTime && savedState.endTime > Date.now()) {
-            durationSecs = Math.max(1, Math.round((savedState.endTime - Date.now()) / 1000));
-          } else if (savedState.timeRemaining > 0) {
-            const elapsed = savedState.lastUpdated
-              ? Math.max(0, Math.round((Date.now() - savedState.lastUpdated) / 1000))
-              : 0;
-            durationSecs = Math.max(1, savedState.timeRemaining - elapsed);
-          }
+        if (savedState && savedState.timeRemaining > 0) {
+          // Pause timer while user has exited / closed the test; resume from exact saved remaining seconds
+          durationSecs = savedState.timeRemaining;
         }
         setTimeRemaining(durationSecs);
 
