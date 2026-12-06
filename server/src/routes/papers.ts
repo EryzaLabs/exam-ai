@@ -37,10 +37,12 @@ const ANSWERS_DIR = path.join(DATA_ROOT, 'ai_generated_answers');
 // In-memory cache for high performance & 0ms responses without blocking event loop
 let cachedPapersList: any[] | null = null;
 let lastPapersCacheTime = 0;
-const PAPERS_CACHE_TTL = 3 * 60 * 1000; // 3 minutes
+let inFlightPapersRefresh: Promise<any[]> | null = null;
+const PAPERS_CACHE_TTL = 10 * 60 * 1000; // 10 minutes stale-while-revalidate
 
 export function invalidatePapersCache() {
   cachedPapersList = null;
+  lastPapersCacheTime = 0;
 }
 
 export const TOPIC_METADATA: Record<string, { name: string; category: string }> = {
@@ -245,99 +247,139 @@ export function formatPaperTitle(rawTitle: string | undefined, filename: string,
   return rawTitle || 'UPSC Principal Test';
 }
 
-function loadAllPapersList(): any[] {
-  const fullMockDir = path.join(TESTS_DIR, 'full_mocks');
-  const topicWiseDir = path.join(TESTS_DIR, 'topic_wise');
-  const customMockDir = path.join(TESTS_DIR, 'custom_mocks');
-  const tgtPgtDir = path.join(TESTS_DIR, 'tgt_pgt');
-  
-  let allFiles: { filename: string, fullPath: string }[] = [];
-  
-  if (fs.existsSync(fullMockDir)) {
-    const files = fs.readdirSync(fullMockDir).filter(f => f.endsWith('.json'));
-    files.sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' }));
-    allFiles.push(...files.map(f => ({ filename: `full_mocks/${f}`, fullPath: path.join(fullMockDir, f) })));
-  }
-  if (fs.existsSync(topicWiseDir)) {
-    const files = fs.readdirSync(topicWiseDir).filter(f => f.endsWith('.json'));
-    files.sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' }));
-    allFiles.push(...files.map(f => ({ filename: `topic_wise/${f}`, fullPath: path.join(topicWiseDir, f) })));
-  }
-  if (fs.existsSync(customMockDir)) {
-    const files = fs.readdirSync(customMockDir).filter(f => f.endsWith('.json'));
-    files.sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' }));
-    allFiles.push(...files.map(f => ({ filename: `custom_mocks/${f}`, fullPath: path.join(customMockDir, f) })));
-  }
-  if (fs.existsSync(tgtPgtDir)) {
-    const files = fs.readdirSync(tgtPgtDir).filter(f => f.endsWith('.json') && f !== 'series_catalog.json');
-    files.sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' }));
-    allFiles.push(...files.map(f => ({ filename: `tgt_pgt/${f}`, fullPath: path.join(tgtPgtDir, f) })));
-  }
-
-  return allFiles.map((fileObj) => {
-    let title = "UPSC Principal Test";
-    let testId = fileObj.filename;
-    let topic = "";
-    let fileData: any = {};
+function parsePaperCatalogEntry(fileObj: { filename: string; fullPath: string }, rawContent: string | null) {
+  let title = "UPSC Principal Test";
+  let testId = fileObj.filename;
+  let topic = "";
+  let fileData: any = {};
+  if (rawContent) {
     try {
-      fileData = JSON.parse(fs.readFileSync(fileObj.fullPath, 'utf8'));
+      fileData = JSON.parse(rawContent);
       title = fileData.test_name || fileData.title || title;
       topic = fileData.topic || "";
       if (fileData.test_id || fileData._id) {
         testId = fileData.test_id || fileData._id;
       }
     } catch (e) {}
+  }
 
-    if (fileObj.filename.startsWith('tgt_pgt/')) {
-      return {
-        id: fileData._id || testId,
-        testId: fileData._id || testId,
-        title: fileData.title || title,
-        filename: fileObj.filename,
-        hasAnswers: true,
-        series: fileData.exam || (fileObj.filename.includes('pgt_') ? 'pgt' : 'tgt'),
-        subject: fileData.subject || '',
-        price: fileData.price || 199,
-        originalPrice: fileData.originalPrice || 999,
-        examBoard: fileData.examBoard,
-        year: fileData.year,
-        examDate: fileData.examDate,
-        shift: fileData.shift,
-        gender: fileData.gender,
-        tier: fileData.tier,
-        isPYQ: fileData.isPYQ ?? true,
-        totalQuestions: fileData.totalQuestions || (Array.isArray(fileData.questions) ? fileData.questions.length : 200),
-      };
-    }
-
-    const cleanTitle = formatPaperTitle(title, fileObj.filename, topic);
-    
+  if (fileObj.filename.startsWith('tgt_pgt/')) {
     return {
-      id: fileObj.filename,
-      testId: testId,
-      title: cleanTitle,
+      id: fileData._id || testId,
+      testId: fileData._id || testId,
+      title: fileData.title || title,
       filename: fileObj.filename,
-      hasAnswers: true
+      hasAnswers: true,
+      series: fileData.exam || (fileObj.filename.includes('pgt_') ? 'pgt' : 'tgt'),
+      subject: fileData.subject || '',
+      price: fileData.price || 199,
+      originalPrice: fileData.originalPrice || 999,
+      examBoard: fileData.examBoard,
+      year: fileData.year,
+      examDate: fileData.examDate,
+      shift: fileData.shift,
+      gender: fileData.gender,
+      tier: fileData.tier,
+      isPYQ: fileData.isPYQ ?? true,
+      totalQuestions: fileData.totalQuestions || (Array.isArray(fileData.questions) ? fileData.questions.length : 200),
     };
-  });
+  }
+
+  const cleanTitle = formatPaperTitle(title, fileObj.filename, topic);
+
+  return {
+    id: fileObj.filename,
+    testId: testId,
+    title: cleanTitle,
+    filename: fileObj.filename,
+    hasAnswers: true
+  };
+}
+
+async function loadAllPapersListAsync(): Promise<any[]> {
+  const fullMockDir = path.join(TESTS_DIR, 'full_mocks');
+  const topicWiseDir = path.join(TESTS_DIR, 'topic_wise');
+  const customMockDir = path.join(TESTS_DIR, 'custom_mocks');
+  const tgtPgtDir = path.join(TESTS_DIR, 'tgt_pgt');
+
+  const allFiles: { filename: string; fullPath: string }[] = [];
+
+  if (fs.existsSync(fullMockDir)) {
+    const files = (await fs.promises.readdir(fullMockDir)).filter(f => f.endsWith('.json'));
+    files.sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' }));
+    allFiles.push(...files.map(f => ({ filename: `full_mocks/${f}`, fullPath: path.join(fullMockDir, f) })));
+  }
+  if (fs.existsSync(topicWiseDir)) {
+    const files = (await fs.promises.readdir(topicWiseDir)).filter(f => f.endsWith('.json'));
+    files.sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' }));
+    allFiles.push(...files.map(f => ({ filename: `topic_wise/${f}`, fullPath: path.join(topicWiseDir, f) })));
+  }
+  if (fs.existsSync(customMockDir)) {
+    const files = (await fs.promises.readdir(customMockDir)).filter(f => f.endsWith('.json'));
+    files.sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' }));
+    allFiles.push(...files.map(f => ({ filename: `custom_mocks/${f}`, fullPath: path.join(customMockDir, f) })));
+  }
+  if (fs.existsSync(tgtPgtDir)) {
+    const files = (await fs.promises.readdir(tgtPgtDir)).filter(f => f.endsWith('.json') && f !== 'series_catalog.json');
+    files.sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' }));
+    allFiles.push(...files.map(f => ({ filename: `tgt_pgt/${f}`, fullPath: path.join(tgtPgtDir, f) })));
+  }
+
+  const results: any[] = [];
+  const BATCH_SIZE = 25;
+  for (let i = 0; i < allFiles.length; i += BATCH_SIZE) {
+    const batch = allFiles.slice(i, i + BATCH_SIZE);
+    const parsedBatch = await Promise.all(
+      batch.map(async (fileObj) => {
+        const raw = await fs.promises.readFile(fileObj.fullPath, 'utf8').catch(() => null);
+        return parsePaperCatalogEntry(fileObj, raw);
+      })
+    );
+    results.push(...parsedBatch);
+    // Yield to the event loop between batches so concurrent API requests stay responsive
+    await new Promise<void>((resolve) => setImmediate(resolve));
+  }
+
+  return results;
 }
 
 let cachedFreeSamples: Set<string> = new Set();
 
-function ensurePapersCatalog(): any[] {
-  const now = Date.now();
-  if (!cachedPapersList || (now - lastPapersCacheTime > PAPERS_CACHE_TTL)) {
-    cachedPapersList = loadAllPapersList();
-    cachedFreeSamples = markFreeSamplePapers(cachedPapersList);
-    lastPapersCacheTime = now;
+function triggerBackgroundRefresh(): Promise<any[]> {
+  if (!inFlightPapersRefresh) {
+    inFlightPapersRefresh = loadAllPapersListAsync()
+      .then((list) => {
+        cachedPapersList = list;
+        cachedFreeSamples = markFreeSamplePapers(list);
+        lastPapersCacheTime = Date.now();
+        return list;
+      })
+      .finally(() => {
+        inFlightPapersRefresh = null;
+      });
   }
-  return cachedPapersList;
+  return inFlightPapersRefresh;
 }
 
+async function ensurePapersCatalogAsync(): Promise<any[]> {
+  const now = Date.now();
+  if (cachedPapersList) {
+    if (now - lastPapersCacheTime > PAPERS_CACHE_TTL) {
+      void triggerBackgroundRefresh();
+    }
+    return cachedPapersList;
+  }
+  return triggerBackgroundRefresh();
+}
+
+// Pre-warm catalog at module load without blocking startup
+void triggerBackgroundRefresh().catch(() => {});
+
 // GET /api/papers - List all available papers (Instant in-memory cached response)
-router.get('/', (req: Request, res: Response) => {
+router.get('/', async (req: Request, res: Response) => {
   try {
-    const list = ensurePapersCatalog();
+    const list = await ensurePapersCatalogAsync();
+    res.setHeader('Cache-Control', 'public, max-age=60');
     const limitParam = req.query.limit ? parseInt(String(req.query.limit), 10) : 0;
     const offsetParam = req.query.offset ? parseInt(String(req.query.offset), 10) : 0;
     if (limitParam > 0) {
@@ -537,7 +579,7 @@ router.post('/custom/create', optionalAuth, async (req: AuthenticatedRequest, re
 router.get('/find/:identifier', optionalAuth, async (req: AuthenticatedRequest, res: Response) => {
   try {
     const identifier = decodeURIComponent(req.params.identifier);
-    ensurePapersCatalog();
+    await ensurePapersCatalogAsync();
 
     const searchFolders = ['full_mocks', 'topic_wise', 'custom_mocks', 'tgt_pgt'];
     for (const folder of searchFolders) {
@@ -592,7 +634,7 @@ router.post('/submit', optionalAuth, async (req: AuthenticatedRequest, res: Resp
       return res.status(400).json({ error: 'answers array is required' });
     }
 
-    ensurePapersCatalog();
+    await ensurePapersCatalogAsync();
     let targetFolder = '';
     let targetFile = '';
     let resolvedPath: string | null = null;
@@ -608,7 +650,7 @@ router.post('/submit', optionalAuth, async (req: AuthenticatedRequest, res: Resp
     }
 
     if (!resolvedPath && testId) {
-      const catalog = ensurePapersCatalog();
+      const catalog = await ensurePapersCatalogAsync();
       const match = catalog.find(
         (p: any) => p.id === testId || p.testId === testId || p.filename === testId
       );
@@ -702,7 +744,7 @@ router.get('/:folder/:filename', optionalAuth, async (req: AuthenticatedRequest,
       return res.status(404).json({ error: 'Paper not found' });
     }
 
-    ensurePapersCatalog();
+    await ensurePapersCatalogAsync();
     const paperKey = `${req.params.folder}/${req.params.filename}`;
     const guestToken = (req.headers['x-guest-session'] as string) || null;
     const access = await authorizeAndConsumePaperAccess({
