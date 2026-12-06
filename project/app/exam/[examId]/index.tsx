@@ -290,7 +290,7 @@ export default function ExamScreen() {
   };
 
   const handleStartTest = (targetTest: TestRowItem) => {
-    if (isSubscribed) {
+    if (isSubscribed || !targetTest.isLocked) {
       router.push({
         pathname: '/test-instructions',
         params: {
