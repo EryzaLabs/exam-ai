@@ -121,19 +121,19 @@ export default function TestResultScreen() {
         if (isCancelled) return;
         if (res) setResult(res);
 
-        // 2. Fetch paper
+        // 2. Fetch paper (check cached graded paper first so we preserve answers/explanations and don't re-consume quota)
         const targetFilename = (res as any)?.filename || (params.filename as string);
         const targetTestId = res?.testId || testId;
 
-        let loadedPaper: ParsedMockTest | null = null;
-        if (targetFilename) {
+        let loadedPaper: ParsedMockTest | null = await SSCCGLService.getCachedGradedPaper(
+          targetTestId,
+          targetFilename
+        );
+
+        if (!loadedPaper && targetFilename) {
           try {
             loadedPaper = await SSCCGLService.fetchPaper(targetFilename);
           } catch {}
-        }
-
-        if (!loadedPaper && targetTestId) {
-          loadedPaper = SSCCGLService.getPaper(targetTestId) || null;
         }
 
         if (!loadedPaper && targetTestId) {
@@ -316,14 +316,36 @@ export default function TestResultScreen() {
     );
   }
 
+  const sectionTotals = (result.sectionAnalytics || []).reduce(
+    (acc, s) => ({
+      correct: acc.correct + (s.correct || 0),
+      incorrect: acc.incorrect + (s.incorrect || 0),
+      skipped: acc.skipped + (s.skipped || 0),
+      attempted: acc.attempted + (s.attempted || 0),
+    }),
+    { correct: 0, incorrect: 0, skipped: 0, attempted: 0 }
+  );
+  const sectionTotalQuestions =
+    sectionTotals.correct + sectionTotals.incorrect + sectionTotals.skipped;
+
   const accuracy = Math.round(result.accuracy || 0);
-  const totalQuestions = result.totalQuestions || questionsWithStatus.length;
+  const totalQuestions =
+    result.totalQuestions || questionsWithStatus.length || sectionTotalQuestions;
   const correctCount =
-    result.totalCorrect ?? questionsWithStatus.filter((q) => q.isCorrect).length;
+    result.totalCorrect ??
+    (questionsWithStatus.length > 0
+      ? questionsWithStatus.filter((q) => q.isCorrect).length
+      : sectionTotals.correct);
   const incorrectCount =
-    result.totalIncorrect ?? questionsWithStatus.filter((q) => q.isWrong).length;
+    result.totalIncorrect ??
+    (questionsWithStatus.length > 0
+      ? questionsWithStatus.filter((q) => q.isWrong).length
+      : sectionTotals.incorrect);
   const unattemptedCount =
-    result.totalUnattempted ?? questionsWithStatus.filter((q) => q.isUnattempted).length;
+    result.totalUnattempted ??
+    (questionsWithStatus.length > 0
+      ? questionsWithStatus.filter((q) => q.isUnattempted).length
+      : sectionTotals.skipped);
 
   const timeMinutes = Math.round((result.timeTaken || 0) / 60);
 

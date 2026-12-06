@@ -644,6 +644,10 @@ export default function MockTestScreen() {
               }
             });
           });
+          await SSCCGLService.cacheGradedPaper(
+            test,
+            (params.filename as string) || (test as any)?.filename
+          );
         }
         analytics = {
           testId: effectiveTestId,

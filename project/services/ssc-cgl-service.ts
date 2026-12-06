@@ -689,6 +689,77 @@ class SSCCGLService {
   }
 
   /**
+   * Cache a graded paper (with answers & explanations merged) in memory + persistent storage
+   * so the results/solutions screen works offline, across page reloads, and without re-consuming quota.
+   */
+  async cacheGradedPaper(paper: ParsedMockTest, filename?: string): Promise<void> {
+    if (!paper) return;
+    if (paper.id) {
+      this.papers.set(paper.id, paper);
+      this.parsedTests.set(paper.id, paper);
+    }
+    if (filename) {
+      this.papers.set(filename, paper);
+      this.parsedTests.set(filename, paper);
+    }
+    const serialized = JSON.stringify(paper);
+    const keys = [
+      paper.id ? `@astra_graded_paper_${paper.id}` : null,
+      filename ? `@astra_graded_paper_${filename}` : null,
+    ].filter(Boolean) as string[];
+    for (const k of keys) {
+      if (typeof window !== 'undefined' && window.localStorage) {
+        try {
+          window.localStorage.setItem(k, serialized);
+        } catch {}
+      }
+      try {
+        await AsyncStorage.setItem(k, serialized);
+      } catch {}
+    }
+  }
+
+  async getCachedGradedPaper(testId?: string, filename?: string): Promise<ParsedMockTest | null> {
+    const inMem =
+      (testId ? this.getPaper(testId) : undefined) ||
+      (filename ? this.getPaper(filename) : undefined);
+    if (inMem) return inMem;
+
+    const keys = [
+      testId ? `@astra_graded_paper_${testId}` : null,
+      filename ? `@astra_graded_paper_${filename}` : null,
+    ].filter(Boolean) as string[];
+
+    for (const k of keys) {
+      if (typeof window !== 'undefined' && window.localStorage) {
+        try {
+          const raw = window.localStorage.getItem(k);
+          if (raw) {
+            const parsed = JSON.parse(raw) as ParsedMockTest;
+            if (parsed?.sections) {
+              if (testId) this.papers.set(testId, parsed);
+              if (filename) this.papers.set(filename, parsed);
+              return parsed;
+            }
+          }
+        } catch {}
+      }
+      try {
+        const raw = await AsyncStorage.getItem(k);
+        if (raw) {
+          const parsed = JSON.parse(raw) as ParsedMockTest;
+          if (parsed?.sections) {
+            if (testId) this.papers.set(testId, parsed);
+            if (filename) this.papers.set(filename, parsed);
+            return parsed;
+          }
+        }
+      } catch {}
+    }
+    return null;
+  }
+
+  /**
    * Start a new test attempt
    */
   startTestAttempt(testId: string, userId: string): TestAttempt & { id: string } {
