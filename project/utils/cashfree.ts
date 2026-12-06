@@ -5,9 +5,7 @@ import { auth } from '@/services/firebaseConfig';
 import { requestPhoneNumberModal } from '@/components/chalkboard/PhonePromptModal';
 import { requestUpiPaymentModal } from '@/components/chalkboard/UpiPaymentModal';
 
-const USE_DIRECT_UPI =
-  process.env.EXPO_PUBLIC_DIRECT_UPI === 'true' ||
-  (!process.env.EXPO_PUBLIC_RAZORPAY_KEY_ID && process.env.EXPO_PUBLIC_DIRECT_UPI !== 'false');
+const USE_DIRECT_UPI = process.env.EXPO_PUBLIC_DIRECT_UPI === 'true';
 const RAZORPAY_KEY_ID = process.env.EXPO_PUBLIC_RAZORPAY_KEY_ID || '';
 
 /**
@@ -170,8 +168,8 @@ export const initiatePayment = async (
 
     const currentUid = optionsInput?.userId || auth.currentUser?.uid;
 
-    // 1. Razorpay Standard Web Checkout (when configured and Direct UPI is off)
-    if (Platform.OS === 'web' && !USE_DIRECT_UPI && RAZORPAY_KEY_ID) {
+    // 1. Razorpay Standard Web Checkout (default on web unless Direct UPI is explicitly enabled)
+    if (Platform.OS === 'web' && !USE_DIRECT_UPI) {
       await loadRazorpayScript();
       if (!(window as any).Razorpay) {
         throw new Error('Razorpay SDK is not available after script injection');
@@ -426,7 +424,7 @@ export const initiatePayment = async (
         onError(err?.message || 'Payment initiation failed');
       });
   } catch (error: any) {
-    console.error('[Cashfree] Error in initiatePayment:', error);
+    console.error('[Payment] Error in initiatePayment:', error);
     onError(error?.message || 'Unable to connect to payment gateway');
   }
 };
