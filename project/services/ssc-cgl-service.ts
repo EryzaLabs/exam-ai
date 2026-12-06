@@ -199,41 +199,66 @@ class SSCCGLService {
     return this;
   }
 
+  private cachedPapersList: any[] | null = null;
+  private cachedPapersListAt = 0;
+  private inFlightPapersList: Promise<any[]> | null = null;
+
   /**
-   * Fetch list of available papers from server
+   * Fetch list of available papers from server (cached for 5 mins + deduplicated)
    */
   async fetchPapersList(): Promise<any[]> {
-    let serverPapers: any[] = [];
-    const endpoints = [
-      API_URL ? `${API_URL}/papers` : null,
-      'https://astra-backend.eryzalabs.cloud/api/papers',
-    ].filter(Boolean) as string[];
-    const uniqueEndpoints = Array.from(new Set(endpoints));
+    const now = Date.now();
+    if (this.cachedPapersList && now - this.cachedPapersListAt < 5 * 60 * 1000) {
+      return this.cachedPapersList;
+    }
+    if (this.inFlightPapersList) {
+      return this.inFlightPapersList;
+    }
 
-    for (const url of uniqueEndpoints) {
-      try {
-        const response = await fetch(url);
-        if (response.ok) {
-          const data = await response.json();
-          if (Array.isArray(data) && data.length > 0) {
-            serverPapers = data;
-            break;
+    this.inFlightPapersList = (async () => {
+      let serverPapers: any[] = [];
+      const endpoints = [
+        API_URL ? `${API_URL}/papers` : null,
+        'https://astra-backend.eryzalabs.cloud/api/papers',
+      ].filter(Boolean) as string[];
+      const uniqueEndpoints = Array.from(new Set(endpoints));
+
+      for (const url of uniqueEndpoints) {
+        try {
+          const response = await fetch(url);
+          if (response.ok) {
+            const data = await response.json();
+            if (Array.isArray(data) && data.length > 0) {
+              serverPapers = data;
+              break;
+            }
           }
+        } catch (e) {
+          // try next endpoint
         }
-      } catch (e) {
-        // try next endpoint
       }
-    }
 
-    try {
-      const { INITIAL_PAPERS_CATALOG } = require('./paper-service');
-      const existingIds = new Set(serverPapers.map((p: any) => p.id || p.filename));
-      const additional = (INITIAL_PAPERS_CATALOG || []).filter((p: any) => !existingIds.has(p.id || p.filename));
-      const combined = [...serverPapers, ...additional];
-      return combined.length > 0 ? combined : (INITIAL_PAPERS_CATALOG || []);
-    } catch (error) {
-      return serverPapers.length > 0 ? serverPapers : [];
-    }
+      let combined: any[];
+      try {
+        const { INITIAL_PAPERS_CATALOG } = require('./paper-service');
+        const existingIds = new Set(serverPapers.map((p: any) => p.id || p.filename));
+        const additional = (INITIAL_PAPERS_CATALOG || []).filter((p: any) => !existingIds.has(p.id || p.filename));
+        combined = [...serverPapers, ...additional];
+        if (combined.length === 0) combined = INITIAL_PAPERS_CATALOG || [];
+      } catch (error) {
+        combined = serverPapers.length > 0 ? serverPapers : [];
+      }
+
+      if (combined.length > 0) {
+        this.cachedPapersList = combined;
+        this.cachedPapersListAt = Date.now();
+      }
+      return combined;
+    })().finally(() => {
+      this.inFlightPapersList = null;
+    });
+
+    return this.inFlightPapersList;
   }
 
   /**

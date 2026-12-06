@@ -6,6 +6,7 @@ const API_URL = process.env.EXPO_PUBLIC_API_URL || 'https://astra-backend.eryzal
 const GUEST_TOKEN_KEY = '@astra_guest_session_token_v1';
 
 let cachedToken: string | null = null;
+let inFlightGuestInit: Promise<string | null> | null = null;
 
 async function readStoredToken(): Promise<string | null> {
   if (cachedToken) return cachedToken;
@@ -34,24 +35,31 @@ async function storeToken(token: string): Promise<void> {
 
 export async function getOrInitGuestSessionToken(): Promise<string | null> {
   const existing = await readStoredToken();
-  try {
-    const res = await fetch(`${API_URL}/guest/session`, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        ...(existing ? { 'x-guest-session': existing } : {}),
-      },
-      body: JSON.stringify(existing ? { token: existing } : {}),
-    });
-    if (res.ok) {
-      const data = await res.json();
-      if (data?.token) {
-        await storeToken(data.token);
-        return data.token;
+  if (existing) return existing;
+
+  if (inFlightGuestInit) return inFlightGuestInit;
+
+  inFlightGuestInit = (async () => {
+    try {
+      const res = await fetch(`${API_URL}/guest/session`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({}),
+      });
+      if (res.ok) {
+        const data = await res.json();
+        if (data?.token) {
+          await storeToken(data.token);
+          return data.token;
+        }
       }
-    }
-  } catch {}
-  return existing;
+    } catch {}
+    return null;
+  })().finally(() => {
+    inFlightGuestInit = null;
+  });
+
+  return inFlightGuestInit;
 }
 
 export async function getPaperAuthHeaders(): Promise<Record<string, string>> {
@@ -63,7 +71,9 @@ export async function getPaperAuthHeaders(): Promise<Record<string, string>> {
     }
   } catch {}
 
-  const guestToken = await getOrInitGuestSessionToken();
+  const guestToken = headers.Authorization
+    ? await readStoredToken()
+    : await getOrInitGuestSessionToken();
   if (guestToken) {
     headers['x-guest-session'] = guestToken;
   }

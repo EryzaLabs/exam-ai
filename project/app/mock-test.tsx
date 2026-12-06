@@ -121,9 +121,12 @@ export default function MockTestScreen() {
         }
 
         const targetFilename = (params.filename as string) || savedState?.filename;
-        let paper: ParsedMockTest | null = null;
+        let paper: ParsedMockTest | null =
+          (targetFilename ? SSCCGLService.getPaper(targetFilename) : undefined) ||
+          (testId ? SSCCGLService.getPaper(testId) : undefined) ||
+          null;
 
-        if (targetFilename) {
+        if (!paper && targetFilename) {
           try {
             paper = await SSCCGLService.fetchPaper(targetFilename);
           } catch (e) {
@@ -133,10 +136,6 @@ export default function MockTestScreen() {
               return;
             }
           }
-        }
-
-        if (!paper && testId) {
-          paper = SSCCGLService.getPaper(testId) || null;
         }
 
         if (!paper) {
