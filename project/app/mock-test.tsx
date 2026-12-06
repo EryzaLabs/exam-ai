@@ -36,6 +36,7 @@ import SSCCGLService, {
 import { TestProgressService, SavedTestState } from '@/services/test-progress-service';
 import { addBookmark, buildBookmarkPayload } from '@/services/bookmark-service';
 import { formatCleanTestTitle } from '@/utils/topic-resolver';
+import { auth } from '@/services/firebaseConfig';
 import { useAuth } from '@/context/auth-context';
 import { useLanguage } from '@/context/language-context';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
@@ -112,6 +113,8 @@ export default function MockTestScreen() {
     const loadTest = async () => {
       try {
         setLoading(true);
+        // Wait for Firebase Auth hydration so scoped localStorage/Firestore progress lookup matches the logged-in user on reload
+        await auth.authStateReady?.().catch(() => {});
         let savedState: SavedTestState | null = null;
         if (testId) {
           savedState = await TestProgressService.getTestProgress(testId);
@@ -336,6 +339,15 @@ export default function MockTestScreen() {
       clearInterval(interval);
     };
   }, [test?.id, attempt?.id, saveProgress]);
+
+  // Also persist immediately (debounced 250ms) whenever answers or current question change so reloads don't lose recent actions
+  useEffect(() => {
+    if (!test || !attempt) return;
+    const t = setTimeout(() => {
+      saveProgress();
+    }, 250);
+    return () => clearTimeout(t);
+  }, [test?.id, attempt?.id, currentQuestionIndex, questionStates, saveProgress]);
 
   // Web Browser Unload & Reload Protection
   useEffect(() => {
