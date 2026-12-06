@@ -816,10 +816,10 @@ export default function MockTestScreen() {
         questionOrder: questions.map((q) => q.id),
       });
 
-      await TestProgressService.clearTestProgress(testId);
-      if (params.filename && params.filename !== testId) {
-        await TestProgressService.clearTestProgress(params.filename as string);
-      }
+      const clearTargets = Array.from(
+        new Set([testId, effectiveTestId, params.filename as string].filter(Boolean))
+      );
+      await Promise.all(clearTargets.map((id) => TestProgressService.clearTestProgress(id)));
 
       router.replace({
         pathname: '/test-result',

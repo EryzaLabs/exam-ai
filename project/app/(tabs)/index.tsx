@@ -106,9 +106,25 @@ export default function HomeScreen() {
         SSCCGLService.fetchPapersList().catch(() => []),
       ]);
 
+      const safeHistory = history || [];
+      const submittedAttemptIds = new Set(safeHistory.map((h) => h.attemptId).filter(Boolean));
+      const cleanSaved = (saved || []).filter((s) => {
+        const alreadyByAttempt = s.attemptId && submittedAttemptIds.has(s.attemptId);
+        const alreadyByNewerFinish = safeHistory.some(
+          (h) =>
+            (h.testId === s.testId || (s.filename && (h as any).filename === s.filename)) &&
+            new Date(h.date).getTime() >= (s.lastUpdated || 0)
+        );
+        if (alreadyByAttempt || alreadyByNewerFinish) {
+          TestProgressService.clearTestProgress(s.testId).catch(() => {});
+          return false;
+        }
+        return true;
+      });
+
       setProfile(userProfile);
-      setTestHistory(history || []);
-      setActiveTests(saved || []);
+      setTestHistory(safeHistory);
+      setActiveTests(cleanSaved);
       if (Array.isArray(papersList)) setCatalogPapers(papersList);
       setShowFirstVisitPicker(false);
 
