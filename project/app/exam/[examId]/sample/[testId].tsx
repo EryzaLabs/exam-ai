@@ -146,7 +146,7 @@ export default function SampleTestScreen() {
                   id: q.id,
                   questionText: q.questionText,
                   options: q.options || [],
-                  correctAnswerIndex: q.correctAnswerIndex ?? 0,
+                  correctAnswerIndex: q.correctAnswerIndex ?? -1,
                   explanation: exp,
                   topic: resolveQuestionTopic(q, sec.title, parsed.title) || 'Subject Knowledge',
                   section: sec.title,
@@ -278,6 +278,32 @@ export default function SampleTestScreen() {
     [storageKey, questions, resolvedFilename, examId, testId]
   );
 
+  const handleCheckAnswer = useCallback(
+    async (questionId: string, selectedOption: number) => {
+      const res = await SSCCGLService.checkSingleAnswer({
+        filename: resolvedFilename || undefined,
+        testId,
+        questionId,
+        selectedOption,
+      });
+      if (!res) return;
+      setQuestions((prev) =>
+        prev.map((q) => {
+          if (q.id !== questionId) return q;
+          return {
+            ...q,
+            correctAnswerIndex: res.correctAnswerIndex,
+            explanation:
+              res.explanation?.english ||
+              res.explanation?.hindi ||
+              q.explanation,
+          };
+        })
+      );
+    },
+    [resolvedFilename, testId]
+  );
+
   // Retake handler
   const handleRetake = useCallback(async () => {
     try {
@@ -387,6 +413,7 @@ export default function SampleTestScreen() {
       exitLabel={isSubscribed ? 'Exit test' : 'Exit sample'}
       onFinishTest={handleFinishTest}
       onExitTest={handleBackToExam}
+      onCheckAnswer={handleCheckAnswer}
     />
   );
 }

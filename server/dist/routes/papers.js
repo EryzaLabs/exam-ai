@@ -572,6 +572,89 @@ router.get('/find/:identifier', auth_1.optionalAuth, async (req, res) => {
         res.status(500).json({ error: error.message });
     }
 });
+// POST /api/papers/check-answer - Reveal authoritative key & explanation for a single answered question
+router.post('/check-answer', auth_1.optionalAuth, async (req, res) => {
+    try {
+        const { filename, testId, questionId, selectedOption } = req.body || {};
+        if (!questionId || typeof questionId !== 'string') {
+            return res.status(400).json({ error: 'questionId is required' });
+        }
+        if (typeof selectedOption !== 'number' || !Number.isInteger(selectedOption) || selectedOption < 0) {
+            return res.status(400).json({ error: 'selectedOption must be a non-negative integer' });
+        }
+        await ensurePapersCatalogAsync();
+        let targetFolder = '';
+        let targetFile = '';
+        let resolvedPath = null;
+        if (filename && typeof filename === 'string') {
+            const clean = filename.replace(/^\/+/, '');
+            const parts = clean.split('/');
+            if (parts.length === 2) {
+                resolvedPath = resolveSafePaperPath(parts[0], parts[1]);
+                targetFolder = parts[0];
+                targetFile = parts[1];
+            }
+        }
+        if (!resolvedPath && testId) {
+            const catalog = await ensurePapersCatalogAsync();
+            const match = catalog.find((p) => p.id === testId || p.testId === testId || p.filename === testId);
+            if (match?.filename) {
+                const parts = String(match.filename).split('/');
+                if (parts.length === 2) {
+                    resolvedPath = resolveSafePaperPath(parts[0], parts[1]);
+                    targetFolder = parts[0];
+                    targetFile = parts[1];
+                }
+            }
+        }
+        if (!resolvedPath || !fs_1.default.existsSync(resolvedPath)) {
+            return res.status(404).json({ error: 'Paper not found' });
+        }
+        const paperKey = `${targetFolder}/${targetFile}`;
+        const guestToken = req.headers['x-guest-session'] || null;
+        const access = await (0, free_test_session_1.authorizeAndConsumePaperAccess)({
+            paperKey,
+            isFreeSample: cachedFreeSamples.has(paperKey),
+            uid: req.authUid,
+            guestToken,
+            ip: getClientIp(req),
+            consumeQuota: false,
+        });
+        if (!access.allowed && !req.isAdmin) {
+            return res.status(access.statusCode).json({
+                error: access.message,
+                code: access.code,
+            });
+        }
+        const rawPaper = JSON.parse(fs_1.default.readFileSync(resolvedPath, 'utf8'));
+        const graded = (0, paper_security_1.gradeSubmittedPaper)({
+            paperData: rawPaper,
+            filename: paperKey,
+            answers: [{ questionId, selectedOption }],
+            timeTakenSeconds: 0,
+        });
+        const match = graded.gradedAnswers.find((g) => g.questionId === questionId);
+        if (!match) {
+            return res.status(404).json({ error: 'Question not found' });
+        }
+        return res.json({
+            success: true,
+            questionId: match.questionId,
+            correctAnswerIndex: match.correctAnswerIndex,
+            correctAnswerText: match.correctAnswerText,
+            isCorrect: match.isCorrect,
+            explanation: match.explanation,
+            keyConcepts: match.keyConcepts,
+        });
+    }
+    catch (error) {
+        if (error instanceof paper_security_1.GradingValidationError) {
+            return res.status(400).json({ error: error.message });
+        }
+        console.error('Error checking single answer:', error);
+        return res.status(500).json({ error: error.message || 'Failed to check answer' });
+    }
+});
 // POST /api/papers/submit - Authoritative server-side scoring & explanation delivery
 router.post('/submit', auth_1.optionalAuth, async (req, res) => {
     try {

@@ -358,6 +358,31 @@ class SSCCGLService {
     }
   }
 
+  async checkSingleAnswer(params: {
+    filename?: string;
+    testId?: string;
+    questionId: string;
+    selectedOption: number;
+  }): Promise<{
+    correctAnswerIndex: number;
+    correctAnswerText?: string;
+    isCorrect: boolean;
+    explanation?: { english?: string; hindi?: string };
+  } | null> {
+    try {
+      const authHeaders = await getPaperAuthHeaders();
+      const response = await fetch(`${API_URL}/papers/check-answer`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', ...authHeaders },
+        body: JSON.stringify(params),
+      });
+      if (!response.ok) return null;
+      return await response.json();
+    } catch {
+      return null;
+    }
+  }
+
   /**
    * Fetch paper content from server by identifier (UUID testId or filename)
    */
@@ -599,20 +624,22 @@ class SSCCGLService {
       rawCorrect = question.correct_option;
     }
 
-    let correctAnswerIndex = 0;
+    let correctAnswerIndex = -1;
     if (typeof rawCorrect === 'string') {
       const labels = ['a', 'b', 'c', 'd'];
       correctAnswerIndex = labels.indexOf(rawCorrect.toLowerCase().trim());
       if (correctAnswerIndex === -1) {
         const num = parseInt(rawCorrect, 10);
         if (!isNaN(num) && num >= 1 && num <= 4) correctAnswerIndex = num - 1;
-        else correctAnswerIndex = 0;
       }
     } else if (typeof rawCorrect === 'number') {
       correctAnswerIndex = rawCorrect >= 1 && rawCorrect <= 4 ? rawCorrect - 1 : rawCorrect;
     }
 
-    const correctAnswerText = options[correctAnswerIndex] || (optionsHindi && optionsHindi[correctAnswerIndex]) || '';
+    const correctAnswerText =
+      correctAnswerIndex >= 0
+        ? options[correctAnswerIndex] || (optionsHindi && optionsHindi[correctAnswerIndex]) || ''
+        : '';
 
     // 3. Extract question text
     let qTextEn = question.question_english || '';

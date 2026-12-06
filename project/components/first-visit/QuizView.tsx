@@ -46,6 +46,7 @@ interface QuizViewProps {
   exitLabel?: string;
   onFinishTest: (answers: Record<number, number>) => void;
   onExitTest: () => void;
+  onCheckAnswer?: (questionId: string, selectedOption: number) => void;
 }
 
 const cleanHtml = (text?: string): string => {
@@ -69,6 +70,7 @@ export default function QuizView({
   exitLabel,
   onFinishTest,
   onExitTest,
+  onCheckAnswer,
 }: QuizViewProps) {
   const { colors, typography, radii } = useChalkboardTheme();
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -130,7 +132,22 @@ export default function QuizView({
     const nextAnswers = { ...answers, [currentIndex]: optionIdx };
     setAnswers(nextAnswers);
     persistState(currentIndex, nextAnswers, false);
+    if (currentQ && currentQ.correctAnswerIndex < 0 && onCheckAnswer) {
+      onCheckAnswer(currentQ.id, optionIdx);
+    }
   };
+
+  useEffect(() => {
+    if (
+      isAnswered &&
+      currentQ &&
+      currentQ.correctAnswerIndex < 0 &&
+      chosenIndex !== undefined &&
+      onCheckAnswer
+    ) {
+      onCheckAnswer(currentQ.id, chosenIndex);
+    }
+  }, [currentIndex, isAnswered, currentQ?.id, currentQ?.correctAnswerIndex, chosenIndex, onCheckAnswer]);
 
   const handleNext = () => {
     if (!isAnswered) return;
@@ -159,8 +176,8 @@ export default function QuizView({
 
   const cleanQ = cleanHtml(currentQ.questionText);
   const cleanExp = cleanHtml(currentQ.explanation);
-  const correctIdx =
-    currentQ.correctAnswerIndex >= 0 ? currentQ.correctAnswerIndex : 0;
+  const isKeyRevealed = currentQ.correctAnswerIndex >= 0;
+  const correctIdx = isKeyRevealed ? currentQ.correctAnswerIndex : -1;
   const progressPercent = Math.round(((currentIndex + 1) / totalQuestions) * 100);
 
   return (
@@ -253,19 +270,25 @@ export default function QuizView({
                 let badgeTextCol: string = colors.text;
 
                 if (isAnswered) {
-                  if (isCorrect) {
-                    optionBg = colors.successBg;
-                    optionBorder = colors.success;
-                    badgeBg = colors.success;
-                    badgeTextCol = colors.white;
-                  } else if (isSelected && !isCorrect) {
-                    optionBg = colors.dangerBg;
-                    optionBorder = colors.danger;
-                    badgeBg = colors.danger;
-                    badgeTextCol = colors.white;
-                    textColor = colors.danger;
-                  } else {
-                    textColor = colors.muted;
+                  if (isKeyRevealed) {
+                    if (isCorrect) {
+                      optionBg = colors.successBg;
+                      optionBorder = colors.success;
+                      badgeBg = colors.success;
+                      badgeTextCol = colors.white;
+                    } else if (isSelected && !isCorrect) {
+                      optionBg = colors.dangerBg;
+                      optionBorder = colors.danger;
+                      badgeBg = colors.danger;
+                      badgeTextCol = colors.white;
+                      textColor = colors.danger;
+                    } else {
+                      textColor = colors.muted;
+                    }
+                  } else if (isSelected) {
+                    optionBorder = colors.accent;
+                    badgeBg = colors.accent;
+                    badgeTextCol = colors.accentText;
                   }
                 }
 
@@ -294,13 +317,13 @@ export default function QuizView({
                       {cleanHtml(option)}
                     </Text>
 
-                    {isAnswered && isCorrect && (
+                    {isAnswered && isKeyRevealed && isCorrect && (
                       <View style={styles.feedbackIconWrap}>
                         <Check size={18} color={colors.success} />
                       </View>
                     )}
 
-                    {isAnswered && isSelected && !isCorrect && (
+                    {isAnswered && isKeyRevealed && isSelected && !isCorrect && (
                       <View style={styles.feedbackIconWrap}>
                         <X size={18} color={colors.danger} />
                       </View>
@@ -323,13 +346,18 @@ export default function QuizView({
                 ]}
               >
                 <View style={styles.explanationHeaderRow}>
-                  <CheckCircle2 size={16} color={colors.success} />
+                  <CheckCircle2
+                    size={16}
+                    color={!isKeyRevealed ? colors.muted : chosenIndex === correctIdx ? colors.success : colors.danger}
+                  />
                   <Text style={[styles.explanationHeaderTitle, { color: colors.text }]}>
-                    {chosenIndex === correctIdx ? 'Correct!' : 'Incorrect'} — Explanation:
+                    {!isKeyRevealed
+                      ? 'Checking answer...'
+                      : `${chosenIndex === correctIdx ? 'Correct!' : 'Incorrect'} — Explanation:`}
                   </Text>
                 </View>
                 <Text style={[styles.explanationText, { color: colors.text }]}>
-                  {cleanExp}
+                  {!isKeyRevealed ? 'Fetching official answer key and explanation...' : cleanExp}
                 </Text>
               </View>
             )}
