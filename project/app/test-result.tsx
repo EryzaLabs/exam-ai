@@ -347,6 +347,12 @@ export default function TestResultScreen() {
       ? questionsWithStatus.filter((q) => q.isUnattempted).length
       : sectionTotals.skipped);
 
+  const matchedAnsweredCount = questionsWithStatus.filter((q) => q.hasAnswered).length;
+  const isLegacyPaperMismatch =
+    questionsWithStatus.length > 0 &&
+    matchedAnsweredCount === 0 &&
+    (correctCount > 0 || incorrectCount > 0);
+
   const timeMinutes = Math.round((result.timeTaken || 0) / 60);
 
   const displayTestTitle = formatCleanTestTitle(
@@ -663,6 +669,17 @@ export default function TestResultScreen() {
               Study the official derivations and use "Ask AI" to resolve doubts on difficult questions.
             </Text>
 
+          {isLegacyPaperMismatch ? (
+            <Card style={{ marginTop: 14, padding: 16 }}>
+              <Text style={{ fontSize: 13.5, color: colors.text, fontWeight: '600', marginBottom: 4 }}>
+                Attempt from earlier paper version
+              </Text>
+              <Text style={{ fontSize: 13, color: colors.muted, lineHeight: 19 }}>
+                This attempt was completed before the mock test was upgraded to the 167-topic question bank. Your score, marks, and accuracy above are preserved — click "Retake Mock Test" to try the updated paper.
+              </Text>
+            </Card>
+          ) : (
+            <>
           {/* Filter Chips */}
           <ScrollView
             horizontal
@@ -904,6 +921,8 @@ export default function TestResultScreen() {
               );
             })}
           </View>
+            </>
+          )}
         </View>
         ) : (
           /* View Mode: TOPICS */
