@@ -44,6 +44,7 @@ import ProgressBar from '@/components/chalkboard/ProgressBar';
 import TopicBar from '@/components/chalkboard/TopicBar';
 import SeriesCard from '@/components/chalkboard/SeriesCard';
 import OfferCard from '@/components/chalkboard/OfferCard';
+import LegalFooter from '@/components/chalkboard/LegalFooter';
 import SpotlightTarget from '@/components/SpotlightTarget';
 import {
   useWalkthrough,
@@ -853,6 +854,7 @@ export default function HomeScreen() {
             </View>
           )}
         </View>
+        <LegalFooter />
       </ScrollView>
     </AppShell>
   );

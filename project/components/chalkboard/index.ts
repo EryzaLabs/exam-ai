@@ -24,5 +24,7 @@ export { default as SeriesCard } from './SeriesCard';
 export { default as OfferCard } from './OfferCard';
 export { default as AstraLogo, AstraMark } from './AstraLogo';
 export { default as UserAvatar } from './UserAvatar';
+export { default as LegalFooter } from './LegalFooter';
+export { default as LegalPageLayout } from './LegalPageLayout';
 
 

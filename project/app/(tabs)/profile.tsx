@@ -42,6 +42,7 @@ import {
   ExamSwitcher,
   EmptyState,
   UserAvatar,
+  LegalFooter,
 } from '@/components/chalkboard';
 import { useWalkthrough } from '@/context/walkthrough-context';
 import { useLanguage } from '@/context/language-context';
@@ -782,6 +783,7 @@ export default function ProfileScreen() {
             </TouchableOpacity>
           </View>
         )}
+        <LegalFooter />
       </ScrollView>
     </AppShell>
   );

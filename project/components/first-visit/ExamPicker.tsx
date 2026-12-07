@@ -13,6 +13,7 @@ import { ChevronRight, Sparkles, BookOpen, GraduationCap, School, Play } from 'l
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import { trackFunnelEvent } from '@/services/analytics-service';
 import { SSCCGLService } from '@/services/ssc-cgl-service';
+import LegalFooter from '@/components/chalkboard/LegalFooter';
 import FirstVisitHeader from './FirstVisitHeader';
 
 export interface ExamCardItem {
@@ -296,6 +297,8 @@ export default function ExamPicker() {
               ))}
             </View>
           </View>
+
+          <LegalFooter />
         </View>
       </ScrollView>
     </View>

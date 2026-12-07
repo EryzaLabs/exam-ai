@@ -50,6 +50,7 @@ import { initiatePayment, PENDING_ORDER_STORAGE_KEY, verifyOrderWithServer } fro
 import { trackFunnelEvent } from '@/services/analytics-service';
 import DesktopDashboard from '@/components/DesktopDashboard';
 import { AstraMark } from '@/components/chalkboard/AstraLogo';
+import LegalFooter from '@/components/chalkboard/LegalFooter';
 
 export interface PlanTier {
   id: 'daily' | 'weekly' | 'monthly' | 'lifetime' | 'tgt-series' | 'pgt-series';
@@ -1442,6 +1443,7 @@ export default function PremiumScreen() {
         </View>
       </View>
 
+      <LegalFooter />
       <View style={{ height: 40 }} />
     </View>
   );
