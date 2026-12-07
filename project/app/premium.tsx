@@ -350,14 +350,47 @@ export default function PremiumScreen() {
           setLocalSubscribed(true);
         }
 
+        // Recover any interrupted Cashfree or Razorpay checkout before reading status
+        try {
+          const pendingRaw = await AsyncStorage.getItem(PENDING_ORDER_STORAGE_KEY).catch(() => null);
+          if (pendingRaw) {
+            const pending = JSON.parse(pendingRaw);
+            if (pending?.order_id) {
+              if (pending.gateway === 'razorpay') {
+                const vRes = await fetch(`${API_BASE_URL}/payment/razorpay/verify-order`, {
+                  method: 'POST',
+                  headers: { 'Content-Type': 'application/json' },
+                  body: JSON.stringify({ order_id: pending.order_id }),
+                }).catch(() => null);
+                const vData = vRes ? await vRes.json().catch(() => null) : null;
+                if (vData?.success || Date.now() - Number(pending.createdAt || 0) > 15 * 60 * 1000) {
+                  await AsyncStorage.removeItem(PENDING_ORDER_STORAGE_KEY).catch(() => {});
+                }
+              } else {
+                const cfRes = await verifyOrderWithServer(
+                  pending.order_id,
+                  user.uid,
+                  pending.planId,
+                  pending.subject
+                ).catch(() => null);
+                if (cfRes?.success || Date.now() - Number(pending.createdAt || 0) > 15 * 60 * 1000) {
+                  await AsyncStorage.removeItem(PENDING_ORDER_STORAGE_KEY).catch(() => {});
+                }
+              }
+            }
+          }
+        } catch {}
+
         try {
           const res = await fetch(`${API_BASE_URL}/payment/subscription-status/${user.uid}`);
           if (res.ok) {
             const data = await res.json();
             if (data?.isSubscribed) {
               setLocalSubscribed(true);
-              if (data?.planId) setCurrentPlanId(String(data.planId).toLowerCase());
+              const serverPlanId = data?.planId || data?.subscription?.planId;
+              if (serverPlanId) setCurrentPlanId(String(serverPlanId).toLowerCase());
               await AsyncStorage.setItem(`@user_subscribed_${user.uid}`, 'true').catch(() => {});
+              await refreshSubscription().catch(() => {});
             }
           }
         } catch (err) {}

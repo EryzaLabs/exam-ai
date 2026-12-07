@@ -201,6 +201,18 @@ export const initiatePayment = async (
       const orderData = await orderRes.json();
       const { order_id, amount, currency, key_id } = orderData;
 
+      AsyncStorage.setItem(
+        PENDING_ORDER_STORAGE_KEY,
+        JSON.stringify({
+          order_id,
+          uid: currentUid,
+          planId: optionsInput?.planId,
+          subject: optionsInput?.subject,
+          gateway: 'razorpay',
+          createdAt: Date.now(),
+        })
+      ).catch(() => {});
+
       const rzp = new (window as any).Razorpay({
         key: key_id || RAZORPAY_KEY_ID,
         amount,
@@ -245,6 +257,7 @@ export const initiatePayment = async (
             });
             const verifyData = await verifyRes.json().catch(() => ({}));
             if (verifyRes.ok && verifyData?.success) {
+              await AsyncStorage.removeItem(PENDING_ORDER_STORAGE_KEY).catch(() => {});
               onSuccess();
             } else {
               onError(verifyData?.error || 'Payment signature verification failed');
