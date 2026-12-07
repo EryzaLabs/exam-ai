@@ -722,19 +722,39 @@ export default function PremiumScreen() {
               <Check size={24} color="#FFFFFF" />
             </View>
             <View style={{ flex: 1, marginLeft: 16 }}>
-              <Text style={styles.activePlanTitle}>Your Current Subscription is Active!</Text>
+              <Text style={styles.activePlanTitle}>
+                {currentPlanId === 'notes_monthly'
+                  ? 'Daily PDFs & Chapterwise Mocks Active!'
+                  : currentPlanId === 'mocks_monthly'
+                  ? 'All Mock Tests Monthly Pass Active!'
+                  : currentPlanId === 'combo_monthly'
+                  ? 'All Mocks + Daily PDFs Combo Active!'
+                  : currentPlanId === 'monthly' && !isLegacySubscriber
+                  ? 'Pro Monthly + Video Lectures Active!'
+                  : currentPlanId === 'lifetime' && !isLegacySubscriber
+                  ? 'Complete App Lifetime Pass Active!'
+                  : 'Your Current Mock Subscription is Active!'}
+              </Text>
               <Text style={styles.activePlanSub}>
-                Your existing mock test access is 100% intact. Want Daily Study PDFs, Chapterwise Mocks, or Daily Video Lectures? Upgrade your plan below anytime!
+                {visiblePlans.length > 0
+                  ? 'Your existing access is 100% intact. Upgrade below to unlock additional Daily Study PDFs, Chapterwise Mocks, Daily Video Lectures, or Lifetime Access!'
+                  : 'You have full Lifetime access to all Mock Tests, Daily PDFs, Chapterwise Mocks, Video Lectures, and AI Assistant.'}
               </Text>
             </View>
           </View>
 
-          <View style={styles.activePlanActions}>
+          <View style={[styles.activePlanActions, { flexDirection: 'row', flexWrap: 'wrap', gap: 10 }]}>
             <TouchableOpacity
               style={styles.exploreTestsBtn}
               onPress={() => router.push('/test-list')}
             >
-              <Text style={styles.exploreTestsBtnText}>Start Practicing Tests →</Text>
+              <Text style={styles.exploreTestsBtnText}>Practice Mock Tests →</Text>
+            </TouchableOpacity>
+            <TouchableOpacity
+              style={[styles.exploreTestsBtn, { backgroundColor: '#e9efeb', borderWidth: 1, borderColor: '#d5dfd9' }]}
+              onPress={() => router.push('/daily-notes' as any)}
+            >
+              <Text style={[styles.exploreTestsBtnText, { color: '#16241f' }]}>Daily Notes & PDFs →</Text>
             </TouchableOpacity>
           </View>
         </View>

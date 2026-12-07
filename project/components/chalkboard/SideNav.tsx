@@ -33,8 +33,18 @@ export default function SideNav() {
   const pathname = usePathname();
   const { colors, typography, radii } = useChalkboardTheme();
   const { user } = useAuth();
-  const { isSubscribed } = useSub();
+  const { isSubscribed, subscriptionData } = useSub();
   const { isHindi } = useLanguage();
+
+  const activePlanLabel = (() => {
+    const pid = String(subscriptionData?.planId || '').toLowerCase();
+    if (pid === 'notes_monthly') return 'Notes Pass Active';
+    if (pid === 'mocks_monthly') return 'Mocks Pass Active';
+    if (pid === 'combo_monthly') return 'Combo Pass Active';
+    if (pid === 'monthly') return 'Pro Monthly Active';
+    if (pid === 'lifetime') return 'Lifetime Pass Active';
+    return 'Series Pass Active';
+  })();
 
   const isItemActive = (path: string) => {
     if (path === '/') {
@@ -138,11 +148,11 @@ export default function SideNav() {
             styles.statusBox,
             {
               backgroundColor: isSubscribed ? colors.successBg : colors.surface2,
-              borderColor: isSubscribed ? colors.success : colors.line,
+              borderColor: isSubscribed ? colors.success : colors.accent,
               borderRadius: radii.button,
             },
           ]}
-          onPress={() => router.push(isSubscribed ? '/profile' : ('/test-list' as any))}
+          onPress={() => router.push('/premium' as any)}
           activeOpacity={0.8}
         >
           <ShieldCheck size={16} color={isSubscribed ? colors.success : colors.accent} />
@@ -154,13 +164,13 @@ export default function SideNav() {
               ]}
               numberOfLines={1}
             >
-              {isSubscribed ? 'Series Pass Active' : 'Free Account'}
+              {isSubscribed ? activePlanLabel : 'Upgrade Pass'}
             </Text>
-            <Text style={[styles.statusSubtitle, { color: colors.muted }]}>
-              {isSubscribed ? 'All tests unlocked' : 'Unlock full series'}
+            <Text style={[styles.statusSubtitle, { color: colors.muted }]} numberOfLines={1}>
+              {isSubscribed ? 'View access & upgrades' : 'Plans from ₹49/mo'}
             </Text>
           </View>
-          <ChevronRight size={14} color={colors.muted} />
+          <ChevronRight size={14} color={isSubscribed ? colors.success : colors.accent} />
         </TouchableOpacity>
       </View>
     </View>
