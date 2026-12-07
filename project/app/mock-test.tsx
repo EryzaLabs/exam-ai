@@ -174,6 +174,12 @@ export default function MockTestScreen() {
           savedState = await TestProgressService.getTestProgress(paper.id);
         }
 
+        // Discard stale saved progress if the paper's question count changed (e.g. expanded from 8 Qs to 30/64 Qs)
+        const paperTotalQuestions = paper.sections.reduce((sum, s) => sum + s.questions.length, 0);
+        if (savedState && savedState.totalQuestions && savedState.totalQuestions !== paperTotalQuestions) {
+          savedState = null;
+        }
+
         // Initialize or restore attempt
         let currentAttempt: TestAttempt;
         if (savedState && savedState.attemptId) {

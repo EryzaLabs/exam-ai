@@ -1,26 +1,27 @@
 {
   "test_id": "notes_day3_eval_safal_mock",
   "_id": "notes_day3_eval_safal_mock",
-  "test_name": "Day 3: Educational Evaluation & SAFAL • Chapterwise Mock",
-  "title": "Day 3: Educational Evaluation & SAFAL • Chapterwise Mock",
+  "test_name": "Day 3: Educational Evaluation & SAFAL • Chapterwise Mock (30 Qs)",
+  "title": "Day 3: Educational Evaluation & SAFAL • Chapterwise Mock (30 Qs)",
   "type": "chapterwise",
   "series": "notes_mock",
   "day": 3,
-  "chapter": "Educational Evaluation & SAFAL",
-  "duration_minutes": 15,
-  "duration": 900,
-  "total_marks": 20,
-  "totalMarks": 20,
-  "total_questions": 8,
-  "totalQuestions": 8,
+  "chapter": "Educational Evaluation, PARAKH & SAFAL",
+  "duration_minutes": 35,
+  "duration": 2100,
+  "total_marks": 75,
+  "totalMarks": 75,
+  "total_questions": 30,
+  "totalQuestions": 30,
   "questions": [
     {
       "id": "notes_day3_eval_q1",
       "subject": "Pedagogy & Assessment",
       "topic": "Educational Evaluation & SAFAL",
-      "language": "english",
-      "source": "Astra Exam Mock Tests • Day 3 Chapterwise Practice Set",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
       "question_english": "A quiz is administered every Friday and marks are filed. Which extra step makes its use formative?",
+      "question_hindi": "हर शुक्रवार को एक क्विज़ आयोजित की जाती है और अंक दर्ज कर लिए जाते हैं। कौन-सा अतिरिक्त कदम इसके उपयोग को रचनात्मक (Formative) बनाता है?",
       "option_labels": [
         "A",
         "B",
@@ -33,16 +34,24 @@
         "Rank the class",
         "Average the scores"
       ],
+      "options_hindi": [
+        "आवृत्ति बढ़ाना",
+        "त्रुटि पैटर्न के आधार पर पुनः शिक्षण करना",
+        "कक्षा की रैंकिंग करना",
+        "अंकों का औसत निकालना"
+      ],
       "correct_answer": "b",
-      "explanation_english": "Formative assessment (assessment for learning) uses evidence of error patterns to adapt and reteach the next instructional step."
+      "explanation_english": "Formative assessment (assessment for learning) uses evidence of error patterns to adapt instruction and reteach before final grading.",
+      "explanation_hindi": "रचनात्मक आकलन (सीखने के लिए आकलन) में त्रुटि पैटर्न के आधार पर शिक्षण में सुधार कर पुनः शिक्षण किया जाता है।"
     },
     {
       "id": "notes_day3_eval_q2",
       "subject": "Pedagogy & Assessment",
       "topic": "Educational Evaluation & SAFAL",
-      "language": "english",
-      "source": "Astra Exam Mock Tests • Day 3 Chapterwise Practice Set",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
       "question_english": "A teacher suspects a vocabulary barrier in word problems and compares responses to oral, pictorial and written versions. Main purpose?",
+      "question_hindi": "एक शिक्षक को इबारती प्रश्नों में शब्दावली की बाधा का संदेह होता है और वह मौखिक, चित्रात्मक और लिखित रूपों के उत्तरों की तुलना करता है। मुख्य उद्देश्य क्या है?",
       "option_labels": [
         "A",
         "B",
@@ -55,16 +64,24 @@
         "Diagnosis",
         "Norming"
       ],
+      "options_hindi": [
+        "प्रमाणन",
+        "योगात्मक रिपोर्टिंग",
+        "निदान (Diagnosis)",
+        "मानकीकरण"
+      ],
       "correct_answer": "c",
-      "explanation_english": "Comparing oral, pictorial, and written responses probes the underlying source of error — which is diagnostic assessment."
+      "explanation_english": "Comparing oral, pictorial, and written responses probes the underlying source of learning difficulty — which is diagnostic assessment.",
+      "explanation_hindi": "मौखिक, चित्रात्मक और लिखित प्रतिक्रियाओं की तुलना सीखने की कठिनाई के मूल कारण की जांच करती है, जो नैदानिक आकलन है।"
     },
     {
       "id": "notes_day3_eval_q3",
       "subject": "Pedagogy & Assessment",
       "topic": "Educational Evaluation & SAFAL",
-      "language": "english",
-      "source": "Astra Exam Mock Tests • Day 3 Chapterwise Practice Set",
-      "question_english": "A learner is above 80% of the norm group and below the school’s mastery cut score. Which is correct?",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "A learner is above 80% of the norm group and below the school's mastery cut score. Which is correct?",
+      "question_hindi": "एक शिक्षार्थी मानक समूह के 80% से ऊपर है लेकिन विद्यालय के दक्षता कट-ऑफ अंक से नीचे है। कौन-सा कथन सही है?",
       "option_labels": [
         "A",
         "B",
@@ -73,20 +90,28 @@
       ],
       "options_english": [
         "Scores conflict",
-        "Both can hold",
+        "Both can hold simultaneously",
         "Mastery follows from percentile",
         "Percentile is percent correct"
       ],
+      "options_hindi": [
+        "दोनों अंक परस्पर विरोधी हैं",
+        "दोनों एक साथ सही हो सकते हैं",
+        "पर्सेंटाइल से दक्षता स्वतः सिद्ध होती है",
+        "पर्सेंटाइल का अर्थ सही प्रतिशत है"
+      ],
       "correct_answer": "b",
-      "explanation_english": "Norm-referenced judgment (80th percentile vs peers) and criterion-referenced judgment (vs fixed mastery cut score) use different reference points, so both can hold simultaneously."
+      "explanation_english": "Norm-referenced (80th percentile vs peers) and criterion-referenced (vs mastery cut score) use different reference points, so both can hold simultaneously.",
+      "explanation_hindi": "मानक-संदर्भित (सहपाठियों की तुलना में 80वाँ पर्सेंटाइल) और कसौटी-संदर्भित (निश्चित दक्षता स्तर) अलग-अलग संदर्भ बिंदुओं का उपयोग करते हैं, अतः दोनों एक साथ सही हो सकते हैं।"
     },
     {
       "id": "notes_day3_eval_q4",
       "subject": "Pedagogy & Assessment",
       "topic": "Educational Evaluation & SAFAL",
-      "language": "english",
-      "source": "Astra Exam Mock Tests • Day 3 Chapterwise Practice Set",
-      "question_english": "Under SAFAL KSA 2025–26, which pair is correct?",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "Under SAFAL KSA 2025–26, which cohort–competency pair is correct?",
+      "question_hindi": "SAFAL KSA 2025–26 के अंतर्गत, कौन-सा समूह-दक्षता युग्म सही है?",
       "option_labels": [
         "A",
         "B",
@@ -99,16 +124,24 @@
         "Grade 5 cohort, Grade 6 competencies",
         "Grade 8 cohort, Grade 9 competencies"
       ],
+      "options_hindi": [
+        "कक्षा 6 समूह, कक्षा 5 की दक्षताएँ",
+        "कक्षा 9 समूह, कक्षा 9 की दक्षताएँ",
+        "कक्षा 5 समूह, कक्षा 6 की दक्षताएँ",
+        "कक्षा 8 समूह, कक्षा 9 की दक्षताएँ"
+      ],
       "correct_answer": "a",
-      "explanation_english": "In SAFAL KSA 2025–26, the enrolled Grade 6 cohort is assessed on prior Grade 5 competencies (and Grade 9 cohort on Grade 8 competencies)."
+      "explanation_english": "In SAFAL KSA 2025–26, the enrolled Grade 6 cohort is assessed on prior Grade 5 competencies (and Grade 9 on Grade 8 competencies).",
+      "explanation_hindi": "SAFAL KSA 2025–26 में कक्षा 6 के छात्रों का आकलन पूर्व कक्षा 5 की दक्षताओं पर (और कक्षा 9 का कक्षा 8 की दक्षताओं पर) किया जाता है।"
     },
     {
       "id": "notes_day3_eval_q5",
       "subject": "Pedagogy & Assessment",
       "topic": "Educational Evaluation & SAFAL",
-      "language": "english",
-      "source": "Astra Exam Mock Tests • Day 3 Chapterwise Practice Set",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
       "question_english": "A test is consistently scored, but reading complexity dominates an arithmetic score. What is most directly threatened?",
+      "question_hindi": "एक परीक्षण की अंकन प्रक्रिया सुसंगत है, किन्तु अंकगणित के स्कोर पर पठन जटिलता हावी है। सबसे सीधे क्या प्रभावित होता है?",
       "option_labels": [
         "A",
         "B",
@@ -121,16 +154,24 @@
         "Rater agreement",
         "Test length"
       ],
+      "options_hindi": [
+        "प्रशासन",
+        "वांछित स्कोर की वैधता (Validity)",
+        "मूल्यांकनकर्ता सहमति",
+        "परीक्षण की लंबाई"
+      ],
       "correct_answer": "b",
-      "explanation_english": "Excess reading demand introduces construct-irrelevant variance, distorting the intended arithmetic inference and threatening score validity."
+      "explanation_english": "Excess reading load introduces construct-irrelevant variance, distorting the intended arithmetic inference and threatening score validity.",
+      "explanation_hindi": "अत्यधिक पठन जटिलता अंकगणितीय निष्कर्ष को विकृत करती है, जिससे परीक्षण की वैधता (Validity) सीधे खतरे में पड़ती है।"
     },
     {
       "id": "notes_day3_eval_q6",
       "subject": "Pedagogy & Assessment",
       "topic": "Educational Evaluation & SAFAL",
-      "language": "english",
-      "source": "Astra Exam Mock Tests • Day 3 Chapterwise Practice Set",
-      "question_english": "Which pairing is correct?",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "Which pairing with NEP 2020 / national assessments is correct?",
+      "question_hindi": "NEP 2020 / राष्ट्रीय आकलन के साथ कौन-सा युग्म सही है?",
       "option_labels": [
         "A",
         "B",
@@ -138,21 +179,29 @@
         "D"
       ],
       "options_english": [
-        "NEP §4.41—HPC",
-        "NEP §4.40—Grades 3, 5, 8 school examinations",
-        "PRS 2024—Grades 3, 5, 8",
-        "SAFAL—certification"
+        "NEP §4.41 — HPC",
+        "NEP §4.40 — Grades 3, 5, 8 school examinations",
+        "PRS 2024 — Grades 3, 5, 8",
+        "SAFAL — certification"
+      ],
+      "options_hindi": [
+        "NEP §4.41 — HPC",
+        "NEP §4.40 — कक्षा 3, 5, 8 विद्यालयी परीक्षाएँ",
+        "PRS 2024 — कक्षा 3, 5, 8",
+        "SAFAL — प्रमाणन"
       ],
       "correct_answer": "b",
-      "explanation_english": "NEP 2020 §4.40 specifically discusses key-stage school examinations in Grades 3, 5, and 8 (and the original SAFAL framework)."
+      "explanation_english": "NEP 2020 §4.40 specifically outlines key-stage school examinations in Grades 3, 5, and 8 (the basis for SAFAL).",
+      "explanation_hindi": "NEP 2020 की धारा 4.40 में कक्षा 3, 5 और 8 की विद्यालयी परीक्षाओं (SAFAL का आधार) का प्रावधान है।"
     },
     {
       "id": "notes_day3_eval_q7",
       "subject": "Pedagogy & Assessment",
       "topic": "Educational Evaluation & SAFAL",
-      "language": "english",
-      "source": "Astra Exam Mock Tests • Day 3 Chapterwise Practice Set",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
       "question_english": "Upper and lower groups answer an item correctly at rates of 25% and 55%, respectively. What follows?",
+      "question_hindi": "उच्च और निम्न समूह किसी प्रश्न का सही उत्तर क्रमशः 25% और 55% की दर से देते हैं। इसका क्या निष्कर्ष है?",
       "option_labels": [
         "A",
         "B",
@@ -160,21 +209,29 @@
         "D"
       ],
       "options_english": [
-        "D = 0.30",
+        "D = +0.30",
         "D = -0.30, review the item",
         "p = 0.30",
         "Remove every difficult item"
       ],
+      "options_hindi": [
+        "D = +0.30",
+        "D = -0.30, प्रश्न की समीक्षा करें",
+        "p = 0.30",
+        "हर कठिन प्रश्न हटा दें"
+      ],
       "correct_answer": "b",
-      "explanation_english": "Discrimination index D = P_upper - P_lower = 0.25 - 0.55 = -0.30. A negative discrimination index indicates the lower group outperformed the upper group, so the key and wording must be reviewed."
+      "explanation_english": "Discrimination index D = P_upper - P_lower = 0.25 - 0.55 = -0.30. Negative D means weak students outperformed strong ones; review key and wording.",
+      "explanation_hindi": "विभेदन सूचकांक D = 0.25 - 0.55 = -0.30। ऋणात्मक D का अर्थ है कि कमजोर समूह ने बेहतर किया; अतः उत्तर कुंजी और प्रश्न की भाषा की समीक्षा आवश्यक है।"
     },
     {
       "id": "notes_day3_eval_q8",
       "subject": "Pedagogy & Assessment",
       "topic": "Educational Evaluation & SAFAL",
-      "language": "english",
-      "source": "Astra Exam Mock Tests • Day 3 Chapterwise Practice Set",
-      "question_english": "A head wants to post the school’s SAFAL competency report on a public noticeboard. Which response follows CBSE’s guidance?",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "A principal wants to post the school's SAFAL competency report on a public noticeboard. Which response follows CBSE's guidance?",
+      "question_hindi": "एक प्रधानाचार्य विद्यालय की SAFAL दक्षता रिपोर्ट को सार्वजनिक नोटिसबोर्ड पर लगाना चाहते हैं। CBSE के दिशानिर्देशों के अनुसार क्या सही है?",
       "option_labels": [
         "A",
         "B",
@@ -187,8 +244,675 @@
         "Keep the report confidential and use findings for improvement",
         "Publish a school ranking"
       ],
+      "options_hindi": [
+        "नाम हटाकर प्रकाशित करें",
+        "छात्रों को ग्रेड देकर प्रकाशित करें",
+        "रिपोर्ट को गोपनीय रखें और सुधार के लिए उपयोग करें",
+        "विद्यालय की रैंकिंग प्रकाशित करें"
+      ],
       "correct_answer": "c",
-      "explanation_english": "CBSE specifies confidential school-level SAFAL reporting to be used for internal academic improvement rather than public ranking or noticeboard display."
+      "explanation_english": "CBSE mandates confidential school-level SAFAL reporting solely for internal pedagogical improvement, not public ranking or display.",
+      "explanation_hindi": "CBSE के अनुसार SAFAL रिपोर्ट गोपनीय होती है और इसका उपयोग विद्यालय में शैक्षणिक सुधार के लिए किया जाना चाहिए, न कि सार्वजनिक रैंकिंग के लिए।"
+    },
+    {
+      "id": "notes_day3_eval_q9",
+      "subject": "Pedagogy & Assessment",
+      "topic": "Educational Evaluation & SAFAL",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "Which sequence correctly arranges the four assessment terms from instrument to final judgment?",
+      "question_hindi": "निम्नलिखित चार मूल्यांकन शब्दों का साधन से अंतिम निर्णय तक सही क्रम क्या है?",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "Measurement → Test → Evaluation → Assessment",
+        "Test → Measurement → Assessment → Evaluation",
+        "Assessment → Test → Measurement → Evaluation",
+        "Test → Assessment → Measurement → Evaluation"
+      ],
+      "options_hindi": [
+        "मापन → परीक्षण → मूल्यांकन → आकलन",
+        "परीक्षण → मापन → आकलन → मूल्यांकन",
+        "आकलन → परीक्षण → मापन → मूल्यांकन",
+        "परीक्षण → आकलन → मापन → मूल्यांकन"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "Test (instrument) → Measurement (assigning numbers, e.g. 4/6) → Assessment (interpreting evidence of learning) → Evaluation (judging adequacy against criteria and deciding next action).",
+      "explanation_hindi": "परीक्षण (साधन) → मापन (अंक देना) → आकलन (सीखने के साक्ष्य समझना) → मूल्यांकन (मानदंड के आधार पर निर्णय लेना)।"
+    },
+    {
+      "id": "notes_day3_eval_q10",
+      "subject": "Pedagogy & Assessment",
+      "topic": "Educational Evaluation & SAFAL",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "A teacher records '4 out of 6 fractions correct' without interpreting why two were missed. Which term best describes '4 out of 6'?",
+      "question_hindi": "एक शिक्षक बिना कारण समझे '6 में से 4 भिन्न सही' दर्ज करता है। '6 में से 4' के लिए सबसे उपयुक्त शब्द क्या है?",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "Evaluation",
+        "Measurement",
+        "Diagnosis",
+        "Ipsative feedback"
+      ],
+      "options_hindi": [
+        "मूल्यांकन",
+        "मापन (Measurement)",
+        "निदान",
+        "इप्सेटिव फीडबैक"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "Assigning a numerical score according to rules ('4 out of 6') is Measurement. Interpreting errors is Assessment; judging against mastery criteria is Evaluation.",
+      "explanation_hindi": "नियमों के अनुसार संख्यात्मक अंक देना ('6 में से 4') मापन (Measurement) कहलाता है।"
+    },
+    {
+      "id": "notes_day3_eval_q11",
+      "subject": "Pedagogy & Assessment",
+      "topic": "Educational Evaluation & SAFAL",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "In the three layers of learning evidence, which order moves from broadest to most specific?",
+      "question_hindi": "सीखने के साक्ष्य की तीन परतों में, सबसे व्यापक से सबसे विशिष्ट का सही क्रम कौन-सा है?",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "Learning outcome → Competency → Curricular goal",
+        "Competency → Curricular goal → Learning outcome",
+        "Curricular goal → Competency → Learning outcome",
+        "Curricular goal → Learning outcome → Competency"
+      ],
+      "options_hindi": [
+        "सीखने का प्रतिफल → दक्षता → पाठ्यचर्या लक्ष्य",
+        "दक्षता → पाठ्यचर्या लक्ष्य → सीखने का प्रतिफल",
+        "पाठ्यचर्या लक्ष्य → दक्षता → सीखने का प्रतिफल",
+        "पाठ्यचर्या लक्ष्य → सीखने का प्रतिफल → दक्षता"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "NCF-SE 2023 organises evidence from Curricular Goal (broad aim) → Competency (demonstrable capability) → Learning Outcome (specific observable milestone).",
+      "explanation_hindi": "NCF-SE 2023 के अनुसार क्रम: पाठ्यचर्या लक्ष्य (व्यापक उद्देश्य) → दक्षता (प्रदर्शनीय क्षमता) → सीखने का प्रतिफल (विशिष्ट अवलोकनीय चरण)।"
+    },
+    {
+      "id": "notes_day3_eval_q12",
+      "subject": "Pedagogy & Assessment",
+      "topic": "Educational Evaluation & SAFAL",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "When a student uses a rubric to monitor and revise their own essay before submission, which mode of assessment is occurring?",
+      "question_hindi": "जब कोई छात्र जमा करने से पहले अपने निबंध की निगरानी और सुधार करने के लिए रूब्रिक का उपयोग करता है, तो यह किस प्रकार का आकलन है?",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "Assessment of learning",
+        "Assessment for learning",
+        "Assessment as learning",
+        "Placement assessment"
+      ],
+      "options_hindi": [
+        "सीखने का आकलन (Summative)",
+        "सीखने के लिए आकलन (Formative)",
+        "सीखने के रूप में आकलन (Assessment as learning)",
+        "स्थापन आकलन"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "Assessment as learning occurs when learners themselves monitor, reflect upon, and regulate their own learning using clear criteria.",
+      "explanation_hindi": "सीखने के रूप में आकलन (Assessment as learning) तब होता है जब शिक्षार्थी स्वयं मानदंडों के आधार पर अपने कार्य की निगरानी और सुधार करता है।"
+    },
+    {
+      "id": "notes_day3_eval_q13",
+      "subject": "Pedagogy & Assessment",
+      "topic": "Educational Evaluation & SAFAL",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "Comparing a student's current reading fluency score against their own baseline from three months ago is an example of:",
+      "question_hindi": "किसी छात्र के वर्तमान पठन प्रवाह स्कोर की तुलना तीन माह पूर्व के उसके अपने प्रारंभिक स्तर से करना किसका उदाहरण है?",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "Norm-referenced assessment",
+        "Criterion-referenced assessment",
+        "Ipsative assessment",
+        "Standardised norming"
+      ],
+      "options_hindi": [
+        "मानक-संदर्भित आकलन",
+        "कसौटी-संदर्भित आकलन",
+        "इप्सेटिव (स्व-संदर्भित) आकलन",
+        "मानकीकृत मानक निर्धारण"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "Ipsative assessment compares a learner's present performance against their own prior performance to track personal growth.",
+      "explanation_hindi": "इप्सेटिव (Ipsative) आकलन में छात्र के वर्तमान प्रदर्शन की तुलना उसके अपने पिछले प्रदर्शन से की जाती है।"
+    },
+    {
+      "id": "notes_day3_eval_q14",
+      "subject": "Pedagogy & Assessment",
+      "topic": "Educational Evaluation & SAFAL",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "Before beginning a bridge course in Class 6, a school conducts a short check solely to group learners by readiness. This is:",
+      "question_hindi": "कक्षा 6 में ब्रिज कोर्स शुरू करने से पहले, विद्यालय केवल तैयारी के स्तर के अनुसार समूह बनाने हेतु एक संक्षिप्त जांच करता है। यह है:",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "Summative evaluation",
+        "Placement assessment",
+        "Diagnostic evaluation",
+        "Certification testing"
+      ],
+      "options_hindi": [
+        "योगात्मक मूल्यांकन",
+        "स्थापन आकलन (Placement)",
+        "नैदानिक मूल्यांकन",
+        "प्रमाणन परीक्षण"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "Placement assessment determines entry-level readiness and guides initial grouping or course placement.",
+      "explanation_hindi": "स्थापन आकलन (Placement assessment) प्रवेश स्तर की तैयारी और प्रारंभिक समूहीकरण तय करने के लिए किया जाता है।"
+    },
+    {
+      "id": "notes_day3_eval_q15",
+      "subject": "Pedagogy & Assessment",
+      "topic": "Educational Evaluation & SAFAL",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "Which pair of grades was sampled in PARAKH Rashtriya Sarvekshan 2024?",
+      "question_hindi": "PARAKH राष्ट्रीय सर्वेक्षण 2024 में किन कक्षाओं का नमूना (सैंपल) लिया गया था?",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "Grades 3, 5 and 8",
+        "Grades 3, 6 and 9",
+        "Grades 5, 8 and 10",
+        "Grades 3, 5, 8 and 10"
+      ],
+      "options_hindi": [
+        "कक्षा 3, 5 और 8",
+        "कक्षा 3, 6 और 9",
+        "कक्षा 5, 8 और 10",
+        "कक्षा 3, 5, 8 और 10"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "PARAKH Rashtriya Sarvekshan 2024 sampled Grades 3, 6, and 9 (aligned with NEP stages), whereas NAS 2021 sampled Grades 3, 5, 8, and 10.",
+      "explanation_hindi": "PARAKH राष्ट्रीय सर्वेक्षण 2024 में कक्षा 3, 6 और 9 का सर्वेक्षण किया गया (जबकि NAS 2021 में कक्षा 3, 5, 8 और 10 शामिल थीं)।"
+    },
+    {
+      "id": "notes_day3_eval_q16",
+      "subject": "Pedagogy & Assessment",
+      "topic": "Educational Evaluation & SAFAL",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "What distinguishes NAS 2021 from PARAKH Rashtriya Sarvekshan 2024 regarding sampled classes?",
+      "question_hindi": "नमूना ली गई कक्षाओं के संबंध में NAS 2021 और PARAKH राष्ट्रीय सर्वेक्षण 2024 में क्या अंतर है?",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "NAS 2021 covered Grades 3, 5, 8 and 10; PRS 2024 covered Grades 3, 6 and 9",
+        "NAS 2021 covered only Class 10; PRS 2024 covered Class 12",
+        "Both covered identical grades 3, 5, 8",
+        "PRS 2024 covered Classes 1 and 2 only"
+      ],
+      "options_hindi": [
+        "NAS 2021 में कक्षा 3, 5, 8 व 10 थीं; PRS 2024 में कक्षा 3, 6 व 9",
+        "NAS 2021 केवल कक्षा 10 तक था; PRS 2024 कक्षा 12 तक",
+        "दोनों में समान कक्षाएँ 3, 5, 8 थीं",
+        "PRS 2024 केवल कक्षा 1 और 2 के लिए था"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "NAS 2021 assessed Grades 3, 5, 8, and 10, while PARAKH Rashtriya Sarvekshan 2024 transitioned to end-of-stage Grades 3, 6, and 9.",
+      "explanation_hindi": "NAS 2021 में कक्षा 3, 5, 8 और 10 का आकलन हुआ, जबकि PARAKH राष्ट्रीय सर्वेक्षण 2024 में कक्षा 3, 6 और 9 को शामिल किया गया।"
+    },
+    {
+      "id": "notes_day3_eval_q17",
+      "subject": "Pedagogy & Assessment",
+      "topic": "Educational Evaluation & SAFAL",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "If an item has difficulty index p = 0.92 (92% of students answered correctly), what does this indicate?",
+      "question_hindi": "यदि किसी प्रश्न का कठिनाई सूचकांक p = 0.92 है (92% छात्रों ने सही उत्तर दिया), तो यह क्या दर्शाता है?",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "The item is very difficult",
+        "The item is very easy",
+        "The item has negative discrimination",
+        "The item has zero validity"
+      ],
+      "options_hindi": [
+        "प्रश्न बहुत कठिन है",
+        "प्रश्न बहुत आसान है",
+        "प्रश्न में ऋणात्मक विभेदन है",
+        "प्रश्न की वैधता शून्य है"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "Difficulty index p is the proportion answering correctly; higher p (0.92) means a very easy item, while lower p (e.g., 0.15) means a very difficult item.",
+      "explanation_hindi": "कठिनाई सूचकांक p सही उत्तर देने वाले छात्रों का अनुपात है; उच्च p (0.92) अत्यंत आसान प्रश्न को दर्शाता है।"
+    },
+    {
+      "id": "notes_day3_eval_q18",
+      "subject": "Pedagogy & Assessment",
+      "topic": "Educational Evaluation & SAFAL",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "Which statement correctly explains the relationship between reliability and validity?",
+      "question_hindi": "विश्वसनीयता (Reliability) और वैधता (Validity) के बीच संबंध को कौन-सा कथन सही ढंग से स्पष्ट करता है?",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "A valid test can be completely unreliable",
+        "Reliability is necessary but not sufficient for validity",
+        "High reliability automatically guarantees high validity",
+        "Validity depends only on test length"
+      ],
+      "options_hindi": [
+        "एक वैध परीक्षण पूरी तरह अविश्वसनीय हो सकता है",
+        "वैधता के लिए विश्वसनीयता आवश्यक है, परंतु पर्याप्त नहीं",
+        "उच्च विश्वसनीयता स्वतः उच्च वैधता की गारंटी देती है",
+        "वैधता केवल परीक्षण की लंबाई पर निर्भर करती है"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "A test cannot be valid if its scores are inconsistent (unreliable), yet a highly consistent test can still measure the wrong construct (low validity).",
+      "explanation_hindi": "कोई परीक्षण अविश्वसनीय होने पर वैध नहीं हो सकता, किंतु अत्यधिक विश्वसनीय परीक्षण भी गलत कौशल मापने के कारण अवैध हो सकता है।"
+    },
+    {
+      "id": "notes_day3_eval_q19",
+      "subject": "Pedagogy & Assessment",
+      "topic": "Educational Evaluation & SAFAL",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "What is the primary purpose of preparing a Table of Specifications (Blueprint) before constructing an achievement test?",
+      "question_hindi": "उपलब्धि परीक्षण बनाने से पहले ब्लूप्रिंट (Table of Specifications) तैयार करने का मुख्य उद्देश्य क्या है?",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "To reduce teacher grading time",
+        "To ensure content validity across topics and cognitive levels",
+        "To rank students on a bell curve",
+        "To eliminate essay-type questions"
+      ],
+      "options_hindi": [
+        "शिक्षक के जांच समय को कम करना",
+        "विषयों व संज्ञानात्मक स्तरों पर विषय-वस्तु वैधता सुनिश्चित करना",
+        "छात्रों को बेल कर्व पर रैंक करना",
+        "निबंधात्मक प्रश्नों को हटाना"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "A blueprint maps content areas against cognitive objectives (remember, understand, apply, analyse), ensuring balanced content validity.",
+      "explanation_hindi": "ब्लूप्रिंट विषयों और संज्ञानात्मक स्तरों का संतुलित मानचित्रण कर विषय-वस्तु वैधता (Content Validity) सुनिश्चित करता है।"
+    },
+    {
+      "id": "notes_day3_eval_q20",
+      "subject": "Pedagogy & Assessment",
+      "topic": "Educational Evaluation & SAFAL",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "Why are analytical scoring rubrics preferred over holistic marks for open-ended performance tasks?",
+      "question_hindi": "मुक्त-उत्तरीय प्रदर्शन कार्यों के लिए समग्र अंकों की तुलना में विश्लेषणात्मक रूब्रिक को प्राथमिकता क्यों दी जाती है?",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "They hide criteria from students",
+        "They improve inter-rater reliability and give specific diagnostic feedback",
+        "They eliminate the need for moderation",
+        "They convert qualitative work into percentiles"
+      ],
+      "options_hindi": [
+        "ये छात्रों से मानदंड छिपाते हैं",
+        "ये मूल्यांकनकर्ता विश्वसनीयता बढ़ाते हैं और स्पष्ट फीडबैक देते हैं",
+        "ये मॉडरेशन की आवश्यकता समाप्त करते हैं",
+        "ये गुणात्मक कार्य को पर्सेंटाइल में बदलते हैं"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "Analytic rubrics define clear criteria per dimension, reducing subjective rater bias (raising inter-rater reliability) and showing learners exactly where to improve.",
+      "explanation_hindi": "विश्लेषणात्मक रूब्रिक प्रत्येक आयाम के स्पष्ट मानदंड तय कर मूल्यांकन की वस्तुनिष्ठता बढ़ाते हैं और सटीक सुधारात्मक फीडबैक देते हैं।"
+    },
+    {
+      "id": "notes_day3_eval_q21",
+      "subject": "Pedagogy & Assessment",
+      "topic": "Educational Evaluation & SAFAL",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "When was CBSE's SAFAL (Structured Assessment For Analyzing Learning) originally launched?",
+      "question_hindi": "CBSE द्वारा SAFAL (Structured Assessment For Analyzing Learning) की मूल शुरुआत कब की गई थी?",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "2019 (Acad-12/2019)",
+        "2021 (Acad-57/2021)",
+        "2023 (NCF-SE)",
+        "2025 (Acad-42/2025)"
+      ],
+      "options_hindi": [
+        "2019 (Acad-12/2019)",
+        "2021 (Acad-57/2021)",
+        "2023 (NCF-SE)",
+        "2025 (Acad-42/2025)"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "CBSE launched SAFAL on 29 July 2021 via circular Acad-57/2021 following NEP 2020 §4.40.",
+      "explanation_hindi": "CBSE ने NEP 2020 §4.40 के अनुसरण में परिपत्र Acad-57/2021 द्वारा 29 जुलाई 2021 को SAFAL लॉन्च किया था।"
+    },
+    {
+      "id": "notes_day3_eval_q22",
+      "subject": "Pedagogy & Assessment",
+      "topic": "Educational Evaluation & SAFAL",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "What is the core distinction between PARAKH, Rashtriya Sarvekshan, and SAFAL?",
+      "question_hindi": "PARAKH, राष्ट्रीय सर्वेक्षण और SAFAL के बीच मुख्य अंतर क्या है?",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "All three are student board certificates",
+        "PARAKH is the national assessment centre, Rashtriya Sarvekshan is a sample survey, and SAFAL is CBSE's school-level diagnostic assessment",
+        "SAFAL is a sample survey and PARAKH is a school exam",
+        "Rashtriya Sarvekshan issues individual report cards"
+      ],
+      "options_hindi": [
+        "तीनों छात्र बोर्ड प्रमाणपत्र हैं",
+        "PARAKH राष्ट्रीय केंद्र है, राष्ट्रीय सर्वेक्षण सैंपल सर्वे है, और SAFAL CBSE का विद्यालयी नैदानिक आकलन है",
+        "SAFAL सैंपल सर्वे है और PARAKH विद्यालयी परीक्षा है",
+        "राष्ट्रीय सर्वेक्षण व्यक्तिगत रिपोर्ट कार्ड जारी करता है"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "PARAKH is the standard-setting body, Rashtriya Sarvekshan is a system-level sample survey, and SAFAL is CBSE's diagnostic assessment for school improvement.",
+      "explanation_hindi": "PARAKH मानक-निर्धारण केंद्र है, राष्ट्रीय सर्वेक्षण एक प्रणालीगत नमूना सर्वेक्षण है, तथा SAFAL विद्यालयी सुधार हेतु CBSE का नैदानिक आकलन है।"
+    },
+    {
+      "id": "notes_day3_eval_q23",
+      "subject": "Pedagogy & Assessment",
+      "topic": "Educational Evaluation & SAFAL",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "Which statement accurately describes a Holistic Progress Card (HPC)?",
+      "question_hindi": "समग्र प्रगति पत्र (HPC) का सही वर्णन कौन-सा कथन करता है?",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "A 360-degree individual report including teacher, peer, and self-assessment across domains",
+        "A confidential school-level ranking report",
+        "A pure marks sheet of annual board exams",
+        "A state-level district average table"
+      ],
+      "options_hindi": [
+        "संज्ञानात्मक, भावात्मक व मनोगत्यात्मक क्षेत्रों में शिक्षक, सहपाठी व स्व-आकलन सहित 360-डिग्री रिपोर्ट",
+        "एक गोपनीय विद्यालय-स्तरीय रैंकिंग रिपोर्ट",
+        "वार्षिक बोर्ड परीक्षा की केवल अंक तालिका",
+        "राज्य-स्तरीय जिला औसत तालिका"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "An HPC is a 360-degree, multidimensional individual progress report incorporating teacher, peer, and self-assessment across cognitive, affective, and psychomotor domains.",
+      "explanation_hindi": "समग्र प्रगति पत्र (HPC) एक 360-डिग्री व्यक्तिगत रिपोर्ट है जिसमें शिक्षक, सहपाठी और स्व-आकलन शामिल होते हैं।"
+    },
+    {
+      "id": "notes_day3_eval_q24",
+      "subject": "Pedagogy & Assessment",
+      "topic": "Educational Evaluation & SAFAL",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "Under CBSE circulars Acad-82/2025 and Acad-93/2025, how are SAFAL assessments conducted across schools?",
+      "question_hindi": "CBSE परिपत्र Acad-82/2025 और Acad-93/2025 के तहत विद्यालयों में SAFAL आकलन किस मोड में आयोजित किए जाते हैं?",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "Only oral interviews",
+        "Both digital (computer-based) and pen-paper modes with strict confidentiality",
+        "Take-home parent-graded worksheets",
+        "Public online leaderboards"
+      ],
+      "options_hindi": [
+        "केवल मौखिक साक्षात्कार",
+        "गोपनीयता के साथ डिजिटल एवं पेन-पेपर दोनों माध्यमों में",
+        "घर पर अभिभावकों द्वारा जाँचे गए कार्यपत्रक",
+        "सार्वजनिक ऑनलाइन लीडरबोर्ड"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "Acad-82/2025 covers digital assessment while Acad-93/2025 specifies pen-paper mode and confidentiality protocols.",
+      "explanation_hindi": "Acad-82/2025 डिजिटल आकलन और Acad-93/2025 पेन-पेपर मोड तथा गोपनीयता मानदंडों से संबंधित है।"
+    },
+    {
+      "id": "notes_day3_eval_q25",
+      "subject": "Pedagogy & Assessment",
+      "topic": "Educational Evaluation & SAFAL",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "A principal notices Grade 6 SAFAL scores are low in 'Fractions Word Problems'. What is the FIRST sound leadership action?",
+      "question_hindi": "एक प्रधानाचार्य देखते हैं कि कक्षा 6 के SAFAL अंक 'भिन्न इबारती प्रश्नों' में कम हैं। पहला सही नेतृत्व कदम क्या होना चाहिए?",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "Reprimand the mathematics teacher publicly",
+        "Confirm the evidence via a focused probe, identify an instructional response, assign responsibility, and reassess",
+        "Exclude weak learners from future SAFAL cycles",
+        "Publish student-wise scores to pressure parents"
+      ],
+      "options_hindi": [
+        "गणित शिक्षक को सार्वजनिक रूप से फटकारना",
+        "लक्षित जांच से साक्ष्य की पुष्टि करना, शिक्षण उपाय तय करना, जिम्मेदारी सौंपना और पुनः आकलन करना",
+        "कमजोर छात्रों को अगले चक्र से बाहर रखना",
+        "अभिभावकों पर दबाव डालने के लिए छात्रवार अंक प्रकाशित करना"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "Sound instructional leadership follows the cycle: probe evidence → plan targeted instructional response → assign implementation → reassess.",
+      "explanation_hindi": "प्रभावी शैक्षणिक नेतृत्व: साक्ष्य की जांच → लक्षित शिक्षण रणनीति → कार्यान्वयन जिम्मेदारी → पुनः आकलन के चक्र का पालन करता है।"
+    },
+    {
+      "id": "notes_day3_eval_q26",
+      "subject": "Pedagogy & Assessment",
+      "topic": "Educational Evaluation & SAFAL",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "How should a school principal handle learner-level and school-level SAFAL data responsibly?",
+      "question_hindi": "एक विद्यालय प्रधानाचार्य को छात्र-स्तरीय और विद्यालय-स्तरीय SAFAL डेटा का उपयोग किस प्रकार करना चाहिए?",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "Rank sections publicly by mean score",
+        "Use aggregated patterns for academic planning while protecting individual learner confidentiality",
+        "Attach SAFAL scores to Class 6 promotion pass/fail",
+        "Share raw pupil scores on social media"
+      ],
+      "options_hindi": [
+        "औसत अंकों के आधार पर वर्गों की सार्वजनिक रैंकिंग करना",
+        "व्यक्तिगत गोपनीयता की रक्षा करते हुए समेकित पैटर्न का उपयोग शैक्षणिक योजना में करना",
+        "SAFAL अंकों को कक्षा 6 की पदोन्नति से जोड़ना",
+        "सोशल मीडिया पर छात्रों के कच्चे अंक साझा करना"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "SAFAL is non-high-stakes and diagnostic; principals must use aggregated data for planning and safeguard confidentiality.",
+      "explanation_hindi": "SAFAL गैर-उच्च-दांव वाला नैदानिक आकलन है; प्रधानाचार्य को व्यक्तिगत गोपनीयता बनाए रखते हुए समेकित डेटा से सुधार योजना बनानी चाहिए।"
+    },
+    {
+      "id": "notes_day3_eval_q27",
+      "subject": "Pedagogy & Assessment",
+      "topic": "Educational Evaluation & SAFAL",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "Under NCF-SE 2023 (§3.4), how should assessment evolve across the Foundational, Preparatory, Middle, and Secondary stages?",
+      "question_hindi": "NCF-SE 2023 (§3.4) के अनुसार बुनियादी, तैयारी, मध्य और माध्यमिक चरणों में आकलन कैसे विकसित होना चाहिए?",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "Written exams from Nursery onwards",
+        "Observation & portfolios in Foundational stage, gradually adding structured written/project assessments in higher stages",
+        "MCQ-only testing in all stages",
+        "No assessment until Class 10"
+      ],
+      "options_hindi": [
+        "नर्सरी से ही लिखित परीक्षाएँ",
+        "बुनियादी चरण में अवलोकन व पोर्टफोलियो से शुरू होकर उच्च चरणों में क्रमशः संरचित लिखित/प्रोजेक्ट आकलन",
+        "सभी चरणों में केवल MCQ परीक्षण",
+        "कक्षा 10 तक कोई आकलन नहीं"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "NCF-SE 2023 recommends observation, anecdotes, and portfolios in the Foundational stage, progressively introducing structured written and project tasks.",
+      "explanation_hindi": "NCF-SE 2023 बुनियादी चरण में अवलोकन व पोर्टफोलियो तथा उच्च चरणों में क्रमिक रूप से संरचित लिखित व प्रोजेक्ट आकलन की अनुशंसा करता है।"
+    },
+    {
+      "id": "notes_day3_eval_q28",
+      "subject": "Pedagogy & Assessment",
+      "topic": "Educational Evaluation & SAFAL",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "Which type of validity is compromised when a test measures only factual recall even though the syllabus aims at experimental design?",
+      "question_hindi": "जब पाठ्यक्रम का उद्देश्य प्रयोगात्मक अभिकल्पना (Experimental design) है, किंतु परीक्षण केवल तथ्यात्मक स्मरण मापता है, तो कौन-सी वैधता प्रभावित होती है?",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "Face validity only",
+        "Construct and content validity",
+        "Split-half reliability",
+        "Scorer objectivity"
+      ],
+      "options_hindi": [
+        "केवल मुखाकृति वैधता",
+        "रचना एवं विषय-वस्तु वैधता (Construct & Content validity)",
+        "स्प्लिट-हाफ विश्वसनीयता",
+        "अंकक वस्तुनिष्ठता"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "Measuring only recall when the target construct is experimental design causes construct under-representation and weakens content/construct validity.",
+      "explanation_hindi": "लक्षित दक्षता के बजाय केवल रटने की क्षमता मापने से रचना और विषय-वस्तु वैधता (Construct & Content validity) कमजोर होती है।"
+    },
+    {
+      "id": "notes_day3_eval_q29",
+      "subject": "Pedagogy & Assessment",
+      "topic": "Educational Evaluation & SAFAL",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "For an ideal norm-referenced achievement test item, what is the generally recommended range for the difficulty index (p)?",
+      "question_hindi": "एक आदर्श मानक-संदर्भित उपलब्धि परीक्षण के प्रश्न के लिए कठिनाई सूचकांक (p) की सामान्यतः अनुशंसित सीमा क्या है?",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "0.05 to 0.15",
+        "0.30 to 0.70 (centred near 0.50)",
+        "0.85 to 1.00",
+        "Negative values only"
+      ],
+      "options_hindi": [
+        "0.05 से 0.15",
+        "0.30 से 0.70 (0.50 के आसपास)",
+        "0.85 से 1.00",
+        "केवल ऋणात्मक मान"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "Items with difficulty index p between 0.30 and 0.70 (near 0.50) maximize variance and discrimination among test-takers.",
+      "explanation_hindi": "0.30 से 0.70 (लगभग 0.50) के बीच कठिनाई सूचकांक वाले प्रश्न छात्रों के बीच विभेदन क्षमता को अधिकतम करते हैं।"
+    },
+    {
+      "id": "notes_day3_eval_q30",
+      "subject": "Pedagogy & Assessment",
+      "topic": "Educational Evaluation & SAFAL",
+      "language": "bilingual",
+      "source": "Astra Exam Mock Tests • Day 3 Educational Evaluation & SAFAL (30 MCQs)",
+      "question_english": "Which accommodation ensures fairness in assessment for a student with specific learning disability (dysgraphia) without lowering academic standards?",
+      "question_hindi": "डिस्ग्राफिया (लेखन अक्षमता) से पीड़ित छात्र के लिए शैक्षणिक मानक कम किए बिना निष्पक्ष आकलन कैसे सुनिश्चित किया जाता है?",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "Exempting the student from learning outcomes",
+        "Providing extra time, a scribe, or assistive speech-to-text tools",
+        "Giving full marks automatically",
+        "Administering an unrelated easier syllabus"
+      ],
+      "options_hindi": [
+        "छात्र को सीखने के प्रतिफलों से छूट देना",
+        "अतिरिक्त समय, श्रुतलेखक (Scribe) या सहायक तकनीक प्रदान करना",
+        "स्वतः पूर्ण अंक दे देना",
+        "असंबंधित आसान पाठ्यक्रम देना"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "Fairness means removing construct-irrelevant physical/writing barriers via accommodations (extra time, scribe, assistive tech) while testing the same core competency.",
+      "explanation_hindi": "निष्पक्ष आकलन का अर्थ है समान दक्षता का मूल्यांकन करते हुए अतिरिक्त समय, श्रुतलेखक या सहायक तकनीक द्वारा लेखन बाधा को दूर करना।"
     }
   ]
 }

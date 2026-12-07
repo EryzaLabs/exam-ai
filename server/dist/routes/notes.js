@@ -22,7 +22,7 @@ exports.DAILY_NOTES_CATALOG = [
         day: 1,
         title: 'Day 1: RTE Act 2009 — Admissions & School Obligations',
         chapter: 'Right to Education (RTE) Act, 2009',
-        description: 'Handwritten-style comprehensive study notes covering Sec. 3, Sec. 4, 25% EWS/DG floor (Sec. 12(1)(c)), Sec. 16 detention rules, SMC norms, and 2026 Supreme Court updates.',
+        description: 'Handwritten-style comprehensive study notes (English & Hindi) covering Sec. 3, Sec. 4, 25% EWS/DG floor (Sec. 12(1)(c)), Sec. 16 detention rules, SMC norms, and 2026 Supreme Court updates.',
         isFreePreview: true,
         pdfs: [
             {
@@ -31,6 +31,14 @@ exports.DAILY_NOTES_CATALOG = [
                 language: 'English',
                 filename: 'day1_rte_act_2009_notes.pdf',
                 pages: 14,
+                kind: 'notes',
+            },
+            {
+                id: 'day1_rte_notes_hi',
+                label: 'Day 1 Study Notes (Hindi PDF)',
+                language: 'Hindi',
+                filename: 'day1_rte_act_2009_notes_hindi.pdf',
+                pages: 4,
                 kind: 'notes',
             },
             {
@@ -47,7 +55,7 @@ exports.DAILY_NOTES_CATALOG = [
             filename: 'notes_mocks/day1_rte_act_2009_mock.json',
             title: 'Day 1: RTE Act 2009 • Chapterwise Mock (64 Qs)',
             questionCount: 64,
-            durationMinutes: 60,
+            durationMinutes: 70,
         },
     },
     {
@@ -55,9 +63,25 @@ exports.DAILY_NOTES_CATALOG = [
         day: 2,
         title: 'Day 2: NEP 2020 & 5+3+3+4 School Structure',
         chapter: 'National Education Policy (NEP) 2020',
-        description: '30 UPSC Principal & Vice-Principal level chapterwise MCQs with detailed explanations covering Foundational, Preparatory, Middle & Secondary stages in English & Hindi.',
+        description: 'Complete study notes & 30 UPSC Principal/VP level chapterwise bilingual MCQs with detailed explanations covering Foundational, Preparatory, Middle & Secondary stages, FLN, PARAKH & CBSE reforms.',
         isFreePreview: false,
         pdfs: [
+            {
+                id: 'day2_nep_notes_en',
+                label: 'Day 2 Study Notes (English PDF)',
+                language: 'English',
+                filename: 'day2_nep_2020_notes_english.pdf',
+                pages: 3,
+                kind: 'notes',
+            },
+            {
+                id: 'day2_nep_notes_hi',
+                label: 'Day 2 Study Notes (Hindi PDF)',
+                language: 'Hindi',
+                filename: 'day2_nep_2020_notes_hindi.pdf',
+                pages: 3,
+                kind: 'notes',
+            },
             {
                 id: 'day2_nep_mcqs_en',
                 label: 'Day 2 Practice Set (English PDF)',
@@ -111,9 +135,9 @@ exports.DAILY_NOTES_CATALOG = [
         mockTest: {
             testId: 'notes_day3_eval_safal_mock',
             filename: 'notes_mocks/day3_educational_evaluation_safal_mock.json',
-            title: 'Day 3: Educational Evaluation & SAFAL • Chapterwise Mock (8 Qs)',
-            questionCount: 8,
-            durationMinutes: 15,
+            title: 'Day 3: Educational Evaluation & SAFAL • Chapterwise Mock (30 Qs)',
+            questionCount: 30,
+            durationMinutes: 35,
         },
     },
 ];
@@ -149,6 +173,7 @@ router.get('/pdf/:filename', auth_1.optionalAuth, async (req, res) => {
             return res.status(404).json({ error: 'PDF not found' });
         }
         const isFreePreview = filename === 'day1_rte_act_2009_notes.pdf' ||
+            filename === 'day1_rte_act_2009_notes_hindi.pdf' ||
             filename === 'day1_rte_act_2009_mcqs.pdf';
         if (!isFreePreview && !req.isAdmin) {
             const access = await (0, free_test_session_1.getSubscriptionAccess)(req.authUid);
