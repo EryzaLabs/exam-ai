@@ -446,7 +446,7 @@ export default function PremiumScreen() {
     }
 
     if ((selectedPlan.id === 'notes_monthly' || selectedPlan.id === 'mocks_monthly') && !appliedCoupon) {
-      setUpsellChoice(isSubscribed ? 'monthly' : 'combo_monthly');
+      setUpsellChoice(selectedPlan.id);
       setShowUpsellModal(true);
       return;
     }
