@@ -55,13 +55,21 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         pages: 14,
         kind: 'notes',
       },
+      {
+        id: 'day1_rte_mcqs_en',
+        label: 'Day 1 Practice MCQs — 64 Qs with Reasons (English PDF)',
+        language: 'English',
+        filename: 'day1_rte_act_2009_mcqs.pdf',
+        pages: 10,
+        kind: 'mcqs',
+      },
     ],
     mockTest: {
       testId: 'notes_day1_rte_act_2009_mock',
       filename: 'notes_mocks/day1_rte_act_2009_mock.json',
-      title: 'Day 1: RTE Act 2009 • Chapterwise Mock (8 Qs)',
-      questionCount: 8,
-      durationMinutes: 15,
+      title: 'Day 1: RTE Act 2009 • Chapterwise Mock (64 Qs)',
+      questionCount: 64,
+      durationMinutes: 60,
     },
   },
   {
@@ -167,7 +175,9 @@ router.get('/pdf/:filename', optionalAuth, async (req: AuthenticatedRequest, res
       return res.status(404).json({ error: 'PDF not found' });
     }
 
-    const isFreePreview = filename === 'day1_rte_act_2009_notes.pdf';
+    const isFreePreview =
+      filename === 'day1_rte_act_2009_notes.pdf' ||
+      filename === 'day1_rte_act_2009_mcqs.pdf';
     if (!isFreePreview && !req.isAdmin) {
       const access = await getSubscriptionAccess(req.authUid);
       if (!access.hasNotesAccess) {
