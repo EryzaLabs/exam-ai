@@ -26,10 +26,10 @@
       "language": "bilingual",
       "question_english": "In Google Workspace, which application is designed primarily for creating and publishing online forms and surveys?",
       "options_english": [
-        "Option A",
-        "Option B",
+        "विकल्प ए",
+        "विकल्प बी",
         "Google Forms",
-        "Option D"
+        "विकल्प डी"
       ],
       "correct_answer": "c",
       "explanation_english": "Google Forms is a dedicated cloud platform application within the Google Workspace productivity suite, engineered explicitly for creating, publishing, and managing online surveys and questionnaire forms. It provides diverse field options, automated response collection, real-time data visualization, and seamless integration with online spreadsheets. These features make it an essential administrative tool for efficient institutional data gathering, feedback collection, and quantitative survey analysis across organizations.",
@@ -441,12 +441,12 @@
     {
       "id": "7b211b5d-eb89-4406-8457-2d2fcbbb9050",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "क्लाउड-आधारित दस्तावेज़ संस्करण इतिहास फ़ीचर्स के बारे में\nनिम्नलिखित कथनों पर विचार करें:\nA. संस्करण इतिहास परिवर्तन इतिहास को ट्रैक करता है,\nलेखक के नाम और संशोधनों के लिए समय-चिह्न दिखाता है।\nB. संस्करण इतिहास प्रशासकों को दस्तावेज़ के पिछले संस्करणों को\nपुनर्स्थापित करने की अनुमति देता है यदि आकस्मिक संपादन होते हैं।\nC. संस्करण इतिहास एक फ़ाइल बंद होने पर सभी पिछले संपादनों को\nस्थायी रूप से हटा देता है।\nD. संस्करण इतिहास सहयोगी",
+      "question_hindi": "क्लाउड-आधारित दस्तावेज़ संस्करण इतिहास फ़ीचर्स के बारे में\nनिम्नलिखित कथनों पर विचार करें:",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "संस्करण इतिहास परिवर्तन इतिहास को ट्रैक करता है, लेखक के नाम और संशोधनों के लिए समय-चिह्न दिखाता है।",
+        "संस्करण इतिहास प्रशासकों को दस्तावेज़ के पिछले संस्करणों को पुनर्स्थापित करने की अनुमति देता है यदि आकस्मिक संपादन होते हैं।",
+        "संस्करण इतिहास एक फ़ाइल बंद होने पर सभी पिछले संपादनों को स्थायी रूप से हटा देता है।",
+        "संस्करण इतिहास सहयोगी"
       ],
       "option_labels": [
         "A",
@@ -457,12 +457,12 @@
       "source": "AI-generated from supplied reference material; Presentations, Digital Forms, and Documentation Tools",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Consider the following statements regarding cloud-based document version history features:\nA. Version history tracks change history, showing author names and timestamps for modifications.\nB. Version history allows administrators to restore earlier versions of a document if accidental edits occur.\nC. Version history permanently deletes all past edits once a file is closed.\nD. Version history facilitates collaborative",
+      "question_english": "Consider the following statements regarding cloud-based document version history features:",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "Version history tracks change history, showing author names and timestamps for modifications.",
+        "Version history allows administrators to restore earlier versions of a document if accidental edits occur.",
+        "Version history permanently deletes all past edits once a file is closed.",
+        "Version history facilitates collaborative"
       ],
       "correct_answer": "b",
       "explanation_english": "Cloud-based version history provides comprehensive document tracking by logging all modifications alongside corresponding contributor names and precise timestamps. This system enables file administrators to review historical revision lines, compare structural edits, and restore earlier document states if accidental deletions or undesirable changes occur. By preserving complete revision trajectories, version history facilitates collaborative co-authoring while safeguarding critical institutional records against permanent data loss or unauthorized edits.",
@@ -635,45 +635,6 @@
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
-      "id": "6fb1d58c-e4c6-4bd1-adc6-e04242beab1f",
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "22. एक आधिकारिक PDF दस्तावेज़ को डिजिटल सिग्नेचर सर्टिफिकेट (DSC) के साथ सुरक्षित करने के लिए आवश्यक क्रियाओं का सही क्रम चुनें:",
-      "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Presentations, Digital Forms, and Documentation Tools",
-      "subject": "Digital Literacy",
-      "language": "bilingual",
-      "question_english": "Select the correct order of actions required to secure an official PDF document with a Digital Signature Certificate (DSC):",
-      "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
-      ],
-      "correct_answer": "a",
-      "explanation_english": "Digitally signing an official document with a hardware Digital Signature Certificate follows a precise chronological process. The cryptographic USB token containing the certificate is first connected to the computer hardware. The official PDF document is then opened in compatible digital signature software. After selecting the digital signing function, the signature placement area is designated. Finally, entering the token PIN authorizes cryptographic signing and secures the document.",
-      "explanation_hindi": "सही उत्तर (a) है। एक आधिकारिक दस्तावेज़ को हार्डवेयर डिजिटल सिग्नेचर सर्टिफिकेट के साथ डिजिटल रूप से हस्ताक्षरित करने के लिए एक सटीक कालानुक्रमिक प्रक्रिया का पालन किया जाता है। प्रमाणपत्र वाला क्रिप्टोग्राफिक USB टोकन पहले कंप्यूटर हार्डवेयर से जोड़ा जाता है। फिर आधिकारिक PDF दस्तावेज़ को संगत डिजिटल सिग्नेचर सॉफ़्टवेयर में खोला जाता है। डिजिटल हस्ताक्षर कार्यक्षमता का चयन करने के बाद, हस्ताक्षर स्थान क्षेत्र को निर्दिष्ट किया जाता है। अंत में, टोकन पिन दर्ज करने से क्रिप्टोग्राफिक हस्ताक्षर को अधिकृत किया जाता है और दस्तावेज़ को सुरक्षित किया जाता है।",
-      "topic": "Presentations, Digital Forms, and Documentation Tools",
-      "difficulty": "medium",
-      "key_facts": [
-        "डिजिटल हस्ताक्षर के लिए क्रिप्टोग्राफिक USB टोकन का उपयोग किया जाता है।",
-        "PDF दस्तावेज़ को संगत सॉफ़्टवेयर में खोला जाता है।",
-        "Printed answer key: (a) 1, 2, 3, 4"
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
       "id": "0473ee6b-4126-4c45-af7a-ada40fd0250c",
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "कौन सा दस्तावेज़ सुरक्षा नियंत्रण साझा दस्तावेज़ को संपादित करने से अनधिकृत व्यक्तियों को रोकता है जबकि उन्हें इसकी सामग्री पढ़ने की अनुमति देता है?",
@@ -708,45 +669,6 @@
         "Read-only settings prevent unauthorized editing.",
         "They allow users to view document content.",
         "Printed answer key: (D) Read-Only Setting"
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
-      "id": "f3be8745-28df-4f6c-a66c-15a92d3b5881",
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "60. डिजिटल फॉर्म के संबंध में निम्नलिखित\nबयानों पर विचार करें:\nA. डिजिटल फॉर्म कागज की खपत और\nमैनुअल डेटा प्रविष्टि की त्रुटियों को कम करते हैं।\nB. डिजिटल फॉर्म से प्रतिक्रिया डेटा को\nवास्तविक समय में एकत्र किया जा सकता है।\nC. डिजिटल फॉर्म उपयोगकर्ता इनपुट को\nप्रतिक्रिया सत्यापन के माध्यम से प्रतिबंधित नहीं कर सकते।\nउपरोक्त में से कौन से बयान सही हैं?",
-      "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Presentations, Digital Forms, and Documentation Tools",
-      "subject": "Digital Literacy",
-      "language": "bilingual",
-      "question_english": "Consider the following statements regarding digital forms:\nA. Digital forms reduce paper consumption and manual data entry errors.\nB. Response data from digital forms can be collected in real time.\nC. Digital forms cannot restrict user inputs through response validation.\nWhich of the above statements are correct?",
-      "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
-      ],
-      "correct_answer": "a",
-      "explanation_english": "Digital forms modernize administrative data collection by replacing manual paper workflows with automated online input fields. This transition reduces physical paper usage and eliminates data entry errors associated with manual transcriptions. Because digital form submissions enter connected databases in real time, organizations gain immediate access to gathered information. Additionally, built-in response validation features enforce correct input formatting rules before form submission occurs.",
-      "explanation_hindi": "सही उत्तर (a) है। डिजिटल फॉर्म प्रशासनिक डेटा संग्रह को आधुनिक बनाते हैं, जिससे मैनुअल कागज़ी कार्यप्रवाहों को स्वचालित ऑनलाइन इनपुट फ़ील्ड से प्रतिस्थापित किया जाता है। यह संक्रमण भौतिक कागज़ के उपयोग को कम करता है और मैनुअल ट्रांसक्रिप्शन से संबंधित डेटा प्रविष्टि की त्रुटियों को समाप्त करता है। क्योंकि डिजिटल फॉर्म सबमिशन जुड़े हुए डेटाबेस में वास्तविक समय में प्रवेश करते हैं, संगठनों को एकत्रित जानकारी तक तात्कालिक पहुंच मिलती है। इसके अलावा, अंतर्निहित प्रतिक्रिया सत्यापन सुविधाएँ फॉर्म सबमिशन से पहले सही इनपुट प्रारूप नियमों को लागू करती हैं।",
-      "topic": "Presentations, Digital Forms, and Documentation Tools",
-      "difficulty": "medium",
-      "key_facts": [
-        "डिजिटल फॉर्म कागज की खपत को कम करते हैं और डेटा प्रविष्टि की त्रुटियों को समाप्त करते हैं।",
-        "यह वास्तविक समय में डेटा संग्रह की अनुमति देते हैं।",
-        "Printed answer key: (a) A and B only"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

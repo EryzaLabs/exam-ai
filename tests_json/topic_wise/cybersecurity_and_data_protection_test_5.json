@@ -89,10 +89,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "75. सूची I को सूची II से मिलाएँ:\nसूची I: (DPDP अधिनियम 2023 का सिद्धांत)\nP. उद्देश्य सीमितीकरण",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "P-II, Q-IV, R-I, S-III",
+        "P-IV, Q-II, R-I, S-III",
+        "P-IV, Q-I, R-III, S-II",
+        "P-III, Q-II, R-IV, S-I"
       ],
       "option_labels": [
         "A",
@@ -105,10 +105,10 @@
       "language": "bilingual",
       "question_english": "75. Match List I with List II:\nList I: (DPDP Act 2023 Principle)\nP. Purpose Limitation",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "P-II, Q-IV, R-I, S-III",
+        "P-IV, Q-II, R-I, S-III",
+        "P-IV, Q-I, R-III, S-II",
+        "P-III, Q-II, R-IV, S-I"
       ],
       "correct_answer": "a",
       "explanation_english": "Core data protection principles govern processing workflows under legal privacy standards. Purpose Limitation mandates processing personal data strictly for specified, explicit, and legitimate purposes. Data Minimization requires collecting only personal data necessary for processing. Storage Limitation mandates retaining personal data only as long as needed for purpose fulfillment. Accuracy requires keeping personal records correct, complete, and updated consistently.",
@@ -158,44 +158,6 @@
         "They cannot claim monetary compensation without adjudication.",
         "Rights are outlined in the Digital Personal Data Protection Act, 2023.",
         "Printed answer key: (A) A and B only"
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
-      "id": "bbb6f5c0-a083-4d7d-af92-93045903d6de",
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "49. निम्नलिखित में से कौन सी संस्था डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 के तहत \"महत्वपूर्ण डेटा फिड्यूशियरी\" के रूप में वर्गीकृत की गई है?",
-      "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Cybersecurity and Data Protection",
-      "subject": "Digital Literacy",
-      "language": "bilingual",
-      "question_english": "Which of the following entities is categorized as a “Significant Data Fiduciary” under the Digital Personal Data Protection Act, 2023?",
-      "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
-      ],
-      "correct_answer": "b",
-      "explanation_english": "Under the Digital Personal Data Protection Act, 2023, the Central Government holds authority to classify certain entities as Significant Data Fiduciaries based on critical assessment parameters. These factors include the volume and sensitivity of personal data processed, potential risk to data principal rights, national security implications, public order impacts, and societal risk, subjecting designated entities to stricter statutory compliance and auditing obligations.",
-      "explanation_hindi": "सही उत्तर (b) है। डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 के तहत, केंद्रीय सरकार कुछ संस्थाओं को महत्वपूर्ण डेटा फिड्यूशियरी के रूप में वर्गीकृत करने का अधिकार रखती है, जो महत्वपूर्ण मूल्यांकन मानदंडों के आधार पर होती है। इन कारकों में संसाधित व्यक्तिगत डेटा की मात्रा और संवेदनशीलता, डेटा प्रिंसिपल अधिकारों के लिए संभावित जोखिम, राष्ट्रीय सुरक्षा के निहितार्थ, सार्वजनिक व्यवस्था पर प्रभाव, और सामाजिक जोखिम शामिल हैं, जिससे नामित संस्थाओं को सख्त वैधानिक अनुपालन और ऑडिटिंग दायित्वों का पालन करना पड़ता है।",
-      "topic": "Cybersecurity and Data Protection",
-      "difficulty": "medium",
-      "key_facts": [
-        "Significant Data Fiduciaries are classified based on processing volume and risk factors.",
-        "Printed answer key: (B) Data fiduciaries designated by Government"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -400,12 +362,12 @@
     {
       "id": "6d0b556f-2e37-4bb8-8792-da50cb347c38",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "छात्र व्यक्तिगत डेटा के संस्थागत प्रबंधन के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. डेटा न्यूनतमकरण सिद्धांतों के अनुसार केवल वही डेटा एकत्र करना अनिवार्य है जो शैक्षणिक प्रशासनिक उद्देश्यों के लिए आवश्यक है। \nB. संवेदनशील व्यक्तिगत डेटा को उचित प्रशासनिक और तकनीकी नियंत्रणों का उपयोग करके सुरक्षित किया जाना चाहिए। \nC. छात्रों के पूर्ण चिकित्सा रिकॉर्ड और अनरेडेक्टेड वित्तीय जानकारी को सार्वजनिक सूचना पट्टियों पर प्रकाशित करना गोपनीयता मानदंडों के तहत अनुमेय है। \nD. संवेदनशील रिकॉर्ड तक पहुंच के अधिकार को तुरंत कर्मचारी की इस्तीफे या स्थानांतरण पर समाप्त कर दिया जाना चाहिए। \nउपरोक्त में से कौन से कथन सही हैं?",
+      "question_hindi": "छात्र व्यक्तिगत डेटा के संस्थागत प्रबंधन के संबंध में निम्नलिखित कथनों पर विचार करें:",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "डेटा न्यूनतमकरण सिद्धांतों के अनुसार केवल वही डेटा एकत्र करना अनिवार्य है जो शैक्षणिक प्रशासनिक उद्देश्यों के लिए आवश्यक है।",
+        "संवेदनशील व्यक्तिगत डेटा को उचित प्रशासनिक और तकनीकी नियंत्रणों का उपयोग करके सुरक्षित किया जाना चाहिए।",
+        "छात्रों के पूर्ण चिकित्सा रिकॉर्ड और अनरेडेक्टेड वित्तीय जानकारी को सार्वजनिक सूचना पट्टियों पर प्रकाशित करना गोपनीयता मानदंडों के तहत अनुमेय है।",
+        "संवेदनशील रिकॉर्ड तक पहुंच के अधिकार को तुरंत कर्मचारी की इस्तीफे या स्थानांतरण पर समाप्त कर दिया जाना चाहिए। उपरोक्त में से कौन से कथन सही हैं?"
       ],
       "option_labels": [
         "A",
@@ -416,12 +378,12 @@
       "source": "AI-generated from supplied reference material; Cybersecurity and Data Protection",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Consider the following statements regarding institutional handling of student personal data:\nA. Data minimization principles mandate collecting only data strictly required for educational administrative purposes.\nB. Sensitive personal data must be protected using appropriate administrative and technical controls.\nC. Publishing complete medical records and unredacted financial information of students on public notice boards is permitted under privacy norms.\nD. Access rights to sensitive records should be revoked immediately upon staff resignation or transfer.\nWhich of the statements given above are correct?",
+      "question_english": "Consider the following statements regarding institutional handling of student personal data:",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "Data minimization principles mandate collecting only data strictly required for educational administrative purposes.",
+        "Sensitive personal data must be protected using appropriate administrative and technical controls.",
+        "Publishing complete medical records and unredacted financial information of students on public notice boards is permitted under privacy norms.",
+        "Access rights to sensitive records should be revoked immediately upon staff resignation or transfer. Which of the statements given above are correct?"
       ],
       "correct_answer": "a",
       "explanation_english": "Institutional handling of student personal data requires strict adherence to privacy and security guidelines. Data minimization limits collection strictly to essential educational details, while robust technical controls safeguard sensitive identity records against unauthorized leaks. Access rights must be revoked immediately upon staff departure. However, publicly displaying unredacted medical or financial records violates statutory data privacy rights and constitutes a severe failure of data safeguards.",

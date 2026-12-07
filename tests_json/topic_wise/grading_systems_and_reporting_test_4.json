@@ -220,10 +220,10 @@
       "language": "bilingual",
       "question_english": "A student scores 65 in Math, 72 in Science, 80 in English, 60 in Social Science, and 85 in Language. If grades are assigned on an absolute scale, what will be the grades?",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "विकल्प ए",
+        "B, B, A, B, A",
+        "विकल्प सी",
+        "विकल्प डी"
       ],
       "correct_answer": "b",
       "explanation_english": "Applying the specified absolute grading scale—where scores from eighty to one hundred receive A, sixty to seventy-nine receive B, and forty to fifty-nine receive C—to the raw marks yields clear results. Scores of sixty-five and seventy-two receive grade B, eighty receives A, sixty receives B, and eighty-five receives A.",
@@ -361,10 +361,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "सूची I में रिपोर्ट कार्ड के शब्दों को सूची II में उनके सही विवरणों से मिलाएं:\nसूची I: (शब्द)\nP. ट्रांसक्रिप्ट\nQ. पोर्टफोलियो\nR. सुधारात्मक रिपोर्ट\nS. समग्र प्रगति कार्ड\nसूची II: (विवरण)",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "P-2, Q-4, R-1, S-3",
+        "P-4, Q-2, R-1, S-3",
+        "P-4, Q-1, R-3, S-2",
+        "P-3, Q-2, R-4, S-1"
       ],
       "option_labels": [
         "A",
@@ -377,10 +377,10 @@
       "language": "bilingual",
       "question_english": "Match the report card terms in List I with their correct descriptions in List II:\nList I: (Term)\nP. Transcript\nQ. Portfolio\nR. Remedial Report\nS. Holistic Progress Card\nList II: (Description)",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "P-2, Q-4, R-1, S-3",
+        "P-4, Q-2, R-1, S-3",
+        "P-4, Q-1, R-3, S-2",
+        "P-3, Q-2, R-4, S-1"
       ],
       "correct_answer": "a",
       "explanation_english": "Educational reporting instruments serve specialized evaluation purposes. Transcripts provide permanent records of courses and grades earned throughout academic programs. Portfolios display student growth over time through curated work samples. Remedial reports document targeted instructional interventions for learning gaps, while Holistic Progress Cards integrate multidimensional evaluations from students, peers, and teachers.",
@@ -435,45 +435,6 @@
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
-      "id": "45c75d9a-0c77-47f2-a697-86812ed52514",
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सह-शैक्षणिक गतिविधियों जैसे कार्य शिक्षा, कला का मूल्यांकन करने के लिए कौन सा ग्रेडिंग स्केल मानक है?",
-      "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Grading Systems and Reporting",
-      "subject": "Educational Policies & Measurement",
-      "language": "bilingual",
-      "question_english": "Which grading scale is standard for assessing coscholastic activities such as Work Education, Art?",
-      "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
-      ],
-      "correct_answer": "c",
-      "explanation_english": "Co-scholastic domains such as Work Education, Art Education, and Health and Physical Education focus on experiential learning, personal values, and practical skills. In secondary education, these areas are evaluated using a standard five-point grading scale based on descriptive learning indicators rather than rigid numerical marks, fostering qualitative feedback and holistic development.",
-      "explanation_hindi": "सही उत्तर (c) है। सह-शैक्षणिक क्षेत्रों जैसे कार्य शिक्षा, कला शिक्षा, और स्वास्थ्य और शारीरिक शिक्षा अनुभवात्मक सीखने, व्यक्तिगत मूल्यों, और व्यावहारिक कौशल पर केंद्रित होते हैं। माध्यमिक शिक्षा में, इन क्षेत्रों का मूल्यांकन एक मानक पांच-पॉइंट ग्रेडिंग स्केल का उपयोग करके किया जाता है जो वर्णनात्मक सीखने के संकेतकों पर आधारित होता है, कठोर संख्यात्मक अंकों के बजाय, गुणात्मक फीडबैक और समग्र विकास को बढ़ावा देता है।",
-      "topic": "Grading Systems and Reporting",
-      "difficulty": "easy",
-      "key_facts": [
-        "Co-scholastic activities are evaluated using a five-point scale.",
-        "Printed answer key: (c) 5-point scale.",
-        "Focus on experiential learning and personal values."
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
       "id": "4acfc30f-5f3a-4738-a81f-3ce3b58f03d6",
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "निम्नलिखित में से कौन सा एक\nपूर्णांक ग्रेडिंग मानदंड का उदाहरण है?",
@@ -517,10 +478,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "विद्यालय शिक्षा में अभिभावक-शिक्षक बैठकों (PTMs) के बारे में निम्नलिखित कथनों पर विचार करें:\nI. मेगा PTMs को अभिभावकों और शिक्षकों के बीच की खाई को पाटने के लिए प्रणालीगत स्तर पर आयोजित किया जा सकता है। \nII. PTMs केवल छात्रों के अनुशासनात्मक मुद्दों पर चर्चा करने के लिए होते हैं, न कि शैक्षणिक ग्रेड पर। \nIII. PTMs में रिपोर्टिंग का ध्यान",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "I and II only",
+        "II and III only",
+        "I and III only",
+        "I, II and III"
       ],
       "option_labels": [
         "A",
@@ -533,10 +494,10 @@
       "language": "bilingual",
       "question_english": "Consider the following statements about Parent-Teacher Meetings (PTMs) in school education:\nI. Mega PTMs can be organized at a systemic level to bridge the gap between parents and teachers.\nII. PTMs are strictly meant for discussing the disciplinary issues of the students, not academic grades.\nIII. Reporting in PTMs should focus on the",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "I and II only",
+        "II and III only",
+        "I and III only",
+        "I, II and III"
       ],
       "correct_answer": "c",
       "explanation_english": "Parent-Teacher Meetings serve as vital communication channels between home and school, providing opportunities to discuss holistic child development across academic, social, and emotional domains. Mega PTMs scale up community engagement. Focusing PTMs strictly on discipline is incorrect, as meetings must address balanced academic progress and collaborative growth strategies.",
@@ -557,10 +518,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दो कथन दिए गए हैं: एक को\nअसर्शन (A) के रूप में लेबल किया गया है\nऔर दूसरे को कारण (R) के रूप में लेबल किया गया है।",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "A और R दोनों सत्य हैं, और R, A की सही व्याख्या है।",
+        "A और R दोनों सत्य हैं, लेकिन R, A की सही व्याख्या नहीं है।",
+        "A सत्य है, लेकिन R असत्य है।",
+        "A असत्य है, लेकिन R सत्य है।"
       ],
       "option_labels": [
         "A",
@@ -573,10 +534,10 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is NOT the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
       ],
       "correct_answer": "a",
       "explanation_english": "The correct answer is that both A and R are true and R is the correct explanation. Relative grading is effective for competitive selection because it ranks individuals against peers. However, it is unsuitable for foundational primary education, which focuses on ensuring every child achieves essential competency standards in literacy and numeracy. Primary assessment emphasizes mastery of learning criteria rather than comparative peer ranking, supporting inclusive, non-punitive evaluation.",
@@ -666,45 +627,6 @@
         "Each band represents twelve point five percent.",
         "Printed answer key: (B) 12,500",
         "A2 grade is awarded to one-eighth of the candidates."
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
-      "id": "cda3dee6-9c6a-43d0-812e-ebd4559fdb83",
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "शैक्षणिक प्रक्रिया शुरू होने से पहले",
-      "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Grading Systems and Reporting",
-      "subject": "Educational Policies & Measurement",
-      "language": "bilingual",
-      "question_english": "Before the instructional process begins, what grading system is typically employed?",
-      "options_english": [
-        "Option A",
-        "Option B",
-        "Relative grading",
-        "Option D"
-      ],
-      "correct_answer": "c",
-      "explanation_english": "Relative grading evaluates student performance by comparing individual results against the overall performance of the peer cohort rather than fixed score benchmarks. When an examination is particularly difficult, assigning top grades to a fixed percentage of high performers ensures fair evaluation regardless of low absolute scores, maintaining consistent grade distributions across varying test conditions.",
-      "explanation_hindi": "सही उत्तर (c) है। सापेक्ष ग्रेडिंग छात्रों के प्रदर्शन का मूल्यांकन करती है, जिसमें व्यक्तिगत परिणामों की तुलना समग्र सहपाठी समूह के प्रदर्शन से की जाती है, न कि निश्चित स्कोर मानकों से। जब परीक्षा विशेष रूप से कठिन होती है, तो उच्च प्रदर्शन करने वाले छात्रों के एक निश्चित प्रतिशत को शीर्ष ग्रेड देना सुनिश्चित करता है कि मूल्यांकन निष्पक्ष हो, भले ही कुल स्कोर कम हो, विभिन्न परीक्षण स्थितियों में ग्रेड वितरण को स्थिर बनाए रखते हुए।",
-      "topic": "Grading Systems and Reporting",
-      "difficulty": "medium",
-      "key_facts": [
-        "Relative grading compares individual performance to peer performance.",
-        "It ensures fair evaluation in difficult examinations.",
-        "Printed answer key: (C) Relative grading"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

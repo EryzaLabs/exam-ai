@@ -127,10 +127,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दो कथन दिए गए हैं: एक को असर्शन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है। \nअसर्शन (A): स्कूल ईआरपी सिस्टम में स्वचालित शुल्क प्रबंधन मॉड्यूल राजस्व रिसाव और ऑडिट विसंगतियों को काफी कम करते हैं। \nकारण (R): स्वचालित शुल्क मॉड्यूल वास्तविक समय के डिजिटल लेनदेन लॉग बनाए रखते हैं, तात्कालिक रसीदें प्रदान करते हैं, और देर से शुल्क की गणना स्वचालित करते हैं।",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "A और R दोनों सत्य हैं, और R, A की सही व्याख्या है।",
+        "A और R दोनों सत्य हैं, लेकिन R, A की सही व्याख्या नहीं है।",
+        "A सत्य है, लेकिन R असत्य है।",
+        "A असत्य है, लेकिन R सत्य है।"
       ],
       "option_labels": [
         "A",
@@ -143,10 +143,10 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). \nAssertion (A): Automated Fee Management Modules in School ERP systems significantly reduce revenue leakage and audit discrepancies. \nReason (R): Automated fee modules maintain real-time digital transaction logs, provide instant receipts, and automate late fee calculations.",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is NOT the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
       ],
       "correct_answer": "a",
       "explanation_english": "The assertion that Automated Fee Management Modules in School ERP systems significantly reduce revenue leakage and audit discrepancies is supported by the reason that these modules maintain real-time digital transaction logs, provide instant receipts, and automate late fee calculations. This integration of technology not only enhances financial transparency but also ensures that schools can manage their finances more effectively, thereby reducing the risk of errors and discrepancies.",
@@ -201,46 +201,6 @@
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
-      "id": "33d598ff-e34c-4f61-8027-ab9f2d667a7d",
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "98. मूल्यांकन मंच में छात्र डेटा प्रसंस्करण के चरणों को तार्किक क्रम में व्यवस्थित करें:",
-      "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Digital Classrooms, LMS, and Online Assessment",
-      "subject": "Digital Literacy",
-      "language": "bilingual",
-      "question_english": "Arrange the stages of student data processing in an assessment platform in logical order:",
-      "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
-      ],
-      "correct_answer": "a",
-      "explanation_english": "Student data processing within a digital assessment platform proceeds through four structured operational phases. The workflow begins by capturing raw student response choices and submission timestamps during online exam execution. Next, automated scoring algorithms evaluate responses against pre-programmed answer keys. In the third phase, system analytics aggregate individual and cohort performance trends. Finally, consolidated performance dashboards and digital progress reports are generated for review.",
-      "explanation_hindi": "सही उत्तर (a) है। छात्र डेटा प्रसंस्करण एक डिजिटल मूल्यांकन मंच में चार संरचित संचालन चरणों के माध्यम से होता है। कार्यप्रवाह ऑनलाइन परीक्षा के निष्पादन के दौरान कच्चे छात्र प्रतिक्रिया विकल्पों और सबमिशन समय को कैप्चर करने से शुरू होता है। इसके बाद, स्वचालित स्कोरिंग एल्गोरिदम पूर्व-प्रोग्राम किए गए उत्तर कुंजी के खिलाफ प्रतिक्रियाओं का मूल्यांकन करते हैं। तीसरे चरण में, प्रणाली विश्लेषण व्यक्तिगत और समूह प्रदर्शन प्रवृत्तियों को एकत्र करता है। अंततः, समीक्षा के लिए समेकित प्रदर्शन डैशबोर्ड और डिजिटल प्रगति रिपोर्ट उत्पन्न की जाती हैं।",
-      "topic": "Digital Classrooms, LMS, and Online Assessment",
-      "difficulty": "medium",
-      "key_facts": [
-        "Digital assessment platforms process student data through structured phases.",
-        "Automated scoring algorithms are used for evaluating responses.",
-        "Performance dashboards provide insights into student progress.",
-        "Printed answer key: (A) 1 → 2 → 3 → 4"
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
       "id": "a17e5f37-2129-4a47-ab86-389aabc21494",
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "UDISe+ डेटा समग्र शिक्षा योजना के तहत नीति योजना और संसाधन आवंटन का समर्थन कैसे करता है?",
@@ -275,45 +235,6 @@
         "UDISE+ provides data for informed decision-making in education.",
         "It helps identify gaps in educational resources and outcomes.",
         "Printed answer key: (D) By providing objective gap data to guide Annual Work Plan and Budget grants."
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
-      "id": "9aec1a8b-74c3-4ad7-ba51-95f49808b49e",
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "16. स्कूल स्टाफ के लिए पारंपरिक रजिस्टर-आधारित उपस्थिति के मुकाबले बायोमेट्रिक उपस्थिति प्रबंधन का प्राथमिक लाभ क्या है?\n(1) यह स्वचालित वार्षिक पदोन्नति की गारंटी देता है।",
-      "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Digital Classrooms, LMS, and Online Assessment",
-      "subject": "Digital Literacy",
-      "language": "bilingual",
-      "question_english": "16. What primary advantage does biometric attendance management offer over traditional register-based attendance for school staff?\n(1) It guarantees automatic annual promotion.",
-      "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
-      ],
-      "correct_answer": "b",
-      "explanation_english": "The primary advantage of biometric attendance management is its ability to accurately track attendance without the errors associated with manual entry. This system enhances accountability and reduces instances of proxy attendance. Furthermore, it provides real-time data that can be used for administrative purposes, ensuring that attendance records are reliable and up-to-date.",
-      "explanation_hindi": "सही उत्तर (b) है। बायोमेट्रिक उपस्थिति प्रबंधन का प्राथमिक लाभ यह है कि यह मैन्युअल प्रविष्टियों से संबंधित त्रुटियों के बिना उपस्थिति को सटीकता से ट्रैक करता है। यह प्रणाली जवाबदेही को बढ़ाती है और प्रॉक्सी उपस्थिति के मामलों को कम करती है। इसके अलावा, यह वास्तविक समय के डेटा प्रदान करती है जिसका उपयोग प्रशासनिक उद्देश्यों के लिए किया जा सकता है, यह सुनिश्चित करते हुए कि उपस्थिति रिकॉर्ड विश्वसनीय और अद्यतन हैं।",
-      "topic": "Digital Classrooms, LMS, and Online Assessment",
-      "difficulty": "medium",
-      "key_facts": [
-        "Biometric attendance systems enhance accuracy in tracking attendance.",
-        "They reduce errors associated with manual attendance systems.",
-        "Printed answer key: (B) Comparing submission text against databases"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

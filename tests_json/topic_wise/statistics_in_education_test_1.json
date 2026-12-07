@@ -125,10 +125,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "Z-स्कोर के बारे में निम्नलिखित कथनों पर विचार करें:\nI. Z-स्कोर वितरण का औसत हमेशा",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "I and III only",
+        "I and II only",
+        "II and III only",
+        "I, II and III"
       ],
       "option_labels": [
         "A",
@@ -141,10 +141,10 @@
       "language": "bilingual",
       "question_english": "Consider the following statements about Z-scores:\nI. The mean of a Z-score distribution is always",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "I and III only",
+        "I and II only",
+        "II and III only",
+        "I, II and III"
       ],
       "correct_answer": "b",
       "explanation_english": "Converting raw scores to standardized Z-scores rescales the original distribution to a standardized mean of 0 and a standard deviation of 1. Z-scores take positive values for scores above the mean and negative values for scores below the mean, retaining negative numbers whenever a raw score falls below the average. This means that the mean of the Z-score distribution is always 0, which is a fundamental property of Z-scores.",
@@ -259,7 +259,7 @@
         "Easy, yet effective at separating top students from others",
         "Too difficult overall and structurally poorly constructed for testing",
         "Completely statistically invalid for measuring",
-        "Other options"
+        "अन्य विकल्प"
       ],
       "correct_answer": "a",
       "explanation_english": "A low difficulty index value indicates that a large proportion of students answered an item correctly, signifying an easy test question. Coupled with a high item discrimination index, it demonstrates that despite overall high pass rates, the item successfully distinguished high-performing examinees from lower-performing examinees within the overall group. This combination suggests that the test is effective in assessing student performance despite its ease.",
@@ -623,44 +623,6 @@
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
-      "id": "78f8f2bc-0187-4e45-a193-39a1fd4eb589",
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "समूहित आवृत्ति वितरण के औसत की गणना करते समय\nमान्य मान (संक्षिप्त) का उपयोग करते हुए",
-      "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Statistics in Education",
-      "subject": "Educational Policies & Measurement",
-      "language": "bilingual",
-      "question_english": "In calculating the Mean of a grouped frequency distribution using the Assumed Mean (short-cut)",
-      "options_english": [
-        "Midpoint deviation from assumed mean in class units",
-        "Option B",
-        "Option C",
-        "Option D"
-      ],
-      "correct_answer": "a",
-      "explanation_english": "The correct answer is a. In the shortcut method for calculating the arithmetic mean of grouped data, the symbol d represents the step deviation of a class midpoint from the assumed mean expressed in class interval units. Dividing absolute raw score deviations by the class width simplifies computation while retaining mathematical precision across large frequency tables.",
-      "explanation_hindi": "सही उत्तर (a) है। समूहित डेटा के अंकगणितीय औसत की गणना के लिए संक्षिप्त विधि में, प्रतीक d कक्षा के मध्य बिंदु से मान्य मान के चरण विचलन का प्रतिनिधित्व करता है, जिसे कक्षा अंतराल इकाइयों में व्यक्त किया जाता है। कच्चे स्कोर के विचलनों को कक्षा की चौड़ाई से विभाजित करना गणना को सरल बनाता है जबकि बड़े आवृत्ति तालिकाओं में गणितीय सटीकता बनाए रखता है।",
-      "topic": "Statistics in Education",
-      "difficulty": "easy",
-      "key_facts": [
-        "The shortcut method simplifies the calculation of the mean.",
-        "Printed answer key: (A) Midpoint deviation from assumed mean in class units"
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
       "id": "81d8f692-4bb4-4024-bcc8-e784ba81cb38",
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "ग्रेडिंग प्रणाली के आलोचकों द्वारा अक्सर बताए जाने वाले एक प्रमुख नुकसान क्या है?",
@@ -703,10 +665,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "परीक्षा की विश्वसनीयता और सांख्यिकीय विश्लेषण के संबंध में निम्नलिखित कथनों पर विचार करें:\nI. विश्वसनीयता अक्सर सहसंबंध का उपयोग करके मापी जाती है",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "I and II only",
+        "I, III, and IV only",
+        "I and III only",
+        "II and III only"
       ],
       "option_labels": [
         "A",
@@ -719,10 +681,10 @@
       "language": "bilingual",
       "question_english": "Consider the following statements regarding test\nreliability and statistical analysis:\nI. Reliability is often measured using correlation",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "I and II only",
+        "I, III, and IV only",
+        "I and III only",
+        "II and III only"
       ],
       "correct_answer": "b",
       "explanation_english": "Test reliability is evaluated using correlation\ncoefficients, such as Pearson's r, in methods like\nCronbach's alpha. These coefficients provide a measure of the consistency of test scores across different administrations. Statements I, III, and IV are correct as they reflect the various aspects of reliability assessment.",

@@ -709,10 +709,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "सूची I को सूची II के साथ मिलाएं:\nसूची I: (स्प्रेडशीट त्रुटि)\nP. #####\nQ. #REF!\nR. #NAME?\nS. #VALUE!\nसूची II: (आधारभूत कारण)\nI. कॉलम चौड़ाई प्रारूपित संख्या को प्रदर्शित करने के लिए बहुत संकीर्ण है\nII. सेल संदर्भ अमान्य है क्योंकि सेल को हटा दिया गया था\n\nU",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "P-I, Q-II, R-III, S-IV",
+        "P-II, Q-I, R-III, S-IV",
+        "P-II, Q-III, R-IV, S-I",
+        "P-IV, Q-I, R-II, S-III"
       ],
       "option_labels": [
         "A",
@@ -725,10 +725,10 @@
       "language": "bilingual",
       "question_english": "Match List I with List II:\nList I: (Spreadsheet Error)\nP. #####\nQ. #REF!\nR. #NAME?\nS. #VALUE!\nList II: (Underlying Cause)\nI. Column width is too narrow to display the formatted number\nII. Cell reference is invalid because cell was deleted\n\nU",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "P-I, Q-II, R-III, S-IV",
+        "P-II, Q-I, R-III, S-IV",
+        "P-II, Q-III, R-IV, S-I",
+        "P-IV, Q-I, R-II, S-III"
       ],
       "correct_answer": "a",
       "explanation_english": "Spreadsheet error codes provide specific diagnostic indications regarding underlying calculation or structural failures. The error ##### signifies insufficient column width to display formatted numerical values. #REF! indicates an invalid cell reference resulting from deleted cells. #NAME? points to an unrecognized function name or spelling error within a formula. Finally, #VALUE! appears when a formula encounters inappropriate data types during evaluation.",
@@ -937,44 +937,6 @@
       ],
       "ai_processed": true,
       "processed_at": "2026-10-26T00:00:00.000+00:00"
-    },
-    {
-      "id": "e8b68799-a66c-4ee9-97f2-52abc7e6b171",
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "23. संविधान के अनुच्छेद 243G के तहत,\nग्राम पंचायतों को राज्य विधानमंडल द्वारा\nनिम्नलिखित शक्तियाँ प्रदान की गई हैं:\n(1) आर्थिक विकास और सामाजिक न्याय के लिए योजनाएँ",
-      "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Constitution and Fundamental Framework",
-      "subject": "General Knowledge",
-      "language": "bilingual",
-      "question_english": "23. According to Article 243G of the Constitution, Gram Panchayats are granted powers by the State Legislature regarding:\n(1) Plans for economic development and social justice",
-      "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
-      ],
-      "correct_answer": "c",
-      "explanation_english": "The correct answer is option C, which refers to the powers granted to Gram Panchayats under Article 243G of the Constitution. This article empowers the State Legislature to confer powers upon Gram Panchayats to prepare plans for economic development and social justice, thereby enabling local self-governance and community participation in developmental activities.",
-      "explanation_hindi": "सही उत्तर (c) है। अनुच्छेद 243G के तहत ग्राम पंचायतों को आर्थिक विकास और सामाजिक न्याय के लिए योजनाएँ बनाने की शक्तियाँ प्रदान की गई हैं। यह स्थानीय स्वशासन को सशक्त बनाता है और विकासात्मक गतिविधियों में समुदाय की भागीदारी को बढ़ावा देता है।",
-      "topic": "Constitution and Fundamental Framework",
-      "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (C) Option C",
-        "Answer explanation extracted from supplied reference material: Article 243G empowers Gram Panchayats for economic and social planning."
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
       "id": "5f97bf0b-2ead-466a-92b6-1b1331c2b90f",
@@ -3110,82 +3072,6 @@
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
-      "id": "02a3003a-682c-4b40-9461-16b62ec92cc8",
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "78. निम्नलिखित अल्पकालिक मनी मार्केट उपकरणों को उनके अधिकतम सामान्य परिपक्वता अवधि के आधार पर सबसे छोटे से सबसे लंबे तक व्यवस्थित करें:",
-      "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Banking, Finance, and Fiscal Policy",
-      "subject": "General Knowledge",
-      "language": "bilingual",
-      "question_english": "78. Arrange the following short-term money market instruments based on their maximum typical maturity period from shortest to longest:",
-      "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
-      ],
-      "correct_answer": "a",
-      "explanation_english": "Short-term money market instruments are structured according to specific operational maturity windows. Call Money represents overnight lending for a single day. Notice Money covers short-term interbank borrowings spanning two to fourteen days. Commercial Paper provides short-term corporate debt financing with maturity periods ranging from seven days up to one full year, demonstrating a progressive increase in operational instrument maturity.",
-      "explanation_hindi": "सही उत्तर (a) है। अल्पकालिक मनी मार्केट उपकरणों को उनकी परिपक्वता अवधि के अनुसार वर्गीकृत किया जाता है। कॉल मनी एक दिन के लिए रातोंरात उधारी का प्रतिनिधित्व करता है। नोटिस मनी दो से चौदह दिनों के बीच की अल्पकालिक अंतर-बैंक उधारी को कवर करता है। वाणिज्यिक पत्र सात दिनों से लेकर एक वर्ष तक की परिपक्वता अवधि के साथ अल्पकालिक कॉर्पोरेट ऋण वित्तपोषण प्रदान करता है, जो परिचालन उपकरण की परिपक्वता में प्रगतिशील वृद्धि को दर्शाता है।",
-      "topic": "Banking, Finance, and Fiscal Policy",
-      "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (A) Option A",
-        "Answer explanation extracted from supplied reference material: Short-term money market instruments are structured according to specific operational maturity windows."
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
-      "id": "23a3ae26-cdfd-4f88-8a2d-beee1c8f8f8b",
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "49. प्रश्न पाठ्यक्रम से निकाला गया है: भारतीय अर्थव्यवस्था की मूल आर्थिक अवधारणाएँ और संरचना।",
-      "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "GDP डिफ्लेटर"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Basic Economic Concepts and Structure of the Indian Economy",
-      "subject": "General Knowledge",
-      "language": "bilingual",
-      "question_english": "49. This question is extracted from the Basic Economic Concepts and Structure of the Indian Economy.",
-      "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "GDP Deflator"
-      ],
-      "correct_answer": "d",
-      "explanation_english": "The GDP Deflator is a comprehensive price index that measures the average level of prices for all final goods and services produced within an economy. It is calculated as the ratio of Nominal GDP at current market prices to Real GDP at constant base-year prices, multiplied by 100. Unlike consumer price indices, the GDP Deflator encompasses all domestically produced goods without fixed basket limitations.",
-      "explanation_hindi": "सही उत्तर (d) है। GDP डिफ्लेटर एक व्यापक मूल्य सूचकांक है जो किसी अर्थव्यवस्था में उत्पादित सभी अंतिम वस्तुओं और सेवाओं के लिए औसत मूल्य स्तर को मापता है। इसे वर्तमान बाजार मूल्यों पर नाममात्र GDP और स्थिर आधार वर्ष मूल्यों पर वास्तविक GDP के अनुपात के रूप में गणना किया जाता है, जिसे 100 से गुणा किया जाता है। उपभोक्ता मूल्य सूचकांकों के विपरीत, GDP डिफ्लेटर सभी घरेलू उत्पादित वस्तुओं को बिना निश्चित बास्केट सीमाओं के शामिल करता है।",
-      "topic": "Basic Economic Concepts and Structure of the Indian Economy",
-      "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (B) GDP Deflator",
-        "Answer explanation extracted from supplied reference material: The GDP Deflator is a comprehensive price index measuring the average level of prices for all final goods and services produced within an economy."
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
       "id": "45a7aace-7b01-48f3-b8ac-f8c5df7fcd5e",
       "created_at": "2026-10-26T00:00:00.000+00:00",
       "question_hindi": "नेतृत्व का कौन सा सिद्धांत मौलिक रूप से यह प्रस्तावित करता है कि कोई एक \"सर्वश्रेष्ठ\" नेतृत्व शैली नहीं है और प्रभावी नेतृत्व इस पर निर्भर करता है कि नेता की शैली को विशिष्ट संदर्भ या पर्यावरणीय चर के साथ मिलाया जाए?",
@@ -3336,45 +3222,6 @@
       ],
       "ai_processed": true,
       "processed_at": "2026-10-20T19:00:00.000+00:00"
-    },
-    {
-      "id": "63a0a2f8-7e9e-47ad-a6aa-924b19c89d09",
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "अनुशासनात्मक कार्यवाही के दौरान जांच अधिकारी (IO) की भूमिका को निम्नलिखित में से कौन सा सबसे अच्छा वर्णन करता है?\n(अ) अनुशासनात्मक प्राधिकरण की ओर से तर्क प्रस्तुत करने वाले सक्रिय अभियोजक के रूप में कार्य करना।",
-      "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; CCS CCA Rules 1965",
-      "subject": "Financial Administration and Office Procedure",
-      "language": "bilingual",
-      "question_english": "Which of the following best describes the role of an Inquiry Officer (IO) during disciplinary proceedings?\n(A) To act as an active prosecutor presenting arguments solely on behalf of the Disciplinary Authority.",
-      "options_english": [
-        "Option A",
-        "An impartial fact-finder who evaluates",
-        "Option C",
-        "Option D"
-      ],
-      "correct_answer": "b",
-      "explanation_english": "The Inquiry Officer acts as an independent quasi-judicial fact-finder. Their role is to record evidence objectively, conduct inquiry proceedings fairly, evaluate prosecution and defense arguments, and record logical findings on whether each article of charge is proved or not, without acting as a prosecutor or punishment authority.",
-      "explanation_hindi": "सही उत्तर (b) है। जांच अधिकारी एक स्वतंत्र अर्ध-न्यायिक तथ्य-खोजक के रूप में कार्य करता है। उनकी भूमिका साक्ष्य को वस्तुनिष्ठ रूप से रिकॉर्ड करना, जांच की कार्यवाही को निष्पक्षता से संचालित करना, अभियोजन और बचाव के तर्कों का मूल्यांकन करना, और यह रिकॉर्ड करना है कि क्या प्रत्येक आरोप का लेख सिद्ध होता है या नहीं, बिना अभियोजक या दंड प्राधिकरण के रूप में कार्य किए।",
-      "topic": "CCS CCA Rules 1965",
-      "difficulty": "medium",
-      "key_facts": [
-        "The Inquiry Officer evaluates evidence impartially.",
-        "They do not act as a prosecutor or punishment authority.",
-        "Printed answer key: (B) An impartial fact-finder who evaluates"
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
       "id": "5ce821b6-81f7-4def-936a-c117d08f40bc",
@@ -4265,44 +4112,6 @@
         "Online payment transactions involve multiple steps for security and verification.",
         "Payment gateways play a crucial role in routing requests to banks.",
         "Printed answer key: (A) A, C, D, B"
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
-      "id": "d5bcb706-214d-4cc2-96ab-3aded905fefd",
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "31. एक स्कूल के डिजिटल स्टेकहोल्डर संचार प्लेटफ़ॉर्म की प्रभावशीलता की निगरानी के लिए सबसे उपयुक्त प्रमुख प्रदर्शन संकेतक (KPI) कौन सा है?\n(1) पोर्टल उपयोगकर्ता लॉगिन आवृत्ति, आधिकारिक नोटिसों के ओपन रेट, और प्रस्तुत डिजिटल प्रश्नों के लिए त्वरित समाधान समय",
-      "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Digital School Governance and Stakeholder Communication",
-      "subject": "Digital Literacy",
-      "language": "bilingual",
-      "question_english": "Which Key Performance Indicator (KPI) is most suitable for monitoring the effectiveness of a school’s digital stakeholder communication platform?\n(1) Portal user login frequency, open rates of official notices, and prompt resolution times for submitted digital queries",
-      "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
-      ],
-      "correct_answer": "a",
-      "explanation_english": "Evaluating the operational performance of a school’s digital communication platform relies on actionable Key Performance Indicators. Suitable indicators include tracking user login frequency, message open rates, delivery success metrics, and average response times for digital parent inquiries. Monitoring these quantitative metrics provides school leadership with objective data on stakeholder engagement levels, platform accessibility, communication efficiency, and areas requiring administrative refinement or user technical support.",
-      "explanation_hindi": "सही उत्तर (a) है। एक स्कूल के डिजिटल संचार प्लेटफ़ॉर्म के संचालन प्रदर्शन का मूल्यांकन कार्यात्मक प्रमुख प्रदर्शन संकेतकों पर निर्भर करता है। उपयुक्त संकेतकों में उपयोगकर्ता लॉगिन आवृत्ति, संदेश ओपन रेट, वितरण सफलता मेट्रिक्स, और डिजिटल माता-पिता की पूछताछ के लिए औसत प्रतिक्रिया समय को ट्रैक करना शामिल है। इन मात्रात्मक मेट्रिक्स की निगरानी स्कूल नेतृत्व को स्टेकहोल्डर सहभागिता स्तरों, प्लेटफ़ॉर्म की पहुंच, संचार दक्षता, और प्रशासनिक सुधार या उपयोगकर्ता तकनीकी सहायता की आवश्यकता वाले क्षेत्रों पर वस्तुनिष्ठ डेटा प्रदान करती है।",
-      "topic": "Digital School Governance and Stakeholder Communication",
-      "difficulty": "medium",
-      "key_facts": [
-        "उपयुक्त संकेतकों में उपयोगकर्ता लॉगिन आवृत्ति, संदेश ओपन रेट, और डिजिटल माता-पिता की पूछताछ के लिए औसत प्रतिक्रिया समय शामिल हैं।",
-        "Printed answer key: (A) Option A"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

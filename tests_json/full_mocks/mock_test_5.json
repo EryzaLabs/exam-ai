@@ -587,12 +587,12 @@
     {
       "id": "27976bba-be18-4403-8d19-8e4874b6632c",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "82. एक संस्थागत वाई-फाई नेटवर्क को सुरक्षित करने के लिए निम्नलिखित सुरक्षा उपायों पर विचार करें:\nA. नेटवर्क नाम को आकस्मिक खोज से छिपाने के लिए SSID प्रसारण को बंद करना।\nB. व्यक्तिगत उपयोगकर्ता प्रमाणपत्रों के साथ WPA3 एंटरप्राइज प्रमाणीकरण लागू करना।\nC. राउटर हार्डवेयर पर डिफ़ॉल्ट व्यवस्थापक पासवर्ड को अपरिवर्तित छोड़ना।\nD. अतिथि वाई-फाई नेटवर्क को प्राथमिक प्रशासनिक नेटवर्क VLAN से अलग करना।\nउपरोक्त में से कौन से उपाय मान्य हैं?",
+      "question_hindi": "82. एक संस्थागत वाई-फाई नेटवर्क को सुरक्षित करने के लिए निम्नलिखित सुरक्षा उपायों पर विचार करें:",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "नेटवर्क नाम को आकस्मिक खोज से छिपाने के लिए SSID प्रसारण को बंद करना।",
+        "व्यक्तिगत उपयोगकर्ता प्रमाणपत्रों के साथ WPA3 एंटरप्राइज प्रमाणीकरण लागू करना।",
+        "राउटर हार्डवेयर पर डिफ़ॉल्ट व्यवस्थापक पासवर्ड को अपरिवर्तित छोड़ना।",
+        "अतिथि वाई-फाई नेटवर्क को प्राथमिक प्रशासनिक नेटवर्क VLAN से अलग करना। उपरोक्त में से कौन से उपाय मान्य हैं?"
       ],
       "option_labels": [
         "A",
@@ -603,12 +603,12 @@
       "source": "AI-generated from supplied reference material; Cybersecurity and Data Protection",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Consider the following security measures for securing an institutional Wi-Fi network:\nA. Disabling SSID broadcast to conceal network name from casual discovery.\nB. Implementing WPA3 Enterprise authentication with individual user credentials.\nC. Leaving the default administrator password on the router hardware unchanged.\nD. Isolating the guest Wi-Fi network from the primary administrative network VLAN.\nWhich of the measures given above are valid?",
+      "question_english": "Consider the following security measures for securing an institutional Wi-Fi network:",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "Disabling SSID broadcast to conceal network name from casual discovery.",
+        "Implementing WPA3 Enterprise authentication with individual user credentials.",
+        "Leaving the default administrator password on the router hardware unchanged.",
+        "Isolating the guest Wi-Fi network from the primary administrative network VLAN. Which of the measures given above are valid?"
       ],
       "correct_answer": "a",
       "explanation_english": "Securing institutional wireless networks requires combining technical access controls and network segmentation strategies. Valid security measures include disabling SSID broadcast to hide network names, deploying WPA3 Enterprise authentication for individual credentials, and isolating guest Wi-Fi networks using VLAN segmentation. Leaving default router administrator passwords unchanged represents a critical operational vulnerability, allowing unauthorized actors to compromise router configurations effortlessly.",
@@ -1439,44 +1439,6 @@
         "They outline targeted interventions for improvement.",
         "Public shaming is detrimental to student self-esteem.",
         "Printed answer key: (B) I and II only"
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
-      "id": "b1eb36f9-ebba-4b72-a672-18d1a494be3f",
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "20. हैदराबाद में स्थित सालार जंग संग्रहालय के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. इसे 1951 में दीवान देवदी महल में जनता के लिए खोला गया था, इसके बाद इसे वर्तमान भवन में स्थानांतरित किया गया। \nB. इसके अधिकांश प्रमुख कला संग्रह मीर यूसुफ अली खान द्वारा एकत्र किए गए थे, जिन्हें सालार जंग III के नाम से जाना जाता है। \nC. विश्व प्रसिद्ध संगमरमर की मूर्ति 'वील्ड रेबेका' जो जियोवानी मारिया बेंजोनी द्वारा बनाई गई है।",
-      "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Heritage, Monuments, Crafts, and Festivals",
-      "subject": "General Knowledge",
-      "language": "bilingual",
-      "question_english": "20. Evaluate the following statements regarding the Salar Jung Museum located in Hyderabad:\nA. It was opened to the public in 1951 at the Dewan Devdi palace before being relocated to its current building.\nB. Most of its major art collections were assembled by Mir Yousuf Ali Khan, known as Salar Jung III.\nC. The world-famous marble sculpture ‘Veiled Rebecca’ was created by Giovanni Maria Benzoni.",
-      "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
-      ],
-      "correct_answer": "d",
-      "explanation_english": "All four statements regarding the Salar Jung Museum in Hyderabad are factual. Opened to the public in 1951 at Dewan Devdi palace before moving to Dar-ul-Shifa, its vast art collection was predominantly assembled by Mir Yousuf Ali Khan, Salar Jung III. It houses world-renowned masterpieces like Giovanni Maria Benzoni’s ‘Veiled Rebecca’ marble statue and is governed as an Institution of National Importance by Act of Parliament.",
-      "explanation_hindi": "सही उत्तर (d) है। हैदराबाद के सालार जंग संग्रहालय के संबंध में चारों कथन तथ्यात्मक हैं। इसे 1951 में दीवान देवदी महल में जनता के लिए खोला गया था, इसके बाद इसे दर-उल-शिफा में स्थानांतरित किया गया। इसका विशाल कला संग्रह मुख्य रूप से मीर यूसुफ अली खान, सालार जंग III द्वारा एकत्र किया गया था। यह जियोवानी मारिया बेंजोनी की 'वील्ड रेबेका' संगमरमर की मूर्ति जैसी विश्व प्रसिद्ध कृतियों का घर है और इसे संसद के अधिनियम द्वारा राष्ट्रीय महत्व के संस्थान के रूप में संचालित किया जाता है।",
-      "topic": "Heritage, Monuments, Crafts, and Festivals",
-      "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (D) A, B, C and D",
-        "Answer explanation extracted from supplied reference material: All four statements regarding the Salar Jung Museum are factual."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -3226,12 +3188,12 @@
     {
       "id": "654e2539-e4b6-4f68-affc-3f44fda6fadf",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "छात्र डेटा गोपनीयता और डिजिटल स्कूल पोर्टलों में सुरक्षा के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. छात्र व्यक्तिगत पहचान योग्य जानकारी (PII) को अनधिकृत प्रकटीकरण से सुरक्षित रखा जाना चाहिए।\nB. डेटा सुरक्षा सिद्धांतों के अनुसार केवल वही डेटा एकत्र करना आवश्यक है जो निर्दिष्ट शैक्षणिक उद्देश्यों के लिए आवश्यक है।\nC. पारदर्शिता के लिए खुले वेबसाइटों पर छात्र के व्यक्तिगत विवरण जैसे घर का पता और आधार नंबरों का सार्वजनिक प्रदर्शन प्रोत्साहित किया जाता है।\nD. एक्सेस लॉग को संवेदनशील छात्र रिकॉर्ड तक उपयोगकर्ता पहुंच को रिकॉर्ड करना चाहिए।",
+      "question_hindi": "छात्र डेटा गोपनीयता और डिजिटल स्कूल पोर्टलों में सुरक्षा के संबंध में निम्नलिखित कथनों पर विचार करें:",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "छात्र व्यक्तिगत पहचान योग्य जानकारी (PII) को अनधिकृत प्रकटीकरण से सुरक्षित रखा जाना चाहिए।",
+        "डेटा सुरक्षा सिद्धांतों के अनुसार केवल वही डेटा एकत्र करना आवश्यक है जो निर्दिष्ट शैक्षणिक उद्देश्यों के लिए आवश्यक है।",
+        "पारदर्शिता के लिए खुले वेबसाइटों पर छात्र के व्यक्तिगत विवरण जैसे घर का पता और आधार नंबरों का सार्वजनिक प्रदर्शन प्रोत्साहित किया जाता है।",
+        "एक्सेस लॉग को संवेदनशील छात्र रिकॉर्ड तक उपयोगकर्ता पहुंच को रिकॉर्ड करना चाहिए।"
       ],
       "option_labels": [
         "A",
@@ -3242,12 +3204,12 @@
       "source": "AI-generated from supplied reference material; School Data Management and Information Systems",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Consider the following statements regarding student data privacy and protection in digital school portals:\nA. Student Personally Identifiable Information (PII) must be protected against unauthorized disclosure.\nB. Data protection principles require collecting only data that is necessary for specified educational purposes.\nC. Public display of complete personal student details including home address and Aadhaar numbers on open websites is encouraged for transparency.\nD. Access logs must record user access to sensitive student records.",
+      "question_english": "Consider the following statements regarding student data privacy and protection in digital school portals:",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "Student Personally Identifiable Information (PII) must be protected against unauthorized disclosure.",
+        "Data protection principles require collecting only data that is necessary for specified educational purposes.",
+        "Public display of complete personal student details including home address and Aadhaar numbers on open websites is encouraged for transparency.",
+        "Access logs must record user access to sensitive student records."
       ],
       "correct_answer": "a",
       "explanation_english": "Protecting student data privacy requires adherence to key information security standards. Personally Identifiable Information, including unique identity numbers and home addresses, must be safeguarded against unauthorized disclosure. System rules mandate collecting only data necessary for explicit educational functions. Additionally, access logs must track interactions with sensitive records. Publishing private student information on open web portals violates compliance norms.",

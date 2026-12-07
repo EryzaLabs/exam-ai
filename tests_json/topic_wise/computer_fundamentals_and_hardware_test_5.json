@@ -482,12 +482,12 @@
     {
       "id": "24c2b550-ac33-4a4b-b052-384485a43b47",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूची I को सूची II के साथ मिलाएं। \nसूची I: (पोर्ट / इंटरफेस) \nA. एचडीएमआई \nB. ईथरनेट (RJ-45) \nC. VGA \nD. यूएसबी \nसूची II: (प्राथमिक कार्य) \nI. उच्च-परिभाषा डिजिटल वीडियो और ऑडियो ट्रांसमिशन",
+      "question_hindi": "सूची I को सूची II के साथ मिलाएं। \nसूची I: (पोर्ट / इंटरफेस)",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "एचडीएमआई",
+        "ईथरनेट (RJ-45)",
+        "VGA",
+        "यूएसबी सूची II: (प्राथमिक कार्य) I. उच्च-परिभाषा डिजिटल वीडियो और ऑडियो ट्रांसमिशन"
       ],
       "option_labels": [
         "A",
@@ -498,12 +498,12 @@
       "source": "AI-generated from supplied reference material; Computer Fundamentals and Hardware",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Match List I with List II.\nList I: (Port / Interface)\nA. HDMI\nB. Ethernet (RJ-45)\nC. VGA\nD. USB\nList II: (Primary Function)\nI. High-Definition digital video and audio transmission",
+      "question_english": "Match List I with List II.\nList I: (Port / Interface)",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "HDMI",
+        "Ethernet (RJ-45)",
+        "VGA",
+        "USB List II: (Primary Function) I. High-Definition digital video and audio transmission"
       ],
       "correct_answer": "a",
       "explanation_english": "Computer peripheral interfaces serve distinct functional roles. HDMI transfers high-definition digital video and multi-channel audio through a single cable connection. Ethernet ports using RJ-45 connectors establish wired local area network connectivity. VGA interfaces transmit legacy analog video signals to display monitors. Universal Serial Bus ports provide standardized, hot-swappable connectivity for transferring data and supplying electrical power to peripherals.",
@@ -553,45 +553,6 @@
         "PPM (Pages Per Minute) is a key performance metric for printers.",
         "Higher PPM indicates faster printing capabilities.",
         "Printed answer key: (B) PPM (Pages Per Minute)"
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
-      "id": "e94b881d-e17c-47fc-bb12-e58190e2cafd",
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "कंप्यूटर चेसिस के अंदर अत्यधिक धूल जमा होने से मुख्य रूप से किस हार्डवेयर जोखिम का सामना करना पड़ता है?\n(1) प्राथमिक सिस्टम RAM बस बैंडविड्थ का अनियंत्रित भौतिक विस्तार और गतिशील वृद्धि।",
-      "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Computer Fundamentals and Hardware",
-      "subject": "Digital Literacy",
-      "language": "bilingual",
-      "question_english": "Excessive dust accumulation inside a computer chassis leads primarily to which hardware risk?\nUncontrolled physical expansion and dynamic increase of primary system RAM bus bandwidth.",
-      "options_english": [
-        "Option A",
-        "Option B",
-        "Overheating due to blocked airflow, causing",
-        "Option D"
-      ],
-      "correct_answer": "c",
-      "explanation_english": "Excessive dust accumulation inside a desktop computer chassis poses significant hardware risks by coating internal cooling fan blades, blocking ventilation mesh grilles, and insulating heatsink fins. This physical obstruction severely restricts cooling airflow across microprocessors, leading to rapid thermal heat buildup. Elevated operational temperatures trigger automatic CPU thermal throttling, reducing processing clock speeds to prevent catastrophic permanent hardware damage.",
-      "explanation_hindi": "सही उत्तर (c) है। कंप्यूटर चेसिस के अंदर अत्यधिक धूल जमा होना आंतरिक कूलिंग फैन ब्लेड्स को ढक देता है, वेंटिलेशन ग्रिल्स को अवरुद्ध करता है और हीटसिंक फिन्स को इंसुलेट करता है। यह भौतिक अवरोध माइक्रोप्रोसेसर के चारों ओर कूलिंग एयरफ्लो को गंभीर रूप से सीमित करता है, जिससे तेजी से थर्मल हीट का निर्माण होता है। बढ़ी हुई संचालन तापमान स्वचालित CPU थर्मल थ्रॉटलिंग को सक्रिय करता है, जिससे प्रसंस्करण घड़ी की गति को कम किया जाता है ताकि स्थायी हार्डवेयर क्षति से बचा जा सके।",
-      "topic": "Computer Fundamentals and Hardware",
-      "difficulty": "medium",
-      "key_facts": [
-        "Excessive dust can block airflow and cause overheating.",
-        "Thermal throttling is a protective mechanism for CPUs.",
-        "Printed answer key: (C) Overheating due to blocked airflow, causing"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

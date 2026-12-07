@@ -238,10 +238,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "22. नीचे दो कथन दिए गए हैं: एक को\nAssertion (A) और दूसरे को Reason (R) के रूप में\nलेबल किया गया है।\nAssertion (A): एंटीबायोटिक्स बैक्टीरियल संक्रमणों के\nइलाज में प्रभावी हैं लेकिन वायरल संक्रमणों के\nखिलाफ अप्रभावी हैं।",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "A और R दोनों सत्य हैं, और R, A की सही व्याख्या है।",
+        "A और R दोनों सत्य हैं, लेकिन R, A की सही व्याख्या नहीं है।",
+        "A सत्य है, लेकिन R असत्य है।",
+        "A असत्य है, लेकिन R सत्य है।"
       ],
       "option_labels": [
         "A",
@@ -254,10 +254,10 @@
       "language": "bilingual",
       "question_english": "22. Given below are two statements: one is labelled\nas Assertion (A) and the other is labelled as\nReason (R).\nAssertion (A): Antibiotics are effective in treating\nbacterial infections but ineffective against viral\ninfections.",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is NOT the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
       ],
       "correct_answer": "a",
       "explanation_english": "Both statements A and R are true, and R provides the correct explanation for A. Antibiotics act specifically by targeting bacterial cellular structures and enzymatic metabolic pathways, such as peptidoglycan cell wall synthesis, bacterial ribosomes, or bacterial DNA replication mechanisms. Viruses are acellular biological entities consisting solely of genetic material enclosed in a protein coat, relying entirely on host cell machinery for replication. Because viruses lack cell walls and independent metabolic machinery, antibiotics are ineffective against viral infections.",

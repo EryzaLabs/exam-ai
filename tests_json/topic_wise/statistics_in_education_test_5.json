@@ -511,45 +511,6 @@
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
-      "id": "388fcc19-17ad-4cba-8990-84da5d664e59",
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "एक पाई चार्ट में वार्षिक विद्यालय बजट का कुल क्षेत्रफल 100% का प्रतिनिधित्व करता है। यदि बजट का 25% पुस्तकालय को आवंटित किया गया है, तो पुस्तकालय बजट का प्रतिनिधित्व करने वाले क्षेत्र का केंद्रीय कोण क्या होगा?",
-      "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Statistics in Education",
-      "subject": "Educational Policies & Measurement",
-      "language": "bilingual",
-      "question_english": "In a Pie Chart representing the annual school budget, the total area of the circle represents 100%. If 25% of the budget is allocated to the library, what is the central angle of the sector representing the library budget?",
-      "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
-      ],
-      "correct_answer": "b",
-      "explanation_english": "A circular pie chart represents a complete dataset totaling 100 percent, corresponding to a central angle of 360 degrees. To determine the sector angle for an allocation of 25 percent, multiply 360 degrees by 0.25. This calculation yields a central angle of exactly 90 degrees for the library budget sector.",
-      "explanation_hindi": "सही उत्तर (b) है। एक वृत्ताकार पाई चार्ट एक पूर्ण डेटा सेट का प्रतिनिधित्व करता है जो 100 प्रतिशत के बराबर होता है, जो 360 डिग्री के केंद्रीय कोण के अनुरूप होता है। 25 प्रतिशत के आवंटन के लिए क्षेत्र के कोण को निर्धारित करने के लिए, 360 डिग्री को 0.25 से गुणा करें। यह गणना पुस्तकालय बजट क्षेत्र के लिए ठीक 90 डिग्री का केंद्रीय कोण देती है।",
-      "topic": "Statistics in Education",
-      "difficulty": "medium",
-      "key_facts": [
-        "A pie chart represents 100% of data.",
-        "Central angle for 25% allocation is 90 degrees.",
-        "Printed answer key: (B) 90 degrees"
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
       "id": "9589e8c0-3b8d-415b-b386-927c1fa40ae2",
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "राष्ट्रीय शिक्षा नीति (NEP) 2020 द्वारा अनुशंसित समग्र प्रगति कार्ड (HPC) के संबंध में निम्नलिखित कथनों पर विचार करें:\nI. यह संज्ञानात्मक, भावनात्मक और मनोमोटर क्षेत्रों को दर्शाने वाली एक बहुआयामी रिपोर्ट है।\nII. यह वस्तुनिष्ठता सुनिश्चित करने के लिए केवल शिक्षक मूल्यांकन पर निर्भर करता है।\nIII. इसमें आत्म-मूल्यांकन और सहकर्मी मूल्यांकन घटक शामिल हैं।\nIV. यह वर्षों में प्रगति को ट्रैक करने के लिए डिज़ाइन किया गया है न कि एक बार के निर्णय के लिए।\nउपरोक्त में से कौन से कथन सही हैं?",
@@ -707,10 +668,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "शिक्षण सांख्यिकी में चर के संबंध में निम्नलिखित कथनों पर विचार करें:\nI. स्वतंत्र चर को उसके प्रभाव का अवलोकन करने के लिए नियंत्रित किया जाता है।\nII. आश्रित चर वह परिणाम है जिसे मापा जाता है।\nIII. बाहरी चर को नियंत्रित किया जाना चाहिए।",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II, and III"
       ],
       "option_labels": [
         "A",
@@ -723,9 +684,9 @@
       "language": "bilingual",
       "question_english": "Consider the following statements regarding variables in educational statistics:\nI. An independent variable is manipulated to observe its effect.\nII. A dependent variable is the outcome being measured.\nIII. Extraneous variables must be controlled to prevent confounding.",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
+        "I and II only",
+        "I and III only",
+        "II and III only",
         "I, II, and III"
       ],
       "correct_answer": "d",

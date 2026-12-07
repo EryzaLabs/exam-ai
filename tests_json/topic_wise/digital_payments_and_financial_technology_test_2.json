@@ -26,10 +26,10 @@
       "language": "bilingual",
       "question_english": "Which term describes the maximum amount of money that a payment system or commercial bank permits a customer to transfer in a single day through digital channels?",
       "options_english": [
-        "Option A",
-        "Option B",
+        "विकल्प ए",
+        "विकल्प बी",
         "Daily Transaction Limit",
-        "Option D"
+        "विकल्प डी"
       ],
       "correct_answer": "c",
       "explanation_english": "A daily transaction limit represents the maximum monetary value or transaction frequency that a financial institution or payment platform permits a customer to transfer electronically within a twenty-four-hour period. Establishing these financial boundaries protects users against unauthorized bulk fund transfers in cases of account compromise and assists financial institutions in managing liquidity and fraud risks effectively.",
@@ -461,10 +461,10 @@
       "language": "bilingual",
       "question_english": "What is the standard configuration?",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "Standard Configuration",
+        "विकल्प बी",
+        "विकल्प सी",
+        "विकल्प डी"
       ],
       "correct_answer": "a",
       "explanation_english": "The correct technical standard is option (A).",
@@ -751,45 +751,6 @@
         "Educational institutions should not store sensitive cardholder data locally.",
         "Storing such data violates PCI-DSS security guidelines.",
         "Printed answer key: (A) Both A and R are true and R is the correct explanation of A."
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
-      "id": "dff41035-d4c5-41e3-94c1-d80b73da6148",
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "19. व्यापारी डिजिटल भुगतान संग्रह के संदर्भ में स्थिर QR कोड क्या है?\n(1) एक गतिशील डिजिटल QR कोड जो अपने डेटा को स्वचालित रूप से संशोधित करता है।",
-      "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Digital Payments and Financial Technology",
-      "subject": "Digital Literacy",
-      "language": "bilingual",
-      "question_english": "What is a static QR code in the context of merchant digital payment collection?\nA static Quick Response code contains fixed payment information, such as the merchant’s account details or Virtual Payment Address, which remains unchanged across multiple transactions.",
-      "options_english": [
-        "Option A",
-        "Option B",
-        "A fixed merchant QR code displaying",
-        "Option D"
-      ],
-      "correct_answer": "c",
-      "explanation_english": "A static Quick Response code contains fixed payment information, such as the merchant’s account details or Virtual Payment Address, which remains unchanged across multiple transactions. When utilizing a static code, the paying customer scans the displayed matrix pattern and manually inputs the desired transaction amount prior to authenticating the fund transfer through their digital payment application.",
-      "explanation_hindi": "सही उत्तर (c) है। स्थिर QR कोड में निश्चित भुगतान जानकारी होती है, जैसे व्यापारी के खाते का विवरण या वर्चुअल भुगतान पता, जो कई लेनदेन के दौरान अपरिवर्तित रहता है। जब कोई ग्राहक स्थिर कोड का उपयोग करता है, तो वह प्रदर्शित मैट्रिक्स पैटर्न को स्कैन करता है और धन हस्तांतरण को प्रमाणित करने से पहले वांछित लेनदेन राशि को मैन्युअल रूप से दर्ज करता है।",
-      "topic": "Digital Payments and Financial Technology",
-      "difficulty": "medium",
-      "key_facts": [
-        "Static QR codes contain fixed payment information.",
-        "They require manual input of the transaction amount by the payer.",
-        "Printed answer key: (C) A fixed merchant QR code displaying"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

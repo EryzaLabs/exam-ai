@@ -280,10 +280,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दो कथन दिए गए हैं: एक को आश Assertion (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है।",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "A और R दोनों सत्य हैं, और R, A की सही व्याख्या है।",
+        "A और R दोनों सत्य हैं, लेकिन R, A की सही व्याख्या नहीं है।",
+        "A सत्य है, लेकिन R असत्य है।",
+        "A असत्य है, लेकिन R सत्य है।"
       ],
       "option_labels": [
         "A",
@@ -296,10 +296,10 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is NOT the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
       ],
       "correct_answer": "a",
       "explanation_english": "The Online Tax Accounting System was established to streamline the collection, accounting, and reporting of direct taxes online. It introduced a simplified single-copy challan system that replaced cumbersome multicopy documents, enabling real-time tax data transmission between collecting banks, tax authorities, and the Central Board of Direct Taxes.",

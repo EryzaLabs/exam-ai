@@ -515,10 +515,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "निम्नलिखित दो कथन दिए गए हैं: एक को\nअसर्शन (A) के रूप में और दूसरे को\nकारण (R) के रूप में लेबल किया गया है।\nअसर्शन (A): सेवा में लगे सरकारी कर्मचारी\nसामान्य परिस्थितियों में निजी\nएम्पैनल्ड अस्पतालों में नकद रहित\nअस्पताल उपचार प्राप्त नहीं करते हैं।\nकारण (R): सेवा में लगे कर्मचारियों को\nआवश्यक है",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "A और R दोनों सत्य हैं, और R, A की सही व्याख्या है।",
+        "A और R दोनों सत्य हैं, लेकिन R, A की सही व्याख्या नहीं है।",
+        "A सत्य है, लेकिन R असत्य है।",
+        "A असत्य है, लेकिन R सत्य है।"
       ],
       "option_labels": [
         "A",
@@ -531,10 +531,10 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): Serving government employees do not generally receive cashless inpatient treatment at private empanelled hospitals under normal circumstances. Reason (R): Serving employees are required",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is NOT the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
       ],
       "correct_answer": "a",
       "explanation_english": "The correct answer is that both A and R are true and R is the correct explanation. Serving government employees are generally required to pay hospital charges upfront for elective inpatient treatment at empanelled facilities and subsequently claim reimbursement from their respective administrative departments. Thus, cashless credit facilities remain restricted primarily to pensioners and special beneficiary groups unless specific emergency credit authorizations apply.",

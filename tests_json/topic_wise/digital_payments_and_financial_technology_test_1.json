@@ -104,10 +104,10 @@
       "language": "bilingual",
       "question_english": "What is the main objective of conducting digital payment literacy campaigns for parent community engagement in schools?",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "विकल्प ए",
+        "विकल्प बी",
+        "Educating parents on safe online payment",
+        "विकल्प डी"
       ],
       "correct_answer": "c",
       "explanation_english": "Conducting digital payment literacy campaigns for parent communities aims to educate families on navigating online fee collection systems safely. By demonstrating secure payment steps, explaining verification mechanisms, and raising awareness about common online financial scams, institutions empower parents to perform digital transactions confidently, minimizing transaction errors, reducing physical cash dependency, and protecting community members from electronic fraud.",
@@ -401,12 +401,12 @@
     {
       "id": "80c857e4-0e3a-4c7b-8680-8a06a73188b3",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सुरक्षित ऑनलाइन नेट बैंकिंग उपयोग के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. लॉगिन करने से पहले हमेशा ब्राउज़र के पते की पट्टी में 'https://' और पैडलॉक आइकन की जांच करें।\nB. सार्वजनिक या साझा साइबर कैफे कंप्यूटर पर कभी भी बैंकिंग पासवर्ड न डालें।\nC. त्वरित पहुंच के लिए इंटरनेट ब्राउज़र ऑटो-फिल सेटिंग्स में बैंकिंग पासवर्ड सहेजें।\nD. लेनदेन पूरा करने के बाद हमेशा नेट बैंकिंग सत्र से लॉग आउट करें।",
+      "question_hindi": "सुरक्षित ऑनलाइन नेट बैंकिंग उपयोग के संबंध में निम्नलिखित कथनों पर विचार करें:",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "लॉगिन करने से पहले हमेशा ब्राउज़र के पते की पट्टी में 'https://' और पैडलॉक आइकन की जांच करें।",
+        "सार्वजनिक या साझा साइबर कैफे कंप्यूटर पर कभी भी बैंकिंग पासवर्ड न डालें।",
+        "त्वरित पहुंच के लिए इंटरनेट ब्राउज़र ऑटो-फिल सेटिंग्स में बैंकिंग पासवर्ड सहेजें।",
+        "लेनदेन पूरा करने के बाद हमेशा नेट बैंकिंग सत्र से लॉग आउट करें।"
       ],
       "option_labels": [
         "A",
@@ -417,12 +417,12 @@
       "source": "AI-generated from supplied reference material; Digital Payments and Financial Technology",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Consider the following statements regarding safe online net banking usage:\nA. Always check for ‘https://’ and the padlock icon in the browser address bar before logging in.\nB. Never enter banking passwords on public or shared cyber café computers.\nC. Save banking passwords in internet browser auto-fill settings for quick access.\nD. Always log out of the net banking session after completing transactions.",
+      "question_english": "Consider the following statements regarding safe online net banking usage:",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "Always check for ‘https://’ and the padlock icon in the browser address bar before logging in.",
+        "Never enter banking passwords on public or shared cyber café computers.",
+        "Save banking passwords in internet browser auto-fill settings for quick access.",
+        "Always log out of the net banking session after completing transactions."
       ],
       "correct_answer": "a",
       "explanation_english": "Secure internet banking practices involve checking for secure browser encryption indicators, avoiding banking transactions on shared public terminals, and logging out immediately after completing sessions. Saving banking passwords inside browser auto-fill memory poses severe cyber risks, as unencrypted saved credentials can be extracted by unauthorized users or malicious software gaining access to the local browser profile.",
@@ -433,45 +433,6 @@
         "Always check for 'https://' and padlock icon for secure connections.",
         "Avoid entering banking passwords on public computers.",
         "Printed answer key: (A) A, B and D only"
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
-      "id": "2bff3273-8e11-4286-a6ec-1b5323f63083",
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "97. कौन सा डिजिटल भुगतान तंत्र मोबाइल उपकरणों और भुगतान टर्मिनलों के बीच एन्क्रिप्टेड लेनदेन डेटा को प्रसारित करने के लिए ध्वनि तरंगों का उपयोग करता है?",
-      "options_hindi": [
-        "ब्लूटूथ लो एनर्जी (BLE) भुगतान",
-        "ध्वनि-आधारित / ध्वनिक भुगतान",
-        "इन्फ्रारेड डेटा ट्रांसफर (IrDA) सिस्टम",
-        "विकल्प D"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Digital Payments and Financial Technology",
-      "subject": "Digital Literacy",
-      "language": "bilingual",
-      "question_english": "Which digital payment mechanism uses sound waves to transmit encrypted transaction data between mobile devices and payment terminals?",
-      "options_english": [
-        "Bluetooth Low Energy (BLE) Payments",
-        "Sound-based / Acoustic Payments",
-        "Infrared Data Transfer (IrDA) Systems",
-        "Option D"
-      ],
-      "correct_answer": "b",
-      "explanation_english": "Sound-based acoustic payment technology utilizes encrypted, non-audible data tones transmitted through standard mobile phone speakers and microphones to conduct financial transactions. By converting transaction data into acoustic waves, this technology enables secure proximity data exchange between devices without requiring specialized hardware chips, near-field hardware, or active internet connectivity on receiver terminals, facilitating versatile digital payments.",
-      "explanation_hindi": "सही उत्तर (b) है। ध्वनि-आधारित ध्वनिक भुगतान तकनीक एन्क्रिप्टेड, गैर-श्रव्य डेटा टोन का उपयोग करती है जो मानक मोबाइल फोन स्पीकर और माइक्रोफोनों के माध्यम से वित्तीय लेनदेन करने के लिए प्रसारित होती है। लेनदेन डेटा को ध्वनिक तरंगों में परिवर्तित करके, यह तकनीक उपकरणों के बीच सुरक्षित निकटता डेटा विनिमय की अनुमति देती है बिना विशेष हार्डवेयर चिप्स, निकट-क्षेत्र हार्डवेयर, या रिसीवर टर्मिनलों पर सक्रिय इंटरनेट कनेक्टिविटी की आवश्यकता के, जिससे बहुपरकारी डिजिटल भुगतान को सुगम बनाता है।",
-      "topic": "Digital Payments and Financial Technology",
-      "difficulty": "medium",
-      "key_facts": [
-        "Sound-based payments use non-audible data tones for transactions.",
-        "This method does not require specialized hardware.",
-        "Printed answer key: (B) Sound-based / Acoustic Payments."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

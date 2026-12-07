@@ -379,10 +379,10 @@
       "language": "bilingual",
       "question_english": "What type of user account should be assigned to standard computer lab users to enforce security controls?\n(1) Administrator Account\n(2) Superuser / Root Account\n(3) Standard User Account",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "विकल्प ए",
+        "विकल्प बी",
+        "Standard User Account",
+        "विकल्प डी"
       ],
       "correct_answer": "c",
       "explanation_english": "To maintain security, access control, and operational stability in computer laboratories, standard user accounts should be assigned to general users and students. Standard accounts grant permissions necessary to run approved applications and manage personal documents while restricting privileges to alter system files, modify network settings, or install unverified software. This privilege restriction prevents accidental system misconfigurations, malware execution, and unauthorized network breaches.",
@@ -538,10 +538,10 @@
       "language": "bilingual",
       "question_english": "In Windows operating systems, which command prompt command is used to display directory contents?",
       "options_english": [
-        "Option A",
+        "विकल्प ए",
         "dir",
-        "Option C",
-        "Option D"
+        "विकल्प सी",
+        "विकल्प डी"
       ],
       "correct_answer": "b",
       "explanation_english": "In Windows operating systems, the ‘dir’ command (short for directory) is the standard command-line utility used to display contents stored within folders. Executing ‘dir’ inside the Command Prompt lists all subdirectories and files in the active path, alongside metadata including creation dates, timestamps, file sizes, and remaining disk storage space, providing an immediate text view of file directory structures.",

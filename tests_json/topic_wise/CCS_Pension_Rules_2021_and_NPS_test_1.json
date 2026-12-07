@@ -557,10 +557,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दो कथन दिए गए हैं, एक को असर्शन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है:\nअसAssertion (A): एनपीएस नियमों के तहत, एक सरकारी सदस्य के पास सेवानिवृत्ति के समय वार्षिकी की खरीद को स्थगित करने का विकल्प है।\nकारण (R): स्थगन सदस्य को...",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "A और R दोनों सत्य हैं, और R, A की सही व्याख्या है।",
+        "A और R दोनों सत्य हैं, लेकिन R, A की सही व्याख्या नहीं है।",
+        "A सत्य है, लेकिन R असत्य है।",
+        "A असत्य है, लेकिन R सत्य है।"
       ],
       "option_labels": [
         "A",
@@ -573,10 +573,10 @@
       "language": "bilingual",
       "question_english": "Given below are two statements, one labeled as Assertion (A) and the other as Reason (R):\nAssertion (A): Under NPS rules, a government subscriber has the choice to defer the purchase of the annuity at the time of superannuation.\nReason (R): Deferment allows the subscriber to...",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is NOT the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
       ],
       "correct_answer": "a",
       "explanation_english": "An NPS subscriber retiring on superannuation has the option to defer purchasing an annuity for up to three years from the date of retirement. This provision grants flexibility to subscribers to wait for favorable market conditions and better annuity interest rates, optimizing their monthly post-retirement pension income streams.",

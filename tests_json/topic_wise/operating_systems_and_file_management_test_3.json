@@ -263,8 +263,8 @@
       "options_english": [
         "To inspect, configure, and update connected hardware devices and drivers.",
         "To discover and navigate local intranet web.",
-        "Other option",
-        "Other option"
+        "अन्य विकल्प",
+        "अन्य विकल्प"
       ],
       "correct_answer": "a",
       "explanation_english": "Device Manager functions as a central system administration utility within Windows operating systems. It offers a graphical representation of all hardware components installed within or connected to the computer, including processors, display adapters, storage drives, and network controllers. System administrators utilize Device Manager to inspect hardware operational statuses, resolve device conflicts, update device drivers, adjust hardware properties, and disable or enable specific physical device controllers.",
@@ -757,10 +757,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "43. नीचे दो कथन दिए गए हैं: एक को कथन (A) के रूप में और दूसरे को कारण (R) के रूप में लेबल किया गया है।\nकथन (A): ऑपरेटिंग सिस्टम तब आभासी मेमोरी का उपयोग करते हैं जब भौतिक RAM क्षमता समाप्त हो जाती है।\nकारण (R): आभासी मेमोरी सेकंडरी स्टोरेज डिस्क स्पेस के एक हिस्से का उपयोग करती है ताकि RAM में निष्क्रिय डेटा पृष्ठों को अस्थायी रूप से रखा जा सके।\n(1) A और R दोनों सत्य हैं और R A का सही स्पष्टीकरण है।\n(2) A और R दोनों सत्य हैं लेकिन R A का सही स्पष्टीकरण नहीं है।\n(3) A सत्य है लेकिन R असत्य है।",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "A और R दोनों सत्य हैं, और R, A की सही व्याख्या है।",
+        "A और R दोनों सत्य हैं, लेकिन R, A की सही व्याख्या नहीं है।",
+        "A सत्य है, लेकिन R असत्य है।",
+        "A असत्य है, लेकिन R सत्य है।"
       ],
       "option_labels": [
         "A",
@@ -773,10 +773,10 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).\nAssertion (A): Operating systems utilize virtual memory when physical RAM capacity is exhausted.\nReason (R): Virtual memory uses a portion of secondary storage disk space to temporarily hold data pages inactive in RAM.\n(1) Both A and R are true and R is the correct explanation of A.\n(2) Both A and R are true but R is not the correct explanation of A.\n(3) A is true but R is false.",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is NOT the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
       ],
       "correct_answer": "a",
       "explanation_english": "When physical RAM capacity becomes exhausted during heavy computing tasks, operating systems utilize virtual memory management to prevent system crashes. Virtual memory creates an extended address space by allocating a designated paging file on secondary disk storage. Inactive memory pages are swapped from RAM to secondary storage, freeing physical memory for active processes. This mechanism directly explains how virtual memory allows systems to execute memory-intensive operations smoothly.",

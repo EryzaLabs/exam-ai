@@ -6,46 +6,6 @@
   "created_at": "2026-10-28T18:55:06.487785",
   "questions": [
     {
-      "id": "cbaa7e4d-3b2c-4a08-a61b-b651808817b7",
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "कंप्यूटर फ़ॉर्म फैक्टर के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. एक 2-इन-1 लैपटॉप पारंपरिक नोटबुक और टचस्क्रीन टैबलेट दोनों के रूप में कार्य कर सकता है।\nB. डेस्कटॉप कंप्यूटर पतले लैपटॉप की तुलना में अधिक भौतिक मॉड्यूलरिटी और घटक अपग्रेड करने में आसानी प्रदान करते हैं।\nC. स्मार्टफोन कम शक्ति वाले सिस्टम-ऑन-चिप (SoC) आर्किटेक्चर पर निर्भर करते हैं जो CPU, GPU और मेमोरी प्रबंधन को एकीकृत करते हैं।",
-      "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Computer Fundamentals and Hardware",
-      "subject": "Digital Literacy",
-      "language": "bilingual",
-      "question_english": "Consider the following statements regarding computer form factors:\nA. A 2-in-1 laptop can function as both a traditional notebook and a touchscreen tablet.\nB. Desktop computers offer greater physical modularity and ease of component upgrading compared to thin laptops.\nC. Smartphones rely on low-power System-on-Chip (SoC) architectures to integrate CPU, GPU, and memory management.",
-      "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
-      ],
-      "correct_answer": "d",
-      "explanation_english": "Modern computer form factors exhibit diverse architectural capabilities. Convertible 2-in-1 laptops integrate physical keyboards with flexible hinges and touchscreens to function as notebooks or tablets. Desktop workstations maintain modular chassis structures allowing easy component replacement, upgrades, and physical maintenance compared to compact laptops. Smartphones utilize highly integrated System-on-Chip technology combining processor cores, graphics units, and memory management onto a single energy-efficient silicon substrate.",
-      "explanation_hindi": "सही उत्तर (d) है। आधुनिक कंप्यूटर फ़ॉर्म फैक्टर विविध आर्किटेक्चरल क्षमताओं का प्रदर्शन करते हैं। परिवर्तनीय 2-इन-1 लैपटॉप भौतिक कीबोर्ड को लचीले हिंज और टचस्क्रीन के साथ एकीकृत करते हैं ताकि वे नोटबुक या टैबलेट के रूप में कार्य कर सकें। डेस्कटॉप वर्कस्टेशन मॉड्यूलर चेसिस संरचनाओं को बनाए रखते हैं जो कॉम्पैक्ट लैपटॉप की तुलना में आसान घटक प्रतिस्थापन, अपग्रेड और भौतिक रखरखाव की अनुमति देते हैं। स्मार्टफोन अत्यधिक एकीकृत सिस्टम-ऑन-चिप प्रौद्योगिकी का उपयोग करते हैं जो प्रोसेसर कोर, ग्राफिक्स इकाइयों और मेमोरी प्रबंधन को एक ही ऊर्जा-कुशल सिलिकॉन सब्सट्रेट पर संयोजित करते हैं।",
-      "topic": "Computer Fundamentals and Hardware",
-      "difficulty": "medium",
-      "key_facts": [
-        "Convertible 2-in-1 laptops can function as both notebooks and tablets.",
-        "Desktop computers offer greater modularity and ease of upgrades.",
-        "Smartphones use low-power System-on-Chip architectures.",
-        "Printed answer key: (D) A, B and C"
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
       "id": "98e0850d-48fa-43c4-b206-1a59d8e2a0bb",
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "68. नीचे दो कथन दिए गए हैं: एक को असर्शन (A) के रूप में लेबल किया गया है और दूसरे को कारण (R) के रूप में लेबल किया गया है।\nअसर्शन (A): सॉलिड स्टेट ड्राइव (SSDs) पारंपरिक मैकेनिकल हार्ड डिस्क ड्राइव (HDDs) की तुलना में ऑपरेटिंग सिस्टम के लिए बहुत तेज़ बूट गति प्रदान करते हैं।\nकारण (R): SSDs डेटा को इलेक्ट्रॉनिक रूप से फ्लैश मेमोरी चिप्स का उपयोग करके पढ़ते और लिखते हैं, बिना मैकेनिकल मैग्नेटिक प्लेटर्स के घूमने या पढ़ने के सिर को खोजने के लिए इंतज़ार किए।\n(1) A और R दोनों सत्य हैं और R सही है।",
@@ -262,10 +222,10 @@
       "language": "bilingual",
       "question_english": "Which physical slot on a computer motherboard is primarily used to install high-performance discrete graphics expansion cards?",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "ऑप्शन A",
+        "ऑप्शन B",
+        "PCI Express (PCIe) slot PCIe slots provide ultra-high data transfer bandwidth.",
+        "ऑप्शन D"
       ],
       "correct_answer": "c",
       "explanation_english": "PCI Express slots on desktop computer motherboards are high-speed expansion interfaces designed to connect high-performance peripheral expansion cards. Featuring multiple serial lanes that deliver ultra-high data transfer bandwidth, PCIe slots serve as the standard physical mounting slot for installing discrete graphics processing units, high-speed network cards, and other peripherals.",
@@ -434,86 +394,6 @@
         "It fetches and decodes instruction codes from memory.",
         "It directs data flow between registers and execution units.",
         "Printed answer key: (B) Control Unit (CU)"
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
-      "id": "63a35e47-7dd6-4a9e-b858-f98cacb9a1be",
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "81. डेस्कटॉप कंप्यूटर सिस्टम RAM इंस्टॉलेशन के लिए मानक मेमोरी मॉड्यूल प्रकार कौन सा है?\n(1) SO-DIMM (स्मॉल आउटलाइन डुअल इन-लाइन मेमोरी मॉड्यूल)\n(2) DIMM (डुअल इन-लाइन मेमोरी मॉड्यूल)",
-      "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Computer Fundamentals and Hardware",
-      "subject": "Digital Literacy",
-      "language": "bilingual",
-      "question_english": "Which memory module type is standard for desktop computer system RAM installations?\n(1) SO-DIMM (Small Outline Dual In-line Memory Module)\n(2) DIMM (Dual In-line Memory Module)",
-      "options_english": [
-        "Option A",
-        "DIMM (Dual In-line Memory Module)",
-        "Option C",
-        "Option D"
-      ],
-      "correct_answer": "b",
-      "explanation_english": "Dual In-line Memory Modules are the standard physical form factor for desktop computer RAM installations. DIMM circuit boards feature independent electrical connector pins on both sides of the module base, providing high data bus channel width. They fit into motherboard memory slots to supply high-speed main RAM access, whereas smaller SO-DIMM modules are used in compact devices like laptops.",
-      "explanation_hindi": "सही उत्तर (b) है। डुअल इन-लाइन मेमोरी मॉड्यूल डेस्कटॉप कंप्यूटर RAM इंस्टॉलेशन के लिए मानक भौतिक रूप कारक हैं। DIMM सर्किट बोर्डों में मॉड्यूल के आधार के दोनों पक्षों पर स्वतंत्र विद्युत कनेक्टर पिन होते हैं, जो उच्च डेटा बस चैनल चौड़ाई प्रदान करते हैं। ये मदरबोर्ड मेमोरी स्लॉट में फिट होते हैं ताकि उच्च गति मुख्य RAM पहुंच प्रदान की जा सके, जबकि छोटे SO-DIMM मॉड्यूल कॉम्पैक्ट उपकरणों जैसे लैपटॉप में उपयोग किए जाते हैं।",
-      "topic": "Computer Fundamentals and Hardware",
-      "difficulty": "easy",
-      "key_facts": [
-        "DIMM मॉड्यूल डेस्कटॉप कंप्यूटर के लिए मानक मेमोरी प्रकार हैं।",
-        "DIMM सर्किट बोर्डों में स्वतंत्र विद्युत कनेक्टर पिन होते हैं।",
-        "SO-DIMM मॉड्यूल छोटे उपकरणों में उपयोग होते हैं।",
-        "Printed answer key: (B) DIMM (Dual In-line Memory Module)"
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
-      "id": "f899b189-e7b4-4f57-9725-1de52fe7b6e9",
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "कौन सी विशेषता यह सुनिश्चित करती है कि दिए गए समान इनपुट डेटा और निर्देश सेट के साथ, यह लगातार समान परिणाम उत्पन्न करेगा?\n(1) उच्च गति निष्पादन",
-      "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Computer Fundamentals and Hardware",
-      "subject": "Digital Literacy",
-      "language": "bilingual",
-      "question_english": "Which characteristic of a computer ensures that given the same input data and instruction set, it will consistently produce identical results?\n(1) High-speed execution",
-      "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
-      ],
-      "correct_answer": "c",
-      "explanation_english": "System reliability is a fundamental characteristic of electronic computers ensuring that given identical input data and instruction sets, the computer will consistently produce identical computational results. Operating deterministically through precision digital logic circuits, digital computers execute instructions with unwavering mathematical exactness, eliminating random errors, human bias, or operational inconsistency during processing execution across repeated system tasks.",
-      "explanation_hindi": "सही उत्तर (c) है। सिस्टम विश्वसनीयता इलेक्ट्रॉनिक कंप्यूटरों की एक मौलिक विशेषता है जो यह सुनिश्चित करती है कि समान इनपुट डेटा और निर्देश सेट दिए जाने पर, कंप्यूटर लगातार समान गणनात्मक परिणाम उत्पन्न करेगा। सटीक डिजिटल लॉजिक सर्किट के माध्यम से निर्धारक रूप से कार्य करते हुए, डिजिटल कंप्यूटर निर्देशों को बिना किसी त्रुटि के गणितीय सटीकता के साथ निष्पादित करते हैं, जिससे प्रक्रिया निष्पादन के दौरान यादृच्छिक त्रुटियों, मानव पूर्वाग्रह या संचालन में असंगति समाप्त हो जाती है।",
-      "topic": "Computer Fundamentals and Hardware",
-      "difficulty": "medium",
-      "key_facts": [
-        "System reliability ensures consistent computational results.",
-        "Digital computers operate deterministically through precision logic circuits.",
-        "Eliminates random errors and human bias during processing.",
-        "Printed answer key: (C) System reliability"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

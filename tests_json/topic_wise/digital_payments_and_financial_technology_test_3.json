@@ -482,46 +482,6 @@
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
-      "id": "005d9596-dad7-44ce-bf13-5b8d21e48cee",
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "कौन सा तंत्र एक खाता धारक को बैंक को एक निश्चित राशि को आवधिक रूप से डेबिट करने के लिए स्थायी निर्देश देने की अनुमति देता है, जैसे कि उपयोगिता बिल या स्कूल की फीस?\n(1) तात्कालिक भुगतान सेवा (IMPS) प्रणाली",
-      "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Digital Payments and Financial Technology",
-      "subject": "Digital Literacy",
-      "language": "bilingual",
-      "question_english": "Which mechanism allows an account holder to give a standing instruction to a bank to debit a specific amount periodically for recurring payments like utility bills or school fees?\n(1) Immediate Payment Service (IMPS) System",
-      "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
-      ],
-      "correct_answer": "b",
-      "explanation_english": "The National Automated Clearing House is a centralized electronic clearing system developed by the National Payments Corporation of India to facilitate high-volume, recurring periodic payments. It allows account holders to register standing debit mandates, enabling institutions to collect regular payments, such as utility bills, insurance premiums, and educational fees, directly from parents’ bank accounts automatically on scheduled dates.",
-      "explanation_hindi": "सही उत्तर (b) है। राष्ट्रीय स्वचालित निपटान गृह एक केंद्रीकृत इलेक्ट्रॉनिक निपटान प्रणाली है जिसे भारत के राष्ट्रीय भुगतान निगम द्वारा विकसित किया गया है ताकि उच्च मात्रा में आवधिक भुगतान को सुविधाजनक बनाया जा सके। यह खाता धारकों को स्थायी डेबिट आदेश पंजीकृत करने की अनुमति देता है, जिससे संस्थाएं नियमित भुगतान, जैसे कि उपयोगिता बिल, बीमा प्रीमियम और शैक्षिक फीस, स्वचालित रूप से निर्धारित तिथियों पर माता-पिता के बैंक खातों से एकत्र कर सकें।",
-      "topic": "Digital Payments and Financial Technology",
-      "difficulty": "medium",
-      "key_facts": [
-        "The National Automated Clearing House facilitates recurring payments.",
-        "It allows standing debit mandates for regular payments.",
-        "Developed by the National Payments Corporation of India.",
-        "Printed answer key: (B) National Automated Clearing House"
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
       "id": "07d94971-0a64-40fc-8dc3-4ae9a156ca07",
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दिए गए दो कथन हैं: एक को असर्शन A और दूसरे को कारण R के रूप में लेबल किया गया है। \nअसर्शन A: एकीकृत भुगतान इंटरफेस (UPI) बैंक खातों के बीच तत्काल धन हस्तांतरण की अनुमति देता है। \nकारण R: UPI तत्काल भुगतान सेवा (IMPS) अवसंरचना पर कार्य करता है। \nउपरोक्त कथनों के प्रकाश में, नीचे दिए गए विकल्पों में से सही उत्तर चुनें:",
@@ -565,10 +525,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दो कथन दिए गए हैं: एक को\nअसर्शन A के रूप में लेबल किया गया है और दूसरे को\nकारण R के रूप में लेबल किया गया है।\nअसर्शन A: इलेक्ट्रॉनिक राष्ट्रीय स्वचालित\nक्लियरिंग हाउस (e-NACH) शैक्षणिक\nसंस्थानों को माता-पिता के बैंक खातों से\nस्वचालित रूप से आवर्ती शुल्क एकत्र करने की\nअनुमति देता है।\nकारण R: e-NACH प्रत्येक व्यक्तिगत लेन-देन\nडेबिट के लिए NPCI कार्यालय में भौतिक\nकागजी कार्रवाई जमा करने की आवश्यकता है।\nउपरोक्त कथनों के प्रकाश में, नीचे दिए गए विकल्पों\nमें से सही उत्तर चुनें:\n(3) A सत्य है लेकिन R असत्य है।",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "A और R दोनों सत्य हैं, और R, A की सही व्याख्या है।",
+        "A और R दोनों सत्य हैं, लेकिन R, A की सही व्याख्या नहीं है।",
+        "A सत्य है, लेकिन R असत्य है।",
+        "A असत्य है, लेकिन R सत्य है।"
       ],
       "option_labels": [
         "A",
@@ -581,10 +541,10 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R. Assertion A: Electronic National Automated Clearing House (e-NACH) enables educational institutions to collect recurring fees automatically from parents’ bank accounts. Reason R: e-NACH mandates physical paperwork submission to the NPCI office for every individual transaction debit. In the light of the above statements, choose the correct answer from the options given below: (3) A is true but R is false.",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is NOT the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
       ],
       "correct_answer": "c",
       "explanation_english": "Electronic National Automated Clearing House simplifies recurring financial disbursements and collections, allowing institutions to process periodic fee debits efficiently through digital mandates. The system operates entirely through electronic file processing and digital mandate registration, removing the necessity of submitting physical documentation or paper forms to central clearinghouses for individual recurring transaction executions.",
@@ -635,46 +595,6 @@
         "BBPS is managed by the National Payments Corporation of India (NPCI).",
         "It supports multiple payment modes for various bill payments.",
         "Printed answer key: (A) A, B and C only"
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
-      "id": "95b41d36-a01d-4ca1-8cd9-2444f70475ab",
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "89. डिजिटल भुगतान में “वर्चुअल पेमेंट एड्रेस” (VPA) क्या है?\n(1) वह भौतिक सड़क स्थान और डाक कोड\nजो वाणिज्यिक बैंक शाखा का है जहाँ एक\nU",
-      "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Digital Payments and Financial Technology",
-      "subject": "Digital Literacy",
-      "language": "bilingual",
-      "question_english": "89. In digital payments, what is a “Virtual Payment Address” (VPA)?\n(1) The physical street location and postal code of the commercial bank branch where a U",
-      "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Option D"
-      ],
-      "correct_answer": "c",
-      "explanation_english": "A Virtual Payment Address is a unique financial alias used within the Unified Payments Interface to route money directly between bank accounts. Serving as a secure payment address, it maps directly to an underlying bank account, enabling users to send or request money without disclosing sensitive financial information such as account numbers or branch codes to transaction counterparties.",
-      "explanation_hindi": "सही उत्तर (c) है। वर्चुअल पेमेंट एड्रेस एक अद्वितीय वित्तीय उपनाम है जिसका उपयोग यूनिफाइड पेमेंट्स इंटरफेस के भीतर धन को सीधे बैंक खातों के बीच मार्गदर्शित करने के लिए किया जाता है। यह एक सुरक्षित भुगतान पते के रूप में कार्य करता है, जो सीधे एक अंतर्निहित बैंक खाते से जुड़ा होता है, जिससे उपयोगकर्ताओं को संवेदनशील वित्तीय जानकारी जैसे खाता नंबर या शाखा कोड को लेनदेन के पक्षों के साथ साझा किए बिना धन भेजने या अनुरोध करने की अनुमति मिलती है।",
-      "topic": "Digital Payments and Financial Technology",
-      "difficulty": "medium",
-      "key_facts": [
-        "वर्चुअल पेमेंट एड्रेस UPI का एक महत्वपूर्ण हिस्सा है।",
-        "यह बैंक खातों के बीच धन हस्तांतरण के लिए उपयोग किया जाता है।",
-        "यह संवेदनशील वित्तीय जानकारी को उजागर किए बिना लेनदेन की अनुमति देता है।",
-        "Printed answer key: (C) A unique identifier mapping to a bank"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
