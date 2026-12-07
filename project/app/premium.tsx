@@ -487,8 +487,8 @@ export default function PremiumScreen() {
       tests: '15 Full Mocks',
       highlights: 'NEP 2020, NCF-SE 2023, School Development Plans, Pedagogical Leadership, CBSE Affiliation Bye-laws',
       icon: BookOpen,
-      iconBg: '#DBEAFE',
-      iconColor: '#2563EB',
+      iconBg: '#d5dfd9',
+      iconColor: '#2f8f62',
     },
 
     {
@@ -581,12 +581,12 @@ export default function PremiumScreen() {
       {/* ================= COMPACT HERO BANNER ================= */}
       <ImageBackground
         source={require('@/assets/images/upsc-bg.png')}
-        style={[styles.heroBanner, { backgroundColor: '#1E40AF' }]}
+        style={[styles.heroBanner, { backgroundColor: '#16241f' }]}
         imageStyle={{ borderRadius: 24, opacity: 0.35, width: '100%', height: '100%' }}
         resizeMode="cover"
       >
         <LinearGradient
-          colors={['rgba(30,64,175,0.88)', 'rgba(59,130,246,0.72)']}
+          colors={['rgba(22,36,31,0.94)', 'rgba(32,52,45,0.86)']}
           style={[StyleSheet.absoluteFillObject, { borderRadius: 24 }]}
         />
         <View style={styles.heroContent}>
@@ -616,8 +616,8 @@ export default function PremiumScreen() {
           {/* Compact Quick Metrics Bar */}
           <View style={styles.heroMetricsGrid}>
             <View style={styles.heroMetricItem}>
-              <View style={[styles.statIconBox, { backgroundColor: '#DBEAFE' }]}>
-                <FileText size={16} color="#2563EB" />
+              <View style={[styles.statIconBox, { backgroundColor: '#d5dfd9' }]}>
+                <FileText size={16} color="#2f8f62" />
               </View>
               <View>
                 <Text style={styles.metricVal}>26</Text>
@@ -914,7 +914,7 @@ export default function PremiumScreen() {
                   activeOpacity={0.9}
                 >
                   <LinearGradient
-                    colors={appliedCoupon?.isFree ? ['#059669', '#047857'] : ['#2563EB', '#1D4ED8']}
+                    colors={appliedCoupon?.isFree ? ['#059669', '#047857'] : ['#16241f', '#20342d']}
                     start={{ x: 0, y: 0 }}
                     end={{ x: 1, y: 1 }}
                     style={styles.payNowGradient}
@@ -939,7 +939,7 @@ export default function PremiumScreen() {
                 {/* Clear Post-Click Clarity */}
                 <View style={styles.clarityPointsList}>
                   <View style={styles.clarityPoint}>
-                    <Zap size={14} color="#2563EB" />
+                    <Zap size={14} color="#2f8f62" />
                     <Text style={styles.clarityPointText}>Instant access activated immediately upon payment</Text>
                   </View>
                   <View style={styles.clarityPoint}>
@@ -971,15 +971,15 @@ export default function PremiumScreen() {
       <View style={styles.sectionBlock}>
         <View style={styles.sectionHeader}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-            <HelpCircle size={20} color="#2563EB" />
+            <HelpCircle size={20} color="#2f8f62" />
             <Text style={styles.sectionTitle}>Before Purchasing: Key Information</Text>
           </View>
         </View>
 
         <View style={[styles.beforePurchasingGrid, isDesktop && styles.beforePurchasingGridDesktop]}>
           <View style={styles.beforePurchasingCard}>
-            <View style={[styles.statIconBox, { backgroundColor: '#EFF6FF', marginBottom: 10 }]}>
-              <BookOpen size={18} color="#2563EB" />
+            <View style={[styles.statIconBox, { backgroundColor: '#e9efeb', marginBottom: 10 }]}>
+              <BookOpen size={18} color="#2f8f62" />
             </View>
             <Text style={styles.bpCardQuestion}>What is included in the pass?</Text>
             <Text style={styles.bpCardAnswer}>
@@ -1023,7 +1023,7 @@ export default function PremiumScreen() {
       <View style={styles.sectionBlock}>
         <View style={styles.interactiveHeaderRow}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-            <FileText size={20} color="#2563EB" />
+            <FileText size={20} color="#2f8f62" />
             <Text style={styles.sectionTitle}>Test Question Quality Yourself</Text>
           </View>
 
@@ -1117,11 +1117,11 @@ export default function PremiumScreen() {
       <View style={styles.sectionBlock}>
         <View style={styles.sectionHeader}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-            <BarChart2 size={20} color="#2563EB" />
+            <BarChart2 size={20} color="#2f8f62" />
             <Text style={styles.sectionTitle}>Sample AI Diagnostic Report Preview</Text>
           </View>
           <View style={styles.reportTag}>
-            <Sparkles size={13} color="#2563EB" />
+            <Sparkles size={13} color="#2f8f62" />
             <Text style={styles.reportTagText}>Generated on Test Completion</Text>
           </View>
         </View>
@@ -1150,7 +1150,7 @@ export default function PremiumScreen() {
             </View>
             <View style={styles.reportMetricBox}>
               <Text style={styles.reportMetricLabel}>Predicted Rank</Text>
-              <Text style={[styles.reportMetricVal, { color: '#2563EB' }]}>#42</Text>
+              <Text style={[styles.reportMetricVal, { color: '#2f8f62' }]}>#42</Text>
               <Text style={styles.reportMetricSub}>Among 1,280 Aspirants</Text>
             </View>
             <View style={styles.reportMetricBox}>
@@ -1272,7 +1272,7 @@ export default function PremiumScreen() {
             <Text style={[styles.compColFree, styles.compHeaderTitle]}>Free Tier</Text>
             <View style={[styles.compColPremium, styles.compHeaderHighlight]}>
               <Crown size={14} color="#F59E0B" />
-              <Text style={[styles.compHeaderTitle, { color: '#1E40AF' }]}>Premium Pass</Text>
+              <Text style={[styles.compHeaderTitle, { color: '#16241f' }]}>Premium Pass</Text>
             </View>
           </View>
 
@@ -1325,7 +1325,7 @@ export default function PremiumScreen() {
       <View style={styles.sectionBlock}>
         <View style={styles.sectionHeader}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-            <Scale size={20} color="#2563EB" />
+            <Scale size={20} color="#2f8f62" />
             <Text style={styles.sectionTitle}>Why Aspirants Choose Us Over Generic Test Apps</Text>
           </View>
         </View>
@@ -1337,7 +1337,7 @@ export default function PremiumScreen() {
             <Text style={[styles.compColFree, styles.compHeaderTitle]}>Generic Apps (Testbook / Adda247)</Text>
             <View style={[styles.compColPremium, styles.compHeaderHighlight]}>
               <Crown size={14} color="#F59E0B" />
-              <Text style={[styles.compHeaderTitle, { color: '#1E40AF' }]}>Our Exam AI Pass</Text>
+              <Text style={[styles.compHeaderTitle, { color: '#16241f' }]}>Our Exam AI Pass</Text>
             </View>
           </View>
 
@@ -1418,7 +1418,7 @@ export default function PremiumScreen() {
       {!isSubscribed && (
         <ImageBackground
           source={require('@/assets/images/upsc-bg.png')}
-          style={[styles.bottomCtaBanner, { backgroundColor: '#1E40AF' }]}
+          style={[styles.bottomCtaBanner, { backgroundColor: '#16241f' }]}
           imageStyle={{ borderRadius: 24, opacity: 0.35, width: '100%', height: '100%' }}
           resizeMode="cover"
         >
@@ -1550,7 +1550,7 @@ export default function PremiumScreen() {
           <View style={styles.modalContent}>
             {/* Modal Header Icon */}
             <View style={styles.modalHeaderIcon}>
-              <Phone size={24} color="#2563EB" />
+              <Phone size={24} color="#2f8f62" />
             </View>
             <Text style={styles.modalTitle}>Enter Mobile Number</Text>
             <Text style={styles.modalSubtitle}>
@@ -1644,7 +1644,7 @@ export default function PremiumScreen() {
               ) : (
                 <ShieldCheck
                   size={24}
-                  color={statusNotice?.type === 'error' ? '#DC2626' : '#1D4ED8'}
+                  color={statusNotice?.type === 'error' ? '#DC2626' : '#16241f'}
                 />
               )}
             </View>
@@ -1669,7 +1669,7 @@ export default function PremiumScreen() {
   if (isPageLoading) {
     const loadingView = (
       <View style={{ flex: 1, minHeight: 450, justifyContent: 'center', alignItems: 'center', padding: 32 }}>
-        <ActivityIndicator size="large" color="#2563EB" />
+        <ActivityIndicator size="large" color="#2f8f62" />
         <Text style={{ marginTop: 16, fontSize: 16, fontWeight: '600', color: '#1E293B' }}>
           Verifying All-Access Pass...
         </Text>
@@ -1813,10 +1813,10 @@ export default function PremiumScreen() {
 const styles = StyleSheet.create({
   // Coupon Box Styles
   couponContainer: {
-    backgroundColor: '#F8FAFC',
+    backgroundColor: '#f2f5f3',
     borderRadius: 14,
     borderWidth: 1,
-    borderColor: '#E2E8F0',
+    borderColor: '#d5dfd9',
     padding: 14,
     marginBottom: 16,
   },
@@ -1849,12 +1849,12 @@ const styles = StyleSheet.create({
     paddingHorizontal: 12,
     fontSize: 14,
     fontWeight: '600',
-    color: '#0F172A',
+    color: '#16241f',
     letterSpacing: 0.5,
   },
 
   applyCouponBtn: {
-    backgroundColor: '#2563EB',
+    backgroundColor: '#2f8f62',
     borderRadius: 10,
     paddingHorizontal: 18,
     justifyContent: 'center',
@@ -1937,7 +1937,7 @@ const styles = StyleSheet.create({
 
   mobileSafeArea: {
     flex: 1,
-    backgroundColor: '#3B82F6',
+    backgroundColor: '#e0a800',
   },
 
   mobileTopBar: {
@@ -1946,7 +1946,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'space-between',
     paddingHorizontal: 16,
-    backgroundColor: '#3B82F6',
+    backgroundColor: '#e0a800',
   },
 
   mobileBackBtn: {
@@ -1983,7 +1983,7 @@ const styles = StyleSheet.create({
 
   mobileScrollView: {
     flex: 1,
-    backgroundColor: '#F8FAFC',
+    backgroundColor: '#f2f5f3',
   },
 
   heroBanner: {
@@ -2087,7 +2087,7 @@ const styles = StyleSheet.create({
   metricVal: {
     fontSize: 15,
     fontWeight: '800',
-    color: '#0F172A',
+    color: '#16241f',
   },
 
   metricLbl: {
@@ -2127,7 +2127,7 @@ const styles = StyleSheet.create({
   activePlanTitle: {
     fontSize: 18,
     fontWeight: '800',
-    color: '#0F172A',
+    color: '#16241f',
     marginBottom: 2,
   },
 
@@ -2145,7 +2145,7 @@ const styles = StyleSheet.create({
   },
 
   exploreTestsBtn: {
-    backgroundColor: '#3B82F6',
+    backgroundColor: '#e0a800',
     paddingHorizontal: 18,
     paddingVertical: 10,
     borderRadius: 12,
@@ -2163,7 +2163,7 @@ const styles = StyleSheet.create({
     padding: 24,
     marginBottom: 28,
     borderWidth: 1,
-    borderColor: '#E2E8F0',
+    borderColor: '#d5dfd9',
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.04,
@@ -2210,7 +2210,7 @@ const styles = StyleSheet.create({
   pricingPlanName: {
     fontSize: 22,
     fontWeight: '900',
-    color: '#0F172A',
+    color: '#16241f',
     marginBottom: 4,
   },
 
@@ -2235,14 +2235,14 @@ const styles = StyleSheet.create({
   anchorCurrency: {
     fontSize: 28,
     fontWeight: '800',
-    color: '#0F172A',
+    color: '#16241f',
     marginTop: 4,
   },
 
   anchorAmount: {
     fontSize: 54,
     fontWeight: '900',
-    color: '#0F172A',
+    color: '#16241f',
     lineHeight: 58,
     letterSpacing: -1,
   },
@@ -2303,15 +2303,15 @@ const styles = StyleSheet.create({
 
   boldText: {
     fontWeight: '800',
-    color: '#0F172A',
+    color: '#16241f',
   },
 
   checkoutActionBox: {
-    backgroundColor: '#F8FAFC',
+    backgroundColor: '#f2f5f3',
     borderRadius: 20,
     padding: 20,
     borderWidth: 1,
-    borderColor: '#E2E8F0',
+    borderColor: '#d5dfd9',
     alignItems: 'center',
   },
 
@@ -2342,7 +2342,7 @@ const styles = StyleSheet.create({
   planSelectorTitle: {
     fontSize: 14,
     fontWeight: '800',
-    color: '#0F172A',
+    color: '#16241f',
     textTransform: 'uppercase',
     letterSpacing: 0.5,
     marginBottom: 2,
@@ -2366,14 +2366,14 @@ const styles = StyleSheet.create({
     paddingVertical: 12,
     paddingHorizontal: 14,
     borderWidth: 1.5,
-    borderColor: '#E2E8F0',
+    borderColor: '#d5dfd9',
     position: 'relative',
   },
 
   planCardSelected: {
-    borderColor: '#2563EB',
-    backgroundColor: '#EFF6FF',
-    shadowColor: '#2563EB',
+    borderColor: '#2f8f62',
+    backgroundColor: '#e9efeb',
+    shadowColor: '#2f8f62',
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.1,
     shadowRadius: 6,
@@ -2392,7 +2392,7 @@ const styles = StyleSheet.create({
   },
 
   planBadgeSelected: {
-    backgroundColor: '#2563EB',
+    backgroundColor: '#2f8f62',
   },
 
   planBadgeText: {
@@ -2430,14 +2430,14 @@ const styles = StyleSheet.create({
   },
 
   planRadioSelected: {
-    borderColor: '#2563EB',
+    borderColor: '#2f8f62',
   },
 
   planRadioInner: {
     width: 8,
     height: 8,
     borderRadius: 4,
-    backgroundColor: '#2563EB',
+    backgroundColor: '#2f8f62',
   },
 
   planName: {
@@ -2447,7 +2447,7 @@ const styles = StyleSheet.create({
   },
 
   planNameSelected: {
-    color: '#1D4ED8',
+    color: '#16241f',
     fontWeight: '800',
   },
 
@@ -2471,11 +2471,11 @@ const styles = StyleSheet.create({
   planPrice: {
     fontSize: 16,
     fontWeight: '900',
-    color: '#0F172A',
+    color: '#16241f',
   },
 
   planPriceSelected: {
-    color: '#1D4ED8',
+    color: '#16241f',
   },
 
   planOriginalPrice: {
@@ -2489,7 +2489,7 @@ const styles = StyleSheet.create({
     width: '100%',
     borderRadius: 14,
     overflow: 'hidden',
-    shadowColor: '#2563EB',
+    shadowColor: '#2f8f62',
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.3,
     shadowRadius: 8,
@@ -2540,7 +2540,7 @@ const styles = StyleSheet.create({
     width: '100%',
     paddingTop: 12,
     borderTopWidth: 1,
-    borderTopColor: '#E2E8F0',
+    borderTopColor: '#d5dfd9',
     alignItems: 'center',
   },
 
@@ -2567,7 +2567,7 @@ const styles = StyleSheet.create({
     paddingVertical: 3,
     borderRadius: 6,
     borderWidth: 1,
-    borderColor: '#E2E8F0',
+    borderColor: '#d5dfd9',
   },
 
   beforePurchasingGrid: {
@@ -2586,7 +2586,7 @@ const styles = StyleSheet.create({
     borderRadius: 18,
     padding: 18,
     borderWidth: 1,
-    borderColor: '#E2E8F0',
+    borderColor: '#d5dfd9',
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 1 },
     shadowOpacity: 0.02,
@@ -2597,7 +2597,7 @@ const styles = StyleSheet.create({
   bpCardQuestion: {
     fontSize: 14,
     fontWeight: '800',
-    color: '#0F172A',
+    color: '#16241f',
     marginBottom: 6,
   },
 
@@ -2611,7 +2611,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: 5,
-    backgroundColor: '#EFF6FF',
+    backgroundColor: '#e9efeb',
     paddingHorizontal: 10,
     paddingVertical: 4,
     borderRadius: 8,
@@ -2620,7 +2620,7 @@ const styles = StyleSheet.create({
   },
 
   reportTagText: {
-    color: '#1E40AF',
+    color: '#16241f',
     fontSize: 11,
     fontWeight: '700',
   },
@@ -2630,7 +2630,7 @@ const styles = StyleSheet.create({
     borderRadius: 20,
     padding: 20,
     borderWidth: 1,
-    borderColor: '#E2E8F0',
+    borderColor: '#d5dfd9',
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.03,
@@ -2653,7 +2653,7 @@ const styles = StyleSheet.create({
   reportExamName: {
     fontSize: 15,
     fontWeight: '800',
-    color: '#0F172A',
+    color: '#16241f',
     marginBottom: 2,
   },
 
@@ -2666,7 +2666,7 @@ const styles = StyleSheet.create({
   reportScoreHighlight: {
     fontSize: 16,
     fontWeight: '900',
-    color: '#2563EB',
+    color: '#2f8f62',
   },
 
   percentileBadge: {
@@ -2697,11 +2697,11 @@ const styles = StyleSheet.create({
   reportMetricBox: {
     flex: 1,
     minWidth: 110,
-    backgroundColor: '#F8FAFC',
+    backgroundColor: '#f2f5f3',
     borderRadius: 14,
     padding: 12,
     borderWidth: 1,
-    borderColor: '#E2E8F0',
+    borderColor: '#d5dfd9',
   },
 
   reportMetricLabel: {
@@ -2726,7 +2726,7 @@ const styles = StyleSheet.create({
   reportSectionTitle: {
     fontSize: 13,
     fontWeight: '800',
-    color: '#0F172A',
+    color: '#16241f',
     marginBottom: 12,
   },
 
@@ -2809,7 +2809,7 @@ const styles = StyleSheet.create({
   sectionTitle: {
     fontSize: 18,
     fontWeight: '800',
-    color: '#0F172A',
+    color: '#16241f',
   },
 
   interactiveHeaderRow: {
@@ -2823,7 +2823,7 @@ const styles = StyleSheet.create({
 
   bilingualToggle: {
     flexDirection: 'row',
-    backgroundColor: '#E2E8F0',
+    backgroundColor: '#d5dfd9',
     borderRadius: 10,
     padding: 3,
   },
@@ -2850,7 +2850,7 @@ const styles = StyleSheet.create({
   },
 
   toggleBtnTextActive: {
-    color: '#1E40AF',
+    color: '#16241f',
     fontWeight: '800',
   },
 
@@ -2859,7 +2859,7 @@ const styles = StyleSheet.create({
     borderRadius: 20,
     padding: 20,
     borderWidth: 1,
-    borderColor: '#E2E8F0',
+    borderColor: '#d5dfd9',
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.03,
@@ -2875,14 +2875,14 @@ const styles = StyleSheet.create({
   },
 
   topicBadge: {
-    backgroundColor: '#EFF6FF',
+    backgroundColor: '#e9efeb',
     paddingHorizontal: 10,
     paddingVertical: 4,
     borderRadius: 8,
   },
 
   topicBadgeText: {
-    color: '#1E40AF',
+    color: '#16241f',
     fontSize: 11,
     fontWeight: '700',
   },
@@ -2913,13 +2913,13 @@ const styles = StyleSheet.create({
     padding: 12,
     borderRadius: 12,
     borderWidth: 1,
-    borderColor: '#E2E8F0',
+    borderColor: '#d5dfd9',
     backgroundColor: '#FFFFFF',
   },
 
   optionItemSelected: {
-    borderColor: '#3B82F6',
-    backgroundColor: '#EFF6FF',
+    borderColor: '#e0a800',
+    backgroundColor: '#e9efeb',
   },
 
   optionItemCorrect: {
@@ -2942,7 +2942,7 @@ const styles = StyleSheet.create({
   },
 
   optionLetterCircleSelected: {
-    backgroundColor: '#3B82F6',
+    backgroundColor: '#e0a800',
   },
 
   optionLetterCircleCorrect: {
@@ -3001,7 +3001,7 @@ const styles = StyleSheet.create({
   revealHintText: {
     fontSize: 12,
     fontWeight: '700',
-    color: '#2563EB',
+    color: '#2f8f62',
   },
 
   modulesGrid: {
@@ -3018,7 +3018,7 @@ const styles = StyleSheet.create({
     borderRadius: 18,
     padding: 18,
     borderWidth: 1,
-    borderColor: '#E2E8F0',
+    borderColor: '#d5dfd9',
   },
 
   moduleCardDesktop: {
@@ -3033,12 +3033,12 @@ const styles = StyleSheet.create({
   },
 
   moduleCountBadge: {
-    backgroundColor: '#F8FAFC',
+    backgroundColor: '#f2f5f3',
     paddingHorizontal: 8,
     paddingVertical: 3,
     borderRadius: 6,
     borderWidth: 1,
-    borderColor: '#E2E8F0',
+    borderColor: '#d5dfd9',
   },
 
   moduleCountText: {
@@ -3049,7 +3049,7 @@ const styles = StyleSheet.create({
   moduleTitle: {
     fontSize: 15,
     fontWeight: '800',
-    color: '#0F172A',
+    color: '#16241f',
     marginBottom: 4,
   },
 
@@ -3064,15 +3064,15 @@ const styles = StyleSheet.create({
     borderRadius: 18,
     overflow: 'hidden',
     borderWidth: 1,
-    borderColor: '#E2E8F0',
+    borderColor: '#d5dfd9',
   },
 
   compTableHeader: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: '#F8FAFC',
+    backgroundColor: '#f2f5f3',
     borderBottomWidth: 1,
-    borderBottomColor: '#E2E8F0',
+    borderBottomColor: '#d5dfd9',
   },
 
   compHeaderTitle: {
@@ -3082,7 +3082,7 @@ const styles = StyleSheet.create({
   },
 
   compHeaderHighlight: {
-    backgroundColor: '#EFF6FF',
+    backgroundColor: '#e9efeb',
     flexDirection: 'row',
     alignItems: 'center',
     gap: 4,
@@ -3117,7 +3117,7 @@ const styles = StyleSheet.create({
     flex: 1.2,
     paddingHorizontal: 8,
     fontSize: 12,
-    color: '#1E40AF',
+    color: '#16241f',
     textAlign: 'center',
   },
 
@@ -3134,7 +3134,7 @@ const styles = StyleSheet.create({
     borderRadius: 14,
     padding: 16,
     borderWidth: 1,
-    borderColor: '#E2E8F0',
+    borderColor: '#d5dfd9',
   },
 
   faqHeader: {
@@ -3147,7 +3147,7 @@ const styles = StyleSheet.create({
     flex: 1,
     fontSize: 14,
     fontWeight: '700',
-    color: '#0F172A',
+    color: '#16241f',
     paddingRight: 8,
   },
 
@@ -3222,7 +3222,7 @@ const styles = StyleSheet.create({
   },
 
   bottomBtnText: {
-    color: '#1E40AF',
+    color: '#16241f',
     fontSize: 15,
     fontWeight: '900',
   },
@@ -3239,13 +3239,13 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     borderWidth: 1,
-    borderColor: '#E2E8F0',
+    borderColor: '#d5dfd9',
   },
 
   supportTitle: {
     fontSize: 14,
     fontWeight: '800',
-    color: '#0F172A',
+    color: '#16241f',
     marginBottom: 2,
   },
 
@@ -3267,7 +3267,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 20,
     paddingVertical: 12,
     borderTopWidth: 1,
-    borderTopColor: '#E2E8F0',
+    borderTopColor: '#d5dfd9',
     shadowColor: '#000',
     shadowOffset: { width: 0, height: -4 },
     shadowOpacity: 0.08,
@@ -3284,7 +3284,7 @@ const styles = StyleSheet.create({
   stickyPrice: {
     fontSize: 22,
     fontWeight: '900',
-    color: '#0F172A',
+    color: '#16241f',
   },
 
   stickyPriceCut: {
@@ -3301,11 +3301,11 @@ const styles = StyleSheet.create({
   },
 
   stickyBuyBtn: {
-    backgroundColor: '#2563EB',
+    backgroundColor: '#2f8f62',
     paddingHorizontal: 22,
     paddingVertical: 12,
     borderRadius: 12,
-    shadowColor: '#2563EB',
+    shadowColor: '#2f8f62',
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.25,
     shadowRadius: 6,
@@ -3344,7 +3344,7 @@ const styles = StyleSheet.create({
     width: 52,
     height: 52,
     borderRadius: 26,
-    backgroundColor: '#EFF6FF',
+    backgroundColor: '#e9efeb',
     alignItems: 'center',
     justifyContent: 'center',
     marginBottom: 16,
@@ -3353,7 +3353,7 @@ const styles = StyleSheet.create({
   modalTitle: {
     fontSize: 20,
     fontWeight: '800',
-    color: '#0F172A',
+    color: '#16241f',
     marginBottom: 8,
     textAlign: 'center',
   },
@@ -3370,11 +3370,11 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     borderWidth: 1.5,
-    borderColor: '#E2E8F0',
+    borderColor: '#d5dfd9',
     borderRadius: 12,
     width: '100%',
     height: 52,
-    backgroundColor: '#F8FAFC',
+    backgroundColor: '#f2f5f3',
     overflow: 'hidden',
   },
 
@@ -3389,7 +3389,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 12,
     height: '100%',
     borderRightWidth: 1,
-    borderRightColor: '#E2E8F0',
+    borderRightColor: '#d5dfd9',
     gap: 6,
   },
 
@@ -3408,7 +3408,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 14,
     fontSize: 16,
     fontWeight: '600',
-    color: '#0F172A',
+    color: '#16241f',
     height: '100%',
   },
 
@@ -3421,14 +3421,14 @@ const styles = StyleSheet.create({
   },
 
   modalSubmitBtn: {
-    backgroundColor: '#2563EB',
+    backgroundColor: '#2f8f62',
     width: '100%',
     height: 48,
     borderRadius: 12,
     alignItems: 'center',
     justifyContent: 'center',
     marginTop: 20,
-    shadowColor: '#2563EB',
+    shadowColor: '#2f8f62',
     shadowOffset: { width: 0, height: 3 },
     shadowOpacity: 0.25,
     shadowRadius: 6,
