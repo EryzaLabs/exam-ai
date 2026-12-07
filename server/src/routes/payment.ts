@@ -57,7 +57,7 @@ const getCashfreeConfig = () => {
 // SUBSCRIPTION PLANS CONFIGURATION
 // ==============================================================================
 export interface SubscriptionPlan {
-  id: 'daily' | 'weekly' | 'monthly' | 'lifetime' | 'ai_test' | 'tgt-series' | 'pgt-series';
+  id: 'daily' | 'weekly' | 'notes_monthly' | 'mocks_monthly' | 'combo_monthly' | 'monthly' | 'lifetime' | 'ai_test' | 'tgt-series' | 'pgt-series';
   name: string;
   tagline: string;
   price: number;
@@ -120,26 +120,56 @@ export const SUBSCRIPTION_PLANS: Record<string, SubscriptionPlan> = {
     periodDays: 7,
     badge: 'Sprint Week',
   },
-  monthly: {
-    id: 'monthly',
-    name: 'Monthly Pass',
-    tagline: '30 Days Complete Access',
-    price: 199,
-    originalPrice: 399,
+  notes_monthly: {
+    id: 'notes_monthly',
+    name: 'Daily PDFs & Chapterwise Mocks',
+    tagline: 'Daily Study Notes PDFs + Chapterwise Mock Tests',
+    price: 49,
+    originalPrice: 149,
     durationLabel: '30 Days',
     periodDays: 30,
-    badge: 'Most Popular',
+    badge: 'Notes + Chapterwise',
+  },
+  mocks_monthly: {
+    id: 'mocks_monthly',
+    name: 'All Mock Tests Monthly Pass',
+    tagline: 'All 150+ Full Mocks, Topic Tests & Previous Year Papers',
+    price: 49,
+    originalPrice: 199,
+    durationLabel: '30 Days',
+    periodDays: 30,
+    badge: 'All Mocks Only',
+  },
+  combo_monthly: {
+    id: 'combo_monthly',
+    name: 'All Mocks + Daily PDFs Combo',
+    tagline: 'All Full Mocks + Daily Notes PDFs & Chapterwise Mocks',
+    price: 99,
+    originalPrice: 299,
+    durationLabel: '30 Days',
+    periodDays: 30,
+    badge: 'Best Monthly Combo',
+  },
+  monthly: {
+    id: 'monthly',
+    name: 'Pro Monthly + Video Lectures',
+    tagline: 'All Mocks + Daily PDFs + Daily Video Lectures',
+    price: 199,
+    originalPrice: 499,
+    durationLabel: '30 Days',
+    periodDays: 30,
+    badge: 'With Video Lectures',
     popular: true,
   },
   lifetime: {
     id: 'lifetime',
-    name: 'Lifetime Pass',
-    tagline: 'Forever Access · Never Pay Again',
-    price: 499,
-    originalPrice: 1999,
+    name: 'Complete App Lifetime Pass',
+    tagline: 'Forever Complete App Access · Never Pay Again',
+    price: 299,
+    originalPrice: 1499,
     durationLabel: 'Forever',
     periodDays: 36500,
-    badge: 'Best Value',
+    badge: 'LIFETIME · BEST VALUE',
     bestValue: true,
   },
 };
@@ -151,9 +181,10 @@ export function resolvePlanAndPeriod(planId?: string, amount?: number): { plan: 
   }
   const amt = Math.round(Number(amount) || 0);
   if (amt === 9) return { plan: SUBSCRIPTION_PLANS.daily, periodDays: 1 };
-  if (amt === 49) return { plan: SUBSCRIPTION_PLANS.weekly, periodDays: 7 };
+  if (amt === 49) return { plan: SUBSCRIPTION_PLANS.notes_monthly, periodDays: 30 };
+  if (amt === 99) return { plan: SUBSCRIPTION_PLANS.combo_monthly, periodDays: 30 };
   if (amt === 199) return { plan: SUBSCRIPTION_PLANS.monthly, periodDays: 30 };
-  if (amt === 499) return { plan: SUBSCRIPTION_PLANS.lifetime, periodDays: 36500 };
+  if (amt === 299 || amt === 499) return { plan: SUBSCRIPTION_PLANS.lifetime, periodDays: 36500 };
   return { plan: SUBSCRIPTION_PLANS.lifetime, periodDays: 36500 };
 }
 

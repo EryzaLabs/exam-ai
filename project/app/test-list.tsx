@@ -482,7 +482,13 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
             {/* Test Rows List */}
             <View style={styles.testList}>
               {filteredTests.slice(0, visibleLimit).map((paper, idx) => {
-                const isFreeSample = !isSubscribed && idx < 2;
+                const isExplicitFree =
+                  paper.price === 0 ||
+                  (paper as any).isFree === true ||
+                  (paper as any).isAlwaysFree === true ||
+                  (paper as any).isFreeSample === true ||
+                  paper.filename?.startsWith('uppsc/');
+                const isFreeSample = !isSubscribed && (idx < 2 || isExplicitFree);
                 const isLocked = !isSubscribed && !isFreeSample;
 
                 const comp =

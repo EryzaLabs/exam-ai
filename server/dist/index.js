@@ -67,6 +67,7 @@ const analytics_1 = __importDefault(require("./routes/analytics"));
 const referrals_1 = __importDefault(require("./routes/referrals"));
 const guest_session_1 = __importDefault(require("./routes/guest-session"));
 const growth_1 = __importDefault(require("./routes/growth"));
+const notes_1 = __importDefault(require("./routes/notes"));
 const validate_env_1 = require("./config/validate-env");
 // Initialize Express app
 const app = (0, express_1.default)();
@@ -171,6 +172,7 @@ app.use('/api/analytics', analyticsLimiter, analytics_1.default);
 app.use('/api/referrals', referralLimiter, referrals_1.default);
 app.use('/api/guest', guestLimiter, guest_session_1.default);
 app.use('/api/growth', growth_1.default);
+app.use('/api/notes', notes_1.default);
 // Health check
 app.get('/health', (req, res) => {
     res.json({

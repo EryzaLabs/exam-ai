@@ -23,6 +23,11 @@ function markFreeSamplePapers(catalog) {
     const freeSet = new Set();
     for (const item of catalog) {
         const fn = item.filename || '';
+        if (item.isAlwaysFree || item.isFree || item.price === 0 || fn.startsWith('uppsc/')) {
+            item.isFreeSample = true;
+            freeSet.add(fn);
+            continue;
+        }
         let bucket = null;
         if (fn.startsWith('full_mocks/'))
             bucket = 'full_mocks';

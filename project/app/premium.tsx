@@ -15,7 +15,7 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { LinearGradient } from 'expo-linear-gradient';
-import { router } from 'expo-router';
+import { router, useLocalSearchParams } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import {
   ArrowLeft,
@@ -54,7 +54,7 @@ import LegalFooter from '@/components/chalkboard/LegalFooter';
 import { requestCommunityPrompt } from '@/components/chalkboard/CommunityPromptModal';
 
 export interface PlanTier {
-  id: 'daily' | 'weekly' | 'monthly' | 'lifetime' | 'tgt-series' | 'pgt-series';
+  id: 'daily' | 'notes_monthly' | 'mocks_monthly' | 'combo_monthly' | 'monthly' | 'lifetime' | 'tgt-series' | 'pgt-series';
   name: string;
   durationLabel: string;
   periodDays: number;
@@ -66,52 +66,69 @@ export interface PlanTier {
   description: string;
 }
 
-// Dynamic Plan Tiers
+// Dynamic Plan Tiers (Direct pricing — no coupon code required)
 export const PLANS: PlanTier[] = [
   {
+    id: 'notes_monthly',
+    name: 'Daily PDFs & Chapterwise Mocks',
+    durationLabel: '30 Days',
+    periodDays: 30,
+    price: 49,
+    originalPrice: 149,
+    badge: 'Notes + Chapterwise',
+    description: 'Daily study notes PDFs & chapterwise mock tests inside the app (30 days)',
+  },
+  {
+    id: 'mocks_monthly',
+    name: 'All Mock Tests Monthly Pass',
+    durationLabel: '30 Days',
+    periodDays: 30,
+    price: 49,
+    originalPrice: 199,
+    badge: 'All Mocks Only',
+    description: 'All 150+ Full Mock Tests, Topic Tests & Previous Year Papers (30 days)',
+  },
+  {
+    id: 'combo_monthly',
+    name: 'All Mocks + Daily PDFs Combo',
+    durationLabel: '30 Days',
+    periodDays: 30,
+    price: 99,
+    originalPrice: 299,
+    badge: 'Best Monthly Combo',
+    description: 'Get BOTH: All 150+ Full Mock Tests & Topic Tests + Daily PDFs & Chapterwise Mocks (30 days)',
+  },
+  {
+    id: 'monthly',
+    name: 'Pro Monthly + Video Lectures',
+    durationLabel: '30 Days',
+    periodDays: 30,
+    price: 199,
+    originalPrice: 499,
+    badge: 'With Daily Video Lectures',
+    popular: true,
+    description: 'Everything in ₹99 Combo + Daily Video Lectures & Full Bilingual Explanations (30 days)',
+  },
+  {
+    id: 'lifetime',
+    name: 'Complete App Lifetime Pass',
+    durationLabel: 'Lifetime',
+    periodDays: 36500,
+    price: 299,
+    originalPrice: 1499,
+    badge: 'LIFETIME • BEST VALUE',
+    bestValue: true,
+    description: 'Complete app access for LIFETIME: All Mock Tests, Daily PDFs, Chapterwise Mocks, Video Lectures, TGT/PGT & AI Assistant',
+  },
+  {
     id: 'daily',
-    name: 'Daily Pass',
+    name: 'Daily Trial Pass',
     durationLabel: '24 Hours',
     periodDays: 1,
     price: 9,
     originalPrice: 49,
     badge: 'Quick Revision',
     description: '1 day full access to all mock tests & AI analytics',
-  },
-
-  {
-    id: 'weekly',
-    name: 'Weekly Pass',
-    durationLabel: '7 Days',
-    periodDays: 7,
-    price: 49,
-    originalPrice: 149,
-    badge: 'Sprint Week',
-    description: '7 days complete access to all full mocks & topic tests',
-  },
-
-  {
-    id: 'monthly',
-    name: 'Monthly Pass',
-    durationLabel: '30 Days',
-    periodDays: 30,
-    price: 199,
-    originalPrice: 399,
-    badge: 'Most Popular',
-    popular: true,
-    description: '30 days intensive preparation with full explanations',
-  },
-
-  {
-    id: 'lifetime',
-    name: 'Master All-Access Lifetime Pass',
-    durationLabel: 'Forever',
-    periodDays: 36500,
-    price: 499,
-    originalPrice: 1499,
-    badge: 'UNLIMITED EVERYTHING',
-    bestValue: true,
-    description: 'Lifetime access to EVERYTHING: UPSC Principal, UP Principal, all TGT Subjects, all PGT Subjects, and Custom AI Tests',
   },
   {
     id: 'tgt-series',
@@ -150,9 +167,13 @@ export default function PremiumScreen() {
   const [checkingStatus, setCheckingStatus] = useState(true);
   const [expandedFaq, setExpandedFaq] = useState<number | null>(null);
 
+  const { plan: initialPlanParam } = useLocalSearchParams<{ plan?: string }>();
   // Plan Selection State
-  const [selectedPlanId, setSelectedPlanId] = useState<'daily' | 'weekly' | 'monthly' | 'lifetime' | 'tgt-series' | 'pgt-series'>('lifetime');
+  const [selectedPlanId, setSelectedPlanId] = useState<PlanTier['id']>(
+    (initialPlanParam && PLANS.some((p) => p.id === initialPlanParam) ? initialPlanParam : 'lifetime') as PlanTier['id']
+  );
   const selectedPlan = PLANS.find((p) => p.id === selectedPlanId) || PLANS[3];
+  const [showUpsellModal, setShowUpsellModal] = useState(false);
 
   // Interactive Live Preview State
   const [sampleLang, setSampleLang] = useState<'en' | 'hi'>('en');
@@ -199,7 +220,7 @@ export default function PremiumScreen() {
     }
   };
 
-  const handleSelectPlan = (planId: 'daily' | 'weekly' | 'monthly' | 'lifetime' | 'tgt-series' | 'pgt-series') => {
+  const handleSelectPlan = (planId: PlanTier['id']) => {
     setSelectedPlanId(planId);
     const plan = PLANS.find((p) => p.id === planId) || PLANS[3];
     if (appliedCoupon?.code) {
@@ -347,6 +368,11 @@ export default function PremiumScreen() {
       } finally {
         setLoading(false);
       }
+      return;
+    }
+
+    if ((selectedPlan.id === 'notes_monthly' || selectedPlan.id === 'mocks_monthly') && !appliedCoupon) {
+      setShowUpsellModal(true);
       return;
     }
 
@@ -642,17 +668,17 @@ export default function PremiumScreen() {
         </View>
       </ImageBackground>
 
-      {/* ================= ACTIVE SUBSCRIBER STATE (IF ALREADY UNLOCKED) ================= */}
-      {isSubscribed ? (
+      {/* ================= ACTIVE SUBSCRIBER STATE (KEEP INTACT + ALLOW UPGRADE) ================= */}
+      {isSubscribed && (
         <View style={styles.activePlanCard}>
           <View style={styles.activePlanHeader}>
             <View style={styles.activeCheckCircle}>
               <Check size={24} color="#FFFFFF" />
             </View>
             <View style={{ flex: 1, marginLeft: 16 }}>
-              <Text style={styles.activePlanTitle}>You are a Premium Member!</Text>
+              <Text style={styles.activePlanTitle}>Your Current Subscription is Active!</Text>
               <Text style={styles.activePlanSub}>
-                All 150 Full Mocks and 950+ Topic-wise Tests are completely unlocked on your account.
+                Your existing mock test access is 100% intact. Want Daily Study PDFs, Chapterwise Mocks, or Daily Video Lectures? Upgrade your plan below anytime!
               </Text>
             </View>
           </View>
@@ -666,8 +692,10 @@ export default function PremiumScreen() {
             </TouchableOpacity>
           </View>
         </View>
-      ) : (
-        /* ================= HIGH-CONVERTING PURCHASING CARD ================= */
+      )}
+
+      {/* ================= HIGH-CONVERTING PURCHASING CARD (ALSO SHOWN FOR UPGRADES) ================= */}
+      {(
         <View style={styles.pricingSectionCard}>
           <View style={[styles.pricingLayout, isDesktop && styles.pricingLayoutDesktop]}>
             {/* Left Column: Outcome & Concrete Value Bundle */}
@@ -1455,6 +1483,61 @@ export default function PremiumScreen() {
     const isCleanPhoneValid = phoneNumber.replace(/\D/g, '').length === 10;
     return (
       <>
+      <Modal
+        visible={showUpsellModal}
+        transparent
+        animationType="fade"
+        onRequestClose={() => setShowUpsellModal(false)}
+      >
+        <View style={styles.modalOverlay}>
+          <View style={[styles.modalContent, { maxWidth: 440 }]}>
+            <Text style={styles.modalTitle}>Get Both Mocks + Daily PDFs for ₹99!</Text>
+            <Text style={styles.modalSubtitle}>
+              {selectedPlan.id === 'mocks_monthly'
+                ? 'With this ₹49/mo plan you only get Mock Tests (no Daily PDFs or Chapterwise Notes). Upgrade for just ₹50 more (₹99/mo) to get BOTH — or get Complete App Lifetime Access for ₹299!'
+                : 'With this ₹49/mo plan you only get Daily PDFs & Chapterwise Mocks. Upgrade for just ₹50 more (₹99/mo) to unlock ALL 150+ Full Mock Tests too — or get Complete App Lifetime Access for ₹299!'}
+            </Text>
+            <View style={{ gap: 10, marginTop: 12 }}>
+              <TouchableOpacity
+                style={[styles.modalSubmitBtn, { backgroundColor: '#10b981' }]}
+                onPress={() => {
+                  setShowUpsellModal(false);
+                  handleSelectPlan('combo_monthly');
+                  setPhoneError('');
+                  setShowPhoneModal(true);
+                }}
+              >
+                <Text style={styles.modalSubmitBtnText}>Upgrade to ₹99/mo · Both Notes + All Mocks</Text>
+              </TouchableOpacity>
+              <TouchableOpacity
+                style={[styles.modalSubmitBtn, { backgroundColor: '#6366f1' }]}
+                onPress={() => {
+                  setShowUpsellModal(false);
+                  handleSelectPlan('lifetime');
+                  setPhoneError('');
+                  setShowPhoneModal(true);
+                }}
+              >
+                <Text style={styles.modalSubmitBtnText}>Get ₹299 Lifetime · Complete App Forever</Text>
+              </TouchableOpacity>
+              <TouchableOpacity
+                style={[styles.modalCancelBtn, { borderWidth: 1, borderColor: '#cbd5e1', borderRadius: 12 }]}
+                onPress={() => {
+                  setShowUpsellModal(false);
+                  setPhoneError('');
+                  setShowPhoneModal(true);
+                }}
+              >
+                <Text style={styles.modalCancelBtnText}>
+                  {selectedPlan.id === 'mocks_monthly'
+                    ? 'Continue with ₹49/mo Mocks Only'
+                    : 'Continue with ₹49/mo Notes Only'}
+                </Text>
+              </TouchableOpacity>
+            </View>
+          </View>
+        </View>
+      </Modal>
       <Modal
         visible={showPhoneModal}
         transparent

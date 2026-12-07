@@ -12,6 +12,15 @@ export declare function linkGuestSessionToUser(guestToken: string | null | undef
     freeTestsUsed: string[];
     remainingFreeTests: number;
 }>;
+export interface SubscriptionAccessInfo {
+    active: boolean;
+    planId?: string;
+    isLegacySubscriber?: boolean;
+    hasNotesAccess: boolean;
+    hasFullMocks: boolean;
+    hasVideoLectures: boolean;
+}
+export declare function getSubscriptionAccess(uid?: string): Promise<SubscriptionAccessInfo>;
 export declare function hasActiveSubscription(uid?: string): Promise<boolean>;
 export declare function getPrincipalQuotaStatus(params: {
     uid?: string;

@@ -163,9 +163,15 @@ export default function ExamScreen() {
           setAttemptedSampleIds(attempted);
         }
 
-        // Map to TestRowItems. First 2 tests are free samples for unsubscribed users!
+        // Map to TestRowItems. First 2 tests + explicitly free papers (like UPPCS 2026) are free!
         const mappedTests: TestRowItem[] = filtered.slice(0, 30).map((paper, idx) => {
-          const isFree = !isSubscribed && idx < 2;
+          const isExplicitFree =
+            paper.price === 0 ||
+            (paper as any).isFree === true ||
+            (paper as any).isAlwaysFree === true ||
+            (paper as any).isFreeSample === true ||
+            paper.filename?.startsWith('uppsc/');
+          const isFree = !isSubscribed && (idx < 2 || isExplicitFree);
           const isLocked = !isSubscribed && !isFree;
           const tid = paper.testId || paper.id || `test_${idx}`;
           const isAttempted = attempted.has(tid);

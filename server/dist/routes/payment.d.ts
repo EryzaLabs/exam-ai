@@ -1,6 +1,8 @@
+import { Response } from 'express';
+import { AuthenticatedRequest } from '../middleware/auth';
 declare const router: import("express-serve-static-core").Router;
 export interface SubscriptionPlan {
-    id: 'daily' | 'weekly' | 'monthly' | 'lifetime' | 'ai_test' | 'tgt-series' | 'pgt-series';
+    id: 'daily' | 'weekly' | 'notes_monthly' | 'mocks_monthly' | 'combo_monthly' | 'monthly' | 'lifetime' | 'ai_test' | 'tgt-series' | 'pgt-series';
     name: string;
     tagline: string;
     price: number;
@@ -23,6 +25,7 @@ export interface CouponDefinition {
     value: number;
     description: string;
     active: boolean;
+    maxUsers?: number;
 }
 export declare const COUPONS: Record<string, CouponDefinition>;
 export declare const calculateDiscount: (coupon: CouponDefinition, basePrice?: number) => {
@@ -30,5 +33,7 @@ export declare const calculateDiscount: (coupon: CouponDefinition, basePrice?: n
     finalAmount: number;
     isFree: boolean;
 };
+export declare const razorpayCreateOrderHandler: (req: AuthenticatedRequest, res: Response) => Promise<Response<any, Record<string, any>>>;
+export declare const razorpayVerifyPaymentHandler: (req: AuthenticatedRequest, res: Response) => Promise<Response<any, Record<string, any>>>;
 export default router;
 //# sourceMappingURL=payment.d.ts.map

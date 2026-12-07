@@ -263,6 +263,54 @@ function parsePaperCatalogEntry(fileObj: { filename: string; fullPath: string },
     } catch (e) {}
   }
 
+  if (fileObj.filename.startsWith('notes_mocks/')) {
+    const isDay1Free = fileObj.filename === 'notes_mocks/day1_rte_act_2009_mock.json' || fileData.isAlwaysFree === true || fileData.price === 0;
+    return {
+      id: fileData._id || testId,
+      testId: fileData._id || testId,
+      title: fileData.title || title,
+      filename: fileObj.filename,
+      hasAnswers: true,
+      series: 'notes_mock',
+      subject: fileData.chapter || fileData.subject || 'Daily Chapterwise',
+      day: fileData.day,
+      chapter: fileData.chapter,
+      isFree: isDay1Free,
+      isAlwaysFree: isDay1Free,
+      isFreeSample: isDay1Free,
+      price: isDay1Free ? 0 : 49,
+      originalPrice: 149,
+      duration: fileData.duration_minutes || 20,
+      totalMarks: fileData.total_marks || 20,
+      totalQuestions: fileData.totalQuestions || (Array.isArray(fileData.questions) ? fileData.questions.length : 10),
+    };
+  }
+
+  if (fileObj.filename.startsWith('uppsc/')) {
+    return {
+      id: fileData._id || testId,
+      testId: fileData._id || testId,
+      title: fileData.title || title,
+      filename: fileObj.filename,
+      hasAnswers: true,
+      series: 'uppsc',
+      subject: fileData.subject || 'General Studies',
+      price: fileData.price ?? 0,
+      originalPrice: fileData.originalPrice ?? 399,
+      isFree: fileData.isFree ?? true,
+      isAlwaysFree: fileData.isAlwaysFree ?? true,
+      isFreeSample: true,
+      examBoard: fileData.examBoard || 'UPPSC',
+      year: fileData.year || '2026',
+      examDate: fileData.examDate || '2026-12-06',
+      tier: fileData.tier || 'Prelims GS Paper-I',
+      isPYQ: fileData.isPYQ ?? true,
+      duration: fileData.duration_minutes || 120,
+      totalMarks: fileData.total_marks || 200,
+      totalQuestions: fileData.totalQuestions || (Array.isArray(fileData.questions) ? fileData.questions.length : 150),
+    };
+  }
+
   if (fileObj.filename.startsWith('tgt_pgt/')) {
     return {
       id: fileData._id || testId,
@@ -297,12 +345,25 @@ function parsePaperCatalogEntry(fileObj: { filename: string; fullPath: string },
 }
 
 async function loadAllPapersListAsync(): Promise<any[]> {
+  const uppscDir = path.join(TESTS_DIR, 'uppsc');
+  const notesMocksDir = path.join(TESTS_DIR, 'notes_mocks');
   const fullMockDir = path.join(TESTS_DIR, 'full_mocks');
   const topicWiseDir = path.join(TESTS_DIR, 'topic_wise');
   const customMockDir = path.join(TESTS_DIR, 'custom_mocks');
   const tgtPgtDir = path.join(TESTS_DIR, 'tgt_pgt');
 
   const allFiles: { filename: string; fullPath: string }[] = [];
+
+  if (fs.existsSync(uppscDir)) {
+    const files = (await fs.promises.readdir(uppscDir)).filter(f => f.endsWith('.json'));
+    files.sort((a, b) => b.localeCompare(a, undefined, { numeric: true, sensitivity: 'base' }));
+    allFiles.push(...files.map(f => ({ filename: `uppsc/${f}`, fullPath: path.join(uppscDir, f) })));
+  }
+  if (fs.existsSync(notesMocksDir)) {
+    const files = (await fs.promises.readdir(notesMocksDir)).filter(f => f.endsWith('.json'));
+    files.sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' }));
+    allFiles.push(...files.map(f => ({ filename: `notes_mocks/${f}`, fullPath: path.join(notesMocksDir, f) })));
+  }
 
   if (fs.existsSync(fullMockDir)) {
     const files = (await fs.promises.readdir(fullMockDir)).filter(f => f.endsWith('.json'));
@@ -581,7 +642,7 @@ router.get('/find/:identifier', optionalAuth, async (req: AuthenticatedRequest, 
     const identifier = decodeURIComponent(req.params.identifier);
     await ensurePapersCatalogAsync();
 
-    const searchFolders = ['full_mocks', 'topic_wise', 'custom_mocks', 'tgt_pgt'];
+    const searchFolders = ['uppsc', 'notes_mocks', 'full_mocks', 'topic_wise', 'custom_mocks', 'tgt_pgt'];
     for (const folder of searchFolders) {
       const dir = path.join(TESTS_DIR, folder);
       if (!fs.existsSync(dir)) continue;
@@ -817,7 +878,7 @@ router.post('/submit', optionalAuth, async (req: AuthenticatedRequest, res: Resp
 });
 
 // GET /api/papers/:folder/:filename - Get paper content (protected & answer-key stripped)
-const ALLOWED_PAPER_FOLDERS = new Set(['full_mocks', 'topic_wise', 'custom_mocks', 'tgt_pgt']);
+const ALLOWED_PAPER_FOLDERS = new Set(['uppsc', 'notes_mocks', 'full_mocks', 'topic_wise', 'custom_mocks', 'tgt_pgt']);
 
 function resolveSafePaperPath(folder: string, filename: string): string | null {
   if (!ALLOWED_PAPER_FOLDERS.has(folder)) return null;

@@ -1,0 +1,194 @@
+import { Router, Request, Response } from 'express';
+import fs from 'fs';
+import path from 'path';
+import { AuthenticatedRequest, optionalAuth } from '../middleware/auth';
+import { getSubscriptionAccess } from '../services/free-test-session';
+
+const router = Router();
+
+const NOTES_PDF_DIR = [
+  path.resolve(process.cwd(), 'data/notes_pdfs'),
+  path.resolve(process.cwd(), 'server/data/notes_pdfs'),
+  path.resolve(__dirname, '../../data/notes_pdfs'),
+  path.resolve(__dirname, '../../../server/data/notes_pdfs'),
+].find((p) => fs.existsSync(p)) || path.resolve(__dirname, '../../data/notes_pdfs');
+
+export interface DailyNoteEntry {
+  id: string;
+  day: number;
+  title: string;
+  chapter: string;
+  description: string;
+  isFreePreview: boolean;
+  pdfs: Array<{
+    id: string;
+    label: string;
+    language: 'English' | 'Hindi';
+    filename: string;
+    pages: number;
+    kind: 'notes' | 'mcqs';
+  }>;
+  mockTest: {
+    testId: string;
+    filename: string;
+    title: string;
+    questionCount: number;
+    durationMinutes: number;
+  };
+}
+
+export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
+  {
+    id: 'day1_rte_2009',
+    day: 1,
+    title: 'Day 1: RTE Act 2009 — Admissions & School Obligations',
+    chapter: 'Right to Education (RTE) Act, 2009',
+    description:
+      'Handwritten-style comprehensive study notes covering Sec. 3, Sec. 4, 25% EWS/DG floor (Sec. 12(1)(c)), Sec. 16 detention rules, SMC norms, and 2026 Supreme Court updates.',
+    isFreePreview: true,
+    pdfs: [
+      {
+        id: 'day1_rte_notes_en',
+        label: 'Day 1 Study Notes (English PDF)',
+        language: 'English',
+        filename: 'day1_rte_act_2009_notes.pdf',
+        pages: 14,
+        kind: 'notes',
+      },
+    ],
+    mockTest: {
+      testId: 'notes_day1_rte_act_2009_mock',
+      filename: 'notes_mocks/day1_rte_act_2009_mock.json',
+      title: 'Day 1: RTE Act 2009 • Chapterwise Mock (8 Qs)',
+      questionCount: 8,
+      durationMinutes: 15,
+    },
+  },
+  {
+    id: 'day2_nep_2020',
+    day: 2,
+    title: 'Day 2: NEP 2020 & 5+3+3+4 School Structure',
+    chapter: 'National Education Policy (NEP) 2020',
+    description:
+      '30 UPSC Principal & Vice-Principal level chapterwise MCQs with detailed explanations covering Foundational, Preparatory, Middle & Secondary stages in English & Hindi.',
+    isFreePreview: false,
+    pdfs: [
+      {
+        id: 'day2_nep_mcqs_en',
+        label: 'Day 2 Practice Set (English PDF)',
+        language: 'English',
+        filename: 'day2_nep_2020_mcqs_english.pdf',
+        pages: 11,
+        kind: 'mcqs',
+      },
+      {
+        id: 'day2_nep_mcqs_hi',
+        label: 'Day 2 Practice Set (Hindi PDF)',
+        language: 'Hindi',
+        filename: 'day2_nep_2020_mcqs_hindi.pdf',
+        pages: 10,
+        kind: 'mcqs',
+      },
+    ],
+    mockTest: {
+      testId: 'notes_day2_nep_2020_mock',
+      filename: 'notes_mocks/day2_nep_2020_structure_mock.json',
+      title: 'Day 2: NEP 2020 & 5+3+3+4 Structure • Chapterwise Mock (30 Qs)',
+      questionCount: 30,
+      durationMinutes: 35,
+    },
+  },
+  {
+    id: 'day3_eval_safal',
+    day: 3,
+    title: 'Day 3: Educational Evaluation, PARAKH & SAFAL',
+    chapter: 'Educational Evaluation & Assessment (SAFAL)',
+    description:
+      'Complete 14-page notes in English & Hindi on Test vs Measurement vs Evaluation, Norm/Criterion/Ipsative grading, SAFAL KSA 2025-26, PARAKH Rashtriya Sarvekshan, and exam traps.',
+    isFreePreview: false,
+    pdfs: [
+      {
+        id: 'day3_eval_notes_en',
+        label: 'Day 3 Study Notes (English PDF)',
+        language: 'English',
+        filename: 'day3_educational_evaluation_safal_english.pdf',
+        pages: 14,
+        kind: 'notes',
+      },
+      {
+        id: 'day3_eval_notes_hi',
+        label: 'Day 3 Study Notes (Hindi PDF)',
+        language: 'Hindi',
+        filename: 'day3_educational_evaluation_safal_hindi.pdf',
+        pages: 14,
+        kind: 'notes',
+      },
+    ],
+    mockTest: {
+      testId: 'notes_day3_eval_safal_mock',
+      filename: 'notes_mocks/day3_educational_evaluation_safal_mock.json',
+      title: 'Day 3: Educational Evaluation & SAFAL • Chapterwise Mock (8 Qs)',
+      questionCount: 8,
+      durationMinutes: 15,
+    },
+  },
+];
+
+// GET /api/notes - List daily notes PDFs & chapterwise mocks
+router.get('/', optionalAuth, async (req: AuthenticatedRequest, res: Response) => {
+  try {
+    const access = await getSubscriptionAccess(req.authUid);
+    return res.json({
+      success: true,
+      isSubscribed: access.active,
+      isLegacySubscriber: Boolean(access.isLegacySubscriber),
+      hasNotesAccess: access.hasNotesAccess || Boolean(req.isAdmin),
+      hasFullMocks: access.hasFullMocks || Boolean(req.isAdmin),
+      hasVideoLectures: access.hasVideoLectures || Boolean(req.isAdmin),
+      planId: access.planId || null,
+      items: DAILY_NOTES_CATALOG,
+    });
+  } catch (error: any) {
+    console.error('Error listing daily notes:', error);
+    return res.status(500).json({ error: error.message || 'Failed to load daily notes' });
+  }
+});
+
+// GET /api/notes/pdf/:filename - Stream rebranded PDF (inline view or download)
+router.get('/pdf/:filename', optionalAuth, async (req: AuthenticatedRequest, res: Response) => {
+  try {
+    const filename = req.params.filename;
+    if (!filename || !/^[a-zA-Z0-9._-]+\.pdf$/.test(filename)) {
+      return res.status(400).json({ error: 'Invalid PDF filename' });
+    }
+
+    const filePath = path.resolve(NOTES_PDF_DIR, filename);
+    if (!filePath.startsWith(path.resolve(NOTES_PDF_DIR) + path.sep) || !fs.existsSync(filePath)) {
+      return res.status(404).json({ error: 'PDF not found' });
+    }
+
+    const isFreePreview = filename === 'day1_rte_act_2009_notes.pdf';
+    if (!isFreePreview && !req.isAdmin) {
+      const access = await getSubscriptionAccess(req.authUid);
+      if (!access.hasNotesAccess) {
+        return res.status(403).json({
+          error: 'Daily PDF & Chapterwise Notes Pass (₹49/month) required to view this PDF.',
+          code: 'NOTES_SUBSCRIPTION_REQUIRED',
+        });
+      }
+    }
+
+    const download = req.query.download === '1';
+    res.setHeader('Content-Type', 'application/pdf');
+    res.setHeader(
+      'Content-Disposition',
+      `${download ? 'attachment' : 'inline'}; filename="${filename}"`
+    );
+    return fs.createReadStream(filePath).pipe(res);
+  } catch (error: any) {
+    console.error('Error serving PDF:', error);
+    return res.status(500).json({ error: error.message || 'Failed to serve PDF' });
+  }
+});
+
+export default router;

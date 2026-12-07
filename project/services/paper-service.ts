@@ -23,6 +23,9 @@ export interface ServerPaper {
   isPYQ?: boolean;
   price?: number;
   originalPrice?: number;
+  isFree?: boolean;
+  isAlwaysFree?: boolean;
+  isFreeSample?: boolean;
   totalQuestions?: number;
   duration?: number;
   totalMarks?: number;
@@ -1882,7 +1885,33 @@ export const INITIAL_TOPIC_PAPERS: ServerPaper[] = (() => {
   }
 })();
 
+export const INITIAL_UPPSC_PAPERS: ServerPaper[] = [
+  {
+    id: 'uppcs_prelims_2026_gs1',
+    testId: 'uppcs_prelims_2026_gs1',
+    title: 'UPPCS Prelims 2026 GS Paper-I (Held 06 Dec 2026) • Free Solved Paper',
+    filename: 'uppsc/uppcs_prelims_2026_gs1.json',
+    hasAnswers: true,
+    series: 'uppsc',
+    subject: 'General Studies',
+    examBoard: 'UPPSC',
+    year: '2026',
+    examDate: '2026-12-06',
+    tier: 'Prelims GS Paper-I (Booklet HBAL-1-23)',
+    isPYQ: true,
+    isFree: true,
+    isAlwaysFree: true,
+    isFreeSample: true,
+    price: 0,
+    originalPrice: 399,
+    totalQuestions: 150,
+    duration: 120,
+    totalMarks: 200,
+  },
+];
+
 export const INITIAL_PAPERS_CATALOG: ServerPaper[] = [
+  ...INITIAL_UPPSC_PAPERS,
   ...INITIAL_FULL_MOCKS,
   ...INITIAL_TOPIC_PAPERS,
   ...INITIAL_TGT_PGT_PAPERS,

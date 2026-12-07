@@ -221,8 +221,31 @@ export async function linkGuestSessionToUser(
   });
 }
 
-export async function hasActiveSubscription(uid?: string): Promise<boolean> {
-  if (!uid) return false;
+export interface SubscriptionAccessInfo {
+  active: boolean;
+  planId?: string;
+  isLegacySubscriber?: boolean;
+  hasNotesAccess: boolean;
+  hasFullMocks: boolean;
+  hasVideoLectures: boolean;
+}
+
+// Timestamp when Daily PDFs, Chapterwise Mocks & Video Lectures plans were introduced
+const NOTES_VIDEO_LAUNCH_MS = Date.parse('2026-12-07T06:00:00Z');
+
+function extractSubTimestampMs(sub: any): number {
+  const raw = sub?.updatedAt || sub?.activatedAt || sub?.purchasedAt || sub?.createdAt || sub?.startDate;
+  if (!raw) return 0;
+  if (typeof raw === 'number') return raw;
+  if (typeof raw?.toMillis === 'function') return raw.toMillis();
+  const parsed = Date.parse(String(raw));
+  return Number.isNaN(parsed) ? 0 : parsed;
+}
+
+export async function getSubscriptionAccess(uid?: string): Promise<SubscriptionAccessInfo> {
+  if (!uid) {
+    return { active: false, hasNotesAccess: false, hasFullMocks: false, hasVideoLectures: false };
+  }
 
   const isPeriodActive = (sub: any): boolean => {
     if (!sub) return false;
@@ -241,20 +264,54 @@ export async function hasActiveSubscription(uid?: string): Promise<boolean> {
     return false;
   };
 
+  let activeSub: any = null;
   const localSubs = getLocalSubscriptions();
-  if (isPeriodActive(localSubs[uid])) return true;
-
-  try {
-    const db = getFirestoreAdmin();
-    if (db) {
-      const snap = await db.doc(`subscriptions/${uid}`).get();
-      if (snap.exists && isPeriodActive(snap.data())) {
-        return true;
+  if (isPeriodActive(localSubs[uid])) {
+    activeSub = localSubs[uid];
+  } else {
+    try {
+      const db = getFirestoreAdmin();
+      if (db) {
+        const snap = await db.doc(`subscriptions/${uid}`).get();
+        if (snap.exists && isPeriodActive(snap.data())) {
+          activeSub = snap.data();
+        }
       }
-    }
-  } catch {}
+    } catch {}
+  }
 
-  return false;
+  if (!activeSub) {
+    return { active: false, hasNotesAccess: false, hasFullMocks: false, hasVideoLectures: false };
+  }
+
+  const planId = String(activeSub.planId || activeSub.plan || 'lifetime').toLowerCase();
+  const isNotesOnly = planId === 'notes_monthly';
+  const isMocksOnly = planId === 'mocks_monthly';
+  const subTs = extractSubTimestampMs(activeSub);
+  const isLegacySubscriber =
+    subTs > 0
+      ? subTs < NOTES_VIDEO_LAUNCH_MS
+      : !['notes_monthly', 'combo_monthly'].includes(planId);
+
+  const hasNotesAccess =
+    isNotesOnly ||
+    (!isLegacySubscriber && !isMocksOnly && ['combo_monthly', 'monthly', 'lifetime'].includes(planId));
+  const hasVideoLectures =
+    !isLegacySubscriber && ['monthly', 'lifetime'].includes(planId);
+
+  return {
+    active: true,
+    planId,
+    isLegacySubscriber,
+    hasNotesAccess,
+    hasFullMocks: !isNotesOnly, // Earlier subscribers keep 100% of their mock test access intact
+    hasVideoLectures,
+  };
+}
+
+export async function hasActiveSubscription(uid?: string): Promise<boolean> {
+  const access = await getSubscriptionAccess(uid);
+  return access.active;
 }
 
 export async function getPrincipalQuotaStatus(params: {
@@ -321,9 +378,19 @@ export async function authorizeAndConsumePaperAccess(params: {
 }): Promise<PaperAccessCheckResult> {
   const { paperKey, isFreeSample, uid, guestToken, ip, consumeQuota = true } = params;
 
-  const subscribed = await hasActiveSubscription(uid);
-  if (subscribed) {
-    return { allowed: true, statusCode: 200, isSubscribed: true };
+  const subAccess = await getSubscriptionAccess(uid);
+  if (subAccess.active) {
+    if (paperKey.startsWith('notes_mocks/') && subAccess.hasNotesAccess) {
+      return { allowed: true, statusCode: 200, isSubscribed: true };
+    }
+    if (!paperKey.startsWith('notes_mocks/') && subAccess.hasFullMocks) {
+      return { allowed: true, statusCode: 200, isSubscribed: true };
+    }
+  }
+
+  // Official free papers (e.g. UPPCS Prelims 2026 GS-I & Day 1 RTE Free Sample) are always free for all users without consuming quota
+  if (paperKey.startsWith('uppsc/') || paperKey === 'notes_mocks/day1_rte_act_2009_mock.json') {
+    return { allowed: true, statusCode: 200, isSubscribed: false };
   }
 
   if (!isFreeSample) {

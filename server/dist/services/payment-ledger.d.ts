@@ -47,4 +47,6 @@ export declare function getVerifiedRevenueSummary(cutoffMs: number): {
     verifiedPaidOrders: number;
     verifiedRevenueInr: number;
 };
+export declare function getCouponUsedCount(couponCode: string): number;
+export declare function isCouponQuotaAvailable(couponCode: string, maxUsers?: number, uid?: string): boolean;
 //# sourceMappingURL=payment-ledger.d.ts.map

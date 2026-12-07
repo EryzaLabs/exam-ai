@@ -27,6 +27,11 @@ export function markFreeSamplePapers(catalog: CatalogEntry[]): Set<string> {
 
   for (const item of catalog) {
     const fn = item.filename || '';
+    if (item.isAlwaysFree || item.isFree || item.price === 0 || fn.startsWith('uppsc/')) {
+      item.isFreeSample = true;
+      freeSet.add(fn);
+      continue;
+    }
     let bucket: string | null = null;
     if (fn.startsWith('full_mocks/')) bucket = 'full_mocks';
     else if (fn.startsWith('topic_wise/')) bucket = 'topic_wise';

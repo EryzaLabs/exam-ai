@@ -4,6 +4,7 @@ import { router, usePathname } from 'expo-router';
 import {
   Home,
   FileText,
+  BookOpen,
   Brain,
   BarChart2,
   MessageSquare,
@@ -21,6 +22,7 @@ import SpotlightTarget from '@/components/SpotlightTarget';
 export const NAV_ITEMS = [
   { label: 'Home', labelHi: 'होम', path: '/', icon: Home },
   { label: 'Tests', labelHi: 'टेस्ट', path: '/test-list', icon: FileText },
+  { label: 'Daily Notes', labelHi: 'दैनिक नोट्स', path: '/daily-notes', icon: BookOpen },
   { label: 'Practice', labelHi: 'अभ्यास', path: '/practice', icon: Brain },
   { label: 'Analytics', labelHi: 'एनालिटिक्स', path: '/progress', icon: BarChart2 },
   { label: 'Vidya AI', labelHi: 'विद्या AI', path: '/assistant', icon: MessageSquare, isVidya: true },
