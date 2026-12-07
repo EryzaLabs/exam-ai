@@ -42,6 +42,7 @@ import {
   Brain,
   MessageCircle,
   Phone,
+  X,
 } from 'lucide-react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useAuth } from '@/context/auth-context';
@@ -196,6 +197,8 @@ export default function PremiumScreen() {
   );
   const selectedPlan = PLANS.find((p) => p.id === selectedPlanId) || PLANS[2];
   const [showUpsellModal, setShowUpsellModal] = useState(false);
+  const [upsellChoice, setUpsellChoice] = useState<PlanTier['id']>('combo_monthly');
+  const [checkoutPlanId, setCheckoutPlanId] = useState<PlanTier['id'] | null>(null);
 
   const visiblePlans = React.useMemo(() => {
     if (!isSubscribed) {
@@ -443,10 +446,12 @@ export default function PremiumScreen() {
     }
 
     if ((selectedPlan.id === 'notes_monthly' || selectedPlan.id === 'mocks_monthly') && !appliedCoupon) {
+      setUpsellChoice(isSubscribed ? 'monthly' : 'combo_monthly');
       setShowUpsellModal(true);
       return;
     }
 
+    setCheckoutPlanId(selectedPlan.id);
     setPhoneError('');
     setShowPhoneModal(true);
   };
@@ -455,15 +460,18 @@ export default function PremiumScreen() {
     setShowPhoneModal(false);
     setLoading(true);
 
+    const activeCheckoutPlan =
+      (checkoutPlanId && PLANS.find((p) => p.id === checkoutPlanId)) || selectedPlan;
+
     await AsyncStorage.setItem('@user_phone_number', phone).catch(() => {});
     if (user?.uid) {
       userService.updateUserProfile({ phoneNumber: phone }).catch(() => {});
     }
 
-    const finalAmount = appliedCoupon ? appliedCoupon.finalAmount : selectedPlan.price;
+    const finalAmount = appliedCoupon ? appliedCoupon.finalAmount : activeCheckoutPlan.price;
 
     trackFunnelEvent('checkout_started', {
-      planId: selectedPlan.id,
+      planId: activeCheckoutPlan.id,
       amount: finalAmount,
     }).catch(() => {});
 
@@ -471,17 +479,17 @@ export default function PremiumScreen() {
       async () => {
         try {
           trackFunnelEvent('payment_success', {
-            planId: selectedPlan.id,
+            planId: activeCheckoutPlan.id,
             amount: finalAmount,
           }).catch(() => {});
           trackFunnelEvent('pass_activated', {
-            planId: selectedPlan.id,
+            planId: activeCheckoutPlan.id,
             amount: finalAmount,
           }).catch(() => {});
           await refreshSubscription();
           setLocalSubscribed(true);
           setLoading(false);
-          const successMsg = `Congratulations! Your ${selectedPlan.name} is now active. All Mock Tests and AI Analytics are unlocked!`;
+          const successMsg = `Congratulations! Your ${activeCheckoutPlan.name} is now active. All Mock Tests and AI Analytics are unlocked!`;
           setStatusNotice({
             title: 'Payment Successful',
             message: successMsg,
@@ -496,7 +504,7 @@ export default function PremiumScreen() {
       (error) => {
         setLoading(false);
         trackFunnelEvent('payment_failed', {
-          planId: selectedPlan.id,
+          planId: activeCheckoutPlan.id,
           amount: finalAmount,
         }).catch(() => {});
         if (!/cancel/i.test(error || '')) {
@@ -514,7 +522,7 @@ export default function PremiumScreen() {
         userPhone: phone,
         amountInRupees: finalAmount,
         couponCode: appliedCoupon?.code,
-        planId: selectedPlan.id,
+        planId: activeCheckoutPlan.id,
       }
     ).finally(() => setLoading(false));
   };
@@ -1179,7 +1187,6 @@ export default function PremiumScreen() {
         <Text style={{ fontSize: 14, color: colors.muted }}>Just want to try first?</Text>
         <TouchableOpacity
           onPress={() => {
-            handleSelectPlan('daily');
             if (!user) {
               requireAuth(() => {}, {
                 title: 'Sign in for ₹9 Day Pass',
@@ -1188,6 +1195,7 @@ export default function PremiumScreen() {
               });
               return;
             }
+            setCheckoutPlanId('daily');
             setPhoneError('');
             setShowPhoneModal(true);
           }}
@@ -1284,6 +1292,66 @@ export default function PremiumScreen() {
 
   const renderPhoneModal = () => {
     const isCleanPhoneValid = phoneNumber.replace(/\D/g, '').length === 10;
+    const activeCheckoutPlan =
+      (checkoutPlanId && PLANS.find((p) => p.id === checkoutPlanId)) || selectedPlan;
+
+    const isMocksPick = selectedPlan.id === 'mocks_monthly';
+    const upsellOptions: Array<{
+      id: PlanTier['id'];
+      name: string;
+      price: number;
+      validity: string;
+      tag?: string;
+      features?: string[];
+    }> = [
+      ...(!isSubscribed
+        ? [
+            {
+              id: 'combo_monthly' as const,
+              name: 'Mocks + Daily PDFs Combo',
+              price: 99,
+              validity: '30 days',
+              tag: 'Recommended',
+              features: [
+                'All 150+ full mocks',
+                'Topic tests & previous year papers',
+                'Daily PDFs & chapterwise mocks',
+              ],
+            },
+          ]
+        : []),
+      {
+        id: 'monthly',
+        name: 'Pro + Video Lectures',
+        price: 199,
+        validity: '30 days',
+        tag: isSubscribed ? 'Recommended' : undefined,
+        features: [
+          'Everything in the Combo',
+          'Daily video lectures',
+          'Full bilingual explanations',
+        ],
+      },
+      {
+        id: 'lifetime',
+        name: 'Complete Lifetime Pass',
+        price: 299,
+        validity: 'Pay once, no renewal',
+        features: [
+          'Everything, forever',
+          'Mocks, daily PDFs & video lectures',
+        ],
+      },
+      {
+        id: selectedPlan.id,
+        name: isMocksPick ? 'All Mocks only' : 'Daily PDFs only',
+        price: 49,
+        validity: '30 days, your current pick',
+      },
+    ];
+
+    const chosenUpsell = upsellOptions.find((o) => o.id === upsellChoice) || upsellOptions[0];
+
     return (
       <>
       <Modal
@@ -1292,52 +1360,219 @@ export default function PremiumScreen() {
         animationType="fade"
         onRequestClose={() => setShowUpsellModal(false)}
       >
-        <View style={styles.modalOverlay}>
-          <View style={[styles.modalContent, { maxWidth: 440 }]}>
-            <Text style={styles.modalTitle}>Get Both Mocks + Daily PDFs for ₹99!</Text>
-            <Text style={styles.modalSubtitle}>
-              {selectedPlan.id === 'mocks_monthly'
-                ? 'With this ₹49/mo plan you only get Mock Tests (no Daily PDFs or Chapterwise Notes). Upgrade for just ₹50 more (₹99/mo) to get BOTH — or get Complete App Lifetime Access for ₹299!'
-                : 'With this ₹49/mo plan you only get Daily PDFs & Chapterwise Mocks. Upgrade for just ₹50 more (₹99/mo) to unlock ALL 150+ Full Mock Tests too — or get Complete App Lifetime Access for ₹299!'}
-            </Text>
-            <View style={{ gap: 10, marginTop: 12 }}>
+        <View
+          style={{
+            flex: 1,
+            backgroundColor: 'rgba(6, 14, 11, 0.62)',
+            justifyContent: isDesktop ? 'center' : 'flex-end',
+            alignItems: 'center',
+            padding: isDesktop ? 20 : 0,
+          }}
+        >
+          <View
+            style={{
+              width: '100%',
+              maxWidth: isDesktop ? 440 : undefined,
+              backgroundColor: colors.surface,
+              borderWidth: 1,
+              borderColor: colors.line,
+              borderRadius: isDesktop ? 20 : 0,
+              borderTopLeftRadius: 20,
+              borderTopRightRadius: 20,
+              paddingHorizontal: 22,
+              paddingTop: 26,
+              paddingBottom: 20,
+              maxHeight: '90%',
+            }}
+          >
+            <TouchableOpacity
+              onPress={() => setShowUpsellModal(false)}
+              accessibilityLabel="Close"
+              style={{
+                position: 'absolute',
+                top: 12,
+                right: 12,
+                width: 36,
+                height: 36,
+                borderRadius: 10,
+                alignItems: 'center',
+                justifyContent: 'center',
+                backgroundColor: colors.surface2,
+                zIndex: 2,
+              }}
+            >
+              <X size={18} color={colors.muted} />
+            </TouchableOpacity>
+
+            <ScrollView showsVerticalScrollIndicator={false}>
+              <Text style={{ fontSize: 13, fontWeight: '600', color: colors.success, marginBottom: 4 }}>
+                {isSubscribed ? 'Unlock Video Lectures & Lifetime' : 'Only ₹50 more'}
+              </Text>
+              <Text
+                style={{
+                  fontFamily: ChalkboardTypography.headingFamily,
+                  fontSize: 25,
+                  fontWeight: '600',
+                  color: colors.text,
+                  lineHeight: 30,
+                  paddingRight: 28,
+                }}
+              >
+                {isMocksPick
+                  ? 'Add Daily PDFs & Video Lectures'
+                  : 'Add all 150+ full mocks & lectures'}
+              </Text>
+              <Text style={{ fontSize: 14.5, color: colors.muted, marginTop: 8, marginBottom: 16, lineHeight: 21 }}>
+                {isMocksPick
+                  ? 'Your pick covers Mock Tests only. Pick a plan below. Every plan is a one-time payment.'
+                  : 'Your pick covers Daily PDFs and chapterwise mocks. Pick a plan below. Every plan is a one-time payment.'}
+              </Text>
+
+              <View style={{ gap: 10 }}>
+                {upsellOptions.map((opt) => {
+                  const isChecked = upsellChoice === opt.id;
+                  return (
+                    <TouchableOpacity
+                      key={opt.id}
+                      onPress={() => setUpsellChoice(opt.id)}
+                      activeOpacity={0.85}
+                      style={{
+                        position: 'relative',
+                        flexDirection: 'row',
+                        alignItems: 'flex-start',
+                        gap: 12,
+                        borderWidth: isChecked ? 2 : 1,
+                        borderColor: isChecked ? colors.accent : colors.line,
+                        borderRadius: 14,
+                        paddingHorizontal: isChecked ? 13 : 14,
+                        paddingVertical: isChecked ? 13 : 14,
+                        backgroundColor: colors.surface,
+                      }}
+                    >
+                      {opt.tag && (
+                        <View
+                          style={{
+                            position: 'absolute',
+                            top: -10,
+                            left: 44,
+                            backgroundColor: colors.accent,
+                            paddingHorizontal: 9,
+                            paddingVertical: 1,
+                            borderRadius: 99,
+                          }}
+                        >
+                          <Text style={{ fontSize: 11.5, fontWeight: '700', color: colors.accentText }}>
+                            {opt.tag}
+                          </Text>
+                        </View>
+                      )}
+
+                      <View
+                        style={{
+                          width: 20,
+                          height: 20,
+                          borderRadius: 10,
+                          borderWidth: 2,
+                          borderColor: isChecked ? colors.accent : colors.line,
+                          backgroundColor: isChecked ? colors.accent : 'transparent',
+                          marginTop: 2,
+                          alignItems: 'center',
+                          justifyContent: 'center',
+                        }}
+                      >
+                        {isChecked && (
+                          <View
+                            style={{
+                              width: 8,
+                              height: 8,
+                              borderRadius: 4,
+                              backgroundColor: colors.surface,
+                            }}
+                          />
+                        )}
+                      </View>
+
+                      <View style={{ flex: 1 }}>
+                        <Text style={{ fontSize: 15, fontWeight: '600', color: colors.text }}>
+                          {opt.name}
+                        </Text>
+                        <Text style={{ fontSize: 13.5, color: colors.muted, marginTop: 2 }}>
+                          {opt.validity}
+                        </Text>
+
+                        {opt.features && isChecked && (
+                          <View style={{ gap: 4, marginTop: 8 }}>
+                            {opt.features.map((feat) => (
+                              <View key={feat} style={{ flexDirection: 'row', alignItems: 'flex-start', gap: 7 }}>
+                                <Check size={14} color={colors.success} strokeWidth={2.5} style={{ marginTop: 2 }} />
+                                <Text style={{ fontSize: 13.5, color: colors.text, flex: 1 }}>{feat}</Text>
+                              </View>
+                            ))}
+                          </View>
+                        )}
+                      </View>
+
+                      <Text
+                        style={{
+                          fontFamily: ChalkboardTypography.headingFamily,
+                          fontSize: 23,
+                          fontWeight: '600',
+                          color: colors.text,
+                          lineHeight: 26,
+                        }}
+                      >
+                        ₹{opt.price}
+                      </Text>
+                    </TouchableOpacity>
+                  );
+                })}
+              </View>
+
               <TouchableOpacity
-                style={[styles.modalSubmitBtn, { backgroundColor: '#10b981' }]}
                 onPress={() => {
+                  setCheckoutPlanId(chosenUpsell.id);
                   setShowUpsellModal(false);
-                  handleSelectPlan('combo_monthly');
                   setPhoneError('');
                   setShowPhoneModal(true);
                 }}
-              >
-                <Text style={styles.modalSubmitBtnText}>Upgrade to ₹99/mo · Both Notes + All Mocks</Text>
-              </TouchableOpacity>
-              <TouchableOpacity
-                style={[styles.modalSubmitBtn, { backgroundColor: '#6366f1' }]}
-                onPress={() => {
-                  setShowUpsellModal(false);
-                  handleSelectPlan('lifetime');
-                  setPhoneError('');
-                  setShowPhoneModal(true);
+                activeOpacity={0.88}
+                style={{
+                  backgroundColor: colors.accent,
+                  borderRadius: 10,
+                  paddingVertical: 13,
+                  paddingHorizontal: 18,
+                  alignItems: 'center',
+                  marginTop: 18,
                 }}
               >
-                <Text style={styles.modalSubmitBtnText}>Get ₹299 Lifetime · Complete App Forever</Text>
-              </TouchableOpacity>
-              <TouchableOpacity
-                style={[styles.modalCancelBtn, { borderWidth: 1, borderColor: '#cbd5e1', borderRadius: 12 }]}
-                onPress={() => {
-                  setShowUpsellModal(false);
-                  setPhoneError('');
-                  setShowPhoneModal(true);
-                }}
-              >
-                <Text style={styles.modalCancelBtnText}>
-                  {selectedPlan.id === 'mocks_monthly'
-                    ? 'Continue with ₹49/mo Mocks Only'
-                    : 'Continue with ₹49/mo Notes Only'}
+                <Text style={{ fontSize: 15.5, fontWeight: '700', color: colors.accentText }}>
+                  {chosenUpsell.id === selectedPlan.id
+                    ? `Continue with ₹${chosenUpsell.price}`
+                    : `Upgrade for ₹${chosenUpsell.price}`}
                 </Text>
               </TouchableOpacity>
-            </View>
+
+              <View style={{ alignItems: 'center', marginTop: 10 }}>
+                <Text style={{ fontSize: 13, color: colors.muted, textAlign: 'center' }}>
+                  No auto-renew. Access starts right after payment.
+                </Text>
+                <TouchableOpacity
+                  onPress={() => {
+                    setCheckoutPlanId(selectedPlan.id);
+                    setShowUpsellModal(false);
+                    setPhoneError('');
+                    setShowPhoneModal(true);
+                  }}
+                  style={{ paddingVertical: 6, marginTop: 4 }}
+                >
+                  <Text style={{ fontSize: 13.5, color: colors.muted, textDecorationLine: 'underline' }}>
+                    {isMocksPick
+                      ? 'Continue with ₹49 All Mocks only'
+                      : 'Continue with ₹49 Daily PDFs only'}
+                  </Text>
+                </TouchableOpacity>
+              </View>
+            </ScrollView>
           </View>
         </View>
       </Modal>
@@ -1408,7 +1643,7 @@ export default function PremiumScreen() {
               {loading ? (
                 <ActivityIndicator size="small" color="#FFFFFF" />
               ) : (
-                <Text style={styles.modalSubmitBtnText}>Proceed to Payment · ₹{appliedCoupon ? (appliedCoupon.isFree ? 0 : appliedCoupon.finalAmount) : selectedPlan.price}</Text>
+                <Text style={styles.modalSubmitBtnText}>Proceed to Payment · ₹{appliedCoupon ? (appliedCoupon.isFree ? 0 : appliedCoupon.finalAmount) : activeCheckoutPlan.price}</Text>
               )}
             </TouchableOpacity>
 
