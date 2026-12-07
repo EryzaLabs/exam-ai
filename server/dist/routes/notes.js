@@ -71,7 +71,7 @@ exports.DAILY_NOTES_CATALOG = [
                 label: 'Day 2 Study Notes (English PDF)',
                 language: 'English',
                 filename: 'day2_nep_2020_notes_english.pdf',
-                pages: 3,
+                pages: 30,
                 kind: 'notes',
             },
             {
@@ -79,7 +79,7 @@ exports.DAILY_NOTES_CATALOG = [
                 label: 'Day 2 Study Notes (Hindi PDF)',
                 language: 'Hindi',
                 filename: 'day2_nep_2020_notes_hindi.pdf',
-                pages: 3,
+                pages: 32,
                 kind: 'notes',
             },
             {
