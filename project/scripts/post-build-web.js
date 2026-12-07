@@ -107,7 +107,7 @@ if (fs.existsSync(distIndexPath)) {
   );
 
   // Meta tags, Favicon links & mobile dvh/overflow CSS to inject
-  const headElements = `  <title>Astra Exam AI • Teacher & Principal Exam Prep</title>
+  const headElements = `  <title>Astra Exam AI • UPSC & UP Principal, DSSSB TGT & PGT Mock Tests</title>
     <style id="astra-mobile-viewport-fix">
       html, body, #root {
         width: 100%;
@@ -130,40 +130,48 @@ if (fs.existsSync(distIndexPath)) {
     <meta name="author" content="Eryza Labs" />
     <meta name="theme-color" content="#f2c94c" />
 
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href="https://astraa.study/" />
+
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Astra Exam AI • Teacher & Principal Exam Prep" />
-    <meta property="og:description" content="Master competitive exams with AI-powered mock tests, performance analytics, and personalized learning." />
-    <meta property="og:url" content="https://astra.eryzalabs.cloud" />
+    <meta property="og:title" content="Astra Exam AI • UPSC & UP Principal, DSSSB TGT & PGT Mock Tests" />
+    <meta property="og:description" content="Master UPSC Principal, UP Principal, DSSSB TGT & PGT exams with 150+ full-length CBT mock tests, 950+ topic drills, and bilingual English/Hindi explanations." />
+    <meta property="og:url" content="https://astraa.study/" />
     <meta property="og:site_name" content="Astra Exam AI" />
-    <meta property="og:image" content="/icon-512.png" />
+    <meta property="og:image" content="https://astraa.study/icon-512.png" />
 
     <!-- Twitter -->
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Astra Exam AI • Teacher & Principal Exam Prep" />
-    <meta name="twitter:description" content="Master competitive exams with AI-powered mock tests, performance analytics, and personalized learning." />
-    <meta name="twitter:image" content="/icon-512.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Astra Exam AI • UPSC & UP Principal, DSSSB TGT & PGT Mock Tests" />
+    <meta name="twitter:description" content="Master UPSC Principal, UP Principal, DSSSB TGT & PGT exams with 150+ full-length CBT mock tests, 950+ topic drills, and bilingual English/Hindi explanations." />
+    <meta name="twitter:image" content="https://astraa.study/icon-512.png" />
+
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Astra Exam AI","url":"https://astraa.study","logo":"https://astraa.study/icon-512.png","email":"support@exam-ai.com"},{"@type":"WebSite","name":"Astra Exam AI","url":"https://astraa.study","description":"Online CBT mock test platform for UPSC Principal, UP Principal, DSSSB TGT and DSSSB PGT examinations."}]}</script>
 `;
 
   html = html.replace('</head>', `${headElements}  </head>`);
+  const baseHtml = html;
+  const rootNoscript = `<div id="root"></div><noscript><main style="max-width:760px;margin:40px auto;font-family:sans-serif;padding:16px"><h1>Astra Exam AI — UPSC Principal, UP Principal, DSSSB TGT & PGT Mock Tests</h1><p>Practice 150+ full-length CBT mock tests, 950+ topic drills, and official previous-year solved papers with bilingual English and Hindi explanations.</p><nav><a href="/exam/upsc">UPSC Principal</a> | <a href="/exam/uppsc">UP Principal</a> | <a href="/exam/tgt">DSSSB TGT</a> | <a href="/exam/pgt">DSSSB PGT</a> | <a href="/test-list">All Mock Tests</a> | <a href="/practice">Topic Practice</a> | <a href="/premium">Passes</a> | <a href="/terms">Terms</a> | <a href="/privacy">Privacy</a> | <a href="/refund">Refund Policy</a> | <a href="/contact">Contact Us</a></nav></main></noscript>`;
+  const rootHtml = baseHtml.replace('<div id="root"></div>', rootNoscript);
 
-  fs.writeFileSync(distIndexPath, html, 'utf8');
-  console.log('✅ Successfully updated Astra Exam AI title, favicon links, and meta tags in dist/index.html');
+  fs.writeFileSync(distIndexPath, rootHtml, 'utf8');
+  console.log('✅ Successfully updated Astra Exam AI title, canonical, JSON-LD, and meta tags in dist/index.html');
 
-  // Generate static crawlable HTML landing pages for core exam routes
-  const SITE_ORIGIN = 'https://astra.eryzalabs.cloud';
-  const EXAM_SEO_PAGES = [
+  // Generate static crawlable HTML landing pages for core exam & info routes
+  const SITE_ORIGIN = 'https://astraa.study';
+  const STATIC_SEO_PAGES = [
     {
-      slug: 'upsc',
+      outPath: ['exam', 'upsc'],
       title: 'UPSC Principal Mock Tests & PYQs (CCS, GFR, NEP 2020) | Astra Exam AI',
       description:
-        'Prepare for the UPSC Principal Examination with focused CBT mock tests covering school administration, CCS Conduct & Leave Rules, GFR 2017, RTE, and NEP 2020.',
+        'Prepare for the UPSC Principal Examination with 150+ focused CBT mock tests covering school administration, CCS Conduct & Leave Rules, GFR 2017, RTE, and NEP 2020.',
       h1: 'UPSC Principal Mock Tests & Previous Year Papers',
       summary:
         'Practice full-length CBT mock tests and topic-wise drills covering CCS Conduct Rules 1964, CCS Leave Rules 1972, GFR 2017, DSEA 1973, RTE Act, and NEP 2020 with bilingual English/Hindi explanations.',
     },
     {
-      slug: 'uppsc',
+      outPath: ['exam', 'uppsc'],
       title: 'UPPSC / UP Principal Mock Tests & Practice Series | Astra Exam AI',
       description:
         'Prepare for UP Principal & UPPSC Principal exams with bilingual full-length CBT mocks, education policy tests, and school administration practice sets.',
@@ -172,7 +180,7 @@ if (fs.existsSync(distIndexPath)) {
         'Focused CBT mock tests and topic-wise practice covering educational leadership, service regulations, NEP 2020, and school administration.',
     },
     {
-      slug: 'tgt',
+      outPath: ['exam', 'tgt'],
       title: 'DSSSB TGT Previous Year Papers & Mock Tests | Astra Exam AI',
       description:
         'Practice DSSSB TGT Previous-Year Papers and Full-Length CBT Mock Tests with bilingual English and Hindi explanations across TGT subjects.',
@@ -181,7 +189,7 @@ if (fs.existsSync(distIndexPath)) {
         'Attempt authentic DSSSB TGT previous-year solved papers and subject-specific mock tests with instant analytics and bilingual explanations.',
     },
     {
-      slug: 'pgt',
+      outPath: ['exam', 'pgt'],
       title: 'DSSSB PGT Subject Mock Tests & Solved Papers | Astra Exam AI',
       description:
         'Strengthen your DSSSB PGT preparation with subject-specific tests, previous-year solved papers, and detailed bilingual explanations.',
@@ -189,10 +197,59 @@ if (fs.existsSync(distIndexPath)) {
       summary:
         'Practice official DSSSB PGT previous-year papers and subject tests with topic-level accuracy analytics and bilingual explanations.',
     },
+    {
+      outPath: ['test-list'],
+      title: 'All Mock Tests & Previous Year Papers | Astra Exam AI',
+      description: 'Browse 150+ full-length CBT mock tests and solved papers for UPSC Principal, UP Principal, DSSSB TGT, and DSSSB PGT.',
+      h1: 'Mock Test Catalog — UPSC Principal, UP Principal, DSSSB TGT & PGT',
+      summary: 'Explore full-length timed mock tests and previous-year question papers with instant scoring and bilingual explanations.',
+    },
+    {
+      outPath: ['practice'],
+      title: 'Topic-Wise Practice Drills (167 Topics) | Astra Exam AI',
+      description: 'Drill 167 exam topics including CCS Rules, GFR 2017, RTE 2009, NEP 2020, POCSO, and Pedagogy.',
+      h1: 'Topic-Wise Practice Tests Across 167 Syllabus Topics',
+      summary: 'Targeted 20-question topic drills with instant solutions in English and Hindi.',
+    },
+    {
+      outPath: ['premium'],
+      title: 'Passes & Pricing | Astra Exam AI',
+      description: 'Unlock unlimited full CBT mock tests, solved previous year papers, and topic analytics on Astra Exam AI.',
+      h1: 'Astra Exam AI Passes & Pricing',
+      summary: 'One-time passes for UPSC Principal, UP Principal, DSSSB TGT, and DSSSB PGT test series.',
+    },
+    {
+      outPath: ['terms'],
+      title: 'Terms and Conditions | Astra Exam AI',
+      description: 'Terms and Conditions for using Astra Exam AI mock test platform.',
+      h1: 'Terms and Conditions',
+      summary: 'Terms governing use of Astra Exam AI (astraa.study) operated by Eryza Labs.',
+    },
+    {
+      outPath: ['privacy'],
+      title: 'Privacy Policy | Astra Exam AI',
+      description: 'Privacy Policy detailing how Astra Exam AI handles user accounts, analytics, and secure payments.',
+      h1: 'Privacy Policy',
+      summary: 'How Astra Exam AI collects, uses, and protects your account and test data.',
+    },
+    {
+      outPath: ['refund'],
+      title: 'Cancellation and Refund Policy | Astra Exam AI',
+      description: 'Cancellation and Refund Policy for Astra Exam AI passes and test credits.',
+      h1: 'Cancellation and Refund Policy',
+      summary: 'Details on digital pass activation, duplicate payment refunds, and support timelines.',
+    },
+    {
+      outPath: ['contact'],
+      title: 'Contact Us | Astra Exam AI',
+      description: 'Contact Astra Exam AI support team at support@exam-ai.com.',
+      h1: 'Contact Us',
+      summary: 'Reach Astra Exam AI (Eryza Labs) at support@exam-ai.com, Mon–Sat 9 AM to 8 PM IST.',
+    },
   ];
 
-  for (const page of EXAM_SEO_PAGES) {
-    const pageUrl = `${SITE_ORIGIN}/exam/${page.slug}`;
+  for (const page of STATIC_SEO_PAGES) {
+    const pageUrl = `${SITE_ORIGIN}/${page.outPath.join('/')}`;
     const breadcrumbLd = JSON.stringify({
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
@@ -202,7 +259,8 @@ if (fs.existsSync(distIndexPath)) {
       ],
     });
 
-    let pageHtml = html
+    let pageHtml = baseHtml
+      .replace(/<link rel="canonical" href="[^"]*"\s*\/?>/i, `<link rel="canonical" href="${pageUrl}" />`)
       .replace(/<title>.*?<\/title>/i, `<title>${page.title}</title>`)
       .replace(
         /<meta name="description" content="[^"]*"\s*\/?>/i,
@@ -230,18 +288,18 @@ if (fs.existsSync(distIndexPath)) {
       )
       .replace(
         '</head>',
-        `    <link rel="canonical" href="${pageUrl}" />\n    <script type="application/ld+json">${breadcrumbLd}</script>\n  </head>`
+        `    <script type="application/ld+json">${breadcrumbLd}</script>\n  </head>`
       )
       .replace(
         '<div id="root"></div>',
-        `<div id="root"></div><noscript><main style="max-width:760px;margin:40px auto;font-family:sans-serif;padding:16px"><h1>${page.h1}</h1><p>${page.summary}</p><p><a href="${pageUrl}">Attempt 2 Free Full Tests — No Sign-Up Required</a></p></main></noscript>`
+        `<div id="root"></div><noscript><main style="max-width:760px;margin:40px auto;font-family:sans-serif;padding:16px"><h1>${page.h1}</h1><p>${page.summary}</p><p><a href="${pageUrl}">Open ${page.h1} on Astra Exam AI</a></p></main></noscript>`
       );
 
-    const examOutDir = path.join(distDir, 'exam', page.slug);
-    fs.mkdirSync(examOutDir, { recursive: true });
-    fs.writeFileSync(path.join(examOutDir, 'index.html'), pageHtml, 'utf8');
+    const outDir = path.join(distDir, ...page.outPath);
+    fs.mkdirSync(outDir, { recursive: true });
+    fs.writeFileSync(path.join(outDir, 'index.html'), pageHtml, 'utf8');
   }
-  console.log('✅ Generated static SEO HTML pages for /exam/upsc, /exam/uppsc, /exam/tgt, /exam/pgt');
+  console.log('✅ Generated static SEO HTML pages for all exam, catalog, and legal routes');
 }
 
 // Security (SEC-06): Ensure NO protected question bank JSONs are exposed in dist/
