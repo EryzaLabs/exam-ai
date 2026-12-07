@@ -147,6 +147,14 @@ export default function DesktopDashboard({ performance: propPerformance, dashboa
           </TouchableOpacity>
 
           <TouchableOpacity 
+            style={[styles.navItem, (pathname === '/daily-notes' || pathname?.includes('daily-notes')) && styles.navItemActive]} 
+            onPress={() => router.push('/daily-notes' as any)}
+          >
+            <BookOpen size={20} color={(pathname === '/daily-notes' || pathname?.includes('daily-notes')) ? '#fff' : colors.textSecondary} />
+            <Text style={[styles.navText, { color: colors.textSecondary }, (pathname === '/daily-notes' || pathname?.includes('daily-notes')) && styles.navTextActive]}>Daily Notes</Text>
+          </TouchableOpacity>
+
+          <TouchableOpacity 
             style={[styles.navItem, (pathname === '/custom-test' || pathname?.includes('custom-test')) && styles.navItemActive]} 
             onPress={() => router.push(isSubscribed ? '/custom-test' : '/premium')}
           >

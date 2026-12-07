@@ -1,13 +1,17 @@
 import React from 'react';
 import { View, Text, TouchableOpacity, StyleSheet, Platform, ScrollView, Image } from 'react-native';
-import { router, usePathname } from 'expo-router';
+import { router, usePathname, useLocalSearchParams } from 'expo-router';
 import {
   Home,
   FileText,
+  Clock,
+  Grid,
+  SlidersHorizontal,
   BookOpen,
   Brain,
   BarChart2,
   MessageSquare,
+  Bookmark,
   User,
   ShieldCheck,
   ChevronRight,
@@ -22,15 +26,20 @@ import SpotlightTarget from '@/components/SpotlightTarget';
 export const NAV_ITEMS = [
   { label: 'Home', labelHi: 'होम', path: '/', icon: Home },
   { label: 'Tests', labelHi: 'टेस्ट', path: '/test-list', icon: FileText },
+  { label: 'Full Mocks', labelHi: 'फुल मॉक्स', path: '/test-list?category=full', icon: Clock },
+  { label: 'Topic Wise', labelHi: 'टॉपिक वाइज', path: '/test-list?category=topic', icon: Grid },
   { label: 'Daily Notes', labelHi: 'दैनिक नोट्स', path: '/daily-notes', icon: BookOpen },
+  { label: 'Custom Test 👑', labelHi: 'कस्टम टेस्ट 👑', path: '/custom-test', icon: SlidersHorizontal, requiresSub: true },
   { label: 'Practice', labelHi: 'अभ्यास', path: '/practice', icon: Brain },
   { label: 'Analytics', labelHi: 'एनालिटिक्स', path: '/progress', icon: BarChart2 },
   { label: 'Vidya AI', labelHi: 'विद्या AI', path: '/assistant', icon: MessageSquare, isVidya: true },
+  { label: 'Bookmarks', labelHi: 'बुकमार्क्स', path: '/bookmarks', icon: Bookmark },
   { label: 'Profile', labelHi: 'प्रोफ़ाइल', path: '/profile', icon: User },
 ];
 
 export default function SideNav() {
   const pathname = usePathname();
+  const { category: activeCategory } = useLocalSearchParams<{ category?: string }>();
   const { colors, typography, radii } = useChalkboardTheme();
   const { user } = useAuth();
   const { isSubscribed, subscriptionData } = useSub();
@@ -49,6 +58,15 @@ export default function SideNav() {
   const isItemActive = (path: string) => {
     if (path === '/') {
       return pathname === '/' || pathname === '/index';
+    }
+    if (path === '/test-list') {
+      return pathname.startsWith('/test-list') && (!activeCategory || activeCategory === 'all');
+    }
+    if (path === '/test-list?category=full') {
+      return pathname.startsWith('/test-list') && activeCategory === 'full';
+    }
+    if (path === '/test-list?category=topic') {
+      return pathname.startsWith('/test-list') && activeCategory === 'topic';
     }
     return pathname.startsWith(path);
   };
@@ -98,7 +116,7 @@ export default function SideNav() {
                     borderRadius: radii.button,
                   },
                 ]}
-                onPress={() => router.push(item.path as any)}
+                onPress={() => router.push(((item as any).requiresSub && !isSubscribed ? '/premium' : item.path) as any)}
                 activeOpacity={0.7}
                 accessibilityRole="button"
                 accessibilityState={{ selected: active }}
