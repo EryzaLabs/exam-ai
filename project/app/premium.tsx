@@ -699,7 +699,7 @@ export default function PremiumScreen() {
         <View style={styles.pricingSectionCard}>
           <View style={[styles.pricingLayout, isDesktop && styles.pricingLayoutDesktop]}>
             {/* Left Column: Outcome & Concrete Value Bundle */}
-            <View style={styles.pricingLeftCol}>
+            <View style={[styles.pricingLeftCol, isDesktop && { flex: 1.2 }]}>
               <View style={styles.launchOfferTag}>
                 <Crown size={13} color="#B45309" />
                 <Text style={styles.launchOfferTagText}>ALL-ACCESS PASS • 2026 EDITION</Text>
@@ -764,7 +764,7 @@ export default function PremiumScreen() {
             </View>
 
             {/* Right Column: Visual Price Anchor & Action Box */}
-            <View style={styles.pricingRightCol}>
+            <View style={[styles.pricingRightCol, isDesktop && { flex: 0.9, justifyContent: 'center' }]}>
               <View style={styles.checkoutActionBox}>
                 <View style={styles.trustShieldPill}>
                   <ShieldCheck size={14} color="#059669" />
@@ -1937,7 +1937,7 @@ const styles = StyleSheet.create({
 
   mobileSafeArea: {
     flex: 1,
-    backgroundColor: '#e0a800',
+    backgroundColor: '#16241f',
   },
 
   mobileTopBar: {
@@ -1946,7 +1946,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'space-between',
     paddingHorizontal: 16,
-    backgroundColor: '#e0a800',
+    backgroundColor: '#16241f',
   },
 
   mobileBackBtn: {
@@ -2181,12 +2181,11 @@ const styles = StyleSheet.create({
   },
 
   pricingLeftCol: {
-    flex: 1.2,
+    width: '100%',
   },
 
   pricingRightCol: {
-    flex: 0.9,
-    justifyContent: 'center',
+    width: '100%',
   },
 
   launchOfferTag: {
