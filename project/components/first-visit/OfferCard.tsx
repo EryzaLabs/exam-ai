@@ -30,6 +30,8 @@ export interface OfferCardProps {
   features: string[];
   isUnlocked?: boolean;
   onSuccessPurchase?: () => void;
+  onPressUnlock?: () => void;
+  ctaLabel?: string;
 }
 
 export default function OfferCard({
@@ -42,6 +44,8 @@ export default function OfferCard({
   features,
   isUnlocked = false,
   onSuccessPurchase,
+  onPressUnlock,
+  ctaLabel,
 }: OfferCardProps) {
   const { colors, typography, radii } = useChalkboardTheme();
   const { user, requireAuth } = useAuth();
@@ -103,6 +107,10 @@ export default function OfferCard({
 
   const handleUnlock = async () => {
     if (isUnlocked) return;
+    if (onPressUnlock) {
+      onPressUnlock();
+      return;
+    }
     if (!user) {
       requireAuth(() => {}, {
         title: 'Sign in to purchase',
@@ -486,7 +494,11 @@ export default function OfferCard({
             ) : (
               <>
                 <Text style={[styles.unlockButtonText, { color: colors.white }]}>
-                  {effectivePrice <= 0 ? 'Redeem Free Pass' : `Unlock full series • ₹${effectivePrice}`}
+                  {ctaLabel
+                    ? ctaLabel
+                    : effectivePrice <= 0
+                    ? 'Redeem Free Pass'
+                    : `Unlock full series • ₹${effectivePrice}`}
                 </Text>
                 <ArrowRight size={16} color={colors.white} />
               </>

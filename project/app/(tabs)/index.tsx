@@ -319,8 +319,8 @@ export default function HomeScreen() {
   const hasPastAttempts = testHistory.length > 0;
   const hasActiveResume = activeTests.length > 0;
   const currentExamInfo = EXAMS[examMode] || EXAMS.upsc;
-  const activeSeriesPrice = examMode === 'pgt' || examMode === 'tgt' ? 199 : 199;
-  const activeSeriesOriginal = examMode === 'pgt' || examMode === 'tgt' ? 999 : 399;
+  const activeSeriesPrice = examMode === 'pgt' || examMode === 'tgt' ? 199 : 49;
+  const activeSeriesOriginal = examMode === 'pgt' || examMode === 'tgt' ? 999 : 199;
 
   const renderSuggestedPapers = (heading: string) => {
     if (suggestedPapers.length === 0) return null;
@@ -500,7 +500,11 @@ export default function HomeScreen() {
                 {!isSubscribed && (
                   <OfferCard
                     cardHeading="Get the full series"
-                    seriesName={`${currentExamInfo.shortName} Complete Pass 2026`}
+                    seriesName={
+                      examMode === 'pgt' || examMode === 'tgt'
+                        ? `${currentExamInfo.shortName} Complete Pass 2026`
+                        : `${currentExamInfo.shortName} Plans — Starting ₹49`
+                    }
                     description={currentExamInfo.tagline}
                     originalPrice={activeSeriesOriginal}
                     currentPrice={activeSeriesPrice}
@@ -509,14 +513,19 @@ export default function HomeScreen() {
                         ? 'pgt-series'
                         : examMode === 'tgt'
                         ? 'tgt-series'
-                        : 'monthly'
+                        : 'notes_monthly'
                     }
+                    ctaLabel={
+                      examMode === 'pgt' || examMode === 'tgt'
+                        ? undefined
+                        : 'View all plans (from ₹49)'
+                    }
+                    onPressUnlock={() => router.push('/premium' as any)}
                     features={[
-                      'All official previous year solved papers',
-                      'Full-length timed CBT mock tests with rank prediction',
-                      'Step-by-step explanations for all questions',
-                      'Topic-wise weakness & accuracy analytics',
-                      'Unlimited retakes throughout the 2026 examination cycle',
+                      'Daily Study PDFs & Chapterwise Mocks (from ₹49)',
+                      'All 150+ Full-length CBT mocks & Topic tests (₹99 Combo)',
+                      'Daily Video Lectures & Bilingual Explanations (₹199 Pro)',
+                      'Lifetime Access with no renewal if exam postpones (₹299)',
                     ]}
                   />
                 )}
@@ -787,8 +796,12 @@ export default function HomeScreen() {
                   <View style={{ marginTop: 24 }}>
                     <OfferCard
                       cardHeading="Unlock unlimited full mocks"
-                      seriesName={`${currentExamInfo.shortName} Complete Pass`}
-                      description="Get complete access to all full-length mocks, solved previous papers, and rank analytics."
+                      seriesName={
+                        examMode === 'pgt' || examMode === 'tgt'
+                          ? `${currentExamInfo.shortName} Complete Pass`
+                          : `${currentExamInfo.shortName} Plans — Starting ₹49`
+                      }
+                      description="Get complete access to Daily PDFs, full-length mocks, solved previous papers, and video lectures."
                       originalPrice={activeSeriesOriginal}
                       currentPrice={activeSeriesPrice}
                       planId={
@@ -796,8 +809,14 @@ export default function HomeScreen() {
                           ? 'pgt-series'
                           : examMode === 'tgt'
                           ? 'tgt-series'
-                          : 'monthly'
+                          : 'notes_monthly'
                       }
+                      ctaLabel={
+                        examMode === 'pgt' || examMode === 'tgt'
+                          ? undefined
+                          : 'View all plans (from ₹49)'
+                      }
+                      onPressUnlock={() => router.push('/premium' as any)}
                       features={[
                         'All official previous year solved papers',
                         'Full-length timed CBT mock tests with rank prediction',
