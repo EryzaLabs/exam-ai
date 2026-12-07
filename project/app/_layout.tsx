@@ -24,6 +24,7 @@ import { WalkthroughProvider } from '@/context/walkthrough-context';
 import FirstTimeWalkthrough from '@/components/FirstTimeWalkthrough';
 import PhonePromptModal from '@/components/chalkboard/PhonePromptModal';
 import UpiPaymentModal from '@/components/chalkboard/UpiPaymentModal';
+import CommunityPromptModal from '@/components/chalkboard/CommunityPromptModal';
 
 SplashScreen.preventAutoHideAsync();
 
@@ -243,6 +244,7 @@ export default function RootLayout() {
                   <FirstTimeWalkthrough />
                   <PhonePromptModal />
                   <UpiPaymentModal />
+                  <CommunityPromptModal />
                 </WalkthroughProvider>
               </ExamProvider>
             </LanguageProvider>

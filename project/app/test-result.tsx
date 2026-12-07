@@ -55,6 +55,7 @@ import Pill from '@/components/chalkboard/Pill';
 import Chip from '@/components/chalkboard/Chip';
 import TopicBar from '@/components/chalkboard/TopicBar';
 import ProgressRing from '@/components/chalkboard/ProgressRing';
+import { maybePromptCommunity } from '@/components/chalkboard/CommunityPromptModal';
 import OfferCard from '@/components/chalkboard/OfferCard';
 
 const cleanHtml = (text?: string): string => {
@@ -150,6 +151,7 @@ export default function TestResultScreen() {
 
         if (isCancelled) return;
         if (loadedPaper) setPaper(loadedPaper);
+        maybePromptCommunity().catch(() => {});
       } catch (err) {
         console.error('Error loading result:', err);
       } finally {

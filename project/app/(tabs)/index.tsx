@@ -45,6 +45,7 @@ import TopicBar from '@/components/chalkboard/TopicBar';
 import SeriesCard from '@/components/chalkboard/SeriesCard';
 import OfferCard from '@/components/chalkboard/OfferCard';
 import LegalFooter from '@/components/chalkboard/LegalFooter';
+import { maybePromptCommunity } from '@/components/chalkboard/CommunityPromptModal';
 import SpotlightTarget from '@/components/SpotlightTarget';
 import {
   useWalkthrough,
@@ -132,6 +133,8 @@ export default function HomeScreen() {
       const done = await hasCompletedWalkthrough();
       if (!done) {
         startWalkthrough('home');
+      } else {
+        maybePromptCommunity().catch(() => {});
       }
     } catch (err) {
       console.error('Failed to load dashboard data:', err);

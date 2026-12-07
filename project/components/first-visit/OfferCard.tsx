@@ -15,6 +15,7 @@ import { initiatePayment } from '@/utils/cashfree';
 import { useAuth } from '@/context/auth-context';
 import { auth } from '@/services/firebaseConfig';
 import { AstraLogo } from '@/components/chalkboard';
+import { requestCommunityPrompt } from '@/components/chalkboard/CommunityPromptModal';
 
 const API_BASE_URL =
   process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/api';
@@ -135,6 +136,7 @@ export default function OfferCard({
             text: data.message || 'Pass activated! You now have full access.',
           });
           if (onSuccessPurchase) onSuccessPurchase();
+          setTimeout(() => requestCommunityPrompt({ reason: 'purchase' }), 450);
         } else {
           setStatusBanner({
             type: 'error',
@@ -164,6 +166,7 @@ export default function OfferCard({
             text: 'Payment successful! Your series pass is now active.',
           });
           if (onSuccessPurchase) onSuccessPurchase();
+          setTimeout(() => requestCommunityPrompt({ reason: 'purchase' }), 450);
         },
         (errorMsg) => {
           setLoading(false);

@@ -1,7 +1,9 @@
 import React from 'react';
-import { View, Text, TouchableOpacity, StyleSheet } from 'react-native';
+import { View, Text, TouchableOpacity, StyleSheet, Linking, Platform } from 'react-native';
 import { router } from 'expo-router';
+import { FontAwesome5 } from '@expo/vector-icons';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
+import { TELEGRAM_CHANNEL_URL, WHATSAPP_GROUP_URL } from './CommunityPromptModal';
 
 const LINKS: Array<{ label: string; path: '/terms' | '/privacy' | '/refund' | '/contact' }> = [
   { label: 'Terms & Conditions', path: '/terms' },
@@ -11,10 +13,51 @@ const LINKS: Array<{ label: string; path: '/terms' | '/privacy' | '/refund' | '/
 ];
 
 export default function LegalFooter() {
-  const { colors } = useChalkboardTheme();
+  const { colors, radii } = useChalkboardTheme();
+
+  const openCommunityLink = (url: string) => {
+    if (Platform.OS === 'web' && typeof window !== 'undefined') {
+      window.open(url, '_blank', 'noopener,noreferrer');
+    } else {
+      Linking.openURL(url).catch(() => {});
+    }
+  };
 
   return (
     <View style={[styles.footer, { borderTopColor: colors.line }]}>
+      <View style={styles.communityRow}>
+        <TouchableOpacity
+          onPress={() => openCommunityLink(TELEGRAM_CHANNEL_URL)}
+          activeOpacity={0.75}
+          style={[
+            styles.communityPill,
+            {
+              borderColor: '#229ED9',
+              backgroundColor: 'rgba(34, 158, 217, 0.1)',
+              borderRadius: radii.pill,
+            },
+          ]}
+        >
+          <FontAwesome5 name="telegram-plane" size={13} color="#229ED9" />
+          <Text style={[styles.communityText, { color: colors.text }]}>Telegram</Text>
+        </TouchableOpacity>
+        <TouchableOpacity
+          onPress={() => openCommunityLink(WHATSAPP_GROUP_URL)}
+          activeOpacity={0.75}
+          style={[
+            styles.communityPill,
+            {
+              borderColor: '#25D366',
+              backgroundColor: 'rgba(37, 211, 102, 0.1)',
+              borderRadius: radii.pill,
+            },
+          ]}
+        >
+          <FontAwesome5 name="whatsapp" size={14} color="#25D366" />
+          <Text style={[styles.communityText, { color: colors.text }]}>WhatsApp</Text>
+        </TouchableOpacity>
+      </View>
+
       <View style={styles.linksRow}>
         {LINKS.map((item, idx) => (
           <React.Fragment key={item.path}>
@@ -46,7 +89,26 @@ const styles = StyleSheet.create({
     paddingBottom: 20,
     borderTopWidth: 1,
     alignItems: 'center',
-    gap: 8,
+    gap: 10,
+  },
+  communityRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 10,
+    marginBottom: 2,
+  },
+  communityPill: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    paddingHorizontal: 12,
+    paddingVertical: 6,
+    borderWidth: 1,
+  },
+  communityText: {
+    fontSize: 12,
+    fontWeight: '700',
   },
   linksRow: {
     flexDirection: 'row',

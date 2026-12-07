@@ -51,6 +51,7 @@ import { trackFunnelEvent } from '@/services/analytics-service';
 import DesktopDashboard from '@/components/DesktopDashboard';
 import { AstraMark } from '@/components/chalkboard/AstraLogo';
 import LegalFooter from '@/components/chalkboard/LegalFooter';
+import { requestCommunityPrompt } from '@/components/chalkboard/CommunityPromptModal';
 
 export interface PlanTier {
   id: 'daily' | 'weekly' | 'monthly' | 'lifetime' | 'tgt-series' | 'pgt-series';
@@ -328,6 +329,7 @@ export default function PremiumScreen() {
           setLocalSubscribed(true);
           const msg = data.message || `Coupon '${appliedCoupon.code}' applied! ${selectedPlan.name} activated.`;
           setStatusNotice({ title: 'Pass Activated', message: msg, type: 'success' });
+          setTimeout(() => requestCommunityPrompt({ reason: 'purchase' }), 500);
         } else {
           setStatusNotice({
             title: 'Coupon Error',
@@ -388,6 +390,7 @@ export default function PremiumScreen() {
             message: successMsg,
             type: 'success',
           });
+          setTimeout(() => requestCommunityPrompt({ reason: 'purchase' }), 500);
         } catch (e) {
           console.error('Error in subscription callback:', e);
         }
