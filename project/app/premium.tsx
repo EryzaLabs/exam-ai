@@ -77,7 +77,7 @@ export const PLANS: PlanTier[] = [
     durationLabel: '30 Days',
     periodDays: 30,
     price: 49,
-    originalPrice: 49,
+    originalPrice: 199,
     description: 'Daily study notes PDFs & chapterwise mock tests inside the app (30 days)',
   },
   {
@@ -86,7 +86,7 @@ export const PLANS: PlanTier[] = [
     durationLabel: '30 Days',
     periodDays: 30,
     price: 49,
-    originalPrice: 49,
+    originalPrice: 199,
     description: 'All 150+ Full Mock Tests, Topic Tests & Previous Year Papers (30 days)',
   },
   {
@@ -95,7 +95,7 @@ export const PLANS: PlanTier[] = [
     durationLabel: '30 Days',
     periodDays: 30,
     price: 99,
-    originalPrice: 99,
+    originalPrice: 399,
     badge: 'Best monthly combo',
     description: 'All 150+ full mocks, topic tests, previous year papers, daily PDFs & chapterwise mocks (30 days)',
   },
@@ -105,7 +105,7 @@ export const PLANS: PlanTier[] = [
     durationLabel: '30 Days',
     periodDays: 30,
     price: 199,
-    originalPrice: 199,
+    originalPrice: 499,
     popular: true,
     description: 'Everything in the Combo + Daily Video Lectures & Full Bilingual Explanations (30 days)',
   },
@@ -115,7 +115,7 @@ export const PLANS: PlanTier[] = [
     durationLabel: 'Lifetime',
     periodDays: 36500,
     price: 299,
-    originalPrice: 299,
+    originalPrice: 999,
     badge: 'Best value',
     bestValue: true,
     description: 'Everything in Pro, forever: All Mocks, Daily PDFs, Video Lectures, UPSC, UPPSC, TGT & PGT',
@@ -742,8 +742,20 @@ export default function PremiumScreen() {
         </View>
       )}
 
-      {/* ================= COMPACT 1-LINE EXAM BLUEPRINT ================= */}
-      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 18, rowGap: 6, marginBottom: 24 }}>
+      {/* ================= COMPACT 1-LINE EXAM BLUEPRINT + LIMITED TIME OFFER ================= */}
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 18, rowGap: 8, marginBottom: 24 }}>
+        <View
+          style={{
+            backgroundColor: colors.accent,
+            paddingHorizontal: 10,
+            paddingVertical: 3,
+            borderRadius: 99,
+          }}
+        >
+          <Text style={{ fontSize: 12, fontWeight: '700', color: colors.accentText }}>
+            Limited time offer
+          </Text>
+        </View>
         <Text style={{ fontSize: 14, color: colors.muted }}>
           <Text style={{ fontWeight: '700', color: colors.text }}>120</Text> questions
         </Text>
@@ -831,18 +843,31 @@ export default function PremiumScreen() {
                       {plan.name}
                     </Text>
 
-                    <Text
-                      style={{
-                        fontFamily: ChalkboardTypography.headingFamily,
-                        fontSize: 38,
-                        fontWeight: '600',
-                        color: colors.text,
-                        lineHeight: 44,
-                        marginTop: 8,
-                      }}
-                    >
-                      ₹{plan.price}
-                    </Text>
+                    <View style={{ flexDirection: 'row', alignItems: 'baseline', gap: 8, marginTop: 8 }}>
+                      <Text
+                        style={{
+                          fontFamily: ChalkboardTypography.headingFamily,
+                          fontSize: 38,
+                          fontWeight: '600',
+                          color: colors.text,
+                          lineHeight: 44,
+                        }}
+                      >
+                        ₹{plan.price}
+                      </Text>
+                      {plan.originalPrice > plan.price && (
+                        <Text
+                          style={{
+                            fontSize: 16,
+                            fontWeight: '500',
+                            color: colors.muted,
+                            textDecorationLine: 'line-through',
+                          }}
+                        >
+                          ₹{plan.originalPrice}
+                        </Text>
+                      )}
+                    </View>
 
                     <Text style={{ fontSize: 13.5, color: colors.muted, marginTop: 2 }}>
                       {formatValidity(plan)}
@@ -1512,17 +1537,34 @@ export default function PremiumScreen() {
                         )}
                       </View>
 
-                      <Text
-                        style={{
-                          fontFamily: ChalkboardTypography.headingFamily,
-                          fontSize: 23,
-                          fontWeight: '600',
-                          color: colors.text,
-                          lineHeight: 26,
-                        }}
-                      >
-                        ₹{opt.price}
-                      </Text>
+                      <View style={{ alignItems: 'flex-end' }}>
+                        <Text
+                          style={{
+                            fontFamily: ChalkboardTypography.headingFamily,
+                            fontSize: 23,
+                            fontWeight: '600',
+                            color: colors.text,
+                            lineHeight: 26,
+                          }}
+                        >
+                          ₹{opt.price}
+                        </Text>
+                        {(() => {
+                          const match = PLANS.find((p) => p.id === opt.id);
+                          if (!match || match.originalPrice <= opt.price) return null;
+                          return (
+                            <Text
+                              style={{
+                                fontSize: 12.5,
+                                color: colors.muted,
+                                textDecorationLine: 'line-through',
+                              }}
+                            >
+                              ₹{match.originalPrice}
+                            </Text>
+                          );
+                        })()}
+                      </View>
                     </TouchableOpacity>
                   );
                 })}
