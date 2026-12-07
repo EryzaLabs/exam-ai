@@ -558,6 +558,45 @@
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
+      "id": "e94b881d-e17c-47fc-bb12-e58190e2cafd",
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "कंप्यूटर चेसिस के अंदर अत्यधिक धूल जमा होने से मुख्य रूप से किस हार्डवेयर जोखिम का सामना करना पड़ता है?\n(1) प्राथमिक सिस्टम RAM बस बैंडविड्थ का अनियंत्रित भौतिक विस्तार और गतिशील वृद्धि।",
+      "options_hindi": [
+        "प्राथमिक सिस्टम RAM बस बैंडविड्थ का अनियंत्रित भौतिक विस्तार और गतिशील वृद्धि।",
+        "निर्माता के विनिर्देशों से परे प्रोसेसर क्लॉक आवृत्ति की स्वतः ओवरक्लॉकिंग।",
+        "अवरुद्ध वायु प्रवाह के कारण अत्यधिक गर्म होना, जिससे CPU थर्मल थ्रॉटलिंग और संभावित हार्डवेयर क्षति होती है।",
+        "सॉलिड-स्टेट ड्राइव फ्लैश स्टोरेज का अस्थायी कैश मेमोरी में स्थायी रूपांतरण।"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; Computer Fundamentals and Hardware",
+      "subject": "Digital Literacy",
+      "language": "bilingual",
+      "question_english": "Excessive dust accumulation inside a computer chassis leads primarily to which hardware risk?\nUncontrolled physical expansion and dynamic increase of primary system RAM bus bandwidth.",
+      "options_english": [
+        "Uncontrolled physical expansion and dynamic increase of primary system RAM bus bandwidth.",
+        "Automatic overclocking of the processor clock frequency beyond manufacturer specifications.",
+        "Overheating due to blocked airflow, causing CPU thermal throttling and potential hardware damage.",
+        "Permanent conversion of solid-state drive flash storage into volatile cache memory."
+      ],
+      "correct_answer": "c",
+      "explanation_english": "Excessive dust accumulation inside a desktop computer chassis poses significant hardware risks by coating internal cooling fan blades, blocking ventilation mesh grilles, and insulating heatsink fins. This physical obstruction severely restricts cooling airflow across microprocessors, leading to rapid thermal heat buildup. Elevated operational temperatures trigger automatic CPU thermal throttling, reducing processing clock speeds to prevent catastrophic permanent hardware damage.",
+      "explanation_hindi": "सही उत्तर (c) है। कंप्यूटर चेसिस के अंदर अत्यधिक धूल जमा होना आंतरिक कूलिंग फैन ब्लेड्स को ढक देता है, वेंटिलेशन ग्रिल्स को अवरुद्ध करता है और हीटसिंक फिन्स को इंसुलेट करता है। यह भौतिक अवरोध माइक्रोप्रोसेसर के चारों ओर कूलिंग एयरफ्लो को गंभीर रूप से सीमित करता है, जिससे तेजी से थर्मल हीट का निर्माण होता है। बढ़ी हुई संचालन तापमान स्वचालित CPU थर्मल थ्रॉटलिंग को सक्रिय करता है, जिससे प्रसंस्करण घड़ी की गति को कम किया जाता है ताकि स्थायी हार्डवेयर क्षति से बचा जा सके।",
+      "topic": "Computer Fundamentals and Hardware",
+      "difficulty": "medium",
+      "key_facts": [
+        "Excessive dust can block airflow and cause overheating.",
+        "Thermal throttling is a protective mechanism for CPUs.",
+        "Printed answer key: (C) Overheating due to blocked airflow, causing"
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
       "id": "4f28ec0b-c676-49ab-97c2-51892861a743",
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "कंप्यूटर डेटा मापन की निम्नलिखित इकाइयों को बढ़ते क्रम में व्यवस्थित करें:\nA. मेगाबाइट (MB)\nB. पेटाबाइट (PB)",

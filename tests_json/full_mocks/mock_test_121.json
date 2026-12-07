@@ -1823,6 +1823,46 @@
       "processed_at": "2026-10-21T19:00:00.000+00:00"
     },
     {
+      "id": "f6f24a9a-e634-4fe2-bafe-cf8ddafd5cf5",
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "2. क्रिप्टोग्राफिक मिटाना या मल्टी-पास डेटा ओवरराइटिंग करें।",
+      "options_hindi": [
+        "कंप्यूटर वर्म (Computer Worm)",
+        "ट्रोजन हॉर्स (Trojan Horse)",
+        "एडवेयर (Adware)",
+        "लॉजिक बॉम्ब (Logic Bomb)"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; Cybersecurity and Data Protection",
+      "subject": "Digital Literacy",
+      "language": "bilingual",
+      "question_english": "Perform cryptographic erase or multi-pass data overwriting.",
+      "options_english": [
+        "Computer Worm",
+        "Trojan Horse",
+        "Adware",
+        "Logic Bomb"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "Malicious software programs are categorized based on their propagation mechanisms and behaviors. Computer worms are standalone malicious software programs designed to self-replicate and propagate independently across computer networks without any human intervention, user interaction, or attachment to a host file. By exploiting operating system security vulnerabilities, worms spread rapidly across connected devices, consuming significant network bandwidth, depleting system processing resources, and causing widespread network congestion across infrastructure.",
+      "explanation_hindi": "सही उत्तर (a) है। दुर्भावनापूर्ण सॉफ़्टवेयर कार्यक्रमों को उनके प्रसार तंत्र और व्यवहार के आधार पर वर्गीकृत किया जाता है। कंप्यूटर की कीड़े स्वतंत्र रूप से कार्य करने वाले दुर्भावनापूर्ण सॉफ़्टवेयर कार्यक्रम होते हैं जो मानव हस्तक्षेप, उपयोगकर्ता इंटरैक्शन, या किसी मेज़बान फ़ाइल से जुड़े बिना कंप्यूटर नेटवर्क में स्वतंत्र रूप से आत्म-प्रतिकृति और प्रसार करने के लिए डिज़ाइन किए गए हैं। ऑपरेटिंग सिस्टम की सुरक्षा कमजोरियों का लाभ उठाकर, कीड़े जुड़े हुए उपकरणों में तेजी से फैलते हैं, महत्वपूर्ण नेटवर्क बैंडविड्थ का उपभोग करते हैं, प्रणाली संसाधनों को समाप्त करते हैं, और अवसंरचना में व्यापक नेटवर्क भीड़ का कारण बनते हैं।",
+      "topic": "Cybersecurity and Data Protection",
+      "difficulty": "medium",
+      "key_facts": [
+        "Computer worms self-replicate and propagate independently.",
+        "They exploit operating system vulnerabilities.",
+        "Worms can cause significant network congestion.",
+        "Printed answer key: (A) Computer Worm"
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
       "id": "459544bf-9fc2-4b8d-9c56-80b4e1f9dcd0",
       "created_at": "2026-10-18T17:00:51Z",
       "question_hindi": "दिल्ली विद्यालय शिक्षा अधिनियम में मान्यता-प्राप्त, सहायता-प्राप्त और गैर-सहायता-प्राप्त विद्यालयों के बीच अंतर किया गया है। “गैर-सहायता-प्राप्त अल्पसंख्यक विद्यालय” की सर्वोत्तम परिभाषा कौन-सी है?",
@@ -2947,6 +2987,44 @@
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
+      "id": "a7f17246-a210-4bd3-a573-f58ba70ab795",
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "19. सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी, और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ",
+      "options_hindi": [
+        "जेनेटिक इंजीनियरिंग में DNA पॉलीमरेज़ का उपयोग केवल विशिष्ट स्थलों पर DNA को काटने के लिए आणविक कैंची के रूप में किया जाता है।",
+        "RAM (रैंडम एक्सेस मेमोरी) एक गैर-वाष्पशील द्वितीयक भंडारण उपकरण है जो बिजली बंद होने के बाद भी डेटा को सुरक्षित रखता है।",
+        "भारत का आदित्य-एल1 मिशन मंगल ग्रह की ध्रुवीय सतह और वायुमंडल का अध्ययन करने के लिए प्रक्षेपित किया गया था।",
+        "CRISPR-Cas9 एक जीनोम-संपादन तकनीक है जो DNA अनुक्रमों में सटीक संशोधन करने में सक्षम बनाती है।"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "subject": "General Knowledge",
+      "language": "bilingual",
+      "question_english": "19. Question text derived from Information Technology, Biotechnology, and Scientific Achievements.",
+      "options_english": [
+        "DNA polymerase is used in genetic engineering solely as a molecular scissor to cut DNA at specific sites.",
+        "RAM (Random Access Memory) is a non-volatile secondary storage device that retains data after power-off.",
+        "India's Aditya-L1 mission was launched to study the polar surface and atmosphere of Mars.",
+        "CRISPR-Cas9 is a genome-editing technology that enables precise modification of DNA sequences."
+      ],
+      "correct_answer": "d",
+      "explanation_english": "The official answer key indicates that the correct option is (D). This suggests that the content of option D is the most accurate or relevant in the context of the question posed.",
+      "explanation_hindi": "सही उत्तर (d) है। यह दर्शाता है कि विकल्प D का सामग्री प्रश्न के संदर्भ में सबसे सटीक या प्रासंगिक है।",
+      "topic": "Information Technology, Biotechnology, and Scientific Achievements",
+      "difficulty": "easy",
+      "key_facts": [
+        "Printed answer key: (D) Option",
+        "Answer explanation extracted from supplied reference material: Official answer key is (D)."
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
       "id": "2afd9e0a-f0e9-4bb1-b197-9bd1a4e3e770",
       "created_at": "2026-10-21T19:00:00.000+00:00",
       "question_hindi": "एक शैक्षणिक नेता के रूप में प्रौद्योगिकी एकीकरण के लिए शिक्षक प्रशिक्षण आयोजित करते समय, आप यह सुनिश्चित करते हैं कि प्रशिक्षण 'टीपैक' (TPACK) मॉडल पर आधारित हो। इस मॉडल में 'शिक्षणशास्त्रीय ज्ञान' (Pedagogical Knowledge - PK) से क्या तात्पर्य है?",
@@ -3527,6 +3605,44 @@
       "processed_at": "2026-10-30T05:43:56Z"
     },
     {
+      "id": "187a7248-dbcc-4c1e-8d8c-212683abf231",
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "58. 2024–2025 में भारत के मुख्य न्यायाधीशों की अनुक्रमिक नियुक्तियों पर विचार करें:",
+      "options_hindi": [
+        "1 — 2 — 3",
+        "2 — 1 — 3",
+        "1 — 3 — 2",
+        "3 — 2 — 1"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; National Current Affairs",
+      "subject": "General Knowledge",
+      "language": "bilingual",
+      "question_english": "58. Consider the sequential appointments of Chief Justices of India in 2024–2025:",
+      "options_english": [
+        "1 — 2 — 3",
+        "2 — 1 — 3",
+        "1 — 3 — 2",
+        "3 — 2 — 1"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "The succession sequence of Chief Justices of India during 2024–2025 followed established constitutional traditions and judicial seniority principles. Justice Sanjiv Khanna served as Chief Justice prior to the tenure of Justice B.R. Gavai, who assumed office in May 2025. Subsequently, Justice Surya Kant assumed office as Chief Justice of India in November 2025, maintaining continuity in judicial leadership.",
+      "explanation_hindi": "सही उत्तर (a) है। 2024–2025 में भारत के मुख्य न्यायाधीशों की नियुक्तियों का अनुक्रम स्थापित संवैधानिक परंपराओं और न्यायिक वरिष्ठता के सिद्धांतों का पालन करता है। न्यायमूर्ति संजीव खन्ना ने न्यायमूर्ति बी.आर. गवाई के कार्यकाल से पहले मुख्य न्यायाधीश के रूप में कार्य किया, जिन्होंने मई 2025 में पद ग्रहण किया। इसके बाद, न्यायमूर्ति सूर्य कांत ने नवंबर 2025 में भारत के मुख्य न्यायाधीश के रूप में कार्यभार संभाला, जिससे न्यायिक नेतृत्व में निरंतरता बनी रही।",
+      "topic": "National Current Affairs",
+      "difficulty": "easy",
+      "key_facts": [
+        "Printed answer key: (A) 1 — 2 — 3",
+        "Answer explanation extracted from supplied reference material: The succession sequence of Chief Justices of India during 2024–2025 followed established constitutional traditions and judicial seniority principles."
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
       "id": "39a1b788-5a04-407c-85b0-c5f04cbef711",
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "1968 में राष्ट्रीय शिक्षा नीति के निर्माण का प्राथमिक कारण क्या था?",
@@ -3562,6 +3678,45 @@
         "National Policy on Education (1968) aimed to unify the fragmented post-independence education system.",
         "The policy emphasized national integration and equalization of educational opportunities.",
         "It was a response to varying regional standards and administrative disparities."
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
+      "id": "ec33b26a-7425-491c-8508-ef14dad05025",
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "1. मूल्यांकन ब्लूप्रिंट की स्थापना\nशिक्षण उद्देश्यों के साथ संरेखित",
+      "options_hindi": [
+        "बंद, मालिकाना और एकाश्म (मोनोलिथिक)",
+        "खुला (ओपन), अंतर-संचालनीय (इंटरऑपरेबल) और संघीय (फेडरेटेड)",
+        "केंद्रीकृत, एकल-विक्रेता और कठोर",
+        "स्वतंत्र, केवल ऑफ़लाइन और गैर-मानकीकृत"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; National ICT in Education Platforms",
+      "subject": "Digital Literacy",
+      "language": "bilingual",
+      "question_english": "Establishing the assessment blueprint aligned with learning objectives.",
+      "options_english": [
+        "Closed, proprietary, and monolithic",
+        "Open, interoperable, and federated",
+        "Centralized, single-vendor, and rigid",
+        "Standalone, offline-only, and non-standardized"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "The National Digital Education Architecture provides a digital infrastructure framework that empowers educational ecosystems across India. It operates on open, interoperable, and federated architectural principles, enabling diverse digital platforms, applications, and tools to connect seamlessly. This architecture avoids monolithic or centralized database constraints, allowing state and national entities to build customizable, scalable solutions while adhering to standardized digital protocols, specifications, and building blocks.",
+      "explanation_hindi": "सही उत्तर (b) है। राष्ट्रीय डिजिटल शिक्षा आर्किटेक्चर एक डिजिटल अवसंरचना ढांचा प्रदान करता है जो भारत में शैक्षिक पारिस्थितिकी तंत्र को सशक्त बनाता है। यह खुले, इंटरऑपरेबल और संघीय आर्किटेक्चरल सिद्धांतों पर कार्य करता है, जिससे विभिन्न डिजिटल प्लेटफार्मों, अनुप्रयोगों और उपकरणों को निर्बाध रूप से जोड़ने की अनुमति मिलती है। यह आर्किटेक्चर एकीकृत या केंद्रीकृत डेटाबेस की बाधाओं से बचता है, जिससे राज्य और राष्ट्रीय संस्थाएं अनुकूलन योग्य, स्केलेबल समाधान बना सकती हैं जबकि मानकीकृत डिजिटल प्रोटोकॉल, विनिर्देशों और निर्माण ब्लॉकों का पालन करती हैं।",
+      "topic": "National ICT in Education Platforms",
+      "difficulty": "medium",
+      "key_facts": [
+        "The National Digital Education Architecture empowers educational ecosystems.",
+        "It operates on open, interoperable, and federated principles.",
+        "Printed answer key: (B) Open, interoperable, and federated"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

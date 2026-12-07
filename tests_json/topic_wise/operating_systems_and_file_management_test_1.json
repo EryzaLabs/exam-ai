@@ -674,6 +674,46 @@
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
+      "id": "0a5f440b-e3ab-428d-9541-f3fa5ea18db5",
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "22. सिस्टम सॉफ़्टवेयर और ड्राइवरों के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. एक डिवाइस ड्राइवर ऑपरेटिंग सिस्टम और हार्डवेयर परिधीयों के बीच एक अनुवादक के रूप में कार्य करता है।",
+      "options_hindi": [
+        "A, C और D",
+        "A, B और C",
+        "B, C और D",
+        "A, B, C और D"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; Operating Systems and File Management",
+      "subject": "Digital Literacy",
+      "language": "bilingual",
+      "question_english": "Consider the following statements regarding system software and drivers:\nA. A device driver acts as a translator between the operating system and hardware peripherals.",
+      "options_english": [
+        "A, C and D",
+        "A, B and C",
+        "B, C and D",
+        "A, B, C and D"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "System software relies on specialized modules to enable seamless hardware interaction and system stability. Device drivers translate generic operating system calls into physical commands required by hardware peripherals. Updating drivers rectifies functional bugs and addresses security vulnerabilities. Firmware comprises permanent control software programmed into non-volatile hardware memory. Operating systems cannot interact directly with specialized peripheral hardware components without requiring corresponding driver modules to interpret low-level execution signals properly.",
+      "explanation_hindi": "सही उत्तर (a) है। सिस्टम सॉफ़्टवेयर विशेषीकृत मॉड्यूल पर निर्भर करता है ताकि हार्डवेयर इंटरैक्शन और सिस्टम स्थिरता को सुगम बनाया जा सके। डिवाइस ड्राइवर सामान्य ऑपरेटिंग सिस्टम कॉल को भौतिक आदेशों में अनुवाद करता है जो हार्डवेयर परिधीयों द्वारा आवश्यक होते हैं। ड्राइवरों को अपडेट करना कार्यात्मक बग को ठीक करता है और सुरक्षा कमजोरियों को संबोधित करता है। फर्मवेयर स्थायी नियंत्रण सॉफ़्टवेयर है जो गैर-स्वैप योग्य हार्डवेयर मेमोरी में प्रोग्राम किया गया है। ऑपरेटिंग सिस्टम सीधे विशेषीकृत परिधीय हार्डवेयर घटकों के साथ इंटरैक्ट नहीं कर सकते हैं बिना संबंधित ड्राइवर मॉड्यूल की आवश्यकता के जो निम्न-स्तरीय निष्पादन संकेतों को सही ढंग से व्याख्या करते हैं।",
+      "topic": "Operating Systems and File Management",
+      "difficulty": "medium",
+      "key_facts": [
+        "Device drivers translate OS calls into hardware commands.",
+        "Updating drivers fixes bugs and security issues.",
+        "Firmware is permanent control software.",
+        "Printed answer key: (A) A, C and D"
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
       "id": "f653ca64-729b-4577-b1f1-07bce9ebcc6b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "निम्नलिखित में से कौन सा वर्ण सामान्यतः\nWindows फ़ाइल नामकरण नियमों में निषिद्ध है?",

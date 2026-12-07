@@ -6,14 +6,14 @@
   "created_at": "2026-10-30T08:17:58.879016",
   "questions": [
     {
-      "id": "a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6",
+      "id": "a1b2c3d4-1234-5678-90ab-cdef12345678",
       "created_at": "2023-10-29T21:00:00Z",
       "subject": "General English",
       "topic": "Sentence Improvement and Rearrangement",
       "language": "bilingual",
       "source": "AI-generated from supplied reference material; Sentence Improvement and Rearrangement",
-      "question_english": "Select the option that best improves the underlined portion of the sentence: 'If the committee would have reviewed the report earlier, the administrative oversight could have been avoided.'",
-      "question_hindi": "वह विकल्प चुनें जो वाक्य के अधरित भाग को सबसे अच्छा सुधारता है: 'यदि समिति ने पहले रिपोर्ट की समीक्षा की होती, तो प्रशासनिक oversight से बचा जा सकता था।'",
+      "question_english": "Which of the following sentences is grammatically correct?",
+      "question_hindi": "निम्नलिखित में से कौन सा वाक्य व्याकरण की दृष्टि से सही है?",
       "option_labels": [
         "A",
         "B",
@@ -21,25 +21,64 @@
         "D"
       ],
       "options_english": [
-        "would review",
-        "has reviewed",
-        "had reviewed",
-        "will have reviewed"
+        "Each of the selected candidates has been instructed to submit original documents.",
+        "Each of the selected candidates have been instructed to submit original documents.",
+        "Each of the selected candidate has been instructed to submit original documents.",
+        "Each of the selected candidates were instructed to submit original documents."
       ],
       "options_hindi": [
-        "समीक्षा करेगी",
-        "ने समीक्षा की है",
-        "ने समीक्षा की थी",
-        "समीक्षा करेगी"
+        "चयनित अभ्यर्थियों में से प्रत्येक को मूल दस्तावेज जमा करने का निर्देश दिया गया है।",
+        "चयनित अभ्यर्थियों में से प्रत्येक को मूल दस्तावेज जमा करने का निर्देश दिए गए हैं।",
+        "चयनित अभ्यर्थी में से प्रत्येक को मूल दस्तावेज जमा करने का निर्देश दिया गया है।",
+        "चयनित अभ्यर्थियों में से प्रत्येक को मूल दस्तावेज जमा करने का निर्देश दिए गए थे।"
       ],
-      "correct_answer": "c",
-      "explanation_english": "had reviewed. Third conditional sentences express hypothetical past situations and their unfulfilled outcomes. The standard grammatical structure for a third conditional requires the past perfect tense in the conditional 'if' clause and 'would have' combined with a past participle in the main result clause. Replacing the redundant modal phrase in the conditional clause with the past perfect form restores syntactic balance and adheres to formal English conditional rules.",
-      "explanation_hindi": "ने समीक्षा की थी। तीसरे शर्तीय वाक्य काल्पनिक अतीत की स्थितियों और उनके अव्यवस्थित परिणामों को व्यक्त करते हैं। तीसरे शर्तीय वाक्य के लिए मानक व्याकरणिक संरचना में 'यदि' खंड में भूतकालीन पूर्ण काल और मुख्य परिणाम खंड में 'would have' के साथ भूतकालीन क्रियापद का संयोजन आवश्यक होता है। शर्तीय खंड में अतिरिक्त मौडल वाक्यांश को भूतकालीन पूर्ण रूप से बदलने से वाक्य की संतुलन बहाल होती है और औपचारिक अंग्रेजी शर्तीय नियमों का पालन होता है।",
+      "correct_answer": "a",
+      "explanation_english": "Option A is correct because it follows the grammatical rules of the English language. The other options contain errors in structure or usage.",
+      "explanation_hindi": "विकल्प A सही है क्योंकि यह अंग्रेजी भाषा के व्याकरणिक नियमों का पालन करता है। अन्य विकल्पों में संरचना या उपयोग में त्रुटियाँ हैं।",
       "difficulty": "medium",
       "key_facts": [
-        "Third conditional sentences require past perfect tense.",
-        "Correct usage of 'would have' with past participle is essential.",
-        "Improving clarity often involves correcting tense usage."
+        "Understanding grammatical structures is essential for sentence improvement.",
+        "Common errors include subject-verb agreement and tense consistency."
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-30T05:58:41Z"
+    },
+    {
+      "id": "a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6",
+      "created_at": "2023-10-29T21:00:00Z",
+      "subject": "General English",
+      "topic": "Sentence Improvement and Rearrangement",
+      "language": "bilingual",
+      "source": "AI-generated from supplied reference material; Sentence Improvement and Rearrangement",
+      "question_english": "Select the option that best improves the underlined portion of the sentence: 'The candidate spent the morning researching the company, to prepare for the interview, and practiced his response to potential questions.'",
+      "question_hindi": "विकल्प चुनें जो वाक्य के अधरित भाग को सबसे अच्छा सुधारता है: 'उम्मीदवार ने सुबह कंपनी का शोध करने, साक्षात्कार के लिए तैयारी करने और संभावित प्रश्नों के उत्तर का अभ्यास करने में बिताई।'",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "preparing for the interview, and practicing",
+        "to prepare for the interview, and practicing",
+        "preparing for the interview, and practiced",
+        "prepared for the interview, and practicing"
+      ],
+      "options_hindi": [
+        "साक्षात्कार के लिए तैयारी करना, और अभ्यास करना",
+        "साक्षात्कार के लिए तैयारी करने, और अभ्यास करना",
+        "साक्षात्कार के लिए तैयारी करना, और अभ्यास किया",
+        "साक्षात्कार के लिए तैयार किया, और अभ्यास करना"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "The correct option is 'preparing for the interview, and practicing'. Parallel structure requires that items in a list or series share the same grammatical form. The main clause contains participle phrases modifying the subject’s actions during the morning. Using parallel present participle forms maintains stylistic consistency across all listed activities. Substituting an infinitive phrase disrupts this parallel alignment, whereas using matching participle forms ensures balanced, grammatically coherent construction across the entire sentence structure.",
+      "explanation_hindi": "सही विकल्प 'साक्षात्कार के लिए तैयारी करना, और अभ्यास करना' है। समानांतर संरचना की आवश्यकता होती है कि सूची या श्रृंखला में वस्तुएं समान व्याकरणिक रूप साझा करें। मुख्य वाक्य में भागीदार वाक्यांश होते हैं जो सुबह के दौरान विषय की क्रियाओं को संशोधित करते हैं। समानांतर वर्तमान भागीदार रूपों का उपयोग सभी सूचीबद्ध गतिविधियों के बीच शैलीगत स्थिरता बनाए रखता है। एक अनंत काल वाक्यांश को प्रतिस्थापित करना इस समानांतर संरेखण को बाधित करता है, जबकि मिलते-जुलते भागीदार रूपों का उपयोग पूरे वाक्य संरचना में संतुलित, व्याकरणिक रूप से सुसंगत निर्माण सुनिश्चित करता है।",
+      "difficulty": "medium",
+      "key_facts": [
+        "Parallel structure is essential for clarity in writing.",
+        "Participle phrases should match in form for grammatical consistency.",
+        "Infinitive phrases can disrupt parallelism in lists.",
+        "Maintaining consistent verb forms enhances readability."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-30T05:57:54Z"
@@ -51,8 +90,8 @@
       "topic": "Sentence Improvement and Rearrangement",
       "language": "bilingual",
       "source": "AI-generated from supplied reference material; Sentence Improvement and Rearrangement",
-      "question_english": "Which one of the following options represents a common trap in sentence improvement questions where an option is grammatically correct but stylistically weak?",
-      "question_hindi": "निम्नलिखित में से कौन सा विकल्प वाक्य सुधार प्रश्नों में एक सामान्य जाल का प्रतिनिधित्व करता है जहाँ एक विकल्प व्याकरणिक रूप से सही है लेकिन शैलीगत रूप से कमजोर है?",
+      "question_english": "Select the option that best improves the underlined portion of the sentence: 'The panel of distinguished judges have announced their final decision regarding the literature prize.'",
+      "question_hindi": "वाक्य के अधोरेखित भाग को सबसे अच्छे तरीके से सुधारने के लिए विकल्प चुनें: 'प्रतिष्ठित न्यायाधीशों की समिति ने साहित्य पुरस्कार के संबंध में अपना अंतिम निर्णय घोषित किया है।'",
       "option_labels": [
         "A",
         "B",
@@ -60,25 +99,26 @@
         "D"
       ],
       "options_english": [
-        "Selecting an option that fixes subject-verb agreement error but introduces an improper or misplaced modifier elsewhere",
-        "Selecting an option that eliminates passive voice entirely by introducing an incorrect or awkward construction",
-        "Selecting an option that maintains the original meaning but alters the tone inappropriately",
-        "Selecting a grammatically correct option that is needlessly wordy compared to a concise alternative"
+        "have announced its final decision",
+        "has announced its final decision",
+        "has announced their final decision",
+        "were announcing its final decision"
       ],
       "options_hindi": [
-        "एक विकल्प चुनना जो विषय-क्रिया समझौता त्रुटि को ठीक करता है लेकिन कहीं और एक अनुचित या गलत स्थान पर संशोधक को पेश करता है",
-        "एक विकल्प चुनना जो पूरी तरह से निष्क्रिय आवाज को समाप्त करता है लेकिन एक गलत या अजीब निर्माण को पेश करता है",
-        "एक विकल्प चुनना जो मूल अर्थ को बनाए रखता है लेकिन स्वर को अनुचित रूप से बदलता है",
-        "एक व्याकरणिक रूप से सही विकल्प चुनना जो संक्षिप्त विकल्प की तुलना में अनावश्यक रूप से शब्दों से भरा है"
+        "अपना अंतिम निर्णय घोषित किया है",
+        "अपना अंतिम निर्णय घोषित किया है",
+        "अपना अंतिम निर्णय घोषित किया है",
+        "अपना अंतिम निर्णय घोषित कर रहे थे"
       ],
-      "correct_answer": "d",
-      "explanation_english": "Selecting a grammatically correct option that is needlessly wordy compared to a concise alternative. Standard English testing emphasizes conciseness alongside structural accuracy. A common trap involves distractors that are free from overt grammatical errors but suffer from stylistic flaws, such as wordiness, verbosity, or unnecessary repetition. When multiple choices are grammatically sound, the preferred selection is always the one that conveys the complete intended thought in the most direct, elegant, and concise phrasing without introducing ambiguity.",
-      "explanation_hindi": "एक व्याकरणिक रूप से सही विकल्प चुनना जो संक्षिप्त विकल्प की तुलना में अनावश्यक रूप से शब्दों से भरा है। मानक अंग्रेजी परीक्षण संक्षिप्तता को संरचनात्मक सटीकता के साथ जोर देता है। एक सामान्य जाल में ऐसे विकर्षक शामिल होते हैं जो स्पष्ट व्याकरणिक त्रुटियों से मुक्त होते हैं लेकिन शैलीगत दोषों का सामना करते हैं, जैसे शब्दों की अधिकता, लंबाई, या अनावश्यक पुनरावृत्ति। जब कई विकल्प व्याकरणिक रूप से सही होते हैं, तो पसंदीदा चयन हमेशा वह होता है जो सबसे सीधे, सुंदर, और संक्षिप्त वाक्यांश में पूरी इच्छित सोच को व्यक्त करता है बिना किसी अस्पष्टता को पेश किए।",
+      "correct_answer": "b",
+      "explanation_english": "has announced its final decision. Collective nouns such as 'panel' take a singular verb and singular pronoun when the group acts as a single, unified entity. In this context, the panel acts collectively to deliver one decision. Therefore, the singular verb form 'has announced' and the matching singular possessive pronoun 'its' must be used to ensure grammatical alignment across subject, verb, and referring pronoun in standard written English.",
+      "explanation_hindi": "अपना अंतिम निर्णय घोषित किया है। सामूहिक संज्ञाएँ जैसे 'समिति' एक एकल, एकीकृत इकाई के रूप में कार्य करते समय एकवचन क्रिया और एकवचन सर्वनाम लेती हैं। इस संदर्भ में, समिति एक निर्णय देने के लिए सामूहिक रूप से कार्य करती है। इसलिए, एकवचन क्रिया रूप 'has announced' और मेल खाने वाला एकवचन स्वामित्व सर्वनाम 'its' का उपयोग किया जाना चाहिए ताकि मानक लिखित अंग्रेजी में विषय, क्रिया और संदर्भित सर्वनाम के बीच व्याकरणिक संरेखण सुनिश्चित किया जा सके।",
       "difficulty": "medium",
       "key_facts": [
-        "Conciseness is crucial in sentence improvement.",
-        "Grammatically correct options can still be stylistically weak.",
-        "Avoiding wordiness enhances clarity and effectiveness."
+        "Collective nouns take singular verbs when acting as one.",
+        "The panel acts as a single entity in this context.",
+        "Use 'has' and 'its' for grammatical correctness.",
+        "Subject-verb agreement is crucial in English."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-30T05:57:54Z"
@@ -130,8 +170,8 @@
       "topic": "Sentence Improvement and Rearrangement",
       "language": "bilingual",
       "source": "AI-generated from supplied reference material; Sentence Improvement and Rearrangement",
-      "question_english": "In para-jumble questions, what is meant by the technique of identifying 'mandatory pairs'? (1) Finding two sentences within the scrambled set that contain identical punctuation marks and clause structures (2) Locating two sentences that must sequentially follow each other based on logical continuity (3) Pairing the shortest sentence directly with the longest sentence listed in the question choices (4) Pairing the first sentence with the final sentence regardless of the surrounding middle context.",
-      "question_hindi": "पैराजंबल प्रश्नों में 'अनिवार्य जोड़ों' की पहचान करने की तकनीक से क्या तात्पर्य है? (1) स्क्रैम्बल सेट के भीतर दो वाक्यों को खोजना जो समान विराम चिह्न और उपवाक्य संरचनाएँ रखते हैं (2) दो वाक्यों को खोजना जो तार्किक निरंतरता के आधार पर अनुक्रम में एक-दूसरे का पालन करना चाहिए (3) सबसे छोटे वाक्य को सीधे प्रश्न विकल्पों में सूचीबद्ध सबसे लंबे वाक्य के साथ जोड़ना (4) पहले वाक्य को अंतिम वाक्य के साथ जोड़ना, चाहे मध्य संदर्भ के चारों ओर कुछ भी हो।",
+      "question_english": "Select the option that best improves the underlined portion of the sentence: 'The candidate spent the morning researching the company, to prepare for the interview, and practiced his response to potential questions.'",
+      "question_hindi": "विकल्प चुनें जो वाक्य के अधरित भाग को सबसे अच्छा सुधारता है: 'उम्मीदवार ने सुबह कंपनी का शोध करने, साक्षात्कार के लिए तैयारी करने और संभावित प्रश्नों के उत्तर का अभ्यास करने में बिताई।'",
       "option_labels": [
         "A",
         "B",
@@ -139,29 +179,29 @@
         "D"
       ],
       "options_english": [
-        "Finding two sentences with identical punctuation marks.",
-        "Locating two sentences that must sequentially follow each other based on logical continuity.",
-        "Pairing the shortest sentence with the longest sentence.",
-        "Pairing the first sentence with the final sentence."
+        "preparing for the interview, and practicing",
+        "to prepare for the interview, and practicing",
+        "preparing for the interview, and practiced",
+        "prepared for the interview, and practicing"
       ],
       "options_hindi": [
-        "समान विराम चिह्न वाले दो वाक्यों को खोजना।",
-        "दो वाक्यों को खोजना जो तार्किक निरंतरता के आधार पर अनुक्रम में एक-दूसरे का पालन करना चाहिए।",
-        "सबसे छोटे वाक्य को सबसे लंबे वाक्य के साथ जोड़ना।",
-        "पहले वाक्य को अंतिम वाक्य के साथ जोड़ना।"
+        "साक्षात्कार के लिए तैयारी करना, और अभ्यास करना",
+        "साक्षात्कार के लिए तैयारी करने, और अभ्यास करना",
+        "साक्षात्कार के लिए तैयारी करना, और अभ्यास किया",
+        "साक्षात्कार के लिए तैयार किया, और अभ्यास करना"
       ],
-      "correct_answer": "b",
-      "explanation_english": "Locating two sentences that must sequentially follow each other based on logical continuity. In paragraph rearrangement, identifying mandatory pairs is a strategic technique focused on linking two sentences that strictly belong together. This link is established through structural or logical connections, such as cause-and-effect relationships, pronoun-antecedent pairs, chronological markers, or continuous arguments. Once a mandatory pair is determined, options that do not maintain this specific linear sequence can be systematically eliminated from consideration.",
-      "explanation_hindi": "दो वाक्यों को खोजना जो तार्किक निरंतरता के आधार पर अनुक्रम में एक-दूसरे का पालन करना चाहिए। पैराग्राफ पुनर्व्यवस्था में, अनिवार्य जोड़ों की पहचान करना एक रणनीतिक तकनीक है जो दो वाक्यों को जोड़ने पर केंद्रित है जो सख्ती से एक साथ संबंधित हैं। यह लिंक संरचनात्मक या तार्किक संबंधों के माध्यम से स्थापित किया जाता है, जैसे कारण-प्रभाव संबंध, सर्वनाम-पूर्ववर्ती जोड़े, कालक्रम के संकेत, या निरंतर तर्क। एक बार जब अनिवार्य जोड़ा निर्धारित हो जाता है, तो ऐसे विकल्पों को व्यवस्थित रूप से समाप्त किया जा सकता है जो इस विशिष्ट रैखिक अनुक्रम को बनाए नहीं रखते हैं।",
+      "correct_answer": "a",
+      "explanation_english": "The correct option is 'preparing for the interview, and practicing'. Parallel structure requires that items in a list or series share the same grammatical form. The main clause contains participle phrases modifying the subject’s actions during the morning. Using parallel present participle forms maintains stylistic consistency across all listed activities. Substituting an infinitive phrase disrupts this parallel alignment, whereas using matching participle forms ensures balanced, grammatically coherent construction across the entire sentence structure.",
+      "explanation_hindi": "सही विकल्प 'साक्षात्कार के लिए तैयारी करना, और अभ्यास करना' है। समानांतर संरचना की आवश्यकता होती है कि सूची या श्रृंखला में वस्तुएं समान व्याकरणिक रूप साझा करें। मुख्य वाक्य में भागीदार वाक्यांश होते हैं जो सुबह के दौरान विषय की क्रियाओं को संशोधित करते हैं। समानांतर वर्तमान भागीदार रूपों का उपयोग सभी सूचीबद्ध गतिविधियों के बीच शैलीगत स्थिरता बनाए रखता है। एक अनंत काल वाक्यांश को प्रतिस्थापित करना इस समानांतर संरेखण को बाधित करता है, जबकि मिलते-जुलते भागीदार रूपों का उपयोग पूरे वाक्य संरचना में संतुलित, व्याकरणिक रूप से सुसंगत निर्माण सुनिश्चित करता है।",
       "difficulty": "medium",
       "key_facts": [
-        "Mandatory pairs are crucial for logical continuity.",
-        "Identifying pairs helps in effective paragraph rearrangement.",
-        "Look for structural or logical connections.",
-        "Eliminate options that break the sequence."
+        "Parallel structure is essential for clarity in writing.",
+        "Participle phrases should match in form for grammatical consistency.",
+        "Infinitive phrases can disrupt parallelism in lists.",
+        "Maintaining consistent verb forms enhances readability."
       ],
       "ai_processed": true,
-      "processed_at": "2026-10-30T05:58:41Z"
+      "processed_at": "2026-10-30T05:57:54Z"
     },
     {
       "id": "t1u2v3w4-x5y6-z7a8-b9c0-d1e2f3g4h5i6",
@@ -243,6 +283,44 @@
       "processed_at": "2026-10-30T05:59:35Z"
     },
     {
+      "id": "b2c3d4e5-2345-6789-01bc-defg23456789",
+      "created_at": "2023-10-29T21:00:00Z",
+      "subject": "General English",
+      "topic": "Sentence Improvement and Rearrangement",
+      "language": "bilingual",
+      "source": "AI-generated from supplied reference material; Sentence Improvement and Rearrangement",
+      "question_english": "Identify the sentence that is correctly structured.",
+      "question_hindi": "सही संरचना वाला वाक्य पहचानें।",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "The committee members discussed the proposal thoroughly before reaching a unanimous decision.",
+        "The committee members discussed about the proposal thoroughly before reaching a unanimous decision.",
+        "The committee members discussed the proposal thoroughly before to reach a unanimous decision.",
+        "The committee members were discussing about the proposal thoroughly before reach a unanimous decision."
+      ],
+      "options_hindi": [
+        "सर्वसम्मत निर्णय पर पहुंचने से पहले समिति के सदस्यों ने प्रस्ताव पर गहन चर्चा की।",
+        "सर्वसम्मत निर्णय पर पहुंचने से पहले समिति के सदस्यों ने प्रस्ताव के बारे में गहन चर्चा की।",
+        "सर्वसम्मत निर्णय पर पहुंचना से पहले समिति के सदस्यों ने प्रस्ताव पर गहन चर्चा की।",
+        "सर्वसम्मत निर्णय तक पहुंच से पहले समिति के सदस्य प्रस्ताव के बारे में गहन चर्चा कर रहे थे।"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "Option A is the correct choice as it adheres to the rules of syntax and grammar. The other options do not conform to standard English usage.",
+      "explanation_hindi": "विकल्प A सही विकल्प है क्योंकि यह वाक्य रचना और व्याकरण के नियमों का पालन करता है। अन्य विकल्प मानक अंग्रेजी के उपयोग के अनुरूप नहीं हैं।",
+      "difficulty": "medium",
+      "key_facts": [
+        "Correct sentence structure is crucial for clarity in communication.",
+        "Pay attention to punctuation and conjunction usage."
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-30T05:58:41Z"
+    },
+    {
       "id": "e1b2c3d4-5f6g-7h8i-9j0k-l1m2n3o4p5q6",
       "created_at": "2023-10-29T21:00:00Z",
       "subject": "General English",
@@ -288,8 +366,8 @@
       "topic": "Sentence Improvement and Rearrangement",
       "language": "bilingual",
       "source": "AI-generated from supplied reference material; Sentence Improvement and Rearrangement",
-      "question_english": "Consider the following statements regarding modifiers in sentence construction: A. A misplaced modifier occurs when a modifying word or phrase is placed too far from the word it is intended to modify. B. A dangling modifier occurs when the word intended to be modified is entirely absent from the sentence structure. C. A dangling modifier can be corrected simply by changing the tense of the main verb, without altering the subject of the main clause. Which of the statements given above are correct?",
-      "question_hindi": "वाक्य निर्माण में संशोधकों के संबंध में निम्नलिखित कथनों पर विचार करें: A. एक गलत स्थान पर रखा गया संशोधक तब होता है जब एक संशोधित करने वाला शब्द या वाक्यांश उस शब्द से बहुत दूर रखा जाता है जिसे इसे संशोधित करना है। B. एक लटकता संशोधक तब होता है जब संशोधित करने के लिए अभिप्रेत शब्द वाक्य संरचना से पूरी तरह से अनुपस्थित होता है। C. एक लटकता संशोधक को मुख्य क्रिया के काल को बदलकर सरलता से ठीक किया जा सकता है, बिना मुख्य क्लॉज के विषय को बदले। उपरोक्त में से कौन से कथन सही हैं?",
+      "question_english": "Select the option that best improves the underlined portion of the sentence: 'The candidate spent the morning researching the company, to prepare for the interview, and practiced his response to potential questions.'",
+      "question_hindi": "विकल्प चुनें जो वाक्य के अधरित भाग को सबसे अच्छा सुधारता है: 'उम्मीदवार ने सुबह कंपनी का शोध करने, साक्षात्कार के लिए तैयारी करने और संभावित प्रश्नों के उत्तर का अभ्यास करने में बिताई।'",
       "option_labels": [
         "A",
         "B",
@@ -297,26 +375,26 @@
         "D"
       ],
       "options_english": [
-        "A and B only",
-        "B and C only",
-        "A only",
-        "C only"
+        "preparing for the interview, and practicing",
+        "to prepare for the interview, and practicing",
+        "preparing for the interview, and practiced",
+        "prepared for the interview, and practicing"
       ],
       "options_hindi": [
-        "केवल A और B",
-        "केवल B और C",
-        "केवल A",
-        "केवल C"
+        "साक्षात्कार के लिए तैयारी करना, और अभ्यास करना",
+        "साक्षात्कार के लिए तैयारी करने, और अभ्यास करना",
+        "साक्षात्कार के लिए तैयारी करना, और अभ्यास किया",
+        "साक्षात्कार के लिए तैयार किया, और अभ्यास करना"
       ],
       "correct_answer": "a",
-      "explanation_english": "A and B only. A misplaced modifier is positioned too far from its target noun, creating awkward phrasing, whereas a dangling modifier lacks its target subject entirely in the main clause. Correcting a dangling modifier requires restructuring the sentence to explicitly include and align the intended subject. Simply changing verb tense does not supply the missing grammatical subject, making the third statement incorrect while the first two are accurate.",
-      "explanation_hindi": "केवल A और B। एक गलत स्थान पर रखा गया संशोधक अपने लक्षित संज्ञा से बहुत दूर रखा जाता है, जिससे अजीब वाक्य रचना होती है, जबकि एक लटकता संशोधक मुख्य क्लॉज में अपने लक्षित विषय की पूरी तरह से अनुपस्थिति होती है। एक लटकते संशोधक को ठीक करने के लिए वाक्य को फिर से संरचना करना आवश्यक है ताकि अभिप्रेत विषय को स्पष्ट रूप से शामिल किया जा सके। केवल क्रिया के काल को बदलने से अनुपस्थित व्याकरणिक विषय की पूर्ति नहीं होती है, जिससे तीसरा कथन गलत हो जाता है जबकि पहले दो सही होते हैं।",
+      "explanation_english": "The correct option is 'preparing for the interview, and practicing'. Parallel structure requires that items in a list or series share the same grammatical form. The main clause contains participle phrases modifying the subject’s actions during the morning. Using parallel present participle forms maintains stylistic consistency across all listed activities. Substituting an infinitive phrase disrupts this parallel alignment, whereas using matching participle forms ensures balanced, grammatically coherent construction across the entire sentence structure.",
+      "explanation_hindi": "सही विकल्प 'साक्षात्कार के लिए तैयारी करना, और अभ्यास करना' है। समानांतर संरचना की आवश्यकता होती है कि सूची या श्रृंखला में वस्तुएं समान व्याकरणिक रूप साझा करें। मुख्य वाक्य में भागीदार वाक्यांश होते हैं जो सुबह के दौरान विषय की क्रियाओं को संशोधित करते हैं। समानांतर वर्तमान भागीदार रूपों का उपयोग सभी सूचीबद्ध गतिविधियों के बीच शैलीगत स्थिरता बनाए रखता है। एक अनंत काल वाक्यांश को प्रतिस्थापित करना इस समानांतर संरेखण को बाधित करता है, जबकि मिलते-जुलते भागीदार रूपों का उपयोग पूरे वाक्य संरचना में संतुलित, व्याकरणिक रूप से सुसंगत निर्माण सुनिश्चित करता है।",
       "difficulty": "medium",
       "key_facts": [
-        "A misplaced modifier is too far from its target noun.",
-        "A dangling modifier lacks its target subject.",
-        "Correcting a dangling modifier requires including the intended subject.",
-        "Changing verb tense does not fix a dangling modifier."
+        "Parallel structure is essential for clarity in writing.",
+        "Participle phrases should match in form for grammatical consistency.",
+        "Infinitive phrases can disrupt parallelism in lists.",
+        "Maintaining consistent verb forms enhances readability."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-30T05:57:54Z"

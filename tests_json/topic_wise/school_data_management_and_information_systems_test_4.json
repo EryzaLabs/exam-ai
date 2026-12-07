@@ -363,6 +363,46 @@
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
+      "id": "a3db3592-6e0d-40cf-8e1b-534cec0d248a",
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "एक ERP इन्वेंटरी मॉड्यूल में, \"पुनःआदेश स्तर\" शब्द का क्या अर्थ है?\n(1) अधिकतम वैधानिक मूल्य सीमा जो एक स्कूल\nकंप्यूटर पेपर खरीदते समय कानूनी रूप से\nभुगतान करने की अनुमति है। \n(2) न्यूनतम स्टॉक सीमा जिस पर एक\nपुनःपूर्ति आदेश सक्रिय होता है।",
+      "options_hindi": [
+        "अधिकतम वैधानिक मूल्य सीमा जो एक स्कूल कंप्यूटर पेपर खरीदते समय कानूनी रूप से भुगतान करने की अनुमति है।",
+        "न्यूनतम स्टॉक सीमा जिस पर एक पुनःपूर्ति आदेश सक्रिय होता है।",
+        "वार्षिक स्टेशनरी आपूर्ति रखने के लिए उपलब्ध कुल गोदाम भंडारण क्षमता।",
+        "वित्तीय लेखापरीक्षा तिथि जिस पर पुरानी इन्वेंटरी संपत्तियों का मूल्यह्रास कर उन्हें बट्टे खाते में डाला जाता है।"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; School Data Management and Information Systems",
+      "subject": "Digital Literacy",
+      "language": "bilingual",
+      "question_english": "In an ERP Inventory Module, what does the term 'Reorder Level' refer to? The maximum statutory price limit a school is legally permitted to pay when procuring computer paper. The minimum stock threshold at which a replenishment order is triggered.",
+      "options_english": [
+        "The maximum statutory price limit a school is legally permitted to pay when procuring computer paper.",
+        "The minimum stock threshold at which a replenishment order is triggered.",
+        "The total warehouse storage capacity available for keeping annual stationery supplies.",
+        "The financial audit date on which old inventory assets are depreciated and written off."
+      ],
+      "correct_answer": "b",
+      "explanation_english": "In an ERP Inventory Module, the reorder level represents a predetermined minimum stock threshold for consumable materials or institutional assets. When inventory drops to this specific quantity, the system automatically triggers a replenishment alert or purchase requisition. Automated tracking prevents stockouts of essential items like laboratory supplies and classroom paper, ensuring continuous administrative operations without overstocking unnecessary inventory.",
+      "explanation_hindi": "सही उत्तर (b) है। एक ERP इन्वेंटरी मॉड्यूल में, पुनःआदेश स्तर उपभोग्य सामग्रियों या संस्थागत संपत्तियों के लिए एक पूर्व निर्धारित न्यूनतम स्टॉक सीमा का प्रतिनिधित्व करता है। जब इन्वेंटरी इस विशिष्ट मात्रा तक गिरती है, तो प्रणाली स्वचालित रूप से एक पुनःपूर्ति अलर्ट या खरीद अनुरोध सक्रिय करती है। स्वचालित ट्रैकिंग आवश्यक वस्तुओं जैसे प्रयोगशाला आपूर्ति और कक्षा के कागज की स्टॉकआउट को रोकती है, जिससे निरंतर प्रशासनिक संचालन सुनिश्चित होता है।",
+      "topic": "School Data Management and Information Systems",
+      "difficulty": "easy",
+      "key_facts": [
+        "Reorder level is crucial for inventory management.",
+        "Triggers replenishment orders to avoid stockouts.",
+        "Printed answer key: (B) The minimum stock threshold at which a replenishment order is triggered.",
+        "Automated systems enhance operational efficiency."
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
       "id": "4ba4b38f-315c-49e0-bbf4-e055ce1f034c",
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "राष्ट्रीय और राज्य स्तर पर तैनात 'विद्या समीक्षा केंद्र' (VSK) का प्राथमिक ध्यान क्या है?",

@@ -635,6 +635,45 @@
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
+      "id": "6fb1d58c-e4c6-4bd1-adc6-e04242beab1f",
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "22. एक आधिकारिक PDF दस्तावेज़ को डिजिटल सिग्नेचर सर्टिफिकेट (DSC) के साथ सुरक्षित करने के लिए आवश्यक क्रियाओं का सही क्रम चुनें:",
+      "options_hindi": [
+        "DSC USB टोकन कनेक्ट करें → साइनिंग सॉफ़्टवेयर में PDF खोलें → हस्ताक्षर स्थान क्षेत्र निर्दिष्ट करें → टोकन पिन दर्ज करें",
+        "टोकन पिन दर्ज करें → DSC USB टोकन कनेक्ट करें → PDF दस्तावेज़ प्रिंट करें → हस्ताक्षर स्थान क्षेत्र निर्दिष्ट करें",
+        "साइनिंग सॉफ़्टवेयर में PDF खोलें → टोकन पिन दर्ज करें → USB टोकन फ़ॉर्मेट करें → फ़ाइल को सादे पाठ में बदलें",
+        "हस्ताक्षर स्थान क्षेत्र निर्दिष्ट करें → DSC USB टोकन डिस्कनेक्ट करें → ब्राउज़र में PDF खोलें → टोकन पिन हटा दें"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; Presentations, Digital Forms, and Documentation Tools",
+      "subject": "Digital Literacy",
+      "language": "bilingual",
+      "question_english": "Select the correct order of actions required to secure an official PDF document with a Digital Signature Certificate (DSC):",
+      "options_english": [
+        "Connect the DSC USB token → Open the PDF in signing software → Designate signature placement area → Enter token PIN",
+        "Enter token PIN → Connect the DSC USB token → Print the PDF document → Designate signature placement area",
+        "Open the PDF in signing software → Enter token PIN → Format the USB token → Convert the file to plain text",
+        "Designate signature placement area → Disconnect the DSC USB token → Open the PDF in a browser → Delete token PIN"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "Digitally signing an official document with a hardware Digital Signature Certificate follows a precise chronological process. The cryptographic USB token containing the certificate is first connected to the computer hardware. The official PDF document is then opened in compatible digital signature software. After selecting the digital signing function, the signature placement area is designated. Finally, entering the token PIN authorizes cryptographic signing and secures the document.",
+      "explanation_hindi": "सही उत्तर (a) है। एक आधिकारिक दस्तावेज़ को हार्डवेयर डिजिटल सिग्नेचर सर्टिफिकेट के साथ डिजिटल रूप से हस्ताक्षरित करने के लिए एक सटीक कालानुक्रमिक प्रक्रिया का पालन किया जाता है। प्रमाणपत्र वाला क्रिप्टोग्राफिक USB टोकन पहले कंप्यूटर हार्डवेयर से जोड़ा जाता है। फिर आधिकारिक PDF दस्तावेज़ को संगत डिजिटल सिग्नेचर सॉफ़्टवेयर में खोला जाता है। डिजिटल हस्ताक्षर कार्यक्षमता का चयन करने के बाद, हस्ताक्षर स्थान क्षेत्र को निर्दिष्ट किया जाता है। अंत में, टोकन पिन दर्ज करने से क्रिप्टोग्राफिक हस्ताक्षर को अधिकृत किया जाता है और दस्तावेज़ को सुरक्षित किया जाता है।",
+      "topic": "Presentations, Digital Forms, and Documentation Tools",
+      "difficulty": "medium",
+      "key_facts": [
+        "डिजिटल हस्ताक्षर के लिए क्रिप्टोग्राफिक USB टोकन का उपयोग किया जाता है।",
+        "PDF दस्तावेज़ को संगत सॉफ़्टवेयर में खोला जाता है।",
+        "Printed answer key: (a) 1, 2, 3, 4"
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
       "id": "0473ee6b-4126-4c45-af7a-ada40fd0250c",
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "कौन सा दस्तावेज़ सुरक्षा नियंत्रण साझा दस्तावेज़ को संपादित करने से अनधिकृत व्यक्तियों को रोकता है जबकि उन्हें इसकी सामग्री पढ़ने की अनुमति देता है?",
@@ -669,6 +708,45 @@
         "Read-only settings prevent unauthorized editing.",
         "They allow users to view document content.",
         "Printed answer key: (D) Read-Only Setting"
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
+      "id": "f3be8745-28df-4f6c-a66c-15a92d3b5881",
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "60. डिजिटल फॉर्म के संबंध में निम्नलिखित\nबयानों पर विचार करें:\nA. डिजिटल फॉर्म कागज की खपत और\nमैनुअल डेटा प्रविष्टि की त्रुटियों को कम करते हैं।\nB. डिजिटल फॉर्म से प्रतिक्रिया डेटा को\nवास्तविक समय में एकत्र किया जा सकता है।\nC. डिजिटल फॉर्म उपयोगकर्ता इनपुट को\nप्रतिक्रिया सत्यापन के माध्यम से प्रतिबंधित नहीं कर सकते।\nउपरोक्त में से कौन से बयान सही हैं?",
+      "options_hindi": [
+        "केवल A और B",
+        "केवल B और C",
+        "केवल A और C",
+        "A, B और C"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; Presentations, Digital Forms, and Documentation Tools",
+      "subject": "Digital Literacy",
+      "language": "bilingual",
+      "question_english": "Consider the following statements regarding digital forms:\nA. Digital forms reduce paper consumption and manual data entry errors.\nB. Response data from digital forms can be collected in real time.\nC. Digital forms cannot restrict user inputs through response validation.\nWhich of the above statements are correct?",
+      "options_english": [
+        "A and B only",
+        "B and C only",
+        "A and C only",
+        "A, B and C"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "Digital forms modernize administrative data collection by replacing manual paper workflows with automated online input fields. This transition reduces physical paper usage and eliminates data entry errors associated with manual transcriptions. Because digital form submissions enter connected databases in real time, organizations gain immediate access to gathered information. Additionally, built-in response validation features enforce correct input formatting rules before form submission occurs.",
+      "explanation_hindi": "सही उत्तर (a) है। डिजिटल फॉर्म प्रशासनिक डेटा संग्रह को आधुनिक बनाते हैं, जिससे मैनुअल कागज़ी कार्यप्रवाहों को स्वचालित ऑनलाइन इनपुट फ़ील्ड से प्रतिस्थापित किया जाता है। यह संक्रमण भौतिक कागज़ के उपयोग को कम करता है और मैनुअल ट्रांसक्रिप्शन से संबंधित डेटा प्रविष्टि की त्रुटियों को समाप्त करता है। क्योंकि डिजिटल फॉर्म सबमिशन जुड़े हुए डेटाबेस में वास्तविक समय में प्रवेश करते हैं, संगठनों को एकत्रित जानकारी तक तात्कालिक पहुंच मिलती है। इसके अलावा, अंतर्निहित प्रतिक्रिया सत्यापन सुविधाएँ फॉर्म सबमिशन से पहले सही इनपुट प्रारूप नियमों को लागू करती हैं।",
+      "topic": "Presentations, Digital Forms, and Documentation Tools",
+      "difficulty": "medium",
+      "key_facts": [
+        "डिजिटल फॉर्म कागज की खपत को कम करते हैं और डेटा प्रविष्टि की त्रुटियों को समाप्त करते हैं।",
+        "यह वास्तविक समय में डेटा संग्रह की अनुमति देते हैं।",
+        "Printed answer key: (a) A and B only"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

@@ -5207,6 +5207,65 @@
       }
     },
     {
+      "id": "tgt_mathematics_q589",
+      "_id": "tgt_mathematics_q589",
+      "type": "single",
+      "posMarks": 1.0,
+      "negMarks": 0.25,
+      "question_english": "Find the maximum and minimum values of f(x) = sin(sin(x))respectively ?",
+      "question_hindi": "Find the maximum and minimum values of f(x) = sin(sin(x))respectively ?",
+      "options_english": [
+        "1, –1",
+        "sin(1), –sin(1)",
+        "sin(1), 0",
+        "cos(1), –cos(1)"
+      ],
+      "options_hindi": [
+        "1, –1",
+        "sin(1), –sin(1)",
+        "sin(1), 0",
+        "cos(1), –cos(1)"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "Given f(x) = sin(sin(x)) Now f '(x) = cos(sinx) cosx = 0 gives x = 5 , , 2 2 π π",
+      "explanation_hindi": "± ± ... aे म्rग्ूग्म्aत् ज्दग्हूे aह् f ठर्(े) ृ – ेग्ह(ेर्ग्हे)र्म्दे.र्म्दे + म्दे(ेर्ग्हे)(–ेर्ग्हे) ग्े – म्दे(१) ष् ० aूर् े ृ ५ , ,... २ २ π πर् ग्े म्दे(१) ्न ० aूर् े ृ – ५ , ,... २ २ π −π एद, र्स्aेग्स्ल्स् aह् स्ग्हग्स्ल्स् दf fर्(े) ृ ेग्ह(ेग्हर्(े)) दम्म्ल्r aूर् े ृ ५ , २ २ π π ,... aह् aूर् े ृ – ५ , २ २ π −π ,... rोजम्ूग्नत्ब्, पहम, र्स्aेग्स्ल्स् aह् स्ग्हग्स्ल्स् दf fर्(े) arा ेग्ह(१) aह् ेग्ह(–१) rोजम्ूग्नत्ब्.",
+      "topic": "Mathematics",
+      "subject": "Mathematics",
+      "language": "bilingual",
+      "en": {
+        "value": "Find the maximum and minimum values of f(x) = sin(sin(x))respectively ?",
+        "options": [
+          {
+            "prompt": "aह् ेग्ह",
+            "value": "A"
+          },
+          {
+            "prompt": "",
+            "value": "B"
+          },
+          {
+            "prompt": "ेग्ह(०) aह् ेग्ह(९०)",
+            "value": "C"
+          },
+          {
+            "prompt": "ेग्ह",
+            "value": "D"
+          }
+        ]
+      },
+      "ai_generated": {
+        "english": {
+          "question_id": "tgt_mathematics_q589",
+          "correct_answer": "B",
+          "explanation": "Given f(x) = sin(sin(x)) Now f '(x) = cos(sinx) cosx = 0 gives x = 5 , , 2 2 π π",
+          "key_concepts": [
+            "Mathematics",
+            "TGT Series"
+          ]
+        }
+      }
+    },
+    {
       "id": "tgt_mathematics_q590",
       "_id": "tgt_mathematics_q590",
       "type": "single",

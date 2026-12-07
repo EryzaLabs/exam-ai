@@ -283,6 +283,46 @@
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
+      "id": "e0bccd7a-77da-4474-97e2-8d07893f41a9",
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "4। \n\nऑपरेटिंग सिस्टम के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. मल्टीटास्किंग एक ऑपरेटिंग सिस्टम को प्रोसेसर समय को स्विच करके एक साथ कई प्रक्रियाओं को निष्पादित करने की अनुमति देती है।\nB. MS-DOS एक बहु-उपयोगकर्ता, मल्टीटास्किंग ग्राफिकल ऑपरेटिंग सिस्टम का उदाहरण है।",
+      "options_hindi": [
+        "A, B और C",
+        "A, C और D",
+        "B, C और D",
+        "A, B, C और D"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; Operating Systems and File Management",
+      "subject": "Digital Literacy",
+      "language": "bilingual",
+      "question_english": "Consider the following statements regarding operating systems:\nA. Multitasking allows an operating system to execute multiple processes concurrently by switching processor time.\nB. MS-DOS is an example of a multi-user, multitasking graphical operating system.",
+      "options_english": [
+        "A, B and C",
+        "A, C and D",
+        "B, C and D",
+        "A, B, C and D"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "Multitasking enables operating systems to execute multiple active processes concurrently through rapid central processing unit context switching. Real-time operating systems deliver deterministic execution response times essential for robotics and industrial automated control systems. Linux features native support for multiuser and multitasking operation. Conversely, MS-DOS functions exclusively as a command-line driven single-user, single-tasking operating system, lacking graphical capabilities or native multi-user operational support found in modern environments.",
+      "explanation_hindi": "सही उत्तर (b) है। मल्टीटास्किंग ऑपरेटिंग सिस्टम को तेजी से केंद्रीय प्रसंस्करण इकाई संदर्भ स्विचिंग के माध्यम से कई सक्रिय प्रक्रियाओं को एक साथ निष्पादित करने की अनुमति देती है। वास्तविक समय के ऑपरेटिंग सिस्टम रोबोटिक्स और औद्योगिक स्वचालित नियंत्रण प्रणालियों के लिए आवश्यक पूर्वानुमानित निष्पादन प्रतिक्रिया समय प्रदान करते हैं। लिनक्स में बहु-उपयोगकर्ता और मल्टीटास्किंग संचालन के लिए स्वदेशी समर्थन होता है। इसके विपरीत, MS-DOS विशेष रूप से एक कमांड-लाइन संचालित एकल-उपयोगकर्ता, एकल-कार्यकारी ऑपरेटिंग सिस्टम के रूप में कार्य करता है, जिसमें आधुनिक वातावरण में पाए जाने वाले ग्राफिकल क्षमताओं या स्वदेशी बहु-उपयोगकर्ता संचालन समर्थन की कमी होती है।",
+      "topic": "Operating Systems and File Management",
+      "difficulty": "hard",
+      "key_facts": [
+        "Multitasking allows concurrent execution of multiple processes.",
+        "MS-DOS is a single-user, single-tasking operating system.",
+        "Real-time systems provide deterministic response times.",
+        "Printed answer key: (B) A, C and D"
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
       "id": "50341d00-fc47-46a0-b6c5-8620ca4c8551",
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "सिस्टम बूट-अप के दौरान होने वाली घटनाओं के अनुक्रम को कालानुक्रमिक क्रम में व्यवस्थित करें:\nI. पावर सप्लाई मदरबोर्ड को सिग्नल भेजता है और CPU प्रारंभ होता है।\nII. फर्मवेयर (BIOS/UEFI) पावर-ऑन सेल्फ-टेस्ट (POST) को निष्पादित करता है।\nIII. बूटस्ट्रैप लोडर ऑपरेटिंग सिस्टम कर्नेल को RAM में स्थानांतरित और लोड करता है।\nIV. ऑपरेटिंग सिस्टम नियंत्रण लेता है और उपयोगकर्ता लॉगिन स्क्रीन या डेस्कटॉप प्रस्तुत करता है।\nनीचे दिए गए विकल्पों में से सही अनुक्रम चुनें:",
@@ -357,6 +397,46 @@
         "Backup utilities create copies of critical data for restoration.",
         "They safeguard system configurations and user state data.",
         "Printed answer key: (D) To copy critical data and system states for"
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
+      "id": "99ff3325-a149-4e2f-9a2c-e815a120c552",
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "62. ओपन-सोर्स ऑपरेटिंग सिस्टम के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. लिनक्स स्रोत कोड सार्वजनिक रूप से साझा किए गए संशोधनों के लिए सुलभ है। \nB. ओपन-सोर्स सॉफ़्टवेयर लाइसेंस उपयोगकर्ताओं को सॉफ़्टवेयर कोड का अध्ययन और साझा करने की अनुमति देते हैं।",
+      "options_hindi": [
+        "A, B और C",
+        "B, C और D",
+        "A, C और D",
+        "A, B, C और D"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; Operating Systems and File Management",
+      "subject": "Digital Literacy",
+      "language": "bilingual",
+      "question_english": "Consider the following statements regarding open-source operating systems:\nA. Linux source code is accessible for publicly shared modifications.\nB. Open-source software licenses permit users to study and share software code.",
+      "options_english": [
+        "A, B and C",
+        "B, C and D",
+        "A, C and D",
+        "A, B, C and D"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "Open-source operating systems operate under flexible licensing frameworks designed to foster collaborative software development. Linux source code remains freely accessible, permitting public inspection, modification, and redistribution. Open-source licenses grant legal permissions to study and share modified software builds freely. Android incorporates open-source components derived from the Linux kernel. Far from prohibiting commercial usage, open-source operating systems are widely deployed across enterprise commercial servers worldwide.",
+      "explanation_hindi": "सही उत्तर (a) है। ओपन-सोर्स ऑपरेटिंग सिस्टम लचीले लाइसेंसिंग ढांचे के तहत काम करते हैं जो सहयोगात्मक सॉफ़्टवेयर विकास को बढ़ावा देने के लिए डिज़ाइन किए गए हैं। लिनक्स स्रोत कोड स्वतंत्र रूप से सुलभ है, जो सार्वजनिक निरीक्षण, संशोधन और पुनर्वितरण की अनुमति देता है। ओपन-सोर्स लाइसेंस संशोधित सॉफ़्टवेयर निर्माण का अध्ययन और साझा करने की कानूनी अनुमति प्रदान करते हैं। एंड्रॉइड लिनक्स कर्नेल से व्युत्पन्न ओपन-सोर्स घटकों को शामिल करता है। वाणिज्यिक उपयोग को प्रतिबंधित करने के बजाय, ओपन-सोर्स ऑपरेटिंग सिस्टम दुनिया भर में उद्यम वाणिज्यिक सर्वरों में व्यापक रूप से तैनात हैं।",
+      "topic": "Operating Systems and File Management",
+      "difficulty": "medium",
+      "key_facts": [
+        "Linux source code is publicly accessible.",
+        "Open-source licenses allow code sharing and modification.",
+        "Android uses open-source components from Linux.",
+        "Printed answer key: (A) A, B and C"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

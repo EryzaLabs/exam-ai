@@ -667,6 +667,45 @@
       "processed_at": "2026-10-29T16:10:58Z"
     },
     {
+      "id": "a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6_m101_18",
+      "created_at": "2023-10-29T21:00:00Z",
+      "subject": "General Hindi",
+      "topic": "Vachya",
+      "language": "bilingual",
+      "source": "AI-generated from supplied reference material; Vachya",
+      "question_english": "What is the correct sequence of steps to transform a subject-verb sentence into an object-verb sentence? (1) Change the tense → Make the subject plural → Make the main verb intransitive (2) Remove the object → Make the main verb transitive.",
+      "question_hindi": "कर्तृवाच्य वाक्य को कर्मवाच्य में रूपांतरित करने के चरणों का सही क्रम क्या है? (1) काल बदलना → कर्ता को बहुवचन बनाना → मुख्य क्रिया को अकर्मक बनाना (2) कर्म को हटाना → मुख्य क्रिया को प्रेणार्थक बनाना।",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "Add 'se' or 'ke dwara' after the subject → Convert main verb to simple past with 'ja' auxiliary → Match verb gender and number to the object",
+        "Change the tense → Make the subject plural → Make the main verb intransitive",
+        "Remove the object → Make the main verb causative → Retain the subject without any postposition",
+        "Add 'ne' after the subject → Remove the auxiliary verb → Match verb gender and number to the subject"
+      ],
+      "options_hindi": [
+        "कर्ता के साथ 'से' या 'के द्वारा' जोड़ना → मुख्य क्रिया को सामान्य भूतकाल में कर 'जा' सहायक क्रिया जोड़ना → क्रिया का लिंग-वचन कर्म के अनुसार करना",
+        "काल बदलना → कर्ता को बहुवचन बनाना → मुख्य क्रिया को अकर्मक बनाना",
+        "कर्म को हटाना → मुख्य क्रिया को प्रेरणार्थक बनाना → कर्ता को बिना किसी परसर्ग के रखना",
+        "कर्ता के साथ 'ने' जोड़ना → सहायक क्रिया हटाना → क्रिया का लिंग-वचन कर्ता के अनुसार करना"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "The correct option is A because it accurately describes the steps involved in transforming a subject-verb sentence into an object-verb sentence. The other options do not provide a valid sequence of steps.",
+      "explanation_hindi": "सही विकल्प A है क्योंकि यह कर्तृवाच्य वाक्य को कर्मवाच्य में रूपांतरित करने के चरणों का सही क्रम बताता है। अन्य विकल्प वैध चरणों का क्रम नहीं देते हैं।",
+      "difficulty": "medium",
+      "key_facts": [
+        "Understanding the transformation between subject and object sentences is crucial.",
+        "The steps involve changing the tense and modifying the verb's transitivity.",
+        "Correct identification of grammatical roles is essential for accurate sentence transformation."
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-29T16:35:09Z"
+    },
+    {
       "id": "q1r2s3t4-u5v6-w7x8-y9z0-a1b2c3d4e5f6",
       "created_at": "2023-10-29T21:00:00Z",
       "subject": "General Hindi",
@@ -1207,6 +1246,44 @@
       "key_facts": [
         "Printed answer key: (B) PSUs/SPVs borrowings serviced by budget but not shown as direct government debt.",
         "Answer explanation extracted from supplied reference material: Off-Budget Borrowings refer to debt raised by public sector undertakings, special purpose vehicles, or statutory bodies to finance state capital projects or social welfare programs on behalf of the government."
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
+      "id": "62368722-b922-4e15-bb30-84d5f47b5f7e",
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "27. भारतीय अर्थव्यवस्था की मूल आर्थिक अवधारणाएँ और संरचना से संबंधित प्रश्न पाठ्यक्रम से निकाला गया प्रश्न।",
+      "options_hindi": [
+        "बाजार मूल्य पर सकल घरेलू उत्पाद (GDP) में सभी अप्रत्यक्ष कर शामिल नहीं होते हैं और सभी सरकारी सब्सिडी शामिल होती हैं।",
+        "प्राथमिक क्षेत्र वर्तमान में भारत के सकल मूल्य वर्धित (GVA) में सबसे बड़ा प्रतिशत हिस्सा रखता है।",
+        "प्रच्छन्न बेरोजगारी तब होती है जब शहरी उद्योगों में श्रमिकों को उनकी सीमांत उत्पादकता से अधिक मजदूरी मिलती है।",
+        "तृतीयक (सेवा) क्षेत्र भारत के सकल घरेलू उत्पाद (GDP) में सबसे बड़ा योगदान देता है, जबकि कृषि कार्यबल के सबसे बड़े हिस्से को रोजगार प्रदान करती है।"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; Basic Economic Concepts and Structure of the Indian Economy",
+      "subject": "General Knowledge",
+      "language": "bilingual",
+      "question_english": "27. This question is derived from the Basic Economic Concepts and Structure of the Indian Economy.",
+      "options_english": [
+        "Gross Domestic Product (GDP) at market prices excludes all indirect taxes and includes all government subsidies.",
+        "The primary sector currently accounts for the largest percentage share of India's Gross Value Added (GVA).",
+        "Disguised unemployment occurs when workers receive wages higher than their marginal productivity in urban industries.",
+        "The tertiary (services) sector contributes the largest share to India's Gross Domestic Product (GDP) while agriculture employs the largest share of the workforce."
+      ],
+      "correct_answer": "d",
+      "explanation_english": "The official answer key indicates that the correct answer is (D). This suggests that the selected option aligns with the expected response based on the material provided.",
+      "explanation_hindi": "सही उत्तर (d) है। आधिकारिक उत्तर कुंजी के अनुसार, सही उत्तर विकल्प (D) है। यह सुझाव देता है कि चयनित विकल्प सामग्री के आधार पर अपेक्षित उत्तर के साथ मेल खाता है।",
+      "topic": "Basic Economic Concepts and Structure of the Indian Economy",
+      "difficulty": "easy",
+      "key_facts": [
+        "Printed answer key: (D) Option",
+        "Answer explanation extracted from supplied reference material: Official answer key is (D)."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

@@ -2552,6 +2552,65 @@
       }
     },
     {
+      "id": "tgt_mathematics_q1744",
+      "_id": "tgt_mathematics_q1744",
+      "type": "single",
+      "posMarks": 1.0,
+      "negMarks": 0.25,
+      "question_english": "The value of the integral ∞∫ 2 2 0 xln(x) dx (1+ x ) is:",
+      "question_hindi": "The value of the integral ∞∫ 2 2 0 xln(x) dx (1+ x ) is:",
+      "options_english": [
+        "1",
+        "π/2",
+        "0",
+        "π/4"
+      ],
+      "options_hindi": [
+        "1",
+        "π/2",
+        "0",
+        "π/4"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "2 2 0 x ln(x) I dx. (1 x ) ∞ = + ∫ Let x = tan θ ⇒ dx = sec2θ dθ ⇒ 2 2 4 0 tan . ln(tan ).sec d I . sec π θ θ θ θ = θ ∫ ⇒ 2 0 1 I sin 2 ln (tan ) d 2 π = θ θ θ ∫ ⇒ 2 1 0 1 sin 2 ln (tan )d 2 π − = θ θ θ ∫ using a 0 f(x)dx ∫ a 0 (a x)dx = − ∫ ⇒ I = 2 0 1 sin 2 ln (tan )d 2 π − θ θ θ ∫ ⇒ 2I = 0 ⇒ I = 0",
+      "explanation_hindi": "2 2 0 x ln(x) I dx. (1 x ) ∞ = + ∫ Let x = tan θ ⇒ dx = sec2θ dθ ⇒ 2 2 4 0 tan . ln(tan ).sec d I . sec π θ θ θ θ = θ ∫ ⇒ 2 0 1 I sin 2 ln (tan ) d 2 π = θ θ θ ∫ ⇒ 2 1 0 1 sin 2 ln (tan )d 2 π − = θ θ θ ∫ using a 0 f(x)dx ∫ a 0 (a x)dx = − ∫ ⇒ I = 2 0 1 sin 2 ln (tan )d 2 π − θ θ θ ∫ ⇒ 2I = 0 ⇒ I = 0",
+      "topic": "Mathematics",
+      "subject": "Mathematics",
+      "language": "bilingual",
+      "en": {
+        "value": "The value of the integral ∞∫ 2 2 0 xln(x) dx (1+ x ) is:",
+        "options": [
+          {
+            "prompt": "२ त्ह(५)",
+            "value": "A"
+          },
+          {
+            "prompt": "",
+            "value": "B"
+          },
+          {
+            "prompt": "०",
+            "value": "C"
+          },
+          {
+            "prompt": "१३",
+            "value": "D"
+          }
+        ]
+      },
+      "ai_generated": {
+        "english": {
+          "question_id": "tgt_mathematics_q1744",
+          "correct_answer": "C",
+          "explanation": "2 2 0 x ln(x) I dx. (1 x ) ∞ = + ∫ Let x = tan θ ⇒ dx = sec2θ dθ ⇒ 2 2 4 0 tan . ln(tan ).sec d I . sec π θ θ θ θ = θ ∫ ⇒ 2 0 1 I sin 2 ln (tan ) d 2 π = θ θ θ ∫ ⇒ 2 1 0 1 sin 2 ln (tan )d 2 π − = θ θ θ ∫ using a 0 f(x)dx ∫ a 0 (a x)dx = − ∫ ⇒ I = 2 0 1 sin 2 ln (tan )d 2 π − θ θ θ ∫ ⇒ 2I = 0 ⇒ I = 0",
+          "key_concepts": [
+            "Mathematics",
+            "TGT Series"
+          ]
+        }
+      }
+    },
+    {
       "id": "tgt_mathematics_q1745",
       "_id": "tgt_mathematics_q1745",
       "type": "single",
@@ -5140,6 +5199,65 @@
           "question_id": "tgt_mathematics_q1788",
           "correct_answer": "C",
           "explanation": "ों प्aन ूप्aू aह ह × ह स्aूrगर््े A ग्े ्ग्aुदहaत्गर््ैaंत ग्f ूप म्प्araम्ूीग्ेूग्म् ज्दत्ब्हदस्ग्aत् दf A ेज्त्ग्ूे ग्हूद ह ्ग्ेूग्हम्ू faम्ूदrे.",
+          "key_concepts": [
+            "Mathematics",
+            "TGT Series"
+          ]
+        }
+      }
+    },
+    {
+      "id": "tgt_mathematics_q1789",
+      "_id": "tgt_mathematics_q1789",
+      "type": "single",
+      "posMarks": 1.0,
+      "negMarks": 0.25,
+      "question_english": "Let f be a function such that f (x) = f (1 – x), for all x ∈ R. If f is differentiable everywhere, then f ′(0) is equal to:",
+      "question_hindi": "Let f be a function such that f (x) = f (1 – x), for all x ∈ R. If f is differentiable everywhere, then f ′(0) is equal to:",
+      "options_english": [
+        "f ′(1)",
+        "f ′(0)",
+        "–f ′(0)",
+        "–f ′(1)"
+      ],
+      "options_hindi": [
+        "f ′(1)",
+        "f ′(0)",
+        "–f ′(0)",
+        "–f ′(1)"
+      ],
+      "correct_answer": "d",
+      "explanation_english": "We have f (x) = f (1– x) ⇒ f '(x) = – f '(1 – x) ⇒ f ' (0) = – f ' (1)",
+      "explanation_hindi": "We have f (x) = f (1– x) ⇒ f '(x) = – f '(1 – x) ⇒ f ' (0) = – f ' (1)",
+      "topic": "Mathematics",
+      "subject": "Mathematics",
+      "language": "bilingual",
+      "en": {
+        "value": "Let f be a function such that f (x) = f (1 – x), for all x ∈ R. If f is differentiable everywhere, then f ′(0) is equal to:",
+        "options": [
+          {
+            "prompt": "",
+            "value": "A"
+          },
+          {
+            "prompt": "f",
+            "value": "B"
+          },
+          {
+            "prompt": "–f (०)",
+            "value": "C"
+          },
+          {
+            "prompt": "–f ′",
+            "value": "D"
+          }
+        ]
+      },
+      "ai_generated": {
+        "english": {
+          "question_id": "tgt_mathematics_q1789",
+          "correct_answer": "D",
+          "explanation": "We have f (x) = f (1– x) ⇒ f '(x) = – f '(1 – x) ⇒ f ' (0) = – f ' (1)",
           "key_concepts": [
             "Mathematics",
             "TGT Series"

@@ -362,6 +362,45 @@
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
+      "id": "d81f6568-32a8-4b69-8a30-0d94d9261393",
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "PDF फ़ाइलों को प्रदर्शित होने के पसंदीदा क्रम में व्यवस्थित करें।",
+      "options_hindi": [
+        "विभाजन (Splitting)",
+        "संपीड़न (Compressing)",
+        "विलय (Merging)",
+        "एन्क्रिप्शन (Encrypting)"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; Presentations, Digital Forms, and Documentation Tools",
+      "subject": "Digital Literacy",
+      "language": "bilingual",
+      "question_english": "Arrange PDF files in the preferred order of appearance.",
+      "options_english": [
+        "Splitting",
+        "Compressing",
+        "Merging",
+        "Encrypting"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "PDF merging is a specialized document management operation that combines multiple independent PDF files into a single continuous file. This process consolidates scattered records into a unified digital document while preserving the formatting, font structures, and graphical properties of each constituent file. Merging streamlines record retention, simplifies distribution of multi-part reports, and enhances administrative document organization without altering underlying page content or layout structures.",
+      "explanation_hindi": "सही उत्तर (c) है। PDF मर्जिंग एक विशेष दस्तावेज़ प्रबंधन प्रक्रिया है जो कई स्वतंत्र PDF फ़ाइलों को एकल निरंतर फ़ाइल में संयोजित करती है। यह प्रक्रिया बिखरे हुए रिकॉर्ड को एकीकृत डिजिटल दस्तावेज़ में समेकित करती है जबकि प्रत्येक घटक फ़ाइल के स्वरूपण, फ़ॉन्ट संरचनाओं और ग्राफिकल गुणों को बनाए रखती है। मर्जिंग रिकॉर्ड रिटेंशन को सुव्यवस्थित करती है, बहु-भागीय रिपोर्टों के वितरण को सरल बनाती है, और प्रशासनिक दस्तावेज़ संगठन को बढ़ाती है बिना अंतर्निहित पृष्ठ सामग्री या लेआउट संरचनाओं को बदले।",
+      "topic": "Presentations, Digital Forms, and Documentation Tools",
+      "difficulty": "medium",
+      "key_facts": [
+        "PDF मर्जिंग दस्तावेज़ प्रबंधन की एक विशेष प्रक्रिया है।",
+        "यह प्रक्रिया फ़ाइलों के स्वरूपण और ग्राफिकल गुणों को बनाए रखती है।",
+        "Printed answer key: (C) Merging"
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
       "id": "560020d2-a66f-4e87-98ec-8e81fe03b64c",
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "35. \"स्प्लिट पीडीएफ\" उपयोगिता उपकरणों का प्राथमिक कार्य क्या है?",
@@ -515,6 +554,46 @@
         "Presenter View enhances the presentation experience by providing essential tools to the presenter.",
         "It allows for a dual-monitor setup, improving audience engagement.",
         "Printed answer key: (C) Presenter View"
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
+      "id": "5e501ef2-7619-4f04-8432-ee394c26bb9b",
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "90. डिजिटल दस्तावेज़ स्कैनिंग का कौन सा पहलू सुनिश्चित करता है कि स्कैन किया गया PDF पाठ सॉफ़्टवेयर की कुंजी खोजों का उपयोग करके खोजने योग्य है?\n(1) ऑप्टिकल कैरेक्टर रिकग्निशन सक्षम करना",
+      "options_hindi": [
+        "ऑप्टिकल कैरेक्टर रिकग्निशन (OCR) सक्षम करना",
+        "रंग गहराई को 48-बिट RGB तक बढ़ाना",
+        "स्कैन किए गए आउटपुट को BMP छवि प्रारूप में सहेजना",
+        "अधिकतम लॉसी JPEG छवि संपीड़न लागू करना"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; Presentations, Digital Forms, and Documentation Tools",
+      "subject": "Digital Literacy",
+      "language": "bilingual",
+      "question_english": "Which aspect of digital document scanning best ensures that scanned PDF text is searchable using software key searches?\nEnabling Optical Character Recognition",
+      "options_english": [
+        "Enabling Optical Character Recognition",
+        "Increasing the color depth to 48-bit RGB",
+        "Saving the scanned output in BMP image format",
+        "Applying maximum lossy JPEG image compression"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "Enabling Optical Character Recognition (OCR) during scanning ensures that digitized PDF text becomes searchable using software keyword searches. OCR software analyzes scanned page images, converting picture pixels into readable digital text layers. This process allows search engines and PDF readers to index words, enable full-text searching, and permit text copying across digitized administrative records, turning static image scans into searchable digital files.",
+      "explanation_hindi": "सही उत्तर (a) है। ऑप्टिकल कैरेक्टर रिकग्निशन (OCR) को स्कैनिंग के दौरान सक्षम करने से यह सुनिश्चित होता है कि डिजिटाइज्ड PDF पाठ सॉफ़्टवेयर की कुंजी खोजों का उपयोग करके खोजने योग्य बन जाता है। OCR सॉफ़्टवेयर स्कैन की गई पृष्ठ छवियों का विश्लेषण करता है, चित्र पिक्सल को पठनीय डिजिटल पाठ परतों में परिवर्तित करता है। यह प्रक्रिया खोज इंजनों और PDF पाठकों को शब्दों को अनुक्रमित करने, पूर्ण-पाठ खोज सक्षम करने और डिजिटाइज्ड प्रशासनिक रिकॉर्ड में पाठ की कॉपी करने की अनुमति देती है, स्थिर छवि स्कैन को खोजने योग्य डिजिटल फ़ाइलों में बदल देती है।",
+      "topic": "Presentations, Digital Forms, and Documentation Tools",
+      "difficulty": "medium",
+      "key_facts": [
+        "ऑप्टिकल कैरेक्टर रिकग्निशन (OCR) स्कैनिंग के दौरान सक्षम करना आवश्यक है।",
+        "OCR सॉफ़्टवेयर छवि पिक्सल को डिजिटल पाठ में परिवर्तित करता है।",
+        "यह प्रक्रिया खोज इंजनों को शब्द अनुक्रमित करने की अनुमति देती है।",
+        "Printed answer key: (A) Enabling Optical Character Recognition"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

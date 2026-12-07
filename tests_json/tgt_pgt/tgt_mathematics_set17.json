@@ -1431,6 +1431,65 @@
       }
     },
     {
+      "id": "tgt_mathematics_q1625",
+      "_id": "tgt_mathematics_q1625",
+      "type": "single",
+      "posMarks": 1.0,
+      "negMarks": 0.25,
+      "question_english": "If A and B are finite sets then (A ∪ B) and (A ∩ B) are finite and n(A ∪ B) is equal to:",
+      "question_hindi": "If A and B are finite sets then (A ∪ B) and (A ∩ B) are finite and n(A ∪ B) is equal to:",
+      "options_english": [
+        "n(A) + n(B) + n(A ∩ B)",
+        "n(A) + n(B)",
+        "n(A) + n(B) – n(A ∩ B)",
+        "n(A) – n(B) + n(A ∩ B)"
+      ],
+      "options_hindi": [
+        "n(A) + n(B) + n(A ∩ B)",
+        "n(A) + n(B)",
+        "n(A) + n(B) – n(A ∩ B)",
+        "n(A) – n(B) + n(A ∩ B)"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "We have n(A ∪ B) = n(A) + n(B) – n(A ∩ B)",
+      "explanation_hindi": "We have n(A ∪ B) = n(A) + n(B) – n(A ∩ B)",
+      "topic": "Mathematics",
+      "subject": "Mathematics",
+      "language": "bilingual",
+      "en": {
+        "value": "If A and B are finite sets then (A ∪ B) and (A ∩ B) are finite and n(A ∪ B) is equal to:",
+        "options": [
+          {
+            "prompt": "+ ह",
+            "value": "A"
+          },
+          {
+            "prompt": "",
+            "value": "B"
+          },
+          {
+            "prompt": "ह",
+            "value": "C"
+          },
+          {
+            "prompt": "ह(A ∩ ँ) – ह",
+            "value": "D"
+          }
+        ]
+      },
+      "ai_generated": {
+        "english": {
+          "question_id": "tgt_mathematics_q1625",
+          "correct_answer": "C",
+          "explanation": "We have n(A ∪ B) = n(A) + n(B) – n(A ∩ B)",
+          "key_concepts": [
+            "Mathematics",
+            "TGT Series"
+          ]
+        }
+      }
+    },
+    {
       "id": "tgt_mathematics_q1626",
       "_id": "tgt_mathematics_q1626",
       "type": "single",
@@ -4432,6 +4491,65 @@
           "question_id": "tgt_mathematics_q1676",
           "correct_answer": "C",
           "explanation": "3 5 1 1 1 1 cos x cosx + cos x + cos x +.... = log 3 5 2 1 cos x −   ∞   +   = log cot x 2      ",
+          "key_concepts": [
+            "Mathematics",
+            "TGT Series"
+          ]
+        }
+      }
+    },
+    {
+      "id": "tgt_mathematics_q1677",
+      "_id": "tgt_mathematics_q1677",
+      "type": "single",
+      "posMarks": 1.0,
+      "negMarks": 0.25,
+      "question_english": "The sum of series ⋅ ⋅ ⋅ 2 3 4 1 1 1 1 1 1 1 + + .... 2 2 2 3 2 4 2 − − − − − − − − is equal to:",
+      "question_hindi": "The sum of series ⋅ ⋅ ⋅ 2 3 4 1 1 1 1 1 1 1 + + .... 2 2 2 3 2 4 2 − − − − − − − − is equal to:",
+      "options_english": [
+        "ln(2/3)",
+        "ln(2)",
+        "ln(3)",
+        "ln(3/2)"
+      ],
+      "options_hindi": [
+        "ln(2/3)",
+        "ln(2)",
+        "ln(3)",
+        "ln(3/2)"
+      ],
+      "correct_answer": "d",
+      "explanation_english": "We have 2 3 4 x x x ln(1 x) x ..... 2 3 4 + = − + − + Now 2 3 4 1 1 1 1 1 1 1 ..... 2 2 2 3 2 4 2 − ⋅ + ⋅ − ⋅ + = 1 ln 1 2   +     = 3 ln 2      ",
+      "explanation_hindi": "We have 2 3 4 x x x ln(1 x) x ..... 2 3 4 + = − + − + Now 2 3 4 1 1 1 1 1 1 1 ..... 2 2 2 3 2 4 2 − ⋅ + ⋅ − ⋅ + = 1 ln 1 2   +     = 3 ln 2      ",
+      "topic": "Mathematics",
+      "subject": "Mathematics",
+      "language": "bilingual",
+      "en": {
+        "value": "The sum of series ⋅ ⋅ ⋅ 2 3 4 1 1 1 1 1 1 1 + + .... 2 2 2 3 2 4 2 − − − − − − − − is equal to:",
+        "options": [
+          {
+            "prompt": "1 ln 2      ",
+            "value": "A"
+          },
+          {
+            "prompt": "",
+            "value": "B"
+          },
+          {
+            "prompt": "2 ln 3      ",
+            "value": "C"
+          },
+          {
+            "prompt": "3 ln 2      ",
+            "value": "D"
+          }
+        ]
+      },
+      "ai_generated": {
+        "english": {
+          "question_id": "tgt_mathematics_q1677",
+          "correct_answer": "D",
+          "explanation": "We have 2 3 4 x x x ln(1 x) x ..... 2 3 4 + = − + − + Now 2 3 4 1 1 1 1 1 1 1 ..... 2 2 2 3 2 4 2 − ⋅ + ⋅ − ⋅ + = 1 ln 1 2   +     = 3 ln 2      ",
           "key_concepts": [
             "Mathematics",
             "TGT Series"

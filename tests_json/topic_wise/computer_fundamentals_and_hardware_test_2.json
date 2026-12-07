@@ -85,6 +85,45 @@
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
+      "id": "0baf251a-07c7-4fa1-b60b-a114291bc6a5",
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "स्थानीय भौतिक हार्ड ड्राइव और बुनियादी\nक्लाउड स्टोरेज के बीच मूलभूत अंतर क्या है?",
+      "options_hindi": [
+        "क्लाउड स्टोरेज पूरी तरह से डेटा केंद्रों में स्थित भौतिक सर्वर हार्डवेयर के बिना कार्य करता है।",
+        "क्लाउड स्टोरेज इंटरनेट कनेक्शन के माध्यम से दूरस्थ फ़ाइल पहुंच प्रदान करता है।",
+        "स्थानीय भौतिक हार्ड ड्राइव लगातार सक्रिय इंटरनेट कनेक्टिविटी पर निर्भर करते हैं।",
+        "स्थानीय भौतिक हार्ड ड्राइव उपयोगकर्ता के हस्तक्षेप के बिना वैश्विक सर्वरों पर फ़ाइलों को स्वतः सिंक्रनाइज़ करते हैं।"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; Computer Fundamentals and Hardware",
+      "subject": "Digital Literacy",
+      "language": "bilingual",
+      "question_english": "What is the fundamental difference between basic cloud storage and local physical hard drives? (1) Cloud storage operates entirely without physical server hardware located in data centers (2) Cloud storage offers remote file access over internet connections (3) Local physical hard drives depend continuously on active internet connectivity.",
+      "options_english": [
+        "Cloud storage operates entirely without physical server hardware located in data centers.",
+        "Cloud storage offers remote file access over internet connections.",
+        "Local physical hard drives depend continuously on active internet connectivity.",
+        "Local physical hard drives automatically synchronize files across global servers without user intervention."
+      ],
+      "correct_answer": "b",
+      "explanation_english": "The fundamental operational distinction between cloud storage and local physical hard drives lies in network accessibility and location. Local hard drives store data on physical platters or flash chips directly connected to local computers, operating without internet connectivity. Conversely, cloud storage maintains files on secure remote servers hosted in data centers, enabling remote file access and synchronization via internet connections.",
+      "explanation_hindi": "सही उत्तर (b) है। क्लाउड स्टोरेज और स्थानीय भौतिक हार्ड ड्राइव के बीच मूलभूत परिचालन भेद नेटवर्क पहुंच और स्थान में निहित है। स्थानीय हार्ड ड्राइव डेटा को भौतिक प्लेटर्स या फ्लैश चिप्स पर संग्रहीत करते हैं जो सीधे स्थानीय कंप्यूटर से जुड़े होते हैं, जो इंटरनेट कनेक्टिविटी के बिना काम करते हैं। इसके विपरीत, क्लाउड स्टोरेज सुरक्षित दूरस्थ सर्वरों पर फ़ाइलों को बनाए रखता है जो डेटा केंद्रों में होस्ट किए जाते हैं, जिससे इंटरनेट कनेक्शनों के माध्यम से दूरस्थ फ़ाइल पहुंच और समन्वय संभव होता है।",
+      "topic": "Computer Fundamentals and Hardware",
+      "difficulty": "medium",
+      "key_facts": [
+        "Cloud storage allows remote access to files over the internet.",
+        "Local hard drives do not require internet connectivity.",
+        "Printed answer key: (B) Cloud storage offers remote file access over internet connections."
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
       "id": "de60666b-c94c-4779-adc8-a71e98d63be8",
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "स्कूलों में दैनिक बायोमेट्रिक उपस्थिति रिकॉर्डिंग के लिए, किस इनपुट पेरिफेरल तकनीक का मुख्य रूप से उपयोग किया जाता है ताकि अंगुली की रेखाओं के पैटर्न को पढ़ा जा सके?",
@@ -591,6 +630,46 @@
         "Cache memory reduces latency by storing frequently accessed data.",
         "Cache memory operates faster than main system RAM.",
         "Printed answer key: (A) A, B and D only"
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
+      "id": "8cb236ed-11b8-4848-a11c-9274e7b374d5",
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "उच्च विद्यालय ICT प्रयोगशालाओं के लिए डेस्कटॉप कंप्यूटर खरीदते समय, कौन सी कॉन्फ़िगरेशन स्थिरता और ऊर्जा दक्षता को प्राथमिकता देती है?\n(1) उच्च प्रदर्शन तरल-नाइट्रोजन कूल्ड गेमिंग डेस्कटॉप जो अधिकतम ओवरक्लॉक किए गए वाटेज पर काम करता है।\n(2) मानक ऊर्जा-कुशल डेस्कटॉप जो पर्याप्त RAM और कूलिंग से सुसज्जित है।",
+      "options_hindi": [
+        "उच्च प्रदर्शन तरल-नाइट्रोजन कूल्ड गेमिंग डेस्कटॉप जो अधिकतम ओवरक्लॉक किए गए वाटेज पर काम करता है",
+        "पर्याप्त RAM और कूलिंग से सुसज्जित मानक ऊर्जा-कुशल डेस्कटॉप",
+        "निरंतर 3D रेंडरिंग के लिए विशेष रूप से डिज़ाइन किया गया फैन-रहित डुअल-GPU वर्कस्टेशन",
+        "सर्ज प्रोटेक्शन के बिना असमर्थित ऑपरेटिंग सिस्टम चलाने वाला पुराना CRT-मॉनिटर टर्मिनल"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; Computer Fundamentals and Hardware",
+      "subject": "Digital Literacy",
+      "language": "bilingual",
+      "question_english": "When procuring desktop computers for high school ICT labs under digital education initiatives, which configuration prioritizes durability and energy efficiency?\n(1) High-performance liquid-nitrogen cooled gaming desktop operating at maximum overclocked wattage\n(2) Standard energy-efficient desktop equipped with adequate RAM and cooling",
+      "options_english": [
+        "High-performance liquid-nitrogen cooled gaming desktop operating at maximum overclocked wattage",
+        "Standard energy-efficient desktop equipped with adequate RAM and cooling",
+        "Fanless dual-GPU workstation designed exclusively for continuous 3D rendering",
+        "Legacy CRT-monitor terminal running an unsupported operating system without surge protection"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "Procuring desktop hardware for educational computer laboratories requires prioritizing operational reliability, structural durability, energy efficiency, and thermal stability. Standard desktop configurations with adequate main RAM memory, reliable cooling fans, and efficient power supplies handle daily student learning activities effectively. This ensures that the computers can withstand the rigors of frequent use in a school environment while maintaining energy efficiency.",
+      "explanation_hindi": "सही उत्तर (b) है। शैक्षिक कंप्यूटर प्रयोगशालाओं के लिए डेस्कटॉप हार्डवेयर खरीदने में संचालन की विश्वसनीयता, संरचनात्मक स्थिरता, ऊर्जा दक्षता और तापीय स्थिरता को प्राथमिकता देना आवश्यक है। मानक डेस्कटॉप कॉन्फ़िगरेशन जो पर्याप्त मुख्य RAM मेमोरी, विश्वसनीय कूलिंग फैन और कुशल पावर सप्लाई से सुसज्जित होते हैं, दैनिक छात्र सीखने की गतिविधियों को प्रभावी ढंग से संभालते हैं। यह सुनिश्चित करता है कि कंप्यूटर स्कूल के वातावरण में बार-बार उपयोग के कठोरता को सहन कर सकें जबकि ऊर्जा दक्षता बनाए रखते हैं।",
+      "topic": "Computer Fundamentals and Hardware",
+      "difficulty": "medium",
+      "key_facts": [
+        "Durability and energy efficiency are critical for educational computers.",
+        "Standard configurations are preferred for reliability.",
+        "Adequate RAM and cooling are essential.",
+        "Printed answer key: (B) Standard energy-efficient desktop equipped"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

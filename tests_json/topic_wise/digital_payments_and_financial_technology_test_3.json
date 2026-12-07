@@ -482,6 +482,46 @@
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
+      "id": "005d9596-dad7-44ce-bf13-5b8d21e48cee",
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "कौन सा तंत्र एक खाता धारक को बैंक को एक निश्चित राशि को आवधिक रूप से डेबिट करने के लिए स्थायी निर्देश देने की अनुमति देता है, जैसे कि उपयोगिता बिल या स्कूल की फीस?\n(1) तात्कालिक भुगतान सेवा (IMPS) प्रणाली",
+      "options_hindi": [
+        "तात्कालिक भुगतान सेवा (IMPS)",
+        "राष्ट्रीय स्वचालित समाशोधन गृह (NACH)",
+        "रियल टाइम ग्रॉस सेटलमेंट (RTGS)",
+        "राष्ट्रीय इलेक्ट्रॉनिक निधि अंतरण (NEFT)"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; Digital Payments and Financial Technology",
+      "subject": "Digital Literacy",
+      "language": "bilingual",
+      "question_english": "Which mechanism allows an account holder to give a standing instruction to a bank to debit a specific amount periodically for recurring payments like utility bills or school fees?\n(1) Immediate Payment Service (IMPS) System",
+      "options_english": [
+        "Immediate Payment Service (IMPS)",
+        "National Automated Clearing House (NACH)",
+        "Real Time Gross Settlement (RTGS)",
+        "National Electronic Funds Transfer (NEFT)"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "The National Automated Clearing House is a centralized electronic clearing system developed by the National Payments Corporation of India to facilitate high-volume, recurring periodic payments. It allows account holders to register standing debit mandates, enabling institutions to collect regular payments, such as utility bills, insurance premiums, and educational fees, directly from parents’ bank accounts automatically on scheduled dates.",
+      "explanation_hindi": "सही उत्तर (b) है। राष्ट्रीय स्वचालित निपटान गृह एक केंद्रीकृत इलेक्ट्रॉनिक निपटान प्रणाली है जिसे भारत के राष्ट्रीय भुगतान निगम द्वारा विकसित किया गया है ताकि उच्च मात्रा में आवधिक भुगतान को सुविधाजनक बनाया जा सके। यह खाता धारकों को स्थायी डेबिट आदेश पंजीकृत करने की अनुमति देता है, जिससे संस्थाएं नियमित भुगतान, जैसे कि उपयोगिता बिल, बीमा प्रीमियम और शैक्षिक फीस, स्वचालित रूप से निर्धारित तिथियों पर माता-पिता के बैंक खातों से एकत्र कर सकें।",
+      "topic": "Digital Payments and Financial Technology",
+      "difficulty": "medium",
+      "key_facts": [
+        "The National Automated Clearing House facilitates recurring payments.",
+        "It allows standing debit mandates for regular payments.",
+        "Developed by the National Payments Corporation of India.",
+        "Printed answer key: (B) National Automated Clearing House"
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
       "id": "07d94971-0a64-40fc-8dc3-4ae9a156ca07",
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दिए गए दो कथन हैं: एक को असर्शन A और दूसरे को कारण R के रूप में लेबल किया गया है। \nअसर्शन A: एकीकृत भुगतान इंटरफेस (UPI) बैंक खातों के बीच तत्काल धन हस्तांतरण की अनुमति देता है। \nकारण R: UPI तत्काल भुगतान सेवा (IMPS) अवसंरचना पर कार्य करता है। \nउपरोक्त कथनों के प्रकाश में, नीचे दिए गए विकल्पों में से सही उत्तर चुनें:",
@@ -595,6 +635,46 @@
         "BBPS is managed by the National Payments Corporation of India (NPCI).",
         "It supports multiple payment modes for various bill payments.",
         "Printed answer key: (A) A, B and C only"
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
+      "id": "95b41d36-a01d-4ca1-8cd9-2444f70475ab",
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "89. डिजिटल भुगतान में “वर्चुअल पेमेंट एड्रेस” (VPA) क्या है?\n(1) वह भौतिक सड़क स्थान और डाक कोड\nजो वाणिज्यिक बैंक शाखा का है जहाँ एक\nU",
+      "options_hindi": [
+        "वाणिज्यिक बैंक शाखा का भौतिक पता और डाक कोड जहाँ एक UPI उपयोगकर्ता का खाता है",
+        "एक बार के डेबिट कार्ड खरीद को अधिकृत करने के लिए SMS के माध्यम से भेजा गया एक अस्थायी छह-अंकीय संख्यात्मक पासवर्ड",
+        "एक विशिष्ट पहचानकर्ता जो बैंक खाते से जुड़ा होता है और खाता संख्या साझा किए बिना UPI लेनदेन को सक्षम बनाता है",
+        "व्यापारी की संपर्क रहित पॉइंट ऑफ़ सेल मशीन के अंदर एम्बेड किया गया एक विशेष हार्डवेयर सीरियल नंबर"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; Digital Payments and Financial Technology",
+      "subject": "Digital Literacy",
+      "language": "bilingual",
+      "question_english": "89. In digital payments, what is a “Virtual Payment Address” (VPA)?\n(1) The physical street location and postal code of the commercial bank branch where a U",
+      "options_english": [
+        "The physical street location and postal code of the commercial bank branch where a UPI user holds an account",
+        "A temporary six-digit numerical password sent via SMS to authorize a one-time debit card purchase",
+        "A unique identifier mapping to a bank account that enables UPI transactions without sharing account numbers",
+        "A specialized hardware serial number embedded inside a merchant's contactless Point of Sale machine"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "A Virtual Payment Address is a unique financial alias used within the Unified Payments Interface to route money directly between bank accounts. Serving as a secure payment address, it maps directly to an underlying bank account, enabling users to send or request money without disclosing sensitive financial information such as account numbers or branch codes to transaction counterparties.",
+      "explanation_hindi": "सही उत्तर (c) है। वर्चुअल पेमेंट एड्रेस एक अद्वितीय वित्तीय उपनाम है जिसका उपयोग यूनिफाइड पेमेंट्स इंटरफेस के भीतर धन को सीधे बैंक खातों के बीच मार्गदर्शित करने के लिए किया जाता है। यह एक सुरक्षित भुगतान पते के रूप में कार्य करता है, जो सीधे एक अंतर्निहित बैंक खाते से जुड़ा होता है, जिससे उपयोगकर्ताओं को संवेदनशील वित्तीय जानकारी जैसे खाता नंबर या शाखा कोड को लेनदेन के पक्षों के साथ साझा किए बिना धन भेजने या अनुरोध करने की अनुमति मिलती है।",
+      "topic": "Digital Payments and Financial Technology",
+      "difficulty": "medium",
+      "key_facts": [
+        "वर्चुअल पेमेंट एड्रेस UPI का एक महत्वपूर्ण हिस्सा है।",
+        "यह बैंक खातों के बीच धन हस्तांतरण के लिए उपयोग किया जाता है।",
+        "यह संवेदनशील वित्तीय जानकारी को उजागर किए बिना लेनदेन की अनुमति देता है।",
+        "Printed answer key: (C) A unique identifier mapping to a bank"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

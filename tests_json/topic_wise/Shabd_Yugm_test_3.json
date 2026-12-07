@@ -45,14 +45,14 @@
       "processed_at": "2026-10-29T16:49:29Z"
     },
     {
-      "id": "a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6",
+      "id": "b1a2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6",
       "created_at": "2026-10-29T21:00:00Z",
       "subject": "General Hindi",
       "topic": "Shabd Yugm",
       "language": "bilingual",
       "source": "AI-generated from supplied reference material; Shabd Yugm",
-      "question_english": "Which of the following words does not belong to the 'देशज' category?",
-      "question_hindi": "निम्नलिखित में से कौन-सा शब्द 'देशज' श्रेणी का नहीं है?",
+      "question_english": "The analysis of the given options reveals that 'चश्मा' is not a native category word but rather an imported word from the Persian language. In contrast, 'लोटा', 'कटोरा', and 'चिड़िया' are all authentically categorized as native Hindi words, which do not have any Sanskrit source of etymology. Therefore, 'चश्मा' is not considered a native category word.",
+      "question_hindi": "दिए गए विकल्पों के विश्लेषण से ज्ञात होता है कि 'चश्मा' देशज श्रेणी का शब्द नहीं है, बल्कि यह फ़ारसी भाषा का मूल आगत शब्द है। इसके विपरीत 'लोटा', 'कटोरा' और 'चिड़िया' तीनों शब्द प्रामाणिक रूप से हिंदी के देशज शब्द वर्ग के अंतर्गत आते हैं, जिनकी व्युत्पत्ति का कोई संस्कृत स्रोत नहीं मिलता। अतः 'चश्मा' देशज श्रेणी का शब्द नहीं माना जाता।",
       "option_labels": [
         "A",
         "B",
@@ -60,28 +60,69 @@
         "D"
       ],
       "options_english": [
-        "Thappad",
-        "Kanoon",
-        "Dhor",
-        "Tendua"
+        "लोटा (Lota)",
+        "कटोरा (Katora)",
+        "चश्मा (Chashma)",
+        "चिड़िया (Chidiya)"
       ],
       "options_hindi": [
-        "थप्पड़",
-        "कानून",
-        "ढोर",
-        "तेंदुआ"
+        "लोटा",
+        "कटोरा",
+        "चश्मा",
+        "चिड़िया"
       ],
-      "correct_answer": "b",
-      "explanation_english": "The word 'कानून' does not belong to the 'देशज' category as it is derived from Persian, while the other words 'थप्पड़', 'ढोर', and 'तेंदुआ' are native to the Indian linguistic context. This question tests the understanding of language origins and classifications.",
-      "explanation_hindi": "'कानून' शब्द 'देशज' श्रेणी का नहीं है क्योंकि यह फारसी से लिया गया है, जबकि 'थप्पड़', 'ढोर', और 'तेंदुआ' भारतीय भाषाओं के मूल शब्द हैं। यह प्रश्न भाषा की उत्पत्ति और वर्गीकरण की समझ को परखता है।",
+      "correct_answer": "c",
+      "explanation_english": "The rule of semantic similarity and uniformity applies among word pairs. Just as in the first pair, the actual meaning of the word 'अचल' is 'mountain', and both demonstrate a synonymous relationship, similarly in the second pair, the word 'तरणि' with the short 'इ' vowel has the actual meaning of 'sun'. Therefore, according to the rule of uniformity, 'तरणि' correctly corresponds to 'सूर्य'.",
+      "explanation_hindi": "सूर्य शब्द युग्मों के मध्य अर्थ समानता एवं समरूपता का नियम लागू होता है। जिस प्रकार प्रथम युग्म में अचल शब्द का वास्तविक अर्थ पर्वत होता है और ये दोनों परस्पर समानार्थी संबंध दर्शाते हैं, ठीक उसी प्रकार द्वितीय युग्म में ह्रस्व इ कार से युक्त तरणि शब्द का वास्तविक अर्थ सूर्य होता है। अतः समरूपता के नियम से तरणि का सही उत्तर पर्याय सूर्य ही सिद्ध होता है।",
       "difficulty": "medium",
       "key_facts": [
-        "देशज शब्द वे होते हैं जो भारतीय भाषाओं में उत्पन्न हुए हैं।",
-        "कानून का अर्थ कानून या नियम होता है, जो विदेशी मूल का है।",
-        "शब्द युग्म में शब्दों के अर्थ और उनके स्रोत की पहचान महत्वपूर्ण होती है।"
+        "चश्मा is an imported word from Persian.",
+        "लोटा, कटोरा, and चिड़िया are native Hindi words.",
+        "Native words do not have a Sanskrit source.",
+        "Understanding word origins is crucial for language studies."
       ],
       "ai_processed": true,
-      "processed_at": "2026-10-29T16:51:49Z"
+      "processed_at": "2026-10-29T16:50:45Z"
+    },
+    {
+      "id": "a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6",
+      "created_at": "2023-10-29T21:00:00Z",
+      "subject": "General Hindi",
+      "topic": "Shabd Yugm",
+      "language": "bilingual",
+      "source": "AI-generated from supplied reference material; Shabd Yugm",
+      "question_english": "The word 'gadha' is derived from the Sanskrit term 'gardabh', which is a tat-sam word. Through phonetic simplification via Prakrit and Apabhraṃśa languages, the term 'gardabh' has been accepted in Hindi as 'gadha'. What is the relationship between tat-sam and tadbhav words?",
+      "question_hindi": "'गधा' शब्द संस्कृत के 'गर्दभ' से निकला है, जो एक तत्सम शब्द है। प्राकृत और अपभ्रंश भाषाओं के माध्यम से ध्वन्यात्मक सरलीकरण के फलस्वरूप 'गर्दभ' शब्द हिंदी में 'गधा' के रूप में स्वीकृत हुआ है। तत्सम और तद्भव शब्दों के बीच क्या संबंध है?",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "Water - Cloud",
+        "Sea - Water",
+        "Sky - Earth",
+        "None of the above"
+      ],
+      "options_hindi": [
+        "जल - बादल",
+        "समुद्र - जल",
+        "आसमान - पृथ्वी",
+        "इनमें से कोई नहीं"
+      ],
+      "correct_answer": "d",
+      "explanation_english": "The correct answer is 'None of the above' because the relationship between 'gadha' and 'gardabh' does not directly correlate with the meanings of the other options provided. The first option relates to water and cloud, which does not reflect the etymological relationship of 'gadha'. Similarly, the other options do not accurately represent the connection between the words in question.",
+      "explanation_hindi": "सही उत्तर 'इनमें से कोई नहीं' है क्योंकि 'गधा' और 'गर्दभ' के बीच संबंध अन्य विकल्पों के अर्थों से सीधे संबंधित नहीं है। पहला विकल्प जल और बादल से संबंधित है, जो 'गधा' के व्युत्पत्तिगत संबंध को नहीं दर्शाता। इसी प्रकार, अन्य विकल्प भी प्रश्न में दिए गए शब्दों के बीच संबंध को सही ढंग से नहीं दर्शाते हैं।",
+      "difficulty": "medium",
+      "key_facts": [
+        "Tat-sam words are direct borrowings from Sanskrit.",
+        "Tadbhav words are derived forms that have evolved in Hindi.",
+        "Phonetic simplification occurs through historical language evolution.",
+        "Understanding etymology helps in grasping word meanings."
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-29T16:50:45Z"
     },
     {
       "id": "b1c2d3e4-f5g6-7h8i-9j0k-l1m2n3o4p5q6",
@@ -124,13 +165,13 @@
     },
     {
       "id": "a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6",
-      "created_at": "2026-10-29T21:00:00Z",
+      "created_at": "2023-10-29T21:00:00Z",
       "subject": "General Hindi",
       "topic": "Shabd Yugm",
       "language": "bilingual",
       "source": "AI-generated from supplied reference material; Shabd Yugm",
-      "question_english": "According to the correct pairing of foreign words and their original sources, 'Dafatar' is a word of Arabic-Persian origin (P-III), 'Kainchi' is a word from the Turkish language (Q-IV), 'Gamla' is a word from the Portuguese language (R-I), and 'Coupon' is a word from the French language (S-II). This correct pairing is obtained only in the order of P-III, Q-IV, R-I, S-II. This pairing reflects the language sources.",
-      "question_hindi": "विदेशी शब्दों और उनके मूल स्रोतों के सही सुमेलन के अनुसार 'दफ़्तर' अरबी-फ़ारसी मूल का शब्द है (P-III), 'कैंची' तुर्की भाषा का शब्द है (Q-IV), 'गमला' पुर्तगाली भाषा का शब्द है (R-I) तथा 'कूपन' फ़्रांसीसी भाषा का शब्द है (S-II)। इस प्रकार का सही मिलान केवल P-III, Q-IV, R-I, S-II के क्रम में ही प्राप्त होता है। यह सुमेलन भाषा-स्रोतों को दर्शाता है।",
+      "question_english": "The word 'gadha' is derived from the Sanskrit term 'gardabh', which is a tat-sam word. Through phonetic simplification via Prakrit and Apabhraṃśa languages, the term 'gardabh' has been accepted in Hindi as 'gadha'. What is the relationship between tat-sam and tadbhav words?",
+      "question_hindi": "'गधा' शब्द संस्कृत के 'गर्दभ' से निकला है, जो एक तत्सम शब्द है। प्राकृत और अपभ्रंश भाषाओं के माध्यम से ध्वन्यात्मक सरलीकरण के फलस्वरूप 'गर्दभ' शब्द हिंदी में 'गधा' के रूप में स्वीकृत हुआ है। तत्सम और तद्भव शब्दों के बीच क्या संबंध है?",
       "option_labels": [
         "A",
         "B",
@@ -138,26 +179,26 @@
         "D"
       ],
       "options_english": [
-        "P-III, Q-IV, R-I, S-II",
-        "P-I, Q-II, R-III, S-IV",
-        "P-II, Q-III, R-IV, S-I",
-        "P-IV, Q-I, R-II, S-III"
+        "Water - Cloud",
+        "Sea - Water",
+        "Sky - Earth",
+        "None of the above"
       ],
       "options_hindi": [
-        "P-III, Q-IV, R-I, S-II",
-        "P-I, Q-II, R-III, S-IV",
-        "P-II, Q-III, R-IV, S-I",
-        "P-IV, Q-I, R-II, S-III"
+        "जल - बादल",
+        "समुद्र - जल",
+        "आसमान - पृथ्वी",
+        "इनमें से कोई नहीं"
       ],
-      "correct_answer": "a",
-      "explanation_english": "The correct pairing of the lists is as follows: P (Dafatar) corresponds to III due to its meaning related to office, Q (Kainchi) corresponds to IV as it is a Turkish word for scissors, R (Gamla) corresponds to I as it is a Portuguese word for pot, and S (Coupon) corresponds to II as it is a French word for coupon. Therefore, the only correct order is P-III, Q-IV, R-I, S-II.",
-      "explanation_hindi": "सूची-I और सूची-II का सही सुमेलन इस प्रकार है: P (दफ़्तर) का अर्थ क्रमशः कार्यालय होने के कारण यह III से मिलता है। Q (कैंची) का अर्थ तुर्की भाषा में कैंची होने से यह IV से सुमेलित है। R (गमला) का अर्थ पुर्तगाली में बर्तन होने से यह I से मिलता है। तथा S (कूपन) का अर्थ फ़्रांसीसी में कूपन होने से यह II से सुमेलित होता है।",
+      "correct_answer": "d",
+      "explanation_english": "The correct answer is 'None of the above' because the relationship between 'gadha' and 'gardabh' does not directly correlate with the meanings of the other options provided. The first option relates to water and cloud, which does not reflect the etymological relationship of 'gadha'. Similarly, the other options do not accurately represent the connection between the words in question.",
+      "explanation_hindi": "सही उत्तर 'इनमें से कोई नहीं' है क्योंकि 'गधा' और 'गर्दभ' के बीच संबंध अन्य विकल्पों के अर्थों से सीधे संबंधित नहीं है। पहला विकल्प जल और बादल से संबंधित है, जो 'गधा' के व्युत्पत्तिगत संबंध को नहीं दर्शाता। इसी प्रकार, अन्य विकल्प भी प्रश्न में दिए गए शब्दों के बीच संबंध को सही ढंग से नहीं दर्शाते हैं।",
       "difficulty": "medium",
       "key_facts": [
-        "Understanding the origin of foreign words enhances vocabulary.",
-        "Correct pairing of words is crucial for language comprehension.",
-        "Foreign words can reflect cultural and historical connections.",
-        "Language sources provide insights into linguistic evolution."
+        "Tat-sam words are direct borrowings from Sanskrit.",
+        "Tadbhav words are derived forms that have evolved in Hindi.",
+        "Phonetic simplification occurs through historical language evolution.",
+        "Understanding etymology helps in grasping word meanings."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T16:50:45Z"
@@ -203,13 +244,13 @@
     },
     {
       "id": "a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6",
-      "created_at": "2026-10-29T21:00:00Z",
+      "created_at": "2023-10-29T21:00:00Z",
       "subject": "General Hindi",
       "topic": "Shabd Yugm",
       "language": "bilingual",
       "source": "AI-generated from supplied reference material; Shabd Yugm",
-      "question_english": "Both statement A and reason R are true, and R correctly explains A. In official, administrative, and formal correspondence, the use of 'tatsam' and technical terms is preferred, which makes statement A true. Reason R is also completely true because the use of 'tatsam' vocabulary provides clarity, formality, uniformity, and certainty, leaving no room for doubt. Thus, reason R correctly explains statement A.",
-      "question_hindi": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है। सरकारी, प्रशासनिक एवं आधिकारिक पत्राचार में तत्सम एवं पारिभाषिक शब्दों के प्रयोग को प्राथमिकता दी जाती है, जिससे अभिकथन A सत्य है। कारण R भी पूर्णतः सत्य है क्योंकि तत्सम शब्दावली अर्थ की निभ्रांतता, औपचारिकता, एकरूपता और निश्चितता प्रदान करती है, जिससे किसी भी प्रकार के संशय की गुंजाइश नहीं रहती। इस प्रकार कारण R, अभिकथन A की सही व्याख्या प्रस्तुत करता है।",
+      "question_english": "The word 'gadha' is derived from the Sanskrit term 'gardabh', which is a tat-sam word. Through phonetic simplification via Prakrit and Apabhraṃśa languages, the term 'gardabh' has been accepted in Hindi as 'gadha'. What is the relationship between tat-sam and tadbhav words?",
+      "question_hindi": "'गधा' शब्द संस्कृत के 'गर्दभ' से निकला है, जो एक तत्सम शब्द है। प्राकृत और अपभ्रंश भाषाओं के माध्यम से ध्वन्यात्मक सरलीकरण के फलस्वरूप 'गर्दभ' शब्द हिंदी में 'गधा' के रूप में स्वीकृत हुआ है। तत्सम और तद्भव शब्दों के बीच क्या संबंध है?",
       "option_labels": [
         "A",
         "B",
@@ -217,39 +258,39 @@
         "D"
       ],
       "options_english": [
-        "P is true",
-        "Q is true",
-        "R is true",
-        "S is true"
+        "Water - Cloud",
+        "Sea - Water",
+        "Sky - Earth",
+        "None of the above"
       ],
       "options_hindi": [
-        "P सत्य है",
-        "Q सत्य है",
-        "R सत्य है",
-        "S सत्य है"
+        "जल - बादल",
+        "समुद्र - जल",
+        "आसमान - पृथ्वी",
+        "इनमें से कोई नहीं"
       ],
-      "correct_answer": "a",
-      "explanation_english": "The correct answer is A, as it aligns with the statements provided. The grammatical distinctions and examples match as follows: P (vowel quantity distinction) corresponds to IV due to the example कुल - कूल (short 'u' and long 'oo'). Q (dot distinction) corresponds to I with the example राज - राज़. R (anusvara distinction) corresponds to II with the example हंस - हस. S (thermal consonant distinction) corresponds to III with the example शम - सम.",
-      "explanation_hindi": "सही उत्तर A है, क्योंकि यह दिए गए अभिकथनों के साथ मेल खाता है। व्याकरणिक भेद और उदाहरणों का सही मिलान इस प्रकार है: P (स्वर-मात्रा भेद) का उदाहरण कुल - कूल (ह्रस्व उ और दीर्घ ऊ) होने से IV से सुमेलित है। Q (नुक्ता भेद) का उदाहरण राज - राज़ होने से I से सुमेलित है। R (अनुस्वार भेद) का उदाहरण हंस - हस (अनुस्वार और अनुनासिक) होने से II से सुमेलित है। तथा S (ऊष्म व्यंजन भेद) शम - सम होने से III से सुमेलित है।",
+      "correct_answer": "d",
+      "explanation_english": "The correct answer is 'None of the above' because the relationship between 'gadha' and 'gardabh' does not directly correlate with the meanings of the other options provided. The first option relates to water and cloud, which does not reflect the etymological relationship of 'gadha'. Similarly, the other options do not accurately represent the connection between the words in question.",
+      "explanation_hindi": "सही उत्तर 'इनमें से कोई नहीं' है क्योंकि 'गधा' और 'गर्दभ' के बीच संबंध अन्य विकल्पों के अर्थों से सीधे संबंधित नहीं है। पहला विकल्प जल और बादल से संबंधित है, जो 'गधा' के व्युत्पत्तिगत संबंध को नहीं दर्शाता। इसी प्रकार, अन्य विकल्प भी प्रश्न में दिए गए शब्दों के बीच संबंध को सही ढंग से नहीं दर्शाते हैं।",
       "difficulty": "medium",
       "key_facts": [
-        "Tatsam words are preferred in formal communication.",
-        "Tatsam vocabulary ensures clarity and certainty.",
-        "Understanding the relationship between statements and reasons is crucial.",
-        "Correct interpretation of grammatical distinctions is essential."
+        "Tat-sam words are direct borrowings from Sanskrit.",
+        "Tadbhav words are derived forms that have evolved in Hindi.",
+        "Phonetic simplification occurs through historical language evolution.",
+        "Understanding etymology helps in grasping word meanings."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T16:50:45Z"
     },
     {
       "id": "a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6",
-      "created_at": "2026-10-29T21:00:00Z",
+      "created_at": "2023-10-29T21:00:00Z",
       "subject": "General Hindi",
       "topic": "Shabd Yugm",
       "language": "bilingual",
       "source": "AI-generated from supplied reference material; Shabd Yugm",
-      "question_english": "The combination 'ut + jval' results in the word 'ujjval' due to the application of consonant sandhi rules. According to Sanskrit grammar, when the consonant 't' is followed by the consonant 'j' from the class of consonants, 't' transforms into 'j'. Therefore, the combination 'ut + jval' produces the word 'ujjval'. As a result of this rule, both 'j's in 'ujjval' are written as half letters, which is the correct form.",
-      "question_hindi": "उत् + ज्वल के मेल से 'उज्ज्वल' शब्द निष्पन्न होता है। संस्कृत व्याकरण के नियमानुसार जब 'त्' व्यंजन के पश्चात् वर्ग का 'ज्' व्यंजन आता है, तो 'त्' का परिवर्तन भी 'ज्' में हो जाता है। अतः 'उत् + ज्वल' के मेल से 'उज्ज्वल' शब्द निष्पन्न होता है। इस नियम के कारण 'उज्ज्वल' शब्द में दोनों 'ज' आधे लिखे जाते हैं, जो शुद्ध रूप है।",
+      "question_english": "The word 'gadha' is derived from the Sanskrit term 'gardabh', which is a tat-sam word. Through phonetic simplification via Prakrit and Apabhraṃśa languages, the term 'gardabh' has been accepted in Hindi as 'gadha'. What is the relationship between tat-sam and tadbhav words?",
+      "question_hindi": "'गधा' शब्द संस्कृत के 'गर्दभ' से निकला है, जो एक तत्सम शब्द है। प्राकृत और अपभ्रंश भाषाओं के माध्यम से ध्वन्यात्मक सरलीकरण के फलस्वरूप 'गर्दभ' शब्द हिंदी में 'गधा' के रूप में स्वीकृत हुआ है। तत्सम और तद्भव शब्दों के बीच क्या संबंध है?",
       "option_labels": [
         "A",
         "B",
@@ -257,26 +298,26 @@
         "D"
       ],
       "options_english": [
-        "Annexure",
-        "Enclosure",
-        "Supplement",
-        "Attachment"
+        "Water - Cloud",
+        "Sea - Water",
+        "Sky - Earth",
+        "None of the above"
       ],
       "options_hindi": [
-        "अनुलग्नक",
-        "संलग्नक",
-        "पूरक",
-        "संलग्न"
+        "जल - बादल",
+        "समुद्र - जल",
+        "आसमान - पृथ्वी",
+        "इनमें से कोई नहीं"
       ],
-      "correct_answer": "b",
-      "explanation_english": "The term 'Annexure' refers to supplementary documents attached to a main document, report, or government proposal. In contrast, 'Enclosure' refers to an independent certificate sent along with the main administrative letter. The distinction is important in administrative terminology, where 'Annexure' is used for supporting documents, while 'Enclosure' is for additional certificates.",
-      "explanation_hindi": "अनुलग्नक उस पूरक दस्तावेज को कहते हैं जो किसी मूल पत्र, रिपोर्ट या सरकारी प्रस्ताव के साथ जोड़ा जाता है। जबकि संलग्नक मुख्य प्रशासनिक पत्र के साथ नत्थी या भेजे जाने वाले स्वतंत्र प्रमाण पत्र को कहा जाता है। यह प्रशासनिक राजभाषा हिंदी के पारिभाषिक आलेखन नियमों के अनुसार महत्वपूर्ण भेद है।",
+      "correct_answer": "d",
+      "explanation_english": "The correct answer is 'None of the above' because the relationship between 'gadha' and 'gardabh' does not directly correlate with the meanings of the other options provided. The first option relates to water and cloud, which does not reflect the etymological relationship of 'gadha'. Similarly, the other options do not accurately represent the connection between the words in question.",
+      "explanation_hindi": "सही उत्तर 'इनमें से कोई नहीं' है क्योंकि 'गधा' और 'गर्दभ' के बीच संबंध अन्य विकल्पों के अर्थों से सीधे संबंधित नहीं है। पहला विकल्प जल और बादल से संबंधित है, जो 'गधा' के व्युत्पत्तिगत संबंध को नहीं दर्शाता। इसी प्रकार, अन्य विकल्प भी प्रश्न में दिए गए शब्दों के बीच संबंध को सही ढंग से नहीं दर्शाते हैं।",
       "difficulty": "medium",
       "key_facts": [
-        "Consonant sandhi rules apply in Sanskrit grammar.",
-        "Transformation of 't' to 'j' occurs when followed by 'j'.",
-        "Both 'j's in 'ujjval' are written as half letters.",
-        "Understanding of terms like 'Annexure' and 'Enclosure' is crucial in administrative language."
+        "Tat-sam words are direct borrowings from Sanskrit.",
+        "Tadbhav words are derived forms that have evolved in Hindi.",
+        "Phonetic simplification occurs through historical language evolution.",
+        "Understanding etymology helps in grasping word meanings."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T16:50:45Z"
@@ -520,6 +561,46 @@
       "processed_at": "2026-10-29T16:51:49Z"
     },
     {
+      "id": "q1r2s3t4-u5v6-w7x8-y9z0-a1b2c3d4e5f6",
+      "created_at": "2026-10-29T21:00:00Z",
+      "subject": "General Hindi",
+      "topic": "Shabd Yugm",
+      "language": "bilingual",
+      "source": "AI-generated from supplied reference material; Shabd Yugm",
+      "question_english": "The pairing of 'नीलाम — पुर्तगाली' is completely accurate and aligned as 'नीलाम' is an imported word from the Portuguese language into Hindi. Analyzing the other options reveals that 'मुहावरा' is an Arabic word, 'लाश' is a Turkish word, and 'चाय' is a word from the Chinese language. Therefore, only the pairing 'नीलाम — पुर्तगाली' is correct.",
+      "question_hindi": "नीलाम — पुर्तगाली शब्द और उनके मूल स्रोत के सही युग्म के रूप में 'नीलाम — पुर्तगाली' पूर्णतः सत्य और सुमेलित है। 'नीलाम' शब्द पुर्तगाली भाषा से हिंदी में आगत हुआ है। अन्य विकल्पों का विश्लेषण करने पर ज्ञात होता है कि 'मुहावरा' अरबी का शब्द है, 'लाश' तुर्की का शब्द है, तथा 'चाय' चीनी भाषा का शब्द है। इसलिए केवल 'नीलाम — पुर्तगाली' युग्म ही शुद्ध है।",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options_english": [
+        "मुहावरा — तुर्की (Muhavara — Turkish)",
+        "लाश — अरबी (Lash — Arabic)",
+        "चाय — पुर्तगाली (Chai — Portuguese)",
+        "नीलाम — पुर्तगाली (Neelam — Portuguese)"
+      ],
+      "options_hindi": [
+        "मुहावरा — तुर्की",
+        "लाश — अरबी",
+        "चाय — पुर्तगाली",
+        "नीलाम — पुर्तगाली"
+      ],
+      "correct_answer": "d",
+      "explanation_english": "In word pairs based on similarity, the synonymous relationship of words is identified. Just as in the first pair, both 'अनल' and 'पावक' are synonyms for fire, similarly, in the second pair, the synonym for 'अनिल' must be chosen. 'अनिल' means air or wind, and among the given options, 'समीर' is the precise synonym for air.",
+      "explanation_hindi": "सादृश्यता पर आधारित शब्द युग्मों में शब्दों के पर्यायवाची संबंध को पहचाना जाता है। जिस प्रकार प्रथम युग्म में अनल और पावक दोनों शब्द अग्नि के समानार्थी हैं, उसी सादृश्यता के आधार पर द्वितीय युग्म में अनिल का समानार्थी पद चुनना होगा। अनिल का अर्थ वायु या हवा होता है और दिए गए विकल्पों में समीर शब्द वायु का ही सटीक पर्यायवाची रूप है।",
+      "difficulty": "medium",
+      "key_facts": [
+        "नीलाम is an imported word from Portuguese.",
+        "मुहावरा is an Arabic word.",
+        "लाश is a Turkish word.",
+        "चाय is a word from the Chinese language."
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-29T16:50:45Z"
+    },
+    {
       "id": "a1b2c3d4-e5f6-7a8b-9c0d-e1f2g3h4i5j7",
       "created_at": "2023-10-29T21:00:00Z",
       "subject": "General Hindi",
@@ -566,8 +647,8 @@
       "topic": "Shabd Yugm",
       "language": "bilingual",
       "source": "AI-generated from supplied reference material; Shabd Yugm",
-      "question_english": "French. 'Cartridge' and 'Coupon' are originally words from the French language. Due to the arrival of the French during the European colonial period in India and cultural contact, these words were incorporated into Hindi vocabulary. Additionally, words like restaurant, bugle, curfew, and mayor have also been adopted from the French language. From a linguistic classification perspective, their source is considered to be the French language.",
-      "question_hindi": "फ़्रांसीसी। 'कारतूस' और 'कूपन' मूलतः फ़्रांसीसी (फ्रेंच) भाषा के शब्द हैं। भारत में यूरोपीय औपनिवेशिक काल के दौरान फ़्रांसीसियों के आगमन और सांस्कृतिक संपर्क के कारण ये शब्द हिंदी शब्दावली में समाविष्ट हुए। इनके अतिरिक्त रेस्तराँ, बिगुल, कर्फ्यू, और मेयर जैसे शब्द भी फ़्रांसीसी भाषा से ही हिंदी में गृहीत किए गए हैं। भाषावैज्ञानिक वर्गीकरण की दृष्टि से इनका स्रोत फ़्रांसीसी भाषा ही माना जाता है।",
+      "question_english": "The word 'gadha' is derived from the Sanskrit term 'gardabh', which is a tat-sam word. Through phonetic simplification via Prakrit and Apabhraṃśa languages, the term 'gardabh' has been accepted in Hindi as 'gadha'. What is the relationship between tat-sam and tadbhav words?",
+      "question_hindi": "'गधा' शब्द संस्कृत के 'गर्दभ' से निकला है, जो एक तत्सम शब्द है। प्राकृत और अपभ्रंश भाषाओं के माध्यम से ध्वन्यात्मक सरलीकरण के फलस्वरूप 'गर्दभ' शब्द हिंदी में 'गधा' के रूप में स्वीकृत हुआ है। तत्सम और तद्भव शब्दों के बीच क्या संबंध है?",
       "option_labels": [
         "A",
         "B",
@@ -575,28 +656,29 @@
         "D"
       ],
       "options_english": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "Water - Cloud",
+        "Sea - Water",
+        "Sky - Earth",
+        "None of the above"
       ],
       "options_hindi": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "जल - बादल",
+        "समुद्र - जल",
+        "आसमान - पृथ्वी",
+        "इनमें से कोई नहीं"
       ],
       "correct_answer": "d",
-      "explanation_english": "The words Cartridge and Coupon are indeed derived from French, which entered Hindi due to historical interactions. Other words like restaurant and mayor also have French origins, confirming the correctness of this group. Understanding the etymology of these words helps clarify their linguistic roots.",
-      "explanation_hindi": "लाख संख्या - उद्देश्य। हिंदी व्याकरण में य प्रत्यय और संयुक्त वर्ण के योग से अर्थ में स्पष्ट परिवर्तन देखने को मिलता है। प्रथम शब्द लक्ष एक तत्सम संख्यावाची शब्द है जिसका अर्थ एक लाख की संख्या होता है। इसके विपरीत, द्वितीय शब्द लक्ष्य में य वर्ण जुड़ने से इसका अर्थ उद्देश्य, ध्ये, निशाना अथवा गंतव्य बन जाता है। अतः यह शब्द युग्म क्रमशः लाख संख्या और उद्देश्य को दर्शाता है।",
+      "explanation_english": "The correct answer is 'None of the above' because the relationship between 'gadha' and 'gardabh' does not directly correlate with the meanings of the other options provided. The first option relates to water and cloud, which does not reflect the etymological relationship of 'gadha'. Similarly, the other options do not accurately represent the connection between the words in question.",
+      "explanation_hindi": "सही उत्तर 'इनमें से कोई नहीं' है क्योंकि 'गधा' और 'गर्दभ' के बीच संबंध अन्य विकल्पों के अर्थों से सीधे संबंधित नहीं है। पहला विकल्प जल और बादल से संबंधित है, जो 'गधा' के व्युत्पत्तिगत संबंध को नहीं दर्शाता। इसी प्रकार, अन्य विकल्प भी प्रश्न में दिए गए शब्दों के बीच संबंध को सही ढंग से नहीं दर्शाते हैं।",
       "difficulty": "medium",
       "key_facts": [
-        "Loanwords enhance the richness of Hindi.",
-        "Cultural exchange influences language evolution.",
-        "Etymology provides insights into word origins."
+        "Tat-sam words are direct borrowings from Sanskrit.",
+        "Tadbhav words are derived forms that have evolved in Hindi.",
+        "Phonetic simplification occurs through historical language evolution.",
+        "Understanding etymology helps in grasping word meanings."
       ],
       "ai_processed": true,
-      "processed_at": "2026-10-29T16:49:29Z"
+      "processed_at": "2026-10-29T16:50:45Z"
     },
     {
       "id": "a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6",

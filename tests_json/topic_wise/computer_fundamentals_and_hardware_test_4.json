@@ -398,6 +398,45 @@
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
+      "id": "5b1959ad-9edd-4798-b22b-856c4940d731",
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "सार्वजनिक संस्थानों में तैनात बायोमेट्रिक उपस्थिति उपकरणों के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. आइरिस स्कैनर आंख के उच्च-प्रतिवर्ती पैटर्न को कैप्चर करने के लिए निकट-अवरक्त प्रकाश का उपयोग करते हैं।\nB. बायोमेट्रिक टेम्पलेट्स को एन्क्रिप्ट किया जाता है और पंजीकृत डिजिटल हैश के खिलाफ तुलना की जाती है।\nC. बायोमेट्रिक इनपुट उपकरणों को उपस्थिति लॉग करने के लिए निरंतर पेपर फीड तंत्र की आवश्यकता होती है।\nउपरोक्त में से कौन से कथन सही हैं?\n(1) केवल A और B",
+      "options_hindi": [
+        "केवल A और B",
+        "केवल B और C",
+        "केवल A और C",
+        "A, B और C"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; Computer Fundamentals and Hardware",
+      "subject": "Digital Literacy",
+      "language": "bilingual",
+      "question_english": "Consider the following statements regarding biometric attendance devices deployed in public institutions:\nA. Iris scanners utilize near-infrared illumination to capture high-contrast patterns of the eye.\nB. Biometric templates are encrypted and compared against registered digital hashes.\nC. Biometric input devices require continuous paper feed mechanisms to log attendance.\nWhich of the statements given above are correct?\n(1) A and B only",
+      "options_english": [
+        "A and B only",
+        "B and C only",
+        "A and C only",
+        "A, B and C"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "Biometric authentication systems deploy advanced sensor technologies in public institutions. Iris scanners project harmless near-infrared light to capture high-contrast digital imagery of intricate eye patterns. Biometric devices encrypt captured feature representations into secure digital hashes, comparing them against registered templates for rapid identification. Biometric authentication operates electronically and digitally, requiring no paper feeding mechanisms or physical document printing.",
+      "explanation_hindi": "सही उत्तर (a) है। बायोमेट्रिक प्रमाणीकरण प्रणाली सार्वजनिक संस्थानों में उन्नत सेंसर प्रौद्योगिकियों का उपयोग करती हैं। आइरिस स्कैनर हानिकारक निकट-अवरक्त प्रकाश को प्रक्षिप्त करते हैं ताकि जटिल आंख के पैटर्न की उच्च-प्रतिवर्ती डिजिटल छवियों को कैप्चर किया जा सके। बायोमेट्रिक उपकरण कैप्चर की गई विशेषताओं के प्रतिनिधित्व को सुरक्षित डिजिटल हैश में एन्क्रिप्ट करते हैं, जो पंजीकृत टेम्पलेट्स के खिलाफ तेजी से पहचान के लिए तुलना करते हैं। बायोमेट्रिक प्रमाणीकरण इलेक्ट्रॉनिक और डिजिटल रूप से कार्य करता है, जिसमें पेपर फीड तंत्र या भौतिक दस्तावेज़ प्रिंटिंग की आवश्यकता नहीं होती है।",
+      "topic": "Computer Fundamentals and Hardware",
+      "difficulty": "medium",
+      "key_facts": [
+        "आइरिस स्कैनर निकट-अवरक्त प्रकाश का उपयोग करते हैं।",
+        "बायोमेट्रिक टेम्पलेट्स को एन्क्रिप्ट किया जाता है और पंजीकृत डिजिटल हैश के खिलाफ तुलना की जाती है।",
+        "Printed answer key: (1) A and B only"
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
       "id": "45dd2a15-8425-4435-8f13-0ab17e9e6786",
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "एक ऐसा उपकरण जो प्रिंटिंग, स्कैनिंग,\nकॉपीिंग और फैक्सिंग कार्यक्षमता को एकल\nएकीकृत संस्थागत परिधीय इकाई में जोड़ता है,\nउसे कहा जाता है:",
@@ -592,6 +631,45 @@
         "मदरबोर्ड सभी कंप्यूटर हार्डवेयर के लिए एक केंद्रीय कनेक्शन बिंदु है।",
         "यह CPU, मेमोरी और अन्य घटकों के बीच डेटा संचार की सुविधा प्रदान करता है।",
         "Printed answer key: (A) Motherboard"
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
+      "id": "9ff7e4c2-7e61-486c-818b-ec99d1236da5",
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "77. कौन सा इनपुट उपकरण एक स्पर्श-संवेदनशील पैड है जो उपयोगकर्ता की अंगुली के दबाव और गति को स्क्रीन पर कर्सर को स्थिति में अनुवादित करता है, जो लैपटॉप कंप्यूटरों पर मानक है?",
+      "options_hindi": [
+        "जॉयस्टिक",
+        "लाइट पेन",
+        "टचपैड",
+        "ट्रैकबॉल"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; Computer Fundamentals and Hardware",
+      "subject": "Digital Literacy",
+      "language": "bilingual",
+      "question_english": "Which input device consists of a touch-sensitive pad that translates user finger pressure and motion to position the cursor on screen, standard on laptop computers?",
+      "options_english": [
+        "Joystick",
+        "Light Pen",
+        "Touchpad",
+        "Trackball"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "A touchpad is an integrated tactile input device standard on laptop computers, featuring a specialized surface that senses user finger movement and pressure. Using capacitive sensors beneath its glass surface, the touchpad tracks finger position and translates physical motion into precise cursor movements across the display screen, enabling smooth navigation, scrolling, and multi-touch gesture inputs without an external mouse.",
+      "explanation_hindi": "सही उत्तर (c) है। टचपैड एक एकीकृत स्पर्श-संवेदनशील इनपुट उपकरण है जो लैपटॉप कंप्यूटरों पर मानक है, जिसमें एक विशेष सतह होती है जो उपयोगकर्ता की अंगुली की गति और दबाव को महसूस करती है। इसके कांच की सतह के नीचे कैपेसिटिव सेंसर का उपयोग करते हुए, टचपैड अंगुली की स्थिति को ट्रैक करता है और भौतिक गति को स्क्रीन पर सटीक कर्सर आंदोलनों में अनुवादित करता है, जिससे बिना किसी बाहरी माउस के सुचारू नेविगेशन, स्क्रॉलिंग और मल्टी-टच इशारा इनपुट संभव होता है।",
+      "topic": "Computer Fundamentals and Hardware",
+      "difficulty": "easy",
+      "key_facts": [
+        "टचपैड लैपटॉप कंप्यूटरों पर मानक इनपुट उपकरण है।",
+        "यह उपयोगकर्ता की अंगुली की गति और दबाव को ट्रैक करता है।",
+        "Printed answer key: (C) Touchpad"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

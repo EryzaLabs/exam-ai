@@ -317,6 +317,45 @@
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
+      "id": "03cebe5e-6686-4f89-8c2f-dabb9fcb2b0e",
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "एक प्रधान 1000 छात्रों को एक योग्यता परीक्षण\nकराते हैं। स्कोर सामान्य रूप से वितरित होते हैं\nजिसका औसत 50 और मानक विचलन है",
+      "options_hindi": [
+        "341",
+        "500",
+        "683",
+        "954"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; Statistics in Education",
+      "subject": "Educational Policies & Measurement",
+      "language": "bilingual",
+      "question_english": "A Principal administers an aptitude test to 1000 students. The scores are normally distributed with a mean of 50 and a standard deviation of",
+      "options_english": [
+        "341",
+        "500",
+        "683",
+        "954"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "Given a mean of 50 and standard deviation of 10, the range from 40 to 60 spans from -1 SD to +1 SD around the mean. In a normal curve, approximately 68.26 percent of all cases fall within this interval. Multiplying 1000 total students by 0.6826 yields approximately 683 students scoring within this range.",
+      "explanation_hindi": "सही उत्तर (c) है। औसत 50 और मानक विचलन 10 होने पर, 40 से 60 तक का क्षेत्र औसत के चारों ओर -1 SD से +1 SD तक फैला होता है। एक सामान्य वक्र में, लगभग 68.26 प्रतिशत सभी मामलों का यह अंतराल में आना होता है। 1000 कुल छात्रों को 0.6826 से गुणा करने पर लगभग 683 छात्र इस क्षेत्र में स्कोर करते हैं।",
+      "topic": "Statistics in Education",
+      "difficulty": "medium",
+      "key_facts": [
+        "Normal distribution is characterized by its mean and standard deviation.",
+        "Approximately 68.26% of data falls within one standard deviation from the mean.",
+        "Printed answer key: (C) 683"
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
       "id": "5c637227-2077-4449-9bdc-33194b1183b3",
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "असंगठित डेटा के लिए मानक विचलन की गणना करने के लिए निम्नलिखित चरणों पर विचार करें:\nI. प्रत्येक विचलन का वर्ग करें।\nII. स्कोर का औसत निकालें।\nIII. वर्ग विचलनों का योग करें और N से विभाजित करें।\nIV. प्रत्येक स्कोर का औसत से विचलन निकालें।\nV. परिणाम का वर्गमूल निकालें।\nसही तार्किक अनुक्रम क्या है?",
