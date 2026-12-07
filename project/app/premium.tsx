@@ -155,7 +155,7 @@ const PLAN_CHECKLIST: Record<PlanTier['id'], string[]> = {
   mocks_monthly: ['All 150+ full mocks', 'Topic tests & previous year papers'],
   combo_monthly: ['All 150+ full mocks', 'Topic tests & previous year papers', 'Daily PDFs & chapterwise mocks'],
   monthly: ['Everything in the Combo', 'Daily video lectures', 'Full bilingual explanations'],
-  lifetime: ['Everything in Pro, forever', 'Daily PDFs, mocks & lectures', 'UPSC, UPPSC, TGT & PGT'],
+  lifetime: ['Everything in Pro, forever', 'No expiry if exam postpones', 'Daily PDFs, mocks & lectures', 'UPSC, UPPSC, TGT & PGT'],
   daily: ['24-hour full mock access', 'All topic tests & AI analytics'],
   'tgt-series': ['All official TGT subject papers', 'Bilingual solutions', 'Valid for 2026 cycle'],
   'pgt-series': ['All official PGT subject papers', 'Bilingual solutions', 'Valid for 2026 cycle'],
@@ -445,7 +445,7 @@ export default function PremiumScreen() {
       return;
     }
 
-    if ((selectedPlan.id === 'notes_monthly' || selectedPlan.id === 'mocks_monthly') && !appliedCoupon) {
+    if ((selectedPlan.id === 'notes_monthly' || selectedPlan.id === 'mocks_monthly' || selectedPlan.id === 'monthly') && !appliedCoupon) {
       setUpsellChoice(selectedPlan.id);
       setShowUpsellModal(true);
       return;
@@ -1321,6 +1321,7 @@ export default function PremiumScreen() {
       (checkoutPlanId && PLANS.find((p) => p.id === checkoutPlanId)) || selectedPlan;
 
     const isMocksPick = selectedPlan.id === 'mocks_monthly';
+    const isMonthlyPick = selectedPlan.id === 'monthly';
     const upsellOptions: Array<{
       id: PlanTier['id'];
       name: string;
@@ -1328,52 +1329,74 @@ export default function PremiumScreen() {
       validity: string;
       tag?: string;
       features?: string[];
-    }> = [
-      ...(!isSubscribed
-        ? [
-            {
-              id: 'combo_monthly' as const,
-              name: 'Mocks + Daily PDFs Combo',
-              price: 99,
-              validity: '30 days',
-              tag: 'Recommended',
-              features: [
-                'All 150+ full mocks',
-                'Topic tests & previous year papers',
-                'Daily PDFs & chapterwise mocks',
-              ],
-            },
-          ]
-        : []),
-      {
-        id: 'monthly',
-        name: 'Pro + Video Lectures',
-        price: 199,
-        validity: '30 days',
-        tag: isSubscribed ? 'Recommended' : undefined,
-        features: [
-          'Everything in the Combo',
-          'Daily video lectures',
-          'Full bilingual explanations',
-        ],
-      },
-      {
-        id: 'lifetime',
-        name: 'Complete Lifetime Pass',
-        price: 299,
-        validity: 'Pay once, no renewal',
-        features: [
-          'Everything, forever',
-          'Mocks, daily PDFs & video lectures',
-        ],
-      },
-      {
-        id: selectedPlan.id,
-        name: isMocksPick ? 'All Mocks only' : 'Daily PDFs only',
-        price: 49,
-        validity: '30 days, your current pick',
-      },
-    ];
+    }> = isMonthlyPick
+      ? [
+          {
+            id: 'lifetime',
+            name: 'Complete Lifetime Pass',
+            price: 299,
+            validity: 'Pay once, no renewal',
+            tag: 'Best value',
+            features: [
+              'In case the exam postpones, your access never expires',
+              'Everything in Pro, forever',
+              'UPSC, UPPSC, TGT & PGT',
+            ],
+          },
+          {
+            id: 'monthly',
+            name: 'Pro + Video Lectures',
+            price: 199,
+            validity: '30 days, your current pick',
+          },
+        ]
+      : [
+          ...(!isSubscribed
+            ? [
+                {
+                  id: 'combo_monthly' as const,
+                  name: 'Mocks + Daily PDFs Combo',
+                  price: 99,
+                  validity: '30 days',
+                  tag: 'Recommended',
+                  features: [
+                    'All 150+ full mocks',
+                    'Topic tests & previous year papers',
+                    'Daily PDFs & chapterwise mocks',
+                  ],
+                },
+              ]
+            : []),
+          {
+            id: 'monthly',
+            name: 'Pro + Video Lectures',
+            price: 199,
+            validity: '30 days',
+            tag: isSubscribed ? 'Recommended' : undefined,
+            features: [
+              'Everything in the Combo',
+              'Daily video lectures',
+              'Full bilingual explanations',
+            ],
+          },
+          {
+            id: 'lifetime',
+            name: 'Complete Lifetime Pass',
+            price: 299,
+            validity: 'Pay once, no renewal',
+            features: [
+              'Everything, forever',
+              'No expiry if exam postpones',
+              'Mocks, daily PDFs & video lectures',
+            ],
+          },
+          {
+            id: selectedPlan.id,
+            name: isMocksPick ? 'All Mocks only' : 'Daily PDFs only',
+            price: 49,
+            validity: '30 days, your current pick',
+          },
+        ];
 
     const chosenUpsell = upsellOptions.find((o) => o.id === upsellChoice) || upsellOptions[0];
 
@@ -1431,7 +1454,11 @@ export default function PremiumScreen() {
 
             <ScrollView showsVerticalScrollIndicator={false}>
               <Text style={{ fontSize: 13, fontWeight: '600', color: colors.success, marginBottom: 4 }}>
-                {isSubscribed ? 'Unlock Video Lectures & Lifetime' : 'Only ₹50 more'}
+                {isMonthlyPick
+                  ? 'Just ₹100 more for Lifetime'
+                  : isSubscribed
+                  ? 'Unlock Video Lectures & Lifetime'
+                  : 'Only ₹50 more'}
               </Text>
               <Text
                 style={{
@@ -1443,12 +1470,16 @@ export default function PremiumScreen() {
                   paddingRight: 28,
                 }}
               >
-                {isMocksPick
+                {isMonthlyPick
+                  ? 'Upgrade to Complete Lifetime?'
+                  : isMocksPick
                   ? 'Add Daily PDFs & Video Lectures'
                   : 'Add all 150+ full mocks & lectures'}
               </Text>
               <Text style={{ fontSize: 14.5, color: colors.muted, marginTop: 8, marginBottom: 16, lineHeight: 21 }}>
-                {isMocksPick
+                {isMonthlyPick
+                  ? 'In case the exam postpones, you might need longer access. Pay once and stay covered forever with zero renewal.'
+                  : isMocksPick
                   ? 'Your pick covers Mock Tests only. Pick a plan below. Every plan is a one-time payment.'
                   : 'Your pick covers Daily PDFs and chapterwise mocks. Pick a plan below. Every plan is a one-time payment.'}
               </Text>
@@ -1608,7 +1639,9 @@ export default function PremiumScreen() {
                   style={{ paddingVertical: 6, marginTop: 4 }}
                 >
                   <Text style={{ fontSize: 13.5, color: colors.muted, textDecorationLine: 'underline' }}>
-                    {isMocksPick
+                    {isMonthlyPick
+                      ? 'Continue with ₹199 (30 days) only'
+                      : isMocksPick
                       ? 'Continue with ₹49 All Mocks only'
                       : 'Continue with ₹49 Daily PDFs only'}
                   </Text>
