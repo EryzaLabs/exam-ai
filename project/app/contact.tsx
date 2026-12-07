@@ -8,8 +8,8 @@ export default function ContactScreen() {
       subtitle="Reach our support team for payment help, account queries, or academic feedback."
       sections={[
         {
-          heading: '1. Customer Support Email',
-          body: 'Email: support@exam-ai.com\nWe aim to respond to all support, refund, and technical queries within 24 hours.',
+          heading: '1. Customer Support & Contact',
+          body: 'Email: eryzalabs@gmail.com\nPhone / WhatsApp: +917607117079\nWe aim to respond to all support, refund, and technical queries within 24 hours.',
         },
         {
           heading: '2. Support Hours',

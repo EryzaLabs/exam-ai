@@ -25,7 +25,7 @@ export default function PrivacyScreen() {
         },
         {
           heading: '5. Data Retention & Deletion',
-          body: 'You may request deletion of your account and associated test history at any time by writing to support@exam-ai.com from your registered email address.',
+          body: 'You may request deletion of your account and associated test history at any time by writing to eryzalabs@gmail.com from your registered email address.',
         },
       ]}
     />

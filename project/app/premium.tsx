@@ -1441,7 +1441,7 @@ export default function PremiumScreen() {
         <View style={{ flex: 1, marginLeft: 14 }}>
           <Text style={styles.supportTitle}>Need Help or Have a Question?</Text>
           <Text style={styles.supportDesc}>
-            Our educator support desk is active Mon–Sat (9 AM to 8 PM). Reach us at <Text style={{ fontWeight: '700', color: '#0369A1' }}>support@exam-ai.com</Text>.
+            Our educator support desk is active Mon–Sat (9 AM to 8 PM). Reach us at <Text style={{ fontWeight: '700', color: '#0369A1' }}>eryzalabs@gmail.com</Text> or <Text style={{ fontWeight: '700', color: '#0369A1' }}>+917607117079</Text>.
           </Text>
         </View>
       </View>
@@ -1672,7 +1672,7 @@ export default function PremiumScreen() {
           onPress={() =>
             setStatusNotice({
               title: 'Support',
-              message: 'Contact Support: support@exam-ai.com',
+              message: 'Contact Support: eryzalabs@gmail.com | +917607117079',
               type: 'info',
             })
           }

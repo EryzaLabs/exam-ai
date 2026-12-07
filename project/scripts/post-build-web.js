@@ -147,7 +147,7 @@ if (fs.existsSync(distIndexPath)) {
     <meta name="twitter:description" content="Master UPSC Principal, UP Principal, DSSSB TGT & PGT exams with 150+ full-length CBT mock tests, 950+ topic drills, and bilingual English/Hindi explanations." />
     <meta name="twitter:image" content="https://astraa.study/icon-512.png" />
 
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Astra Exam AI","url":"https://astraa.study","logo":"https://astraa.study/icon-512.png","email":"support@exam-ai.com"},{"@type":"WebSite","name":"Astra Exam AI","url":"https://astraa.study","description":"Online CBT mock test platform for UPSC Principal, UP Principal, DSSSB TGT and DSSSB PGT examinations."}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Astra Exam AI","url":"https://astraa.study","logo":"https://astraa.study/icon-512.png","email":"eryzalabs@gmail.com","telephone":"+917607117079"},{"@type":"WebSite","name":"Astra Exam AI","url":"https://astraa.study","description":"Online CBT mock test platform for UPSC Principal, UP Principal, DSSSB TGT and DSSSB PGT examinations."}]}</script>
 `;
 
   html = html.replace('</head>', `${headElements}  </head>`);
@@ -242,9 +242,9 @@ if (fs.existsSync(distIndexPath)) {
     {
       outPath: ['contact'],
       title: 'Contact Us | Astra Exam AI',
-      description: 'Contact Astra Exam AI support team at support@exam-ai.com.',
+      description: 'Contact Astra Exam AI support team at eryzalabs@gmail.com or +917607117079.',
       h1: 'Contact Us',
-      summary: 'Reach Astra Exam AI (Eryza Labs) at support@exam-ai.com, Mon–Sat 9 AM to 8 PM IST.',
+      summary: 'Reach Astra Exam AI (Eryza Labs) at eryzalabs@gmail.com or +917607117079, Mon–Sat 9 AM to 8 PM IST.',
     },
   ];
 

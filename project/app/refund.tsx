@@ -21,7 +21,7 @@ export default function RefundScreen() {
         },
         {
           heading: '4. Refund Timeline',
-          body: 'To request a refund, email support@exam-ai.com within 7 days of the transaction with your registered email, order ID / payment ID, and reason. Approved refunds are processed within 5–7 business days back to the original payment method.',
+          body: 'To request a refund, email eryzalabs@gmail.com (or call/WhatsApp +917607117079) within 7 days of the transaction with your registered email, order ID / payment ID, and reason. Approved refunds are processed within 5–7 business days back to the original payment method.',
         },
       ]}
     />

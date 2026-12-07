@@ -29,7 +29,7 @@ export default function TermsScreen() {
         },
         {
           heading: '6. Contact & Governing Law',
-          body: 'These terms are governed by the laws of India. For any questions regarding these Terms, contact us at support@exam-ai.com.',
+          body: 'These terms are governed by the laws of India. For any questions regarding these Terms, contact us at eryzalabs@gmail.com or +917607117079.',
         },
       ]}
     />
