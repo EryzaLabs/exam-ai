@@ -53,6 +53,7 @@ import DesktopDashboard from '@/components/DesktopDashboard';
 import { AstraMark } from '@/components/chalkboard/AstraLogo';
 import LegalFooter from '@/components/chalkboard/LegalFooter';
 import { requestCommunityPrompt } from '@/components/chalkboard/CommunityPromptModal';
+import { useChalkboardTheme, ChalkboardTypography } from '@/constants/chalkboard-theme';
 
 export interface PlanTier {
   id: 'daily' | 'notes_monthly' | 'mocks_monthly' | 'combo_monthly' | 'monthly' | 'lifetime' | 'tgt-series' | 'pgt-series';
@@ -75,8 +76,7 @@ export const PLANS: PlanTier[] = [
     durationLabel: '30 Days',
     periodDays: 30,
     price: 49,
-    originalPrice: 149,
-    badge: 'Notes + Chapterwise',
+    originalPrice: 49,
     description: 'Daily study notes PDFs & chapterwise mock tests inside the app (30 days)',
   },
   {
@@ -85,41 +85,39 @@ export const PLANS: PlanTier[] = [
     durationLabel: '30 Days',
     periodDays: 30,
     price: 49,
-    originalPrice: 199,
-    badge: 'All Mocks Only',
+    originalPrice: 49,
     description: 'All 150+ Full Mock Tests, Topic Tests & Previous Year Papers (30 days)',
   },
   {
     id: 'combo_monthly',
-    name: 'All Mocks + Daily PDFs Combo',
+    name: 'All Mocks + Daily PDFs',
     durationLabel: '30 Days',
     periodDays: 30,
     price: 99,
-    originalPrice: 299,
-    badge: 'Best Monthly Combo',
-    description: 'Get BOTH: All 150+ Full Mock Tests & Topic Tests + Daily PDFs & Chapterwise Mocks (30 days)',
+    originalPrice: 99,
+    badge: 'Best monthly combo',
+    description: 'All 150+ full mocks, topic tests, previous year papers, daily PDFs & chapterwise mocks (30 days)',
   },
   {
     id: 'monthly',
-    name: 'Pro Monthly + Video Lectures',
+    name: 'Pro + Video Lectures',
     durationLabel: '30 Days',
     periodDays: 30,
     price: 199,
-    originalPrice: 499,
-    badge: 'With Daily Video Lectures',
+    originalPrice: 199,
     popular: true,
-    description: 'Everything in ₹99 Combo + Daily Video Lectures & Full Bilingual Explanations (30 days)',
+    description: 'Everything in the Combo + Daily Video Lectures & Full Bilingual Explanations (30 days)',
   },
   {
     id: 'lifetime',
-    name: 'Complete App Lifetime Pass',
+    name: 'Complete Lifetime Pass',
     durationLabel: 'Lifetime',
     periodDays: 36500,
     price: 299,
-    originalPrice: 1499,
-    badge: 'LIFETIME • BEST VALUE',
+    originalPrice: 299,
+    badge: 'Best value',
     bestValue: true,
-    description: 'Complete app access for LIFETIME: All Mock Tests, Daily PDFs, Chapterwise Mocks, Video Lectures, TGT/PGT & AI Assistant',
+    description: 'Everything in Pro, forever: All Mocks, Daily PDFs, Video Lectures, UPSC, UPPSC, TGT & PGT',
   },
   {
     id: 'daily',
@@ -127,8 +125,7 @@ export const PLANS: PlanTier[] = [
     durationLabel: '24 Hours',
     periodDays: 1,
     price: 9,
-    originalPrice: 49,
-    badge: 'Quick Revision',
+    originalPrice: 9,
     description: '1 day full access to all mock tests & AI analytics',
   },
   {
@@ -137,8 +134,7 @@ export const PLANS: PlanTier[] = [
     durationLabel: '2026 Cycle',
     periodDays: 365,
     price: 199,
-    originalPrice: 999,
-    badge: '80% OFF',
+    originalPrice: 199,
     popular: true,
     description: 'Complete access to official TGT question papers: Hindi, Maths, Science, Social Science, English & PE',
   },
@@ -148,11 +144,30 @@ export const PLANS: PlanTier[] = [
     durationLabel: '2026 Cycle',
     periodDays: 365,
     price: 199,
-    originalPrice: 999,
-    badge: '80% OFF',
+    originalPrice: 199,
     description: 'Complete access to official PGT question papers: Commerce, Physics, Chemistry, Biology, History, Economics & Geography',
   },
+];
 
+const PLAN_CHECKLIST: Record<PlanTier['id'], string[]> = {
+  notes_monthly: ['Daily study notes PDFs', 'Chapterwise mock tests'],
+  mocks_monthly: ['All 150+ full mocks', 'Topic tests & previous year papers'],
+  combo_monthly: ['All 150+ full mocks', 'Topic tests & previous year papers', 'Daily PDFs & chapterwise mocks'],
+  monthly: ['Everything in the Combo', 'Daily video lectures', 'Full bilingual explanations'],
+  lifetime: ['Everything in Pro, forever', 'Daily PDFs, mocks & lectures', 'UPSC, UPPSC, TGT & PGT'],
+  daily: ['24-hour full mock access', 'All topic tests & AI analytics'],
+  'tgt-series': ['All official TGT subject papers', 'Bilingual solutions', 'Valid for 2026 cycle'],
+  'pgt-series': ['All official PGT subject papers', 'Bilingual solutions', 'Valid for 2026 cycle'],
+};
+
+const COMPARE_ROWS: Array<{ label: string; tiers: [boolean, boolean, boolean, boolean] }> = [
+  { label: 'Daily PDFs', tiers: [true, true, true, true] },
+  { label: 'Chapterwise mocks', tiers: [true, true, true, true] },
+  { label: 'All 150+ full mocks', tiers: [false, true, true, true] },
+  { label: 'Topic tests & previous year papers', tiers: [false, true, true, true] },
+  { label: 'Daily video lectures', tiers: [false, false, true, true] },
+  { label: 'Full bilingual explanations', tiers: [false, false, true, true] },
+  { label: 'Other exams (UPPSC, TGT, PGT)', tiers: [false, false, false, true] },
 ];
 
 const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/api';
@@ -160,6 +175,8 @@ const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/a
 export default function PremiumScreen() {
   const { width } = useWindowDimensions();
   const isDesktop = width >= 1024;
+  const isTablet = width >= 640 && width < 1024;
+  const { colors, isDark } = useChalkboardTheme();
   const { user, isSubscribed: authSubscribed, isSubscriptionLoading, refreshSubscription, requireAuth } = useAuth();
 
   const [loading, setLoading] = useState(false);
@@ -169,17 +186,25 @@ export default function PremiumScreen() {
   const [isLegacySubscriber, setIsLegacySubscriber] = useState(false);
   const [checkingStatus, setCheckingStatus] = useState(true);
   const [expandedFaq, setExpandedFaq] = useState<number | null>(null);
+  const [showCouponBox, setShowCouponBox] = useState(false);
+  const [showCompareTable, setShowCompareTable] = useState(false);
 
   const { plan: initialPlanParam } = useLocalSearchParams<{ plan?: string }>();
-  // Plan Selection State
+  // Plan Selection State (default to ₹99 Best monthly combo for new users)
   const [selectedPlanId, setSelectedPlanId] = useState<PlanTier['id']>(
-    (initialPlanParam && PLANS.some((p) => p.id === initialPlanParam) ? initialPlanParam : 'lifetime') as PlanTier['id']
+    (initialPlanParam && PLANS.some((p) => p.id === initialPlanParam) ? initialPlanParam : 'combo_monthly') as PlanTier['id']
   );
-  const selectedPlan = PLANS.find((p) => p.id === selectedPlanId) || PLANS[3];
+  const selectedPlan = PLANS.find((p) => p.id === selectedPlanId) || PLANS[2];
   const [showUpsellModal, setShowUpsellModal] = useState(false);
 
   const visiblePlans = React.useMemo(() => {
-    if (!isSubscribed) return PLANS;
+    if (!isSubscribed) {
+      const baseIds: PlanTier['id'][] = ['notes_monthly', 'combo_monthly', 'monthly', 'lifetime'];
+      if (initialPlanParam && PLANS.some((p) => p.id === initialPlanParam) && !baseIds.includes(initialPlanParam as PlanTier['id'])) {
+        baseIds.push(initialPlanParam as PlanTier['id']);
+      }
+      return PLANS.filter((p) => baseIds.includes(p.id));
+    }
     const pid = (currentPlanId || '').toLowerCase();
     if (pid === 'lifetime' && !isLegacySubscriber) {
       return [];
@@ -577,973 +602,679 @@ export default function PremiumScreen() {
 
   const faqs = [
     {
-      q: 'Do you add new tests every day?',
-      a: 'Yes! We actively research, create, and upload new mock tests and topic-wise practice papers every single day. As a Premium Pass holder, every newly released test is added to your account immediately with zero extra cost.',
+      q: 'What happens to my current subscription?',
+      a: 'Your existing access stays exactly as it is. A new plan adds features on top of it.',
     },
-
     {
-      q: 'How does this compare to apps like Testbook or Adda247?',
-      a: 'Generic test apps focus on mass exams (SSC, Railways, Clerk) with recycled question banks. Our platform is 100% purpose-built for the UPSC & UP Principal exams. All questions are crafted at the gazetted officer level with verified Swamy’s Handbook service rule citations (CCS Rules, GFR 2017, POCSO, RTE, FR-SR) and fresh tests built every day.',
+      q: 'Will I be charged again after 30 days?',
+      a: 'No. Every plan is a one-time payment. There is no auto-renew and no auto-debit.',
     },
-
     {
-      q: 'How long is the Premium subscription valid?',
-      a: 'We offer 4 flexible passes tailored to your needs: Daily Pass (₹9 for 24 hours), Weekly Pass (₹49 for 7 days), Monthly Pass (₹199 for 30 days), and Lifetime Pass (₹499 for unlimited lifetime access through the entire 2026 UPSC exam cycle and beyond). All passes are one-time payments with zero auto-debit renewals.',
+      q: 'When does access start?',
+      a: 'Immediately after payment. Your tests, notes and lectures unlock right away.',
     },
-
     {
-      q: 'Are all test papers available in both Hindi & English?',
-      a: 'Yes! Every single question, multiple-choice option, and detailed pedagogical rationale is 100% bilingual. You can switch between English and Hindi (A/अ) with a single tap during the live exam and while reviewing solutions.',
+      q: 'Which payment methods work?',
+      a: 'UPI (GPay, PhonePe, Paytm), cards and net banking, processed securely by Cashfree.',
     },
-
-    {
-      q: 'Can I re-attempt mock tests?',
-      a: 'Yes, unlimited re-attempts are included. The platform tracks your score progression, accuracy trends, and speed improvements across attempts without erasing your past test history.',
-    },
-
-    {
-      q: 'Is this test series relevant for both UPSC and UP Principal exams?',
-      a: 'Yes! The syllabus for UPSC Principal, the newly released UP Principal (UPPSC) vacancy, and KVS/NVS Principal is over 90% overlapping in Educational Administration, Service Rules (CCS), Financial Management (GFR), NEP 2020, and Child Protection Laws.',
-    },
-
-    {
-      q: 'Can I access the tests on both Mobile and Laptop/Desktop?',
-      a: 'Yes! Your account seamlessly syncs between your smartphone, tablet, and desktop browser. You can take tests on your laptop for real exam-day simulation and revise solutions on your mobile on the go.',
-    },
-
-    {
-      q: 'What payment methods are supported?',
-      a: 'We support all secure payment methods via Cashfree: UPI (Google Pay, PhonePe, Paytm, BHIM, CRED), Credit/Debit Cards (Visa, Mastercard, RuPay), NetBanking from 50+ banks, and Wallets.',
-    },
-
   ];
 
   const activeQuestion = sampleQuestion[sampleLang];
 
+  const activePlanStatusName =
+    currentPlanId === 'notes_monthly'
+      ? 'Daily PDFs & Chapterwise Mocks pass'
+      : currentPlanId === 'mocks_monthly'
+      ? 'All Mock Tests Monthly pass'
+      : currentPlanId === 'combo_monthly'
+      ? 'All Mocks + Daily PDFs combo'
+      : currentPlanId === 'monthly' && !isLegacySubscriber
+      ? 'Pro Monthly + Video Lectures'
+      : currentPlanId === 'lifetime' && !isLegacySubscriber
+      ? 'Complete Lifetime Pass'
+      : 'mock subscription';
+
+  const finalDisplayPrice = appliedCoupon
+    ? appliedCoupon.isFree
+      ? 0
+      : appliedCoupon.finalAmount
+    : selectedPlan.price;
+
+  const formatValidity = (plan: PlanTier) => {
+    if (plan.id === 'lifetime') return 'one payment, no renewal';
+    if (plan.periodDays === 30) return `for 30 days · about ₹${(plan.price / 30).toFixed(1)} a day`;
+    return `for ${plan.durationLabel.toLowerCase()}`;
+  };
+
   // The main page content that renders inside both DesktopDashboard (on web/desktop) and Native container (on mobile)
   const pageContent = (
-    <View style={styles.pageWrapper}>
-      {/* ================= HERO BANNER (MATCHES DASHBOARD HERO VIBE) ================= */}
-      {/* ================= COMPACT HERO BANNER ================= */}
-      <ImageBackground
-        source={require('@/assets/images/upsc-bg.png')}
-        style={[styles.heroBanner, { backgroundColor: '#16241f' }]}
-        imageStyle={{ borderRadius: 24, opacity: 0.35, width: '100%', height: '100%' }}
-        resizeMode="cover"
-      >
-        <LinearGradient
-          colors={['rgba(22,36,31,0.94)', 'rgba(32,52,45,0.86)']}
-          style={[StyleSheet.absoluteFillObject, { borderRadius: 24 }]}
-        />
-        <View style={styles.heroContent}>
-          <View style={styles.heroTagsRow}>
-            <View style={{
-              alignItems: 'center',
-              justifyContent: 'center',
-              marginRight: 6,
-            }}>
-              <AstraMark size={32} />
-            </View>
-            <View style={styles.heroTagBadge}>
-              <Crown size={12} color="#F59E0B" />
-              <Text style={styles.heroTagText}>ALL-ACCESS PASS • 2026 EDITION</Text>
-            </View>
-            <View style={styles.heroVerifiedBadge}>
-              <CheckCircle2 size={12} color="#34D399" />
-              <Text style={styles.heroVerifiedText}>UPSC & UP PRINCIPAL 2026</Text>
-            </View>
-          </View>
-
-          <Text style={styles.heroTitle}>Prepare with a Complete Mock-Test System.</Text>
-          <Text style={styles.heroDesc}>
-            Full-length simulations, topic-wise practice, Swamy's Handbook legal explanations, and bilingual questions in one unified pass. Built strictly on the official GNCTD & KVS CBT pattern.
+    <View style={[styles.pageWrapper, { maxWidth: 1040, alignSelf: 'center', width: '100%' }]}>
+      {/* ================= PAGE HEADER ================= */}
+      <View style={{ marginBottom: 14 }}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, marginBottom: 8 }}>
+          <AstraMark size={28} />
+          <Text
+            style={{
+              fontFamily: ChalkboardTypography.headingFamily,
+              fontSize: isDesktop ? 34 : 27,
+              fontWeight: '600',
+              color: colors.text,
+              letterSpacing: -0.3,
+              lineHeight: isDesktop ? 40 : 33,
+              flex: 1,
+            }}
+          >
+            {isSubscribed && visiblePlans.length > 0
+              ? 'Upgrade your plan for UPSC Principal'
+              : 'Choose a plan for UPSC Principal'}
           </Text>
-
-          {/* Compact Quick Metrics Bar */}
-          <View style={styles.heroMetricsGrid}>
-            <View style={styles.heroMetricItem}>
-              <View style={[styles.statIconBox, { backgroundColor: '#d5dfd9' }]}>
-                <FileText size={16} color="#2f8f62" />
-              </View>
-              <View>
-                <Text style={styles.metricVal}>26</Text>
-                <Text style={styles.metricLbl}>Full Mocks</Text>
-              </View>
-            </View>
-
-            <View style={styles.heroMetricItem}>
-              <View style={[styles.statIconBox, { backgroundColor: '#EDE9FE' }]}>
-                <BookOpen size={16} color="#7C3AED" />
-              </View>
-              <View>
-                <Text style={styles.metricVal}>158</Text>
-                <Text style={styles.metricLbl}>Topic Tests</Text>
-              </View>
-            </View>
-
-            <View style={styles.heroMetricItem}>
-              <View style={[styles.statIconBox, { backgroundColor: '#D1FAE5' }]}>
-                <Target size={16} color="#059669" />
-              </View>
-              <View>
-                <Text style={styles.metricVal}>3,145+</Text>
-                <Text style={styles.metricLbl}>Questions</Text>
-              </View>
-            </View>
-
-            <View style={styles.heroMetricItem}>
-              <View style={[styles.statIconBox, { backgroundColor: '#FEF3C7' }]}>
-                <Zap size={16} color="#D97706" />
-              </View>
-              <View>
-                <Text style={styles.metricVal}>Daily</Text>
-                <Text style={styles.metricLbl}>New Tests</Text>
-              </View>
-            </View>
-
-            <View style={styles.heroMetricItem}>
-              <View style={[styles.statIconBox, { backgroundColor: '#FFEDD5' }]}>
-                <Globe size={16} color="#EA580C" />
-              </View>
-              <View>
-                <Text style={styles.metricVal}>100%</Text>
-                <Text style={styles.metricLbl}>English & हिन्दी</Text>
-              </View>
-            </View>
-          </View>
         </View>
-      </ImageBackground>
-
-      {/* ================= ACTIVE SUBSCRIBER STATE (KEEP INTACT + ALLOW UPGRADE) ================= */}
-      {isSubscribed && (
-        <View style={styles.activePlanCard}>
-          <View style={styles.activePlanHeader}>
-            <View style={styles.activeCheckCircle}>
-              <Check size={24} color="#FFFFFF" />
-            </View>
-            <View style={{ flex: 1, marginLeft: 16 }}>
-              <Text style={styles.activePlanTitle}>
-                {currentPlanId === 'notes_monthly'
-                  ? 'Daily PDFs & Chapterwise Mocks Active!'
-                  : currentPlanId === 'mocks_monthly'
-                  ? 'All Mock Tests Monthly Pass Active!'
-                  : currentPlanId === 'combo_monthly'
-                  ? 'All Mocks + Daily PDFs Combo Active!'
-                  : currentPlanId === 'monthly' && !isLegacySubscriber
-                  ? 'Pro Monthly + Video Lectures Active!'
-                  : currentPlanId === 'lifetime' && !isLegacySubscriber
-                  ? 'Complete App Lifetime Pass Active!'
-                  : 'Your Current Mock Subscription is Active!'}
-              </Text>
-              <Text style={styles.activePlanSub}>
-                {visiblePlans.length > 0
-                  ? 'Your existing access is 100% intact. Upgrade below to unlock additional Daily Study PDFs, Chapterwise Mocks, Daily Video Lectures, or Lifetime Access!'
-                  : 'You have full Lifetime access to all Mock Tests, Daily PDFs, Chapterwise Mocks, Video Lectures, and AI Assistant.'}
-              </Text>
-            </View>
-          </View>
-
-          <View style={[styles.activePlanActions, { flexDirection: 'row', flexWrap: 'wrap', gap: 10 }]}>
-            <TouchableOpacity
-              style={styles.exploreTestsBtn}
-              onPress={() => router.push('/test-list')}
-            >
-              <Text style={styles.exploreTestsBtnText}>Practice Mock Tests →</Text>
-            </TouchableOpacity>
-            <TouchableOpacity
-              style={[styles.exploreTestsBtn, { backgroundColor: '#e9efeb', borderWidth: 1, borderColor: '#d5dfd9' }]}
-              onPress={() => router.push('/daily-notes' as any)}
-            >
-              <Text style={[styles.exploreTestsBtnText, { color: '#16241f' }]}>Daily Notes & PDFs →</Text>
-            </TouchableOpacity>
-          </View>
-        </View>
-      )}
-
-      {/* ================= HIGH-CONVERTING PURCHASING CARD (ALSO SHOWN FOR UPGRADES) ================= */}
-      {visiblePlans.length > 0 && (
-        <View style={styles.pricingSectionCard}>
-          <View style={[styles.pricingLayout, isDesktop && styles.pricingLayoutDesktop]}>
-            {/* Left Column: Outcome & Concrete Value Bundle */}
-            <View style={[styles.pricingLeftCol, isDesktop && { flex: 1.2 }]}>
-              <View style={styles.launchOfferTag}>
-                <Crown size={13} color="#B45309" />
-                <Text style={styles.launchOfferTagText}>ALL-ACCESS PASS • 2026 EDITION</Text>
-              </View>
-
-              <Text style={styles.pricingPlanName}>Prepare with a Complete Mock-Test System.</Text>
-              <Text style={styles.pricingPlanSub}>
-                Full-length simulations, topic-wise practice, legal explanations, and bilingual questions in one pass.
-              </Text>
-
-              {/* Concrete Value Inclusions */}
-              <View style={styles.checklist}>
-                <View style={styles.checkItem}>
-                  <CheckCircle2 size={18} color="#10B981" />
-                  <Text style={styles.checkText}>
-                    <Text style={styles.boldText}>26 full-length mocks</Text> — 120 questions per mock (300 marks, CBT mode)
-                  </Text>
-                </View>
-
-                <View style={styles.checkItem}>
-                  <CheckCircle2 size={18} color="#10B981" />
-                  <Text style={styles.checkText}>
-                    <Text style={styles.boldText}>158 topic-wise tests</Text> — Practice specific subjects and concepts
-                  </Text>
-                </View>
-
-                <View style={styles.checkItem}>
-                  <CheckCircle2 size={18} color="#10B981" />
-                  <Text style={styles.checkText}>
-                    <Text style={styles.boldText}>Fresh tests added daily</Text> — Continuous new mocks & topic tests published daily
-                  </Text>
-                </View>
-
-                <View style={styles.checkItem}>
-                  <CheckCircle2 size={18} color="#10B981" />
-                  <Text style={styles.checkText}>
-                    <Text style={styles.boldText}>3,145 bilingual questions</Text> — 1-tap switch between English and Hindi
-                  </Text>
-                </View>
-
-                <View style={styles.checkItem}>
-                  <CheckCircle2 size={18} color="#10B981" />
-                  <Text style={styles.checkText}>
-                    <Text style={styles.boldText}>Exact legal citations</Text> — Rule-by-rule backing from Swamy’s Handbook (CCS/GFR)
-                  </Text>
-                </View>
-
-                <View style={styles.checkItem}>
-                  <CheckCircle2 size={18} color="#10B981" />
-                  <Text style={styles.checkText}>
-                    <Text style={styles.boldText}>Performance analytics</Text> — Identify weak areas and track All-India rank
-                  </Text>
-                </View>
-
-                <View style={styles.checkItem}>
-                  <CheckCircle2 size={18} color="#10B981" />
-                  <Text style={styles.checkText}>
-                    <Text style={styles.boldText}>Unlimited re-attempts</Text> — Lifetime test history and progress tracking
-                  </Text>
-                </View>
-              </View>
-            </View>
-
-            {/* Right Column: Visual Price Anchor & Action Box */}
-            <View style={[styles.pricingRightCol, isDesktop && { flex: 0.9, justifyContent: 'center' }]}>
-              <View style={styles.checkoutActionBox}>
-                <View style={styles.trustShieldPill}>
-                  <ShieldCheck size={14} color="#059669" />
-                  <Text style={styles.trustShieldText}>Official GNCTD & KVS Pattern</Text>
-                </View>
-
-                {/* Interactive Multi-Tier Plan Selector */}
-                <View style={styles.planSelectorHeader}>
-                  <Text style={styles.planSelectorTitle}>
-                    {isSubscribed ? 'Available Upgrades' : 'Choose Your Access Pass'}
-                  </Text>
-                  <Text style={styles.planSelectorSubtitle}>
-                    {isSubscribed
-                      ? 'Only plans that upgrade your current access are shown below'
-                      : 'Select the duration that matches your study plan'}
-                  </Text>
-                </View>
-
-                <View style={styles.planSelectorGrid}>
-                  {visiblePlans.map((plan) => {
-                    const isSelected = selectedPlanId === plan.id;
-                    return (
-                      <TouchableOpacity
-                        key={plan.id}
-                        style={[styles.planCard, isSelected && styles.planCardSelected]}
-                        onPress={() => handleSelectPlan(plan.id)}
-                        activeOpacity={0.85}
-                      >
-                        {plan.badge && (
-                          <View style={[styles.planBadge, isSelected && styles.planBadgeSelected]}>
-                            <Text style={[styles.planBadgeText, isSelected && styles.planBadgeTextSelected]}>
-                              {plan.badge}
-                            </Text>
-                          </View>
-                        )}
-                        <View style={styles.planCardTopRow}>
-                          <View style={styles.planCardLeft}>
-                            <View style={[styles.planRadio, isSelected && styles.planRadioSelected]}>
-                              {isSelected && <View style={styles.planRadioInner} />}
-                            </View>
-                            <View>
-                              <Text style={[styles.planName, isSelected && styles.planNameSelected]}>
-                                {plan.name}
-                              </Text>
-                              <Text style={styles.planDuration}>{plan.durationLabel}</Text>
-                            </View>
-                          </View>
-                          <View style={styles.planPriceCol}>
-                            <View style={styles.planPriceRow}>
-                              <Text style={[styles.planPrice, isSelected && styles.planPriceSelected]}>
-                                ₹{plan.price}
-                              </Text>
-                              <Text style={styles.planOriginalPrice}>₹{plan.originalPrice}</Text>
-                            </View>
-                          </View>
-                        </View>
-                      </TouchableOpacity>
-                    );
-                  })}
-                </View>
-
-                {/* Massive Price Anchor for Selected Plan */}
-                <View style={styles.anchorPriceBlock}>
-                  <View style={styles.anchorPriceRow}>
-                    <Text style={styles.anchorCurrency}>₹</Text>
-                    <Text style={styles.anchorAmount}>
-                      {appliedCoupon ? (appliedCoupon.isFree ? '0' : appliedCoupon.finalAmount) : selectedPlan.price}
-                    </Text>
-                    {appliedCoupon?.isFree && (
-                      <View style={{ marginLeft: 8, backgroundColor: '#DCFCE7', paddingHorizontal: 8, paddingVertical: 2, borderRadius: 6, alignSelf: 'center' }}>
-                        <Text style={{ color: '#16A34A', fontWeight: '800', fontSize: 13 }}>FREE</Text>
-                      </View>
-                    )}
-                  </View>
-                  <View style={styles.anchorDiscountRow}>
-                    <Text style={styles.anchorOriginalPrice}>₹{selectedPlan.originalPrice}</Text>
-                    <View style={[styles.anchorSavePill, appliedCoupon && { backgroundColor: '#DCFCE7' }]}>
-                      <Text style={[styles.anchorSavePillText, appliedCoupon && { color: '#15803D' }]}>
-                        {appliedCoupon
-                          ? (appliedCoupon.isFree
-                              ? `🎉 100% OFF with '${appliedCoupon.code}'`
-                              : `Save ₹${selectedPlan.originalPrice - appliedCoupon.finalAmount}`)
-                          : `Save ₹${selectedPlan.originalPrice - selectedPlan.price} (${Math.round(((selectedPlan.originalPrice - selectedPlan.price) / selectedPlan.originalPrice) * 100)}% OFF)`}
-                      </Text>
-                    </View>
-                  </View>
-                  <Text style={styles.anchorTermsText}>
-                    {selectedPlan.name} · Valid for {selectedPlan.durationLabel} · No auto-renew
-                  </Text>
-                </View>
-
-                {/* Coupon Code Section */}
-                <View style={styles.couponContainer}>
-                  <View style={styles.couponHeader}>
-                    <Sparkles size={16} color="#7C3AED" />
-                    <Text style={styles.couponHeaderText}>Have a Promo / Coupon Code?</Text>
-                  </View>
-                  
-                  {appliedCoupon ? (
-                    <View style={styles.appliedCouponBadge}>
-                      <View style={{ flex: 1 }}>
-                        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
-                          <CheckCircle2 size={16} color="#16A34A" />
-                          <Text style={styles.appliedCouponCode}>{appliedCoupon.code}</Text>
-                          <View style={styles.appliedPill}>
-                            <Text style={styles.appliedPillText}>APPLIED</Text>
-                          </View>
-                        </View>
-                        <Text style={styles.appliedCouponDesc}>{appliedCoupon.description}</Text>
-                      </View>
-                      <TouchableOpacity onPress={handleRemoveCoupon} style={styles.removeCouponBtn}>
-                        <Text style={styles.removeCouponText}>Remove</Text>
-                      </TouchableOpacity>
-                    </View>
-                  ) : (
-                    <View>
-                      <View style={styles.couponInputRow}>
-                        <TextInput
-                          style={styles.couponInput}
-                          placeholder="Enter coupon code"
-                          placeholderTextColor="#94A3B8"
-                          value={couponInput}
-                          onChangeText={(t) => {
-                            setCouponInput(t);
-                            setCouponError('');
-                          }}
-                          autoCapitalize="characters"
-                        />
-                        <TouchableOpacity 
-                          style={[styles.applyCouponBtn, (!couponInput.trim() || couponLoading) && styles.applyCouponBtnDisabled]}
-                          onPress={handleApplyCoupon}
-                          disabled={!couponInput.trim() || couponLoading}
-                        >
-                          {couponLoading ? (
-                            <ActivityIndicator size="small" color="#fff" />
-                          ) : (
-                            <Text style={styles.applyCouponBtnText}>Apply</Text>
-                          )}
-                        </TouchableOpacity>
-                      </View>
-                      {couponError ? (
-                        <Text style={styles.couponErrorText}>{couponError}</Text>
-                      ) : null}
-                    </View>
-                  )}
-                </View>
-
-                {/* Primary Action Button */}
-                <TouchableOpacity
-                  style={[styles.payNowBtn, loading && styles.payNowBtnDisabled]}
-                  onPress={handlePurchase}
-                  disabled={loading}
-                  activeOpacity={0.9}
-                >
-                  <LinearGradient
-                    colors={appliedCoupon?.isFree ? ['#059669', '#047857'] : ['#16241f', '#20342d']}
-                    start={{ x: 0, y: 0 }}
-                    end={{ x: 1, y: 1 }}
-                    style={styles.payNowGradient}
-                  >
-                    {loading ? (
-                      <ActivityIndicator size="small" color="#FFFFFF" />
-                    ) : (
-                      <>
-                        <Lock size={18} color="#FFFFFF" />
-                        <Text style={styles.payNowBtnText}>
-                          {appliedCoupon?.isFree
-                            ? `✨ Unlock ${selectedPlan.name} · Free`
-                            : appliedCoupon
-                            ? `Get ${selectedPlan.name} · ₹${appliedCoupon.finalAmount}`
-                            : `Get ${selectedPlan.name} · ₹${selectedPlan.price}`}
-                        </Text>
-                      </>
-                    )}
-                  </LinearGradient>
-                </TouchableOpacity>
-
-                {/* Clear Post-Click Clarity */}
-                <View style={styles.clarityPointsList}>
-                  <View style={styles.clarityPoint}>
-                    <Zap size={14} color="#2f8f62" />
-                    <Text style={styles.clarityPointText}>Instant access activated immediately upon payment</Text>
-                  </View>
-                  <View style={styles.clarityPoint}>
-                    <Clock size={14} color="#059669" />
-                    <Text style={styles.clarityPointText}>Full access for {selectedPlan.durationLabel} (unlimited re-attempts)</Text>
-                  </View>
-                  <View style={styles.clarityPoint}>
-                    <ShieldCheck size={14} color="#64748B" />
-                    <Text style={styles.clarityPointText}>Zero recurring renewals · No auto-debit</Text>
-                  </View>
-                </View>
-
-                {/* Readable Trust Row */}
-                <View style={styles.cleanTrustRow}>
-                  <Text style={styles.cleanTrustText}>Secure 256-Bit SSL Checkout via Cashfree</Text>
-                  <View style={styles.cleanPayBadges}>
-                    <Text style={styles.cleanPayBadge}>UPI (GPay / PhonePe / Paytm)</Text>
-                    <Text style={styles.cleanPayBadge}>Cards</Text>
-                    <Text style={styles.cleanPayBadge}>NetBanking</Text>
-                  </View>
-                </View>
-              </View>
-            </View>
-          </View>
-        </View>
-      )}
-
-      {/* ================= BEFORE PURCHASING: REMOVE REASONS TO HESITATE ================= */}
-      <View style={styles.sectionBlock}>
-        <View style={styles.sectionHeader}>
-          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-            <HelpCircle size={20} color="#2f8f62" />
-            <Text style={styles.sectionTitle}>Before Purchasing: Key Information</Text>
-          </View>
-        </View>
-
-        <View style={[styles.beforePurchasingGrid, isDesktop && styles.beforePurchasingGridDesktop]}>
-          <View style={styles.beforePurchasingCard}>
-            <View style={[styles.statIconBox, { backgroundColor: '#e9efeb', marginBottom: 10 }]}>
-              <BookOpen size={18} color="#2f8f62" />
-            </View>
-            <Text style={styles.bpCardQuestion}>What is included in the pass?</Text>
-            <Text style={styles.bpCardAnswer}>
-              Immediate unrestricted access to all 150 Full-Length Mocks (120 Qs each), 950+ Topic-wise Tests, all new tests added daily, verified Swamy's Handbook legal rationales, and AI diagnostic reports.
-            </Text>
-          </View>
-
-          <View style={styles.beforePurchasingCard}>
-            <View style={[styles.statIconBox, { backgroundColor: '#ECFDF5', marginBottom: 10 }]}>
-              <Target size={18} color="#059669" />
-            </View>
-            <Text style={styles.bpCardQuestion}>Are tests mapped to the official syllabus?</Text>
-            <Text style={styles.bpCardAnswer}>
-              100% strictly aligned with the official UPSC GNCTD & KVS Principal / Vice-Principal CBT pattern (NEP 2020, NCF-SE 2023, CCS Rules, GFR 2017, POCSO Act, RTE 2009).
-            </Text>
-          </View>
-
-          <View style={styles.beforePurchasingCard}>
-            <View style={[styles.statIconBox, { backgroundColor: '#EDE9FE', marginBottom: 10 }]}>
-              <Scale size={18} color="#7C3AED" />
-            </View>
-            <Text style={styles.bpCardQuestion}>How are legal answers verified?</Text>
-            <Text style={styles.bpCardAnswer}>
-              Every administrative and service rule question cites the exact rule number, order, and section from the authoritative Swamy’s Handbook and official government gazette notifications.
-            </Text>
-          </View>
-
-          <View style={styles.beforePurchasingCard}>
-            <View style={[styles.statIconBox, { backgroundColor: '#FEF3C7', marginBottom: 10 }]}>
-              <Clock size={18} color="#D97706" />
-            </View>
-            <Text style={styles.bpCardQuestion}>When does access expire?</Text>
-            <Text style={styles.bpCardAnswer}>
-              Valid for the complete 2026 examination cycle until the exam is conducted. There are zero monthly renewals and no recurring auto-debits.
-            </Text>
-          </View>
-        </View>
+        <Text style={{ fontSize: 15.5, color: colors.muted, maxWidth: 620, lineHeight: 23 }}>
+          One-time payment for the period you pick. No auto-renew, no auto-debit. Access starts the moment you pay.
+        </Text>
       </View>
 
-      {/* ================= INTERACTIVE LIVE QUESTION PREVIEW ================= */}
-      <View style={styles.sectionBlock}>
-        <View style={styles.interactiveHeaderRow}>
-          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-            <FileText size={20} color="#2f8f62" />
-            <Text style={styles.sectionTitle}>Test Question Quality Yourself</Text>
+      {/* ================= SLIM 1-LINE ACTIVE STATUS BANNER ================= */}
+      {isSubscribed && (
+        <View
+          style={{
+            flexDirection: 'row',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            flexWrap: 'wrap',
+            gap: 10,
+            paddingHorizontal: 14,
+            paddingVertical: 11,
+            borderRadius: 12,
+            borderWidth: 1,
+            borderColor: colors.success,
+            backgroundColor: colors.successBg,
+            marginBottom: 14,
+          }}
+        >
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, flex: 1, minWidth: 240 }}>
+            <Check size={17} color={colors.success} strokeWidth={2.5} />
+            <Text style={{ fontSize: 14.5, color: colors.text, flex: 1, lineHeight: 20 }}>
+              <Text style={{ fontWeight: '700' }}>Your {activePlanStatusName} is active. </Text>
+              <Text style={{ color: colors.muted }}>
+                {visiblePlans.length > 0
+                  ? 'Nothing changes if you don’t upgrade. These plans add more on top.'
+                  : 'You have full access to all mocks, daily PDFs, video lectures, and AI tools.'}
+              </Text>
+            </Text>
           </View>
-
-          {/* Bilingual Switch */}
-          <View style={styles.bilingualToggle}>
+          <View style={{ flexDirection: 'row', gap: 8 }}>
             <TouchableOpacity
-              style={[styles.toggleBtn, sampleLang === 'en' && styles.toggleBtnActive]}
-              onPress={() => setSampleLang('en')}
+              onPress={() => router.push('/test-list')}
+              style={{
+                paddingHorizontal: 11,
+                paddingVertical: 6,
+                borderRadius: 8,
+                backgroundColor: colors.surface,
+                borderWidth: 1,
+                borderColor: colors.line,
+              }}
             >
-              <Text style={[styles.toggleBtnText, sampleLang === 'en' && styles.toggleBtnTextActive]}>English</Text>
+              <Text style={{ fontSize: 13, fontWeight: '600', color: colors.text }}>Practice Mocks →</Text>
             </TouchableOpacity>
             <TouchableOpacity
-              style={[styles.toggleBtn, sampleLang === 'hi' && styles.toggleBtnActive]}
-              onPress={() => setSampleLang('hi')}
+              onPress={() => router.push('/daily-notes' as any)}
+              style={{
+                paddingHorizontal: 11,
+                paddingVertical: 6,
+                borderRadius: 8,
+                backgroundColor: colors.surface,
+                borderWidth: 1,
+                borderColor: colors.line,
+              }}
             >
-              <Text style={[styles.toggleBtnText, sampleLang === 'hi' && styles.toggleBtnTextActive]}>हिन्दी</Text>
+              <Text style={{ fontSize: 13, fontWeight: '600', color: colors.text }}>Daily Notes →</Text>
             </TouchableOpacity>
           </View>
         </View>
+      )}
 
-        <View style={styles.sampleQuestionCard}>
-          <View style={styles.sampleCardTop}>
-            <View style={styles.topicBadge}>
-              <Text style={styles.topicBadgeText}>{activeQuestion.topic}</Text>
-            </View>
-            <Text style={styles.marksBadgeText}>+2.5 Marks • -0.83 Negative</Text>
-          </View>
+      {/* ================= COMPACT 1-LINE EXAM BLUEPRINT ================= */}
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 18, rowGap: 6, marginBottom: 24 }}>
+        <Text style={{ fontSize: 14, color: colors.muted }}>
+          <Text style={{ fontWeight: '700', color: colors.text }}>120</Text> questions
+        </Text>
+        <Text style={{ fontSize: 14, color: colors.muted }}>
+          <Text style={{ fontWeight: '700', color: colors.text }}>300</Text> marks
+        </Text>
+        <Text style={{ fontSize: 14, color: colors.muted }}>
+          <Text style={{ fontWeight: '700', color: colors.text }}>2 hours</Text>
+        </Text>
+        <Text style={{ fontSize: 14, color: colors.muted }}>
+          Marking <Text style={{ fontWeight: '700', color: colors.text }}>+2.5 / -0.83</Text>
+        </Text>
+        <Text style={{ fontSize: 14, color: colors.muted }}>
+          <Text style={{ fontWeight: '700', color: colors.text }}>Bilingual</Text> English and Hindi
+        </Text>
+      </View>
 
-          <Text style={styles.sampleQuestionText}>{activeQuestion.question}</Text>
-
-          <View style={styles.optionsList}>
-            {activeQuestion.options.map((opt, idx) => {
-              const letter = String.fromCharCode(65 + idx);
-              const isSelected = selectedOption === idx;
-              const isCorrect = idx === activeQuestion.correctIndex;
-              const showResult = showExplanation;
-
-              let itemStyle = styles.optionItem;
-              let circleStyle = styles.optionLetterCircle;
-
-              if (showResult && isCorrect) {
-                itemStyle = { ...styles.optionItem, ...styles.optionItemCorrect };
-                circleStyle = { ...styles.optionLetterCircle, ...styles.optionLetterCircleCorrect };
-              } else if (showResult && isSelected && !isCorrect) {
-                itemStyle = { ...styles.optionItem, ...styles.optionItemWrong };
-                circleStyle = { ...styles.optionLetterCircle, ...styles.optionLetterCircleWrong };
-              } else if (isSelected) {
-                itemStyle = { ...styles.optionItem, ...styles.optionItemSelected };
-                circleStyle = { ...styles.optionLetterCircle, ...styles.optionLetterCircleSelected };
-              }
+      {/* ================= 4-COLUMN RESPONSIVE PLAN CARDS ================= */}
+      {visiblePlans.length > 0 && (
+        <>
+          <View
+            style={{
+              flexDirection: isDesktop || isTablet ? 'row' : 'column',
+              flexWrap: isTablet ? 'wrap' : 'nowrap',
+              gap: 14,
+              marginBottom: 18,
+            }}
+          >
+            {visiblePlans.map((plan) => {
+              const isSelected = selectedPlanId === plan.id;
+              const checklist = PLAN_CHECKLIST[plan.id] || [plan.description];
+              const cardFlexStyle = isDesktop
+                ? { flex: 1 }
+                : isTablet
+                ? { width: '48.5%' as any }
+                : { width: '100%' as any };
 
               return (
                 <TouchableOpacity
-                  key={idx}
-                  style={itemStyle}
-                  onPress={() => {
-                    setSelectedOption(idx);
-                    setShowExplanation(true);
-                  }}
-                  activeOpacity={0.8}
+                  key={plan.id}
+                  onPress={() => handleSelectPlan(plan.id)}
+                  activeOpacity={0.85}
+                  style={[
+                    cardFlexStyle,
+                    {
+                      position: 'relative',
+                      backgroundColor: colors.surface,
+                      borderRadius: 16,
+                      paddingHorizontal: isSelected ? 17 : 18,
+                      paddingVertical: isSelected ? 19 : 20,
+                      borderWidth: isSelected ? 2 : 1,
+                      borderColor: isSelected ? colors.accent : colors.line,
+                      justifyContent: 'space-between',
+                    },
+                  ]}
                 >
-                  <View style={circleStyle}>
-                    <Text style={styles.optionLetterText}>{letter}</Text>
+                  {plan.badge && (
+                    <View
+                      style={{
+                        position: 'absolute',
+                        top: -11,
+                        left: 16,
+                        backgroundColor: colors.accent,
+                        paddingHorizontal: 10,
+                        paddingVertical: 2,
+                        borderRadius: 99,
+                      }}
+                    >
+                      <Text style={{ fontSize: 12, fontWeight: '700', color: colors.accentText }}>
+                        {plan.badge}
+                      </Text>
+                    </View>
+                  )}
+
+                  <View>
+                    <Text
+                      style={{
+                        fontSize: 16,
+                        fontWeight: '600',
+                        color: colors.text,
+                        minHeight: isDesktop ? 42 : undefined,
+                        lineHeight: 21,
+                      }}
+                    >
+                      {plan.name}
+                    </Text>
+
+                    <Text
+                      style={{
+                        fontFamily: ChalkboardTypography.headingFamily,
+                        fontSize: 38,
+                        fontWeight: '600',
+                        color: colors.text,
+                        lineHeight: 44,
+                        marginTop: 8,
+                      }}
+                    >
+                      ₹{plan.price}
+                    </Text>
+
+                    <Text style={{ fontSize: 13.5, color: colors.muted, marginTop: 2 }}>
+                      {formatValidity(plan)}
+                    </Text>
+
+                    <View
+                      style={{
+                        borderTopWidth: 1,
+                        borderTopColor: colors.line,
+                        marginTop: 14,
+                        paddingTop: 14,
+                        gap: 8,
+                      }}
+                    >
+                      {checklist.map((item, idx) => (
+                        <View key={idx} style={{ flexDirection: 'row', alignItems: 'flex-start', gap: 8 }}>
+                          <Check size={15} color={colors.success} strokeWidth={2.5} style={{ marginTop: 2 }} />
+                          <Text style={{ fontSize: 14, color: colors.text, flex: 1, lineHeight: 19 }}>
+                            {item}
+                          </Text>
+                        </View>
+                      ))}
+                    </View>
                   </View>
-                  <Text style={styles.optionContentText}>{opt}</Text>
+
+                  <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: 16 }}>
+                    <View
+                      style={{
+                        width: 18,
+                        height: 18,
+                        borderRadius: 9,
+                        borderWidth: 2,
+                        borderColor: isSelected ? colors.accent : colors.line,
+                        backgroundColor: isSelected ? colors.accent : 'transparent',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                      }}
+                    >
+                      {isSelected && (
+                        <View
+                          style={{
+                            width: 7,
+                            height: 7,
+                            borderRadius: 4,
+                            backgroundColor: colors.surface,
+                          }}
+                        />
+                      )}
+                    </View>
+                    <Text style={{ fontSize: 14, fontWeight: '600', color: colors.text }}>
+                      {isSelected ? 'Selected' : 'Select'}
+                    </Text>
+                  </View>
                 </TouchableOpacity>
               );
             })}
           </View>
 
-          {showExplanation ? (
-            <View style={styles.explanationBox}>
-              <View style={styles.explanationTitleRow}>
-                <CheckCircle2 size={16} color="#059669" />
-                <Text style={styles.explanationTitle}>Official Rule & Section Citation</Text>
-              </View>
-              <Text style={styles.explanationText}>{activeQuestion.explanation}</Text>
-            </View>
-          ) : (
-            <TouchableOpacity
-              style={styles.revealHintBtn}
-              onPress={() => setShowExplanation(true)}
+          {/* ================= STICKY CHECKOUT BAR ================= */}
+          <View
+            style={[
+              {
+                backgroundColor: colors.surface,
+                borderWidth: 1,
+                borderColor: colors.line,
+                borderRadius: 16,
+                paddingHorizontal: 18,
+                paddingVertical: 16,
+                marginBottom: 28,
+                gap: 12,
+                ...Platform.select({
+                  web: {
+                    position: 'sticky' as any,
+                    bottom: 12,
+                    zIndex: 20,
+                    boxShadow: isDark ? '0 8px 28px rgba(0,0,0,0.45)' : '0 8px 28px rgba(0,0,0,0.12)',
+                  },
+                  default: {},
+                }),
+              },
+            ]}
+          >
+            <View
+              style={{
+                flexDirection: isDesktop || isTablet ? 'row' : 'column',
+                alignItems: isDesktop || isTablet ? 'center' : 'stretch',
+                justifyContent: 'space-between',
+                gap: 12,
+              }}
             >
-              <Text style={styles.revealHintText}>Tap any option above to test your answer and view official rule citation →</Text>
-            </TouchableOpacity>
-          )}
-        </View>
-      </View>
-
-      {/* ================= SAMPLE AI DIAGNOSTIC REPORT PREVIEW ================= */}
-      <View style={styles.sectionBlock}>
-        <View style={styles.sectionHeader}>
-          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-            <BarChart2 size={20} color="#2f8f62" />
-            <Text style={styles.sectionTitle}>Sample AI Diagnostic Report Preview</Text>
-          </View>
-          <View style={styles.reportTag}>
-            <Sparkles size={13} color="#2f8f62" />
-            <Text style={styles.reportTagText}>Generated on Test Completion</Text>
-          </View>
-        </View>
-
-        <View style={styles.sampleReportCard}>
-          {/* Top header of mock result */}
-          <View style={styles.reportCardHeader}>
-            <View>
-              <Text style={styles.reportExamName}>Full Mock Test 04 • CBT Result Simulation</Text>
-              <Text style={styles.reportScoreText}>
-                Score: <Text style={styles.reportScoreHighlight}>218.5</Text> / 300 Marks
-              </Text>
-            </View>
-            <View style={styles.percentileBadge}>
-              <Award size={14} color="#059669" />
-              <Text style={styles.percentileBadgeText}>Top 4.2% Percentile</Text>
-            </View>
-          </View>
-
-          {/* Quick Metrics */}
-          <View style={styles.reportMetricsRow}>
-            <View style={styles.reportMetricBox}>
-              <Text style={styles.reportMetricLabel}>Accuracy</Text>
-              <Text style={[styles.reportMetricVal, { color: '#059669' }]}>78.4%</Text>
-              <Text style={styles.reportMetricSub}>94/120 Correct</Text>
-            </View>
-            <View style={styles.reportMetricBox}>
-              <Text style={styles.reportMetricLabel}>Predicted Rank</Text>
-              <Text style={[styles.reportMetricVal, { color: '#2f8f62' }]}>#42</Text>
-              <Text style={styles.reportMetricSub}>Among 1,280 Aspirants</Text>
-            </View>
-            <View style={styles.reportMetricBox}>
-              <Text style={styles.reportMetricLabel}>Time Taken</Text>
-              <Text style={[styles.reportMetricVal, { color: '#475569' }]}>104m</Text>
-              <Text style={styles.reportMetricSub}>Out of 120 mins</Text>
-            </View>
-            <View style={styles.reportMetricBox}>
-              <Text style={styles.reportMetricLabel}>Negative Loss</Text>
-              <Text style={[styles.reportMetricVal, { color: '#DC2626' }]}>-14.9</Text>
-              <Text style={styles.reportMetricSub}>18 Incorrect</Text>
-            </View>
-          </View>
-
-          {/* Topic-Wise Diagnostic Breakdown */}
-          <Text style={styles.reportSectionTitle}>Syllabus Topic Breakdown & Weak Area Diagnosis</Text>
-          <View style={styles.reportBarsList}>
-            {/* Topic 1 */}
-            <View style={styles.reportBarItem}>
-              <View style={styles.reportBarLabelRow}>
-                <Text style={styles.reportBarTopic}>Educational Administration & NEP 2020</Text>
-                <Text style={[styles.reportBarPct, { color: '#059669' }]}>88% (Strong)</Text>
-              </View>
-              <View style={styles.progressBarTrack}>
-                <View style={[styles.progressBarFill, { width: '88%', backgroundColor: '#10B981' }]} />
-              </View>
-            </View>
-
-            {/* Topic 2 */}
-            <View style={styles.reportBarItem}>
-              <View style={styles.reportBarLabelRow}>
-                <Text style={styles.reportBarTopic}>Service Rules: CCS (Conduct & CCA) Rules</Text>
-                <Text style={[styles.reportBarPct, { color: '#059669' }]}>82% (Strong)</Text>
-              </View>
-              <View style={styles.progressBarTrack}>
-                <View style={[styles.progressBarFill, { width: '82%', backgroundColor: '#10B981' }]} />
-              </View>
-            </View>
-
-            {/* Topic 3 */}
-            <View style={styles.reportBarItem}>
-              <View style={styles.reportBarLabelRow}>
-                <Text style={styles.reportBarTopic}>Child Rights & Acts: POCSO 2012 & RTE 2009</Text>
-                <Text style={[styles.reportBarPct, { color: '#059669' }]}>90% (Mastered)</Text>
-              </View>
-              <View style={styles.progressBarTrack}>
-                <View style={[styles.progressBarFill, { width: '90%', backgroundColor: '#059669' }]} />
-              </View>
-            </View>
-
-            {/* Topic 4 - WEAK AREA */}
-            <View style={styles.reportBarItem}>
-              <View style={styles.reportBarLabelRow}>
-                <Text style={styles.reportBarTopic}>Financial Administration: GFR 2017 & GeM</Text>
-                <Text style={[styles.reportBarPct, { color: '#D97706' }]}>54% (Action Needed)</Text>
-              </View>
-              <View style={styles.progressBarTrack}>
-                <View style={[styles.progressBarFill, { width: '54%', backgroundColor: '#F59E0B' }]} />
-              </View>
-            </View>
-          </View>
-
-          {/* AI Targeted Action Recommendation */}
-          <View style={styles.aiAlertBox}>
-            <View style={styles.aiAlertHeader}>
-              <AlertCircle size={16} color="#D97706" />
-              <Text style={styles.aiAlertTitle}>AI Diagnostic Action Item for this Test</Text>
-            </View>
-            <Text style={styles.aiAlertText}>
-              You lost 7.5 marks on GFR Rule 149 (Direct Purchase limits on GeM) and Rule 155. We recommend attempting the 15-question topic test <Text style={{ fontWeight: '700', color: '#B45309' }}>"Financial Administration: GFR & GeM Procurement"</Text> to recover these marks before your next full mock.
-            </Text>
-          </View>
-        </View>
-      </View>
-
-      {/* ================= SYLLABUS MODULES BREAKDOWN ================= */}
-      <View style={styles.sectionBlock}>
-        <View style={styles.sectionHeader}>
-          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-            <BookOpen size={20} color="#059669" />
-            <Text style={styles.sectionTitle}>Curriculum Mapped 100% to UPSC 2026</Text>
-          </View>
-        </View>
-
-        <View style={[styles.modulesGrid, isDesktop && styles.modulesGridDesktop]}>
-          {syllabusModules.map((module, i) => {
-            const IconComponent = module.icon;
-            return (
-              <View key={i} style={[styles.moduleCard, isDesktop && styles.moduleCardDesktop]}>
-                <View style={styles.moduleCardHeader}>
-                  <View style={[styles.statIconBox, { backgroundColor: module.iconBg }]}>
-                    <IconComponent size={20} color={module.iconColor} />
-                  </View>
-                  <View style={styles.moduleCountBadge}>
-                    <Text style={[styles.moduleCountText, { color: module.iconColor }]}>{module.tests}</Text>
-                  </View>
+              <View>
+                <Text style={{ fontSize: 13.5, color: colors.muted }}>You selected</Text>
+                <View style={{ flexDirection: 'row', alignItems: 'baseline', flexWrap: 'wrap', gap: 8 }}>
+                  <Text
+                    style={{
+                      fontFamily: ChalkboardTypography.headingFamily,
+                      fontSize: 20,
+                      fontWeight: '600',
+                      color: colors.text,
+                    }}
+                  >
+                    {selectedPlan.name}
+                  </Text>
+                  <Text style={{ fontSize: 14.5, color: colors.muted }}>
+                    ₹{finalDisplayPrice}, {selectedPlan.id === 'lifetime' ? 'lifetime' : selectedPlan.durationLabel.toLowerCase()}
+                  </Text>
                 </View>
-                <Text style={styles.moduleTitle}>{module.title}</Text>
-                <Text style={styles.moduleHighlights}>{module.highlights}</Text>
               </View>
-            );
-          })}
-        </View>
-      </View>
 
-      {/* ================= FREE VS PREMIUM COMPARISON ================= */}
-      <View style={styles.sectionBlock}>
-        <View style={styles.sectionHeader}>
-          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-            <Crown size={20} color="#F59E0B" />
-            <Text style={styles.sectionTitle}>Free Tier vs Premium Pass</Text>
-          </View>
-        </View>
-
-        <View style={styles.comparisonTable}>
-          {/* Header */}
-          <View style={styles.compTableHeader}>
-            <Text style={[styles.compColFeature, styles.compHeaderTitle]}>Features</Text>
-            <Text style={[styles.compColFree, styles.compHeaderTitle]}>Free Tier</Text>
-            <View style={[styles.compColPremium, styles.compHeaderHighlight]}>
-              <Crown size={14} color="#F59E0B" />
-              <Text style={[styles.compHeaderTitle, { color: '#16241f' }]}>Premium Pass</Text>
-            </View>
-          </View>
-
-          {/* Rows */}
-          <View style={styles.compTableRow}>
-            <Text style={styles.compColFeature}>Daily New Tests Added</Text>
-            <Text style={styles.compColFree}>❌ None</Text>
-            <Text style={[styles.compColPremium, styles.compBold]}>⚡ New Tests Everyday</Text>
-          </View>
-
-          <View style={styles.compTableRow}>
-            <Text style={styles.compColFeature}>Full Mock Tests (120 Qs)</Text>
-            <Text style={styles.compColFree}>1 Sample Test</Text>
-            <Text style={[styles.compColPremium, styles.compBold]}>All 150 Full Mocks</Text>
-          </View>
-
-          <View style={styles.compTableRow}>
-            <Text style={styles.compColFeature}>Topic-Wise Practice Tests</Text>
-            <Text style={styles.compColFree}>1 Topic</Text>
-            <Text style={[styles.compColPremium, styles.compBold]}>All 950+ Topic Sets</Text>
-          </View>
-
-          <View style={styles.compTableRow}>
-            <Text style={styles.compColFeature}>Bilingual English / Hindi</Text>
-            <Text style={styles.compColFree}>Basic</Text>
-            <Text style={[styles.compColPremium, styles.compBold]}>100% Full Bilingual</Text>
-          </View>
-
-          <View style={styles.compTableRow}>
-            <Text style={styles.compColFeature}>Swamy's Handbook Rule Citations</Text>
-            <Text style={styles.compColFree}>Key only</Text>
-            <Text style={[styles.compColPremium, styles.compBold]}>Full Legal Rationale</Text>
-          </View>
-
-          <View style={styles.compTableRow}>
-            <Text style={styles.compColFeature}>AI Weak Area Diagnostics</Text>
-            <Text style={styles.compColFree}>❌ Not included</Text>
-            <Text style={[styles.compColPremium, styles.compBold]}>Full Diagnostic Engine</Text>
-          </View>
-
-          <View style={styles.compTableRow}>
-            <Text style={styles.compColFeature}>Test Re-attempts</Text>
-            <Text style={styles.compColFree}>1 Attempt</Text>
-            <Text style={[styles.compColPremium, styles.compBold]}>Unlimited Re-attempts</Text>
-          </View>
-        </View>
-      </View>
-
-      {/* ================= HOW WE COMPARE WITH OTHER APPS ================= */}
-      <View style={styles.sectionBlock}>
-        <View style={styles.sectionHeader}>
-          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-            <Scale size={20} color="#2f8f62" />
-            <Text style={styles.sectionTitle}>Why Aspirants Choose Us Over Generic Test Apps</Text>
-          </View>
-        </View>
-
-        <View style={styles.comparisonTable}>
-          {/* Header */}
-          <View style={styles.compTableHeader}>
-            <Text style={[styles.compColFeature, styles.compHeaderTitle]}>What Matters for UPSC</Text>
-            <Text style={[styles.compColFree, styles.compHeaderTitle]}>Generic Apps (Testbook / Adda247)</Text>
-            <View style={[styles.compColPremium, styles.compHeaderHighlight]}>
-              <Crown size={14} color="#F59E0B" />
-              <Text style={[styles.compHeaderTitle, { color: '#16241f' }]}>Our Exam AI Pass</Text>
-            </View>
-          </View>
-
-          {/* Rows */}
-          <View style={styles.compTableRow}>
-            <Text style={styles.compColFeature}>Exam Focus & Pedagogy</Text>
-            <Text style={styles.compColFree}>Generic recycled banks from SSC/Railways/Clerk</Text>
-            <Text style={[styles.compColPremium, styles.compBold]}>100% Dedicated to UPSC Principal & Vice-Principal</Text>
-          </View>
-
-          <View style={styles.compTableRow}>
-            <Text style={styles.compColFeature}>Test Updates & Freshness</Text>
-            <Text style={styles.compColFree}>Static question banks created years ago</Text>
-            <Text style={[styles.compColPremium, styles.compBold]}>🚀 New Tests Built & Added Everyday</Text>
-          </View>
-
-          <View style={styles.compTableRow}>
-            <Text style={styles.compColFeature}>Service Rules Legal Accuracy</Text>
-            <Text style={styles.compColFree}>Basic answer keys with no rule or order references</Text>
-            <Text style={[styles.compColPremium, styles.compBold]}>Authentic Swamy's Handbook legal rationales (CCS/GFR)</Text>
-          </View>
-
-          <View style={styles.compTableRow}>
-            <Text style={styles.compColFeature}>Real Administrative Scenarios</Text>
-            <Text style={styles.compColFree}>Superficial rote theory; misses real school situations</Text>
-            <Text style={[styles.compColPremium, styles.compBold]}>Real-world leadership dilemmas (POCSO, RTE, GeM limits)</Text>
-          </View>
-
-          <View style={styles.compTableRow}>
-            <Text style={styles.compColFeature}>Bilingual Quality</Text>
-            <Text style={styles.compColFree}>Clunky machine translations with awkward phrasing</Text>
-            <Text style={[styles.compColPremium, styles.compBold]}>100% Native English & Devanagari Hindi translation</Text>
-          </View>
-
-          <View style={styles.compTableRow}>
-            <Text style={styles.compColFeature}>Pricing & Commitments</Text>
-            <Text style={styles.compColFree}>₹1,500 – ₹3,000/yr recurring auto-renew subscriptions</Text>
-            <Text style={[styles.compColPremium, styles.compBold]}>Passes from ₹9 (or ₹499 Lifetime) • Zero auto-renew</Text>
-          </View>
-        </View>
-      </View>
-
-      {/* ================= FREQUENTLY ASKED QUESTIONS ================= */}
-      <View style={styles.sectionBlock}>
-        <View style={styles.sectionHeader}>
-          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-            <HelpCircle size={20} color="#64748B" />
-            <Text style={styles.sectionTitle}>Frequently Asked Questions</Text>
-          </View>
-        </View>
-
-        <View style={styles.faqList}>
-          {faqs.map((faq, index) => {
-            const isExpanded = expandedFaq === index;
-            return (
               <TouchableOpacity
-                key={index}
-                style={styles.faqCard}
-                onPress={() => setExpandedFaq(isExpanded ? null : index)}
-                activeOpacity={0.7}
+                onPress={handlePurchase}
+                disabled={loading}
+                activeOpacity={0.88}
+                style={{
+                  backgroundColor: colors.accent,
+                  borderRadius: 10,
+                  paddingHorizontal: 20,
+                  paddingVertical: 12,
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  flexDirection: 'row',
+                  gap: 8,
+                  opacity: loading ? 0.7 : 1,
+                }}
               >
-                <View style={styles.faqHeader}>
-                  <Text style={styles.faqQuestion}>{faq.q}</Text>
-                  {isExpanded ? (
-                    <ChevronUp size={20} color="#64748B" />
-                  ) : (
-                    <ChevronDown size={20} color="#64748B" />
-                  )}
-                </View>
-                {isExpanded && <Text style={styles.faqAnswer}>{faq.a}</Text>}
+                {loading ? (
+                  <ActivityIndicator size="small" color={colors.accentText} />
+                ) : (
+                  <Text style={{ fontSize: 15.5, fontWeight: '700', color: colors.accentText }}>
+                    {appliedCoupon?.isFree
+                      ? 'Unlock Free'
+                      : `Pay ₹${finalDisplayPrice} securely`}
+                  </Text>
+                )}
               </TouchableOpacity>
-            );
-          })}
-        </View>
-      </View>
-
-      {/* ================= BOTTOM CONVERSION CTA BANNER ================= */}
-      {!isSubscribed && (
-        <ImageBackground
-          source={require('@/assets/images/upsc-bg.png')}
-          style={[styles.bottomCtaBanner, { backgroundColor: '#16241f' }]}
-          imageStyle={{ borderRadius: 24, opacity: 0.35, width: '100%', height: '100%' }}
-          resizeMode="cover"
-        >
-          <LinearGradient
-            colors={['rgba(30,64,175,0.9)', 'rgba(59,130,246,0.75)']}
-            style={[StyleSheet.absoluteFillObject, { borderRadius: 24 }]}
-          />
-          <View style={styles.bottomCtaContent}>
-            <View style={styles.bottomTag}>
-              <Crown size={14} color="#F59E0B" />
-              <Text style={styles.bottomTagText}>ALL-ACCESS PASS • 2026 EDITION</Text>
             </View>
 
-            <Text style={styles.bottomTitle}>Prepare with a Complete Mock-Test System.</Text>
-            <Text style={styles.bottomSub}>
-              Unlock all 26 full-length mocks, 158 topic tests, daily fresh papers, and Swamy's Handbook legal rationales. Plans starting at just ₹9.
-            </Text>
+            {/* Collapsed / Expanded Coupon Section */}
+            {appliedCoupon ? (
+              <View
+                style={{
+                  flexDirection: 'row',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
+                  backgroundColor: colors.successBg,
+                  borderRadius: 10,
+                  paddingHorizontal: 12,
+                  paddingVertical: 8,
+                  borderWidth: 1,
+                  borderColor: colors.success,
+                }}
+              >
+                <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, flex: 1 }}>
+                  <CheckCircle2 size={15} color={colors.success} />
+                  <Text style={{ fontSize: 13.5, fontWeight: '600', color: colors.text }}>
+                    {appliedCoupon.code} applied · {appliedCoupon.description}
+                  </Text>
+                </View>
+                <TouchableOpacity onPress={handleRemoveCoupon}>
+                  <Text style={{ fontSize: 13, fontWeight: '600', color: colors.danger }}>Remove</Text>
+                </TouchableOpacity>
+              </View>
+            ) : (
+              <View style={{ gap: 8 }}>
+                <TouchableOpacity
+                  onPress={() => setShowCouponBox((prev) => !prev)}
+                  style={{ alignSelf: 'flex-start' }}
+                >
+                  <Text style={{ fontSize: 13.5, color: colors.muted, textDecorationLine: 'underline' }}>
+                    {showCouponBox ? 'Hide coupon' : 'Have a coupon?'}
+                  </Text>
+                </TouchableOpacity>
 
-            <TouchableOpacity
-              style={styles.bottomBtn}
-              onPress={handlePurchase}
-              disabled={loading}
-              activeOpacity={0.9}
-            >
-              <Text style={styles.bottomBtnText}>
-                {loading
-                  ? 'Processing...'
-                  : appliedCoupon?.isFree
-                  ? `✨ Unlock ${selectedPlan.name} · Free`
-                  : appliedCoupon
-                  ? `Get ${selectedPlan.name} · ₹${appliedCoupon.finalAmount}`
-                  : `Get ${selectedPlan.name} · ₹${selectedPlan.price}`}
-              </Text>
-            </TouchableOpacity>
+                {showCouponBox && (
+                  <View style={{ gap: 6 }}>
+                    <View style={{ flexDirection: 'row', gap: 8 }}>
+                      <TextInput
+                        style={{
+                          flex: 1,
+                          backgroundColor: colors.bg,
+                          borderWidth: 1,
+                          borderColor: colors.line,
+                          borderRadius: 10,
+                          paddingHorizontal: 12,
+                          paddingVertical: 9,
+                          color: colors.text,
+                          fontSize: 14,
+                        }}
+                        placeholder="Enter coupon code"
+                        placeholderTextColor={colors.muted}
+                        value={couponInput}
+                        onChangeText={(t) => {
+                          setCouponInput(t);
+                          setCouponError('');
+                        }}
+                        autoCapitalize="characters"
+                      />
+                      <TouchableOpacity
+                        onPress={handleApplyCoupon}
+                        disabled={!couponInput.trim() || couponLoading}
+                        style={{
+                          backgroundColor: colors.surface2,
+                          borderWidth: 1,
+                          borderColor: colors.line,
+                          borderRadius: 10,
+                          paddingHorizontal: 16,
+                          justifyContent: 'center',
+                          opacity: !couponInput.trim() || couponLoading ? 0.5 : 1,
+                        }}
+                      >
+                        {couponLoading ? (
+                          <ActivityIndicator size="small" color={colors.text} />
+                        ) : (
+                          <Text style={{ fontSize: 14, fontWeight: '600', color: colors.text }}>Apply</Text>
+                        )}
+                      </TouchableOpacity>
+                    </View>
+                    {couponError ? (
+                      <Text style={{ fontSize: 12.5, color: colors.danger }}>{couponError}</Text>
+                    ) : null}
+                  </View>
+                )}
+              </View>
+            )}
 
-            <Text style={styles.bottomFootnote}>
-              Flexible passes from ₹9 · One-time payment · Zero auto-debit renewals
-            </Text>
+            {/* Single Trust Line */}
+            <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 16, rowGap: 6 }}>
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+                <Lock size={13} color={colors.success} />
+                <Text style={{ fontSize: 13, color: colors.muted }}>Secure checkout via Cashfree</Text>
+              </View>
+              <Text style={{ fontSize: 13, color: colors.muted }}>UPI, cards and net banking</Text>
+              <Text style={{ fontSize: 13, color: colors.muted }}>Instant access</Text>
+            </View>
           </View>
-        </ImageBackground>
+        </>
       )}
 
-      {/* Help Support Card */}
-      <View style={styles.supportBox}>
-        <View style={[styles.statIconBox, { backgroundColor: '#E0F2FE' }]}>
-          <MessageCircle size={20} color="#0284C7" />
-        </View>
-        <View style={{ flex: 1, marginLeft: 14 }}>
-          <Text style={styles.supportTitle}>Need Help or Have a Question?</Text>
-          <Text style={styles.supportDesc}>
-            Our educator support desk is active Mon–Sat (9 AM to 8 PM). Reach us at <Text style={{ fontWeight: '700', color: '#0369A1' }}>eryzalabs@gmail.com</Text> or <Text style={{ fontWeight: '700', color: '#0369A1' }}>+917607117079</Text>.
+      {/* ================= COLLAPSED COMPARE PLANS TABLE ================= */}
+      <Text
+        style={{
+          fontFamily: ChalkboardTypography.headingFamily,
+          fontSize: 23,
+          fontWeight: '600',
+          color: colors.text,
+          marginBottom: 10,
+        }}
+      >
+        Compare plans
+      </Text>
+      <View
+        style={{
+          backgroundColor: colors.surface,
+          borderWidth: 1,
+          borderColor: colors.line,
+          borderRadius: 14,
+          overflow: 'hidden',
+          marginBottom: 16,
+        }}
+      >
+        <TouchableOpacity
+          onPress={() => setShowCompareTable((prev) => !prev)}
+          style={{
+            flexDirection: 'row',
+            justifyContent: 'space-between',
+            alignItems: 'center',
+            paddingHorizontal: 18,
+            paddingVertical: 15,
+          }}
+        >
+          <Text style={{ fontSize: 15.5, fontWeight: '600', color: colors.text }}>
+            See what each plan includes
           </Text>
-        </View>
+          <Text style={{ fontSize: 20, color: colors.muted, lineHeight: 20 }}>
+            {showCompareTable ? '−' : '+'}
+          </Text>
+        </TouchableOpacity>
+
+        {showCompareTable && (
+          <ScrollView horizontal showsHorizontalScrollIndicator={false}>
+            <View style={{ minWidth: 640, width: '100%', paddingBottom: 8 }}>
+              <View
+                style={{
+                  flexDirection: 'row',
+                  borderTopWidth: 1,
+                  borderTopColor: colors.line,
+                  paddingVertical: 10,
+                  paddingHorizontal: 14,
+                }}
+              >
+                <Text style={{ flex: 2, fontSize: 13.5, fontWeight: '600', color: colors.muted }} />
+                {['Daily PDFs', 'Combo', 'Pro', 'Lifetime'].map((label, idx) => {
+                  const prices = [49, 99, 199, 299];
+                  return (
+                    <View key={label} style={{ flex: 1, alignItems: 'center' }}>
+                      <Text style={{ fontSize: 13.5, fontWeight: '600', color: colors.text }}>{label}</Text>
+                      <Text style={{ fontSize: 12.5, color: colors.muted }}>₹{prices[idx]}</Text>
+                    </View>
+                  );
+                })}
+              </View>
+
+              {COMPARE_ROWS.map((row) => (
+                <View
+                  key={row.label}
+                  style={{
+                    flexDirection: 'row',
+                    alignItems: 'center',
+                    borderTopWidth: 1,
+                    borderTopColor: colors.line,
+                    paddingVertical: 10,
+                    paddingHorizontal: 14,
+                  }}
+                >
+                  <Text style={{ flex: 2, fontSize: 14, color: colors.text }}>{row.label}</Text>
+                  {row.tiers.map((included, i) => (
+                    <View key={i} style={{ flex: 1, alignItems: 'center' }}>
+                      {included ? (
+                        <Check size={16} color={colors.success} strokeWidth={2.5} />
+                      ) : (
+                        <Text style={{ fontSize: 14, color: colors.line }}>—</Text>
+                      )}
+                    </View>
+                  ))}
+                </View>
+              ))}
+            </View>
+          </ScrollView>
+        )}
+      </View>
+
+      {/* ================= TRIAL & SUBJECT-SERIES ROW ================= */}
+      <View
+        style={{
+          flexDirection: 'row',
+          flexWrap: 'wrap',
+          alignItems: 'center',
+          gap: 10,
+          marginBottom: 32,
+        }}
+      >
+        <Text style={{ fontSize: 14, color: colors.muted }}>Just want to try first?</Text>
+        <TouchableOpacity
+          onPress={() => {
+            handleSelectPlan('daily');
+            if (!user) {
+              requireAuth(() => {}, {
+                title: 'Sign in for ₹9 Day Pass',
+                subtitle: 'Log in or create an account to activate your 24-hour pass.',
+                feature: 'Daily Trial Pass',
+              });
+              return;
+            }
+            setPhoneError('');
+            setShowPhoneModal(true);
+          }}
+          style={{
+            borderWidth: 1,
+            borderColor: colors.line,
+            backgroundColor: colors.surface,
+            borderRadius: 10,
+            paddingHorizontal: 13,
+            paddingVertical: 8,
+          }}
+        >
+          <Text style={{ fontSize: 13.5, fontWeight: '600', color: colors.text }}>
+            Day pass, ₹9 for 24 hours
+          </Text>
+        </TouchableOpacity>
+        <TouchableOpacity
+          onPress={() => router.push('/daily-notes' as any)}
+          style={{
+            borderWidth: 1,
+            borderColor: colors.line,
+            backgroundColor: colors.surface,
+            borderRadius: 10,
+            paddingHorizontal: 13,
+            paddingVertical: 8,
+          }}
+        >
+          <Text style={{ fontSize: 13.5, fontWeight: '600', color: colors.text }}>
+            Free Day 1 PDFs and mock
+          </Text>
+        </TouchableOpacity>
+        <TouchableOpacity
+          onPress={() => {
+            handleSelectPlan('tgt-series');
+          }}
+        >
+          <Text style={{ fontSize: 13.5, color: colors.muted }}>
+            TGT or PGT only? Series are ₹199 each.
+          </Text>
+        </TouchableOpacity>
+      </View>
+
+      {/* ================= BEFORE YOU BUY (4 SHORT FAQS) ================= */}
+      <Text
+        style={{
+          fontFamily: ChalkboardTypography.headingFamily,
+          fontSize: 23,
+          fontWeight: '600',
+          color: colors.text,
+          marginBottom: 12,
+        }}
+      >
+        Before you buy
+      </Text>
+      <View style={{ gap: 10, marginBottom: 28 }}>
+        {faqs.map((faq, index) => {
+          const isExpanded = expandedFaq === index;
+          return (
+            <TouchableOpacity
+              key={index}
+              onPress={() => setExpandedFaq(isExpanded ? null : index)}
+              activeOpacity={0.75}
+              style={{
+                backgroundColor: colors.surface,
+                borderWidth: 1,
+                borderColor: colors.line,
+                borderRadius: 14,
+                paddingHorizontal: 18,
+                paddingVertical: 15,
+              }}
+            >
+              <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 12 }}>
+                <Text style={{ fontSize: 15.5, fontWeight: '600', color: colors.text, flex: 1 }}>
+                  {faq.q}
+                </Text>
+                <Text style={{ fontSize: 20, color: colors.muted, lineHeight: 20 }}>
+                  {isExpanded ? '−' : '+'}
+                </Text>
+              </View>
+              {isExpanded && (
+                <Text style={{ fontSize: 14.5, color: colors.muted, marginTop: 10, lineHeight: 21 }}>
+                  {faq.a}
+                </Text>
+              )}
+            </TouchableOpacity>
+          );
+        })}
       </View>
 
       <LegalFooter />
@@ -1740,12 +1471,12 @@ export default function PremiumScreen() {
 
   if (isPageLoading) {
     const loadingView = (
-      <View style={{ flex: 1, minHeight: 450, justifyContent: 'center', alignItems: 'center', padding: 32 }}>
-        <ActivityIndicator size="large" color="#2f8f62" />
-        <Text style={{ marginTop: 16, fontSize: 16, fontWeight: '600', color: '#1E293B' }}>
+      <View style={{ flex: 1, minHeight: 450, justifyContent: 'center', alignItems: 'center', padding: 32, backgroundColor: colors.bg }}>
+        <ActivityIndicator size="large" color={colors.success} />
+        <Text style={{ marginTop: 16, fontSize: 16, fontWeight: '600', color: colors.text }}>
           Verifying All-Access Pass...
         </Text>
-        <Text style={{ marginTop: 6, fontSize: 14, color: '#64748B', textAlign: 'center' }}>
+        <Text style={{ marginTop: 6, fontSize: 14, color: colors.muted, textAlign: 'center' }}>
           Checking your subscription status with first priority
         </Text>
       </View>
@@ -1800,13 +1531,13 @@ export default function PremiumScreen() {
 
   // On Mobile: Render clean native mobile layout with top header & sticky bottom purchase bar
   return (
-    <SafeAreaView style={styles.mobileSafeArea} edges={['top', 'bottom']}>
-      <StatusBar style="light" />
+    <SafeAreaView style={[styles.mobileSafeArea, { backgroundColor: colors.bg }]} edges={['top', 'bottom']}>
+      <StatusBar style={isDark ? 'light' : 'dark'} />
 
-      {/* MOBILE TOP BAR (MATCHES MOBILE DASHBOARD HEADER TONE) */}
-      <View style={styles.mobileTopBar}>
+      {/* MOBILE TOP BAR */}
+      <View style={[styles.mobileTopBar, { backgroundColor: colors.surface, borderBottomColor: colors.line, borderBottomWidth: 1 }]}>
         <TouchableOpacity
-          style={styles.mobileBackBtn}
+          style={[styles.mobileBackBtn, { backgroundColor: colors.surface2 }]}
           onPress={() => {
             if (router.canGoBack()) {
               router.back();
@@ -1816,14 +1547,14 @@ export default function PremiumScreen() {
           }}
           accessibilityLabel="Go back"
         >
-          <ArrowLeft size={20} color="#FFFFFF" />
+          <ArrowLeft size={20} color={colors.text} />
         </TouchableOpacity>
         <View style={styles.mobileHeaderCenter}>
-          <Crown size={18} color="#F59E0B" />
-          <Text style={styles.mobileHeaderTitle}>All-Access Pass (2026)</Text>
+          <AstraMark size={22} />
+          <Text style={[styles.mobileHeaderTitle, { color: colors.text }]}>Astra Plans</Text>
         </View>
         <TouchableOpacity
-          style={styles.mobileHelpBtn}
+          style={[styles.mobileHelpBtn, { backgroundColor: colors.surface2 }]}
           onPress={() =>
             setStatusNotice({
               title: 'Support',
@@ -1832,13 +1563,13 @@ export default function PremiumScreen() {
             })
           }
         >
-          <Text style={styles.mobileHelpText}>Help</Text>
+          <Text style={[styles.mobileHelpText, { color: colors.text }]}>Help</Text>
         </TouchableOpacity>
       </View>
 
       <ScrollView
-        style={styles.mobileScrollView}
-        contentContainerStyle={{ paddingBottom: isSubscribed ? 30 : 90 }}
+        style={[styles.mobileScrollView, { backgroundColor: colors.bg }]}
+        contentContainerStyle={{ paddingBottom: visiblePlans.length > 0 ? 100 : 30 }}
         showsVerticalScrollIndicator={false}
       >
         {pageContent}
@@ -1846,31 +1577,28 @@ export default function PremiumScreen() {
 
       {/* STICKY BOTTOM BUY BAR ON MOBILE */}
       {visiblePlans.length > 0 && (
-        <View style={styles.stickyMobileBar}>
-          <View>
-            <View style={styles.stickyPriceRow}>
-              <Text style={styles.stickyPrice}>
-                {appliedCoupon ? (appliedCoupon.isFree ? '₹0' : `₹${appliedCoupon.finalAmount}`) : `₹${selectedPlan.price}`}
-              </Text>
-              <Text style={styles.stickyPriceCut}>₹{selectedPlan.originalPrice}</Text>
-            </View>
-            <Text style={styles.stickyPeriod}>{selectedPlan.name} ({selectedPlan.durationLabel})</Text>
+        <View style={[styles.stickyMobileBar, { backgroundColor: colors.surface, borderTopColor: colors.line }]}>
+          <View style={{ flex: 1, marginRight: 10 }}>
+            <Text style={[styles.stickyPrice, { color: colors.text, fontFamily: ChalkboardTypography.headingFamily }]}>
+              ₹{finalDisplayPrice}
+            </Text>
+            <Text style={[styles.stickyPeriod, { color: colors.muted }]} numberOfLines={1}>
+              {selectedPlan.name} · {selectedPlan.id === 'lifetime' ? 'lifetime' : selectedPlan.durationLabel.toLowerCase()}
+            </Text>
           </View>
           <TouchableOpacity
-            style={styles.stickyBuyBtn}
+            style={[styles.stickyBuyBtn, { backgroundColor: colors.accent }]}
             onPress={handlePurchase}
             disabled={loading}
             activeOpacity={0.88}
           >
             {loading ? (
-              <ActivityIndicator size="small" color="#FFFFFF" />
+              <ActivityIndicator size="small" color={colors.accentText} />
             ) : (
-              <Text style={styles.stickyBuyBtnText}>
+              <Text style={[styles.stickyBuyBtnText, { color: colors.accentText }]}>
                 {appliedCoupon?.isFree
-                  ? '✨ Unlock Free'
-                  : appliedCoupon
-                  ? `Pay ₹${appliedCoupon.finalAmount}`
-                  : `Get ${selectedPlan.name} · ₹${selectedPlan.price}`}
+                  ? 'Unlock Free'
+                  : `Pay ₹${finalDisplayPrice} securely`}
               </Text>
             )}
           </TouchableOpacity>
