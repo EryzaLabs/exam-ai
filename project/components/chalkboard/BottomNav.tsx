@@ -2,7 +2,7 @@ import React from 'react';
 import { View, Text, TouchableOpacity, StyleSheet, Platform } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { router, usePathname } from 'expo-router';
-import { Home, FileText, Brain, BarChart2, User } from 'lucide-react-native';
+import { Home, FileText, BookOpen, Brain, BarChart2, User } from 'lucide-react-native';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import { useLanguage } from '@/context/language-context';
 import SpotlightTarget from '@/components/SpotlightTarget';
@@ -10,8 +10,8 @@ import SpotlightTarget from '@/components/SpotlightTarget';
 export const MOBILE_TABS = [
   { label: 'Home', labelHi: 'होम', path: '/', icon: Home },
   { label: 'Tests', labelHi: 'टेस्ट', path: '/test-list', icon: FileText },
+  { label: 'Notes', labelHi: 'नोट्स', path: '/daily-notes', icon: BookOpen },
   { label: 'Practice', labelHi: 'अभ्यास', path: '/practice', icon: Brain },
-  { label: 'Analytics', labelHi: 'एनालिटिक्स', path: '/progress', icon: BarChart2 },
   { label: 'Profile', labelHi: 'प्रोफ़ाइल', path: '/profile', icon: User },
 ];
 

@@ -727,6 +727,58 @@ export default function HomeScreen() {
                   </View>
                 </View>
 
+                {/* Daily PDFs, Chapterwise Mocks & Free UPPCS 2026 Highlight */}
+                <Card
+                  style={{
+                    padding: 16,
+                    marginBottom: 20,
+                    borderColor: colors.accent,
+                    borderWidth: 1.5,
+                    backgroundColor: colors.surface,
+                  }}
+                >
+                  <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: 8, flexWrap: 'wrap', gap: 8 }}>
+                    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+                      <BookOpen size={18} color={colors.accent} />
+                      <Text style={{ fontSize: 15, fontWeight: '800', color: colors.text }}>
+                        Daily Study PDFs, Chapterwise Mocks & Video Lectures
+                      </Text>
+                    </View>
+                    <Pill label="NEW • DAY 1 FREE" variant="accent" />
+                  </View>
+                  <Text style={{ fontSize: 13, color: colors.muted, lineHeight: 19, marginBottom: 12 }}>
+                    Read Day 1 RTE Act 2009 Notes & attempt the 64-Q Mock FREE — or try yesterday’s UPPCS Prelims 2026 GS-I (150 Qs Solved)! Upgrade starting at ₹49/mo, ₹99/mo (Both), ₹199/mo (+ Video Lectures), or ₹299 Lifetime.
+                  </Text>
+                  <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+                    <Button
+                      title="Open Daily Notes & PDFs"
+                      variant="primary"
+                      size="sm"
+                      onPress={() => router.push('/daily-notes' as any)}
+                    />
+                    <Button
+                      title="Free UPPCS 2026 (150 Qs)"
+                      variant="secondary"
+                      size="sm"
+                      onPress={() =>
+                        router.push({
+                          pathname: '/mock-test',
+                          params: {
+                            filename: 'uppsc/uppcs_prelims_2026_gs1.json',
+                            title: 'UPPCS Prelims 2026 GS Paper-I (06 Dec 2026)',
+                          },
+                        } as any)
+                      }
+                    />
+                    <Button
+                      title={isSubscribed ? 'Upgrade Plan (Notes / Video)' : 'See Plans (From ₹49)'}
+                      variant="secondary"
+                      size="sm"
+                      onPress={() => router.push('/premium' as any)}
+                    />
+                  </View>
+                </Card>
+
                 {/* Suggested Mock Papers for returning users */}
                 {renderSuggestedPapers(t('Suggested Mock Papers', 'सुझाए गए मॉक पेपर'))}
 
