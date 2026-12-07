@@ -45,6 +45,7 @@ import {
 } from 'lucide-react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useAuth } from '@/context/auth-context';
+import { auth } from '@/services/firebaseConfig';
 import userService from '@/services/user-service';
 import { initiatePayment, PENDING_ORDER_STORAGE_KEY, verifyOrderWithServer } from '@/utils/cashfree';
 import { trackFunnelEvent } from '@/services/analytics-service';
@@ -164,6 +165,8 @@ export default function PremiumScreen() {
   const [loading, setLoading] = useState(false);
   const [localSubscribed, setLocalSubscribed] = useState<boolean | null>(null);
   const isSubscribed = localSubscribed !== null ? localSubscribed : authSubscribed;
+  const [currentPlanId, setCurrentPlanId] = useState<string | null>(null);
+  const [isLegacySubscriber, setIsLegacySubscriber] = useState(false);
   const [checkingStatus, setCheckingStatus] = useState(true);
   const [expandedFaq, setExpandedFaq] = useState<number | null>(null);
 
@@ -174,6 +177,34 @@ export default function PremiumScreen() {
   );
   const selectedPlan = PLANS.find((p) => p.id === selectedPlanId) || PLANS[3];
   const [showUpsellModal, setShowUpsellModal] = useState(false);
+
+  const visiblePlans = React.useMemo(() => {
+    if (!isSubscribed) return PLANS;
+    const pid = (currentPlanId || '').toLowerCase();
+    if (pid === 'lifetime' && !isLegacySubscriber) {
+      return [];
+    }
+    if (pid === 'monthly' && !isLegacySubscriber) {
+      return PLANS.filter((p) => p.id === 'lifetime');
+    }
+    if (pid === 'combo_monthly') {
+      return PLANS.filter((p) => p.id === 'monthly' || p.id === 'lifetime');
+    }
+    if (pid === 'notes_monthly') {
+      return PLANS.filter((p) => ['combo_monthly', 'monthly', 'lifetime'].includes(p.id));
+    }
+    if (pid === 'daily') {
+      return PLANS.filter((p) => ['notes_monthly', 'mocks_monthly', 'combo_monthly', 'monthly', 'lifetime'].includes(p.id));
+    }
+    // Legacy subscribers (pre-Dec 7) or mocks_monthly / tgt-series / pgt-series: show only upgrade paths for Notes, Combo, Video Lectures, or Lifetime
+    return PLANS.filter((p) => ['notes_monthly', 'combo_monthly', 'monthly', 'lifetime'].includes(p.id));
+  }, [isSubscribed, currentPlanId, isLegacySubscriber]);
+
+  useEffect(() => {
+    if (visiblePlans.length > 0 && !visiblePlans.some((p) => p.id === selectedPlanId)) {
+      setSelectedPlanId(visiblePlans[0].id);
+    }
+  }, [visiblePlans, selectedPlanId]);
 
   // Interactive Live Preview State
   const [sampleLang, setSampleLang] = useState<'en' | 'hi'>('en');
@@ -297,7 +328,22 @@ export default function PremiumScreen() {
             const data = await res.json();
             if (data?.isSubscribed) {
               setLocalSubscribed(true);
+              if (data?.planId) setCurrentPlanId(String(data.planId).toLowerCase());
               await AsyncStorage.setItem(`@user_subscribed_${user.uid}`, 'true').catch(() => {});
+            }
+          }
+        } catch (err) {}
+
+        try {
+          const idToken = await auth?.currentUser?.getIdToken().catch(() => null);
+          if (idToken) {
+            const notesRes = await fetch(`${API_BASE_URL}/notes`, {
+              headers: { Authorization: `Bearer ${idToken}` },
+            });
+            if (notesRes.ok) {
+              const notesData = await notesRes.json();
+              if (notesData?.planId) setCurrentPlanId(String(notesData.planId).toLowerCase());
+              setIsLegacySubscriber(Boolean(notesData?.isLegacySubscriber));
             }
           }
         } catch (err) {}
@@ -695,7 +741,7 @@ export default function PremiumScreen() {
       )}
 
       {/* ================= HIGH-CONVERTING PURCHASING CARD (ALSO SHOWN FOR UPGRADES) ================= */}
-      {(
+      {visiblePlans.length > 0 && (
         <View style={styles.pricingSectionCard}>
           <View style={[styles.pricingLayout, isDesktop && styles.pricingLayoutDesktop]}>
             {/* Left Column: Outcome & Concrete Value Bundle */}
@@ -773,12 +819,18 @@ export default function PremiumScreen() {
 
                 {/* Interactive Multi-Tier Plan Selector */}
                 <View style={styles.planSelectorHeader}>
-                  <Text style={styles.planSelectorTitle}>Choose Your Access Pass</Text>
-                  <Text style={styles.planSelectorSubtitle}>Select the duration that matches your study plan</Text>
+                  <Text style={styles.planSelectorTitle}>
+                    {isSubscribed ? 'Available Upgrades' : 'Choose Your Access Pass'}
+                  </Text>
+                  <Text style={styles.planSelectorSubtitle}>
+                    {isSubscribed
+                      ? 'Only plans that upgrade your current access are shown below'
+                      : 'Select the duration that matches your study plan'}
+                  </Text>
                 </View>
 
                 <View style={styles.planSelectorGrid}>
-                  {PLANS.map((plan) => {
+                  {visiblePlans.map((plan) => {
                     const isSelected = selectedPlanId === plan.id;
                     return (
                       <TouchableOpacity
@@ -1773,7 +1825,7 @@ export default function PremiumScreen() {
       </ScrollView>
 
       {/* STICKY BOTTOM BUY BAR ON MOBILE */}
-      {!isSubscribed && (
+      {visiblePlans.length > 0 && (
         <View style={styles.stickyMobileBar}>
           <View>
             <View style={styles.stickyPriceRow}>
