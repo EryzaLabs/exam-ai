@@ -187,17 +187,17 @@ export default function PremiumScreen() {
     if (pid === 'monthly' && !isLegacySubscriber) {
       return PLANS.filter((p) => p.id === 'lifetime');
     }
-    if (pid === 'combo_monthly') {
+    if (pid === 'combo_monthly' || pid === 'notes_monthly') {
       return PLANS.filter((p) => p.id === 'monthly' || p.id === 'lifetime');
     }
-    if (pid === 'notes_monthly') {
-      return PLANS.filter((p) => ['combo_monthly', 'monthly', 'lifetime'].includes(p.id));
+    if (pid === 'mocks_monthly' || isLegacySubscriber) {
+      return PLANS.filter((p) => ['notes_monthly', 'monthly', 'lifetime'].includes(p.id));
     }
     if (pid === 'daily') {
       return PLANS.filter((p) => ['notes_monthly', 'mocks_monthly', 'combo_monthly', 'monthly', 'lifetime'].includes(p.id));
     }
-    // Legacy subscribers (pre-Dec 7) or mocks_monthly / tgt-series / pgt-series: show only upgrade paths for Notes, Combo, Video Lectures, or Lifetime
-    return PLANS.filter((p) => ['notes_monthly', 'combo_monthly', 'monthly', 'lifetime'].includes(p.id));
+    // tgt-series / pgt-series or other active pass: show upgrade paths for Notes, Video Lectures, or Lifetime
+    return PLANS.filter((p) => ['notes_monthly', 'monthly', 'lifetime'].includes(p.id));
   }, [isSubscribed, currentPlanId, isLegacySubscriber]);
 
   useEffect(() => {
