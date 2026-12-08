@@ -178,7 +178,7 @@ exports.DAILY_NOTES_CATALOG = [
         day: 5,
         title: 'Day 5: CCS (LTC) Rules, 1988 — Complete Rules 1–19',
         chapter: 'Central Civil Services (Leave Travel Concession) Rules, 1988',
-        description: 'Complete bilingual notes & 40-question chapterwise mock covering Rules 1–19, DoPT Consolidated O.M. (30.04.2024), Vande Bharat / Tejas Rajdhani (14.01.2025), 3 ATAs, Special Dispensation till 25.09.2026, Advance & Leave Encashment.',
+        description: 'Complete bilingual notes & 40-question chapterwise mock covering Rules 1–19, 2026–2029 Block, DoPT Consolidated O.M. (30.04.2024), DoPT FAQs (01.07.2025), Vande Bharat / Tejas Rajdhani (14.01.2025), 3 ATAs, Special Dispensation till 25.09.2028, Advance & Leave Encashment.',
         isFreePreview: false,
         pdfs: [
             {
@@ -186,7 +186,7 @@ exports.DAILY_NOTES_CATALOG = [
                 label: 'Day 5 Study Notes (English PDF)',
                 language: 'English',
                 filename: 'day5_ccs_ltc_rules_english.pdf',
-                pages: 4,
+                pages: 10,
                 kind: 'notes',
             },
             {
@@ -194,7 +194,7 @@ exports.DAILY_NOTES_CATALOG = [
                 label: 'Day 5 Study Notes (Hindi PDF)',
                 language: 'Hindi',
                 filename: 'day5_ccs_ltc_rules_hindi.pdf',
-                pages: 3,
+                pages: 8,
                 kind: 'notes',
             },
         ],
