@@ -19,6 +19,7 @@ import {
   RotateCcw,
   CheckCircle,
   Folder,
+  ChevronRight,
 } from 'lucide-react-native';
 import { useAuth } from '@/context/auth-context';
 import { useSub } from '@/context/subscription-context';
@@ -53,11 +54,12 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
     (params.category as any) || 'all'
   );
   const [selectedSeriesId, setSelectedSeriesId] = useState<string | null>(null);
+  const [selectedTopicName, setSelectedTopicName] = useState<string | null>(null);
   const [visibleLimit, setVisibleLimit] = useState(50);
 
   useEffect(() => {
     setVisibleLimit(50);
-  }, [selectedType, examMode, searchQuery, selectedSeriesId]);
+  }, [selectedType, examMode, searchQuery, selectedSeriesId, selectedTopicName]);
 
   // Sync examMode if examId param passed in URL
   useEffect(() => {
@@ -76,6 +78,9 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
   useEffect(() => {
     if (params.category && ['all', 'full', 'pyq', 'topic'].includes(params.category)) {
       setSelectedType(params.category as any);
+      if (params.category !== 'topic') {
+        setSelectedTopicName(null);
+      }
     }
   }, [params.category]);
 
@@ -222,6 +227,47 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
     ];
   }, [examMode, examPapers, isSubscribed]);
 
+  const extractTopicName = useCallback((paper: ServerPaper): string => {
+    const raw = (paper.title || '').trim();
+    const parts = raw.split(/\s*[•\-–]\s*Practice\s*Set\s*\d+.*$/i);
+    let name = parts[0]?.trim() || raw;
+    if (!name || name === raw) {
+      name = raw.replace(/[_\s]*test[_\s]*\d+.*$/i, '').trim();
+    }
+    return name || 'General Topics';
+  }, []);
+
+  const topicGroups = useMemo(() => {
+    const topicPapers = papers.filter(
+      (p) =>
+        p.filename?.includes('topic_wise') ||
+        p.id?.includes('topic_wise') ||
+        p.subject === 'Topic Wise'
+    );
+    const map = new Map<string, ServerPaper[]>();
+    topicPapers.forEach((p) => {
+      const name = extractTopicName(p);
+      const existing = map.get(name) || [];
+      existing.push(p);
+      map.set(name, existing);
+    });
+
+    const q = searchQuery.trim().toLowerCase();
+    return Array.from(map.entries())
+      .filter(([name]) => !q || name.toLowerCase().includes(q))
+      .sort(([a], [b]) => a.localeCompare(b))
+      .map(([name, tests]) => {
+        const completedCount = tests.filter(
+          (t) =>
+            completedAttempts.has(t.id) ||
+            completedAttempts.has(t.testId || '') ||
+            completedAttempts.has(t.filename)
+        ).length;
+        const totalQuestions = tests.reduce((sum, t) => sum + (t.totalQuestions || 20), 0);
+        return { name, tests, completedCount, totalQuestions };
+      });
+  }, [papers, extractTopicName, searchQuery, completedAttempts]);
+
   // Current filtered tests in active series
   const filteredTests = useMemo(() => {
     let pool = examPapers;
@@ -234,6 +280,9 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
           p.id?.includes('topic_wise') ||
           p.subject === 'Topic Wise'
       );
+      if (selectedTopicName) {
+        pool = pool.filter((p) => extractTopicName(p) === selectedTopicName);
+      }
     } else {
       if (selectedSeriesId && selectedSeriesId.startsWith('tgt-')) {
         const subSlug = selectedSeriesId.replace('tgt-', '').replace(/-/g, ' ');
@@ -272,7 +321,7 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
     }
 
     return pool;
-  }, [papers, examPapers, selectedSeriesId, selectedType, searchQuery]);
+  }, [papers, examPapers, selectedSeriesId, selectedType, selectedTopicName, extractTopicName, searchQuery]);
 
   // Start / Resume / Review test
   const handleStartTest = (paper: ServerPaper) => {
@@ -435,7 +484,10 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
                 label="All Tests"
                 count={selectedSeriesId ? filteredTests.length : examPapers.length}
                 active={selectedType === 'all'}
-                onPress={() => setSelectedType('all')}
+                onPress={() => {
+                  setSelectedType('all');
+                  setSelectedTopicName(null);
+                }}
               />
               {(examMode === 'upsc' || examMode === 'uppsc' || examMode === 'all') && (
                 <Chip
@@ -450,7 +502,10 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
                     ).length
                   }
                   active={selectedType === 'full'}
-                  onPress={() => setSelectedType('full')}
+                  onPress={() => {
+                    setSelectedType('full');
+                    setSelectedTopicName(null);
+                  }}
                 />
               )}
               {(examMode === 'tgt' || examMode === 'pgt' || examMode === 'all') && (
@@ -458,30 +513,92 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
                   label="Official Solved Papers"
                   count={examPapers.filter((p) => p.isPYQ || p.filename?.includes('tgt_pgt')).length}
                   active={selectedType === 'pyq'}
-                  onPress={() => setSelectedType('pyq')}
+                  onPress={() => {
+                    setSelectedType('pyq');
+                    setSelectedTopicName(null);
+                  }}
                 />
               )}
               <Chip
                 label="Topic Wise"
-                count={
-                  papers.filter(
-                    (p) =>
-                      p.filename?.includes('topic_wise') ||
-                      p.id?.includes('topic_wise') ||
-                      p.subject === 'Topic Wise'
-                  ).length
-                }
+                count={topicGroups.length}
                 active={selectedType === 'topic'}
                 onPress={() => {
                   setSelectedType('topic');
                   setSelectedSeriesId(null);
+                  setSelectedTopicName(null);
                 }}
               />
             </ScrollView>
 
-            {/* Test Rows List */}
-            <View style={styles.testList}>
-              {filteredTests.slice(0, visibleLimit).map((paper, idx) => {
+            {/* Topic List OR Test Rows List */}
+            {selectedType === 'topic' && !selectedTopicName ? (
+              <View style={styles.testList}>
+                {topicGroups.map((topic) => (
+                  <TouchableOpacity
+                    key={topic.name}
+                    activeOpacity={0.78}
+                    onPress={() => {
+                      setSelectedTopicName(topic.name);
+                      setSearchQuery('');
+                    }}
+                  >
+                    <Card style={styles.topicCard}>
+                      <View style={styles.topicCardLeft}>
+                        <View style={[styles.topicIconWrap, { backgroundColor: colors.accent + '15' }]}>
+                          <Folder size={18} color={colors.accent} />
+                        </View>
+                        <View style={{ flex: 1 }}>
+                          <Text style={[styles.topicTitle, { color: colors.text }]} numberOfLines={2}>
+                            {topic.name}
+                          </Text>
+                          <Text style={[styles.topicMeta, { color: colors.muted }]}>
+                            {topic.tests.length} Practice {topic.tests.length === 1 ? 'Set' : 'Sets'} • {topic.totalQuestions} Questions
+                            {topic.completedCount > 0 ? ` • ${topic.completedCount}/${topic.tests.length} Completed` : ''}
+                          </Text>
+                        </View>
+                      </View>
+                      <ChevronRight size={18} color={colors.muted} />
+                    </Card>
+                  </TouchableOpacity>
+                ))}
+
+                {topicGroups.length === 0 && (
+                  <Card style={styles.emptyCard}>
+                    <Text style={[styles.emptyCardTitle, { color: colors.text }]}>
+                      No topics found matching your search.
+                    </Text>
+                    <Text style={[styles.emptyCardSub, { color: colors.muted }]}>
+                      Try clearing the search query to see all topics.
+                    </Text>
+                    <View style={{ marginTop: 14, flexDirection: 'row', justifyContent: 'center' }}>
+                      <Button
+                        label="Clear Search"
+                        variant="primary"
+                        size="small"
+                        onPress={() => setSearchQuery('')}
+                      />
+                    </View>
+                  </Card>
+                )}
+              </View>
+            ) : (
+              <View style={styles.testList}>
+                {selectedType === 'topic' && selectedTopicName && (
+                  <TouchableOpacity
+                    onPress={() => setSelectedTopicName(null)}
+                    style={[styles.topicBackBar, { borderColor: colors.line, backgroundColor: colors.surface }]}
+                  >
+                    <ArrowLeft size={16} color={colors.accent} />
+                    <Text style={[styles.topicBackText, { color: colors.accent }]}>
+                      All Topics
+                    </Text>
+                    <Text style={[styles.topicBackTitle, { color: colors.text }]} numberOfLines={1}>
+                      / {selectedTopicName} ({filteredTests.length})
+                    </Text>
+                  </TouchableOpacity>
+                )}
+                {filteredTests.slice(0, visibleLimit).map((paper, idx) => {
                 const isExplicitFree =
                   paper.price === 0 ||
                   (paper as any).isFree === true ||
@@ -578,12 +695,14 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
                         setSearchQuery('');
                         setSelectedType('all');
                         setSelectedSeriesId(null);
+                        setSelectedTopicName(null);
                       }}
                     />
                   </View>
                 </Card>
               )}
-            </View>
+              </View>
+            )}
           </View>
         )}
 
@@ -690,6 +809,55 @@ const styles = StyleSheet.create({
   },
   testList: {
     gap: 6,
+  },
+  topicCard: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingVertical: 14,
+    paddingHorizontal: 16,
+    gap: 12,
+  },
+  topicCardLeft: {
+    flex: 1,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+  },
+  topicIconWrap: {
+    width: 38,
+    height: 38,
+    borderRadius: 10,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  topicTitle: {
+    fontSize: 15,
+    fontWeight: '700',
+    marginBottom: 3,
+  },
+  topicMeta: {
+    fontSize: 12.5,
+    fontWeight: '500',
+  },
+  topicBackBar: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 8,
+    paddingVertical: 10,
+    paddingHorizontal: 14,
+    borderRadius: 10,
+    borderWidth: 1,
+    marginBottom: 6,
+  },
+  topicBackText: {
+    fontSize: 13.5,
+    fontWeight: '700',
+  },
+  topicBackTitle: {
+    flex: 1,
+    fontSize: 13.5,
+    fontWeight: '600',
   },
   emptyCard: {
     padding: 28,
