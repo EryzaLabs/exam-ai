@@ -87,6 +87,7 @@ export default function AdminAnalyticsScreen() {
 
   const m = data?.metrics || {};
   const c = data?.conversions || {};
+  const p = data?.platform || {};
 
   return (
     <AppShell maxWidth={960}>
@@ -136,6 +137,112 @@ export default function AdminAnalyticsScreen() {
           </Card>
         ) : (
           <>
+            {/* Live Platform & User Activity KPIs */}
+            <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 4 }}>
+              <Text style={[styles.sectionTitle, { color: colors.text }]}>
+                Live Platform Analytics
+              </Text>
+              <TouchableOpacity
+                onPress={() => router.push('/admin-reports' as any)}
+                style={[styles.refreshBtn, { backgroundColor: colors.surface, borderColor: colors.line }]}
+              >
+                <Text style={{ fontSize: 12.5, fontWeight: '600', color: colors.accent }}>
+                  Question Reports →
+                </Text>
+              </TouchableOpacity>
+            </View>
+
+            <View style={styles.kpiGrid}>
+              <Card style={styles.kpiCard}>
+                <Users size={16} color={colors.success} />
+                <Text style={[styles.kpiVal, { color: colors.text }]}>
+                  {p.activeUsers24h ?? 0}
+                </Text>
+                <Text style={[styles.kpiLbl, { color: colors.muted }]}>
+                  Active Users (24h) · 7d: {p.activeUsers7d ?? 0} · 30d: {p.activeUsers30d ?? 0}
+                </Text>
+              </Card>
+
+              <Card style={styles.kpiCard}>
+                <Users size={16} color={colors.accent} />
+                <Text style={[styles.kpiVal, { color: colors.text }]}>
+                  {p.totalUsers ?? 0}
+                </Text>
+                <Text style={[styles.kpiLbl, { color: colors.muted }]}>
+                  Registered Users · {p.activeSubscriptions ?? 0} Active Paid
+                </Text>
+              </Card>
+
+              <Card style={styles.kpiCard}>
+                <BarChart2 size={16} color={colors.accent} />
+                <Text style={[styles.kpiVal, { color: colors.text }]}>
+                  {p.uniqueTestTakers ?? 0}
+                </Text>
+                <Text style={[styles.kpiLbl, { color: colors.muted }]}>
+                  People Giving Tests ({p.testsInProgress ?? 0} in-progress now)
+                </Text>
+              </Card>
+
+              <Card style={styles.kpiCard}>
+                <TrendingUp size={16} color={colors.success} />
+                <Text style={[styles.kpiVal, { color: colors.text }]}>
+                  {p.totalTestAttempts ?? 0}
+                </Text>
+                <Text style={[styles.kpiLbl, { color: colors.muted }]}>
+                  Completed Tests ({p.testsToday ?? 0} today · Avg {p.averageAccuracy ?? '—'}%)
+                </Text>
+              </Card>
+            </View>
+
+            {/* Active Subscriptions by Plan */}
+            {Object.keys(p.subscriptionsByPlan || {}).length > 0 && (
+              <Card style={{ gap: 10 }}>
+                <Text style={[styles.sectionTitle, { color: colors.text }]}>
+                  Active Paid Subscriptions by Plan ({p.activeSubscriptions ?? 0} total)
+                </Text>
+                <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+                  {Object.entries(p.subscriptionsByPlan).map(([planId, count]: [string, any]) => (
+                    <View
+                      key={planId}
+                      style={{
+                        backgroundColor: colors.surface2,
+                        borderWidth: 1,
+                        borderColor: colors.line,
+                        borderRadius: 10,
+                        paddingHorizontal: 12,
+                        paddingVertical: 8,
+                      }}
+                    >
+                      <Text style={{ fontSize: 12, color: colors.muted }}>{planId}</Text>
+                      <Text style={{ fontSize: 16, fontWeight: '700', color: colors.text }}>{count}</Text>
+                    </View>
+                  ))}
+                </View>
+              </Card>
+            )}
+
+            {/* Top Attempted Tests */}
+            {(p.topTests || []).length > 0 && (
+              <Card style={{ gap: 10 }}>
+                <Text style={[styles.sectionTitle, { color: colors.text }]}>
+                  Most Attempted Tests
+                </Text>
+                {p.topTests.map((t: any) => (
+                  <View
+                    key={t.testId}
+                    style={[styles.funnelRow, { borderBottomColor: colors.line }]}
+                  >
+                    <Text style={{ fontSize: 13, color: colors.text, flex: 1, paddingRight: 10 }} numberOfLines={1}>
+                      {t.title}
+                    </Text>
+                    <Text style={{ fontSize: 13, fontWeight: '700', color: colors.accent }}>
+                      {t.attempts} attempts{t.avgAccuracy !== null ? ` · ${t.avgAccuracy}% avg` : ''}
+                    </Text>
+                  </View>
+                ))}
+              </Card>
+            )}
+
             {/* Top KPI Grid */}
             <View style={styles.kpiGrid}>
               <Card style={styles.kpiCard}>

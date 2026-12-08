@@ -112,6 +112,7 @@ export default function ProfileScreen() {
   const [profile, setProfile] = useState<UserProfile | null>(null);
   const [language, setLanguage] = useState<'English' | 'Hindi'>('English');
   const [referralStats, setReferralStats] = useState<ReferralStats | null>(null);
+  const [isAdminUser, setIsAdminUser] = useState(false);
 
   // Bookmarks
   const [bookmarks, setBookmarks] = useState<BookmarkItem[]>([]);
@@ -124,7 +125,18 @@ export default function ProfileScreen() {
       loadProfile();
       loadBookmarks();
       getReferralStats(user.uid).then(setReferralStats).catch(() => {});
+      auth.currentUser
+        ?.getIdToken()
+        .then((tok) =>
+          fetch(`${process.env.EXPO_PUBLIC_API_URL || 'https://astra-backend.eryzalabs.cloud/api'}/analytics/me`, {
+            headers: tok ? { Authorization: `Bearer ${tok}` } : {},
+          })
+        )
+        .then((r) => (r.ok ? r.json() : null))
+        .then((d) => setIsAdminUser(Boolean(d?.isAdmin)))
+        .catch(() => setIsAdminUser(false));
     } else {
+      setIsAdminUser(false);
       setLoading(false);
     }
   }, [user]);
@@ -673,6 +685,36 @@ export default function ProfileScreen() {
                 size="small"
                 onPress={() => shareReferralOnWhatsApp(referralStats.code)}
               />
+            </View>
+          </Card>
+        )}
+
+        {/* Admin Dashboard Shortcut (Admins Only) */}
+        {isAdminUser && (
+          <Card style={{ marginBottom: 16 }}>
+            <View style={styles.appearanceRow}>
+              <View style={{ flex: 1, marginRight: 12 }}>
+                <Text style={[styles.appearanceTitle, { color: colors.text }]}>
+                  Admin Dashboard
+                </Text>
+                <Text style={[styles.appearanceSub, { color: colors.muted }]}>
+                  Active users, test takers, revenue, UPI claims & question reports
+                </Text>
+              </View>
+              <View style={{ flexDirection: 'row', gap: 8 }}>
+                <Button
+                  label="Analytics"
+                  variant="primary"
+                  size="small"
+                  onPress={() => router.push('/admin-analytics' as any)}
+                />
+                <Button
+                  label="Reports"
+                  variant="secondary"
+                  size="small"
+                  onPress={() => router.push('/admin-reports' as any)}
+                />
+              </View>
             </View>
           </Card>
         )}
