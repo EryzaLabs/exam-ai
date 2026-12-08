@@ -173,6 +173,39 @@ exports.DAILY_NOTES_CATALOG = [
             durationMinutes: 75,
         },
     },
+    {
+        id: 'day5_ccs_ltc_1988',
+        day: 5,
+        title: 'Day 5: CCS (LTC) Rules, 1988 — Complete Rules 1–19',
+        chapter: 'Central Civil Services (Leave Travel Concession) Rules, 1988',
+        description: 'Complete bilingual notes & 40-question chapterwise mock covering Rules 1–19, DoPT Consolidated O.M. (30.04.2024), Vande Bharat / Tejas Rajdhani (14.01.2025), 3 ATAs, Special Dispensation till 25.09.2026, Advance & Leave Encashment.',
+        isFreePreview: false,
+        pdfs: [
+            {
+                id: 'day5_ltc_notes_en',
+                label: 'Day 5 Study Notes (English PDF)',
+                language: 'English',
+                filename: 'day5_ccs_ltc_rules_english.pdf',
+                pages: 4,
+                kind: 'notes',
+            },
+            {
+                id: 'day5_ltc_notes_hi',
+                label: 'Day 5 Study Notes (Hindi PDF)',
+                language: 'Hindi',
+                filename: 'day5_ccs_ltc_rules_hindi.pdf',
+                pages: 3,
+                kind: 'notes',
+            },
+        ],
+        mockTest: {
+            testId: 'notes_day5_ccs_ltc_rules_mock',
+            filename: 'notes_mocks/day5_ccs_ltc_rules_mock.json',
+            title: 'Day 5: CCS (LTC) Rules, 1988 • Chapterwise Mock (40 Qs)',
+            questionCount: 40,
+            durationMinutes: 45,
+        },
+    },
 ];
 // GET /api/notes - List daily notes PDFs & chapterwise mocks
 router.get('/', auth_1.optionalAuth, async (req, res) => {
