@@ -140,6 +140,39 @@ exports.DAILY_NOTES_CATALOG = [
             durationMinutes: 35,
         },
     },
+    {
+        id: 'day4_csmop_2022',
+        day: 4,
+        title: 'Day 4: Office Procedure & CSMOP 2022 (Noting & Drafting)',
+        chapter: 'Central Secretariat Manual of Office Procedure (16th Ed.)',
+        description: 'Complete 16-chapter notes in English & Hindi on CSMOP 2022 (16th Edition): dak/receipts, noting & drafting, 23 communication forms, file management, record retention (A/B/C), eOffice & security.',
+        isFreePreview: false,
+        pdfs: [
+            {
+                id: 'day4_csmop_notes_en',
+                label: 'Day 4 Study Notes (English PDF)',
+                language: 'English',
+                filename: 'day4_csmop_office_procedure_english.pdf',
+                pages: 19,
+                kind: 'notes',
+            },
+            {
+                id: 'day4_csmop_notes_hi',
+                label: 'Day 4 Study Notes (Hindi PDF)',
+                language: 'Hindi',
+                filename: 'day4_csmop_office_procedure_hindi.pdf',
+                pages: 17,
+                kind: 'notes',
+            },
+        ],
+        mockTest: {
+            testId: 'notes_day4_csmop_office_procedure_mock',
+            filename: 'notes_mocks/day4_csmop_office_procedure_mock.json',
+            title: 'Day 4: CSMOP & Office Procedure • Chapterwise Mock (30 Qs)',
+            questionCount: 30,
+            durationMinutes: 35,
+        },
+    },
 ];
 // GET /api/notes - List daily notes PDFs & chapterwise mocks
 router.get('/', auth_1.optionalAuth, async (req, res) => {
