@@ -168,9 +168,9 @@ exports.DAILY_NOTES_CATALOG = [
         mockTest: {
             testId: 'notes_day4_csmop_office_procedure_mock',
             filename: 'notes_mocks/day4_csmop_office_procedure_mock.json',
-            title: 'Day 4: CSMOP & Office Procedure • Chapterwise Mock (30 Qs)',
-            questionCount: 30,
-            durationMinutes: 35,
+            title: 'Day 4: CSMOP & Office Procedure • Chapterwise Mock (72 Qs)',
+            questionCount: 72,
+            durationMinutes: 75,
         },
     },
 ];
