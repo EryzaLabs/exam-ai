@@ -30,6 +30,7 @@ import Card from '@/components/chalkboard/Card';
 import Button from '@/components/chalkboard/Button';
 import Pill from '@/components/chalkboard/Pill';
 import LegalFooter from '@/components/chalkboard/LegalFooter';
+import WebPdfCanvasViewer from '@/components/WebPdfCanvasViewer';
 import { auth } from '@/services/firebaseConfig';
 
 const API_URL = process.env.EXPO_PUBLIC_API_URL || 'https://astra-backend.eryzalabs.cloud/api';
@@ -69,7 +70,8 @@ export default function DailyNotesScreen() {
   const [isExistingMockSubscriber, setIsExistingMockSubscriber] = useState(false);
   const [viewerVisible, setViewerVisible] = useState(false);
   const [viewerTitle, setViewerTitle] = useState('');
-  const [viewerBlobUrl, setViewerBlobUrl] = useState<string | null>(null);
+  const [viewerFilename, setViewerFilename] = useState('');
+  const [viewerPdfBytes, setViewerPdfBytes] = useState<Uint8Array | null>(null);
   const [pdfLoading, setPdfLoading] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
 
@@ -124,6 +126,7 @@ export default function DailyNotesScreen() {
 
     setPdfLoading(true);
     setViewerTitle(pdf.label);
+    setViewerFilename(pdf.filename);
     if (!download) {
       setViewerVisible(true);
     }
@@ -140,9 +143,9 @@ export default function DailyNotesScreen() {
       if (!res.ok) {
         throw new Error('Failed to load PDF');
       }
-      const blob = await res.blob();
-      const objUrl = URL.createObjectURL(blob);
       if (download) {
+        const blob = await res.blob();
+        const objUrl = URL.createObjectURL(blob);
         const a = document.createElement('a');
         a.href = objUrl;
         a.download = pdf.filename;
@@ -151,10 +154,8 @@ export default function DailyNotesScreen() {
         a.remove();
         setTimeout(() => URL.revokeObjectURL(objUrl), 5000);
       } else {
-        setViewerBlobUrl((prev) => {
-          if (prev) URL.revokeObjectURL(prev);
-          return objUrl;
-        });
+        const buf = await res.arrayBuffer();
+        setViewerPdfBytes(new Uint8Array(buf));
       }
     } catch (e: any) {
       setViewerVisible(false);
@@ -164,12 +165,22 @@ export default function DailyNotesScreen() {
     }
   };
 
+  const handleDownloadActivePdf = () => {
+    if (Platform.OS !== 'web' || !viewerPdfBytes) return;
+    const blob = new Blob([viewerPdfBytes.slice()], { type: 'application/pdf' });
+    const objUrl = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = objUrl;
+    a.download = viewerFilename || 'study-notes.pdf';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(objUrl), 5000);
+  };
+
   const handleCloseViewer = () => {
     setViewerVisible(false);
-    if (Platform.OS === 'web' && viewerBlobUrl) {
-      URL.revokeObjectURL(viewerBlobUrl);
-      setViewerBlobUrl(null);
-    }
+    setViewerPdfBytes(null);
   };
 
   const handleStartMock = (entry: DailyNoteEntry) => {
@@ -399,12 +410,12 @@ export default function DailyNotesScreen() {
               <ActivityIndicator size="large" color={colors.accent} />
               <Text style={{ marginTop: 10, color: colors.muted }}>Opening study PDF...</Text>
             </View>
-          ) : viewerBlobUrl && Platform.OS === 'web' ? (
+          ) : viewerPdfBytes && Platform.OS === 'web' ? (
             <View style={{ flex: 1 }}>
-              <iframe
-                src={viewerBlobUrl}
-                title={viewerTitle}
-                style={{ width: '100%', height: '100%', border: 'none', flex: 1 } as any}
+              <WebPdfCanvasViewer
+                data={viewerPdfBytes}
+                filename={viewerFilename}
+                onDownload={handleDownloadActivePdf}
               />
               {!hasNotesAccess && (
                 <View
