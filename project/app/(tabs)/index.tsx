@@ -319,8 +319,8 @@ export default function HomeScreen() {
   const hasPastAttempts = testHistory.length > 0;
   const hasActiveResume = activeTests.length > 0;
   const currentExamInfo = EXAMS[examMode] || EXAMS.upsc;
-  const activeSeriesPrice = examMode === 'pgt' || examMode === 'tgt' ? 199 : 49;
-  const activeSeriesOriginal = examMode === 'pgt' || examMode === 'tgt' ? 999 : 199;
+  const activeSeriesPrice = examMode === 'pgt' || examMode === 'tgt' ? 199 : 99;
+  const activeSeriesOriginal = examMode === 'pgt' || examMode === 'tgt' ? 999 : 299;
 
   const renderSuggestedPapers = (heading: string) => {
     if (suggestedPapers.length === 0) return null;
@@ -503,7 +503,7 @@ export default function HomeScreen() {
                     seriesName={
                       examMode === 'pgt' || examMode === 'tgt'
                         ? `${currentExamInfo.shortName} Complete Pass 2026`
-                        : `${currentExamInfo.shortName} Plans — Starting ₹49`
+                        : `${currentExamInfo.shortName} Plans — Starting ₹79`
                     }
                     description={currentExamInfo.tagline}
                     originalPrice={activeSeriesOriginal}
@@ -518,14 +518,14 @@ export default function HomeScreen() {
                     ctaLabel={
                       examMode === 'pgt' || examMode === 'tgt'
                         ? undefined
-                        : 'View all plans (from ₹49)'
+                        : 'View all plans (from ₹79)'
                     }
                     onPressUnlock={() => router.push('/premium' as any)}
                     features={[
-                      'Daily Study PDFs & Chapterwise Mocks (from ₹49)',
-                      'All 150+ Full-length CBT mocks & Topic tests (₹99 Combo)',
-                      'Daily Video Lectures & Bilingual Explanations (₹199 Pro)',
-                      'Lifetime Access with no renewal if exam postpones (₹299)',
+                      'All 150+ Full-length CBT mocks (₹79 Mocks Pass)',
+                      'Daily Study PDFs & Chapterwise Mocks (₹99 Notes Pass)',
+                      'Both Mocks + Daily PDFs Combo (₹149 Combo)',
+                      'Video Lectures (₹299 Pro) or Lifetime (₹399)',
                     ]}
                   />
                 )}
@@ -799,7 +799,7 @@ export default function HomeScreen() {
                       seriesName={
                         examMode === 'pgt' || examMode === 'tgt'
                           ? `${currentExamInfo.shortName} Complete Pass`
-                          : `${currentExamInfo.shortName} Plans — Starting ₹49`
+                          : `${currentExamInfo.shortName} Plans — Starting ₹79`
                       }
                       description="Get complete access to Daily PDFs, full-length mocks, solved previous papers, and video lectures."
                       originalPrice={activeSeriesOriginal}
@@ -814,7 +814,7 @@ export default function HomeScreen() {
                       ctaLabel={
                         examMode === 'pgt' || examMode === 'tgt'
                           ? undefined
-                          : 'View all plans (from ₹49)'
+                          : 'View all plans (from ₹79)'
                       }
                       onPressUnlock={() => router.push('/premium' as any)}
                       features={[

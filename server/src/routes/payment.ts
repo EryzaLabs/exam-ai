@@ -124,8 +124,8 @@ export const SUBSCRIPTION_PLANS: Record<string, SubscriptionPlan> = {
     id: 'notes_monthly',
     name: 'Daily PDFs & Chapterwise Mocks',
     tagline: 'Daily Study Notes PDFs + Chapterwise Mock Tests',
-    price: 49,
-    originalPrice: 149,
+    price: 99,
+    originalPrice: 299,
     durationLabel: '30 Days',
     periodDays: 30,
     badge: 'Notes + Chapterwise',
@@ -134,8 +134,8 @@ export const SUBSCRIPTION_PLANS: Record<string, SubscriptionPlan> = {
     id: 'mocks_monthly',
     name: 'All Mock Tests Monthly Pass',
     tagline: 'All 150+ Full Mocks, Topic Tests & Previous Year Papers',
-    price: 49,
-    originalPrice: 199,
+    price: 79,
+    originalPrice: 249,
     durationLabel: '30 Days',
     periodDays: 30,
     badge: 'All Mocks Only',
@@ -144,8 +144,8 @@ export const SUBSCRIPTION_PLANS: Record<string, SubscriptionPlan> = {
     id: 'combo_monthly',
     name: 'All Mocks + Daily PDFs Combo',
     tagline: 'All Full Mocks + Daily Notes PDFs & Chapterwise Mocks',
-    price: 99,
-    originalPrice: 299,
+    price: 149,
+    originalPrice: 499,
     durationLabel: '30 Days',
     periodDays: 30,
     badge: 'Best Monthly Combo',
@@ -154,8 +154,8 @@ export const SUBSCRIPTION_PLANS: Record<string, SubscriptionPlan> = {
     id: 'monthly',
     name: 'Pro Monthly + Video Lectures',
     tagline: 'All Mocks + Daily PDFs + Daily Video Lectures',
-    price: 199,
-    originalPrice: 499,
+    price: 299,
+    originalPrice: 699,
     durationLabel: '30 Days',
     periodDays: 30,
     badge: 'With Video Lectures',
@@ -165,8 +165,8 @@ export const SUBSCRIPTION_PLANS: Record<string, SubscriptionPlan> = {
     id: 'lifetime',
     name: 'Complete App Lifetime Pass',
     tagline: 'Forever Complete App Access · Never Pay Again',
-    price: 299,
-    originalPrice: 1499,
+    price: 399,
+    originalPrice: 999,
     durationLabel: 'Forever',
     periodDays: 36500,
     badge: 'LIFETIME · BEST VALUE',
@@ -181,10 +181,11 @@ export function resolvePlanAndPeriod(planId?: string, amount?: number): { plan: 
   }
   const amt = Math.round(Number(amount) || 0);
   if (amt === 9) return { plan: SUBSCRIPTION_PLANS.daily, periodDays: 1 };
-  if (amt === 49) return { plan: SUBSCRIPTION_PLANS.notes_monthly, periodDays: 30 };
-  if (amt === 99) return { plan: SUBSCRIPTION_PLANS.combo_monthly, periodDays: 30 };
-  if (amt === 199) return { plan: SUBSCRIPTION_PLANS.monthly, periodDays: 30 };
-  if (amt === 299 || amt === 499) return { plan: SUBSCRIPTION_PLANS.lifetime, periodDays: 36500 };
+  if (amt === 79) return { plan: SUBSCRIPTION_PLANS.mocks_monthly, periodDays: 30 };
+  if (amt === 99) return { plan: SUBSCRIPTION_PLANS.notes_monthly, periodDays: 30 };
+  if (amt === 149) return { plan: SUBSCRIPTION_PLANS.combo_monthly, periodDays: 30 };
+  if (amt === 299) return { plan: SUBSCRIPTION_PLANS.monthly, periodDays: 30 };
+  if (amt === 399 || amt === 499) return { plan: SUBSCRIPTION_PLANS.lifetime, periodDays: 36500 };
   return { plan: SUBSCRIPTION_PLANS.lifetime, periodDays: 36500 };
 }
 
