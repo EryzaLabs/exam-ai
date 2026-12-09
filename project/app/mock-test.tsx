@@ -645,8 +645,11 @@ export default function MockTestScreen() {
             const isDsssb =
               (params.filename as string || '').includes('tgt_pgt') ||
               (test?.id || '').includes('tgt_pgt');
-            const defaultPos = isTopic ? 2.0 : isDsssb ? 1.0 : 2.5;
-            const defaultNeg = isTopic ? 0.67 : isDsssb ? 0.25 : 0.833;
+            const isUpessc =
+              (params.filename as string || '').includes('upessc_') ||
+              (test?.id || '').includes('upessc_');
+            const defaultPos = isUpessc ? 3.0 : isTopic ? 2.0 : isDsssb ? 1.0 : 2.5;
+            const defaultNeg = isUpessc ? 1.0 : isTopic ? 0.67 : isDsssb ? 0.25 : 0.833;
             const pos = q.marks?.positive ?? defaultPos;
             const neg = q.marks?.negative ?? defaultNeg;
 

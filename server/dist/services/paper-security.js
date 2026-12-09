@@ -203,8 +203,10 @@ function gradeSubmittedPaper(params) {
     const { paperData, filename, answers, timeTakenSeconds = 0 } = params;
     const isTopic = filename.includes('topic_wise');
     const isDsssb = filename.includes('tgt_pgt');
-    const defaultPos = isTopic ? 2.0 : isDsssb ? 1.0 : 2.5;
-    const defaultNeg = isTopic ? 0.67 : isDsssb ? 0.25 : 0.833;
+    const isUpessc = (filename.startsWith('uppsc/') && !filename.includes('uppcs_prelims')) ||
+        paperData?.examBoard === 'UPESSC';
+    const defaultPos = isUpessc ? 3.0 : isTopic ? 2.0 : isDsssb ? 1.0 : 2.5;
+    const defaultNeg = isUpessc ? 1.0 : isTopic ? 0.67 : isDsssb ? 0.25 : 0.833;
     const sections = [];
     const seenIds = new Set();
     if (Array.isArray(paperData?.sections) && paperData.sections.length > 0) {
@@ -256,10 +258,14 @@ function gradeSubmittedPaper(params) {
                 : correctOpt?.value || correctOpt?.prompt || '';
             const pos = q.posMarks !== undefined && q.posMarks !== null && Number.isFinite(Number(q.posMarks))
                 ? Number(q.posMarks)
-                : defaultPos;
+                : q.marks?.positive !== undefined && Number.isFinite(Number(q.marks.positive))
+                    ? Number(q.marks.positive)
+                    : defaultPos;
             const neg = q.negMarks !== undefined && q.negMarks !== null && Number.isFinite(Number(q.negMarks))
                 ? Number(q.negMarks)
-                : defaultNeg;
+                : q.marks?.negative !== undefined && Number.isFinite(Number(q.marks.negative))
+                    ? Number(q.marks.negative)
+                    : defaultNeg;
             totalMarks += pos;
             sStat.maxScore += pos;
             questionLookup.set(qId, {
