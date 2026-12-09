@@ -7,6 +7,7 @@ import {
   TouchableOpacity,
   ActivityIndicator,
   Platform,
+  Modal,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useLocalSearchParams, router } from 'expo-router';
@@ -29,6 +30,8 @@ import {
   BarChart2,
   Share2,
   Globe,
+  X,
+  Check,
 } from 'lucide-react-native';
 import { shareScoreOnWhatsApp } from '@/utils/whatsapp-share';
 import SSCCGLService, {
@@ -91,6 +94,16 @@ export default function TestResultScreen() {
   const [reviewLang, setReviewLang] = useState<'english' | 'hindi'>(
     testLanguage === 'hindi' ? 'hindi' : 'english'
   );
+  const [showSubModal, setShowSubModal] = useState(false);
+  const subModalTriggeredRef = React.useRef(false);
+
+  useEffect(() => {
+    if (!loading && result && !isSubscribed && !subModalTriggeredRef.current) {
+      subModalTriggeredRef.current = true;
+      const timer = setTimeout(() => setShowSubModal(true), 900);
+      return () => clearTimeout(timer);
+    }
+  }, [loading, result, isSubscribed]);
 
   // Load analytics & paper
   useEffect(() => {
@@ -1162,6 +1175,102 @@ export default function TestResultScreen() {
           />
         )}
       </ScrollView>
+
+      {/* Post-Test Subscription Popup Modal */}
+      <Modal
+        visible={showSubModal}
+        transparent
+        animationType="fade"
+        onRequestClose={() => setShowSubModal(false)}
+      >
+        <View
+          style={{
+            flex: 1,
+            backgroundColor: 'rgba(0,0,0,0.62)',
+            justifyContent: 'center',
+            alignItems: 'center',
+            padding: 20,
+          }}
+        >
+          <View
+            style={{
+              width: '100%',
+              maxWidth: 420,
+              backgroundColor: colors.surface,
+              borderRadius: 18,
+              padding: 22,
+              borderWidth: 1.5,
+              borderColor: colors.accent,
+            }}
+          >
+            <TouchableOpacity
+              onPress={() => setShowSubModal(false)}
+              style={{
+                position: 'absolute',
+                top: 14,
+                right: 14,
+                padding: 6,
+                borderRadius: 20,
+                backgroundColor: colors.surface2,
+              }}
+              accessibilityLabel="Close subscription popup"
+            >
+              <X size={18} color={colors.muted} />
+            </TouchableOpacity>
+
+            <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginBottom: 8 }}>
+              <Sparkles size={20} color={colors.accent} />
+              <Text style={{ fontSize: 12, fontWeight: '800', color: colors.accent, letterSpacing: 0.6 }}>
+                LIMITED OFFER • EXAM PREP UNLOCK
+              </Text>
+            </View>
+
+            <Text style={{ fontSize: 20, fontWeight: '800', color: colors.text, marginBottom: 8 }}>
+              Unlock 1,000+ Mock Tests & Daily Notes
+            </Text>
+
+            <Text style={{ fontSize: 13.5, color: colors.muted, lineHeight: 20, marginBottom: 14 }}>
+              Great job completing the test! Subscribe at a minimal fee to unlock full-length UPESSC / Principal / TGT / PGT mocks, topic-wise tests, and daily revision notes.
+            </Text>
+
+            <View style={{ gap: 8, marginBottom: 18 }}>
+              {[
+                '1,000+ Full-Length & Topic-Wise Bilingual Mock Tests',
+                'Daily Exam Notes, Current Affairs & High-Priority PDFs',
+                'Detailed Solutions, Rank Analytics & Unlimited Retakes',
+                'Minimal Plans: ₹79/mo (Mocks) • ₹149/mo (Notes + Mocks) • ₹399 Lifetime',
+              ].map((feat, i) => (
+                <View key={i} style={{ flexDirection: 'row', alignItems: 'flex-start', gap: 8 }}>
+                  <Check size={16} color={colors.success} style={{ marginTop: 2 }} />
+                  <Text style={{ fontSize: 13, color: colors.text, flex: 1, lineHeight: 18 }}>
+                    {feat}
+                  </Text>
+                </View>
+              ))}
+            </View>
+
+            <Button
+              title="Subscribe Now — Starting ₹79/mo"
+              variant="primary"
+              size="lg"
+              onPress={() => {
+                setShowSubModal(false);
+                router.push({ pathname: '/premium', params: { plan: 'combo_monthly' } } as any);
+              }}
+              style={{ marginBottom: 10 }}
+            />
+
+            <TouchableOpacity
+              onPress={() => setShowSubModal(false)}
+              style={{ alignItems: 'center', paddingVertical: 8 }}
+            >
+              <Text style={{ fontSize: 13, fontWeight: '600', color: colors.muted }}>
+                Review My Answers First
+              </Text>
+            </TouchableOpacity>
+          </View>
+        </View>
+      </Modal>
     </AppShell>
   );
 }
