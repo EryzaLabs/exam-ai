@@ -425,6 +425,7 @@ export default function PremiumScreen() {
   };
 
   const handlePurchase = async (useRazorpayQr = false) => {
+    preferQrRef.current = useRazorpayQr;
     if (!user) {
       requireAuth(() => {}, {
         title: 'Sign in to unlock Premium',
@@ -509,7 +510,7 @@ export default function PremiumScreen() {
       amount: finalAmount,
     }).catch(() => {});
 
-    const payRunner = useRazorpayQr ? initiateRazorpayQrPayment : initiatePayment;
+    const payRunner = preferQrRef.current ? initiateRazorpayQrPayment : initiatePayment;
     payRunner(
       async () => {
         try {
