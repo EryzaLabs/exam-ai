@@ -26,6 +26,7 @@ export interface CouponDefinition {
     description: string;
     active: boolean;
     maxUsers?: number;
+    allowedPlanIds?: string[];
 }
 export declare const COUPONS: Record<string, CouponDefinition>;
 export declare const calculateDiscount: (coupon: CouponDefinition, basePrice?: number) => {

@@ -234,7 +234,22 @@ exports.COUPONS = {
         active: true,
         maxUsers: 99,
     },
+    'SAVE50': {
+        code: 'SAVE50',
+        discountType: 'flat',
+        value: 50,
+        description: 'Flat ₹50 OFF • Pro Monthly ₹299 → ₹249',
+        active: true,
+        allowedPlanIds: ['monthly'],
+    },
 };
+function isCouponValidForPlan(coupon, planId) {
+    if (!coupon.allowedPlanIds || coupon.allowedPlanIds.length === 0)
+        return true;
+    if (!planId)
+        return false;
+    return coupon.allowedPlanIds.includes(planId.toLowerCase());
+}
 function getCouponExhaustedMessage(coupon) {
     if (coupon.code === 'CRACKIT49') {
         return 'CRACKIT49 limit reached (first 49 users only). Use CRACKIT99 for ₹99!';
@@ -307,6 +322,9 @@ router.post('/create-order', auth_1.optionalAuth, async (req, res) => {
             const coupon = exports.COUPONS[cleanCoupon];
             if (!coupon || !coupon.active || !isCouponAllowedInEnv(cleanCoupon, env)) {
                 return res.status(400).json({ error: 'Invalid or unavailable coupon code' });
+            }
+            if (!isCouponValidForPlan(coupon, plan.id)) {
+                return res.status(400).json({ error: `Coupon ${coupon.code} is only valid on the ₹299 Pro Monthly plan` });
             }
             if (!(0, payment_ledger_1.isCouponQuotaAvailable)(coupon.code, coupon.maxUsers, requestedUid || req.authUid)) {
                 return res.status(400).json({ error: getCouponExhaustedMessage(coupon) });
@@ -632,11 +650,18 @@ router.post('/validate-coupon', (req, res) => {
             return res.status(400).json({ valid: false, error: getCouponExhaustedMessage(coupon) });
         }
         const { amount, plan_id } = req.body;
+        const resolvedPlanId = plan_id ? String(plan_id).toLowerCase() : undefined;
+        if (!isCouponValidForPlan(coupon, resolvedPlanId)) {
+            return res.status(400).json({
+                valid: false,
+                error: `Coupon ${coupon.code} is only valid on the ₹299 Pro Monthly plan`,
+            });
+        }
         let basePrice = 499;
         if (amount)
             basePrice = Number(amount);
-        else if (plan_id && exports.SUBSCRIPTION_PLANS[String(plan_id).toLowerCase()]) {
-            basePrice = exports.SUBSCRIPTION_PLANS[String(plan_id).toLowerCase()].price;
+        else if (resolvedPlanId && exports.SUBSCRIPTION_PLANS[resolvedPlanId]) {
+            basePrice = exports.SUBSCRIPTION_PLANS[resolvedPlanId].price;
         }
         const { discountAmount, finalAmount, isFree } = (0, exports.calculateDiscount)(coupon, basePrice);
         return res.json({
@@ -679,6 +704,12 @@ router.post('/redeem-coupon', auth_1.optionalAuth, async (req, res) => {
             return res.status(404).json({ success: false, error: 'Invalid or expired coupon code' });
         }
         const { plan, periodDays } = resolvePlanAndPeriod(plan_id, 499);
+        if (!isCouponValidForPlan(coupon, plan.id)) {
+            return res.status(400).json({
+                success: false,
+                error: `Coupon ${coupon.code} is only valid on the ₹299 Pro Monthly plan`,
+            });
+        }
         const { discountAmount, finalAmount, isFree } = (0, exports.calculateDiscount)(coupon, plan.price);
         if (isFree) {
             // 100% Free VIP activation directly in Firestore via Admin SDK
@@ -1001,6 +1032,9 @@ router.post('/manual-claim', auth_1.optionalAuth, async (req, res) => {
             if (!coupon || !coupon.active || !isCouponAllowedInEnv(cleanCoupon, env)) {
                 return res.status(400).json({ error: 'Invalid or unavailable coupon code' });
             }
+            if (!isCouponValidForPlan(coupon, plan.id)) {
+                return res.status(400).json({ error: `Coupon ${coupon.code} is only valid on the ₹299 Pro Monthly plan` });
+            }
             if (!(0, payment_ledger_1.isCouponQuotaAvailable)(coupon.code, coupon.maxUsers, targetUid)) {
                 return res.status(400).json({ error: getCouponExhaustedMessage(coupon) });
             }
@@ -1153,6 +1187,9 @@ const razorpayCreateOrderHandler = async (req, res) => {
                 const coupon = exports.COUPONS[cleanCoupon];
                 if (!coupon || !coupon.active || !isCouponAllowedInEnv(cleanCoupon, env)) {
                     return res.status(400).json({ error: 'Invalid or unavailable coupon code' });
+                }
+                if (!isCouponValidForPlan(coupon, plan.id)) {
+                    return res.status(400).json({ error: `Coupon ${coupon.code} is only valid on the ₹299 Pro Monthly plan` });
                 }
                 if (!(0, payment_ledger_1.isCouponQuotaAvailable)(coupon.code, coupon.maxUsers, requestedUid || req.authUid)) {
                     return res.status(400).json({ error: getCouponExhaustedMessage(coupon) });
