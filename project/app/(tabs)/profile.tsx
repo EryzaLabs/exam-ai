@@ -76,7 +76,7 @@ const DEFAULT_SERIES = [
   },
   {
     id: 'up-principal',
-    name: 'UP Principal & Headmaster',
+    name: 'UPESSC Exam',
     testsCount: 150,
     unit: 'Full Mock Tests (950+ Topic Tests)',
     price: '₹199',
@@ -172,7 +172,7 @@ export default function ProfileScreen() {
           },
           {
             id: 'up-principal',
-            name: 'UP Principal & Headmaster',
+            name: 'UPESSC Exam',
             testsCount: upscCount,
             unit: 'Full Mock Tests (950+ Topic Tests)',
             price: '₹199',

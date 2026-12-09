@@ -158,7 +158,8 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
           p.series === 'uppsc' ||
           p.filename?.includes('uppsc') ||
           p.title?.toLowerCase().includes('up principal') ||
-          p.title?.toLowerCase().includes('up headmaster')
+          p.title?.toLowerCase().includes('up headmaster') ||
+          p.title?.toLowerCase().includes('upessc')
         );
       }
       if (examMode === 'upsc') {

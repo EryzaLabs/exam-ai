@@ -23,7 +23,7 @@ export default function ExamSwitcher() {
   const examOptions: { id: ExamTarget; title: string; short: string; compact: string }[] = [
     { id: 'all', title: 'All Teaching Exams', short: 'All Exams', compact: 'All' },
     { id: 'upsc', title: 'UPSC Principal & Vice-Principal', short: 'UPSC Principal', compact: 'UPSC' },
-    { id: 'uppsc', title: 'UP Principal & Headmaster', short: 'UP Principal', compact: 'UP Prin' },
+    { id: 'uppsc', title: 'UPESSC Exam (Principal & Headmaster)', short: 'UPESSC Exam', compact: 'UPESSC' },
     { id: 'tgt', title: 'DSSSB TGT (Trained Graduate Teacher)', short: 'DSSSB TGT', compact: 'TGT' },
     { id: 'pgt', title: 'DSSSB PGT (Post Graduate Teacher)', short: 'DSSSB PGT', compact: 'PGT' },
   ];

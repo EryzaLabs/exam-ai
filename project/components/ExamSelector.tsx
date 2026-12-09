@@ -17,7 +17,7 @@ export default function ExamSelector({ compact = false, showTagline = false, sty
   const options: { id: ExamTarget; label: string; icon: any }[] = [
     { id: 'all', label: 'All Exams', icon: Sparkles },
     { id: 'upsc', label: 'UPSC Principal', icon: Building2 },
-    { id: 'uppsc', label: 'UP Principal', icon: GraduationCap },
+    { id: 'uppsc', label: 'UPESSC Exam', icon: GraduationCap },
     { id: 'tgt', label: 'TGT Series', icon: BookOpen },
     { id: 'pgt', label: 'PGT Series', icon: Award },
   ];

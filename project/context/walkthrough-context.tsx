@@ -42,11 +42,11 @@ export const HOME_WALKTHROUGH_STEPS: WalkthroughStepConfig[] = [
       hi: 'अपनी परीक्षा चुनें (Exam Switcher)',
     },
     description: {
-      en: 'Tap here anytime to switch between UPSC Principal, UP Principal, DSSSB TGT, or PGT. All mocks, topic sets, and analytics adapt to your selection.',
-      hi: 'UPSC Principal, UP Principal, DSSSB TGT या PGT के बीच बदलने के लिए यहाँ टैप करें। आपके सभी मॉक टेस्ट, टॉपिक सेट और एनालिटिक्स चुनी गई परीक्षा के अनुसार बदल जाएंगे।',
+      en: 'Tap here anytime to switch between UPSC Principal, UPESSC Exam, DSSSB TGT, or PGT. All mocks, topic sets, and analytics adapt to your selection.',
+      hi: 'UPSC Principal, UPESSC Exam, DSSSB TGT या PGT के बीच बदलने के लिए यहाँ टैप करें। आपके सभी मॉक टेस्ट, टॉपिक सेट और एनालिटिक्स चुनी गई परीक्षा के अनुसार बदल जाएंगे।',
     },
     voiceScript: {
-      en: "Namaste! I am Vidya, your AI study partner. Let's take a quick tour. First, look at the Exam Switcher at the top. You can tap here anytime to switch between UPSC Principal, UP Principal, TGT, or PGT.",
+      en: "Namaste! I am Vidya, your AI study partner. Let's take a quick tour. First, look at the Exam Switcher at the top. You can tap here anytime to switch between UPSC Principal, UPESSC Exam, TGT, or PGT.",
       hi: 'नमस्ते! मैं विद्या हूँ, आपकी एआई स्टडी पार्टनर। आइए ऐप का एक छोटा टूर देखते हैं। सबसे पहले ऊपर एग्जाम स्विचर देखें। यहाँ टैप करके आप कभी भी यूपीएससी प्रिंसिपल, यूपी प्रिंसिपल, टीजीटी या पीजीटी चुन सकते हैं।',
     },
     tip: {
@@ -145,11 +145,11 @@ export const GUEST_WALKTHROUGH_STEPS: WalkthroughStepConfig[] = [
       hi: 'कभी भी परीक्षा बदलें',
     },
     description: {
-      en: 'Want to explore another teaching or principal exam? Tap here to switch between UPSC, UPPSC, DSSSB TGT, and PGT.',
-      hi: 'किसी दूसरी परीक्षा की तैयारी देखनी है? UPSC, UPPSC, DSSSB TGT और PGT के बीच बदलने के लिए यहाँ टैप करें।',
+      en: 'Want to explore another teaching or principal exam? Tap here to switch between UPSC, UPESSC Exam, DSSSB TGT, and PGT.',
+      hi: 'किसी दूसरी परीक्षा की तैयारी देखनी है? UPSC, UPESSC Exam, DSSSB TGT और PGT के बीच बदलने के लिए यहाँ टैप करें।',
     },
     voiceScript: {
-      en: 'Namaste! I am Vidya, your AI study partner. You can tap Change Exam here anytime to switch between UPSC Principal, UP Principal, TGT, and PGT.',
+      en: 'Namaste! I am Vidya, your AI study partner. You can tap Change Exam here anytime to switch between UPSC Principal, UPESSC Exam, TGT, and PGT.',
       hi: 'नमस्ते! मैं विद्या हूँ, आपकी एआई स्टडी पार्टनर। आप यहाँ चेंज एग्जाम पर टैप करके कभी भी अपनी परीक्षा बदल सकते हैं।',
     },
   },

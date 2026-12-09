@@ -48,9 +48,9 @@ function DynamicWebTitle() {
       pageDescription =
         'Prepare for the UPSC Principal Examination with focused CBT mock tests covering CCS Rules, GFR 2017, DSEA 1973, RTE, NEP 2020, and school leadership. Try 2 free tests.';
     } else if (pathname.startsWith('/exam/uppsc')) {
-      pageTitle = 'UP Principal & Headmaster CBT Mock Tests | Astra Exam AI';
+      pageTitle = 'UPESSC Exam (Principal & Headmaster) CBT Mock Tests | Astra Exam AI';
       pageDescription =
-        'Practice UP Principal & Headmaster CBT mock tests and bilingual topic sets covering school administration, education policy, and service rules.';
+        'Practice UPESSC Exam (UP Principal & Headmaster) CBT mock tests and bilingual topic sets covering UP Education Acts, service rules, and leadership.';
     } else if (pathname.startsWith('/exam/tgt')) {
       pageTitle = 'DSSSB TGT Solved Previous-Year Papers & CBT Mocks | Astra Exam AI';
       pageDescription =

@@ -36,10 +36,10 @@ export const EXAM_CARDS: ExamCardItem[] = [
   },
   {
     id: 'uppsc',
-    title: 'UP Principal and Headmaster',
-    tagline: 'Uttar Pradesh Principal & Headmaster Recruitment',
-    descriptor: '120 questions · 300 marks · 120 mins',
-    badge: '2 free tests',
+    title: 'UPESSC Exam',
+    tagline: 'UPESSC Principal, Headmaster & Vice Principal 2026',
+    descriptor: '60–150 questions · UPESSC Syllabus · Bilingual',
+    badge: 'Free mock included',
     iconName: 'uppsc',
   },
   {

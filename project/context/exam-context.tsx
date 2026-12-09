@@ -21,7 +21,7 @@ export const EXAMS: Record<ExamTarget, ExamInfo> = {
   all: {
     id: 'all',
     shortName: 'All Teaching Exams',
-    fullName: 'UPSC Principal, UP Principal, TGT & PGT 2026',
+    fullName: 'UPSC Principal, UPESSC Exam, TGT & PGT 2026',
     tagline: 'Comprehensive CBT Mocks, Solved PYQs & Topic Tests across All Vacancies',
     badge: 'ALL-ACCESS PASS 2026',
     pillLabel: '✨ All Exams',
@@ -36,11 +36,11 @@ export const EXAMS: Record<ExamTarget, ExamInfo> = {
   },
   uppsc: {
     id: 'uppsc',
-    shortName: 'UP Principal',
-    fullName: 'UP Principal Exam 2026 (UPPSC / Education Dept)',
-    tagline: 'Uttar Pradesh Principal & Headmaster Recruitment 2026',
-    badge: 'UP PRINCIPAL 2026',
-    pillLabel: '🏫 UP Principal',
+    shortName: 'UPESSC Exam',
+    fullName: 'UPESSC Exam 2026 (Principal, Headmaster & Vice Principal)',
+    tagline: 'Uttar Pradesh Education Service Selection Commission (UPESSC) 2026',
+    badge: 'UPESSC EXAM 2026',
+    pillLabel: '🏫 UPESSC Exam',
   },
   tgt: {
     id: 'tgt',
@@ -105,12 +105,12 @@ export function ExamProvider({ children }: { children: React.ReactNode }) {
   const formatTestTitle = (title: string, filename: string): string => {
     if (!filename) {
       if (title) {
-        if (examMode === 'uppsc') return title.replace(/UPSC Principal/gi, 'UP Principal');
+        if (examMode === 'uppsc') return title.replace(/UPSC Principal/gi, 'UPESSC Exam');
         if (examMode === 'tgt') return title.replace(/UPSC Principal/gi, 'TGT');
         if (examMode === 'pgt') return title.replace(/UPSC Principal/gi, 'PGT');
         if (examMode === 'all') return title;
       }
-      return title || (examMode === 'uppsc' ? 'UP Principal Test' : examMode === 'tgt' ? 'TGT Official Paper' : examMode === 'pgt' ? 'PGT Official Paper' : 'Exam Test');
+      return title || (examMode === 'uppsc' ? 'UPESSC Exam Test' : examMode === 'tgt' ? 'TGT Official Paper' : examMode === 'pgt' ? 'PGT Official Paper' : 'Exam Test');
     }
 
     if (filename.includes('tgt_pgt/') || filename.includes('tgt/') || filename.includes('pgt/')) {
@@ -124,7 +124,7 @@ export function ExamProvider({ children }: { children: React.ReactNode }) {
       const padded = num < 10 ? `0${num}` : `${num}`;
 
       if (examMode === 'uppsc') {
-        return `UP Principal Full Mock Test ${padded} • Complete CBT Exam`;
+        return `UPESSC Exam Full Mock Test ${padded} • Complete CBT Exam`;
       }
       if (examMode === 'tgt') {
         return `TGT Comprehensive Test ${padded} • Official Paper`;
@@ -148,7 +148,7 @@ export function ExamProvider({ children }: { children: React.ReactNode }) {
         const cleanName = formatTopicDisplayName(slug);
 
         if (examMode === 'uppsc') {
-          return `${cleanName} • UP Principal Set ${paddedPart}`;
+          return `${cleanName} • UPESSC Set ${paddedPart}`;
         }
         if (examMode === 'tgt') {
           return `${cleanName} • TGT Practice Set ${paddedPart}`;

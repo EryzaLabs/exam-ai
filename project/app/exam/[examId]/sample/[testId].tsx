@@ -42,7 +42,7 @@ export default function SampleTestScreen() {
     examId === 'upsc'
       ? 'UPSC Principal'
       : examId === 'uppsc'
-      ? 'UP Principal'
+      ? 'UPESSC Exam'
       : examId === 'tgt'
       ? 'DSSSB TGT'
       : 'DSSSB PGT';
