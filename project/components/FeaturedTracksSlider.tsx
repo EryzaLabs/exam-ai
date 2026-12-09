@@ -85,7 +85,7 @@ const FEATURED_ITEMS: FeaturedTrackItem[] = [
     id: 'uppsc-principal',
     examTarget: 'uppsc',
     badge: '🏫 UPESSC EXAM 2026',
-    title: 'UPESSC Exam Series (Principal & Headmaster)',
+    title: 'UPESSC Exam (Principal, HM, VP, TGT & PGT)',
     subtitle: 'Aligned with UPESSC syllabus: UP Education Acts, service rules, financial administration & leadership',
     metrics: 'UPESSC Syllabus Aligned',
     perks: ['Admin & Service Rules', 'Full CBT Mocks', 'State Rank Analytics'],

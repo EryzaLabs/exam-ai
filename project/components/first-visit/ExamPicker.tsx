@@ -37,8 +37,8 @@ export const EXAM_CARDS: ExamCardItem[] = [
   {
     id: 'uppsc',
     title: 'UPESSC Exam',
-    tagline: 'UPESSC Principal, Headmaster & Vice Principal 2026',
-    descriptor: '60–150 questions · UPESSC Syllabus · Bilingual',
+    tagline: 'Principal, Headmaster, Vice Principal, TGT & PGT 2026',
+    descriptor: '60–120 questions · UPESSC Syllabus · Bilingual',
     badge: 'Free mock included',
     iconName: 'uppsc',
   },

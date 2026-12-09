@@ -37,8 +37,8 @@ export const EXAMS: Record<ExamTarget, ExamInfo> = {
   uppsc: {
     id: 'uppsc',
     shortName: 'UPESSC Exam',
-    fullName: 'UPESSC Exam 2026 (Principal, Headmaster & Vice Principal)',
-    tagline: 'Uttar Pradesh Education Service Selection Commission (UPESSC) 2026',
+    fullName: 'UPESSC Exam 2026 (Principal, Headmaster, Vice Principal, TGT & PGT)',
+    tagline: 'UPESSC Principal, Headmaster, Vice Principal, TGT & PGT Recruitment 2026',
     badge: 'UPESSC EXAM 2026',
     pillLabel: '🏫 UPESSC Exam',
   },
