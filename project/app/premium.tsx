@@ -890,16 +890,19 @@ export default function PremiumScreen() {
           <View
             style={{
               flexDirection: isDesktop || isTablet ? 'row' : 'column',
-              flexWrap: isTablet ? 'wrap' : 'nowrap',
-              gap: 14,
-              marginBottom: 18,
+              flexWrap: isDesktop || isTablet ? 'wrap' : 'nowrap',
+              justifyContent: isDesktop ? 'center' : 'flex-start',
+              gap: 16,
+              marginBottom: 22,
             }}
           >
             {visiblePlans.map((plan) => {
               const isSelected = selectedPlanId === plan.id;
               const checklist = PLAN_CHECKLIST[plan.id] || [plan.description];
               const cardFlexStyle = isDesktop
-                ? { flex: 1 }
+                ? visiblePlans.length >= 4
+                  ? { width: '31.5%' as any, minWidth: 260, maxWidth: 340 }
+                  : { flex: 1, maxWidth: 360 }
                 : isTablet
                 ? { width: '48.5%' as any }
                 : { width: '100%' as any };
@@ -1090,58 +1093,66 @@ export default function PremiumScreen() {
                 </View>
               </View>
 
-              <TouchableOpacity
-                onPress={() => handlePurchase(false)}
-                disabled={loading}
-                activeOpacity={0.88}
+              <View
                 style={{
-                  backgroundColor: colors.accent,
-                  borderRadius: 10,
-                  paddingHorizontal: 20,
-                  paddingVertical: 12,
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  flexDirection: 'row',
-                  gap: 8,
-                  opacity: loading ? 0.7 : 1,
+                  flexDirection: isDesktop || isTablet ? 'row' : 'column',
+                  alignItems: isDesktop || isTablet ? 'center' : 'stretch',
+                  gap: 10,
                 }}
               >
-                {loading ? (
-                  <ActivityIndicator size="small" color={colors.accentText} />
-                ) : (
-                  <Text style={{ fontSize: 15.5, fontWeight: '700', color: colors.accentText }}>
-                    {appliedCoupon?.isFree
-                      ? 'Unlock Free'
-                      : `Pay ₹${finalDisplayPrice} securely`}
-                  </Text>
-                )}
-              </TouchableOpacity>
-
-              {!appliedCoupon?.isFree && (
                 <TouchableOpacity
-                  onPress={() => handlePurchase(true)}
+                  onPress={() => handlePurchase(false)}
                   disabled={loading}
-                  activeOpacity={0.85}
+                  activeOpacity={0.88}
                   style={{
-                    backgroundColor: colors.surface2,
-                    borderWidth: 1,
-                    borderColor: colors.line,
+                    backgroundColor: colors.accent,
                     borderRadius: 10,
-                    paddingHorizontal: 14,
-                    paddingVertical: 10,
+                    paddingHorizontal: 22,
+                    paddingVertical: 12,
                     alignItems: 'center',
                     justifyContent: 'center',
                     flexDirection: 'row',
-                    gap: 6,
-                    opacity: loading ? 0.6 : 1,
+                    gap: 8,
+                    opacity: loading ? 0.7 : 1,
                   }}
                 >
-                  <QrCode size={15} color={colors.accent} />
-                  <Text style={{ fontSize: 13.5, fontWeight: '600', color: colors.text }}>
-                    UPI QR Code
-                  </Text>
+                  {loading ? (
+                    <ActivityIndicator size="small" color={colors.accentText} />
+                  ) : (
+                    <Text style={{ fontSize: 15.5, fontWeight: '700', color: colors.accentText }}>
+                      {appliedCoupon?.isFree
+                        ? 'Unlock Free'
+                        : `Pay ₹${finalDisplayPrice} securely`}
+                    </Text>
+                  )}
                 </TouchableOpacity>
-              )}
+
+                {!appliedCoupon?.isFree && (
+                  <TouchableOpacity
+                    onPress={() => handlePurchase(true)}
+                    disabled={loading}
+                    activeOpacity={0.85}
+                    style={{
+                      backgroundColor: colors.surface2,
+                      borderWidth: 1,
+                      borderColor: colors.line,
+                      borderRadius: 10,
+                      paddingHorizontal: 16,
+                      paddingVertical: 12,
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      flexDirection: 'row',
+                      gap: 6,
+                      opacity: loading ? 0.6 : 1,
+                    }}
+                  >
+                    <QrCode size={15} color={colors.accent} />
+                    <Text style={{ fontSize: 14, fontWeight: '600', color: colors.text }}>
+                      UPI QR Code
+                    </Text>
+                  </TouchableOpacity>
+                )}
+              </View>
             </View>
 
             {/* Collapsed / Expanded Coupon Section */}
