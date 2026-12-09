@@ -524,9 +524,18 @@ export default function PremiumScreen() {
             planId: activeCheckoutPlan.id,
             amount: finalAmount,
           }).catch(() => {});
-          await refreshSubscription();
+          if (user?.uid) {
+            await AsyncStorage.setItem(`@user_subscribed_${user.uid}`, 'true').catch(() => {});
+          }
           setLocalSubscribed(true);
+          await Promise.all([
+            refreshSubscription().catch(() => {}),
+            checkSubscriptionStatus().catch(() => {}),
+          ]);
           setLoading(false);
+          if (Platform.OS === 'web' && typeof window !== 'undefined') {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          }
           const successMsg = `Congratulations! Your ${activeCheckoutPlan.name} is now active. All Mock Tests and AI Analytics are unlocked!`;
           setStatusNotice({
             title: 'Payment Successful',

@@ -35,13 +35,13 @@ export default function RazorpayQrModal() {
   const [params, setParams] = useState<RazorpayQrParams | null>(null);
   const [resolver, setResolver] = useState<Resolver | null>(null);
   const [paid, setPaid] = useState(false);
-  const [checking, setChecking] = useState(false);
+  const [manualChecking, setManualChecking] = useState(false);
 
   useEffect(() => {
     activeHandler = (p, res) => {
       setParams(p);
       setPaid(false);
-      setChecking(false);
+      setManualChecking(false);
       setResolver(() => res);
       setVisible(true);
     };
@@ -50,10 +50,10 @@ export default function RazorpayQrModal() {
     };
   }, []);
 
-  const checkStatus = async () => {
+  const checkStatus = async (isManual = false) => {
     if (!params?.qrId || paid) return;
     try {
-      setChecking(true);
+      if (isManual) setManualChecking(true);
       const headers: Record<string, string> = {};
       const idToken = await auth.currentUser?.getIdToken().catch(() => null);
       if (idToken) headers.Authorization = `Bearer ${idToken}`;
@@ -70,17 +70,19 @@ export default function RazorpayQrModal() {
             resolver(true);
             setResolver(null);
           }
-        }, 900);
+        }, 700);
       }
     } catch {
     } finally {
-      setChecking(false);
+      if (isManual) setManualChecking(false);
     }
   };
 
   useEffect(() => {
     if (!visible || !params?.qrId || paid) return;
-    const interval = setInterval(checkStatus, 3000);
+    const interval = setInterval(() => {
+      checkStatus(false);
+    }, 3000);
     return () => clearInterval(interval);
   }, [visible, params?.qrId, paid]);
 
@@ -156,10 +158,10 @@ export default function RazorpayQrModal() {
               </Text>
             </View>
             <Button
-              title={checking ? 'Checking...' : "I've Paid — Check Now"}
+              title={manualChecking ? 'Checking...' : "I've Paid — Check Now"}
               variant="secondary"
-              onPress={checkStatus}
-              loading={checking}
+              onPress={() => checkStatus(true)}
+              loading={manualChecking}
               style={{ width: '100%' }}
             />
           </>
