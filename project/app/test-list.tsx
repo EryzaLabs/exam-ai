@@ -28,6 +28,7 @@ import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import { SSCCGLService } from '@/services/ssc-cgl-service';
 import PaperService, { INITIAL_PAPERS_CATALOG, ServerPaper } from '@/services/paper-service';
 import { TestProgressService } from '@/services/test-progress-service';
+import { extractTopicNameFromTitle, isTopicAllowedForExam } from '@/utils/up-principal-filter';
 import AppShell from '@/components/chalkboard/AppShell';
 import Card from '@/components/chalkboard/Card';
 import Chip from '@/components/chalkboard/Chip';
@@ -146,18 +147,18 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
         return p.series === 'pgt' || p.filename?.includes('pgt');
       }
       if (examMode === 'uppsc') {
-        // UP Principal shares the comprehensive Principal syllabus full mocks & topic tests
-        return (
-          p.series === 'uppsc' ||
-          p.series === 'upsc' ||
-          p.filename?.includes('uppsc') ||
-          p.title?.toLowerCase().includes('up principal') ||
+        const isTopic =
           p.filename?.includes('topic_wise') ||
           p.id?.includes('topic_wise') ||
-          (!p.series &&
-            (p.filename?.includes('full_mock') ||
-              p.filename?.includes('SSC_CGL') ||
-              p.filename?.includes('topic_wise')))
+          p.subject === 'Topic Wise';
+        if (isTopic) {
+          return isTopicAllowedForExam(p.title, 'uppsc');
+        }
+        return (
+          p.series === 'uppsc' ||
+          p.filename?.includes('uppsc') ||
+          p.title?.toLowerCase().includes('up principal') ||
+          p.title?.toLowerCase().includes('up headmaster')
         );
       }
       if (examMode === 'upsc') {
@@ -228,21 +229,16 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
   }, [examMode, examPapers, isSubscribed]);
 
   const extractTopicName = useCallback((paper: ServerPaper): string => {
-    const raw = (paper.title || '').trim();
-    const parts = raw.split(/\s*[•\-–]\s*Practice\s*Set\s*\d+.*$/i);
-    let name = parts[0]?.trim() || raw;
-    if (!name || name === raw) {
-      name = raw.replace(/[_\s]*test[_\s]*\d+.*$/i, '').trim();
-    }
-    return name || 'General Topics';
+    return extractTopicNameFromTitle(paper.title || '');
   }, []);
 
   const topicGroups = useMemo(() => {
     const topicPapers = papers.filter(
       (p) =>
-        p.filename?.includes('topic_wise') ||
-        p.id?.includes('topic_wise') ||
-        p.subject === 'Topic Wise'
+        (p.filename?.includes('topic_wise') ||
+          p.id?.includes('topic_wise') ||
+          p.subject === 'Topic Wise') &&
+        isTopicAllowedForExam(p.title, examMode)
     );
     const map = new Map<string, ServerPaper[]>();
     topicPapers.forEach((p) => {
@@ -266,19 +262,20 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
         const totalQuestions = tests.reduce((sum, t) => sum + (t.totalQuestions || 20), 0);
         return { name, tests, completedCount, totalQuestions };
       });
-  }, [papers, extractTopicName, searchQuery, completedAttempts]);
+  }, [papers, examMode, extractTopicName, searchQuery, completedAttempts]);
 
   // Current filtered tests in active series
   const filteredTests = useMemo(() => {
     let pool = examPapers;
 
     if (selectedType === 'topic') {
-      // Topic-wise tests pull from all topic-wise practice sets across the catalog
+      // Topic-wise tests pull from all allowed topic-wise practice sets for current examMode
       pool = papers.filter(
         (p) =>
-          p.filename?.includes('topic_wise') ||
-          p.id?.includes('topic_wise') ||
-          p.subject === 'Topic Wise'
+          (p.filename?.includes('topic_wise') ||
+            p.id?.includes('topic_wise') ||
+            p.subject === 'Topic Wise') &&
+          isTopicAllowedForExam(p.title, examMode)
       );
       if (selectedTopicName) {
         pool = pool.filter((p) => extractTopicName(p) === selectedTopicName);
@@ -321,7 +318,7 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
     }
 
     return pool;
-  }, [papers, examPapers, selectedSeriesId, selectedType, selectedTopicName, extractTopicName, searchQuery]);
+  }, [papers, examMode, examPapers, selectedSeriesId, selectedType, selectedTopicName, extractTopicName, searchQuery]);
 
   // Start / Resume / Review test
   const handleStartTest = (paper: ServerPaper) => {
@@ -603,8 +600,7 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
                   paper.price === 0 ||
                   (paper as any).isFree === true ||
                   (paper as any).isAlwaysFree === true ||
-                  (paper as any).isFreeSample === true ||
-                  paper.filename?.startsWith('uppsc/');
+                  (paper as any).isFreeSample === true;
                 const isFreeSample = !isSubscribed && (idx < 2 || isExplicitFree);
                 const isLocked = !isSubscribed && !isFreeSample;
 

@@ -282,7 +282,7 @@ function parsePaperCatalogEntry(fileObj, rawContent) {
             originalPrice: fileData.originalPrice ?? 399,
             isFree: fileData.isFree ?? true,
             isAlwaysFree: fileData.isAlwaysFree ?? true,
-            isFreeSample: true,
+            isFreeSample: fileData.isFree ?? true,
             examBoard: fileData.examBoard || 'UPPSC',
             year: fileData.year || '2026',
             examDate: fileData.examDate || '2026-12-06',

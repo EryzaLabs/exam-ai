@@ -16,6 +16,7 @@ import { SSCCGLService } from '@/services/ssc-cgl-service';
 import PaperService, { INITIAL_PAPERS_CATALOG, ServerPaper } from '@/services/paper-service';
 import { PLANS } from '@/app/premium';
 import { EXAMS, ExamTarget } from '@/context/exam-context';
+import { isTopicAllowedForExam } from '@/utils/up-principal-filter';
 import FirstVisitHeader from '@/components/first-visit/FirstVisitHeader';
 import ExamHero from '@/components/first-visit/ExamHero';
 import SampleQuestionPreview, { SampleQuestionData } from '@/components/first-visit/SampleQuestionPreview';
@@ -125,14 +126,11 @@ export default function ExamScreen() {
             (p) =>
               p.series === 'uppsc' ||
               p.filename.includes('uppsc') ||
-              p.title.toLowerCase().includes('up principal')
+              p.title.toLowerCase().includes('up principal') ||
+              p.title.toLowerCase().includes('up headmaster') ||
+              ((p.filename.includes('topic_wise') || p.id.includes('topic_wise')) &&
+                isTopicAllowedForExam(p.title, 'uppsc'))
           );
-          if (filtered.length === 0) {
-            // fallback to full mocks adapted for UP Principal
-            filtered = allPapers.filter(
-              (p) => p.filename.includes('full_mock') || p.series === 'upsc' || p.filename.includes('topic_wise')
-            );
-          }
         } else {
           // upsc
           filtered = allPapers.filter(
@@ -169,8 +167,7 @@ export default function ExamScreen() {
             paper.price === 0 ||
             (paper as any).isFree === true ||
             (paper as any).isAlwaysFree === true ||
-            (paper as any).isFreeSample === true ||
-            paper.filename?.startsWith('uppsc/');
+            (paper as any).isFreeSample === true;
           const isFree = !isSubscribed && (idx < 2 || isExplicitFree);
           const isLocked = !isSubscribed && !isFree;
           const tid = paper.testId || paper.id || `test_${idx}`;
