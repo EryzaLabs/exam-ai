@@ -134,6 +134,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--count", type=int, default=12, help="Questions per mini test (10-15)")
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--send-telegram", action="store_true", help="Send PNG card + Quiz Poll via Telegram Bot API")
     args = parser.parse_args()
     q_count = max(10, min(15, args.count))
 
@@ -249,6 +250,52 @@ def main():
         f"{platform_url}"
     )
 
+    tg_poll_obj = {
+        "question": f"[{group_label}] {poll_q['question_english'][:250]}",
+        "options": [o[:95] for o in poll_q["options_english"]],
+        "type": "quiz",
+        "correct_option_id": ans_idx,
+        "explanation": (poll_q.get("explanation_english") or "")[:195],
+        "is_anonymous": True,
+    }
+
+    tg_result = None
+    if args.send_telegram and not args.dry_run:
+        import urllib.request
+        env_map = {}
+        env_path = os.path.join(BASE_DIR, "server", ".env")
+        if os.path.exists(env_path):
+            with open(env_path, "r", encoding="utf-8") as ef:
+                for ln in ef:
+                    if "=" in ln and not ln.strip().startswith("#"):
+                        k, v = ln.split("=", 1)
+                        env_map[k.strip()] = v.strip().strip("'\"")
+        bot_token = env_map.get("TELEGRAM_BOT_TOKEN")
+        chan_id = env_map.get("TELEGRAM_CHANNEL_ID")
+        if bot_token and chan_id:
+            import requests
+            with open(card_png, "rb") as img:
+                r1 = requests.post(
+                    f"https://api.telegram.org/bot{bot_token}/sendPhoto",
+                    data={"chat_id": chan_id, "caption": wa_msg},
+                    files={"photo": img},
+                    timeout=25,
+                ).json()
+            r2 = requests.post(
+                f"https://api.telegram.org/bot{bot_token}/sendPoll",
+                data={
+                    "chat_id": chan_id,
+                    "question": tg_poll_obj["question"],
+                    "options": json.dumps(tg_poll_obj["options"]),
+                    "type": "quiz",
+                    "correct_option_id": tg_poll_obj["correct_option_id"],
+                    "explanation": tg_poll_obj["explanation"],
+                    "is_anonymous": True,
+                },
+                timeout=25,
+            ).json()
+            tg_result = {"photo_ok": r1.get("ok"), "poll_ok": r2.get("ok")}
+
     out = {
         "topic": group_label,
         "test_id": test_id,
@@ -257,14 +304,8 @@ def main():
         "question_count": len(selected),
         "platform_url": platform_url,
         "whatsapp_message": wa_msg,
-        "telegram_poll": {
-            "question": f"[{group_label}] {poll_q['question_english'][:250]}",
-            "options": [o[:95] for o in poll_q["options_english"]],
-            "type": "quiz",
-            "correct_option_id": ans_idx,
-            "explanation": (poll_q.get("explanation_english") or "")[:195],
-            "is_anonymous": True,
-        },
+        "telegram_poll": tg_poll_obj,
+        "telegram_sent": tg_result,
     }
     print(json.dumps(out, ensure_ascii=False, indent=2))
 
