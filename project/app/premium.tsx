@@ -191,7 +191,7 @@ export default function PremiumScreen() {
   const [showCouponBox, setShowCouponBox] = useState(false);
   const [showCompareTable, setShowCompareTable] = useState(false);
 
-  const { plan: initialPlanParam } = useLocalSearchParams<{ plan?: string }>();
+  const { plan: initialPlanParam, coupon: initialCouponParam } = useLocalSearchParams<{ plan?: string; coupon?: string }>();
   // Plan Selection State (default to ₹99 Best monthly combo for new users)
   const [selectedPlanId, setSelectedPlanId] = useState<PlanTier['id']>(
     (initialPlanParam && PLANS.some((p) => p.id === initialPlanParam) ? initialPlanParam : 'combo_monthly') as PlanTier['id']
@@ -234,6 +234,20 @@ export default function PremiumScreen() {
       setSelectedPlanId(visiblePlans[0].id);
     }
   }, [visiblePlans, selectedPlanId]);
+
+  const urlCouponAppliedRef = React.useRef(false);
+  useEffect(() => {
+    if (initialCouponParam && !urlCouponAppliedRef.current) {
+      urlCouponAppliedRef.current = true;
+      const cleanCode = String(initialCouponParam).trim().toUpperCase();
+      if (cleanCode) {
+        setCouponInput(cleanCode);
+        setShowCouponBox(true);
+        const targetPlan = PLANS.find((p) => p.id === selectedPlanId) || selectedPlan;
+        revalidateCouponForPlan(cleanCode, targetPlan.id, targetPlan.price);
+      }
+    }
+  }, [initialCouponParam]);
 
   // Interactive Live Preview State
   const [sampleLang, setSampleLang] = useState<'en' | 'hi'>('en');
