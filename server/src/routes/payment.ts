@@ -280,7 +280,22 @@ export const COUPONS: Record<string, CouponDefinition> = {
     active: true,
     allowedPlanIds: ['monthly'],
   },
+  'MOCKS49': {
+    code: 'MOCKS49',
+    discountType: 'fixed_price',
+    value: 49,
+    description: 'Special ₹49 Offer • All Mock Tests Monthly Pass (₹79 → ₹49)',
+    active: true,
+    allowedPlanIds: ['mocks_monthly'],
+  },
 };
+
+function getCouponPlanMismatchMessage(coupon: CouponDefinition): string {
+  if (coupon.allowedPlanIds?.includes('mocks_monthly')) {
+    return `Coupon ${coupon.code} is only valid on the ₹79 All Mock Tests Monthly Pass`;
+  }
+  return `Coupon ${coupon.code} is only valid on the ₹299 Pro Monthly plan`;
+}
 
 function isCouponValidForPlan(coupon: CouponDefinition, planId?: string): boolean {
   if (!coupon.allowedPlanIds || coupon.allowedPlanIds.length === 0) return true;
@@ -380,7 +395,7 @@ router.post('/create-order', optionalAuth, async (req: AuthenticatedRequest, res
         return res.status(400).json({ error: 'Invalid or unavailable coupon code' });
       }
       if (!isCouponValidForPlan(coupon, plan.id)) {
-        return res.status(400).json({ error: `Coupon ${coupon.code} is only valid on the ₹299 Pro Monthly plan` });
+        return res.status(400).json({ error: getCouponPlanMismatchMessage(coupon) });
       }
       if (!isCouponQuotaAvailable(coupon.code, coupon.maxUsers, requestedUid || req.authUid)) {
         return res.status(400).json({ error: getCouponExhaustedMessage(coupon) });
@@ -760,7 +775,7 @@ router.post('/validate-coupon', (req: Request, res: Response) => {
     if (!isCouponValidForPlan(coupon, resolvedPlanId)) {
       return res.status(400).json({
         valid: false,
-        error: `Coupon ${coupon.code} is only valid on the ₹299 Pro Monthly plan`,
+        error: getCouponPlanMismatchMessage(coupon),
       });
     }
     let basePrice = 499;
@@ -818,7 +833,7 @@ router.post('/redeem-coupon', optionalAuth, async (req: AuthenticatedRequest, re
     if (!isCouponValidForPlan(coupon, plan.id)) {
       return res.status(400).json({
         success: false,
-        error: `Coupon ${coupon.code} is only valid on the ₹299 Pro Monthly plan`,
+        error: getCouponPlanMismatchMessage(coupon),
       });
     }
     const { discountAmount, finalAmount, isFree } = calculateDiscount(coupon, plan.price);
@@ -1198,7 +1213,7 @@ router.post('/manual-claim', optionalAuth, async (req: AuthenticatedRequest, res
         return res.status(400).json({ error: 'Invalid or unavailable coupon code' });
       }
       if (!isCouponValidForPlan(coupon, plan.id)) {
-        return res.status(400).json({ error: `Coupon ${coupon.code} is only valid on the ₹299 Pro Monthly plan` });
+        return res.status(400).json({ error: getCouponPlanMismatchMessage(coupon) });
       }
       if (!isCouponQuotaAvailable(coupon.code, coupon.maxUsers, targetUid)) {
         return res.status(400).json({ error: getCouponExhaustedMessage(coupon) });
@@ -1379,7 +1394,7 @@ export const razorpayCreateOrderHandler = async (
           return res.status(400).json({ error: 'Invalid or unavailable coupon code' });
         }
         if (!isCouponValidForPlan(coupon, plan.id)) {
-          return res.status(400).json({ error: `Coupon ${coupon.code} is only valid on the ₹299 Pro Monthly plan` });
+          return res.status(400).json({ error: getCouponPlanMismatchMessage(coupon) });
         }
         if (!isCouponQuotaAvailable(coupon.code, coupon.maxUsers, requestedUid || req.authUid)) {
           return res.status(400).json({ error: getCouponExhaustedMessage(coupon) });
@@ -1753,7 +1768,7 @@ export const razorpayCreateQrHandler = async (
           return res.status(400).json({ error: 'Invalid or unavailable coupon code' });
         }
         if (!isCouponValidForPlan(coupon, plan.id)) {
-          return res.status(400).json({ error: `Coupon ${coupon.code} is only valid on the ₹299 Pro Monthly plan` });
+          return res.status(400).json({ error: getCouponPlanMismatchMessage(coupon) });
         }
         if (!isCouponQuotaAvailable(coupon.code, coupon.maxUsers, requestedUid || req.authUid)) {
           return res.status(400).json({ error: getCouponExhaustedMessage(coupon) });
