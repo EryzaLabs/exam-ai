@@ -884,11 +884,11 @@
     {
       "id": "upessc_m82_q29",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "90. विद्यालय प्रबंधन में एआई-आधारित विश्लेषण के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. एआई एल्गोरिदम उपस्थिति और आंतरिक अंकों में सूक्ष्म पैटर्न की पहचान कर सकते हैं ताकि जल्दी ड्रॉपआउट की भविष्यवाणी की जा सके।\nB. एआई उपकरण व्यक्तिगत शिक्षण पथों का विश्लेषण कर सकते हैं ताकि छात्रों के लिए सुधारात्मक शिक्षण मॉड्यूल का सुझाव दिया जा सके।\nC. एआई प्रणाली प्राथमिक विद्यालयों में मानव शिक्षकों की पूर्ण आवश्यकता को समाप्त कर देती हैं।\nD. मशीन लर्निंग मॉडल सटीक विश्लेषणात्मक भविष्यवाणियों के लिए स्वच्छ, मानकीकृत ऐतिहासिक डेटा की आवश्यकता होती है।\nउपरोक्त में से कौन से कथन सही हैं?",
+      "question_hindi": "30. संस्थागत रिकॉर्ड के लिए डेटा बैकअप और आपदा पुनर्प्राप्ति रणनीतियों के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. ऑफ-साइट क्लाउड बैकअप स्थानीय भौतिक हार्डवेयर विफलताओं के दौरान डेटा उपलब्धता सुनिश्चित करता है।\nB. दैनिक वृद्धि बैकअप के साथ-साथ समय-समय पर पूर्ण बैकअप डेटा हानि के खिलाफ सुरक्षा प्रदान करते हैं।\nC. आपदा पुनर्प्राप्ति योजनाएँ रिकवरी पॉइंट ऑब्जेक्टिव्स (RPO) और रिकवरी टाइम ऑब्जेक्टिव्स (RTO) को निर्दिष्ट करती हैं।\nD. स्कूल कार्यालय में एकल भौतिक फ्लैश ड्राइव पर डेटा संग्रहीत करना एक पूर्ण आपदा पुनर्प्राप्ति योजना के रूप में पर्याप्त है।\nउपरोक्त में से कौन से कथन सही हैं?",
       "options_hindi": [
-        "केवल A, B और D",
+        "केवल A, B और C",
         "केवल B, C और D",
-        "केवल A और C",
+        "केवल A और D",
         "A, B, C और D"
       ],
       "option_labels": [
@@ -900,22 +900,23 @@
       "source": "AI-generated from supplied reference material; School Data Management and Information Systems",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Consider the following statements regarding AI-driven analytics in school management:\nA. AI algorithms can identify subtle patterns in attendance and internal marks to predict dropouts early.\nB. AI tools can analyze personalized learning paths to suggest remedial teaching modules for students.\nC. AI systems eliminate the complete necessity of human teachers in primary schools.\nD. Machine learning models require clean, standardized historical data to generate accurate analytical predictions.\nWhich of the statements given above are correct?",
+      "question_english": "Consider the following statements regarding Data Backup and Disaster Recovery strategies for institutional records:\nA. Off-site cloud backup ensures data availability during local physical hardware failures.\nB. Daily incremental backups combined with periodic full backups protect against data loss.\nC. Disaster recovery plans specify Recovery Point Objectives (RPO) and Recovery Time Objectives (RTO).\nD. Storing data on a single physical flash drive at the school office is sufficient as a complete disaster recovery plan.\nWhich of the statements given above are correct?",
       "options_english": [
-        "A, B and D only",
+        "A, B and C only",
         "B, C and D only",
-        "A and C only",
+        "A and D only",
         "A, B, C and D"
       ],
       "correct_answer": "a",
-      "explanation_english": "Artificial intelligence application in educational analytics leverages machine learning algorithms to identify subtle patterns in student attendance and academic scores, predicting dropout risks early. AI platforms can also recommend personalized remedial learning modules for struggling pupils. Machine learning models require clean, standardized historical datasets to produce accurate analytical predictions, though these digital tools assist rather than replace human classroom teachers.",
-      "explanation_hindi": "सही उत्तर (a) है। शैक्षिक विश्लेषण में कृत्रिम बुद्धिमत्ता का अनुप्रयोग मशीन लर्निंग एल्गोरिदम का उपयोग करता है ताकि छात्रों की उपस्थिति और शैक्षणिक अंकों में सूक्ष्म पैटर्न की पहचान की जा सके, जिससे ड्रॉपआउट के जोखिम की भविष्यवाणी की जा सके। एआई प्लेटफार्म भी संघर्ष कर रहे छात्रों के लिए व्यक्तिगत सुधारात्मक शिक्षण मॉड्यूल का सुझाव दे सकते हैं। मशीन लर्निंग मॉडल सटीक विश्लेषणात्मक भविष्यवाणियों के लिए स्वच्छ, मानकीकृत ऐतिहासिक डेटा सेट की आवश्यकता होती है, हालांकि ये डिजिटल उपकरण मानव कक्षा शिक्षकों की सहायता करते हैं, उन्हें प्रतिस्थापित नहीं करते।",
+      "explanation_english": "Comprehensive institutional data protection relies on robust backup and recovery frameworks. Off-site cloud backups protect operational records against localized server failures and hardware loss. Combining daily incremental updates with periodic full backups prevents accidental data corruption. Formal disaster recovery plans define clear recovery metrics to restore operations quickly. Relying solely on a single physical flash drive offers inadequate protection against loss.",
+      "explanation_hindi": "सही उत्तर (a) है। व्यापक संस्थागत डेटा सुरक्षा मजबूत बैकअप और पुनर्प्राप्ति ढांचों पर निर्भर करती है। ऑफ-साइट क्लाउड बैकअप स्थानीय सर्वर विफलताओं और हार्डवेयर हानि के खिलाफ संचालन रिकॉर्ड की रक्षा करता है। दैनिक वृद्धि अपडेट को समय-समय पर पूर्ण बैकअप के साथ मिलाकर आकस्मिक डेटा भ्रष्टाचार को रोकता है। औपचारिक आपदा पुनर्प्राप्ति योजनाएँ संचालन को जल्दी पुनर्स्थापित करने के लिए स्पष्ट पुनर्प्राप्ति मैट्रिक्स को परिभाषित करती हैं। केवल एक भौतिक फ्लैश ड्राइव पर निर्भर रहना हानि के खिलाफ अपर्याप्त सुरक्षा प्रदान करता है।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
       "key_facts": [
-        "AI algorithms can predict dropout risks early by analyzing attendance and internal marks.",
-        "Machine learning models require clean, standardized historical data for accuracy.",
-        "Printed answer key: (A) A, B and D only"
+        "Off-site cloud backups protect against local hardware failures.",
+        "Daily incremental and periodic full backups prevent data loss.",
+        "Disaster recovery plans include RPO and RTO metrics.",
+        "Printed answer key: (A) A, B and C only"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

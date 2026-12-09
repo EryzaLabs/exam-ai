@@ -845,12 +845,12 @@
     {
       "id": "upessc_m50_q28",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "34. स्कूल प्रशासकों और शिक्षा अधिकारियों के लिए वास्तविक समय डैशबोर्ड का मुख्य उपयोग क्या है?\n(1) समय पर प्रशासनिक हस्तक्षेप सक्षम करने के लिए प्रमुख दृश्य मैट्रिक्स और प्रवृत्तियों को प्रदर्शित करना\n(2) दैनिक कक्षा शिक्षण कार्यों में मानव शिक्षकों के लिए स्वचालित डिजिटल प्रतिस्थापन के रूप में कार्य करना\n(3) केंद्रीय मंत्रालयों को भौतिक डाक मेलिंग के लिए निर्दिष्ट दैनिक कागजी रिपोर्ट स्वचालित रूप से प्रिंट करना",
+      "question_hindi": "सूची I को सूची II से मिलाएँ:\nसूची I: (UDISE+ मॉड्यूल)\nP. प्रोफ़ाइल और सुविधा मॉड्यूल\nQ. शिक्षक मॉड्यूल\nR. छात्र मॉड्यूल\nS. रिपोर्ट कार्ड मॉड्यूल\nसूची II: (मुख्य कार्य/डेटा दायरा)\nI. बुनियादी ढाँचा और सुविधाओं का डेटा\nII. शिक्षक जानकारी और योग्यताएँ\nIII. छात्र जनसांख्यिकी और प्रदर्शन\nIV. शैक्षणिक प्रदर्शन सारांश",
       "options_hindi": [
-        "समय पर प्रशासनिक हस्तक्षेप सक्षम करने के लिए प्रमुख दृश्य मैट्रिक्स और प्रवृत्तियों को प्रदर्शित करना",
-        "दैनिक कक्षा शिक्षण कार्यों में मानव शिक्षकों के लिए स्वचालित डिजिटल प्रतिस्थापन के रूप में कार्य करना",
-        "केंद्रीय मंत्रालयों को भौतिक डाक मेलिंग के लिए निर्दिष्ट दैनिक कागजी रिपोर्ट स्वचालित रूप से प्रिंट करना",
-        "कोई अन्य विकल्प"
+        "P-I, Q-II, R-III, S-IV",
+        "P-II, Q-III, R-IV, S-I",
+        "P-III, Q-I, R-II, S-IV",
+        "P-IV, Q-II, R-I, S-III"
       ],
       "option_labels": [
         "A",
@@ -861,22 +861,23 @@
       "source": "AI-generated from supplied reference material; School Data Management and Information Systems",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "What is the main utility of real-time dashboards for school administrators and education officers?\nDisplaying key visual metrics and trends to enable timely administrative intervention.\nServing as an automated digital replacement for human teachers in daily classroom teaching duties.\nAutomatically printing daily paper reports designated for physical postal mailing to central ministries.",
+      "question_english": "Match List I with List II:\nList I: (UDISE+ Module)\nP. Profile and Facility Module\nQ. Teacher Module\nR. Student Module\nS. Report Card Module\nList II: (Key Function/Data Scope)\nI. Infrastructure and Facilities Data\nII. Teacher Information and Qualifications\nIII. Student Demographics and Performance\nIV. Academic Performance Summary",
       "options_english": [
-        "Displaying key visual metrics and trends to enable timely administrative intervention",
-        "Serving as an automated digital replacement for human teachers in daily classroom teaching duties",
-        "Automatically printing daily paper reports designated for physical postal mailing to central ministries",
-        "कोई अन्य विकल्प"
+        "P-I, Q-II, R-III, S-IV",
+        "P-II, Q-III, R-IV, S-I",
+        "P-III, Q-I, R-II, S-IV",
+        "P-IV, Q-II, R-I, S-III"
       ],
       "correct_answer": "a",
-      "explanation_english": "Real-time dashboards process continuous data streams into clear visual charts, key performance indicators, and regional heat maps. For school principals and state education officers, these visual summaries highlight critical operational metrics, including attendance patterns, enrollment trends, and infrastructure deficits. Immediate visibility into lagging areas enables administrators to initiate targeted corrective interventions and distribute resources efficiently.",
-      "explanation_hindi": "सही उत्तर (a) है। वास्तविक समय डैशबोर्ड निरंतर डेटा धाराओं को स्पष्ट दृश्य चार्ट, प्रमुख प्रदर्शन संकेतक और क्षेत्रीय हीट मैप में संसाधित करते हैं। स्कूल के प्रिंसिपलों और राज्य शिक्षा अधिकारियों के लिए, ये दृश्य सारांश महत्वपूर्ण संचालन मैट्रिक्स को उजागर करते हैं, जिसमें उपस्थिति पैटर्न, नामांकन प्रवृत्तियाँ और अवसंरचना की कमी शामिल हैं। पिछड़े क्षेत्रों में तात्कालिक दृश्यता प्रशासनिक हस्तक्षेपों को लक्षित करने और संसाधनों को कुशलता से वितरित करने में सक्षम बनाती है।",
+      "explanation_english": "The UDISE+ framework uses specialized modules to capture different institutional parameters accurately. The Profile and Facility Module records physical infrastructure, building condition, and equipment availability. The Teacher Module tracks educator qualifications, deployment details, and professional profiles. The Student Module maintains individual demographic details and academic progression tracking. Finally, the Report Card Module aggregates these operational parameters to calculate institutional key performance indicators.",
+      "explanation_hindi": "UDISE+ ढाँचा विभिन्न संस्थागत मानकों को सटीक रूप से कैप्चर करने के लिए विशेष मॉड्यूल का उपयोग करता है। प्रोफ़ाइल और सुविधा मॉड्यूल भौतिक बुनियादी ढाँचे, भवन की स्थिति और उपकरणों की उपलब्धता को रिकॉर्ड करता है। शिक्षक मॉड्यूल शिक्षक की योग्यताओं, तैनाती विवरण और पेशेवर प्रोफाइल को ट्रैक करता है। छात्र मॉड्यूल व्यक्तिगत जनसांख्यिकी विवरण और शैक्षणिक प्रगति को बनाए रखता है। अंततः, रिपोर्ट कार्ड मॉड्यूल इन परिचालन मानकों को एकत्र करता है ताकि संस्थागत प्रमुख प्रदर्शन संकेतकों की गणना की जा सके।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
       "key_facts": [
-        "Real-time dashboards enhance administrative decision-making.",
-        "They visualize critical metrics for timely interventions.",
-        "Printed answer key: (A) Displaying key visual metrics and trends to enable timely administrative intervention."
+        "UDISE+ framework includes various modules for comprehensive data collection.",
+        "Profile and Facility Module focuses on infrastructure and resources.",
+        "Teacher Module tracks educator qualifications and profiles.",
+        "Printed answer key: (A) P-III, Q-I, R-II, S-IV"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -884,7 +885,7 @@
     {
       "id": "upessc_m50_q29",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "62. सूची I को सूची II के साथ मिलाएं:\nसूची I: (डिजिटल लर्निंग टूल/संकल्पना)",
+      "question_hindi": "62. सूची I को सूची II के साथ मिलाएं:\nसूची I: (डिजिटल लर्निंग टूल/संकल्पना)\nP. SWAYAM\nQ. DIKSHA\nR. PARAKH\nS. माइक्रो-क्रेडेंशियल्स\nसूची II: (विवरण)\nI. मानकीकृत मूल्यांकन के लिए राष्ट्रीय मूल्यांकन केंद्र\nII. ऑनलाइन पाठ्यक्रमों के लिए राष्ट्रीय MOOC प्लेटफ़ॉर्म\nIII. स्कूल शिक्षा के लिए डिजिटल बुनियाद\nIV. विशेष क्षमताओं के लिए मानकीकृत डिजिटल प्रमाणपत्र",
       "options_hindi": [
         "P-II, Q-I, R-IV, S-III",
         "P-I, Q-II, R-IV, S-III",
@@ -900,16 +901,16 @@
       "source": "AI-generated from supplied reference material; Digital Classrooms, LMS, and Online Assessment",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Match List I with List II:\nList I: (Digital Learning Tool/Concept)",
+      "question_english": "Match List I with List II:\nList I: (Digital Learning Tool/Concept)\nP. SWAYAM\nQ. DIKSHA\nR. PARAKH\nS. Micro-credentials\nList II: (Description)\nI. National assessment center for standardized evaluation\nII. National MOOC platform for online courses\nIII. Digital infrastructure for school education\nIV. Standardized digital certifications for specialized competencies",
       "options_english": [
         "P-II, Q-I, R-IV, S-III",
         "P-I, Q-II, R-IV, S-III",
         "P-I, Q-IV, R-III, S-II",
         "P-III, Q-II, R-I, S-IV"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "SWAYAM serves as India’s national MOOC platform offering online courses from secondary to post-graduate levels. DIKSHA provides national digital infrastructure and curriculum-aligned learning resources for school education. PARAKH functions as the national assessment center establishing standardized evaluation norms and holistic reporting frameworks. Micro-credentials represent standardized digital certifications recognizing verified mastery of discrete, specialized competencies, skills, or short educational modules across modern learning systems.",
-      "explanation_hindi": "सही उत्तर (a) है। SWAYAM भारत का राष्ट्रीय MOOC प्लेटफ़ॉर्म है जो माध्यमिक से स्नातकोत्तर स्तर तक ऑनलाइन पाठ्यक्रम प्रदान करता है। DIKSHA स्कूल शिक्षा के लिए राष्ट्रीय डिजिटल अवसंरचना और पाठ्यक्रम-संरेखित शिक्षण संसाधन प्रदान करता है। PARAKH राष्ट्रीय मूल्यांकन केंद्र के रूप में कार्य करता है, जो मानकीकृत मूल्यांकन मानदंड और समग्र रिपोर्टिंग ढांचे की स्थापना करता है। माइक्रो-क्रेडेंशियल्स मानकीकृत डिजिटल प्रमाणपत्रों का प्रतिनिधित्व करते हैं जो आधुनिक शिक्षण प्रणालियों में विशिष्ट, विशेषीकृत क्षमताओं, कौशल या छोटे शैक्षिक मॉड्यूल के सत्यापित स्वामित्व को मान्यता देते हैं।",
+      "explanation_hindi": "SWAYAM भारत का राष्ट्रीय MOOC प्लेटफ़ॉर्म है जो माध्यमिक से स्नातकोत्तर स्तर तक के ऑनलाइन पाठ्यक्रम प्रदान करता है। DIKSHA स्कूल शिक्षा के लिए राष्ट्रीय डिजिटल बुनियाद और पाठ्यक्रम-संरेखित शिक्षण संसाधन प्रदान करता है। PARAKH मानकीकृत मूल्यांकन मानदंड और समग्र रिपोर्टिंग ढांचे स्थापित करने वाला राष्ट्रीय मूल्यांकन केंद्र है। माइक्रो-क्रेडेंशियल्स मानकीकृत डिजिटल प्रमाणपत्र हैं जो आधुनिक शिक्षण प्रणालियों में विशिष्ट, विशेष क्षमताओं, कौशल या छोटे शैक्षिक मॉड्यूल की सत्यापित महारत को मान्यता देते हैं।",
       "topic": "Digital Classrooms, LMS, and Online Assessment",
       "difficulty": "medium",
       "key_facts": [

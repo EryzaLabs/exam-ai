@@ -925,12 +925,12 @@
     {
       "id": "upessc_m45_q30",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूची I को सूची II से मिलाएँ:\nसूची I: (डेटा सुरक्षा तंत्र)\nP. भूमिका-आधारित पहुँच नियंत्रण\nQ. एन्क्रिप्शन\nR. आवधिक डेटा ऑडिट\nS. ऑडिट ट्रेल लॉग\nसूची II: (संचालनात्मक उद्देश्य)\nI. संवेदनशील डेटा को अनधिकृत दृश्यता से सुरक्षित करना\nII. संस्थागत पदानुक्रम के आधार पर उपयोगकर्ता अनुमतियों को परिभाषित करना\nIII. उपयोगकर्ता टाइमस्टैम्प के साथ हर डेटा सम्मिलन, संशोधन और विलोपन को रिकॉर्ड करना",
+      "question_hindi": "छात्रों के शैक्षणिक रिकॉर्ड को डिजिटली संग्रहीत करने का प्राथमिक लाभ क्या है, जिसमें आपदा पुनर्प्राप्ति (डीआर) तंत्र मौजूद हैं?",
       "options_hindi": [
-        "P-II, Q-I, R-IV, S-III",
-        "P-I, Q-II, R-III, S-IV",
-        "P-III, Q-IV, R-II, S-I",
-        "P-IV, Q-III, R-I, S-II"
+        "मानकीकृत राष्ट्रीय पाठ्यक्रम ढांचे की संचालनात्मक आवश्यकता को पूरी तरह से समाप्त करना",
+        "दीर्घकालिक संरक्षण, त्वरित पुनर्प्राप्ति, और भौतिक आपदाओं के खिलाफ सुरक्षा",
+        "स्वचालित रूप से यह सुनिश्चित करना कि सभी नामांकित छात्र परीक्षा के बिना शीर्ष शैक्षणिक रैंक प्राप्त करें",
+        "स्कूल कंप्यूटर लैब की कुल विद्युत शक्ति की खपत की आवश्यकताओं को शून्य किलोवाट तक कम करना"
       ],
       "option_labels": [
         "A",
@@ -941,23 +941,22 @@
       "source": "AI-generated from supplied reference material; School Data Management and Information Systems",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Match List I with List II:\nList I: (Data Security Mechanism)\nP. Role-Based Access Control\nQ. Encryption\nR. Periodic Data Audit\nS. Audit Trail Log\nList II: (Operational Purpose)\nI. Protecting sensitive data at rest and in transit from unauthorized viewing\nII. Defining user permissions based on institutional hierarchy\nIII. Recording every data insertion, modification, and deletion with user timestamp",
+      "question_english": "What is the primary advantage of storing student academic records digitally with Disaster Recovery (DR) mechanisms in place?",
       "options_english": [
-        "P-II, Q-I, R-IV, S-III",
-        "P-I, Q-II, R-III, S-IV",
-        "P-III, Q-IV, R-II, S-I",
-        "P-IV, Q-III, R-I, S-II"
+        "Completely eliminating the operational requirement for standardized national curriculum frameworks",
+        "Long-term preservation, fast retrieval, and protection against physical disasters",
+        "Automatically guaranteeing that all enrolled students score top academic ranks without examination",
+        "Reducing total electrical power consumption requirements of school computer labs to zero kilowatts"
       ],
-      "correct_answer": "a",
-      "explanation_english": "Securing educational databases requires multiple technical mechanisms. Role-Based Access Control defines user permissions based on institutional hierarchy. Encryption protects sensitive data at rest and during transit against unauthorized intercept. Periodic data audits systematically verify digital entries against physical source documents. Finally, audit trail logs record every record creation, edit, or deletion with user timestamps, maintaining full accountability across operations.",
-      "explanation_hindi": "सही उत्तर (a) है। शैक्षिक डेटाबेस की सुरक्षा के लिए कई तकनीकी तंत्रों की आवश्यकता होती है। भूमिका-आधारित पहुँच नियंत्रण संस्थागत पदानुक्रम के आधार पर उपयोगकर्ता अनुमतियों को परिभाषित करता है। एन्क्रिप्शन संवेदनशील डेटा को अनधिकृत हस्तक्षेप से सुरक्षित करता है। आवधिक डेटा ऑडिट डिजिटल प्रविष्टियों को भौतिक स्रोत दस्तावेजों के खिलाफ व्यवस्थित रूप से सत्यापित करते हैं। अंततः, ऑडिट ट्रेल लॉग हर रिकॉर्ड निर्माण, संपादन, या विलोपन को उपयोगकर्ता टाइमस्टैम्प के साथ रिकॉर्ड करते हैं, जिससे संचालन में पूर्ण जवाबदेही बनी रहती है।",
+      "correct_answer": "b",
+      "explanation_english": "Digital preservation of student records paired with robust disaster recovery mechanisms guarantees long-term data security and administrative continuity. Cloud-backed databases protect historical transcripts, attendance records, and certificates from physical hazards like fires, flooding, and paper deterioration. Furthermore, digital storage allows instant record retrieval, simplifies verification procedures, and eliminates physical archive space demands while ensuring business continuity during unforeseen disasters.",
+      "explanation_hindi": "सही उत्तर (b) है। छात्रों के रिकॉर्ड का डिजिटल संरक्षण और मजबूत आपदा पुनर्प्राप्ति तंत्र दीर्घकालिक डेटा सुरक्षा और प्रशासनिक निरंतरता की गारंटी देता है। क्लाउड-समर्थित डेटाबेस ऐतिहासिक ट्रांसक्रिप्ट, उपस्थिति रिकॉर्ड और प्रमाणपत्रों को भौतिक खतरों जैसे आग, बाढ़ और कागज के क्षय से बचाते हैं। इसके अलावा, डिजिटल संग्रहण त्वरित रिकॉर्ड पुनर्प्राप्ति की अनुमति देता है, सत्यापन प्रक्रियाओं को सरल बनाता है, और अप्रत्याशित आपदाओं के दौरान व्यावसायिक निरंतरता सुनिश्चित करते हुए भौतिक आर्काइव स्थान की मांग को समाप्त करता है।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
       "key_facts": [
-        "Role-Based Access Control defines user permissions based on institutional hierarchy.",
-        "Encryption protects sensitive data at rest and in transit.",
-        "Periodic data audits verify digital entries against physical documents.",
-        "Printed answer key: (A) P-II, Q-I, R-IV, S-III"
+        "Digital preservation enhances data security and access.",
+        "Disaster Recovery mechanisms protect against data loss.",
+        "Printed answer key: (B) Long-term preservation, fast retrieval, and protection against physical disasters."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

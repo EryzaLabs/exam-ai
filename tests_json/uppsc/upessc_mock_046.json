@@ -883,12 +883,12 @@
     {
       "id": "upessc_m46_q29",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "छात्रों के शैक्षणिक रिकॉर्ड को डिजिटली संग्रहीत करने का प्राथमिक लाभ क्या है, जिसमें आपदा पुनर्प्राप्ति (डीआर) तंत्र मौजूद हैं?",
+      "question_hindi": "53. UDISE+ शिक्षक मॉड्यूल में कौन सा पैरामीटर सीधे शिक्षक प्रशिक्षण स्थिति को मापता है?",
       "options_hindi": [
-        "मानकीकृत राष्ट्रीय पाठ्यक्रम ढांचे की संचालनात्मक आवश्यकता को पूरी तरह से समाप्त करना",
-        "दीर्घकालिक संरक्षण, त्वरित पुनर्प्राप्ति, और भौतिक आपदाओं के खिलाफ सुरक्षा",
-        "स्वचालित रूप से यह सुनिश्चित करना कि सभी नामांकित छात्र परीक्षा के बिना शीर्ष शैक्षणिक रैंक प्राप्त करें",
-        "स्कूल कंप्यूटर लैब की कुल विद्युत शक्ति की खपत की आवश्यकताओं को शून्य किलोवाट तक कम करना"
+        "शिक्षक वेतन वितरण के लिए मासिक बैंक ट्रांसफर संदर्भ संख्या और लेनदेन कोड",
+        "उच्च विद्यालय बोर्ड परीक्षा में व्यक्तिगत शिक्षकों द्वारा प्राप्त विषयवार अंक",
+        "शैक्षणिक वर्ष के दौरान सेवा प्रशिक्षण प्राप्त करने वाले शिक्षकों की संख्या",
+        "शिक्षक के निवास से राज्य की राजधानी तक की भौगोलिक दूरी किलोमीटर में मापी गई"
       ],
       "option_labels": [
         "A",
@@ -899,22 +899,23 @@
       "source": "AI-generated from supplied reference material; School Data Management and Information Systems",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "What is the primary advantage of storing student academic records digitally with Disaster Recovery (DR) mechanisms in place?",
+      "question_english": "Which parameter captured in UDISE+ Teacher Module directly measures teacher training status?",
       "options_english": [
-        "Completely eliminating the operational requirement for standardized national curriculum frameworks",
-        "Long-term preservation, fast retrieval, and protection against physical disasters",
-        "Automatically guaranteeing that all enrolled students score top academic ranks without examination",
-        "Reducing total electrical power consumption requirements of school computer labs to zero kilowatts"
+        "Monthly bank transfer reference numbers and transaction codes for teacher salary disbursements",
+        "Detailed subject-wise marks scored by individual teachers in their high school board examinations",
+        "Number of teachers receiving in-service training during the academic year",
+        "Geographical distance measured in kilometers from a teacher’s residence to the state capital"
       ],
-      "correct_answer": "b",
-      "explanation_english": "Digital preservation of student records paired with robust disaster recovery mechanisms guarantees long-term data security and administrative continuity. Cloud-backed databases protect historical transcripts, attendance records, and certificates from physical hazards like fires, flooding, and paper deterioration. Furthermore, digital storage allows instant record retrieval, simplifies verification procedures, and eliminates physical archive space demands while ensuring business continuity during unforeseen disasters.",
-      "explanation_hindi": "सही उत्तर (b) है। छात्रों के रिकॉर्ड का डिजिटल संरक्षण और मजबूत आपदा पुनर्प्राप्ति तंत्र दीर्घकालिक डेटा सुरक्षा और प्रशासनिक निरंतरता की गारंटी देता है। क्लाउड-समर्थित डेटाबेस ऐतिहासिक ट्रांसक्रिप्ट, उपस्थिति रिकॉर्ड और प्रमाणपत्रों को भौतिक खतरों जैसे आग, बाढ़ और कागज के क्षय से बचाते हैं। इसके अलावा, डिजिटल संग्रहण त्वरित रिकॉर्ड पुनर्प्राप्ति की अनुमति देता है, सत्यापन प्रक्रियाओं को सरल बनाता है, और अप्रत्याशित आपदाओं के दौरान व्यावसायिक निरंतरता सुनिश्चित करते हुए भौतिक आर्काइव स्थान की मांग को समाप्त करता है।",
+      "correct_answer": "c",
+      "explanation_english": "The UDISE+ Teacher Module tracks professional development metrics by recording the number of educators undergoing in-service training during each academic year. Collecting training details helps educational authorities evaluate capacity-building initiatives, identify subject-specific training gaps, and allocate professional development resources effectively, ensuring continuous pedagogical growth aligned with updated curriculum requirements across public and private schools.",
+      "explanation_hindi": "सही उत्तर (c) है। UDISE+ शिक्षक मॉड्यूल शैक्षणिक वर्ष के दौरान सेवा प्रशिक्षण प्राप्त करने वाले शिक्षकों की संख्या को रिकॉर्ड करके पेशेवर विकास मेट्रिक्स को ट्रैक करता है। प्रशिक्षण विवरण एकत्र करना शैक्षणिक प्राधिकरणों को क्षमता निर्माण पहलों का मूल्यांकन करने, विषय-विशिष्ट प्रशिक्षण में कमी की पहचान करने और पेशेवर विकास संसाधनों को प्रभावी ढंग से आवंटित करने में मदद करता है, जिससे सार्वजनिक और निजी स्कूलों में अद्यतन पाठ्यक्रम आवश्यकताओं के अनुरूप निरंतर शैक्षणिक विकास सुनिश्चित होता है।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
       "key_facts": [
-        "Digital preservation enhances data security and access.",
-        "Disaster Recovery mechanisms protect against data loss.",
-        "Printed answer key: (B) Long-term preservation, fast retrieval, and protection against physical disasters."
+        "UDISED+ Teacher Module tracks teacher training metrics.",
+        "In-service training is crucial for teacher professional development.",
+        "Collecting training data helps identify gaps and allocate resources.",
+        "Printed answer key: (C) Number of teachers receiving in-service"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

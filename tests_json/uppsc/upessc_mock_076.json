@@ -885,12 +885,12 @@
     {
       "id": "upessc_m76_q29",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "96. स्कूल ERP का कौन सा मॉड्यूल नियमित शिक्षकों की अनुपस्थिति या छुट्टी के दौरान दैनिक प्रॉक्सी व्यवस्थाओं का प्रबंधन करता है?",
+      "question_hindi": "35. नीचे दिए गए दो कथन हैं: एक को असर्शन (A) के रूप में लेबल किया गया है और दूसरे को कारण (R) के रूप में लेबल किया गया है।\nअसर्शन (A): एक स्कूल MIS से स्वचालित SMS और पुश सूचनाएँ छात्र उपस्थिति दरों में सुधार करती हैं।\nकारण (R): स्वचालित अलर्ट तुरंत माता-पिता को अनधिकृत छात्र अनुपस्थिति के बारे में सूचित करते हैं, जिससे त्वरित पारिवारिक जागरूकता और सुधारात्मक कार्रवाई सक्षम होती है।\nनिम्नलिखित में से कौन सा विकल्प सही है?",
       "options_hindi": [
-        "परिवहन मार्ग प्रबंधन और बेड़े मॉड्यूल",
-        "समय सारणी और प्रतिस्थापन प्रबंधन मॉड्यूल",
-        "संपत्ति सूची और स्टॉक ट्रैकिंग मॉड्यूल",
-        "प्रवेश गेटकीपर और पूछताछ मॉड्यूल"
+        "दोनों A और R सत्य हैं और R A का सही स्पष्टीकरण है।",
+        "दोनों A और R सत्य हैं लेकिन R A का सही स्पष्टीकरण नहीं है।",
+        "A सत्य है लेकिन R असत्य है।",
+        "A असत्य है लेकिन R सत्य है।"
       ],
       "option_labels": [
         "A",
@@ -901,22 +901,22 @@
       "source": "AI-generated from supplied reference material; School Data Management and Information Systems",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Which module of a School ERP manages daily proxy arrangements when regular teachers are absent or on leave?",
+      "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).\nAssertion (A): Automated SMS and push notifications from a school MIS improve student attendance rates.\nReason (R): Automated alerts immediately inform parents about unauthorized student absences, enabling prompt family awareness and corrective action.\nWhich of the following options is correct?",
       "options_english": [
-        "Transport Route Management and Fleet Module",
-        "Timetable and Substitute Management Module",
-        "Asset Inventory and Stock Tracking Module",
-        "Admission Gatekeeper and Inquiry Module"
+        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "A is true but R is false.",
+        "A is false but R is true."
       ],
-      "correct_answer": "b",
-      "explanation_english": "The Timetable and Substitute Management Module handles daily schedule adjustments when regular teaching staff are absent. The software identifies free faculty members with matching subject expertise and automatically assigns them to cover classes. This ensures that students continue to receive instruction without interruption, maintaining the educational flow even in the absence of regular teachers.",
-      "explanation_hindi": "सही उत्तर (b) है। समय सारणी और प्रतिस्थापन प्रबंधन मॉड्यूल नियमित शिक्षकों की अनुपस्थिति के दौरान दैनिक कार्यक्रम समायोजन करता है। यह सॉफ़्टवेयर विषय विशेषज्ञता के साथ मुक्त शिक्षकों की पहचान करता है और उन्हें कक्षाओं को कवर करने के लिए स्वचालित रूप से असाइन करता है। इससे यह सुनिश्चित होता है कि छात्रों को नियमित शिक्षकों की अनुपस्थिति में भी बिना किसी रुकावट के शिक्षा मिलती रहे।",
+      "correct_answer": "a",
+      "explanation_english": "Automated messaging and notification modules enhance student attendance by bridging communication between schools and parents. When a student is absent during morning registration, the system automatically sends instant alerts to guardians. Prompt notification informs parents about unexcused absences, allowing families to address truant behavior quickly, collaborate with school staff, and foster regular student attendance habits effectively.",
+      "explanation_hindi": "सही उत्तर (a) है। स्वचालित संदेश और सूचना मॉड्यूल स्कूलों और माता-पिता के बीच संचार को जोड़कर छात्र उपस्थिति को बढ़ाते हैं। जब कोई छात्र सुबह की पंजीकरण के दौरान अनुपस्थित होता है, तो प्रणाली स्वचालित रूप से अभिभावकों को तात्कालिक अलर्ट भेजती है। त्वरित सूचना माता-पिता को अनधिकृत अनुपस्थिति के बारे में सूचित करती है, जिससे परिवारों को अनुपस्थित व्यवहार को जल्दी से संबोधित करने, स्कूल के कर्मचारियों के साथ सहयोग करने और नियमित छात्र उपस्थिति की आदतों को प्रभावी ढंग से बढ़ावा देने की अनुमति मिलती है।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
       "key_facts": [
-        "Timetable and Substitute Management Module is essential for maintaining educational continuity.",
-        "It automatically assigns substitute teachers based on subject expertise.",
-        "Printed answer key: (B) Timetable and Substitute Management"
+        "Automated alerts improve communication between schools and parents.",
+        "They help in addressing student absenteeism effectively.",
+        "Printed answer key: (A) Both A and R are true and R is the correct explanation of A."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

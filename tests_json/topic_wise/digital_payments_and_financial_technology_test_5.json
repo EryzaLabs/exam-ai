@@ -87,7 +87,7 @@
     {
       "id": "460d002e-d917-48b8-9a3d-485ce05e8846",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूची I को सूची II के साथ मिलाएं:\nसूची I: (डिजिटल भुगतान प्रकार/प्लेटफ़ॉर्म)\nP. आरटीजीएस\nQ. एनईएफटी\nR. आईएमपीएस\nS. यूपीआई\nसूची II: (मुख्य प्रोटोकॉल / संचालन घंटे)\nI. वास्तविक समय निरंतर सकल निपटान\n24x7 संचालित\nII. आधे घंटे के बैचों में स्थगित नेट निपटान\n24x7 संचालित",
+      "question_hindi": "सूची I को सूची II के साथ मिलाएं:\nसूची I: (डिजिटल भुगतान प्रकार/प्लेटफ़ॉर्म)\nP. आरटीजीएस\nQ. एनईएफटी\nR. आईएमपीएस\nS. यूपीआई\nसूची II: (मुख्य प्रोटोकॉल / संचालन घंटे)\nI. वास्तविक समय निरंतर सकल निपटान 24x7 संचालित\nII. आधे घंटे के बैचों में स्थगित नेट निपटान 24x7 संचालित\nIII. तत्काल भुगतान सेवा 24x7 संचालित\nIV. आभासी भुगतान पते का उपयोग करते हुए इंटरऑपरेबल वास्तविक समय भुगतान इंटरफेस",
       "options_hindi": [
         "P-I, Q-II, R-III, S-IV",
         "P-II, Q-I, R-IV, S-III",
@@ -103,7 +103,7 @@
       "source": "AI-generated from supplied reference material; Digital Payments and Financial Technology",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Match List I with List II:\nList I: (Digital Payment Type/Platform)\nP. RTGS\nQ. NEFT\nR. IMPS\nS. UPI\nList II: (Core Protocol / Operating Hours)\nI. Real-time continuous gross settlement operating 24x7\nII. Deferred net settlement in half-hourly batches operating 24x7",
+      "question_english": "Match List I with List II:\nList I: (Digital Payment Type/Platform)\nP. RTGS\nQ. NEFT\nR. IMPS\nS. UPI\nList II: (Core Protocol / Operating Hours)\nI. Real-time continuous gross settlement operating 24x7\nII. Deferred net settlement in half-hourly batches operating 24x7\nIII. Instant payment service operating 24x7\nIV. Interoperable real-time payment interface utilizing virtual payment addresses",
       "options_english": [
         "P-I, Q-II, R-III, S-IV",
         "P-II, Q-I, R-IV, S-III",
@@ -112,7 +112,7 @@
       ],
       "correct_answer": "a",
       "explanation_english": "Real Time Gross Settlement processes large transfers continuously on a gross basis round-the-clock. National Electronic Funds Transfer settles electronic payments in half-hourly deferred net batches continuously. The Immediate Payment Service offers instant 24x7 fund transfers operated by NPCI. The Unified Payments Interface provides an interoperable real-time payment interface utilizing virtual payment addresses built over instant payment architecture.",
-      "explanation_hindi": "सही उत्तर (a) है। वास्तविक समय निरंतर सकल निपटान बड़े लेनदेन को निरंतर रूप से सकल आधार पर संचालित करता है। राष्ट्रीय इलेक्ट्रॉनिक फंड ट्रांसफर आधे घंटे के स्थगित नेट बैचों में इलेक्ट्रॉनिक भुगतानों का निपटान करता है। तात्कालिक भुगतान सेवा 24x7 तात्कालिक धन हस्तांतरण की पेशकश करती है। एकीकृत भुगतान इंटरफेस एक इंटरऑपरेबल वास्तविक समय भुगतान इंटरफेस प्रदान करता है जो तात्कालिक भुगतान वास्तुकला पर आधारित आभासी भुगतान पते का उपयोग करता है।",
+      "explanation_hindi": "वास्तविक समय सकल निपटान बड़े हस्तांतरणों को निरंतर रूप से सकल आधार पर 24x7 संचालित करता है। राष्ट्रीय इलेक्ट्रॉनिक फंड ट्रांसफर आधे घंटे के स्थगित नेट बैचों में इलेक्ट्रॉनिक भुगतान का निपटान करता है। तत्काल भुगतान सेवा 24x7 फंड ट्रांसफर की पेशकश करती है जो NPCI द्वारा संचालित होती है। एकीकृत भुगतान इंटरफेस आभासी भुगतान पते का उपयोग करते हुए एक इंटरऑपरेबल वास्तविक समय भुगतान इंटरफेस प्रदान करता है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [

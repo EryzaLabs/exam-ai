@@ -805,12 +805,12 @@
     {
       "id": "upessc_m72_q27",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "97. स्कूल सिस्टम में IT प्रशासकों द्वारा किए जाने वाले “डेटा बैकअप सत्यापन” रूटीन का कार्य क्या है?",
+      "question_hindi": "89. कौन सा सुरक्षा प्रोटोकॉल उपयोगकर्ता के वेब ब्राउज़र और UDISE+ वेब पोर्टल के बीच एन्क्रिप्टेड संचार सुनिश्चित करता है?",
       "options_hindi": [
-        "हर दिन सभी केंद्रीय डेटाबेस लेनदेन फ़ाइलों की भौतिक हार्ड कॉपी प्रिंट करना",
-        "सिस्टम विफलता के दौरान पुनर्प्राप्ति सुनिश्चित करने के लिए बैकअप फ़ाइलों का परीक्षण और पुनर्स्थापना करना",
-        "क्लाउड स्टोरेज स्थान बचाने के लिए सर्वर ड्राइव से पुराने बैकअप फ़ाइलों को स्थायी रूप से हटाना",
-        "केंद्रीय डेटाबेस फ़ाइलों को इस हद तक एन्क्रिप्ट करना कि अधिकृत सिस्टम प्रशासक भी उन्हें नहीं खोल सकें"
+        "सरल मेल ट्रांसफर प्रोटोकॉल (SMTP)",
+        "फाइल ट्रांसफर प्रोटोकॉल (FTP) विरासत\nअनएन्क्रिप्टेड",
+        "HTTPS (हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल\nसुरक्षित)",
+        "उपयोगकर्ता डाटाग्राम प्रोटोकॉल (UDP) अनएन्क्रिप्टेड"
       ],
       "option_labels": [
         "A",
@@ -821,22 +821,22 @@
       "source": "AI-generated from supplied reference material; School Data Management and Information Systems",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "What is the function of 'Data Backup Verification' routines performed by IT administrators in school systems?",
+      "question_english": "Which security protocol ensures encrypted communication between a user’s web browser and the UDISE+ web portal?",
       "options_english": [
-        "Printing physical hard copies of all central database transaction files on paper every day",
-        "Testing and restoring backup files periodically to ensure recoverability during system failure",
-        "Permanently deleting older backup files from server drives to save cloud storage space",
-        "Encrypting central database files so rigidly that even authorized system admins cannot open them"
+        "Simple Mail Transfer Protocol (SMTP)",
+        "File Transfer Protocol (FTP) legacy unencrypted",
+        "HTTPS (Hypertext Transfer Protocol Secure)",
+        "User Datagram Protocol (UDP) unencrypted"
       ],
-      "correct_answer": "b",
-      "explanation_english": "Data backup verification routines involve periodically testing stored backup files through test restorations to confirm data completeness and system recoverability. IT administrators execute recovery simulations to verify that database backups remain uncorrupted and readable. Regular testing guarantees that institutional records can be restored quickly following unexpected hardware crashes, ransomware attacks, or system failures, minimizing data loss and operational downtime.",
-      "explanation_hindi": "सही उत्तर (b) है। डेटा बैकअप सत्यापन रूटीन में संग्रहीत बैकअप फ़ाइलों का परीक्षण करना शामिल है ताकि डेटा की पूर्णता और सिस्टम की पुनर्प्राप्ति की पुष्टि की जा सके। IT प्रशासक यह सुनिश्चित करने के लिए पुनर्प्राप्ति अनुकरण करते हैं कि डेटाबेस बैकअप अव्यवस्थित और पठनीय बने रहें। नियमित परीक्षण यह सुनिश्चित करता है कि संस्थागत रिकॉर्ड अप्रत्याशित हार्डवेयर क्रैश, रैनसमवेयर हमलों या सिस्टम विफलताओं के बाद जल्दी से पुनर्स्थापित किए जा सकें, जिससे डेटा हानि और संचालन में रुकावट को कम किया जा सके।",
+      "correct_answer": "c",
+      "explanation_english": "Hypertext Transfer Protocol Secure provides encrypted communication and secure data transfer between client web browsers and the UDISE+ portal. HTTPS incorporates SSL and TLS encryption protocols to protect sensitive user credentials, personal student details, and administrative inputs from network eavesdropping, packet interception, and data tampering, preserving web communication security and user privacy during online portal interactions.",
+      "explanation_hindi": "सही उत्तर (c) है। हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल सुरक्षित उपयोगकर्ता के वेब ब्राउज़र और UDISE+ पोर्टल के बीच एन्क्रिप्टेड संचार और सुरक्षित डेटा ट्रांसफर प्रदान करता है। HTTPS संवेदनशील उपयोगकर्ता क्रेडेंशियल, व्यक्तिगत छात्र विवरण और प्रशासनिक इनपुट को नेटवर्क ईव्सड्रॉपिंग, पैकेट इंटरसेप्शन और डेटा छेड़छाड़ से सुरक्षित करने के लिए SSL और TLS एन्क्रिप्शन प्रोटोकॉल को शामिल करता है, ऑनलाइन पोर्टल इंटरैक्शन के दौरान वेब संचार सुरक्षा और उपयोगकर्ता गोपनीयता को बनाए रखता है।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
       "key_facts": [
-        "Data backup verification ensures data completeness and recoverability.",
-        "IT administrators perform recovery simulations to test backups.",
-        "Printed answer key: (B) Testing and restoring backup files periodically"
+        "HTTPS is essential for secure web communication.",
+        "It uses SSL and TLS encryption protocols.",
+        "Printed answer key: (C) HTTPS (Hypertext Transfer Protocol Secure)"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -924,12 +924,12 @@
     {
       "id": "upessc_m72_q30",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "89. कौन सा सुरक्षा प्रोटोकॉल उपयोगकर्ता के वेब ब्राउज़र और UDISE+ वेब पोर्टल के बीच एन्क्रिप्टेड संचार सुनिश्चित करता है?",
+      "question_hindi": "छुट्टी के संतुलन और प्रक्रिया प्रबंधन के संबंध में, निम्नलिखित में से कौन सा सही है?",
       "options_hindi": [
-        "सरल मेल ट्रांसफर प्रोटोकॉल (SMTP)",
-        "फाइल ट्रांसफर प्रोटोकॉल (FTP) विरासत\nअनएन्क्रिप्टेड",
-        "HTTPS (हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल\nसुरक्षित)",
-        "उपयोगकर्ता डाटाग्राम प्रोटोकॉल (UDP) अनएन्क्रिप्टेड"
+        "छुट्टी के संतुलन और प्रक्रिया प्रबंधन की प्राथमिक परिभाषा और मानक विशेषताएँ",
+        "सामान्य सिद्धांत",
+        "संचालनात्मक मानदंड",
+        "रणनीतिक दिशानिर्देश"
       ],
       "option_labels": [
         "A",
@@ -940,22 +940,23 @@
       "source": "AI-generated from supplied reference material; School Data Management and Information Systems",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Which security protocol ensures encrypted communication between a user’s web browser and the UDISE+ web portal?",
+      "question_english": "Regarding managing leave balances and processing, which of the following is correct?",
       "options_english": [
-        "Simple Mail Transfer Protocol (SMTP)",
-        "File Transfer Protocol (FTP) legacy unencrypted",
-        "HTTPS (Hypertext Transfer Protocol Secure)",
-        "User Datagram Protocol (UDP) unencrypted"
+        "Primary definition and standard features of managing leave balances and processing",
+        "General principles",
+        "Operational criteria",
+        "Strategic guidelines"
       ],
-      "correct_answer": "c",
-      "explanation_english": "Hypertext Transfer Protocol Secure provides encrypted communication and secure data transfer between client web browsers and the UDISE+ portal. HTTPS incorporates SSL and TLS encryption protocols to protect sensitive user credentials, personal student details, and administrative inputs from network eavesdropping, packet interception, and data tampering, preserving web communication security and user privacy during online portal interactions.",
-      "explanation_hindi": "सही उत्तर (c) है। हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल सुरक्षित उपयोगकर्ता के वेब ब्राउज़र और UDISE+ पोर्टल के बीच एन्क्रिप्टेड संचार और सुरक्षित डेटा ट्रांसफर प्रदान करता है। HTTPS संवेदनशील उपयोगकर्ता क्रेडेंशियल, व्यक्तिगत छात्र विवरण और प्रशासनिक इनपुट को नेटवर्क ईव्सड्रॉपिंग, पैकेट इंटरसेप्शन और डेटा छेड़छाड़ से सुरक्षित करने के लिए SSL और TLS एन्क्रिप्शन प्रोटोकॉल को शामिल करता है, ऑनलाइन पोर्टल इंटरैक्शन के दौरान वेब संचार सुरक्षा और उपयोगकर्ता गोपनीयता को बनाए रखता है।",
+      "correct_answer": "a",
+      "explanation_english": "The correct option is 'Primary definition and standard features of managing leave balances and processing'. This option highlights the essential aspects of leave management, which includes administrative approval workflows. The Staff HR module automates leave administration by tracking employee leave entitlements, accumulated balances, and absence history. It provides an online submission and approval workflow where staff request leave and administrators review applications digitally, ensuring compliance with service conditions.",
+      "explanation_hindi": "सही उत्तर (a) है। यह विकल्प छुट्टी प्रबंधन के आवश्यक पहलुओं को उजागर करता है, जिसमें प्रशासनिक अनुमोदन कार्यप्रवाह शामिल हैं। स्टाफ एचआर मॉड्यूल छुट्टी प्रशासन को स्वचालित करता है, जिसमें कर्मचारियों की छुट्टी के अधिकार, संचित संतुलन और अनुपस्थिति का इतिहास शामिल है। यह एक ऑनलाइन सबमिशन और अनुमोदन कार्यप्रवाह प्रदान करता है, जहाँ स्टाफ छुट्टी का अनुरोध करता है और प्रशासक डिजिटल रूप से आवेदन की समीक्षा करते हैं।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
       "key_facts": [
-        "HTTPS is essential for secure web communication.",
-        "It uses SSL and TLS encryption protocols.",
-        "Printed answer key: (C) HTTPS (Hypertext Transfer Protocol Secure)"
+        "Automated leave administration tracks employee leave entitlements and balances.",
+        "Online submission and approval workflows enhance efficiency.",
+        "Ensures compliance with service conditions.",
+        "Printed answer key: (A) Managing leave balances and processing"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

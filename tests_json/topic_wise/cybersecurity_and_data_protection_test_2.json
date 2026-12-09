@@ -205,7 +205,7 @@
     {
       "id": "ddd1eef7-123b-42c9-977b-796eace58bb5",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "45. सूची I को सूची II के साथ मिलाएं:\nसूची I: (सुरक्षा तंत्र)\nP. एंटीवायरस सॉफ़्टवेयर\nQ. फ़ायरवॉल\nR. डेटा एन्क्रिप्शन\nS. दो-कारक प्रमाणीकरण\nसूची II: (प्राथमिक सुरक्षा कार्य)",
+      "question_hindi": "45. सूची I को सूची II के साथ मिलाएं:\nसूची I: (सुरक्षा तंत्र)\nP. एंटीवायरस सॉफ़्टवेयर\nQ. फ़ायरवॉल\nR. डेटा एन्क्रिप्शन\nS. दो-कारक प्रमाणीकरण\nसूची II: (प्राथमिक सुरक्षा कार्य)\nI. अनधिकृत पहुँच को रोकता है\nII. आने और जाने वाले नेटवर्क ट्रैफ़िक की निगरानी और नियंत्रण करता है\nIII. डेटा की गोपनीयता सुनिश्चित करता है\nIV. उपयोगकर्ता की पहचान की पुष्टि करता है",
       "options_hindi": [
         "P-II, Q-I, R-IV, S-III",
         "P-I, Q-II, R-IV, S-III",
@@ -221,7 +221,7 @@
       "source": "AI-generated from supplied reference material; Cybersecurity and Data Protection",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Match List I with List II:\nList I: (Security Mechanism)\nP. Antivirus Software\nQ. Firewall\nR. Data Encryption\nS. Two-Factor Authentication\nList II: (Primary Security Function)",
+      "question_english": "Match List I with List II:\nList I: (Security Mechanism)\nP. Antivirus Software\nQ. Firewall\nR. Data Encryption\nS. Two-Factor Authentication\nList II: (Primary Security Function)\nI. Prevents unauthorized access\nII. Monitors and controls incoming and outgoing network traffic\nIII. Ensures data confidentiality\nIV. Verifies user identity",
       "options_english": [
         "P-II, Q-I, R-IV, S-III",
         "P-I, Q-II, R-IV, S-III",
@@ -230,7 +230,7 @@
       ],
       "correct_answer": "a",
       "explanation_english": "Essential security mechanisms fulfill complementary roles within an organizational cyber defense architecture. Antivirus software scans local host storage drives to detect and remove malicious code. A firewall filters incoming and outgoing traffic based on predefined security rules. Data encryption converts plaintext into unreadable ciphertext to guarantee confidentiality. Two-factor authentication verifies user identity using multiple distinct factors, preventing unauthorized system access through stolen passwords.",
-      "explanation_hindi": "सही उत्तर (a) है। आवश्यक सुरक्षा तंत्र संगठनात्मक साइबर रक्षा आर्किटेक्चर में पूरक भूमिकाएँ निभाते हैं। एंटीवायरस सॉफ़्टवेयर स्थानीय होस्ट भंडारण ड्राइव को स्कैन करता है ताकि दुर्भावनापूर्ण कोड का पता लगाया जा सके और उसे हटाया जा सके। फ़ायरवॉल पूर्वनिर्धारित सुरक्षा नियमों के आधार पर आने वाले और जाने वाले ट्रैफ़िक को फ़िल्टर करता है। डेटा एन्क्रिप्शन स्पष्ट पाठ को अपठनीय सिफरटेक्स्ट में परिवर्तित करता है ताकि गोपनीयता सुनिश्चित की जा सके। दो-कारक प्रमाणीकरण कई अलग-अलग कारकों का उपयोग करके उपयोगकर्ता की पहचान की पुष्टि करता है, जिससे चोरी हुए पासवर्ड के माध्यम से अनधिकृत प्रणाली पहुंच को रोका जा सके।",
+      "explanation_hindi": "आवश्यक सुरक्षा तंत्र संगठनात्मक साइबर रक्षा आर्किटेक्चर में पूरक भूमिकाएँ निभाते हैं। एंटीवायरस सॉफ़्टवेयर स्थानीय होस्ट स्टोरेज ड्राइव को स्कैन करता है ताकि दुर्भावनापूर्ण कोड का पता लगाया जा सके और उसे हटाया जा सके। फ़ायरवॉल पूर्वनिर्धारित सुरक्षा नियमों के आधार पर आने और जाने वाले ट्रैफ़िक को फ़िल्टर करता है। डेटा एन्क्रिप्शन स्पष्ट पाठ को अपठनीय सिफर टेक्स्ट में परिवर्तित करता है ताकि गोपनीयता सुनिश्चित की जा सके। दो-कारक प्रमाणीकरण उपयोगकर्ता की पहचान की पुष्टि करता है, जिससे चोरी हुए पासवर्ड के माध्यम से अनधिकृत सिस्टम पहुँच को रोका जा सके।",
       "topic": "Cybersecurity and Data Protection",
       "difficulty": "medium",
       "key_facts": [
@@ -596,9 +596,9 @@
     {
       "id": "c52f6990-09cb-425b-9ec2-181299e2763f",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "90. सूची I को सूची II के साथ मिलाएँ:\nसूची I: (साइबर सुरक्षा शब्द)\nP. बॉटनेट\nQ. फिरौती मांगने वाला मालवेयर\nR. रूटकिट\nS. एडवेयर\nसूची II: (विवरण)\nI. एक नेटवर्क\n\nसमझौता किए गए\nकंप्यूटरों का\nजो एक हमलावर द्वारा दूरस्थ रूप से नियंत्रित होते हैं",
+      "question_hindi": "90. सूची I को सूची II के साथ मिलाएँ:\nसूची I: (साइबर सुरक्षा शब्द)\nP. बॉटनेट\nQ. फिरौती मांगने वाला मालवेयर\nR. रूटकिट\nS. एडवेयर\nसूची II: (विवरण)\nI. एक नेटवर्क\nII. ऐसा मालवेयर जो फ़ाइलों को एन्क्रिप्ट करता है और डिक्रिप्शन के लिए भुगतान की मांग करता है\nIII. ऐसा सॉफ़्टवेयर जो कंप्यूटर तक अनधिकृत पहुँच प्रदान करता है\nIV. ऐसा सॉफ़्टवेयर जो अवांछित विज्ञापन प्रदर्शित करता है",
       "options_hindi": [
-        "P-I, Q-IV, R-III, S-II",
+        "P-I, Q-II, R-III, S-IV",
         "P-II, Q-III, R-IV, S-I",
         "P-III, Q-I, R-II, S-IV",
         "P-IV, Q-II, R-I, S-III"
@@ -612,16 +612,16 @@
       "source": "AI-generated from supplied reference material; Cybersecurity and Data Protection",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "90. Match List I with List II:\nList I: (Cyber Security Term)\nP. Botnet\nQ. Ransomware\nR. Rootkit\nS. Adware\nList II: (Description)\nI. Network of compromised computers controlled remotely by an attacker",
+      "question_english": "90. Match List I with List II:\nList I: (Cyber Security Term)\nP. Botnet\nQ. Ransomware\nR. Rootkit\nS. Adware\nList II: (Description)\nI. Network of compromised computers controlled remotely by an attacker\nII. Malware that encrypts files and demands payment for decryption\nIII. Software that provides unauthorized access to a computer\nIV. Software that displays unwanted advertisements",
       "options_english": [
-        "P-I, Q-IV, R-III, S-II",
+        "P-I, Q-II, R-III, S-IV",
         "P-II, Q-III, R-IV, S-I",
         "P-III, Q-I, R-II, S-IV",
         "P-IV, Q-II, R-I, S-III"
       ],
       "correct_answer": "a",
       "explanation_english": "Distinct malware categories exhibit unique operational behaviors. A botnet is a network of compromised computers controlled remotely by an attacker. Ransomware encrypts user files and locks access until a monetary ransom is paid. A rootkit grants privileged, hidden administrator access to system operating systems. Adware automatically displays unauthorized advertisement pop-ups on infected endpoint devices.",
-      "explanation_hindi": "सही उत्तर (a) है। विभिन्न प्रकार के मालवेयर अद्वितीय संचालन व्यवहार प्रदर्शित करते हैं। बॉटनेट एक नेटवर्क है जिसमें समझौता किए गए कंप्यूटर होते हैं जिन्हें एक हमलावर द्वारा दूरस्थ रूप से नियंत्रित किया जाता है। फिरौती मांगने वाला मालवेयर उपयोगकर्ता की फ़ाइलों को एन्क्रिप्ट करता है और एक मौद्रिक फिरौती का भुगतान किए जाने तक पहुँच को लॉक कर देता है। रूटकिट प्रणाली के ऑपरेटिंग सिस्टम में विशेषाधिकार प्राप्त, छिपी हुई व्यवस्थापक पहुँच प्रदान करता है। एडवेयर संक्रमित एंडपॉइंट उपकरणों पर अनधिकृत विज्ञापन पॉप-अप प्रदर्शित करता है।",
+      "explanation_hindi": "विभिन्न प्रकार के मालवेयर अद्वितीय संचालन व्यवहार प्रदर्शित करते हैं। बॉटनेट एक नेटवर्क है जिसमें समझौता किए गए कंप्यूटर होते हैं जिन्हें एक हमलावर द्वारा दूरस्थ रूप से नियंत्रित किया जाता है। फिरौती मांगने वाला मालवेयर उपयोगकर्ता की फ़ाइलों को एन्क्रिप्ट करता है और भुगतान किए जाने तक पहुँच को लॉक कर देता है। रूटकिट सिस्टम ऑपरेटिंग सिस्टम में विशेषाधिकार प्राप्त, छिपी हुई व्यवस्थापक पहुँच प्रदान करता है। एडवेयर संक्रमित अंत बिंदु उपकरणों पर अनधिकृत विज्ञापन पॉप-अप स्वचालित रूप से प्रदर्शित करता है।",
       "topic": "Cybersecurity and Data Protection",
       "difficulty": "medium",
       "key_facts": [

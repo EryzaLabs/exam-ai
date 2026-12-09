@@ -86,7 +86,7 @@
     {
       "id": "c924795e-4c20-4570-adce-47769f4e02ae",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूची I को सूची II से मिलाएं:\nसूची I: (MIS सुरक्षा खतरा)\nP. अनधिकृत प्रणाली पहुँच\nQ. सर्वर विफलता के कारण डेटा हानि\nR. नेटवर्क पर डेटा इंटरसेप्शन\nS. SQL इंजेक्शन / प्रणाली भेद्यता\nसूची II: (निवारण उपाय)\nI. HTTPS / SSL एन्क्रिप्शन\nII. मजबूत प्रमाणीकरण और भूमिका-आधारित पहुँच नियंत्रण\nIII. नियमित इनपुट मान्यता और सुरक्षा पैचिंग",
+      "question_hindi": "सूची I को सूची II से मिलाएं:\nसूची I: (MIS सुरक्षा खतरा)\nP. अनधिकृत प्रणाली पहुँच\nQ. सर्वर विफलता के कारण डेटा हानि\nR. नेटवर्क पर डेटा इंटरसेप्शन\nS. SQL इंजेक्शन / प्रणाली भेद्यता\nसूची II: (निवारण उपाय)\nI. HTTPS / SSL एन्क्रिप्शन\nII. मजबूत प्रमाणीकरण और भूमिका-आधारित पहुँच नियंत्रण\nIII. नियमित इनपुट मान्यता और सुरक्षा पैचिंग\nIV. डेटा बैकअप और पुनर्प्राप्ति समाधान",
       "options_hindi": [
         "P-II, Q-IV, R-I, S-III",
         "P-I, Q-II, R-III, S-IV",
@@ -102,7 +102,7 @@
       "source": "AI-generated from supplied reference material; School Data Management and Information Systems",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Match List I with List II:\nList I: (MIS Security Threat)\nP. Unauthorized System Access\nQ. Data Loss due to Server Failure\nR. Data Interception over Network\nS. SQL Injection / System Vulnerability\nList II: (Mitigation Measure)\nI. HTTPS / SSL Encryption\nII. Strong Authentication & Role-Based Access Control\nIII. Regular Input Validation and Security Patching",
+      "question_english": "Match List I with List II:\nList I: (MIS Security Threat)\nP. Unauthorized System Access\nQ. Data Loss due to Server Failure\nR. Data Interception over Network\nS. SQL Injection / System Vulnerability\nList II: (Mitigation Measure)\nI. HTTPS / SSL Encryption\nII. Strong Authentication & Role-Based Access Control\nIII. Regular Input Validation and Security Patching\nIV. Data Backup and Recovery Solutions",
       "options_english": [
         "P-II, Q-IV, R-I, S-III",
         "P-I, Q-II, R-III, S-IV",
@@ -111,7 +111,7 @@
       ],
       "correct_answer": "a",
       "explanation_english": "Protecting management information systems requires targeted technical countermeasures against specific threats. Unauthorized system access is controlled using strong user authentication and role-based permissions. Server failure data loss is mitigated through redundant off-site cloud backups. Interception during network transmission is prevented using HTTPS and SSL encryption. Finally, software vulnerabilities and SQL injection risks are mitigated via regular input validation and security patching.",
-      "explanation_hindi": "सही उत्तर (a) है। प्रबंधन सूचना प्रणालियों की सुरक्षा के लिए विशिष्ट खतरों के खिलाफ लक्षित तकनीकी उपायों की आवश्यकता होती है। अनधिकृत प्रणाली पहुँच को मजबूत उपयोगकर्ता प्रमाणीकरण और भूमिका-आधारित अनुमतियों का उपयोग करके नियंत्रित किया जाता है। सर्वर विफलता के कारण डेटा हानि को ऑफ-साइट क्लाउड बैकअप के माध्यम से कम किया जाता है। नेटवर्क ट्रांसमिशन के दौरान इंटरसेप्शन को HTTPS और SSL एन्क्रिप्शन का उपयोग करके रोका जाता है। अंततः, सॉफ़्टवेयर भेद्यताओं और SQL इंजेक्शन के खतरों को नियमित इनपुट मान्यता और सुरक्षा पैचिंग के माध्यम से कम किया जाता है।",
+      "explanation_hindi": "प्रबंधन सूचना प्रणालियों की सुरक्षा के लिए विशिष्ट खतरों के खिलाफ लक्षित तकनीकी उपायों की आवश्यकता होती है। अनधिकृत प्रणाली पहुँच को मजबूत उपयोगकर्ता प्रमाणीकरण और भूमिका-आधारित अनुमतियों का उपयोग करके नियंत्रित किया जाता है। सर्वर विफलता के कारण डेटा हानि को अतिरिक्त ऑफ-साइट क्लाउड बैकअप के माध्यम से कम किया जाता है। नेटवर्क ट्रांसमिशन के दौरान इंटरसेप्शन को HTTPS और SSL एन्क्रिप्शन का उपयोग करके रोका जाता है। अंततः, सॉफ़्टवेयर कमजोरियों और SQL इंजेक्शन के खतरों को नियमित इनपुट मान्यता और सुरक्षा पैचिंग के माध्यम से कम किया जाता है।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
       "key_facts": [

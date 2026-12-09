@@ -682,7 +682,7 @@
     {
       "id": "548d231d-0882-4c25-9fdf-a0c12af1a7db",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूची I को सूची II के साथ मिलाएं:\nसूची I: (स्प्रेडशीट त्रुटि)\nP. #####\nQ. #REF!\nR. #NAME?\nS. #VALUE!\nसूची II: (आधारभूत कारण)\nI. कॉलम चौड़ाई प्रारूपित संख्या को प्रदर्शित करने के लिए बहुत संकीर्ण है\nII. सेल संदर्भ अमान्य है क्योंकि सेल को हटा दिया गया था\n\nU",
+      "question_hindi": "सूची I को सूची II के साथ मिलाएं:\nसूची I: (स्प्रेडशीट त्रुटि)\nP. #####\nQ. #REF!\nR. #NAME?\nS. #VALUE!\nसूची II: (आधारभूत कारण)\nI. कॉलम चौड़ाई प्रारूपित संख्या को प्रदर्शित करने के लिए बहुत संकीर्ण है\nII. सेल संदर्भ अमान्य है क्योंकि सेल को हटा दिया गया था\nIII. फ़ंक्शन नाम मान्यता प्राप्त नहीं है\nIV. तर्क या ऑपरेटर का गलत प्रकार",
       "options_hindi": [
         "P-I, Q-II, R-III, S-IV",
         "P-II, Q-I, R-III, S-IV",
@@ -698,7 +698,7 @@
       "source": "AI-generated from supplied reference material; Word Processing and Spreadsheet Applications",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Match List I with List II:\nList I: (Spreadsheet Error)\nP. #####\nQ. #REF!\nR. #NAME?\nS. #VALUE!\nList II: (Underlying Cause)\nI. Column width is too narrow to display the formatted number\nII. Cell reference is invalid because cell was deleted\n\nU",
+      "question_english": "Match List I with List II:\nList I: (Spreadsheet Error)\nP. #####\nQ. #REF!\nR. #NAME?\nS. #VALUE!\nList II: (Underlying Cause)\nI. Column width is too narrow to display the formatted number\nII. Cell reference is invalid because cell was deleted\nIII. Function name is not recognized\nIV. Wrong type of argument or operand",
       "options_english": [
         "P-I, Q-II, R-III, S-IV",
         "P-II, Q-I, R-III, S-IV",
@@ -707,7 +707,7 @@
       ],
       "correct_answer": "a",
       "explanation_english": "Spreadsheet error codes provide specific diagnostic indications regarding underlying calculation or structural failures. The error ##### signifies insufficient column width to display formatted numerical values. #REF! indicates an invalid cell reference resulting from deleted cells. #NAME? points to an unrecognized function name or spelling error within a formula. Finally, #VALUE! appears when a formula encounters inappropriate data types during evaluation.",
-      "explanation_hindi": "सही उत्तर (a) है। स्प्रेडशीट त्रुटि कोड विशिष्ट निदान संकेत प्रदान करते हैं जो अंतर्निहित गणना या संरचनात्मक विफलताओं के बारे में जानकारी देते हैं। त्रुटि ##### प्रारूपित संख्यात्मक मानों को प्रदर्शित करने के लिए अपर्याप्त कॉलम चौड़ाई को दर्शाती है। #REF! एक अमान्य सेल संदर्भ को इंगित करता है जो हटाए गए सेल के परिणामस्वरूप होता है। #NAME? एक फ़ंक्शन नाम या फ़ॉर्मूला के भीतर वर्तनी त्रुटि को दर्शाता है। अंत में, #VALUE! तब प्रकट होता है जब कोई फ़ॉर्मूला मूल्यांकन के दौरान अनुपयुक्त डेटा प्रकारों का सामना करता है।",
+      "explanation_hindi": "स्प्रेडशीट त्रुटि कोड विशिष्ट निदान संकेत प्रदान करते हैं जो अंतर्निहित गणना या संरचनात्मक विफलताओं के बारे में जानकारी देते हैं। त्रुटि ##### प्रारूपित संख्यात्मक मानों को प्रदर्शित करने के लिए अपर्याप्त कॉलम चौड़ाई को दर्शाती है। #REF! हटाए गए सेल के परिणामस्वरूप अमान्य सेल संदर्भ को इंगित करता है। #NAME? एक अनजान फ़ंक्शन नाम या सूत्र में वर्तनी त्रुटि की ओर इशारा करता है। अंत में, #VALUE! तब प्रकट होता है जब कोई सूत्र मूल्यांकन के दौरान अनुपयुक्त डेटा प्रकारों का सामना करता है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
       "key_facts": [
