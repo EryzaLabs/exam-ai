@@ -262,7 +262,6 @@ def main():
 
     tg_result = None
     if args.send_telegram and not args.dry_run:
-        import urllib.request
         env_map = {}
         env_path = os.path.join(BASE_DIR, "server", ".env")
         if os.path.exists(env_path):
