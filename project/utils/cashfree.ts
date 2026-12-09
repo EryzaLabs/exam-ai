@@ -226,6 +226,25 @@ export const initiatePayment = async (
           contact: userPhone || '9999999999',
         },
         theme: { color: '#f2c94c' },
+        config: {
+          display: {
+            blocks: {
+              upi: {
+                name: 'Pay via UPI (QR / App / ID)',
+                instruments: [
+                  {
+                    method: 'upi',
+                    flows: ['qr', 'intent', 'collect'],
+                  },
+                ],
+              },
+            },
+            sequence: ['block.upi'],
+            preferences: {
+              show_default_blocks: true,
+            },
+          },
+        },
         modal: {
           ondismiss: () => {
             onError('Payment cancelled by user');
