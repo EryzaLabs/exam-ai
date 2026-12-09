@@ -43,12 +43,13 @@ import {
   MessageCircle,
   Phone,
   X,
+  QrCode,
 } from 'lucide-react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useAuth } from '@/context/auth-context';
 import { auth } from '@/services/firebaseConfig';
 import userService from '@/services/user-service';
-import { initiatePayment, PENDING_ORDER_STORAGE_KEY, verifyOrderWithServer } from '@/utils/cashfree';
+import { initiatePayment, initiateRazorpayQrPayment, PENDING_ORDER_STORAGE_KEY, verifyOrderWithServer } from '@/utils/cashfree';
 import { trackFunnelEvent } from '@/services/analytics-service';
 import DesktopDashboard from '@/components/DesktopDashboard';
 import { AstraMark } from '@/components/chalkboard/AstraLogo';
@@ -423,7 +424,7 @@ export default function PremiumScreen() {
     }
   };
 
-  const handlePurchase = async () => {
+  const handlePurchase = async (useRazorpayQr = false) => {
     if (!user) {
       requireAuth(() => {}, {
         title: 'Sign in to unlock Premium',
@@ -508,7 +509,8 @@ export default function PremiumScreen() {
       amount: finalAmount,
     }).catch(() => {});
 
-    initiatePayment(
+    const payRunner = useRazorpayQr ? initiateRazorpayQrPayment : initiatePayment;
+    payRunner(
       async () => {
         try {
           trackFunnelEvent('payment_success', {
@@ -1011,7 +1013,7 @@ export default function PremiumScreen() {
               </View>
 
               <TouchableOpacity
-                onPress={handlePurchase}
+                onPress={() => handlePurchase(false)}
                 disabled={loading}
                 activeOpacity={0.88}
                 style={{
@@ -1036,6 +1038,32 @@ export default function PremiumScreen() {
                   </Text>
                 )}
               </TouchableOpacity>
+
+              {!appliedCoupon?.isFree && (
+                <TouchableOpacity
+                  onPress={() => handlePurchase(true)}
+                  disabled={loading}
+                  activeOpacity={0.85}
+                  style={{
+                    backgroundColor: colors.surface2,
+                    borderWidth: 1,
+                    borderColor: colors.line,
+                    borderRadius: 10,
+                    paddingHorizontal: 14,
+                    paddingVertical: 10,
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    flexDirection: 'row',
+                    gap: 6,
+                    opacity: loading ? 0.6 : 1,
+                  }}
+                >
+                  <QrCode size={15} color={colors.accent} />
+                  <Text style={{ fontSize: 13.5, fontWeight: '600', color: colors.text }}>
+                    UPI QR Code
+                  </Text>
+                </TouchableOpacity>
+              )}
             </View>
 
             {/* Collapsed / Expanded Coupon Section */}

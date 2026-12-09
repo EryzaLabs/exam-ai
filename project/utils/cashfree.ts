@@ -4,6 +4,7 @@ import * as WebBrowser from 'expo-web-browser';
 import { auth } from '@/services/firebaseConfig';
 import { requestPhoneNumberModal } from '@/components/chalkboard/PhonePromptModal';
 import { requestUpiPaymentModal } from '@/components/chalkboard/UpiPaymentModal';
+import { openRazorpayQrModal } from '@/components/chalkboard/RazorpayQrModal';
 
 const USE_DIRECT_UPI = process.env.EXPO_PUBLIC_DIRECT_UPI === 'true';
 const RAZORPAY_KEY_ID = process.env.EXPO_PUBLIC_RAZORPAY_KEY_ID || '';
@@ -114,6 +115,58 @@ export const verifyOrderWithServer = async (
     status: verifyData?.order_status,
     message: verifyData?.message,
   };
+};
+
+export const initiateRazorpayQrPayment = async (
+  onSuccess: () => void,
+  onError: (error: string) => void,
+  optionsInput?: InitiatePaymentOptions
+) => {
+  try {
+    if (!auth.currentUser) {
+      onError('Please log in before making a purchase.');
+      return;
+    }
+    const amountInRupees =
+      optionsInput?.amountInRupees ??
+      (optionsInput?.amountInPaise ? Math.round(optionsInput.amountInPaise / 100) : 499);
+    const currentUid = optionsInput?.userId || auth.currentUser?.uid;
+
+    const headers: Record<string, string> = { 'Content-Type': 'application/json' };
+    const idToken = await auth.currentUser?.getIdToken().catch(() => null);
+    if (idToken) headers.Authorization = `Bearer ${idToken}`;
+
+    const res = await fetch(`${API_BASE_URL}/payment/razorpay/create-qr`, {
+      method: 'POST',
+      headers,
+      body: JSON.stringify({
+        amount: amountInRupees,
+        uid: currentUid,
+        plan_id: optionsInput?.planId || 'lifetime',
+        subject: optionsInput?.subject,
+        coupon_code: optionsInput?.couponCode,
+      }),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok || !data?.qr_id || !data?.image_url) {
+      throw new Error(data?.error || 'Failed to generate Razorpay QR code');
+    }
+
+    const paid = await openRazorpayQrModal({
+      qrId: data.qr_id,
+      imageUrl: data.image_url,
+      amountRupees: data.amount_rupees ?? amountInRupees,
+      planName: data.plan_name || 'Astra Exam AI Pass',
+    });
+
+    if (paid) {
+      onSuccess();
+    } else {
+      onError('Payment cancelled');
+    }
+  } catch (err: any) {
+    onError(err?.message || 'Failed to start Razorpay QR payment');
+  }
 };
 
 export const initiatePayment = async (

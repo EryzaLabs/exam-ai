@@ -1706,7 +1706,208 @@ router.post('/razorpay/webhook', async (req: Request, res: Response) => {
   }
 });
 
+export const razorpayCreateQrHandler = async (
+  req: AuthenticatedRequest,
+  res: Response
+) => {
+  try {
+    const keyId = process.env.RAZORPAY_KEY_ID || '';
+    const keySecret = process.env.RAZORPAY_KEY_SECRET || '';
+    if (!keyId || !keySecret) {
+      return res.status(500).json({ error: 'Razorpay credentials not configured on server' });
+    }
+
+    const { amount, uid, customer_id, plan_id, coupon_code, subject } = req.body || {};
+    const requestedUid = uid || customer_id;
+    if (req.authUid && requestedUid && req.authUid !== requestedUid && !req.isAdmin) {
+      return res.status(403).json({ error: 'Forbidden: UID mismatch' });
+    }
+
+    const { env } = getCashfreeConfig();
+    let finalAmountRupees: number;
+    let amountPaise: number;
+    let plan = SUBSCRIPTION_PLANS.lifetime;
+    let periodDays = 36500;
+    let appliedCouponCode: string | undefined;
+
+    if (plan_id) {
+      const resolved = resolvePlanAndPeriod(plan_id, amount ? Number(amount) : undefined);
+      plan = resolved.plan;
+      periodDays = resolved.periodDays;
+      finalAmountRupees = plan.price;
+
+      if (coupon_code) {
+        const cleanCoupon = String(coupon_code).trim().toUpperCase();
+        const coupon = COUPONS[cleanCoupon];
+        if (!coupon || !coupon.active || !isCouponAllowedInEnv(cleanCoupon, env)) {
+          return res.status(400).json({ error: 'Invalid or unavailable coupon code' });
+        }
+        if (!isCouponValidForPlan(coupon, plan.id)) {
+          return res.status(400).json({ error: `Coupon ${coupon.code} is only valid on the ₹299 Pro Monthly plan` });
+        }
+        if (!isCouponQuotaAvailable(coupon.code, coupon.maxUsers, requestedUid || req.authUid)) {
+          return res.status(400).json({ error: getCouponExhaustedMessage(coupon) });
+        }
+        const { finalAmount: calcAmount, isFree } = calculateDiscount(coupon, plan.price);
+        if (isFree || calcAmount <= 0) {
+          return res.status(400).json({ error: 'Use /api/payment/redeem-coupon for 100% free coupons' });
+        }
+        finalAmountRupees = calcAmount;
+        appliedCouponCode = cleanCoupon;
+      }
+      amountPaise = Math.round(finalAmountRupees * 100);
+    } else {
+      amountPaise = Math.round(Number(amount));
+      finalAmountRupees = Math.round((amountPaise / 100) * 100) / 100;
+    }
+
+    if (!Number.isFinite(amountPaise) || amountPaise < 100) {
+      return res.status(400).json({ error: 'Minimum order amount is 100 paise (₹1)' });
+    }
+
+    const customerId =
+      req.authUid || requestedUid || `cust_${Date.now()}_${Math.random().toString(36).substring(2, 6)}`;
+    const basicAuth = Buffer.from(`${keyId}:${keySecret}`).toString('base64');
+
+    const rzpRes = await fetch('https://api.razorpay.com/v1/payments/qr_codes', {
+      method: 'POST',
+      headers: {
+        Authorization: `Basic ${basicAuth}`,
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({
+        type: 'upi_qr',
+        name: 'Astra Exam AI',
+        usage: 'single_use',
+        fixed_amount: true,
+        payment_amount: amountPaise,
+        description: `${plan.name} - Astra Exam AI`,
+        close_by: Math.floor(Date.now() / 1000) + 900,
+        notes: {
+          uid: customerId,
+          plan_id: plan.id,
+          ...(subject ? { subject: String(subject) } : {}),
+        },
+      }),
+    });
+
+    const qrData: any = await rzpRes.json().catch(() => ({}));
+    if (!rzpRes.ok || !qrData?.id) {
+      return res.status(rzpRes.status || 500).json({
+        error: qrData?.error?.description || 'Failed to create Razorpay QR code',
+      });
+    }
+
+    await createOrderRecord({
+      orderId: qrData.id,
+      uid: customerId,
+      planId: plan.id,
+      planName: plan.name,
+      periodDays,
+      expectedAmount: finalAmountRupees,
+      currency: 'INR',
+      subject,
+      couponCode: appliedCouponCode,
+    });
+
+    return res.json({
+      qr_id: qrData.id,
+      image_url: qrData.image_url,
+      amount: amountPaise,
+      amount_rupees: finalAmountRupees,
+      currency: 'INR',
+      close_by: qrData.close_by,
+      plan_name: plan.name,
+    });
+  } catch (error: any) {
+    console.error('[Razorpay QR] Create error:', error?.message || error);
+    return res.status(500).json({ error: error?.message || 'Failed to create Razorpay QR' });
+  }
+};
+
+export const razorpayQrStatusHandler = async (
+  req: AuthenticatedRequest,
+  res: Response
+) => {
+  try {
+    const keyId = process.env.RAZORPAY_KEY_ID || '';
+    const keySecret = process.env.RAZORPAY_KEY_SECRET || '';
+    const { qrId } = req.params;
+    if (!keyId || !keySecret || !qrId) {
+      return res.status(400).json({ paid: false, error: 'Missing Razorpay config or qrId' });
+    }
+
+    const basicAuth = Buffer.from(`${keyId}:${keySecret}`).toString('base64');
+    const payRes = await fetch(`https://api.razorpay.com/v1/payments/qr_codes/${encodeURIComponent(qrId)}/payments`, {
+      headers: { Authorization: `Basic ${basicAuth}` },
+    });
+    const payData: any = await payRes.json().catch(() => ({}));
+    const items: any[] = Array.isArray(payData?.items) ? payData.items : [];
+    const captured = items.find((p) => p?.status === 'captured' || p?.status === 'authorized');
+
+    if (!captured) {
+      return res.json({ paid: false });
+    }
+
+    const persistedOrder = await getOrderRecord(String(qrId));
+    const authoritativeUid = persistedOrder?.uid || req.authUid || captured?.notes?.uid;
+    if (authoritativeUid) {
+      const fallbackResolved = resolvePlanAndPeriod(
+        persistedOrder?.planId || captured?.notes?.plan_id,
+        persistedOrder?.expectedAmount || Number(captured.amount || 0) / 100
+      );
+      const claim = await claimOrderForGrant({
+        orderId: String(qrId),
+        paidAmount: persistedOrder?.expectedAmount ?? fallbackResolved.plan.price,
+        currency: 'INR',
+        fallbackUid: String(authoritativeUid),
+        fallbackPlanId: fallbackResolved.plan.id,
+        fallbackPlanName: fallbackResolved.plan.name,
+        fallbackPeriodDays: fallbackResolved.periodDays,
+        fallbackSubject: persistedOrder?.subject || captured?.notes?.subject,
+      });
+
+      if (claim.claimed && claim.order && !claim.alreadyProcessed) {
+        await recordBackendSubscription({
+          uid: claim.order.uid,
+          orderId: claim.order.orderId,
+          amount: claim.order.verifiedAmount ?? claim.order.expectedAmount,
+          currency: 'INR',
+          customerEmail: captured?.email || req.authEmail || '',
+          customerPhone: captured?.contact || '',
+          periodDays: claim.order.periodDays,
+          planId: claim.order.planId,
+          planName: claim.order.planName,
+          subject: claim.order.subject,
+        });
+        if (claim.order.planId === 'ai_test' || Number(claim.order.expectedAmount) === 9) {
+          addPaidAiCredit(claim.order.uid, 1);
+        }
+        recordServerAnalyticsEvent({
+          event: 'payment_success',
+          visitorId: claim.order.uid,
+          uid: claim.order.uid,
+          planId: claim.order.planId,
+          amount: claim.order.verifiedAmount ?? claim.order.expectedAmount,
+        });
+        markReferralConverted(claim.order.uid);
+      }
+    }
+
+    return res.json({
+      paid: true,
+      payment_id: captured.id,
+      qr_id: qrId,
+    });
+  } catch (error: any) {
+    console.error('[Razorpay QR] Status error:', error?.message || error);
+    return res.status(500).json({ paid: false, error: error?.message || 'Failed to check QR status' });
+  }
+};
+
 router.post('/razorpay/create-order', optionalAuth, razorpayCreateOrderHandler);
 router.post('/razorpay/verify-payment', optionalAuth, razorpayVerifyPaymentHandler);
+router.post('/razorpay/create-qr', optionalAuth, razorpayCreateQrHandler);
+router.get('/razorpay/qr-status/:qrId', optionalAuth, razorpayQrStatusHandler);
 
 export default router;
