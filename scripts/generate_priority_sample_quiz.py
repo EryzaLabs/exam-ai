@@ -135,6 +135,7 @@ def main():
     parser.add_argument("--count", type=int, default=12, help="Questions per mini test (10-15)")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--send-telegram", action="store_true", help="Send PNG card + Quiz Poll via Telegram Bot API")
+    parser.add_argument("--send-whatsapp", action="store_true", help="Upload PNG card + send to WhatsApp groups via Beeper Desktop API")
     args = parser.parse_args()
     q_count = max(10, min(15, args.count))
 
@@ -296,6 +297,37 @@ def main():
             ).json()
             tg_result = {"photo_ok": r1.get("ok"), "poll_ok": r2.get("ok")}
 
+    wa_result = None
+    if args.send_whatsapp and not args.dry_run:
+        import base64, requests
+        mcp_cfg = os.path.expanduser("~/.gemini/config/mcp_config.json")
+        beeper_token = ""
+        if os.path.exists(mcp_cfg):
+            with open(mcp_cfg, "r", encoding="utf-8") as mf:
+                auth_hdr = json.load(mf).get("mcpServers", {}).get("beeper", {}).get("headers", {}).get("Authorization", "")
+                beeper_token = auth_hdr.replace("Bearer ", "").strip()
+        if beeper_token:
+            b_headers = {"Authorization": f"Bearer {beeper_token}", "Content-Type": "application/json"}
+            with open(card_png, "rb") as img:
+                b64 = base64.b64encode(img.read()).decode("ascii")
+            up = requests.post(
+                "http://127.0.0.1:23373/v1/assets/upload/base64",
+                headers=b_headers,
+                json={"content": b64, "fileName": os.path.basename(card_png), "mimeType": "image/png"},
+                timeout=25,
+            )
+            if up.ok:
+                upload_id = up.json()["uploadID"]
+                wa_result = {}
+                for cid in ["616", "534"]:
+                    sr = requests.post(
+                        f"http://127.0.0.1:23373/v1/chats/{cid}/messages",
+                        headers=b_headers,
+                        json={"text": wa_msg, "attachment": {"uploadID": upload_id}},
+                        timeout=25,
+                    )
+                    wa_result[cid] = sr.ok
+
     out = {
         "topic": group_label,
         "test_id": test_id,
@@ -306,6 +338,7 @@ def main():
         "whatsapp_message": wa_msg,
         "telegram_poll": tg_poll_obj,
         "telegram_sent": tg_result,
+        "whatsapp_sent": wa_result,
     }
     print(json.dumps(out, ensure_ascii=False, indent=2))
 
