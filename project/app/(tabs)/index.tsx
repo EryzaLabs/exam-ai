@@ -319,7 +319,7 @@ export default function HomeScreen() {
   const hasPastAttempts = testHistory.length > 0;
   const hasActiveResume = activeTests.length > 0;
   const currentExamInfo = EXAMS[examMode] || EXAMS.upsc;
-  const activeSeriesPrice = examMode === 'pgt' || examMode === 'tgt' ? 199 : 99;
+  const activeSeriesPrice = examMode === 'pgt' || examMode === 'tgt' ? 199 : 79;
   const activeSeriesOriginal = examMode === 'pgt' || examMode === 'tgt' ? 999 : 299;
 
   const renderSuggestedPapers = (heading: string) => {
@@ -513,7 +513,7 @@ export default function HomeScreen() {
                         ? 'pgt-series'
                         : examMode === 'tgt'
                         ? 'tgt-series'
-                        : 'notes_monthly'
+                        : 'mocks_monthly'
                     }
                     ctaLabel={
                       examMode === 'pgt' || examMode === 'tgt'
@@ -756,7 +756,7 @@ export default function HomeScreen() {
                     <Pill label="NEW • DAY 1 FREE" variant="accent" />
                   </View>
                   <Text style={{ fontSize: 13, color: colors.muted, lineHeight: 19, marginBottom: 12 }}>
-                    Read Day 1 RTE Act 2009 Notes & attempt the 64-Q Mock FREE — or try yesterday’s UPPCS Prelims 2026 GS-I (150 Qs Solved)! Upgrade starting at ₹49/mo, ₹99/mo (Both), ₹199/mo (+ Video Lectures), or ₹299 Lifetime.
+                    Read Day 1 RTE Act 2009 Notes & attempt the 64-Q Mock FREE — or try yesterday’s UPPCS Prelims 2026 GS-I (150 Qs Solved)! Upgrade starting at ₹79/mo (Mocks), ₹99/mo (Notes), ₹149/mo (Combo), ₹299/mo (+ Video Lectures), or ₹399 Lifetime.
                   </Text>
                   <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
                     <Button
@@ -809,7 +809,7 @@ export default function HomeScreen() {
                           ? 'pgt-series'
                           : examMode === 'tgt'
                           ? 'tgt-series'
-                          : 'notes_monthly'
+                          : 'mocks_monthly'
                       }
                       ctaLabel={
                         examMode === 'pgt' || examMode === 'tgt'

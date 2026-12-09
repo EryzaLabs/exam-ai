@@ -1156,14 +1156,14 @@ export default function TestResultScreen() {
                 : 'UPSC & UP Principal Complete Mock Test Series'
             }
             description="Unlock unlimited full-length CBT mock exams, all previous year solved papers, and in-depth rank analytics."
-            originalPrice={examMode === 'pgt' || examMode === 'tgt' ? 999 : 399}
-            currentPrice={199}
+            originalPrice={examMode === 'pgt' || examMode === 'tgt' ? 999 : 299}
+            currentPrice={examMode === 'pgt' || examMode === 'tgt' ? 199 : 79}
             planId={
               examMode === 'pgt'
                 ? 'pgt-series'
                 : examMode === 'tgt'
                 ? 'tgt-series'
-                : 'monthly'
+                : 'mocks_monthly'
             }
             features={[
               'All official solved previous year papers',

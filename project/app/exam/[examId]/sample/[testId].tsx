@@ -68,9 +68,9 @@ export default function SampleTestScreen() {
     planDescription =
       'Complete access to official DSSSB PGT solved question papers across all subjects.';
   } else if (examId === 'upsc' || examId === 'uppsc') {
-    seriesPrice = 199;
-    originalPrice = 399;
-    planId = 'monthly';
+    seriesPrice = 79;
+    originalPrice = 299;
+    planId = 'mocks_monthly';
     planDescription =
       examId === 'upsc'
         ? 'Comprehensive UPSC Principal and Vice-Principal test series pass.'

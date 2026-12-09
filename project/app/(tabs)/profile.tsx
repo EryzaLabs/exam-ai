@@ -71,7 +71,7 @@ const DEFAULT_SERIES = [
     name: 'UPSC Principal & Vice-Principal',
     testsCount: 150,
     unit: 'Full Mock Tests (950+ Topic Tests)',
-    price: '₹199',
+    price: 'From ₹79',
     examKey: 'upsc',
   },
   {
@@ -79,7 +79,7 @@ const DEFAULT_SERIES = [
     name: 'UPESSC Exam',
     testsCount: 150,
     unit: 'Full Mock Tests (950+ Topic Tests)',
-    price: '₹199',
+    price: 'From ₹79',
     examKey: 'uppsc',
   },
   {
@@ -167,7 +167,7 @@ export default function ProfileScreen() {
             name: 'UPSC Principal & Vice-Principal',
             testsCount: upscCount,
             unit: 'Full Mock Tests (950+ Topic Tests)',
-            price: '₹199',
+            price: 'From ₹79',
             examKey: 'upsc',
           },
           {
@@ -175,7 +175,7 @@ export default function ProfileScreen() {
             name: 'UPESSC Exam',
             testsCount: upscCount,
             unit: 'Full Mock Tests (950+ Topic Tests)',
-            price: '₹199',
+            price: 'From ₹79',
             examKey: 'uppsc',
           },
           {

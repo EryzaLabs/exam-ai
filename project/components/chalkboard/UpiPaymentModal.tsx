@@ -128,7 +128,7 @@ export default function UpiPaymentModal() {
     } catch {}
   };
 
-  const effectiveAmount = appliedCoupon ? appliedCoupon.finalAmount : (params?.amountInRupees ?? 199);
+  const effectiveAmount = appliedCoupon ? appliedCoupon.finalAmount : (params?.amountInRupees ?? 299);
   const effectiveCouponCode = appliedCoupon ? appliedCoupon.code : params?.couponCode;
   const isFreeCoupon = Boolean(appliedCoupon?.isFree || effectiveAmount <= 0);
 

@@ -24,8 +24,8 @@ export default function SeriesCard({
   testCount,
   isOwned = false,
   progress,
-  price = 199,
-  originalPrice = 999,
+  price = 79,
+  originalPrice = 299,
   onPress,
 }: SeriesCardProps) {
   const { colors, radii, typography } = useChalkboardTheme();

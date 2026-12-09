@@ -75,7 +75,7 @@ function DynamicWebTitle() {
     } else if (pathname.includes('/custom-test') || pathname.includes('/custom-ai-test')) {
       pageTitle = `AI Custom Test Generator • Astra Exam AI`;
     } else if (pathname.includes('/premium')) {
-      pageTitle = `Pass 2026 • ₹199 CBT Mock Test Pass | Astra Exam AI`;
+      pageTitle = `Pass 2026 • Starting ₹79 CBT Mock Test Pass | Astra Exam AI`;
     } else if (pathname.includes('/profile')) {
       pageTitle = `User Profile & Settings • Astra Exam AI`;
     } else if (pathname.includes('/login')) {

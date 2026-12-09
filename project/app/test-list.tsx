@@ -223,8 +223,8 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
         description: info.tagline,
         testCount: examPapers.length || 20,
         isOwned: isSubscribed,
-        price: 199,
-        originalPrice: 399,
+        price: 79,
+        originalPrice: 299,
       },
     ];
   }, [examMode, examPapers, isSubscribed]);
@@ -376,8 +376,8 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
   };
 
   const activeExamInfo = EXAMS[examMode] || EXAMS.upsc;
-  const activePrice = examMode === 'pgt' || examMode === 'tgt' ? 199 : 199;
-  const activeOriginal = examMode === 'pgt' || examMode === 'tgt' ? 999 : 399;
+  const activePrice = examMode === 'pgt' || examMode === 'tgt' ? 199 : 79;
+  const activeOriginal = examMode === 'pgt' || examMode === 'tgt' ? 999 : 299;
 
   if (loading) {
     return (
@@ -717,7 +717,7 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
                   ? 'pgt-series'
                   : examMode === 'tgt'
                   ? 'tgt-series'
-                  : 'monthly'
+                  : 'mocks_monthly'
               }
               features={[
                 'All official previous year solved papers',
