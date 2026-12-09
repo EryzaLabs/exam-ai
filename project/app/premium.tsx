@@ -424,6 +424,8 @@ export default function PremiumScreen() {
     }
   };
 
+  const preferQrRef = React.useRef(false);
+
   const handlePurchase = async (useRazorpayQr = false) => {
     preferQrRef.current = useRazorpayQr;
     if (!user) {
