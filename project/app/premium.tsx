@@ -203,7 +203,7 @@ export default function PremiumScreen() {
 
   const visiblePlans = React.useMemo(() => {
     if (!isSubscribed) {
-      const baseIds: PlanTier['id'][] = ['notes_monthly', 'combo_monthly', 'monthly', 'lifetime'];
+      const baseIds: PlanTier['id'][] = ['mocks_monthly', 'notes_monthly', 'combo_monthly', 'monthly', 'lifetime'];
       if (initialPlanParam && PLANS.some((p) => p.id === initialPlanParam) && !baseIds.includes(initialPlanParam as PlanTier['id'])) {
         baseIds.push(initialPlanParam as PlanTier['id']);
       }
