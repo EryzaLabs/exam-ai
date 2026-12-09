@@ -1717,7 +1717,17 @@ export const razorpayCreateQrHandler = async (
       return res.status(500).json({ error: 'Razorpay credentials not configured on server' });
     }
 
-    const { amount, uid, customer_id, plan_id, coupon_code, subject } = req.body || {};
+    const {
+      amount,
+      uid,
+      customer_id,
+      plan_id,
+      coupon_code,
+      subject,
+      customer_name,
+      customer_email,
+      customer_phone,
+    } = req.body || {};
     const requestedUid = uid || customer_id;
     if (req.authUid && requestedUid && req.authUid !== requestedUid && !req.isAdmin) {
       return res.status(403).json({ error: 'Forbidden: UID mismatch' });
@@ -1769,6 +1779,37 @@ export const razorpayCreateQrHandler = async (
       req.authUid || requestedUid || `cust_${Date.now()}_${Math.random().toString(36).substring(2, 6)}`;
     const basicAuth = Buffer.from(`${keyId}:${keySecret}`).toString('base64');
 
+    const cleanName = String(customer_name || 'Aspirant').trim().slice(0, 50) || 'Aspirant';
+    const cleanEmail = String(customer_email || req.authEmail || '').trim();
+    const cleanDigits = String(customer_phone || '').replace(/\D/g, '').slice(-10);
+    const cleanContact = cleanDigits.length === 10 ? `+91${cleanDigits}` : '';
+
+    // Create/fetch Razorpay Customer so Razorpay Dashboard shows Customer Details instead of <nil>
+    let rzpCustomerId: string | undefined;
+    if (cleanEmail || cleanContact) {
+      try {
+        const custRes = await fetch('https://api.razorpay.com/v1/customers', {
+          method: 'POST',
+          headers: {
+            Authorization: `Basic ${basicAuth}`,
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify({
+            name: cleanName,
+            ...(cleanEmail ? { email: cleanEmail } : {}),
+            ...(cleanContact ? { contact: cleanContact } : {}),
+            fail_existing: '0',
+          }),
+        });
+        const custData: any = await custRes.json().catch(() => ({}));
+        if (custRes.ok && custData?.id) {
+          rzpCustomerId = custData.id;
+        }
+      } catch {
+        // Non-fatal: still create QR even if customer lookup fails
+      }
+    }
+
     const rzpRes = await fetch('https://api.razorpay.com/v1/payments/qr_codes', {
       method: 'POST',
       headers: {
@@ -1782,10 +1823,14 @@ export const razorpayCreateQrHandler = async (
         fixed_amount: true,
         payment_amount: amountPaise,
         description: `${plan.name} - Astra Exam AI`,
+        ...(rzpCustomerId ? { customer_id: rzpCustomerId } : {}),
         close_by: Math.floor(Date.now() / 1000) + 900,
         notes: {
           uid: customerId,
           plan_id: plan.id,
+          customer_name: cleanName,
+          ...(cleanEmail ? { customer_email: cleanEmail } : {}),
+          ...(cleanDigits ? { customer_phone: cleanDigits } : {}),
           ...(subject ? { subject: String(subject) } : {}),
         },
       }),

@@ -145,6 +145,9 @@ export const initiateRazorpayQrPayment = async (
         plan_id: optionsInput?.planId || 'lifetime',
         subject: optionsInput?.subject,
         coupon_code: optionsInput?.couponCode,
+        customer_name: optionsInput?.userName || auth.currentUser?.displayName || 'Aspirant',
+        customer_email: optionsInput?.userEmail || auth.currentUser?.email || '',
+        customer_phone: optionsInput?.userPhone || '',
       }),
     });
     const data = await res.json().catch(() => ({}));
