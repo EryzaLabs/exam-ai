@@ -1,45 +1,87 @@
 #!/usr/bin/env python3
 """
 Selects a Tier-1 / Tier-2 High-Priority UPESSC/Principal topic, builds a fresh
-12-question (10-15 Qs) free sample test in tests_json/custom_mocks/, and outputs
-ready-to-send WhatsApp + Telegram Poll payloads.
+12-question (10-15 Qs) free sample test in tests_json/custom_mocks/, renders
+a 1080x1350 PNG question card via headless Chromium, and outputs ready-to-send
+WhatsApp + Telegram Poll/Photo payloads.
 """
 import argparse
 import glob
+import html
 import json
 import os
 import random
 import re
+import subprocess
+import urllib.parse
 from datetime import datetime, timezone
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOPIC_DIR = os.path.join(BASE_DIR, "tests_json", "topic_wise")
 CUSTOM_DIR = os.path.join(BASE_DIR, "tests_json", "custom_mocks")
+CARD_DIR = os.path.join(BASE_DIR, "uploads", "quiz_cards")
 HISTORY_FILE = os.path.join(BASE_DIR, "scripts", ".hourly_quiz_history.json")
+CHROME_BIN = os.path.expanduser(
+    "~/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell"
+)
 os.makedirs(CUSTOM_DIR, exist_ok=True)
+os.makedirs(CARD_DIR, exist_ok=True)
 
-# Curated Tier-1 & Tier-2 High-Priority topic file patterns (Authority Hot Topics)
 PRIORITY_PATTERNS = [
-    # Tier 1 — Highest Priority
-    ("RTE Act 2009", [r"right_to_education_rte_act_2009_test", r"rte-2009_test"]),
+    ("RTE Act, 2009", [r"right_to_education_rte_act_2009_test", r"rte-2009_test"]),
     ("NEP 2020", [r"nep-2020_test", r"national_education_policy_test"]),
-    ("Educational Commissions (Radhakrishnan, Mudaliar, Kothari)", [r"Radhakrishnan_Commission", r"Mudaliar_Commission", r"Kothari_Commission"]),
+    ("Educational Commissions", [r"Radhakrishnan_Commission", r"Mudaliar_Commission", r"Kothari_Commission"]),
     ("Education Policies (NPE 1986 & NCF)", [r"Regulation_1986_and_NPE_1986", r"ncf-fs_test", r"ncf-se_test"]),
     ("Educational Leadership & Principal Role", [r"Principal_as_a_Leader", r"Powers_and_Duties_of_Principal_UP", r"Supervision_and_Control_in_Schools", r"Decision_Making_Responsibilities_of_Principal", r"Leadership_Theories_test"]),
     ("Office Administration & RTI 2005", [r"rti-2005_test", r"office-procedure_test", r"UP_Janhit_Guarantee_Adhiniyam_2011"]),
-    ("Financial Administration, GFR & GeM", [r"General_Financial_Rules_GFR_2017", r"GeM_Government_e_Marketplace", r"PFMS_Public_Financial_Management_System", r"Income_Tax_and_GST"]),
+    ("Financial Admin, GFR & GeM", [r"General_Financial_Rules_GFR_2017", r"GeM_Government_e_Marketplace", r"PFMS_Public_Financial_Management_System", r"Income_Tax_and_GST"]),
     ("ICT in Education & DIKSHA", [r"DIKSHA_Platform", r"ICT_for_Improving_Teaching_Quality", r"digital_classrooms_lms"]),
-    ("Indian Constitution & Education Rights", [r"UPESSC_Ch_030_Fundamental_Rights", r"UPESSC_Ch_031_DPSP", r"Constitutional_Provisions_Related_to_Education", r"Rights_of_Divyang"]),
-    # Tier 2 — High Priority UPESSC
+    ("Indian Constitution & Education", [r"UPESSC_Ch_030_Fundamental_Rights", r"UPESSC_Ch_031_DPSP", r"Constitutional_Provisions_Related_to_Education", r"Rights_of_Divyang"]),
     ("UP Intermediate Education Act 1921", [r"Intermediate_Education_Act_1921", r"UP_Intermediate_Act_Rules"]),
     ("UP Education Bodies (UPMSP, SCERT, UPESSC)", [r"UP_Madhyamik_Shiksha_Parishad", r"SCERT_Uttar_Pradesh", r"UP_Education_Service_Selection_Commission", r"Organisational_Structure_UP_Secondary"]),
-    ("Educational History (Charter Act 1813 to Sargent Plan)", [r"Charter_Act_1813", r"Macaulays_Minute_1835", r"Woods_Despatch_1854", r"Hunter_Commission_1882", r"Sadler_Commission_1917", r"Wardha_Scheme"]),
+    ("Educational History (Charter Act 1813)", [r"Charter_Act_1813", r"Macaulays_Minute_1835", r"Woods_Despatch_1854", r"Hunter_Commission_1882", r"Sadler_Commission_1917", r"Wardha_Scheme"]),
     ("Indian Educational Thinkers", [r"Gandhis_Educational_Philosophy", r"Vivekanandas_Educational_Philosophy", r"Tagores_Educational_Philosophy", r"Ambedkars_Educational_Philosophy", r"APJ_Abdul_Kalams_Educational_Philosophy"]),
-    ("UP Service Rules & Portals (Leave, Transfer, Manav Sampada)", [r"UP_Specific_Leave_Rules", r"UP_Specific_Transfer_Rules", r"Seniority_Rules_UP_1991", r"HR_Portal_Manav_Sampada", r"Adhiyachan_Portal"]),
-    ("Academic Admin & School Management Committee", [r"School_Management_Committee_SMC", r"Academic_Calendar_Preparation", r"Timetable_Preparation", r"Lesson_Planning"]),
-    ("UP & National Education Schemes (ALANKAR, Kayakalp, NIPUN, NISHTHA)", [r"Project_ALANKAR_UP", r"Operation_Kayakalp_UP", r"NIPUN_Bharat_Mission", r"NISHTHA_Teacher_Training", r"Sharda_Programme_UP", r"Mission_Prerna_UP"]),
-    ("Teacher Awards (National, State & CM Awards)", [r"National_Teachers_Awards", r"UP_State_Teacher_Awards", r"Chief_Minister_Teacher_Awards_UP"]),
+    ("UP Service Rules & Manav Sampada", [r"UP_Specific_Leave_Rules", r"UP_Specific_Transfer_Rules", r"Seniority_Rules_UP_1991", r"HR_Portal_Manav_Sampada", r"Adhiyachan_Portal"]),
+    ("Academic Admin & SMC", [r"School_Management_Committee_SMC", r"Academic_Calendar_Preparation", r"Timetable_Preparation", r"Lesson_Planning"]),
+    ("UP & National Schemes (ALANKAR, Kayakalp, NIPUN)", [r"Project_ALANKAR_UP", r"Operation_Kayakalp_UP", r"NIPUN_Bharat_Mission", r"NISHTHA_Teacher_Training", r"Sharda_Programme_UP", r"Mission_Prerna_UP"]),
+    ("Teacher Awards (National, State & CM)", [r"National_Teachers_Awards", r"UP_State_Teacher_Awards", r"Chief_Minister_Teacher_Awards_UP"]),
 ]
+
+HTML_TEMPLATE = """<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Astra Question Post</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:wght@500;600&display=swap">
+<style>
+*{{box-sizing:border-box;margin:0;padding:0}}
+body{{width:1080px;height:1350px;background:radial-gradient(ellipse at 50% 30%,#17302a 0,#101c18 60%,#0b1411 100%);color:#edf2ea;font:400 32px/1.4 Inter,system-ui,sans-serif;padding:72px;display:flex;flex-direction:column}}
+.top{{display:flex;justify-content:space-between;align-items:center}}
+.top svg{{width:68px;height:68px}}
+.pill{{font-size:28px;color:#9bb0a5;border:1px solid #2b4239;border-radius:99px;padding:6px 22px}}
+h1{{font:600 76px/1.08 Newsreader,Georgia,serif;letter-spacing:-.01em;margin-top:40px}}
+h1 span{{color:#f2c94c}}
+.sub{{color:#b9cac1;margin-top:12px;font-size:32px}}
+.card{{margin-top:34px;padding:34px 34px 26px;border:1px solid #2b4239;border-radius:20px;background:#142320}}
+.q{{font:600 42px/1.28 Newsreader,Georgia,serif;color:#fff}}
+.opts{{display:grid;gap:12px;margin-top:26px}}
+.o{{display:grid;grid-template-columns:52px 1fr;align-items:center;gap:16px;padding:14px 20px;border:1px solid #2b4239;border-radius:14px;background:#182822;color:#e4ede7;font-size:30px;line-height:1.25}}
+.o i{{font-style:normal;width:46px;height:46px;border-radius:50%;border:1.5px solid #3a5448;display:grid;place-items:center;font-size:26px;font-weight:500;color:#b9cac1}}
+.ft{{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:24px}}
+.ft .t{{font-size:28px;color:#9bb0a5;line-height:1.4}}
+.ft .t b{{display:block;color:#edf2ea;font-weight:600;font-size:32px}}
+.btn{{background:#f2c94c;color:#1b1500;font-weight:600;font-size:34px;padding:22px 40px;border-radius:99px;white-space:nowrap}}
+</style></head><body>
+<div class="top"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="10" fill="#f2c94c"/><polyline points="9,32 20,8 31,32" fill="none" stroke="#16241f" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 19.2L21.4 22.6L24.8 24L21.4 25.4L20 28.8L18.6 25.4L15.2 24L18.6 22.6Z" fill="#16241f"/></svg><span class="pill">UPSC / UPESSC Principal &amp; VP</span></div>
+<h1>Quiz: <span>{topic_escaped}</span></h1>
+<p class="sub">Exam-style question. Can you get it right?</p>
+<div class="card">
+<p class="q">{q_escaped}</p>
+<div class="opts">
+<div class="o"><i>A</i>{o0}</div>
+<div class="o"><i>B</i>{o1}</div>
+<div class="o"><i>C</i>{o2}</div>
+<div class="o"><i>D</i>{o3}</div>
+</div></div>
+<div class="ft"><div class="t"><b>Reply with A, B, C or D</b>Attempt the full free test &amp; solutions.<br>astraa.study</div><div class="btn">Try the free mock</div></div>
+</body></html>"""
 
 def load_history():
     if os.path.exists(HISTORY_FILE):
@@ -54,6 +96,37 @@ def save_history(hist):
     with open(HISTORY_FILE, "w", encoding="utf-8") as f:
         json.dump(hist, f, ensure_ascii=False, indent=2)
 
+def render_card_png(topic_label, poll_q, out_png_path):
+    html_str = HTML_TEMPLATE.format(
+        topic_escaped=html.escape(topic_label),
+        q_escaped=html.escape(poll_q["question_english"]),
+        o0=html.escape(poll_q["options_english"][0]),
+        o1=html.escape(poll_q["options_english"][1]),
+        o2=html.escape(poll_q["options_english"][2]),
+        o3=html.escape(poll_q["options_english"][3]),
+    )
+    html_path = out_png_path.replace(".png", ".html")
+    with open(html_path, "w", encoding="utf-8") as f:
+        f.write(html_str)
+    if os.path.exists(CHROME_BIN):
+        subprocess.run(
+            [
+                CHROME_BIN,
+                "--headless",
+                "--disable-gpu",
+                "--no-sandbox",
+                f"--screenshot={out_png_path}",
+                "--window-size=1080,1350",
+                "--hide-scrollbars",
+                f"file://{html_path}",
+            ],
+            check=True,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+        return True
+    return False
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--count", type=int, default=12, help="Questions per mini test (10-15)")
@@ -64,14 +137,10 @@ def main():
     all_files = sorted(glob.glob(os.path.join(TOPIC_DIR, "*.json")))
     hist = load_history()
     recent = set(hist.get("recent_topics", [])[-10:])
-
-    candidates = [p for p in PRIORITY_PATTERNS if p[0] not in recent]
-    if not candidates:
-        candidates = PRIORITY_PATTERNS
+    candidates = [p for p in PRIORITY_PATTERNS if p[0] not in recent] or PRIORITY_PATTERNS
 
     rng = random.Random()
     group_label, regexes = rng.choice(candidates)
-
     matched_files = [
         fp for fp in all_files
         if any(re.search(rx, os.path.basename(fp), re.I) for rx in regexes)
@@ -104,10 +173,10 @@ def main():
         q["id"] = i
 
     slug = re.sub(r"[^a-z0-9]+", "_", group_label.lower()).strip("_")[:48]
-    ts = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M")
     filename = f"hourly_{slug}.json"
     test_id = f"custom_mocks/{filename}"
     out_path = os.path.join(CUSTOM_DIR, filename)
+    card_png = os.path.join(CARD_DIR, f"hourly_{slug}.png")
 
     payload = {
         "test_id": f"hourly_{slug}",
@@ -128,41 +197,35 @@ def main():
         "questions": selected,
     }
 
+    # Pick a crisp card/poll question
+    poll_q = next(
+        (q for q in selected if len(q["question_english"]) <= 210 and all(len(o) <= 90 for o in q["options_english"])),
+        selected[0],
+    )
+
     if not args.dry_run:
         with open(out_path, "w", encoding="utf-8") as f:
             json.dump(payload, f, ensure_ascii=False, indent=2)
+        render_card_png(group_label, poll_q, card_png)
         hist["recent_topics"] = (hist.get("recent_topics", []) + [group_label])[-12:]
         save_history(hist)
 
-    # Pick a crisp poll question (fits Telegram 300-char question / 100-char option limits)
-    poll_q = None
-    for q in selected:
-        if len(q["question_english"]) <= 240 and all(len(o) <= 90 for o in q["options_english"]):
-            poll_q = q
-            break
-    if not poll_q:
-        poll_q = selected[0]
-
     ans_idx = ["a", "b", "c", "d"].index(poll_q["correct_answer"])
-    platform_url = f"https://astra.eryzalabs.cloud/mock-test?testId={test_id}"
+    encoded_fn = urllib.parse.quote(test_id, safe="")
+    platform_url = f"https://astraa.study/mock-test?filename={encoded_fn}"
 
     wa_msg = (
-        f"🎯 *Hourly High-Priority Practice Quiz ({len(selected)} Qs)*\n"
-        f"📌 *Hot Topic:* {group_label}\n\n"
-        f"*Sample Question:*\n{poll_q['question_english']}\n"
-        f"A) {poll_q['options_english'][0]}\n"
-        f"B) {poll_q['options_english'][1]}\n"
-        f"C) {poll_q['options_english'][2]}\n"
-        f"D) {poll_q['options_english'][3]}\n\n"
-        f"👉 *Attempt all {len(selected)} Questions FREE & check your score + detailed bilingual explanations:*\n"
-        f"{platform_url}\n\n"
-        f"📚 Unlock 1,000+ UPESSC / Principal Mock Tests & Daily Notes starting at just ₹79/month!"
+        f"Quiz on {group_label}\n"
+        f"UPSC / UPESSC Principal and Vice-Principal\n\n"
+        f"You can attempt the complete test free on our website: {len(selected)} bilingual questions, 15 minutes, solutions after. No sign-up needed.\n"
+        f"{platform_url}"
     )
 
     out = {
         "topic": group_label,
         "test_id": test_id,
         "file_path": out_path,
+        "card_image_path": card_png,
         "question_count": len(selected),
         "platform_url": platform_url,
         "whatsapp_message": wa_msg,
