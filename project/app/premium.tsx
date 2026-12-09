@@ -1050,12 +1050,14 @@ export default function PremiumScreen() {
                 marginBottom: 28,
                 gap: 12,
                 ...Platform.select({
-                  web: {
-                    position: 'sticky' as any,
-                    bottom: 12,
-                    zIndex: 20,
-                    boxShadow: isDark ? '0 8px 28px rgba(0,0,0,0.45)' : '0 8px 28px rgba(0,0,0,0.12)',
-                  },
+                  web: isDesktop
+                    ? {
+                        position: 'sticky' as any,
+                        bottom: 12,
+                        zIndex: 20,
+                        boxShadow: isDark ? '0 8px 28px rgba(0,0,0,0.45)' : '0 8px 28px rgba(0,0,0,0.12)',
+                      }
+                    : {},
                   default: {},
                 }),
               },
