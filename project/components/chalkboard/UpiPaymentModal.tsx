@@ -141,7 +141,7 @@ export default function UpiPaymentModal() {
   };
 
   useEffect(() => {
-    if (!isDesktop || !visible || !upiId || !params || isFreeCoupon) {
+    if (!visible || !upiId || !params || isFreeCoupon) {
       setQrDataUrl(null);
       return;
     }
@@ -518,7 +518,7 @@ export default function UpiPaymentModal() {
                 ) : null}
               </View>
 
-              {isDesktop && qrDataUrl ? (
+              {qrDataUrl ? (
                 <View style={{ alignItems: 'center', marginTop: 14, gap: 8 }}>
                   <View
                     style={{
@@ -530,12 +530,14 @@ export default function UpiPaymentModal() {
                   >
                     <Image
                       source={{ uri: qrDataUrl }}
-                      style={{ width: 168, height: 168 }}
+                      style={{ width: isDesktop ? 168 : 148, height: isDesktop ? 168 : 148 }}
                       accessibilityLabel="UPI payment QR code"
                     />
                   </View>
                   <Text style={{ fontSize: 12, color: colors.muted, textAlign: 'center' }}>
-                    Scan with GPay / PhonePe / Paytm
+                    {isDesktop
+                      ? 'Scan with GPay / PhonePe / Paytm'
+                      : 'Scan with GPay / PhonePe / Paytm (or screenshot & scan from gallery)'}
                   </Text>
                 </View>
               ) : null}
