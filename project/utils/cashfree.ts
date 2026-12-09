@@ -149,7 +149,13 @@ export const initiateRazorpayQrPayment = async (
     });
     const data = await res.json().catch(() => ({}));
     if (!res.ok || !data?.qr_id || !data?.image_url) {
-      throw new Error(data?.error || 'Failed to generate Razorpay QR code');
+      const errMsg = String(data?.error || '');
+      // If Razorpay QR Codes API is not enabled on this merchant account, fall back cleanly to Razorpay Standard Checkout
+      if (res.status === 404 || /not found|not enabled|qr/i.test(errMsg)) {
+        await initiatePayment(onSuccess, onError, optionsInput);
+        return;
+      }
+      throw new Error(errMsg || 'Failed to generate Razorpay QR code');
     }
 
     const paid = await openRazorpayQrModal({
