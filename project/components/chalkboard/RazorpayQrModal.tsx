@@ -132,15 +132,16 @@ export default function RazorpayQrModal() {
             <View
               style={{
                 backgroundColor: '#FFFFFF',
-                padding: 12,
+                padding: 4,
                 borderRadius: 14,
                 alignItems: 'center',
                 justifyContent: 'center',
+                overflow: 'hidden',
               }}
             >
               <Image
                 source={{ uri: params.imageUrl }}
-                style={{ width: 210, height: 210 }}
+                style={{ width: 270, height: 380 }}
                 resizeMode="contain"
                 accessibilityLabel="Razorpay UPI QR code"
               />
