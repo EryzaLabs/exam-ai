@@ -1,0 +1,299 @@
+{
+  "test_id": "UPESSC_Ch_181_Operating_Systems_test_1",
+  "test_name": "Operating Systems — Practice Test 1",
+  "type": "topic_wise",
+  "topic": "Operating Systems",
+  "created_at": "2026-12-09T21:15:00Z",
+  "questions": [
+    {
+      "id": 1,
+      "subject": "Computer Awareness",
+      "topic": "Operating Systems",
+      "language": "bilingual",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "question_english": "Which file extension is most commonly used for executable installation files on a Windows system?",
+      "question_hindi": "विंडोज़ सिस्टम पर निष्पादन योग्य इंस्टॉलेशन फ़ाइलों के लिए सबसे अधिक उपयोग की जाने वाली फ़ाइल एक्सटेंशन कौन सी है?",
+      "options_english": [
+        ".exe",
+        ".mp3",
+        ".txt",
+        ".jpg"
+      ],
+      "options_hindi": [
+        ".exe",
+        ".mp3",
+        ".txt",
+        ".jpg"
+      ],
+      "correct_answer": "a",
+      "explanation_english": ".exe is the standard file extension for executable files in Windows, used to install software.",
+      "explanation_hindi": ".exe विंडोज़ में निष्पादन योग्य फ़ाइलों के लिए मानक फ़ाइल एक्सटेंशन है, जिसका उपयोग सॉफ़्टवेयर स्थापित करने के लिए किया जाता है।"
+    },
+    {
+      "id": 2,
+      "subject": "Computer Awareness",
+      "topic": "Operating Systems",
+      "language": "bilingual",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "question_english": "What does MS-DOS operating system use for interacting with the end users?",
+      "question_hindi": "एमएस डॉस ऑपरेटिंग सिस्टम एन्ड यूज़रों के साथ इंटरेक्ट करने के लिए किसका उपयोग करता है?",
+      "options_english": [
+        "MPU",
+        "MLI",
+        "CLI",
+        "CPU"
+      ],
+      "options_hindi": [
+        "MPU",
+        "MLI",
+        "CLI",
+        "CPU"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "MS-DOS uses Command Line Interface (CLI) for user interaction, allowing users to type commands.",
+      "explanation_hindi": "MS-DOS उपयोगकर्ता इंटरैक्शन के लिए कमांड लाइन इंटरफ़ेस (CLI) का उपयोग करता है, जिससे उपयोगकर्ता कमांड टाइप कर सकते हैं।"
+    },
+    {
+      "id": 3,
+      "subject": "Computer Awareness",
+      "topic": "Operating Systems",
+      "language": "bilingual",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "question_english": "Which of the following is the file extension for ASCII text files in the Windows operating system?",
+      "question_hindi": "निम्नलिखित में से कौन-सा विंडोज ऑपरेटिंग सिस्टम में ASCII टेक्स्ट फाइल के लिए फाइल एक्सटेंशन है?",
+      "options_english": [
+        ".TXT",
+        ".ZIP",
+        ".WAV",
+        ".BAT"
+      ],
+      "options_hindi": [
+        ".TXT",
+        ".ZIP",
+        ".WAV",
+        ".BAT"
+      ],
+      "correct_answer": "a",
+      "explanation_english": ".TXT is the file extension for ASCII text files in Windows, commonly used for plain text documents.",
+      "explanation_hindi": ".TXT विंडोज़ में ASCII टेक्स्ट फ़ाइलों के लिए फ़ाइल एक्सटेंशन है, जिसका उपयोग सामान्य टेक्स्ट दस्तावेज़ों के लिए किया जाता है।"
+    },
+    {
+      "id": 4,
+      "subject": "Computer Awareness",
+      "topic": "Operating Systems",
+      "language": "bilingual",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "question_english": "Which of the following is not a valid category of FAT with respect to file systems?",
+      "question_hindi": "फाइल सिस्टम के संबंध में, निम्नलिखित में से कौन सी FAT की वैध श्रेणी नहीं है?",
+      "options_english": [
+        "FAT10",
+        "FAT32",
+        "FAT12",
+        "FAT16"
+      ],
+      "options_hindi": [
+        "FAT10",
+        "FAT32",
+        "FAT12",
+        "FAT16"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "FAT10 is not a recognized category of the FAT file system; valid categories include FAT12, FAT16, and FAT32.",
+      "explanation_hindi": "FAT10 FAT फ़ाइल सिस्टम की एक मान्यता प्राप्त श्रेणी नहीं है; मान्य श्रेणियों में FAT12, FAT16 और FAT32 शामिल हैं।"
+    },
+    {
+      "id": 5,
+      "subject": "Computer Awareness",
+      "topic": "Operating Systems",
+      "language": "bilingual",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "question_english": "Which of the following is NOT a translator program?",
+      "question_hindi": "निम्नलिखित में से कौन सा अनुवादक प्रोग्राम नहीं है?",
+      "options_english": [
+        "Loader",
+        "Compiler",
+        "Assembler",
+        "Interpreter"
+      ],
+      "options_hindi": [
+        "लोडर",
+        "संकलक (कंपाइलर)",
+        "असेम्बलर",
+        "इंटरप्रेटर"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "A Loader is not a translator program; it is responsible for loading programs into memory for execution.",
+      "explanation_hindi": "लोडर एक अनुवादक प्रोग्राम नहीं है; यह निष्पादन के लिए प्रोग्राम को मेमोरी में लोड करने के लिए जिम्मेदार है।"
+    },
+    {
+      "id": 6,
+      "subject": "Computer Awareness",
+      "topic": "Operating Systems",
+      "language": "bilingual",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "question_english": "Which of the following is NOT a valid characteristic of the Linux operating system?",
+      "question_hindi": "निम्न में से कौन सा लिनक्स ऑपरेटिंग सिस्टम की मान्य विशेषता नहीं है?",
+      "options_english": [
+        "Multiprogramming",
+        "Real-time",
+        "Multiuser",
+        "None of the above"
+      ],
+      "options_hindi": [
+        "मल्टीप्रोग्रम्मिंग",
+        "रियल-टाइम",
+        "मल्टीयूज़र",
+        "इनमे से कोई भी नहीं"
+      ],
+      "correct_answer": "d",
+      "explanation_english": "All listed characteristics are valid for Linux; hence, 'None of the above' is the correct answer.",
+      "explanation_hindi": "लिनक्स के लिए सभी सूचीबद्ध विशेषताएँ मान्य हैं; इसलिए, 'उपर्युक्त में से कोई नहीं' सही उत्तर है।"
+    },
+    {
+      "id": 7,
+      "subject": "Computer Awareness",
+      "topic": "Operating Systems",
+      "language": "bilingual",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "question_english": "Which software is needed to boot the computer?",
+      "question_hindi": "कंप्यूटर को बूट करने के लिए कौन से सॉफ्टवेयर की जरूरत होती है?",
+      "options_english": [
+        "Operating System",
+        "Loader",
+        "MS Office",
+        "Application Program"
+      ],
+      "options_hindi": [
+        "आपरेटिंग सिस्टम",
+        "लोडर",
+        "MS ऑफ़िस",
+        "एप्लिकेशन प्रोग्राम"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "An Operating System is essential for booting a computer as it manages hardware and software resources.",
+      "explanation_hindi": "एक ऑपरेटिंग सिस्टम कंप्यूटर को बूट करने के लिए आवश्यक है क्योंकि यह हार्डवेयर और सॉफ़्टवेयर संसाधनों का प्रबंधन करता है।"
+    },
+    {
+      "id": 8,
+      "subject": "Computer Awareness",
+      "topic": "Operating Systems",
+      "language": "bilingual",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "question_english": "Which of the following is innermost layer of an operating system?",
+      "question_hindi": "निम्नलिखित में से कौन सी एक ऑपरेटिंग सिस्टम की अंतरतम परत है?",
+      "options_english": [
+        "Hardware interface",
+        "Application interface",
+        "User interface",
+        "Serial interface"
+      ],
+      "options_hindi": [
+        "हार्डवेयर इंटरफ़ेस",
+        "एप्लीकेशन इंटरफ़ेस",
+        "यूजर इंटरफेस",
+        "सीरियल इंटरफ़ेस"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "The hardware interface is the innermost layer of an operating system, directly interacting with the physical components.",
+      "explanation_hindi": "हार्डवेयर इंटरफ़ेस ऑपरेटिंग सिस्टम की सबसे भीतरी परत है, जो भौतिक घटकों के साथ सीधे इंटरैक्ट करती है।"
+    },
+    {
+      "id": 9,
+      "subject": "Computer Awareness",
+      "topic": "Operating Systems",
+      "language": "bilingual",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "question_english": "​What is the short cut key to close currently opened document in Microsoft word?",
+      "question_hindi": "माइक्रोसॉफ्ट वर्ड में वर्तमान में खोले डॉक्यूमेंट को बंद करने के लिए शॉर्ट कट कुंजी क्या है?",
+      "options_english": [
+        "Ctrl + W",
+        "Ctrl + D",
+        "Ctrl + T",
+        "Ctrl + B"
+      ],
+      "options_hindi": [
+        "Ctrl + W",
+        "Ctrl + D",
+        "Ctrl + T",
+        "Ctrl + B"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "The shortcut key Ctrl + W is used to close the currently opened document in Microsoft Word.",
+      "explanation_hindi": "शॉर्टकट कुंजी Ctrl + W का उपयोग Microsoft Word में वर्तमान में खोले गए दस्तावेज़ को बंद करने के लिए किया जाता है।"
+    },
+    {
+      "id": 10,
+      "subject": "Computer Awareness",
+      "topic": "Operating Systems",
+      "language": "bilingual",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "question_english": "Name the process which checks to ensure the components of the computer whether they are operating and connected properly.",
+      "question_hindi": "उस प्रक्रिया को क्या कहा जाता है जो कि यह सुनिश्चित करती है कि कंप्यूटर के पुर्ज़े ठीक से काम कर रहे हैं और ठीक से जुड़े हुए हैं या नहीं ?",
+      "options_english": [
+        "Processing",
+        "Saving",
+        "Editing",
+        "Booting"
+      ],
+      "options_hindi": [
+        "प्रोसेसिंग",
+        "सेविंग",
+        "एडिटिंग",
+        "बूटिंग"
+      ],
+      "correct_answer": "d",
+      "explanation_english": "Booting is the process that checks whether the computer's components are operating and connected properly.",
+      "explanation_hindi": "बूटिंग वह प्रक्रिया है जो यह जांचती है कि क्या कंप्यूटर के घटक सही ढंग से काम कर रहे हैं और जुड़े हुए हैं।"
+    }
+  ]
+}

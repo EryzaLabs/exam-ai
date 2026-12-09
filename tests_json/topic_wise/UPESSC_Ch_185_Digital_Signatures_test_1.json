@@ -1,0 +1,299 @@
+{
+  "test_id": "UPESSC_Ch_185_Digital_Signatures_test_1",
+  "test_name": "Digital Signatures — Practice Test 1",
+  "type": "topic_wise",
+  "topic": "Digital Signatures",
+  "created_at": "2026-12-09T21:15:00Z",
+  "questions": [
+    {
+      "id": 1,
+      "subject": "Computer Awareness",
+      "topic": "Digital Signatures",
+      "language": "bilingual",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "question_english": "Digital signature means",
+      "question_hindi": "डिजिटल हस्ताक्षर का मतलब है",
+      "options_english": [
+        "A digital code that measures the unique physical trait of an individual",
+        "A digital code that uniquely identifies the content of the message and the sender",
+        "A logo onto computer system for unique identification",
+        "A multi-level password used to login to a unique computer"
+      ],
+      "options_hindi": [
+        "एक डिजिटल कोड जो किसी व्यक्ति के अद्वितीय भौतिक गुण को मापता है",
+        "एक डिजिटल कोड जो विशिष्ट रूप से संदेश और प्रेषक की सामग्री की पहचान करता है",
+        "विशिष्ट पहचान के लिए कंप्यूटर सिस्टम का एक लोगो",
+        "एक बहु-स्तरीय पासवर्ड किसी अद्वितीय कंप्यूटर में लॉगिन करने के लिए उपयोग किया जाता है"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "A digital signature is a digital code that uniquely identifies both the content of the message and the sender, ensuring authenticity.",
+      "explanation_hindi": "डिजिटल हस्ताक्षर एक डिजिटल कोड है जो संदेश की सामग्री और प्रेषक की अनूठी पहचान करता है, जिससे प्रामाणिकता सुनिश्चित होती है।"
+    },
+    {
+      "id": 2,
+      "subject": "Computer Awareness",
+      "topic": "Digital Signatures",
+      "language": "bilingual",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "question_english": "How can a subscriber accept a Digital Signature Certificate under the IT Act, 2000?",
+      "question_hindi": "सूचना प्रौद्योगिकी अधिनियम, 2000 के तहत कोई ग्राहक डिजिटल सिग्नेचर सर्टिफिकेट कैसे स्वीकार कर सकता है?",
+      "options_english": [
+        "By retaining control of the private key",
+        "By publishing the Digital Signature Certificate to multiple repositories",
+        "By authorising the publication of the Digital Signature Certificate",
+        "By obtaining a physical copy of the Digital Signature Certificate"
+      ],
+      "options_hindi": [
+        "निजी कुंजी का नियंत्रण बनाए रखकर",
+        "डिजिटल सिग्नेचर सर्टिफिकेट को कई रिपॉजिटरी में प्रकाशित करके",
+        "डिजिटल सिग्नेचर सर्टिफिकेट के प्रकाशन को अधिकृत करके",
+        "डिजिटल सिग्नेचर सर्टिफिकेट की भौतिक प्रति प्राप्त करके"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "A subscriber can accept a Digital Signature Certificate by retaining control of the private key associated with it.",
+      "explanation_hindi": "एक सदस्य डिजिटल सिग्नेचर सर्टिफिकेट को उसके साथ जुड़े निजी कुंजी पर नियंत्रण बनाए रखकर स्वीकार कर सकता है।"
+    },
+    {
+      "id": 3,
+      "subject": "Computer Awareness",
+      "topic": "Digital Signatures",
+      "language": "bilingual",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "question_english": "What is the application of digital signature?",
+      "question_hindi": "डिजिटल हस्ताक्षर का अनुप्रयोग क्या होता है?",
+      "options_english": [
+        "to encrypt the message",
+        "to decrypt the message",
+        "to authenticate the user",
+        "Repudiation by user"
+      ],
+      "options_hindi": [
+        "संदेश को एन्क्रिप्ट करने के लिए",
+        "संदेश को डिक्रिप्ट करने के लिए",
+        "उपयोगकर्ता को प्रमाणित करने के लिए",
+        "उपयोगकर्ता द्वारा अस्वीकृति"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "The primary application of a digital signature is to authenticate the user, ensuring that the message comes from a verified source.",
+      "explanation_hindi": "डिजिटल हस्ताक्षर का मुख्य उपयोग उपयोगकर्ता की प्रामाणिकता सुनिश्चित करना है, यह सुनिश्चित करते हुए कि संदेश एक सत्यापित स्रोत से आया है।"
+    },
+    {
+      "id": 4,
+      "subject": "Computer Awareness",
+      "topic": "Digital Signatures",
+      "language": "bilingual",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "question_english": "Digital signature cannot provide _______ for the message-",
+      "question_hindi": "डिजिटल हस्ताक्षर संदेश के लिए _______ प्रदान नहीं कर सकता है।",
+      "options_english": [
+        "Authentication",
+        "Nonrepudiation",
+        "Confidentiality",
+        "Integrity"
+      ],
+      "options_hindi": [
+        "प्रमाणीकरण",
+        "गैर-अस्वीकृति",
+        "गोपनीयता",
+        "समग्रता"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "Digital signatures do not provide confidentiality for the message, as they are primarily used for authentication and integrity.",
+      "explanation_hindi": "डिजिटल हस्ताक्षर संदेश के लिए गोपनीयता प्रदान नहीं करते हैं, क्योंकि उनका मुख्य उपयोग प्रामाणिकता और अखंडता के लिए होता है।"
+    },
+    {
+      "id": 5,
+      "subject": "Computer Awareness",
+      "topic": "Digital Signatures",
+      "language": "bilingual",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "question_english": "Which of the following can be used to provide security while conducting e-commerce?",
+      "question_hindi": "ई-कॉमर्स का संचालन करते समय निम्नलिखित में से किसका उपयोग सुरक्षा प्रदान करने के लिए किया जा सकता है?",
+      "options_english": [
+        "Email",
+        "File",
+        "Internet",
+        "Digital signatures"
+      ],
+      "options_hindi": [
+        "ईमेल",
+        "फाइल",
+        "इंटरनेट",
+        "डिजिटल सिग्नेचर"
+      ],
+      "correct_answer": "d",
+      "explanation_english": "Digital signatures can be used to provide security while conducting e-commerce by ensuring the authenticity of transactions.",
+      "explanation_hindi": "डिजिटल हस्ताक्षर ई-कॉमर्स करते समय सुरक्षा प्रदान करने के लिए उपयोग किए जा सकते हैं, जिससे लेनदेन की प्रामाणिकता सुनिश्चित होती है।"
+    },
+    {
+      "id": 6,
+      "subject": "Computer Awareness",
+      "topic": "Digital Signatures",
+      "language": "bilingual",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "question_english": "Which of the following characteristics is not ensured with a document with Digital Signature?",
+      "question_hindi": "डिजिटल हस्ताक्षर वाले एक डॉक्यूमेंट के संदर्भ में इनमें से कौन-सा अभिलक्षण सुनिश्चित नहीं होता है?",
+      "options_english": [
+        "Not reusable",
+        "Authentication",
+        "Confidentiality",
+        "Can't be modified once sent"
+      ],
+      "options_hindi": [
+        "इसका पुनः उपयोग नहीं हो सकता",
+        "प्रमाणीकरण",
+        "गोपनीयता",
+        "एक बार भेजे जाने के पश्चात बदला नहीं जा सकता"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "Confidentiality is not ensured with a document that has a digital signature, as the signature primarily verifies authenticity.",
+      "explanation_hindi": "डिजिटल हस्ताक्षर वाले दस्तावेज़ के साथ गोपनीयता सुनिश्चित नहीं की जाती है, क्योंकि हस्ताक्षर मुख्य रूप से प्रामाणिकता की पुष्टि करता है।"
+    },
+    {
+      "id": 7,
+      "subject": "Computer Awareness",
+      "topic": "Digital Signatures",
+      "language": "bilingual",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "question_english": "Which chapter of the Information Technology Act, 2000, deals with Suspension and Revocation of Digital Signature Certificate?",
+      "question_hindi": "सूचना प्रौद्योगिकी अधिनियम, 2000 का कौन-सा अध्याय डिजिटल हस्ताक्षर प्रमाणपत्र के निलंबन और निरसन से संबंधित है?",
+      "options_english": [
+        "Chapter VII",
+        "Chapter VI",
+        "Chapter I",
+        "Chapter III"
+      ],
+      "options_hindi": [
+        "अध्याय VII",
+        "अध्याय VI",
+        "अध्याय I",
+        "अध्याय III"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "Chapter VII of the Information Technology Act, 2000, deals with the suspension and revocation of Digital Signature Certificates.",
+      "explanation_hindi": "सूचना प्रौद्योगिकी अधिनियम, 2000 का अध्याय VII डिजिटल सिग्नेचर सर्टिफिकेट के निलंबन और रद्दीकरण से संबंधित है।"
+    },
+    {
+      "id": 8,
+      "subject": "Computer Awareness",
+      "topic": "Digital Signatures",
+      "language": "bilingual",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "question_english": "Digital Signature Certificate issued by the Certifying Authority can be revoked:-",
+      "question_hindi": "प्रमाणन प्राधिकरण द्वारा जारी डिजिटल हस्ताक्षर प्रमाणपत्र को निरस्त किया जा सकता है:-",
+      "options_english": [
+        "Depending upon the type of certificate issued",
+        "On the request of the subscriber",
+        "Under no circumstances",
+        "On the basis of dispute between the partners of the firm"
+      ],
+      "options_hindi": [
+        "जारी किए गए प्रमाणपत्र के प्रकार के आधार पर",
+        "सदस्य की अनुरोध पर",
+        "किसी भी परिस्थिति में नहीं",
+        "फर्म के भागीदारों के बीच विवाद के आधार पर"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "A Digital Signature Certificate issued by the Certifying Authority can be revoked on the request of the subscriber.",
+      "explanation_hindi": "प्रमाणन प्राधिकरण द्वारा जारी डिजिटल सिग्नेचर सर्टिफिकेट को सदस्य के अनुरोध पर रद्द किया जा सकता है।"
+    },
+    {
+      "id": 9,
+      "subject": "Computer Awareness",
+      "topic": "Digital Signatures",
+      "language": "bilingual",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "question_english": "In computer, Magnetic Ink Character Recognition (MICR) is used to verify which of the following?",
+      "question_hindi": "कंप्यूटर में, मैग्नेटिक इंक कैरेक्टर रिकॉग्निशन (MICR) का उपयोग निम्नलिखित में से किसे सत्यापित करने के लिए किया जाता है?",
+      "options_english": [
+        "They are used as plagarism checkers in the document.",
+        "It is used to check if there are special characters or ASCII values in the text.",
+        "It is used to verify the legality of the bank checks.",
+        "It is used to verify the digital signature."
+      ],
+      "options_hindi": [
+        "वे प्रलेख में साहित्यिक चोरी चेकर्स के रूप में उपयोग किए जाते हैं",
+        "इसका उपयोग यह जांचने के लिए किया जाता है कि पाठ में विशेष अक्षर या ASCII मान हैं या नहीं",
+        "इसका उपयोग बैंक चेक की वैधता को सत्यापित करने के लिए किया जाता है",
+        "इसका उपयोग डिजिटल हस्ताक्षर को सत्यापित करने के लिए किया जाता है"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "Magnetic Ink Character Recognition (MICR) is used to verify the legality of bank checks by reading the special ink used in them.",
+      "explanation_hindi": "मैग्नेटिक इंक कैरेक्टर रिकग्निशन (MICR) का उपयोग बैंक चेक की वैधता की पुष्टि करने के लिए किया जाता है, जिसमें उपयोग की गई विशेष स्याही को पढ़ा जाता है।"
+    },
+    {
+      "id": 10,
+      "subject": "Computer Awareness",
+      "topic": "Digital Signatures",
+      "language": "bilingual",
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "question_english": "Digital signature service that has been launched on Aadhar platform is called",
+      "question_hindi": "डिजिटल सिग्नेचर सर्विस जिसे आधार मंच (प्लेटफार्म) पर प्रारंभ किया गया है, कहलाती है।",
+      "options_english": [
+        "DigiSignDesk",
+        "eSignDesk",
+        "OnlineSignDesk",
+        "GoogleSignIn"
+      ],
+      "options_hindi": [
+        "DigiSignDesk",
+        "eSignDesk",
+        "OnlineSignDesk",
+        "GoogleSignIn"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "The digital signature service launched on the Aadhar platform is called eSignDesk.",
+      "explanation_hindi": "आधार प्लेटफार्म पर लॉन्च की गई डिजिटल सिग्नेचर सेवा को eSignDesk कहा जाता है।"
+    }
+  ]
+}
