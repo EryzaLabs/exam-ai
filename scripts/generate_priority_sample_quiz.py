@@ -60,7 +60,7 @@ h1{{font:600 76px/1.08 Newsreader,Georgia,serif;letter-spacing:-.01em;margin-top
 h1 span{{color:#f2c94c}}
 .sub{{color:#b9cac1;margin-top:12px;font-size:32px}}
 .card{{margin-top:34px;padding:34px 34px 26px;border:1px solid #2b4239;border-radius:20px;background:#142320}}
-.q{{font:600 42px/1.28 Newsreader,Georgia,serif;color:#fff}}
+.q{{font:600 {q_font_size}px/1.28 Newsreader,Georgia,serif;color:#fff}}
 .opts{{display:grid;gap:12px;margin-top:26px}}
 .o{{display:grid;grid-template-columns:52px 1fr;align-items:center;gap:16px;padding:14px 20px;border:1px solid #2b4239;border-radius:14px;background:#182822;color:#e4ede7;font-size:30px;line-height:1.25}}
 .o i{{font-style:normal;width:46px;height:46px;border-radius:50%;border:1.5px solid #3a5448;display:grid;place-items:center;font-size:26px;font-weight:500;color:#b9cac1}}
@@ -97,8 +97,11 @@ def save_history(hist):
         json.dump(hist, f, ensure_ascii=False, indent=2)
 
 def render_card_png(topic_label, poll_q, out_png_path):
+    q_len = len(poll_q["question_english"])
+    q_font_size = 34 if q_len > 170 else 40
     html_str = HTML_TEMPLATE.format(
         topic_escaped=html.escape(topic_label),
+        q_font_size=q_font_size,
         q_escaped=html.escape(poll_q["question_english"]),
         o0=html.escape(poll_q["options_english"][0]),
         o1=html.escape(poll_q["options_english"][1]),
@@ -167,7 +170,25 @@ def main():
             seen.add(key)
             pool.append(dict(q))
 
-    rng.shuffle(pool)
+    def toughness_score(q):
+        qe = q["question_english"]
+        diff = str(q.get("difficulty") or "").lower()
+        sc = 0
+        if diff == "hard":
+            sc += 500
+        elif diff == "medium":
+            sc += 200
+        # Reward analytical / scenario / multi-clause questions
+        if 110 <= len(qe) <= 450:
+            sc += 250 + min(len(qe), 320)
+        elif len(qe) > 450:
+            sc += 350
+        if re.search(r"(which of the following|consider the following|assertion|reason|incorrect|not true|exception|scenario|principal|section|article|rule)", qe, re.I):
+            sc += 120
+        return sc
+
+    # Sort pool by toughness descending with mild randomness among top tough items
+    pool.sort(key=lambda q: (toughness_score(q) + rng.randint(0, 80)), reverse=True)
     selected = pool[:q_count]
     for i, q in enumerate(selected, 1):
         q["id"] = i
@@ -197,10 +218,17 @@ def main():
         "questions": selected,
     }
 
-    # Pick a crisp card/poll question
+    # Pick a tough, long analytical card/poll question that still fits Telegram 300-char poll limit
     poll_q = next(
-        (q for q in selected if len(q["question_english"]) <= 210 and all(len(o) <= 90 for o in q["options_english"])),
-        selected[0],
+        (
+            q for q in selected
+            if 100 <= len(q["question_english"]) <= 255
+            and all(len(o) <= 95 for o in q["options_english"])
+        ),
+        next(
+            (q for q in selected if len(q["question_english"]) <= 260 and all(len(o) <= 95 for o in q["options_english"])),
+            selected[0],
+        ),
     )
 
     if not args.dry_run:
