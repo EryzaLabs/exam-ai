@@ -837,6 +837,56 @@ export default function PremiumScreen() {
       {/* ================= 4-COLUMN RESPONSIVE PLAN CARDS ================= */}
       {visiblePlans.length > 0 && (
         <>
+          {!isDesktop && visiblePlans.length > 1 && (
+            <View style={{ marginBottom: 12 }}>
+              <Text style={{ fontSize: 12, fontWeight: '700', color: colors.muted, marginBottom: 8, textTransform: 'uppercase', letterSpacing: 0.5 }}>
+                Tap a plan to switch ({visiblePlans.length} options)
+              </Text>
+              <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+                {visiblePlans.map((plan) => {
+                  const active = selectedPlanId === plan.id;
+                  const shortLabel =
+                    plan.id === 'mocks_monthly'
+                      ? 'All Mocks'
+                      : plan.id === 'notes_monthly'
+                      ? 'PDFs + Mocks'
+                      : plan.id === 'combo_monthly'
+                      ? 'Combo'
+                      : plan.id === 'monthly'
+                      ? 'Pro + Video'
+                      : plan.id === 'lifetime'
+                      ? 'Lifetime'
+                      : plan.name;
+                  return (
+                    <TouchableOpacity
+                      key={`pill-${plan.id}`}
+                      onPress={() => handleSelectPlan(plan.id)}
+                      activeOpacity={0.85}
+                      style={{
+                        paddingHorizontal: 12,
+                        paddingVertical: 8,
+                        borderRadius: 10,
+                        borderWidth: active ? 2 : 1,
+                        borderColor: active ? colors.accent : colors.line,
+                        backgroundColor: active ? colors.accent + '18' : colors.surface,
+                        flexDirection: 'row',
+                        alignItems: 'center',
+                        gap: 6,
+                      }}
+                    >
+                      <Text style={{ fontSize: 13, fontWeight: '700', color: colors.text }}>
+                        {shortLabel}
+                      </Text>
+                      <Text style={{ fontSize: 13, fontWeight: '800', color: active ? colors.accent : colors.muted }}>
+                        ₹{plan.price}
+                      </Text>
+                    </TouchableOpacity>
+                  );
+                })}
+              </View>
+            </View>
+          )}
+
           <View
             style={{
               flexDirection: isDesktop || isTablet ? 'row' : 'column',
