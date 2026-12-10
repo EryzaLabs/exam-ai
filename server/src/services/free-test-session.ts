@@ -266,18 +266,27 @@ export async function getSubscriptionAccess(uid?: string): Promise<SubscriptionA
 
   let activeSub: any = null;
   const localSubs = getLocalSubscriptions();
-  if (isPeriodActive(localSubs[uid])) {
-    activeSub = localSubs[uid];
-  } else {
-    try {
-      const db = getFirestoreAdmin();
-      if (db) {
-        const snap = await db.doc(`subscriptions/${uid}`).get();
-        if (snap.exists && isPeriodActive(snap.data())) {
-          activeSub = snap.data();
+  let checkedFirestore = false;
+  try {
+    const db = getFirestoreAdmin();
+    if (db) {
+      checkedFirestore = true;
+      const snap = await db.doc(`subscriptions/${uid}`).get();
+      if (snap.exists) {
+        const d = snap.data();
+        if (isPeriodActive(d)) {
+          activeSub = d;
         }
       }
-    } catch {}
+    }
+  } catch {
+    checkedFirestore = false;
+  }
+
+  if (!activeSub && (!checkedFirestore || isPeriodActive(localSubs[uid]))) {
+    if (isPeriodActive(localSubs[uid])) {
+      activeSub = localSubs[uid];
+    }
   }
 
   if (!activeSub) {

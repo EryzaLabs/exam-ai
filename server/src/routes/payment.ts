@@ -1074,18 +1074,7 @@ router.get('/subscription-status/:uid', async (req: Request, res: Response) => {
       return false;
     };
 
-    // 1. Check local persistent disk registry (with expiry enforcement)
-    const localSubs = getLocalSubscriptions();
-    if (isPeriodActive(localSubs[uid])) {
-      return res.json({
-        isSubscribed: true,
-        status: 'active',
-        source: 'local',
-        subscription: localSubs[uid],
-      });
-    }
-
-    // 2. Check Firestore if initialized
+    // 1. Check Firestore first if initialized (authoritative source across deploys/manual upgrades)
     try {
       const db = getFirestoreAdmin();
       if (db) {
@@ -1104,6 +1093,17 @@ router.get('/subscription-status/:uid', async (req: Request, res: Response) => {
         }
       }
     } catch (e) {}
+
+    // 2. Check local persistent disk registry (with expiry enforcement)
+    const localSubs = getLocalSubscriptions();
+    if (isPeriodActive(localSubs[uid])) {
+      return res.json({
+        isSubscribed: true,
+        status: 'active',
+        source: 'local',
+        subscription: localSubs[uid],
+      });
+    }
 
     // 3. Self-heal interrupted Razorpay checkouts (e.g. mobile UPI app switch before JS callback)
     try {
