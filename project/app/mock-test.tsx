@@ -258,7 +258,7 @@ export default function MockTestScreen() {
 
   // 3. Timer Countdown
   useEffect(() => {
-    if (!test || timeRemaining <= 0) return;
+    if (!test || timeRemaining <= 0 || isSubmitting) return;
 
     timerRef.current = setInterval(() => {
       setTimeRemaining((prev) => {
@@ -273,7 +273,7 @@ export default function MockTestScreen() {
     return () => {
       if (timerRef.current) clearInterval(timerRef.current);
     };
-  }, [test, timeRemaining > 0]);
+  }, [test, timeRemaining > 0, isSubmitting]);
 
   // 4. State Persistence Ref & Callbacks
   const latestStateRef = useRef({
@@ -412,7 +412,7 @@ export default function MockTestScreen() {
 
   // 5. Option Selection
   const handleSelectOption = (optionIndex: number) => {
-    if (!currentQuestion) return;
+    if (!currentQuestion || isSubmitting) return;
 
     setQuestionStates((prev) => {
       const next = new Map(prev);
@@ -553,8 +553,8 @@ export default function MockTestScreen() {
         return;
       }
 
-      // Do not trigger question shortcuts while confirmation modal is open
-      if (showSubmitConfirm || showBackConfirm) return;
+      // Do not trigger question shortcuts while submitting or confirmation modal is open
+      if (isSubmitting || showSubmitConfirm || showBackConfirm) return;
 
       if (key === 'q' || key === 'g') {
         e.preventDefault();
@@ -607,6 +607,7 @@ export default function MockTestScreen() {
     showSubmitConfirm,
     showBackConfirm,
     isBookmarked,
+    isSubmitting,
   ]);
 
   // Back confirmation
@@ -626,9 +627,13 @@ export default function MockTestScreen() {
   };
 
   const performSubmit = async () => {
+    if (isSubmitting) return;
     try {
       setIsSubmitting(true);
-      if (!test && questions.length === 0) return;
+      if (!test && questions.length === 0) {
+        setIsSubmitting(false);
+        return;
+      }
 
       const attemptId = attempt?.id || `attempt_${Date.now()}`;
       const effectiveTestId = test?.id || testId;
@@ -850,7 +855,6 @@ export default function MockTestScreen() {
       } as any);
     } catch (err) {
       console.error('Submission error:', err);
-    } finally {
       setIsSubmitting(false);
     }
   };
@@ -898,6 +902,20 @@ export default function MockTestScreen() {
 
   // Danger timer when under 5 mins
   const isTimeUrgent = timeRemaining > 0 && timeRemaining <= 300;
+
+  if (isSubmitting) {
+    return (
+      <View style={[styles.centerLoading, { backgroundColor: colors.bg }]}>
+        <ActivityIndicator size="large" color={colors.accent} />
+        <Text style={[styles.loadingText, { color: colors.text, fontWeight: '700', marginTop: 12 }]}>
+          Submitting your test...
+        </Text>
+        <Text style={[styles.loadingText, { color: colors.muted, fontSize: 13, marginTop: 4, textAlign: 'center', paddingHorizontal: 24 }]}>
+          Computing your score, rank analytics, and detailed solutions. Please wait.
+        </Text>
+      </View>
+    );
+  }
 
   if (loading || !test || !currentQuestion) {
     return (
