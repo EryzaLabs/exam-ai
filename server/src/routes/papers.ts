@@ -334,13 +334,27 @@ function parsePaperCatalogEntry(fileObj: { filename: string; fullPath: string },
   }
 
   const cleanTitle = formatPaperTitle(title, fileObj.filename, topic);
+  const isExplicitFree =
+    fileObj.filename.startsWith('custom_mocks/hourly_') ||
+    fileData.isAlwaysFree === true ||
+    fileData.isFree === true ||
+    fileData.price === 0;
 
   return {
     id: fileObj.filename,
     testId: testId,
     title: cleanTitle,
     filename: fileObj.filename,
-    hasAnswers: true
+    hasAnswers: true,
+    ...(topic ? { topic } : {}),
+    ...(fileData.exam ? { series: fileData.exam } : {}),
+    ...(isExplicitFree
+      ? { isFree: true, isAlwaysFree: true, isFreeSample: true, price: 0 }
+      : {}),
+    ...(fileData.duration_minutes ? { duration: fileData.duration_minutes } : {}),
+    ...(fileData.totalQuestions || Array.isArray(fileData.questions)
+      ? { totalQuestions: fileData.totalQuestions || fileData.questions.length }
+      : {}),
   };
 }
 

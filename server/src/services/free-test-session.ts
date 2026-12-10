@@ -397,8 +397,12 @@ export async function authorizeAndConsumePaperAccess(params: {
     }
   }
 
-  // Official free papers (e.g. UPPCS Prelims 2026 GS-I & Day 1 RTE Free Sample) are always free for all users without consuming quota
-  if (paperKey.startsWith('uppsc/') || paperKey === 'notes_mocks/day1_rte_act_2009_mock.json') {
+  // Official free papers (e.g. UPPCS Prelims 2026 GS-I, Day 1 RTE Free Sample, & hourly automation sample mocks) are always free for all users without consuming quota
+  if (
+    paperKey.startsWith('uppsc/') ||
+    paperKey === 'notes_mocks/day1_rte_act_2009_mock.json' ||
+    paperKey.startsWith('custom_mocks/hourly_')
+  ) {
     return { allowed: true, statusCode: 200, isSubscribed: false };
   }
 
