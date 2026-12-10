@@ -1651,6 +1651,66 @@ async function reconcileRazorpayOrdersForUid(uid: string, force = false): Promis
       if (ok) activatedAny = true;
     }
   }
+
+  // Also reconcile pending Razorpay QRv2 orders (QR payments have no Razorpay order_id)
+  try {
+    const db = getFirestoreAdmin();
+    if (db) {
+      const pendingSnap = await db
+        .collection('payment_orders')
+        .where('uid', '==', uid)
+        .where('entitlementGranted', '==', false)
+        .limit(10)
+        .get();
+      const basicAuth = Buffer.from(`${keyId}:${keySecret}`).toString('base64');
+      for (const docSnap of pendingSnap.docs) {
+        const po = docSnap.data();
+        const qrId = String(po?.orderId || docSnap.id || '');
+        if (!qrId.startsWith('qr_')) continue;
+        const payRes = await fetch(
+          `https://api.razorpay.com/v1/payments/qr_codes/${encodeURIComponent(qrId)}/payments`,
+          { headers: { Authorization: `Basic ${basicAuth}` } }
+        );
+        const payData: any = await payRes.json().catch(() => ({}));
+        const qrPayments: any[] = Array.isArray(payData?.items) ? payData.items : [];
+        const captured = qrPayments.find((p) => p?.status === 'captured' || p?.status === 'authorized');
+        if (!captured) continue;
+
+        const fallbackResolved = resolvePlanAndPeriod(
+          po?.planId || captured?.notes?.plan_id,
+          po?.expectedAmount || Number(captured.amount || 0) / 100
+        );
+        const claim = await claimOrderForGrant({
+          orderId: qrId,
+          paidAmount: po?.expectedAmount ?? fallbackResolved.plan.price,
+          currency: 'INR',
+          fallbackUid: uid,
+          fallbackPlanId: fallbackResolved.plan.id,
+          fallbackPlanName: fallbackResolved.plan.name,
+          fallbackPeriodDays: fallbackResolved.periodDays,
+          fallbackSubject: po?.subject || captured?.notes?.subject,
+        });
+        if (claim.claimed && claim.order && !claim.alreadyProcessed) {
+          await recordBackendSubscription({
+            uid: claim.order.uid,
+            orderId: claim.order.orderId,
+            amount: claim.order.verifiedAmount ?? claim.order.expectedAmount,
+            currency: 'INR',
+            customerEmail: captured?.email || captured?.notes?.customer_email || '',
+            customerPhone: captured?.contact || captured?.notes?.customer_phone || '',
+            periodDays: claim.order.periodDays,
+            planId: claim.order.planId,
+            planName: claim.order.planName,
+            subject: claim.order.subject,
+          });
+          activatedAny = true;
+        }
+      }
+    }
+  } catch (qrErr: any) {
+    console.warn('[Razorpay] QR reconcile skipped:', qrErr?.message || qrErr);
+  }
+
   return activatedAny;
 }
 
