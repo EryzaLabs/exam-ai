@@ -105,7 +105,7 @@ function DynamicWebTitle() {
       }
     };
 
-    const canonicalUrl = `https://exambc.alaotach.com${pathname === '/index' ? '/' : pathname || '/'}`;
+    const canonicalUrl = `https://astra.eryzalabs.cloud${pathname === '/index' ? '/' : pathname || '/'}`;
     try {
       let canonicalEl = document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
       if (!canonicalEl) {
@@ -136,7 +136,7 @@ function DynamicWebTitle() {
           '@context': 'https://schema.org',
           '@type': 'BreadcrumbList',
           itemListElement: [
-            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://exambc.alaotach.com/' },
+            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://astra.eryzalabs.cloud/' },
             { '@type': 'ListItem', position: 2, name: slug.toUpperCase(), item: canonicalUrl },
           ],
         };

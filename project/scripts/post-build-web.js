@@ -131,23 +131,23 @@ if (fs.existsSync(distIndexPath)) {
     <meta name="theme-color" content="#f2c94c" />
 
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-    <link rel="canonical" href="https://astraa.study/" />
+    <link rel="canonical" href="https://astra.eryzalabs.cloud/" />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Astra Exam AI • UPSC & UP Principal, DSSSB TGT & PGT Mock Tests" />
     <meta property="og:description" content="Master UPSC Principal, UP Principal, DSSSB TGT & PGT exams with 150+ full-length CBT mock tests, 950+ topic drills, and bilingual English/Hindi explanations." />
-    <meta property="og:url" content="https://astraa.study/" />
+    <meta property="og:url" content="https://astra.eryzalabs.cloud/" />
     <meta property="og:site_name" content="Astra Exam AI" />
-    <meta property="og:image" content="https://astraa.study/icon-512.png" />
+    <meta property="og:image" content="https://astra.eryzalabs.cloud/icon-512.png" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Astra Exam AI • UPSC & UP Principal, DSSSB TGT & PGT Mock Tests" />
     <meta name="twitter:description" content="Master UPSC Principal, UP Principal, DSSSB TGT & PGT exams with 150+ full-length CBT mock tests, 950+ topic drills, and bilingual English/Hindi explanations." />
-    <meta name="twitter:image" content="https://astraa.study/icon-512.png" />
+    <meta name="twitter:image" content="https://astra.eryzalabs.cloud/icon-512.png" />
 
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Astra Exam AI","url":"https://astraa.study","logo":"https://astraa.study/icon-512.png","email":"eryzalabs@gmail.com","telephone":"+917607117079"},{"@type":"WebSite","name":"Astra Exam AI","url":"https://astraa.study","description":"Online CBT mock test platform for UPSC Principal, UP Principal, DSSSB TGT and DSSSB PGT examinations."}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Astra Exam AI","url":"https://astra.eryzalabs.cloud","logo":"https://astra.eryzalabs.cloud/icon-512.png","email":"eryzalabs@gmail.com","telephone":"+917607117079"},{"@type":"WebSite","name":"Astra Exam AI","url":"https://astra.eryzalabs.cloud","description":"Online CBT mock test platform for UPSC Principal, UP Principal, DSSSB TGT and DSSSB PGT examinations."}]}</script>
 `;
 
   html = html.replace('</head>', `${headElements}  </head>`);
@@ -159,7 +159,7 @@ if (fs.existsSync(distIndexPath)) {
   console.log('✅ Successfully updated Astra Exam AI title, canonical, JSON-LD, and meta tags in dist/index.html');
 
   // Generate static crawlable HTML landing pages for core exam & info routes
-  const SITE_ORIGIN = 'https://astraa.study';
+  const SITE_ORIGIN = 'https://astra.eryzalabs.cloud';
   const STATIC_SEO_PAGES = [
     {
       outPath: ['exam', 'upsc'],
@@ -249,7 +249,7 @@ if (fs.existsSync(distIndexPath)) {
   ];
 
   for (const page of STATIC_SEO_PAGES) {
-    const pageUrl = `${SITE_ORIGIN}/${page.outPath.join('/')}`;
+    const pageUrl = `${SITE_ORIGIN}/${page.outPath.join('/')}/`;
     const breadcrumbLd = JSON.stringify({
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
