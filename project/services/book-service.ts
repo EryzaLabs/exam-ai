@@ -103,6 +103,7 @@ export async function validateBookCoupon(couponCode: string): Promise<{
   valid: boolean;
   code: string;
   finalAmountPaise: number;
+  isFree?: boolean;
   description: string;
 }> {
   const res = await fetch(`${API_BASE_URL}/books/validate-coupon`, {

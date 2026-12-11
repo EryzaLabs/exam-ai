@@ -591,17 +591,22 @@ router.get('/shipping-quote', (req: Request, res: Response) => {
 // ==========================================
 
 const BOOK_ONE_RUPEE_COUPONS = new Set(['BOOK1', 'RUPEE1', 'TEST1RS', 'ATROCIOUS1']);
+const BOOK_FREE_COUPONS = new Set(['BOOKFREE', 'ASTRAFREE']);
 
 function resolveBookCouponPaise(rawCode?: string): {
   valid: boolean;
   code?: string;
   fixedPaise?: number;
+  isFree?: boolean;
   error?: string;
 } {
   const clean = String(rawCode || '').trim().toUpperCase();
   if (!clean) return { valid: true };
+  if (BOOK_FREE_COUPONS.has(clean)) {
+    return { valid: true, code: clean, fixedPaise: 0, isFree: true };
+  }
   if (BOOK_ONE_RUPEE_COUPONS.has(clean)) {
-    return { valid: true, code: clean, fixedPaise: 100 };
+    return { valid: true, code: clean, fixedPaise: 100, isFree: false };
   }
   return { valid: false, error: 'Invalid or expired book coupon code.' };
 }
@@ -615,7 +620,10 @@ router.post('/validate-coupon', (req: Request, res: Response) => {
     valid: true,
     code: result.code,
     finalAmountPaise: result.fixedPaise,
-    description: 'Live Test Coupon • Pay ₹1',
+    isFree: Boolean(result.isFree),
+    description: result.isFree
+      ? '100% OFF • Free Test Reservation (₹0)'
+      : 'Live Test Coupon • Pay ₹1',
   });
 });
 
@@ -674,20 +682,30 @@ router.post('/reservations', optionalAuth, async (req: AuthenticatedRequest, res
       const depositPaise = couponCheck.fixedPaise ?? state.campaign.depositPaise;
       const now = new Date().toISOString();
       const reservationId = `bres_${Date.now()}_${crypto.randomBytes(3).toString('hex')}`;
+      const isFreeCoupon = Boolean(couponCheck.isFree && depositPaise === 0);
 
-      const gw = getBookGateway();
-      const gwOrder = await gw.createOrder({
-        amountPaise: depositPaise,
-        currency: 'INR',
-        receipt: reservationId,
-        notes: {
-          reservationId,
-          sku,
-          stage: 'deposit',
-          editionCode: edition.editionCode,
-          ...(couponCheck.code ? { couponCode: couponCheck.code } : {}),
-        },
-      });
+      let gwOrderId = `free_${reservationId}`;
+      let keyId = '';
+      let isTestMode = false;
+
+      if (!isFreeCoupon) {
+        const gw = getBookGateway();
+        const gwOrder = await gw.createOrder({
+          amountPaise: depositPaise,
+          currency: 'INR',
+          receipt: reservationId,
+          notes: {
+            reservationId,
+            sku,
+            stage: 'deposit',
+            editionCode: edition.editionCode,
+            ...(couponCheck.code ? { couponCode: couponCheck.code } : {}),
+          },
+        });
+        gwOrderId = gwOrder.id;
+        keyId = gw.publicKeyId;
+        isTestMode = gw.isTestMode;
+      }
 
       const reservation: BookReservation = {
         id: reservationId,
@@ -714,7 +732,11 @@ router.post('/reservations', optionalAuth, async (req: AuthenticatedRequest, res
         totalPaidPaise: 0,
         depositPaidPaise: 0,
         balancePaidPaise: 0,
-        status: 'awaiting_payment',
+        status: isFreeCoupon
+          ? edition.status === 'balance_collection_open'
+            ? 'balance_due'
+            : 'reservation_confirmed'
+          : 'awaiting_payment',
         termsSnapshot: {
           version: state.campaign.version,
           acceptedAt: now,
@@ -744,19 +766,28 @@ router.post('/reservations', optionalAuth, async (req: AuthenticatedRequest, res
         sku,
         stage: 'deposit',
         gateway: 'razorpay',
-        gatewayOrderId: gwOrder.id,
-        gatewayPaymentId: null,
+        gatewayOrderId: gwOrderId,
+        gatewayPaymentId: isFreeCoupon ? `free_pay_${reservationId}` : null,
         amountPaise: depositPaise,
         currency: 'INR',
-        status: 'created',
+        status: isFreeCoupon ? 'captured' : 'created',
         ineligibleReason: null,
-        capturedAt: null,
+        capturedAt: isFreeCoupon ? now : null,
         createdAt: now,
         updatedAt: now,
       };
 
       state.reservations[reservationId] = reservation;
       state.payments[paymentId] = paymentRec;
+      if (isFreeCoupon) {
+        await queueBookEmail(state, {
+          eventType: 'reservation_confirmed',
+          reservation,
+          edition,
+          campaign: state.campaign,
+        });
+        await evaluateCampaignProgressions(state);
+      }
       saveBookStore(state);
       await syncBookEntityToFirestore('book_reservations', reservationId, reservation);
       await syncBookEntityToFirestore('book_payments', paymentId, paymentRec);
@@ -765,12 +796,13 @@ router.post('/reservations', optionalAuth, async (req: AuthenticatedRequest, res
 
       return res.json({
         success: true,
+        isFree: isFreeCoupon,
         reservation,
-        orderId: gwOrder.id,
+        orderId: gwOrderId,
         amountPaise: depositPaise,
         currency: 'INR',
-        keyId: gw.publicKeyId,
-        isTestMode: gw.isTestMode,
+        keyId,
+        isTestMode,
         guestAccessToken,
       });
     });

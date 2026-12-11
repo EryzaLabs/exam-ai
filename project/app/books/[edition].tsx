@@ -133,6 +133,11 @@ export default function BookEditionDetailScreen() {
       const guestToken = orderResp.guestAccessToken;
       const reservationId = orderResp.reservation?.id;
 
+      if (orderResp.isFree || orderResp.amountPaise === 0) {
+        router.replace(`/books/order?id=${encodeURIComponent(reservationId)}&token=${encodeURIComponent(guestToken)}` as any);
+        return;
+      }
+
       const scriptOk = await loadRazorpayCheckoutScript();
       if (!scriptOk || !(window as any).Razorpay) {
         router.push(`/books/order?id=${encodeURIComponent(reservationId)}&token=${encodeURIComponent(guestToken)}` as any);
@@ -485,7 +490,11 @@ export default function BookEditionDetailScreen() {
             ) : null}
 
             <Button
-              title={t(`Pay ${depositStr} Refundable Deposit`, `${depositStr} वापसी योग्य आरक्षण राशि दें`)}
+              title={
+                effectiveDepositPaise === 0
+                  ? t('Confirm Free Reservation (₹0)', 'मुफ़्त आरक्षण पुष्टि करें (₹0)')
+                  : t(`Pay ${depositStr} Refundable Deposit`, `${depositStr} वापसी योग्य आरक्षण राशि दें`)
+              }
               variant="primary"
               disabled={submitting}
               loading={submitting}

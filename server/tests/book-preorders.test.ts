@@ -240,6 +240,16 @@ test('1. Preview mode blocks checkout, exposes both editions & PIN shipping quot
   const res1 = await api('POST', '/api/books/reservations', { ...VALID_BUYER('one@example.com'), couponCode: 'BOOK1' });
   assert.equal(res1.status, 200);
   assert.equal(res1.data.amountPaise, 100);
+
+  // 100% free coupon skips Razorpay and confirms immediately
+  const freeVal = await api('POST', '/api/books/validate-coupon', { couponCode: 'BOOKFREE' });
+  assert.equal(freeVal.status, 200);
+  assert.equal(freeVal.data.finalAmountPaise, 0);
+  assert.equal(freeVal.data.isFree, true);
+  const freeRes = await api('POST', '/api/books/reservations', { ...VALID_BUYER('free@example.com'), couponCode: 'BOOKFREE' });
+  assert.equal(freeRes.status, 200);
+  assert.equal(freeRes.data.isFree, true);
+  assert.equal(freeRes.data.reservation.status, 'reservation_confirmed');
 });
 
 test('2. Deposit checkout, wrong signature/amount rejection, abandoned deposit, and signed guest token', async () => {
