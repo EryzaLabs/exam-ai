@@ -1,0 +1,285 @@
+import { auth } from './firebaseConfig';
+
+const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || 'http://localhost:5670/api';
+
+export interface ShippingPinRule {
+  prefix: string;
+  label: string;
+  shippingPaise: number;
+}
+
+export interface BookCampaignPublic {
+  id: string;
+  version: number;
+  status: string;
+  previewMode: boolean;
+  sandboxMode: boolean;
+  livePaymentsEnabled: boolean;
+  thresholdScope: 'per_edition' | 'combined';
+  scopeApproved: boolean;
+  termsApproved: boolean;
+  bookPricePaise: number;
+  depositPaise: number;
+  balancePaise: number;
+  reservationTarget: number;
+  fullyPaidTarget: number;
+  reservationDeadlineIst: string | null;
+  balanceDeadlineIst: string | null;
+  cancellationCutoffIst: string | null;
+  shippingCoverage: string | null;
+  shippingMode: 'flat' | 'pin_based';
+  shippingFlatPaise: number;
+  shippingPinRules: ShippingPinRule[];
+  refundInitiationWindow: string | null;
+  processorArrivalGuidance: string | null;
+  contactEmail: string | null;
+  contactPhone: string | null;
+}
+
+export interface BookEditionPublic {
+  sku: 'ASTRA-PRINCIPAL-EN' | 'ASTRA-PRINCIPAL-HI';
+  slug: 'english' | 'hindi';
+  editionCode: 'EN' | 'HI';
+  titleEn: string;
+  titleHi: string;
+  subtitleEn: string;
+  subtitleHi: string;
+  editionLabelEn: string;
+  editionLabelHi: string;
+  status: string;
+  coverImagePath: string;
+  samplePdfUrl: string | null;
+  pageCount: number | null;
+  deliveryEstimate: string | null;
+  counts: {
+    paidReservations: number;
+    fullyPaidCopies: number;
+  };
+}
+
+export interface BookCatalogResponse {
+  campaign: BookCampaignPublic;
+  checkoutAllowed: boolean;
+  checkoutBlockedReason: string | null;
+  unconfirmedTerms: string[];
+  editions: BookEditionPublic[];
+}
+
+export function formatPaise(paise: number): string {
+  const rupees = (paise || 0) / 100;
+  return `₹${Number.isInteger(rupees) ? rupees : rupees.toFixed(2)}`;
+}
+
+async function getOptionalAuthHeaders(): Promise<Record<string, string>> {
+  const headers: Record<string, string> = { 'Content-Type': 'application/json' };
+  try {
+    await (auth as any).authStateReady?.().catch(() => {});
+    const token = await auth.currentUser?.getIdToken().catch(() => null);
+    if (token) headers.Authorization = `Bearer ${token}`;
+  } catch {}
+  return headers;
+}
+
+export async function fetchBookCatalog(): Promise<BookCatalogResponse> {
+  const res = await fetch(`${API_BASE_URL}/books/catalog`);
+  if (!res.ok) throw new Error('Failed to load book catalog');
+  return res.json();
+}
+
+export async function fetchShippingQuote(pinCode: string): Promise<{
+  pinCode: string;
+  shippingPaise: number;
+  shippingCoverage: string | null;
+  shippingMode: 'flat' | 'pin_based';
+}> {
+  const res = await fetch(
+    `${API_BASE_URL}/books/shipping-quote?pinCode=${encodeURIComponent(pinCode)}`
+  );
+  if (!res.ok) throw new Error('Failed to fetch shipping quote');
+  return res.json();
+}
+
+export async function validateBookCoupon(couponCode: string): Promise<{
+  valid: boolean;
+  code: string;
+  finalAmountPaise: number;
+  description: string;
+}> {
+  const res = await fetch(`${API_BASE_URL}/books/validate-coupon`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ couponCode }),
+  });
+  const data = await res.json();
+  if (!res.ok || !data.valid) throw new Error(data.error || 'Invalid coupon code');
+  return data;
+}
+
+export async function createBookReservation(payload: {
+  sku: 'ASTRA-PRINCIPAL-EN' | 'ASTRA-PRINCIPAL-HI';
+  quantity: 1;
+  email: string;
+  emailVerified: boolean;
+  buyerName: string;
+  phone: string;
+  shippingAddress: {
+    line1: string;
+    line2?: string;
+    city: string;
+    state: string;
+    pinCode: string;
+  };
+  termsAccepted: boolean;
+  couponCode?: string;
+}) {
+  const headers = await getOptionalAuthHeaders();
+  const res = await fetch(`${API_BASE_URL}/books/reservations`, {
+    method: 'POST',
+    headers,
+    body: JSON.stringify(payload),
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || 'Failed to create reservation');
+  return data;
+}
+
+export async function createBookBalanceOrder(reservationId: string, token?: string) {
+  const headers = await getOptionalAuthHeaders();
+  const res = await fetch(`${API_BASE_URL}/books/reservations/${encodeURIComponent(reservationId)}/balance-order`, {
+    method: 'POST',
+    headers,
+    body: JSON.stringify({ token }),
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || 'Failed to create balance order');
+  return data;
+}
+
+export async function verifyBookPayment(payload: {
+  razorpay_order_id: string;
+  razorpay_payment_id: string;
+  razorpay_signature: string;
+}) {
+  const headers = await getOptionalAuthHeaders();
+  const res = await fetch(`${API_BASE_URL}/books/payments/verify`, {
+    method: 'POST',
+    headers,
+    body: JSON.stringify(payload),
+  });
+  const data = await res.json();
+  if (!res.ok || !data.success) throw new Error(data.error || 'Payment verification failed');
+  return data;
+}
+
+export async function fetchMyBookOrders() {
+  const headers = await getOptionalAuthHeaders();
+  const res = await fetch(`${API_BASE_URL}/books/orders`, { headers });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || 'Failed to load orders');
+  return data.orders || [];
+}
+
+export async function fetchBookOrderById(id: string, token?: string) {
+  const headers = await getOptionalAuthHeaders();
+  const qs = token ? `?token=${encodeURIComponent(token)}` : '';
+  const res = await fetch(`${API_BASE_URL}/books/orders/${encodeURIComponent(id)}${qs}`, {
+    headers,
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || 'Failed to load order');
+  return data.order;
+}
+
+export async function cancelBookOrder(id: string, token?: string) {
+  const headers = await getOptionalAuthHeaders();
+  const res = await fetch(`${API_BASE_URL}/books/orders/${encodeURIComponent(id)}/cancel`, {
+    method: 'POST',
+    headers,
+    body: JSON.stringify({ token }),
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || 'Failed to cancel reservation');
+  return data;
+}
+
+export async function fetchAdminBookDashboard() {
+  const headers = await getOptionalAuthHeaders();
+  const res = await fetch(`${API_BASE_URL}/books/admin/dashboard`, { headers });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || 'Admin access required');
+  return data;
+}
+
+export async function updateAdminBookCampaign(patch: Record<string, any>) {
+  const headers = await getOptionalAuthHeaders();
+  const res = await fetch(`${API_BASE_URL}/books/admin/campaign`, {
+    method: 'PATCH',
+    headers,
+    body: JSON.stringify(patch),
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || 'Failed to update campaign');
+  return data;
+}
+
+export async function confirmEditionPrinting(sku: string, deliveryEstimate?: string) {
+  const headers = await getOptionalAuthHeaders();
+  const res = await fetch(`${API_BASE_URL}/books/admin/editions/${encodeURIComponent(sku)}/confirm-printing`, {
+    method: 'POST',
+    headers,
+    body: JSON.stringify({ confirmReconciled: true, deliveryEstimate }),
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || 'Failed to confirm printing');
+  return data;
+}
+
+export async function cancelAdminPrintRun(scope: 'ALL' | 'ASTRA-PRINCIPAL-EN' | 'ASTRA-PRINCIPAL-HI', reason: string) {
+  const headers = await getOptionalAuthHeaders();
+  const res = await fetch(`${API_BASE_URL}/books/admin/cancel-run`, {
+    method: 'POST',
+    headers,
+    body: JSON.stringify({ scope, reason }),
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || 'Failed to cancel print run');
+  return data;
+}
+
+export async function dispatchBookReservation(id: string, courierName: string, trackingNumber: string) {
+  const headers = await getOptionalAuthHeaders();
+  const res = await fetch(`${API_BASE_URL}/books/admin/reservations/${encodeURIComponent(id)}/dispatch`, {
+    method: 'POST',
+    headers,
+    body: JSON.stringify({ courierName, trackingNumber }),
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || 'Failed to mark dispatched');
+  return data;
+}
+
+export async function retryBookRefund(refundId: string) {
+  const headers = await getOptionalAuthHeaders();
+  const res = await fetch(`${API_BASE_URL}/books/admin/refunds/${encodeURIComponent(refundId)}/retry`, {
+    method: 'POST',
+    headers,
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || 'Failed to retry refund');
+  return data;
+}
+
+export async function triggerBookReconcile() {
+  const headers = await getOptionalAuthHeaders();
+  const res = await fetch(`${API_BASE_URL}/books/admin/reconcile`, {
+    method: 'POST',
+    headers,
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || 'Reconciliation failed');
+  return data;
+}
+
+export function getAdminFulfillmentCsvUrl() {
+  return `${API_BASE_URL}/books/admin/fulfillment-export`;
+}

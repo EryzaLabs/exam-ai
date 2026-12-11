@@ -29,6 +29,7 @@ export const NAV_ITEMS = [
   { label: 'Full Mocks', labelHi: 'फुल मॉक्स', path: '/test-list?category=full', icon: Clock },
   { label: 'Topic Wise', labelHi: 'टॉपिक वाइज', path: '/test-list?category=topic', icon: Grid },
   { label: 'Daily Notes', labelHi: 'दैनिक नोट्स', path: '/daily-notes', icon: BookOpen },
+  { label: 'Books', labelHi: 'पुस्तकें', path: '/books', icon: BookOpen },
   { label: 'Custom Test 👑', labelHi: 'कस्टम टेस्ट 👑', path: '/custom-test', icon: SlidersHorizontal, requiresSub: true },
   { label: 'Practice', labelHi: 'अभ्यास', path: '/practice', icon: Brain },
   { label: 'Analytics', labelHi: 'एनालिटिक्स', path: '/progress', icon: BarChart2 },

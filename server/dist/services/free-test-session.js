@@ -227,20 +227,27 @@ async function getSubscriptionAccess(uid) {
     };
     let activeSub = null;
     const localSubs = (0, firebase_admin_1.getLocalSubscriptions)();
-    if (isPeriodActive(localSubs[uid])) {
-        activeSub = localSubs[uid];
-    }
-    else {
-        try {
-            const db = (0, firebase_admin_1.getFirestoreAdmin)();
-            if (db) {
-                const snap = await db.doc(`subscriptions/${uid}`).get();
-                if (snap.exists && isPeriodActive(snap.data())) {
-                    activeSub = snap.data();
+    let checkedFirestore = false;
+    try {
+        const db = (0, firebase_admin_1.getFirestoreAdmin)();
+        if (db) {
+            checkedFirestore = true;
+            const snap = await db.doc(`subscriptions/${uid}`).get();
+            if (snap.exists) {
+                const d = snap.data();
+                if (isPeriodActive(d)) {
+                    activeSub = d;
                 }
             }
         }
-        catch { }
+    }
+    catch {
+        checkedFirestore = false;
+    }
+    if (!activeSub && (!checkedFirestore || isPeriodActive(localSubs[uid]))) {
+        if (isPeriodActive(localSubs[uid])) {
+            activeSub = localSubs[uid];
+        }
     }
     if (!activeSub) {
         return { active: false, hasNotesAccess: false, hasFullMocks: false, hasVideoLectures: false };
@@ -311,8 +318,10 @@ async function authorizeAndConsumePaperAccess(params) {
             return { allowed: true, statusCode: 200, isSubscribed: true };
         }
     }
-    // Official free papers (e.g. UPPCS Prelims 2026 GS-I & Day 1 RTE Free Sample) are always free for all users without consuming quota
-    if (paperKey.startsWith('uppsc/') || paperKey === 'notes_mocks/day1_rte_act_2009_mock.json') {
+    // Official free papers (e.g. UPPCS Prelims 2026 GS-I, Day 1 RTE Free Sample, & hourly automation sample mocks) are always free for all users without consuming quota
+    if (paperKey.startsWith('uppsc/') ||
+        paperKey === 'notes_mocks/day1_rte_act_2009_mock.json' ||
+        paperKey.startsWith('custom_mocks/hourly_')) {
         return { allowed: true, statusCode: 200, isSubscribed: false };
     }
     if (!isFreeSample) {

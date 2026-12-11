@@ -219,6 +219,36 @@ export default function TopBar({ onMenuToggle, showLogo = false }: TopBarProps) 
               <HelpCircle size={16} color={colors.accent} />
             </TouchableOpacity>
           )}
+          <TouchableOpacity
+            style={[
+              styles.searchIconBtn,
+              {
+                backgroundColor: pathname.startsWith('/books') ? colors.accent : colors.surface,
+                borderColor: pathname.startsWith('/books') ? colors.accent : colors.line,
+                borderRadius: radii.button,
+                paddingHorizontal: 10,
+                flexDirection: 'row',
+                alignItems: 'center',
+                gap: 5,
+              },
+            ]}
+            onPress={() => router.push('/books' as any)}
+            activeOpacity={0.7}
+            accessibilityLabel="Books"
+          >
+            <BookOpen size={15} color={pathname.startsWith('/books') ? colors.accentText : colors.accent} />
+            {!isNarrow && (
+              <Text
+                style={{
+                  fontSize: 12.5,
+                  fontWeight: '700',
+                  color: pathname.startsWith('/books') ? colors.accentText : colors.text,
+                }}
+              >
+                {t('Books', 'किताबें')}
+              </Text>
+            )}
+          </TouchableOpacity>
           <LanguageToggle />
           <ThemeToggle />
 

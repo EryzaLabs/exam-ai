@@ -98,13 +98,21 @@ export default function AdminAnalyticsScreen() {
             <Text style={[styles.backText, { color: colors.muted }]}>Back</Text>
           </TouchableOpacity>
 
-          <TouchableOpacity
-            onPress={loadSummary}
-            style={[styles.refreshBtn, { backgroundColor: colors.surface, borderColor: colors.line }]}
-          >
-            <RefreshCw size={14} color={colors.text} />
-            <Text style={{ fontSize: 12.5, fontWeight: '600', color: colors.text }}>Refresh</Text>
-          </TouchableOpacity>
+          <View style={{ flexDirection: 'row', gap: 8 }}>
+            <TouchableOpacity
+              onPress={() => router.push('/admin-books' as any)}
+              style={[styles.refreshBtn, { backgroundColor: colors.surface, borderColor: colors.accent }]}
+            >
+              <Text style={{ fontSize: 12.5, fontWeight: '700', color: colors.accent }}>Book Preorders</Text>
+            </TouchableOpacity>
+            <TouchableOpacity
+              onPress={loadSummary}
+              style={[styles.refreshBtn, { backgroundColor: colors.surface, borderColor: colors.line }]}
+            >
+              <RefreshCw size={14} color={colors.text} />
+              <Text style={{ fontSize: 12.5, fontWeight: '600', color: colors.text }}>Refresh</Text>
+            </TouchableOpacity>
+          </View>
         </View>
 
         <View style={styles.headerBlock}>

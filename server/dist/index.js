@@ -68,6 +68,7 @@ const referrals_1 = __importDefault(require("./routes/referrals"));
 const guest_session_1 = __importDefault(require("./routes/guest-session"));
 const growth_1 = __importDefault(require("./routes/growth"));
 const notes_1 = __importDefault(require("./routes/notes"));
+const books_1 = __importStar(require("./routes/books"));
 const validate_env_1 = require("./config/validate-env");
 // Initialize Express app
 const app = (0, express_1.default)();
@@ -173,6 +174,7 @@ app.use('/api/referrals', referralLimiter, referrals_1.default);
 app.use('/api/guest', guestLimiter, guest_session_1.default);
 app.use('/api/growth', growth_1.default);
 app.use('/api/notes', notes_1.default);
+app.use('/api/books', books_1.default);
 // Health check
 app.get('/health', (req, res) => {
     res.json({
@@ -222,6 +224,12 @@ if (require.main === module) {
         console.log(`💾 Database: ${process.env.DB_PATH || './data/questions.db'}`);
         console.log(`\n✅ Server ready to process PDFs!\n`);
     });
+}
+if (require.main === module) {
+    const bookReconTimer = setInterval(() => {
+        (0, books_1.runBookPreorderReconciliationJob)().catch((err) => console.warn('[BookPreorder] Scheduled reconcile error:', err?.message || err));
+    }, 15 * 60 * 1000);
+    bookReconTimer.unref();
 }
 exports.default = app;
 //# sourceMappingURL=index.js.map

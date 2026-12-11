@@ -37,6 +37,7 @@ import referralRoutes from './routes/referrals';
 import guestSessionRoutes from './routes/guest-session';
 import growthRoutes from './routes/growth';
 import notesRoutes from './routes/notes';
+import booksRoutes, { runBookPreorderReconciliationJob } from './routes/books';
 import { validateProductionConfig } from './config/validate-env';
 
 // Initialize Express app
@@ -156,6 +157,7 @@ app.use('/api/referrals', referralLimiter, referralRoutes);
 app.use('/api/guest', guestLimiter, guestSessionRoutes);
 app.use('/api/growth', growthRoutes);
 app.use('/api/notes', notesRoutes);
+app.use('/api/books', booksRoutes);
 
 // Health check
 app.get('/health', (req, res) => {
@@ -210,6 +212,15 @@ if (require.main === module) {
   console.log(`💾 Database: ${process.env.DB_PATH || './data/questions.db'}`);
   console.log(`\n✅ Server ready to process PDFs!\n`);
   });
+}
+
+if (require.main === module) {
+  const bookReconTimer = setInterval(() => {
+    runBookPreorderReconciliationJob().catch((err) =>
+      console.warn('[BookPreorder] Scheduled reconcile error:', err?.message || err)
+    );
+  }, 15 * 60 * 1000);
+  bookReconTimer.unref();
 }
 
 export default app;

@@ -36,5 +36,7 @@ export declare const calculateDiscount: (coupon: CouponDefinition, basePrice?: n
 };
 export declare const razorpayCreateOrderHandler: (req: AuthenticatedRequest, res: Response) => Promise<Response<any, Record<string, any>>>;
 export declare const razorpayVerifyPaymentHandler: (req: AuthenticatedRequest, res: Response) => Promise<Response<any, Record<string, any>>>;
+export declare const razorpayCreateQrHandler: (req: AuthenticatedRequest, res: Response) => Promise<Response<any, Record<string, any>>>;
+export declare const razorpayQrStatusHandler: (req: AuthenticatedRequest, res: Response) => Promise<Response<any, Record<string, any>>>;
 export default router;
 //# sourceMappingURL=payment.d.ts.map
