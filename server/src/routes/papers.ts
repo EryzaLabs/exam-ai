@@ -13,6 +13,7 @@ import {
   gradeSubmittedPaper,
   GradingValidationError,
 } from '../services/paper-security';
+import { S3Service } from '../services/s3-service';
 
 const router = Router();
 
@@ -958,6 +959,42 @@ router.get('/:folder/:filename/answers', requireAdmin, (req: Request, res: Respo
   } catch (error: any) {
     console.error('Error serving answers:', error);
     res.status(500).json({ error: error.message });
+  }
+});
+
+// GET /api/papers/:folder/:filename/pdf - Return presigned S3 URL for protected mock test PDF
+router.get('/:folder/:filename/pdf', optionalAuth, async (req: AuthenticatedRequest, res: Response) => {
+  try {
+    const filePath = resolveSafePaperPath(req.params.folder, req.params.filename);
+    if (!filePath) {
+      return res.status(400).json({ error: 'Invalid paper folder or filename' });
+    }
+
+    await ensurePapersCatalogAsync();
+    const paperKey = `${req.params.folder}/${req.params.filename}`;
+    const guestToken = (req.headers['x-guest-session'] as string) || null;
+    const access = await authorizeAndConsumePaperAccess({
+      paperKey,
+      isFreeSample: cachedFreeSamples.has(paperKey),
+      uid: req.authUid,
+      guestToken,
+      ip: getClientIp(req),
+      consumeQuota: false,
+    });
+
+    if (!access.allowed && !req.isAdmin) {
+      return res.status(access.statusCode).json({
+        error: access.message,
+        code: access.code,
+      });
+    }
+
+    const pdfKey = `mock_pdfs/${req.params.folder}/${req.params.filename.replace(/\.json$/i, '.pdf')}`;
+    const url = await S3Service.getPresignedUrl('mockPdfs', pdfKey, 300);
+    return res.json({ success: true, url, expiresIn: 300 });
+  } catch (error: any) {
+    console.error('Error signing mock PDF URL:', error);
+    return res.status(500).json({ error: error?.message || 'Failed to generate PDF link' });
   }
 });
 

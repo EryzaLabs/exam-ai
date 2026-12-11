@@ -29,6 +29,7 @@ const BUCKETS = {
   answers: process.env.S3_ANSWERS_BUCKET || 'exam-ai-answers',
   uploads: process.env.S3_UPLOADS_BUCKET || 'exam-ai-uploads',
   reports: process.env.S3_REPORTS_BUCKET || 'exam-ai-reports',
+  mockPdfs: process.env.S3_MOCK_PDFS_BUCKET || 'astra-exam-ai-mock-pdfs-082487810833',
 };
 
 export class S3Service {

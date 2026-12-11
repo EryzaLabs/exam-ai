@@ -13,6 +13,7 @@ const path_1 = __importDefault(require("path"));
 const auth_1 = require("../middleware/auth");
 const free_test_session_1 = require("../services/free-test-session");
 const paper_security_1 = require("../services/paper-security");
+const s3_service_1 = require("../services/s3-service");
 const router = (0, express_1.Router)();
 function getClientIp(req) {
     return (req.headers['x-forwarded-for']?.split(',')[0]?.trim() ||
@@ -870,6 +871,39 @@ router.get('/:folder/:filename/answers', auth_1.requireAdmin, (req, res) => {
     catch (error) {
         console.error('Error serving answers:', error);
         res.status(500).json({ error: error.message });
+    }
+});
+// GET /api/papers/:folder/:filename/pdf - Return presigned S3 URL for protected mock test PDF
+router.get('/:folder/:filename/pdf', auth_1.optionalAuth, async (req, res) => {
+    try {
+        const filePath = resolveSafePaperPath(req.params.folder, req.params.filename);
+        if (!filePath) {
+            return res.status(400).json({ error: 'Invalid paper folder or filename' });
+        }
+        await ensurePapersCatalogAsync();
+        const paperKey = `${req.params.folder}/${req.params.filename}`;
+        const guestToken = req.headers['x-guest-session'] || null;
+        const access = await (0, free_test_session_1.authorizeAndConsumePaperAccess)({
+            paperKey,
+            isFreeSample: cachedFreeSamples.has(paperKey),
+            uid: req.authUid,
+            guestToken,
+            ip: getClientIp(req),
+            consumeQuota: false,
+        });
+        if (!access.allowed && !req.isAdmin) {
+            return res.status(access.statusCode).json({
+                error: access.message,
+                code: access.code,
+            });
+        }
+        const pdfKey = `mock_pdfs/${req.params.folder}/${req.params.filename.replace(/\.json$/i, '.pdf')}`;
+        const url = await s3_service_1.S3Service.getPresignedUrl('mockPdfs', pdfKey, 300);
+        return res.json({ success: true, url, expiresIn: 300 });
+    }
+    catch (error) {
+        console.error('Error signing mock PDF URL:', error);
+        return res.status(500).json({ error: error?.message || 'Failed to generate PDF link' });
     }
 });
 exports.default = router;
