@@ -166,6 +166,16 @@ def main():
                 continue
             if q.get("correct_answer") not in ("a", "b", "c", "d"):
                 continue
+            # Exclude Assertion-Reasoning questions
+            if re.search(
+                r"(assertion\s*\(a\)|reason\s*\(r\)|labelled\s+as\s+assertion|assertion\s+and\s+reason|both\s*\(a\)\s*and\s*\(r\))",
+                qe,
+                re.I,
+            ) or any(
+                re.search(r"(both\s*\(a\)\s*and\s*\(r\)|\(a\)\s+is\s+(true|correct).*\(r\))", o, re.I)
+                for o in oe
+            ):
+                continue
             key = qe.lower()[:160]
             if key in seen:
                 continue
@@ -185,7 +195,13 @@ def main():
             sc += 250 + min(len(qe), 320)
         elif len(qe) > 450:
             sc += 350
-        if re.search(r"(which of the following|consider the following|assertion|reason|incorrect|not true|exception|scenario|principal|section|article|rule)", qe, re.I):
+        if re.search(
+            r"(consider the following|which of the statements|1\.\s+.*2\.|i\.\s+.*ii\.|list\s*-?\s*i|match\s+the\s+following|only\s+1\s+and\s+2|1,\s*2\s+and\s+3)",
+            qe + " " + " ".join(oe),
+            re.I | re.S,
+        ):
+            sc += 260
+        if re.search(r"(which of the following|incorrect|not true|exception|scenario|principal|section|article|rule)", qe, re.I):
             sc += 120
         return sc
 
