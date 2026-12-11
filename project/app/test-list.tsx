@@ -8,6 +8,8 @@ import {
   ActivityIndicator,
   TextInput,
   Platform,
+  Linking,
+  Alert,
 } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import {
@@ -366,11 +368,29 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
   };
 
   const handleScrollToOffer = () => {
-    if (Platform.OS === 'web' && typeof window !== 'undefined') {
+    if (Platform.OS === 'web' && typeof document !== 'undefined') {
       const el = document.getElementById('tests-offer-card');
       if (el) {
         el.scrollIntoView({ behavior: 'smooth' });
         return;
+      }
+    }
+  };
+
+  const handleOpenPdf = async (paper: ServerPaper) => {
+    try {
+      const url = await PaperService.fetchProtectedMockPdfUrl(paper.filename);
+      if (Platform.OS === 'web' && typeof window !== 'undefined') {
+        window.open(url, '_blank', 'noopener,noreferrer');
+      } else {
+        await Linking.openURL(url);
+      }
+    } catch (err: any) {
+      const msg = err?.message || 'Unable to download PDF';
+      if (Platform.OS === 'web' && typeof window !== 'undefined') {
+        window.alert(msg);
+      } else {
+        Alert.alert('PDF Access', msg);
       }
     }
   };
@@ -661,6 +681,7 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
                     onStart={() => handleStartTest(paper)}
                     onUnlock={handleScrollToOffer}
                     onReview={() => handleReviewTest(paper)}
+                    onDownloadPdf={() => handleOpenPdf(paper)}
                   />
                 );
               })}

@@ -1,6 +1,6 @@
 import React from 'react';
 import { View, Text, TouchableOpacity, StyleSheet } from 'react-native';
-import { Lock, Play, RotateCcw, CheckCircle, ArrowRight } from 'lucide-react-native';
+import { Lock, Play, RotateCcw, CheckCircle, ArrowRight, FileText } from 'lucide-react-native';
 import { useSub } from '@/context/subscription-context';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import Pill from './Pill';
@@ -19,6 +19,7 @@ export interface TestRowProps {
   onStart: () => void;
   onUnlock?: () => void;
   onReview?: () => void;
+  onDownloadPdf?: () => void;
 }
 
 export default function TestRow({
@@ -34,6 +35,7 @@ export default function TestRow({
   onStart,
   onUnlock,
   onReview,
+  onDownloadPdf,
 }: TestRowProps) {
   const { colors, radii } = useChalkboardTheme();
   const { isSubscribed } = useSub();
@@ -107,7 +109,16 @@ export default function TestRow({
         </View>
       </View>
 
-      <View style={styles.rightAction}>
+      <View style={[styles.rightAction, { flexDirection: 'row', alignItems: 'center', gap: 6 }]}>
+        {!isActuallyLocked && onDownloadPdf ? (
+          <Button
+            title="PDF"
+            variant="secondary"
+            size="sm"
+            onPress={onDownloadPdf}
+            icon={<FileText size={13} color={colors.text} />}
+          />
+        ) : null}
         {isActuallyLocked ? (
           <Button
             title="Unlock"

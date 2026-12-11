@@ -4,6 +4,8 @@
  * Includes UPSC Principal, UP Principal, TGT Series, and PGT Series Solved Papers.
  */
 
+import { auth } from './firebaseConfig';
+
 const API_URL = process.env.EXPO_PUBLIC_API_URL || 'https://astra-backend.eryzalabs.cloud/api';
 
 export interface ServerPaper {
@@ -1932,6 +1934,27 @@ const PaperService = {
   getFullMocks: (): ServerPaper[] => INITIAL_FULL_MOCKS,
   getTopicPapers: (): ServerPaper[] => INITIAL_TOPIC_PAPERS,
   getTgtPgtPapers: (): ServerPaper[] => INITIAL_TGT_PGT_PAPERS,
+  fetchProtectedMockPdfUrl: async (filename: string): Promise<string> => {
+    await (auth as any).authStateReady?.().catch(() => {});
+    const token = await auth.currentUser?.getIdToken().catch(() => null);
+    if (!token) {
+      throw new Error('Please sign in to download protected mock test PDFs.');
+    }
+    const clean = String(filename || '').replace(/^\/+/, '');
+    const parts = clean.split('/');
+    if (parts.length !== 2) {
+      throw new Error('Invalid paper filename.');
+    }
+    const res = await fetch(
+      `${API_URL}/papers/${encodeURIComponent(parts[0])}/${encodeURIComponent(parts[1])}/pdf`,
+      { headers: { Authorization: `Bearer ${token}` } }
+    );
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok || !data?.url) {
+      throw new Error(data?.error || 'Unable to open PDF.');
+    }
+    return data.url;
+  },
 };
 
 export { PaperService };

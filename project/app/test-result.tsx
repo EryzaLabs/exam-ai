@@ -29,6 +29,7 @@ import {
   BookOpen,
   BarChart2,
   Share2,
+  FileText,
   Globe,
   X,
   Check,
@@ -577,6 +578,32 @@ export default function TestResultScreen() {
             icon={<Share2 size={15} color={colors.success} />}
             style={{ flex: 1 }}
           />
+          {params.filename ? (
+            <Button
+              title="Download PDF"
+              variant="secondary"
+              size="md"
+              onPress={async () => {
+                try {
+                  const PaperService = (await import('@/services/paper-service')).default;
+                  const url = await PaperService.fetchProtectedMockPdfUrl(String(params.filename));
+                  if (Platform.OS === 'web' && typeof window !== 'undefined') {
+                    window.open(url, '_blank', 'noopener,noreferrer');
+                  } else {
+                    const { Linking } = await import('react-native');
+                    await Linking.openURL(url);
+                  }
+                } catch (err: any) {
+                  const msg = err?.message || 'Unable to download PDF';
+                  if (Platform.OS === 'web' && typeof window !== 'undefined') {
+                    window.alert(msg);
+                  }
+                }
+              }}
+              icon={<FileText size={15} color={colors.text} />}
+              style={{ flex: 1 }}
+            />
+          ) : null}
         </View>
 
         {/* Post-Submission Subscription Promo Banner */}
