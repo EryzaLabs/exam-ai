@@ -117,8 +117,9 @@ export async function validateBookCoupon(couponCode: string): Promise<{
 }
 
 export async function createBookReservation(payload: {
-  sku: 'ASTRA-PRINCIPAL-EN' | 'ASTRA-PRINCIPAL-HI';
-  quantity: 1;
+  sku?: 'ASTRA-PRINCIPAL-EN' | 'ASTRA-PRINCIPAL-HI';
+  quantity?: number;
+  items?: Array<{ sku: 'ASTRA-PRINCIPAL-EN' | 'ASTRA-PRINCIPAL-HI'; quantity: number }>;
   email: string;
   emailVerified: boolean;
   buyerName: string;

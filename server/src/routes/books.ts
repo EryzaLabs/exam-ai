@@ -630,14 +630,31 @@ router.post('/validate-coupon', (req: Request, res: Response) => {
 router.post('/reservations', optionalAuth, async (req: AuthenticatedRequest, res: Response) => {
   try {
     const body = req.body || {};
-    const sku = String(body.sku || '').trim() as 'ASTRA-PRINCIPAL-EN' | 'ASTRA-PRINCIPAL-HI';
-    if (sku !== 'ASTRA-PRINCIPAL-EN' && sku !== 'ASTRA-PRINCIPAL-HI') {
-      return res.status(400).json({ error: 'Invalid edition SKU' });
+
+    // Support both cart array `items: [{ sku, quantity }]` and single-edition `{ sku, quantity }`
+    const rawItems: Array<{ sku: string; quantity: number }> = Array.isArray(body.items) && body.items.length > 0
+      ? body.items
+      : [{ sku: String(body.sku || '').trim(), quantity: Number(body.quantity ?? 1) }];
+
+    const mergedMap = new Map<'ASTRA-PRINCIPAL-EN' | 'ASTRA-PRINCIPAL-HI', number>();
+    for (const entry of rawItems) {
+      const s = String(entry?.sku || '').trim();
+      if (s !== 'ASTRA-PRINCIPAL-EN' && s !== 'ASTRA-PRINCIPAL-HI') {
+        return res.status(400).json({ error: `Invalid edition SKU: ${s}` });
+      }
+      const qty = Math.trunc(Number(entry?.quantity ?? 0));
+      if (!Number.isFinite(qty) || qty < 1 || qty > 20) {
+        return res.status(400).json({ error: 'Quantity per edition must be between 1 and 20.' });
+      }
+      mergedMap.set(s, (mergedMap.get(s) || 0) + qty);
     }
-    const quantity = Number(body.quantity ?? 1);
-    if (quantity !== 1) {
-      return res.status(400).json({ error: 'Launch is restricted to 1 copy per edition per checkout.' });
+
+    const totalCopies = Array.from(mergedMap.values()).reduce((sum, q) => sum + q, 0);
+    if (totalCopies < 1 || totalCopies > 20) {
+      return res.status(400).json({ error: 'Total copies per order must be between 1 and 20.' });
     }
+
+    const primarySku = Array.from(mergedMap.keys())[0];
     if (body.termsAccepted !== true) {
       return res.status(400).json({ error: 'You must acknowledge the preorder terms before checkout.' });
     }
@@ -661,7 +678,7 @@ router.post('/reservations', optionalAuth, async (req: AuthenticatedRequest, res
       return res.status(400).json({ error: 'Complete name, phone, address, and 6-digit PIN code are required.' });
     }
 
-    return await withBookLock(`create:${sku}:${email}`, async () => {
+    return await withBookLock(`create:${primarySku}:${email}`, async () => {
       const state = loadBookStore();
       const checkoutCheck = isCheckoutAllowedForCampaign(state.campaign);
       if (!checkoutCheck.allowed) {
@@ -671,17 +688,31 @@ router.post('/reservations', optionalAuth, async (req: AuthenticatedRequest, res
         });
       }
 
-      const edition = state.editions[sku];
-      if (!edition || (edition.status !== 'open_for_reservations' && edition.status !== 'balance_collection_open')) {
-        return res.status(400).json({ error: `Reservations are not currently open for ${sku}.` });
+      for (const reqSku of mergedMap.keys()) {
+        const ed = state.editions[reqSku];
+        if (!ed || (ed.status !== 'open_for_reservations' && ed.status !== 'balance_collection_open')) {
+          return res.status(400).json({ error: `Reservations are not currently open for ${reqSku}.` });
+        }
       }
+
+      const edition = state.editions[primarySku];
+      const orderItems = Array.from(mergedMap.entries()).map(([itemSku, qty]) => ({
+        sku: itemSku,
+        quantity: qty,
+        bookPricePaise: state.campaign.bookPricePaise * qty,
+        depositPaise: state.campaign.depositPaise * qty,
+        balancePaise: state.campaign.balancePaise * qty,
+      }));
+      const totalBookPricePaise = orderItems.reduce((s, it) => s + it.bookPricePaise, 0);
+      const totalDepositPaise = orderItems.reduce((s, it) => s + it.depositPaise, 0);
+      const totalBalancePaise = orderItems.reduce((s, it) => s + it.balancePaise, 0);
 
       const shippingPaise = calculateShippingPaise(state.campaign, pinCode);
       const couponCheck = resolveBookCouponPaise(body.couponCode);
       if (!couponCheck.valid) {
         return res.status(400).json({ error: couponCheck.error });
       }
-      const depositPaise = couponCheck.fixedPaise ?? state.campaign.depositPaise;
+      const depositPaise = couponCheck.fixedPaise ?? totalDepositPaise;
       const now = new Date().toISOString();
       const reservationId = `bres_${Date.now()}_${crypto.randomBytes(3).toString('hex')}`;
       const isFreeCoupon = Boolean(couponCheck.isFree && depositPaise === 0);
@@ -698,7 +729,8 @@ router.post('/reservations', optionalAuth, async (req: AuthenticatedRequest, res
           receipt: reservationId,
           notes: {
             reservationId,
-            sku,
+            sku: primarySku,
+            totalCopies: String(totalCopies),
             stage: 'deposit',
             editionCode: edition.editionCode,
             ...(couponCheck.code ? { couponCode: couponCheck.code } : {}),
@@ -712,8 +744,9 @@ router.post('/reservations', optionalAuth, async (req: AuthenticatedRequest, res
       const reservation: BookReservation = {
         id: reservationId,
         campaignId: state.campaign.id,
-        sku,
-        quantity: 1,
+        sku: primarySku,
+        quantity: totalCopies,
+        items: orderItems,
         uid: effectiveUid,
         email,
         emailVerified,
@@ -728,9 +761,9 @@ router.post('/reservations', optionalAuth, async (req: AuthenticatedRequest, res
         },
         pinCode,
         shippingPaise,
-        bookPricePaise: state.campaign.bookPricePaise,
-        depositPaise: state.campaign.depositPaise,
-        balancePaise: state.campaign.balancePaise,
+        bookPricePaise: totalBookPricePaise,
+        depositPaise: totalDepositPaise,
+        balancePaise: totalBalancePaise,
         totalPaidPaise: 0,
         depositPaidPaise: 0,
         balancePaidPaise: 0,
@@ -743,9 +776,9 @@ router.post('/reservations', optionalAuth, async (req: AuthenticatedRequest, res
           version: state.campaign.version,
           acceptedAt: now,
           thresholdScope: state.campaign.thresholdScope,
-          bookPricePaise: state.campaign.bookPricePaise,
-          depositPaise: state.campaign.depositPaise,
-          balancePaise: state.campaign.balancePaise,
+          bookPricePaise: totalBookPricePaise,
+          depositPaise: totalDepositPaise,
+          balancePaise: totalBalancePaise,
           shippingPaise,
           reservationTarget: state.campaign.reservationTarget,
           fullyPaidTarget: state.campaign.fullyPaidTarget,
@@ -765,7 +798,7 @@ router.post('/reservations', optionalAuth, async (req: AuthenticatedRequest, res
       const paymentRec: BookPaymentRecord = {
         id: paymentId,
         reservationId,
-        sku,
+        sku: primarySku,
         stage: 'deposit',
         gateway: 'razorpay',
         gatewayOrderId: gwOrderId,

@@ -13,7 +13,7 @@ import {
   useWindowDimensions,
 } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
-import { ArrowLeft, CheckSquare, Square, FileText, Lock, ShieldCheck } from 'lucide-react-native';
+import { ArrowLeft, CheckSquare, Square, FileText, Lock, ShieldCheck, ShoppingCart, Minus, Plus } from 'lucide-react-native';
 import AppShell from '@/components/chalkboard/AppShell';
 import Card from '@/components/chalkboard/Card';
 import Pill from '@/components/chalkboard/Pill';
@@ -21,6 +21,7 @@ import Button from '@/components/chalkboard/Button';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import { useLanguage } from '@/context/language-context';
 import { useAuth } from '@/context/auth-context';
+import { useBookCart } from '@/services/book-cart';
 import {
   BookCatalogResponse,
   createBookReservation,
@@ -48,8 +49,10 @@ export default function BookEditionDetailScreen() {
   const { colors, typography } = useChalkboardTheme();
   const { t, isHindi } = useLanguage();
   const { user } = useAuth();
+  const { totalCopies, addToCart } = useBookCart();
   const { width } = useWindowDimensions();
   const isWide = width >= 780;
+  const [quantity, setQuantity] = useState(1);
 
   const [loading, setLoading] = useState(true);
   const [catalog, setCatalog] = useState<BookCatalogResponse | null>(null);
@@ -114,7 +117,7 @@ export default function BookEditionDetailScreen() {
       setSubmitting(true);
       const orderResp = await createBookReservation({
         sku: edition.sku,
-        quantity: 1,
+        quantity,
         email: email.trim(),
         emailVerified: Boolean(user?.emailVerified) || emailVerifiedConfirmed,
         buyerName: buyerName.trim(),
@@ -203,13 +206,13 @@ export default function BookEditionDetailScreen() {
     );
   }
 
-  const priceStr = formatPaise(campaign.bookPricePaise);
-  const effectiveDepositPaise = appliedCoupon ? appliedCoupon.finalAmountPaise : campaign.depositPaise;
+  const priceStr = formatPaise(campaign.bookPricePaise * quantity);
+  const effectiveDepositPaise = appliedCoupon ? appliedCoupon.finalAmountPaise : campaign.depositPaise * quantity;
   const depositStr = formatPaise(effectiveDepositPaise);
-  const balanceStr = formatPaise(campaign.balancePaise);
+  const balanceStr = formatPaise(campaign.balancePaise * quantity);
   const shippingStr = formatPaise(shippingPaise);
-  const balancePlusShippingStr = formatPaise(campaign.balancePaise + shippingPaise);
-  const totalBookPlusShippingStr = formatPaise(campaign.bookPricePaise + shippingPaise);
+  const balancePlusShippingStr = formatPaise(campaign.balancePaise * quantity + shippingPaise);
+  const totalBookPlusShippingStr = formatPaise(campaign.bookPricePaise * quantity + shippingPaise);
 
   const checkoutEnabled =
     Boolean(catalog?.checkoutAllowed) &&
@@ -277,10 +280,45 @@ export default function BookEditionDetailScreen() {
               </Text>
               <Text style={{ color: colors.accent, fontWeight: '700', fontSize: 14, marginTop: 4 }}>
                 {t(
-                  `Breakdown: ${depositStr} refundable preorder token + ${balanceStr} remaining`,
-                  `विवरण: ${depositStr} वापसी योग्य प्रीऑर्डर टोकन + ${balanceStr} शेष राशि`
+                  `Breakdown (${quantity} ${quantity === 1 ? 'copy' : 'copies'}): ${depositStr} refundable preorder token + ${balanceStr} remaining`,
+                  `विवरण (${quantity} प्रति): ${depositStr} वापसी योग्य प्रीऑर्डर टोकन + ${balanceStr} शेष राशि`
                 )}
               </Text>
+              {!campaign.previewMode && (
+                <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 10, flexWrap: 'wrap' }}>
+                  <Text style={{ color: colors.text, fontSize: 13, fontWeight: '700' }}>
+                    {t('Quantity:', 'मात्रा:')}
+                  </Text>
+                  <TouchableOpacity
+                    onPress={() => setQuantity((q) => Math.max(1, q - 1))}
+                    style={{ width: 28, height: 28, borderRadius: 8, borderWidth: 1, borderColor: colors.line, alignItems: 'center', justifyContent: 'center' }}
+                  >
+                    <Minus size={14} color={colors.text} />
+                  </TouchableOpacity>
+                  <Text style={{ color: colors.text, fontWeight: '800', minWidth: 20, textAlign: 'center' }}>{quantity}</Text>
+                  <TouchableOpacity
+                    onPress={() => setQuantity((q) => Math.min(20, q + 1))}
+                    style={{ width: 28, height: 28, borderRadius: 8, borderWidth: 1, borderColor: colors.line, alignItems: 'center', justifyContent: 'center' }}
+                  >
+                    <Plus size={14} color={colors.text} />
+                  </TouchableOpacity>
+                  <Button
+                    title={t('Add to Cart', 'कार्ट में जोड़ें')}
+                    variant="secondary"
+                    size="sm"
+                    onPress={() => addToCart(edition.sku, quantity)}
+                    icon={<ShoppingCart size={14} color={colors.text} />}
+                  />
+                  {totalCopies > 0 && (
+                    <Button
+                      title={t(`View Cart (${totalCopies})`, `कार्ट देखें (${totalCopies})`)}
+                      variant="primary"
+                      size="sm"
+                      onPress={() => router.push('/books/cart' as any)}
+                    />
+                  )}
+                </View>
+              )}
               <Text style={{ color: colors.muted, fontSize: 13, marginTop: 4 }}>
                 {campaign.previewMode
                   ? t(

@@ -66,11 +66,19 @@ export interface ShippingAddress {
     state: string;
     pinCode: string;
 }
+export interface BookOrderItem {
+    sku: 'ASTRA-PRINCIPAL-EN' | 'ASTRA-PRINCIPAL-HI';
+    quantity: number;
+    bookPricePaise: number;
+    depositPaise: number;
+    balancePaise: number;
+}
 export interface BookReservation {
     id: string;
     campaignId: string;
     sku: 'ASTRA-PRINCIPAL-EN' | 'ASTRA-PRINCIPAL-HI';
-    quantity: 1;
+    quantity: number;
+    items?: BookOrderItem[];
     uid: string | null;
     email: string;
     emailVerified: boolean;

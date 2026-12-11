@@ -110,11 +110,20 @@ export interface ShippingAddress {
   pinCode: string;
 }
 
+export interface BookOrderItem {
+  sku: 'ASTRA-PRINCIPAL-EN' | 'ASTRA-PRINCIPAL-HI';
+  quantity: number;
+  bookPricePaise: number;
+  depositPaise: number;
+  balancePaise: number;
+}
+
 export interface BookReservation {
   id: string;
   campaignId: string;
   sku: 'ASTRA-PRINCIPAL-EN' | 'ASTRA-PRINCIPAL-HI';
-  quantity: 1;
+  quantity: number;
+  items?: BookOrderItem[];
   uid: string | null;
   email: string;
   emailVerified: boolean;
@@ -435,7 +444,6 @@ export function isCheckoutAllowedForCampaign(campaign: BookCampaignConfig): {
 }
 
 export function computeEditionCounts(state: BookStoreState, sku: string) {
-  const reservations = Object.values(state.reservations).filter((r) => r.sku === sku);
   const paidReservationStatuses = new Set<ReservationStatus>([
     'reservation_confirmed',
     'balance_due',
@@ -448,8 +456,22 @@ export function computeEditionCounts(state: BookStoreState, sku: string) {
     'printing_confirmed',
     'dispatched',
   ]);
-  const paidReservations = reservations.filter((r) => paidReservationStatuses.has(r.status)).length;
-  const fullyPaidCopies = reservations.filter((r) => fullyPaidStatuses.has(r.status)).length;
+
+  let paidReservations = 0;
+  let fullyPaidCopies = 0;
+
+  for (const r of Object.values(state.reservations)) {
+    const qtyForSku =
+      Array.isArray(r.items) && r.items.length > 0
+        ? r.items.filter((it) => it.sku === sku).reduce((s, it) => s + (it.quantity || 0), 0)
+        : r.sku === sku
+        ? r.quantity || 1
+        : 0;
+    if (qtyForSku <= 0) continue;
+    if (paidReservationStatuses.has(r.status)) paidReservations += qtyForSku;
+    if (fullyPaidStatuses.has(r.status)) fullyPaidCopies += qtyForSku;
+  }
+
   return { paidReservations, fullyPaidCopies };
 }
 

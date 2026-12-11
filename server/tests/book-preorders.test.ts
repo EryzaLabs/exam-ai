@@ -254,6 +254,19 @@ test('1. Preview mode blocks checkout, exposes both editions & PIN shipping quot
   assert.equal(freeRes.status, 200);
   assert.equal(freeRes.data.isFree, true);
   assert.equal(freeRes.data.reservation.status, 'reservation_confirmed');
+
+  // Multi-book cart: 2 English + 1 Hindi = 3 * 14900 = 44700 paise deposit, 3 * 59900 = 179700 paise book price
+  const cartRes = await api('POST', '/api/books/reservations', {
+    ...VALID_BUYER('cart@example.com'),
+    items: [
+      { sku: 'ASTRA-PRINCIPAL-EN', quantity: 2 },
+      { sku: 'ASTRA-PRINCIPAL-HI', quantity: 1 },
+    ],
+  });
+  assert.equal(cartRes.status, 200);
+  assert.equal(cartRes.data.amountPaise, 44700);
+  assert.equal(cartRes.data.reservation.bookPricePaise, 179700);
+  assert.equal(cartRes.data.reservation.quantity, 3);
 });
 
 test('2. Deposit checkout, wrong signature/amount rejection, abandoned deposit, and signed guest token', async () => {

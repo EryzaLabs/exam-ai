@@ -11,13 +11,14 @@ import {
   Linking,
 } from 'react-native';
 import { router } from 'expo-router';
-import { BookOpen, ShieldCheck, ArrowRight, FileText, Package, HelpCircle } from 'lucide-react-native';
+import { BookOpen, ShieldCheck, ArrowRight, FileText, Package, HelpCircle, ShoppingCart } from 'lucide-react-native';
 import AppShell from '@/components/chalkboard/AppShell';
 import Card from '@/components/chalkboard/Card';
 import Pill from '@/components/chalkboard/Pill';
 import Button from '@/components/chalkboard/Button';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import { useLanguage } from '@/context/language-context';
+import { useBookCart } from '@/services/book-cart';
 import {
   BookCatalogResponse,
   BookEditionPublic,
@@ -29,6 +30,7 @@ export default function BooksStorefrontScreen() {
   const { colors, typography } = useChalkboardTheme();
   const { t, isHindi } = useLanguage();
   const { width } = useWindowDimensions();
+  const { totalCopies, getQty, addToCart, setQuantity } = useBookCart();
   const isWide = width >= 760;
 
   const [loading, setLoading] = useState(true);
@@ -138,6 +140,23 @@ export default function BooksStorefrontScreen() {
           </View>
 
           <View style={styles.cardActions}>
+            {!campaign?.previewMode && (
+              getQty(ed.sku) > 0 ? (
+                <Button
+                  title={t(`In Cart (${getQty(ed.sku)}) • +1`, `कार्ट में (${getQty(ed.sku)}) • +1`)}
+                  variant="secondary"
+                  onPress={() => addToCart(ed.sku, 1)}
+                  icon={<ShoppingCart size={15} color={colors.text} />}
+                />
+              ) : (
+                <Button
+                  title={t('Add to Cart', 'कार्ट में जोड़ें')}
+                  variant="secondary"
+                  onPress={() => addToCart(ed.sku, 1)}
+                  icon={<ShoppingCart size={15} color={colors.text} />}
+                />
+              )
+            )}
             <Button
               title={
                 campaign?.previewMode
@@ -188,13 +207,22 @@ export default function BooksStorefrontScreen() {
               )}
             </Text>
           </View>
-          <Button
-            title={t('My Book Orders', 'मेरे पुस्तक ऑर्डर')}
-            variant="secondary"
-            size="sm"
-            onPress={() => router.push('/books/order' as any)}
-            icon={<Package size={15} color={colors.text} />}
-          />
+          <View style={{ flexDirection: 'row', gap: 8, flexWrap: 'wrap' }}>
+            <Button
+              title={t(`Cart (${totalCopies})`, `कार्ट (${totalCopies})`)}
+              variant={totalCopies > 0 ? 'primary' : 'secondary'}
+              size="sm"
+              onPress={() => router.push('/books/cart' as any)}
+              icon={<ShoppingCart size={15} color={totalCopies > 0 ? colors.accentText : colors.text} />}
+            />
+            <Button
+              title={t('My Book Orders', 'मेरे पुस्तक ऑर्डर')}
+              variant="secondary"
+              size="sm"
+              onPress={() => router.push('/books/order' as any)}
+              icon={<Package size={15} color={colors.text} />}
+            />
+          </View>
         </View>
 
         {/* Preorders Opening Soon / Sandbox Notice */}
