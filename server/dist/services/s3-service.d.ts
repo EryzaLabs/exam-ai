@@ -4,6 +4,7 @@ declare const BUCKETS: {
     answers: string;
     uploads: string;
     reports: string;
+    mockPdfs: string;
 };
 export declare class S3Service {
     /**
@@ -37,7 +38,7 @@ export declare class S3Service {
     /**
      * Get a presigned URL for temporary access (useful for downloads)
      */
-    static getPresignedUrl(bucket: keyof typeof BUCKETS, key: string, expiresIn?: number): Promise<string>;
+    static getPresignedUrl(bucket: keyof typeof BUCKETS, key: string, expiresIn?: number, responseContentDisposition?: string): Promise<string>;
     /**
      * Stream file from S3 (useful for large files)
      */

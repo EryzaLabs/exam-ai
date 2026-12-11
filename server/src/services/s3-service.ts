@@ -14,13 +14,22 @@ import { promisify } from 'util';
 const gzip = promisify(zlib.gzip);
 const gunzip = promisify(zlib.gunzip);
 
-// Initialize S3 Client
+// Initialize S3 Client (only pass explicit credentials when env vars are set;
+// otherwise let the SDK fall back to the default provider chain / EC2 IAM role)
+const hasExplicitAwsCreds = Boolean(
+  process.env.AWS_ACCESS_KEY_ID?.trim() && process.env.AWS_SECRET_ACCESS_KEY?.trim()
+);
+
 const s3Client = new S3Client({
   region: process.env.AWS_REGION || 'us-east-1',
-  credentials: {
-    accessKeyId: process.env.AWS_ACCESS_KEY_ID!,
-    secretAccessKey: process.env.AWS_SECRET_ACCESS_KEY!,
-  },
+  ...(hasExplicitAwsCreds
+    ? {
+        credentials: {
+          accessKeyId: process.env.AWS_ACCESS_KEY_ID!.trim(),
+          secretAccessKey: process.env.AWS_SECRET_ACCESS_KEY!.trim(),
+        },
+      }
+    : {}),
 });
 
 // Bucket names
