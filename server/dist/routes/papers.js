@@ -883,12 +883,8 @@ function checkPdfAntiScraping(uid) {
     const now = Date.now();
     let rec = pdfUserQuota.get(uid);
     if (!rec) {
-        rec = { dayCount: 0, dayResetAt: now + 24 * 60 * 60 * 1000, minCount: 0, minResetAt: now + 60 * 1000 };
+        rec = { minCount: 0, minResetAt: now + 60 * 1000 };
         pdfUserQuota.set(uid, rec);
-    }
-    if (now > rec.dayResetAt) {
-        rec.dayCount = 0;
-        rec.dayResetAt = now + 24 * 60 * 60 * 1000;
     }
     if (now > rec.minResetAt) {
         rec.minCount = 0;
@@ -897,11 +893,7 @@ function checkPdfAntiScraping(uid) {
     if (rec.minCount >= 3) {
         return { ok: false, error: 'Too many PDF requests. Please wait a minute before opening another PDF.' };
     }
-    if (rec.dayCount >= 15) {
-        return { ok: false, error: 'Daily PDF view limit (15/day) reached for account protection.' };
-    }
     rec.minCount += 1;
-    rec.dayCount += 1;
     return { ok: true };
 }
 // GET /api/papers/:folder/:filename/pdf - Return short-lived presigned S3 URL for authenticated website users
