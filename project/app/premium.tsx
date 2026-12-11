@@ -2040,7 +2040,7 @@ export default function PremiumScreen() {
       {/* STICKY BOTTOM BUY BAR ON MOBILE */}
       {visiblePlans.length > 0 && (
         <View style={[styles.stickyMobileBar, { backgroundColor: colors.surface, borderTopColor: colors.line }]}>
-          <View style={{ flex: 1, marginRight: 10 }}>
+          <View style={{ flex: 1, minWidth: 0, marginRight: 8 }}>
             <Text style={[styles.stickyPrice, { color: colors.text, fontFamily: ChalkboardTypography.headingFamily }]}>
               ₹{finalDisplayPrice}
             </Text>
@@ -2048,22 +2048,48 @@ export default function PremiumScreen() {
               {selectedPlan.name} · {selectedPlan.id === 'lifetime' ? 'lifetime' : selectedPlan.durationLabel.toLowerCase()}
             </Text>
           </View>
-          <TouchableOpacity
-            style={[styles.stickyBuyBtn, { backgroundColor: colors.accent }]}
-            onPress={() => handlePurchase(false)}
-            disabled={loading}
-            activeOpacity={0.88}
-          >
-            {loading ? (
-              <ActivityIndicator size="small" color={colors.accentText} />
-            ) : (
-              <Text style={[styles.stickyBuyBtnText, { color: colors.accentText }]}>
-                {appliedCoupon?.isFree
-                  ? 'Unlock Free'
-                  : `Pay ₹${finalDisplayPrice} securely`}
-              </Text>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+            {!appliedCoupon?.isFree && (
+              <TouchableOpacity
+                style={{
+                  backgroundColor: colors.surface2,
+                  borderWidth: 1,
+                  borderColor: colors.line,
+                  borderRadius: 10,
+                  paddingHorizontal: 10,
+                  paddingVertical: 11,
+                  flexDirection: 'row',
+                  alignItems: 'center',
+                  gap: 4,
+                  opacity: loading ? 0.6 : 1,
+                }}
+                onPress={() => handlePurchase(true)}
+                disabled={loading}
+                activeOpacity={0.85}
+              >
+                <QrCode size={14} color={colors.accent} />
+                <Text style={{ fontSize: 12.5, fontWeight: '700', color: colors.text }}>
+                  Pay with QR
+                </Text>
+              </TouchableOpacity>
             )}
-          </TouchableOpacity>
+            <TouchableOpacity
+              style={[styles.stickyBuyBtn, { backgroundColor: colors.accent }]}
+              onPress={() => handlePurchase(false)}
+              disabled={loading}
+              activeOpacity={0.88}
+            >
+              {loading ? (
+                <ActivityIndicator size="small" color={colors.accentText} />
+              ) : (
+                <Text style={[styles.stickyBuyBtnText, { color: colors.accentText }]}>
+                  {appliedCoupon?.isFree
+                    ? 'Unlock Free'
+                    : `Pay ₹${finalDisplayPrice} securely`}
+                </Text>
+              )}
+            </TouchableOpacity>
+          </View>
         </View>
       )}
 
