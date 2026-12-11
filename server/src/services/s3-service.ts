@@ -158,11 +158,13 @@ export class S3Service {
   static async getPresignedUrl(
     bucket: keyof typeof BUCKETS,
     key: string,
-    expiresIn: number = 3600
+    expiresIn: number = 3600,
+    responseContentDisposition?: string
   ): Promise<string> {
     const command = new GetObjectCommand({
       Bucket: BUCKETS[bucket],
       Key: key,
+      ...(responseContentDisposition ? { ResponseContentDisposition: responseContentDisposition } : {}),
     });
 
     return getSignedUrl(s3Client, command, { expiresIn });

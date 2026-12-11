@@ -962,9 +962,53 @@ router.get('/:folder/:filename/answers', requireAdmin, (req: Request, res: Respo
   }
 });
 
-// GET /api/papers/:folder/:filename/pdf - Return presigned S3 URL for protected mock test PDF
+const ALLOWED_PDF_ORIGINS = [
+  'https://astra.eryzalabs.cloud',
+  'https://astraa.study',
+  'http://localhost:8081',
+];
+
+const pdfUserQuota = new Map<string, { dayCount: number; dayResetAt: number; minCount: number; minResetAt: number }>();
+
+function checkPdfAntiScraping(uid: string): { ok: boolean; error?: string } {
+  const now = Date.now();
+  let rec = pdfUserQuota.get(uid);
+  if (!rec) {
+    rec = { dayCount: 0, dayResetAt: now + 24 * 60 * 60 * 1000, minCount: 0, minResetAt: now + 60 * 1000 };
+    pdfUserQuota.set(uid, rec);
+  }
+  if (now > rec.dayResetAt) {
+    rec.dayCount = 0;
+    rec.dayResetAt = now + 24 * 60 * 60 * 1000;
+  }
+  if (now > rec.minResetAt) {
+    rec.minCount = 0;
+    rec.minResetAt = now + 60 * 1000;
+  }
+  if (rec.minCount >= 3) {
+    return { ok: false, error: 'Too many PDF requests. Please wait a minute before opening another PDF.' };
+  }
+  if (rec.dayCount >= 15) {
+    return { ok: false, error: 'Daily PDF view limit (15/day) reached for account protection.' };
+  }
+  rec.minCount += 1;
+  rec.dayCount += 1;
+  return { ok: true };
+}
+
+// GET /api/papers/:folder/:filename/pdf - Return short-lived presigned S3 URL for authenticated website users
 router.get('/:folder/:filename/pdf', optionalAuth, async (req: AuthenticatedRequest, res: Response) => {
   try {
+    if (!req.authUid && !req.isAdmin) {
+      return res.status(401).json({ error: 'Sign in required to access mock test PDFs.' });
+    }
+
+    const originOrReferer = String(req.headers.origin || req.headers.referer || '');
+    const fromAllowedSite = ALLOWED_PDF_ORIGINS.some((o) => originOrReferer.startsWith(o));
+    if (!fromAllowedSite && !req.isAdmin) {
+      return res.status(403).json({ error: 'PDFs can only be accessed directly from the Astra website.' });
+    }
+
     const filePath = resolveSafePaperPath(req.params.folder, req.params.filename);
     if (!filePath) {
       return res.status(400).json({ error: 'Invalid paper folder or filename' });
@@ -989,9 +1033,16 @@ router.get('/:folder/:filename/pdf', optionalAuth, async (req: AuthenticatedRequ
       });
     }
 
+    if (req.authUid && !req.isAdmin) {
+      const quota = checkPdfAntiScraping(req.authUid);
+      if (!quota.ok) {
+        return res.status(429).json({ error: quota.error });
+      }
+    }
+
     const pdfKey = `mock_pdfs/${req.params.folder}/${req.params.filename.replace(/\.json$/i, '.pdf')}`;
-    const url = await S3Service.getPresignedUrl('mockPdfs', pdfKey, 300);
-    return res.json({ success: true, url, expiresIn: 300 });
+    const url = await S3Service.getPresignedUrl('mockPdfs', pdfKey, 60, 'inline');
+    return res.json({ success: true, url, expiresIn: 60 });
   } catch (error: any) {
     console.error('Error signing mock PDF URL:', error);
     return res.status(500).json({ error: error?.message || 'Failed to generate PDF link' });

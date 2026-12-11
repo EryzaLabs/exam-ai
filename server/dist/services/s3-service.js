@@ -149,10 +149,11 @@ class S3Service {
     /**
      * Get a presigned URL for temporary access (useful for downloads)
      */
-    static async getPresignedUrl(bucket, key, expiresIn = 3600) {
+    static async getPresignedUrl(bucket, key, expiresIn = 3600, responseContentDisposition) {
         const command = new client_s3_1.GetObjectCommand({
             Bucket: BUCKETS[bucket],
             Key: key,
+            ...(responseContentDisposition ? { ResponseContentDisposition: responseContentDisposition } : {}),
         });
         return (0, s3_request_presigner_1.getSignedUrl)(s3Client, command, { expiresIn });
     }
