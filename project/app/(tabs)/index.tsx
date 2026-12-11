@@ -8,6 +8,7 @@ import {
   StyleSheet,
   Platform,
   useWindowDimensions,
+  Image,
 } from 'react-native';
 import { router, useFocusEffect } from 'expo-router';
 import AsyncStorage from '@react-native-async-storage/async-storage';
@@ -322,6 +323,80 @@ export default function HomeScreen() {
   const activeSeriesPrice = examMode === 'pgt' || examMode === 'tgt' ? 199 : 79;
   const activeSeriesOriginal = examMode === 'pgt' || examMode === 'tgt' ? 999 : 299;
 
+  const renderBookPreorderBanner = () => (
+    <Card
+      style={{
+        padding: 16,
+        marginBottom: 18,
+        borderColor: colors.accent,
+        borderWidth: 1.5,
+        backgroundColor: colors.surface,
+      }}
+    >
+      <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: 10, flexWrap: 'wrap', gap: 8 }}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+          <BookOpen size={18} color={colors.accent} />
+          <Text accessibilityRole="header" style={{ fontSize: 15.5, fontWeight: '800', color: colors.text }}>
+            {t('Astra Physical Books — Preorders Open Now', 'अस्त्रा मुद्रित पुस्तकें — प्रीऑर्डर शुरू')}
+          </Text>
+        </View>
+        <Pill label="PREORDER ONLY / केवल प्रीऑर्डर" variant="accent" />
+      </View>
+
+      <View style={{ flexDirection: 'row', gap: 14, alignItems: 'center', flexWrap: 'wrap', marginBottom: 12 }}>
+        <View style={{ flexDirection: 'row', gap: 8 }}>
+          <Image
+            source={{ uri: '/images/books/astra-principal-english.webp' }}
+            style={{ width: 54, height: 74, borderRadius: 6, backgroundColor: colors.surface2 }}
+            resizeMode="contain"
+            accessibilityLabel="English Edition book cover"
+          />
+          <Image
+            source={{ uri: '/images/books/astra-principal-hindi.webp' }}
+            style={{ width: 54, height: 74, borderRadius: 6, backgroundColor: colors.surface2 }}
+            resizeMode="contain"
+            accessibilityLabel="Hindi Edition book cover"
+          />
+        </View>
+        <View style={{ flex: 1, minWidth: 210 }}>
+          <Text style={{ fontSize: 13.5, fontWeight: '700', color: colors.text, lineHeight: 19 }}>
+            {t(
+              'UPSC Principal & Vice Principal: Study Notes & Mock Tests (English & हिंदी Editions)',
+              'यूपीएससी प्रधानाचार्य और उप-प्रधानाचार्य: अध्ययन नोट्स और मॉक टेस्ट (अंग्रेज़ी और हिंदी संस्करण)'
+            )}
+          </Text>
+          <Text style={{ fontSize: 12.5, color: colors.muted, lineHeight: 18, marginTop: 4 }}>
+            {t(
+              'Preorders close 15 Dec 2026. Delivery by 20 Dec 2026 for eligible PIN codes if the print target is met. ₹599 including shipping: ₹149 refundable now, ₹450 later. Full refund if we don’t print.',
+              'प्रीऑर्डर 15 दिसम्बर 2026 को बंद होंगे। प्रिंट लक्ष्य पूरा होने पर पात्र पिन कोड के लिए 20 दिसम्बर 2026 तक डिलीवरी। शिपिंग सहित ₹599: अभी ₹149 वापसी योग्य, बाद में ₹450। छपाई न होने पर पूरा रिफंड।'
+            )}
+          </Text>
+        </View>
+      </View>
+
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+        <Button
+          title={t('Reserve English Edition', 'अंग्रेज़ी संस्करण आरक्षित करें')}
+          variant="primary"
+          size="sm"
+          onPress={() => router.push('/books/english' as any)}
+        />
+        <Button
+          title={t('Reserve Hindi Edition', 'हिंदी संस्करण आरक्षित करें')}
+          variant="secondary"
+          size="sm"
+          onPress={() => router.push('/books/hindi' as any)}
+        />
+        <Button
+          title={t('View Both Books', 'दोनों पुस्तकें देखें')}
+          variant="secondary"
+          size="sm"
+          onPress={() => router.push('/books' as any)}
+        />
+      </View>
+    </Card>
+  );
+
   const renderSuggestedPapers = (heading: string) => {
     if (suggestedPapers.length === 0) return null;
     return (
@@ -495,6 +570,9 @@ export default function HomeScreen() {
                   {/* 2 Free Sample Mock Tests directly on Home for new users */}
                   {renderSuggestedPapers(t('2 Free Sample Mock Tests', '2 मुफ़्त सैंपल मॉक टेस्ट'))}
                 </View>
+
+                {/* Book Preorders Promo */}
+                {renderBookPreorderBanner()}
 
                 {/* Single Offer Card */}
                 {!isSubscribed && (
@@ -735,6 +813,9 @@ export default function HomeScreen() {
                     ))}
                   </View>
                 </View>
+
+                {/* Book Preorders Banner */}
+                {renderBookPreorderBanner()}
 
                 {/* Daily PDFs, Chapterwise Mocks & Free UPPCS 2026 Highlight */}
                 <Card
