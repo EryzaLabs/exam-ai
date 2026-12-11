@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import {
   View,
   Text,
@@ -27,6 +27,7 @@ import {
   createBookReservation,
   fetchBookCatalog,
   fetchShippingQuote,
+  formatIstDate,
   formatPaise,
   validateBookCoupon,
   verifyBookPayment,
@@ -52,7 +53,11 @@ export default function BookEditionDetailScreen() {
   const { totalCopies, addToCart } = useBookCart();
   const { width } = useWindowDimensions();
   const isWide = width >= 780;
+  const isNarrowPhone = width < 520;
+  const scrollRef = useRef<ScrollView>(null);
+  const [checkoutY, setCheckoutY] = useState(0);
   const [quantity, setQuantity] = useState(1);
+  const [eligibleDec20, setEligibleDec20] = useState<boolean | null>(null);
 
   const [loading, setLoading] = useState(true);
   const [catalog, setCatalog] = useState<BookCatalogResponse | null>(null);
@@ -97,8 +102,13 @@ export default function BookEditionDetailScreen() {
   useEffect(() => {
     if (/^\d{6}$/.test(pinCode.trim())) {
       fetchShippingQuote(pinCode.trim())
-        .then((q) => setShippingPaise(q.shippingPaise))
+        .then((q) => {
+          setShippingPaise(q.shippingPaise);
+          setEligibleDec20(Boolean(q.eligibleForDec20Delivery));
+        })
         .catch(() => {});
+    } else {
+      setEligibleDec20(null);
     }
   }, [pinCode]);
 
@@ -220,7 +230,7 @@ export default function BookEditionDetailScreen() {
 
   return (
     <AppShell maxWidth={980}>
-      <ScrollView contentContainerStyle={styles.container} showsVerticalScrollIndicator={false}>
+      <ScrollView ref={scrollRef} contentContainerStyle={styles.container} showsVerticalScrollIndicator={false}>
         <TouchableOpacity
           onPress={() => router.push('/books' as any)}
           style={styles.backRow}
@@ -259,7 +269,10 @@ export default function BookEditionDetailScreen() {
               {edition.pageCount ? ` • ${edition.pageCount} ${t('pages', 'पृष्ठ')}` : ''}
             </Text>
 
-            <Text style={[styles.title, { color: colors.text, fontFamily: typography.headingFamily }]}>
+            <Text
+              accessibilityRole="header"
+              style={[styles.title, { color: colors.text, fontFamily: typography.headingFamily }]}
+            >
               {edition.slug === 'english' ? edition.titleEn : edition.titleHi}
             </Text>
 
@@ -278,12 +291,37 @@ export default function BookEditionDetailScreen() {
                     : t(`(${priceStr} book + ${shippingStr} shipping)`, `(${priceStr} पुस्तक + ${shippingStr} शिपिंग)`)}
                 </Text>
               </Text>
-              <Text style={{ color: colors.accent, fontWeight: '700', fontSize: 14, marginTop: 4 }}>
+              <Text style={{ color: colors.text, fontWeight: '700', fontSize: 14, marginTop: 4 }}>
                 {t(
-                  `Breakdown (${quantity} ${quantity === 1 ? 'copy' : 'copies'}): ${depositStr} refundable preorder token + ${balanceStr} remaining`,
-                  `विवरण (${quantity} प्रति): ${depositStr} वापसी योग्य प्रीऑर्डर टोकन + ${balanceStr} शेष राशि`
+                  `Breakdown (${quantity} ${quantity === 1 ? 'copy' : 'copies'}): ${depositStr} refundable now + ${balanceStr} later`,
+                  `विवरण (${quantity} प्रति): अभी ${depositStr} वापसी योग्य + बाद में ${balanceStr}`
                 )}
               </Text>
+              <Text style={{ color: colors.muted, fontSize: 13, marginTop: 4, lineHeight: 19 }}>
+                {t(
+                  'Preorders close 15 Dec 2026. Delivery by 20 Dec 2026 for eligible PIN codes if the print target is met. Full refund if we don’t print.',
+                  'प्रीऑर्डर 15 दिसम्बर 2026 को बंद होंगे। प्रिंट लक्ष्य पूरा होने पर पात्र पिन कोड के लिए 20 दिसम्बर 2026 तक डिलीवरी। छपाई न होने पर पूरा रिफंड।'
+                )}
+              </Text>
+              {!campaign.previewMode && (
+                <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 12, flexWrap: 'wrap' }}>
+                  <Button
+                    title={t(`Reserve for ${depositStr}`, `${depositStr} में आरक्षित करें`)}
+                    variant="primary"
+                    size="sm"
+                    onPress={() => scrollRef.current?.scrollTo({ y: Math.max(0, checkoutY - 12), animated: true })}
+                  />
+                  {edition.samplePdfUrl ? (
+                    <Button
+                      title={t('Read Sample', 'नमूना पढ़ें')}
+                      variant="secondary"
+                      size="sm"
+                      onPress={() => Linking.openURL(edition.samplePdfUrl!)}
+                      icon={<FileText size={15} color={colors.text} />}
+                    />
+                  ) : null}
+                </View>
+              )}
               {!campaign.previewMode && (
                 <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 10, flexWrap: 'wrap' }}>
                   <Text style={{ color: colors.text, fontSize: 13, fontWeight: '700' }}>
@@ -349,10 +387,14 @@ export default function BookEditionDetailScreen() {
         </View>
 
         {/* Terms + Checkout Form */}
+        <View onLayout={(e) => setCheckoutY(e.nativeEvent.layout.y)}>
         <Card style={{ marginTop: 18 }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginBottom: 10 }}>
             <ShieldCheck size={18} color={colors.accent} />
-            <Text style={[styles.sectionTitle, { color: colors.text, fontFamily: typography.headingFamily }]}>
+            <Text
+              accessibilityRole="header"
+              style={[styles.sectionTitle, { color: colors.text, fontFamily: typography.headingFamily }]}
+            >
               {t('Reservation Terms & Shipping Details', 'आरक्षण शर्तें और शिपिंग विवरण')}
             </Text>
           </View>
@@ -360,17 +402,20 @@ export default function BookEditionDetailScreen() {
           <View style={[styles.termsRepeatBox, { backgroundColor: colors.surface2, borderColor: colors.line }]}>
             <Text style={{ color: colors.text, fontSize: 13.5, lineHeight: 20 }}>
               {t(
-                `This is a preorder for a physical book, not an in-stock purchase. Pay ${depositStr} now to reserve a copy; it counts toward the ${priceStr} book price. We’ll invite you to pay the ${balanceStr} book balance if we reach our reservation target. We’ll print only if the fully paid target is met by the stated deadline. If the run does not go ahead, you’ll get a full refund of everything you paid to your original payment method.`,
-                `यह छपी हुई किताब का प्रीऑर्डर है। किताब अभी उपलब्ध नहीं है। प्रति आरक्षित करने के लिए अभी ${depositStr} दें। यह राशि किताब की ${priceStr} की कीमत में से घटेगी। आरक्षण का लक्ष्य पूरा होने पर किताब के बाकी ${balanceStr} का भुगतान करने के लिए आपको सूचना मिलेगी। तय समय तक पूरे भुगतान का लक्ष्य पूरा होने पर ही छपाई होगी। अगर छपाई नहीं होती है, तो आपने जितनी राशि दी है, वह पूरी उसी भुगतान माध्यम में वापस की जाएगी।`
+                `Preorders close 15 Dec 2026. Delivery by 20 Dec 2026 for eligible PIN codes if the print target is met. ${priceStr} including shipping: ${depositStr} refundable now, ${balanceStr} later. Full refund if we don’t print.`,
+                `प्रीऑर्डर 15 दिसम्बर 2026 को बंद होंगे। प्रिंट लक्ष्य पूरा होने पर पात्र पिन कोड के लिए 20 दिसम्बर 2026 तक डिलीवरी। शिपिंग सहित ${priceStr}: अभी ${depositStr} वापसी योग्य, बाद में ${balanceStr}। छपाई न होने पर पूरा रिफंड।`
               )}
             </Text>
             <Text style={{ color: colors.muted, fontSize: 12.5, marginTop: 8 }}>
-              {t('Reservation closes (IST):', 'आरक्षण अंतिम तिथि (IST):')} {campaign.reservationDeadlineIst || t('Provisional', 'अनंतिम')} •{' '}
-              {t('Balance closes (IST):', 'शेष अंतिम तिथि (IST):')} {campaign.balanceDeadlineIst || t('Provisional', 'अनंतिम')}
+              {t('Reservation closes (IST):', 'आरक्षण अंतिम तिथि (IST):')}{' '}
+              {formatIstDate(campaign.reservationDeadlineIst) || t('15 Dec 2026, 11:59 pm IST', '15 दिसम्बर 2026, रात 11:59 IST')} •{' '}
+              {t('Balance closes (IST):', 'शेष अंतिम तिथि (IST):')}{' '}
+              {formatIstDate(campaign.balanceDeadlineIst) || t('To be confirmed with printer', 'प्रिंटर के साथ तय किया जाएगा')}
             </Text>
             <Text style={{ color: colors.muted, fontSize: 12.5, marginTop: 2 }}>
-              {t('Cancellation cutoff (IST):', 'रद्दीकरण सीमा (IST):')} {campaign.cancellationCutoffIst || t('Provisional', 'अनंतिम')} •{' '}
-              {t('Refund initiation:', 'रिफंड अवधि:')} {campaign.refundInitiationWindow || t('Provisional', 'अनंतिम')}
+              {t('Cancellation cutoff (IST):', 'रद्दीकरण सीमा (IST):')}{' '}
+              {formatIstDate(campaign.cancellationCutoffIst) || t('15 Dec 2026, 11:59 pm IST', '15 दिसम्बर 2026, रात 11:59 IST')} •{' '}
+              {t('Refund initiation:', 'रिफंड अवधि:')} {campaign.refundInitiationWindow || t('Within 24 hours', '24 घंटे के भीतर')}
             </Text>
           </View>
 
@@ -415,19 +460,23 @@ export default function BookEditionDetailScreen() {
             </View>
           ) : (
             <View style={styles.formGrid}>
-            <Text style={[styles.label, { color: colors.text }]}>{t('Full Name', 'पूरा नाम')}</Text>
+            <Text nativeID="book-label-name" style={[styles.label, { color: colors.text }]}>{t('Full Name', 'पूरा नाम')}</Text>
             <TextInput
               value={buyerName}
               onChangeText={setBuyerName}
+              accessibilityLabel={t('Full Name', 'पूरा नाम')}
+              accessibilityLabelledBy="book-label-name"
               placeholder={t('Enter your full name', 'अपना पूरा नाम लिखें')}
               placeholderTextColor={colors.muted}
               style={[styles.input, { color: colors.text, borderColor: colors.line, backgroundColor: colors.surface2 }]}
             />
 
-            <Text style={[styles.label, { color: colors.text }]}>{t('Verified Email', 'सत्यापित ईमेल')}</Text>
+            <Text nativeID="book-label-email" style={[styles.label, { color: colors.text }]}>{t('Verified Email', 'सत्यापित ईमेल')}</Text>
             <TextInput
               value={email}
               onChangeText={setEmail}
+              accessibilityLabel={t('Verified Email', 'सत्यापित ईमेल')}
+              accessibilityLabelledBy="book-label-email"
               keyboardType="email-address"
               autoCapitalize="none"
               editable={!user?.email}
@@ -452,56 +501,68 @@ export default function BookEditionDetailScreen() {
               </TouchableOpacity>
             )}
 
-            <Text style={[styles.label, { color: colors.text }]}>{t('Phone Number', 'फ़ोन नंबर')}</Text>
+            <Text nativeID="book-label-phone" style={[styles.label, { color: colors.text }]}>{t('Phone Number', 'फ़ोन नंबर')}</Text>
             <TextInput
               value={phone}
               onChangeText={setPhone}
+              accessibilityLabel={t('Phone Number', 'फ़ोन नंबर')}
+              accessibilityLabelledBy="book-label-phone"
               keyboardType="phone-pad"
               placeholder="10-digit mobile number"
               placeholderTextColor={colors.muted}
               style={[styles.input, { color: colors.text, borderColor: colors.line, backgroundColor: colors.surface2 }]}
             />
 
-            <Text style={[styles.label, { color: colors.text }]}>{t('Shipping Address Line 1', 'डिलीवरी पता (पंक्ति 1)')}</Text>
+            <Text nativeID="book-label-line1" style={[styles.label, { color: colors.text }]}>{t('Shipping Address Line 1', 'डिलीवरी पता (पंक्ति 1)')}</Text>
             <TextInput
               value={line1}
               onChangeText={setLine1}
+              accessibilityLabel={t('Shipping Address Line 1', 'डिलीवरी पता (पंक्ति 1)')}
+              accessibilityLabelledBy="book-label-line1"
               placeholder={t('House / Street / Locality', 'मकान नंबर / गली / मोहल्ला')}
               placeholderTextColor={colors.muted}
               style={[styles.input, { color: colors.text, borderColor: colors.line, backgroundColor: colors.surface2 }]}
             />
 
-            <Text style={[styles.label, { color: colors.text }]}>{t('Address Line 2 (Optional)', 'पता पंक्ति 2 (वैकल्पिक)')}</Text>
+            <Text nativeID="book-label-line2" style={[styles.label, { color: colors.text }]}>{t('Address Line 2 (Optional)', 'पता पंक्ति 2 (वैकल्पिक)')}</Text>
             <TextInput
               value={line2}
               onChangeText={setLine2}
+              accessibilityLabel={t('Address Line 2 (Optional)', 'पता पंक्ति 2 (वैकल्पिक)')}
+              accessibilityLabelledBy="book-label-line2"
               placeholder={t('Landmark / Apartment', 'निकटतम स्थान')}
               placeholderTextColor={colors.muted}
               style={[styles.input, { color: colors.text, borderColor: colors.line, backgroundColor: colors.surface2 }]}
             />
 
-            <View style={{ flexDirection: 'row', gap: 10, flexWrap: 'wrap' }}>
-              <View style={{ flex: 1, minWidth: 140 }}>
-                <Text style={[styles.label, { color: colors.text }]}>{t('City', 'शहर')}</Text>
+            <View style={{ flexDirection: isNarrowPhone ? 'column' : 'row', gap: 10 }}>
+              <View style={isNarrowPhone ? { width: '100%' } : { flex: 1 }}>
+                <Text nativeID="book-label-city" style={[styles.label, { color: colors.text }]}>{t('City', 'शहर')}</Text>
                 <TextInput
                   value={city}
                   onChangeText={setCity}
+                  accessibilityLabel={t('City', 'शहर')}
+                  accessibilityLabelledBy="book-label-city"
                   style={[styles.input, { color: colors.text, borderColor: colors.line, backgroundColor: colors.surface2 }]}
                 />
               </View>
-              <View style={{ flex: 1, minWidth: 140 }}>
-                <Text style={[styles.label, { color: colors.text }]}>{t('State', 'राज्य')}</Text>
+              <View style={isNarrowPhone ? { width: '100%' } : { flex: 1 }}>
+                <Text nativeID="book-label-state" style={[styles.label, { color: colors.text }]}>{t('State', 'राज्य')}</Text>
                 <TextInput
                   value={stateName}
                   onChangeText={setStateName}
+                  accessibilityLabel={t('State', 'राज्य')}
+                  accessibilityLabelledBy="book-label-state"
                   style={[styles.input, { color: colors.text, borderColor: colors.line, backgroundColor: colors.surface2 }]}
                 />
               </View>
-              <View style={{ width: 130 }}>
-                <Text style={[styles.label, { color: colors.text }]}>{t('PIN Code', 'पिन कोड')}</Text>
+              <View style={isNarrowPhone ? { width: '100%' } : { width: 140 }}>
+                <Text nativeID="book-label-pin" style={[styles.label, { color: colors.text }]}>{t('PIN Code', 'पिन कोड')}</Text>
                 <TextInput
                   value={pinCode}
                   onChangeText={setPinCode}
+                  accessibilityLabel={t('PIN Code', 'पिन कोड')}
+                  accessibilityLabelledBy="book-label-pin"
                   keyboardType="number-pad"
                   maxLength={6}
                   placeholder="110001"
@@ -510,6 +571,19 @@ export default function BookEditionDetailScreen() {
                 />
               </View>
             </View>
+            {eligibleDec20 !== null && (
+              <Text style={{ fontSize: 12.5, fontWeight: '600', color: eligibleDec20 ? colors.success : colors.muted }}>
+                {eligibleDec20
+                  ? t(
+                      `PIN ${pinCode} is eligible for delivery by 20 Dec 2026 if the print target is met.`,
+                      `पिन कोड ${pinCode} प्रिंट लक्ष्य पूरा होने पर 20 दिसम्बर 2026 तक डिलीवरी के लिए पात्र है।`
+                    )
+                  : t(
+                      `PIN ${pinCode}: Standard courier delivery after printing (20 Dec express reach applies to eligible PINs only).`,
+                      `पिन कोड ${pinCode}: छपाई के बाद सामान्य कूरियर डिलीवरी (20 दिसम्बर एक्सप्रेस डिलीवरी केवल पात्र पिन कोड के लिए)।`
+                    )}
+              </Text>
+            )}
 
             <TouchableOpacity
               onPress={() => setTermsAccepted((v) => !v)}
@@ -531,12 +605,15 @@ export default function BookEditionDetailScreen() {
             ) : null}
 
             {/* Coupon Code Input */}
-            <View style={{ flexDirection: 'row', gap: 8, alignItems: 'center', marginTop: 4 }}>
+            <Text nativeID="book-label-coupon" style={[styles.label, { color: colors.text }]}>{t('Coupon Code (Optional)', 'कूपन कोड (वैकल्पिक)')}</Text>
+            <View style={{ flexDirection: 'row', gap: 8, alignItems: 'center' }}>
               <TextInput
                 value={couponInput}
                 onChangeText={setCouponInput}
+                accessibilityLabel={t('Coupon Code (Optional)', 'कूपन कोड (वैकल्पिक)')}
+                accessibilityLabelledBy="book-label-coupon"
                 autoCapitalize="characters"
-                placeholder={t('Coupon code (optional)', 'कूपन कोड (वैकल्पिक)')}
+                placeholder={t('Enter coupon code', 'कूपन कोड लिखें')}
                 placeholderTextColor={colors.muted}
                 style={[styles.input, { flex: 1, color: colors.text, borderColor: colors.line, backgroundColor: colors.surface2 }]}
               />
@@ -578,6 +655,7 @@ export default function BookEditionDetailScreen() {
           </View>
           )}
         </Card>
+        </View>
       </ScrollView>
     </AppShell>
   );

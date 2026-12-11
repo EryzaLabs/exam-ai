@@ -70,6 +70,28 @@ export function formatPaise(paise: number): string {
   return `₹${Number.isInteger(rupees) ? rupees : rupees.toFixed(2)}`;
 }
 
+export function formatIstDate(iso?: string | null): string | null {
+  if (!iso) return null;
+  const ms = Date.parse(iso);
+  if (Number.isNaN(ms)) return iso;
+  try {
+    const parts = new Intl.DateTimeFormat('en-IN', {
+      timeZone: 'Asia/Kolkata',
+      day: 'numeric',
+      month: 'short',
+      year: 'numeric',
+      hour: 'numeric',
+      minute: '2-digit',
+      hour12: true,
+    }).formatToParts(new Date(ms));
+    const get = (t: string) => parts.find((p) => p.type === t)?.value || '';
+    const dayPeriod = get('dayPeriod').toLowerCase();
+    return `${get('day')} ${get('month')} ${get('year')}, ${get('hour')}:${get('minute')} ${dayPeriod} IST`;
+  } catch {
+    return iso;
+  }
+}
+
 async function getOptionalAuthHeaders(): Promise<Record<string, string>> {
   const headers: Record<string, string> = { 'Content-Type': 'application/json' };
   try {
@@ -91,6 +113,7 @@ export async function fetchShippingQuote(pinCode: string): Promise<{
   shippingPaise: number;
   shippingCoverage: string | null;
   shippingMode: 'flat' | 'pin_based';
+  eligibleForDec20Delivery?: boolean;
 }> {
   const res = await fetch(
     `${API_BASE_URL}/books/shipping-quote?pinCode=${encodeURIComponent(pinCode)}`

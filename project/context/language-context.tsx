@@ -1,4 +1,5 @@
 import React, { createContext, useContext, useEffect, useState, useCallback } from 'react';
+import { Platform } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
 export type AppLanguage = 'en' | 'hi';
@@ -37,6 +38,12 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
       })
       .catch(() => {});
   }, []);
+
+  useEffect(() => {
+    if (Platform.OS === 'web' && typeof document !== 'undefined') {
+      document.documentElement.lang = lang === 'hi' ? 'hi' : 'en';
+    }
+  }, [lang]);
 
   const setLang = useCallback((next: AppLanguage) => {
     setLangState(next);

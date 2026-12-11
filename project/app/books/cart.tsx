@@ -9,6 +9,7 @@ import {
   TouchableOpacity,
   ActivityIndicator,
   Platform,
+  useWindowDimensions,
 } from 'react-native';
 import { router } from 'expo-router';
 import { ArrowLeft, CheckSquare, Lock, Minus, Plus, ShoppingCart, Square, Trash2 } from 'lucide-react-native';
@@ -46,6 +47,8 @@ export default function BookCartScreen() {
   const { t, isHindi } = useLanguage();
   const { user } = useAuth();
   const { items, totalCopies, setQuantity, clearCart } = useBookCart();
+  const { width } = useWindowDimensions();
+  const isNarrowPhone = width < 520;
 
   const [loading, setLoading] = useState(true);
   const [catalog, setCatalog] = useState<BookCatalogResponse | null>(null);
@@ -162,7 +165,7 @@ export default function BookCartScreen() {
 
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, marginBottom: 14 }}>
           <ShoppingCart size={22} color={colors.accent} />
-          <Text style={[styles.title, { color: colors.text, fontFamily: typography.headingFamily }]}>
+          <Text accessibilityRole="header" style={[styles.title, { color: colors.text, fontFamily: typography.headingFamily }]}>
             {t(`Book Preorder Cart (${totalCopies})`, `प्रीऑर्डर कार्ट (${totalCopies})`)}
           </Text>
         </View>
@@ -193,7 +196,7 @@ export default function BookCartScreen() {
                       </Text>
                       <Text style={{ color: colors.muted, fontSize: 12.5 }}>
                         {item.sku} • {formatPaise(campaign.depositPaise)} × {item.quantity} ={' '}
-                        <Text style={{ color: colors.accent, fontWeight: '700' }}>
+                        <Text style={{ color: colors.text, fontWeight: '700' }}>
                           {formatPaise(campaign.depositPaise * item.quantity)} {t('today', 'आज')}
                         </Text>
                       </Text>
@@ -227,7 +230,7 @@ export default function BookCartScreen() {
                   {t('Total Book Cost (shipping included):', 'कुल पुस्तक मूल्य (शिपिंग शामिल):')}{' '}
                   {formatPaise(totalBookPricePaise)}
                 </Text>
-                <Text style={{ color: colors.accent, fontSize: 14, fontWeight: '700', marginTop: 4 }}>
+                <Text style={{ color: colors.text, fontSize: 14, fontWeight: '700', marginTop: 4 }}>
                   {t('Preorder Token Due Today:', 'आज देय प्रीऑर्डर टोकन:')}{' '}
                   {formatPaise(effectiveDepositPaise)}
                 </Text>
@@ -255,17 +258,30 @@ export default function BookCartScreen() {
                 </View>
               ) : (
                 <View style={{ gap: 8 }}>
-                  <Text style={{ color: colors.text, fontWeight: '700', fontSize: 16 }}>
+                  <Text accessibilityRole="header" style={{ color: colors.text, fontWeight: '700', fontSize: 16 }}>
                     {t('Delivery & Payment Details', 'डिलीवरी और भुगतान विवरण')}
                   </Text>
-                  <TextInput value={buyerName} onChangeText={setBuyerName} placeholder={t('Full Name', 'पूरा नाम')} placeholderTextColor={colors.muted} style={[styles.input, { color: colors.text, borderColor: colors.line, backgroundColor: colors.surface2 }]} />
-                  <TextInput value={phone} onChangeText={setPhone} keyboardType="phone-pad" placeholder="10-digit mobile number" placeholderTextColor={colors.muted} style={[styles.input, { color: colors.text, borderColor: colors.line, backgroundColor: colors.surface2 }]} />
-                  <TextInput value={line1} onChangeText={setLine1} placeholder={t('Shipping Address Line 1', 'डिलीवरी पता पंक्ति 1')} placeholderTextColor={colors.muted} style={[styles.input, { color: colors.text, borderColor: colors.line, backgroundColor: colors.surface2 }]} />
-                  <TextInput value={line2} onChangeText={setLine2} placeholder={t('Address Line 2 (Optional)', 'पता पंक्ति 2 (वैकल्पिक)')} placeholderTextColor={colors.muted} style={[styles.input, { color: colors.text, borderColor: colors.line, backgroundColor: colors.surface2 }]} />
-                  <View style={{ flexDirection: 'row', gap: 8, flexWrap: 'wrap' }}>
-                    <TextInput value={city} onChangeText={setCity} placeholder={t('City', 'शहर')} placeholderTextColor={colors.muted} style={[styles.input, { flex: 1, minWidth: 120, color: colors.text, borderColor: colors.line, backgroundColor: colors.surface2 }]} />
-                    <TextInput value={stateName} onChangeText={setStateName} placeholder={t('State', 'राज्य')} placeholderTextColor={colors.muted} style={[styles.input, { flex: 1, minWidth: 120, color: colors.text, borderColor: colors.line, backgroundColor: colors.surface2 }]} />
-                    <TextInput value={pinCode} onChangeText={setPinCode} keyboardType="number-pad" maxLength={6} placeholder="PIN" placeholderTextColor={colors.muted} style={[styles.input, { width: 110, color: colors.text, borderColor: colors.line, backgroundColor: colors.surface2 }]} />
+                  <Text nativeID="cart-lbl-name" style={{ color: colors.text, fontSize: 13, fontWeight: '700' }}>{t('Full Name', 'पूरा नाम')}</Text>
+                  <TextInput value={buyerName} onChangeText={setBuyerName} accessibilityLabel={t('Full Name', 'पूरा नाम')} accessibilityLabelledBy="cart-lbl-name" placeholder={t('Full Name', 'पूरा नाम')} placeholderTextColor={colors.muted} style={[styles.input, { color: colors.text, borderColor: colors.line, backgroundColor: colors.surface2 }]} />
+                  <Text nativeID="cart-lbl-phone" style={{ color: colors.text, fontSize: 13, fontWeight: '700' }}>{t('Phone Number', 'फ़ोन नंबर')}</Text>
+                  <TextInput value={phone} onChangeText={setPhone} accessibilityLabel={t('Phone Number', 'फ़ोन नंबर')} accessibilityLabelledBy="cart-lbl-phone" keyboardType="phone-pad" placeholder="10-digit mobile number" placeholderTextColor={colors.muted} style={[styles.input, { color: colors.text, borderColor: colors.line, backgroundColor: colors.surface2 }]} />
+                  <Text nativeID="cart-lbl-line1" style={{ color: colors.text, fontSize: 13, fontWeight: '700' }}>{t('Shipping Address Line 1', 'डिलीवरी पता पंक्ति 1')}</Text>
+                  <TextInput value={line1} onChangeText={setLine1} accessibilityLabel={t('Shipping Address Line 1', 'डिलीवरी पता पंक्ति 1')} accessibilityLabelledBy="cart-lbl-line1" placeholder={t('Shipping Address Line 1', 'डिलीवरी पता पंक्ति 1')} placeholderTextColor={colors.muted} style={[styles.input, { color: colors.text, borderColor: colors.line, backgroundColor: colors.surface2 }]} />
+                  <Text nativeID="cart-lbl-line2" style={{ color: colors.text, fontSize: 13, fontWeight: '700' }}>{t('Address Line 2 (Optional)', 'पता पंक्ति 2 (वैकल्पिक)')}</Text>
+                  <TextInput value={line2} onChangeText={setLine2} accessibilityLabel={t('Address Line 2 (Optional)', 'पता पंक्ति 2 (वैकल्पिक)')} accessibilityLabelledBy="cart-lbl-line2" placeholder={t('Address Line 2 (Optional)', 'पता पंक्ति 2 (वैकल्पिक)')} placeholderTextColor={colors.muted} style={[styles.input, { color: colors.text, borderColor: colors.line, backgroundColor: colors.surface2 }]} />
+                  <View style={{ flexDirection: isNarrowPhone ? 'column' : 'row', gap: 8 }}>
+                    <View style={isNarrowPhone ? { width: '100%' } : { flex: 1 }}>
+                      <Text nativeID="cart-lbl-city" style={{ color: colors.text, fontSize: 13, fontWeight: '700', marginBottom: 4 }}>{t('City', 'शहर')}</Text>
+                      <TextInput value={city} onChangeText={setCity} accessibilityLabel={t('City', 'शहर')} accessibilityLabelledBy="cart-lbl-city" placeholder={t('City', 'शहर')} placeholderTextColor={colors.muted} style={[styles.input, { color: colors.text, borderColor: colors.line, backgroundColor: colors.surface2 }]} />
+                    </View>
+                    <View style={isNarrowPhone ? { width: '100%' } : { flex: 1 }}>
+                      <Text nativeID="cart-lbl-state" style={{ color: colors.text, fontSize: 13, fontWeight: '700', marginBottom: 4 }}>{t('State', 'राज्य')}</Text>
+                      <TextInput value={stateName} onChangeText={setStateName} accessibilityLabel={t('State', 'राज्य')} accessibilityLabelledBy="cart-lbl-state" placeholder={t('State', 'राज्य')} placeholderTextColor={colors.muted} style={[styles.input, { color: colors.text, borderColor: colors.line, backgroundColor: colors.surface2 }]} />
+                    </View>
+                    <View style={isNarrowPhone ? { width: '100%' } : { width: 120 }}>
+                      <Text nativeID="cart-lbl-pin" style={{ color: colors.text, fontSize: 13, fontWeight: '700', marginBottom: 4 }}>{t('PIN Code', 'पिन कोड')}</Text>
+                      <TextInput value={pinCode} onChangeText={setPinCode} accessibilityLabel={t('PIN Code', 'पिन कोड')} accessibilityLabelledBy="cart-lbl-pin" keyboardType="number-pad" maxLength={6} placeholder="110001" placeholderTextColor={colors.muted} style={[styles.input, { color: colors.text, borderColor: colors.line, backgroundColor: colors.surface2 }]} />
+                    </View>
                   </View>
 
                   <View style={{ flexDirection: 'row', gap: 8, alignItems: 'center', marginTop: 4 }}>

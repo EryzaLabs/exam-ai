@@ -32,9 +32,9 @@ export default function Pill({
     border = colors.danger;
     text = colors.danger;
   } else if (variant === 'accent') {
-    bg = colors.surface2;
+    bg = colors.accent;
     border = colors.accent;
-    text = colors.accent;
+    text = colors.accentText;
   } else if (variant === 'series') {
     bg = colors.surface2;
     border = colors.line;

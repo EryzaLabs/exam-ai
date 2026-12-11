@@ -574,15 +574,21 @@ router.get('/catalog', (_req: Request, res: Response) => {
   });
 });
 
+const DEC_20_ELIGIBLE_PIN_PREFIXES = ['110', '201', '122', '121', '226', '208', '211', '282', '250', '400', '560'];
+
 router.get('/shipping-quote', (req: Request, res: Response) => {
   const state = loadBookStore();
   const pinCode = String(req.query.pinCode || '').trim();
   const shippingPaise = calculateShippingPaise(state.campaign, pinCode);
+  const eligibleForDec20Delivery =
+    /^\d{6}$/.test(pinCode) &&
+    DEC_20_ELIGIBLE_PIN_PREFIXES.some((prefix) => pinCode.startsWith(prefix));
   res.json({
     pinCode,
     shippingPaise,
     shippingCoverage: state.campaign.shippingCoverage,
     shippingMode: state.campaign.shippingMode,
+    eligibleForDec20Delivery,
   });
 });
 

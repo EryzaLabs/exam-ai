@@ -23,6 +23,7 @@ import {
   BookCatalogResponse,
   BookEditionPublic,
   fetchBookCatalog,
+  formatIstDate,
   formatPaise,
 } from '@/services/book-service';
 
@@ -113,30 +114,29 @@ export default function BooksStorefrontScreen() {
             <Text style={[styles.priceMain, { color: colors.text }]}>
               {priceStr}{' '}
               <Text style={{ fontSize: 13, fontWeight: '500', color: colors.muted }}>
-                {campaign?.previewMode
-                  ? t('total book price', 'कुल पुस्तक मूल्य')
-                  : campaign?.shippingFlatPaise === 0
-                  ? t('full cost (shipping included)', 'कुल मूल्य (शिपिंग शामिल)')
-                  : t('total book price', 'कुल पुस्तक मूल्य')}
+                {t('including shipping', 'शिपिंग सहित')}
               </Text>
             </Text>
-            <Text style={{ fontSize: 13, color: colors.accent, fontWeight: '700', marginTop: 2 }}>
+            <Text style={{ fontSize: 13.5, color: colors.text, fontWeight: '700', marginTop: 4 }}>
               {t(
-                `Breakdown: ${depositStr} refundable preorder token + ${balanceStr} remaining`,
-                `विवरण: ${depositStr} वापसी योग्य प्रीऑर्डर टोकन + ${balanceStr} शेष राशि`
+                `${depositStr} refundable now, ${balanceStr} later. Full refund if we don’t print.`,
+                `अभी ${depositStr} वापसी योग्य, बाद में ${balanceStr}। छपाई न होने पर पूरा रिफंड।`
               )}
             </Text>
-            <Text style={{ fontSize: 12, color: colors.muted, marginTop: 4 }}>
-              {campaign?.previewMode
-                ? t(
-                    'Shipping charges and delivery timelines will be announced before preorders open.',
-                    'शिपिंग शुल्क और डिलीवरी की समय-सीमा प्रीऑर्डर शुरू होने से पहले घोषित की जाएगी।'
-                  )
-                : t(
-                    `Progress: ${ed.counts.paidReservations}/${campaign?.reservationTarget ?? 40} reservations • ${ed.counts.fullyPaidCopies}/${campaign?.fullyPaidTarget ?? 40} fully paid`,
-                    `प्रगति: ${ed.counts.paidReservations}/${campaign?.reservationTarget ?? 40} आरक्षण • ${ed.counts.fullyPaidCopies}/${campaign?.fullyPaidTarget ?? 40} पूर्ण भुगतान`
-                  )}
+            <Text style={{ fontSize: 12.5, color: colors.muted, marginTop: 4, lineHeight: 18 }}>
+              {t(
+                'Preorders close 15 Dec 2026. Delivery by 20 Dec 2026 for eligible PIN codes if the print target is met.',
+                'प्रीऑर्डर 15 दिसम्बर 2026 को बंद होंगे। प्रिंट लक्ष्य पूरा होने पर पात्र पिन कोड के लिए 20 दिसम्बर 2026 तक डिलीवरी।'
+              )}
             </Text>
+            {!campaign?.previewMode && (
+              <Text style={{ fontSize: 12, color: colors.muted, marginTop: 4 }}>
+                {t(
+                  `Progress: ${ed.counts.paidReservations}/${campaign?.reservationTarget ?? 40} reservations • ${ed.counts.fullyPaidCopies}/${campaign?.fullyPaidTarget ?? 40} fully paid`,
+                  `प्रगति: ${ed.counts.paidReservations}/${campaign?.reservationTarget ?? 40} आरक्षण • ${ed.counts.fullyPaidCopies}/${campaign?.fullyPaidTarget ?? 40} पूर्ण भुगतान`
+                )}
+              </Text>
+            )}
           </View>
 
           <View style={styles.cardActions}>
@@ -194,7 +194,10 @@ export default function BooksStorefrontScreen() {
                 {t('ASTRA PHYSICAL BOOKS • CONDITIONAL PREORDER', 'अस्त्रा भौतिक पुस्तकें • सशर्त प्रीऑर्डर')}
               </Text>
             </View>
-            <Text style={[styles.pageTitle, { color: colors.text, fontFamily: typography.headingFamily }]}>
+            <Text
+              accessibilityRole="header"
+              style={[styles.pageTitle, { color: colors.text, fontFamily: typography.headingFamily }]}
+            >
               {t(
                 'UPSC Principal & Vice Principal Printed Guides',
                 'यूपीएससी प्रधानाचार्य एवं उप-प्रधानाचार्य मुद्रित मार्गदर्शिका'
@@ -267,7 +270,10 @@ export default function BooksStorefrontScreen() {
         <Card style={{ marginTop: 18 }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginBottom: 10 }}>
             <ShieldCheck size={18} color={colors.accent} />
-            <Text style={[styles.sectionTitle, { color: colors.text, fontFamily: typography.headingFamily }]}>
+            <Text
+              accessibilityRole="header"
+              style={[styles.sectionTitle, { color: colors.text, fontFamily: typography.headingFamily }]}
+            >
               {t('How Conditional Preorder Works', 'सशर्त प्रीऑर्डर कैसे काम करता है')}
             </Text>
           </View>
@@ -282,15 +288,15 @@ export default function BooksStorefrontScreen() {
           </Text>
           <View style={styles.termsMetaGrid}>
             <Text style={[styles.metaLine, { color: colors.muted }]}>
-              {t('Reservation deadline (IST):', 'आरक्षण अंतिम तिथि (IST):')}{' '}
+              {t('Reservation closes (IST):', 'आरक्षण अंतिम तिथि (IST):')}{' '}
               <Text style={{ color: colors.text, fontWeight: '600' }}>
-                {campaign?.reservationDeadlineIst || t('Provisional — not yet finalized', 'अनंतिम — अभी तय नहीं')}
+                {formatIstDate(campaign?.reservationDeadlineIst) || t('15 Dec 2026, 11:59 pm IST', '15 दिसम्बर 2026, रात 11:59 IST')}
               </Text>
             </Text>
             <Text style={[styles.metaLine, { color: colors.muted }]}>
-              {t('Balance deadline (IST):', 'शेष भुगतान अंतिम तिथि (IST):')}{' '}
+              {t('Balance closes (IST):', 'शेष भुगतान अंतिम तिथि (IST):')}{' '}
               <Text style={{ color: colors.text, fontWeight: '600' }}>
-                {campaign?.balanceDeadlineIst || t('Provisional — not yet finalized', 'अनंतिम — अभी तय नहीं')}
+                {formatIstDate(campaign?.balanceDeadlineIst) || t('To be confirmed with printer', 'प्रिंटर के साथ तय किया जाएगा')}
               </Text>
             </Text>
             <Text style={[styles.metaLine, { color: colors.muted }]}>
