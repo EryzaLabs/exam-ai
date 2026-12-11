@@ -346,6 +346,35 @@ export default function BookEditionDetailScreen() {
                 )}
               </Text>
             </View>
+          ) : !user ? (
+            <View style={[styles.blockedBox, { backgroundColor: colors.surface2, borderColor: colors.accent, flexDirection: 'column', alignItems: 'flex-start' }]}>
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+                <Lock size={18} color={colors.accent} />
+                <Text style={{ color: colors.text, fontSize: 14.5, fontWeight: '700' }}>
+                  {t('Sign in required to place a preorder', 'प्रीऑर्डर करने के लिए साइन इन आवश्यक है')}
+                </Text>
+              </View>
+              <Text style={{ color: colors.muted, fontSize: 13.5, lineHeight: 20 }}>
+                {t(
+                  'Please sign in to your Astra account so your reservation, receipt, and refund status stay linked to your account.',
+                  'कृपया अपने अस्त्रा खाते में साइन इन करें ताकि आपका आरक्षण, रसीद और रिफंड स्थिति आपके खाते से जुड़ी रहे।'
+                )}
+              </Text>
+              <View style={{ flexDirection: 'row', gap: 10, marginTop: 4 }}>
+                <Button
+                  title={t('Sign In', 'साइन इन करें')}
+                  variant="primary"
+                  size="sm"
+                  onPress={() => router.push('/login' as any)}
+                />
+                <Button
+                  title={t('Create Account', 'नया खाता बनाएं')}
+                  variant="secondary"
+                  size="sm"
+                  onPress={() => router.push('/signup' as any)}
+                />
+              </View>
+            </View>
           ) : (
             <View style={styles.formGrid}>
             <Text style={[styles.label, { color: colors.text }]}>{t('Full Name', 'पूरा नाम')}</Text>

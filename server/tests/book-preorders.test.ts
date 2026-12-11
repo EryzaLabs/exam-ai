@@ -142,9 +142,13 @@ test.after(async () => {
 });
 
 async function api(method: string, urlPath: string, body?: any, headers: Record<string, string> = {}) {
+  const autoAuthHeaders: Record<string, string> =
+    method === 'POST' && urlPath === '/api/books/reservations' && body?.email && !headers['x-no-auth']
+      ? { 'x-test-uid': `uid_${body.email}`, 'x-test-email': body.email }
+      : {};
   const res = await fetch(`${baseUrl}${urlPath}`, {
     method,
-    headers: { 'Content-Type': 'application/json', ...headers },
+    headers: { 'Content-Type': 'application/json', ...autoAuthHeaders, ...headers },
     body: body !== undefined ? JSON.stringify(body) : undefined,
   });
   const text = await res.text();
@@ -257,6 +261,10 @@ test('2. Deposit checkout, wrong signature/amount rejection, abandoned deposit, 
   const gw = createMockGateway();
   setBookGatewayForTesting(gw);
   await openSandboxCampaign();
+
+  // Unauthenticated reservation rejected with 401
+  const loggedOut = await api('POST', '/api/books/reservations', VALID_BUYER('noauth@example.com'), { 'x-no-auth': '1' });
+  assert.equal(loggedOut.status, 401);
 
   // Abandoned reservation (never paid)
   const ab = await api('POST', '/api/books/reservations', VALID_BUYER('abandoned@example.com'));
