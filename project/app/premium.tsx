@@ -441,7 +441,7 @@ export default function PremiumScreen() {
   const preferQrRef = React.useRef(false);
 
   const handlePurchase = async (useRazorpayQr = false) => {
-    preferQrRef.current = useRazorpayQr;
+    preferQrRef.current = useRazorpayQr === true;
     if (!user) {
       requireAuth(() => {}, {
         title: 'Sign in to unlock Premium',
@@ -2050,7 +2050,7 @@ export default function PremiumScreen() {
           </View>
           <TouchableOpacity
             style={[styles.stickyBuyBtn, { backgroundColor: colors.accent }]}
-            onPress={handlePurchase}
+            onPress={() => handlePurchase(false)}
             disabled={loading}
             activeOpacity={0.88}
           >
