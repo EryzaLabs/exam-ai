@@ -266,17 +266,19 @@ export default function BookEditionDetailScreen() {
 
             <Card style={{ backgroundColor: colors.surface2 }}>
               <Text style={{ color: colors.text, fontSize: 26, fontWeight: '800' }}>
-                {priceStr}{' '}
+                {shippingPaise > 0 ? totalBookPlusShippingStr : priceStr}{' '}
                 <Text style={{ fontSize: 13.5, fontWeight: '500', color: colors.muted }}>
                   {campaign.previewMode
                     ? t('physical book price', 'मुद्रित पुस्तक मूल्य')
-                    : `+ ${t(`Shipping ${shippingStr}`, `शिपिंग ${shippingStr}`)} = ${totalBookPlusShippingStr} ${t('total', 'कुल')}`}
+                    : shippingPaise === 0
+                    ? t('full cost (shipping included)', 'कुल मूल्य (शिपिंग शामिल)')
+                    : t(`(${priceStr} book + ${shippingStr} shipping)`, `(${priceStr} पुस्तक + ${shippingStr} शिपिंग)`)}
                 </Text>
               </Text>
               <Text style={{ color: colors.accent, fontWeight: '700', fontSize: 14, marginTop: 4 }}>
                 {t(
-                  `Planned breakdown: ${depositStr} refundable preorder token + ${balanceStr} remaining`,
-                  `योजनाबद्ध विवरण: ${depositStr} वापसी योग्य प्रीऑर्डर टोकन + ${balanceStr} शेष राशि`
+                  `Breakdown: ${depositStr} refundable preorder token + ${balanceStr} remaining`,
+                  `विवरण: ${depositStr} वापसी योग्य प्रीऑर्डर टोकन + ${balanceStr} शेष राशि`
                 )}
               </Text>
               <Text style={{ color: colors.muted, fontSize: 13, marginTop: 4 }}>
@@ -285,9 +287,14 @@ export default function BookEditionDetailScreen() {
                       'Shipping charges and delivery timelines will be announced before preorders open.',
                       'शिपिंग शुल्क और डिलीवरी की समय-सीमा प्रीऑर्डर शुरू होने से पहले घोषित की जाएगी।'
                     )
+                  : shippingPaise === 0
+                  ? t(
+                      `Due later (only if campaign advances): ${balanceStr} remaining (shipping included)`,
+                      `बाद में देय (केवल अभियान आगे बढ़ने पर): ${balanceStr} शेष राशि (शिपिंग शामिल)`
+                    )
                   : t(
-                      `Due later (only if campaign advances): ${balancePlusShippingStr} (book balance ${balanceStr} + shipping ${shippingStr})`,
-                      `बाद में देय (केवल अभियान आगे बढ़ने पर): ${balancePlusShippingStr} (शेष ${balanceStr} + शिपिंग ${shippingStr})`
+                      `Due later (only if campaign advances): ${balancePlusShippingStr} (${balanceStr} balance + ${shippingStr} shipping)`,
+                      `बाद में देय (केवल अभियान आगे बढ़ने पर): ${balancePlusShippingStr} (${balanceStr} शेष + ${shippingStr} शिपिंग)`
                     )}
               </Text>
             </Card>

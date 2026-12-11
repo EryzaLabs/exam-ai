@@ -111,20 +111,29 @@ export default function BooksStorefrontScreen() {
             <Text style={[styles.priceMain, { color: colors.text }]}>
               {priceStr}{' '}
               <Text style={{ fontSize: 13, fontWeight: '500', color: colors.muted }}>
-                {t('total book price', 'कुल पुस्तक मूल्य')}
+                {campaign?.previewMode
+                  ? t('total book price', 'कुल पुस्तक मूल्य')
+                  : campaign?.shippingFlatPaise === 0
+                  ? t('full cost (shipping included)', 'कुल मूल्य (शिपिंग शामिल)')
+                  : t('total book price', 'कुल पुस्तक मूल्य')}
               </Text>
             </Text>
             <Text style={{ fontSize: 13, color: colors.accent, fontWeight: '700', marginTop: 2 }}>
               {t(
-                `Planned breakdown: ${depositStr} refundable preorder token + ${balanceStr} remaining`,
-                `योजनाबद्ध विवरण: ${depositStr} वापसी योग्य प्रीऑर्डर टोकन + ${balanceStr} शेष राशि`
+                `Breakdown: ${depositStr} refundable preorder token + ${balanceStr} remaining`,
+                `विवरण: ${depositStr} वापसी योग्य प्रीऑर्डर टोकन + ${balanceStr} शेष राशि`
               )}
             </Text>
             <Text style={{ fontSize: 12, color: colors.muted, marginTop: 4 }}>
-              {t(
-                'Shipping charges and delivery timelines will be announced before preorders open.',
-                'शिपिंग शुल्क और डिलीवरी की समय-सीमा प्रीऑर्डर शुरू होने से पहले घोषित की जाएगी।'
-              )}
+              {campaign?.previewMode
+                ? t(
+                    'Shipping charges and delivery timelines will be announced before preorders open.',
+                    'शिपिंग शुल्क और डिलीवरी की समय-सीमा प्रीऑर्डर शुरू होने से पहले घोषित की जाएगी।'
+                  )
+                : t(
+                    `Progress: ${ed.counts.paidReservations}/${campaign?.reservationTarget ?? 40} reservations • ${ed.counts.fullyPaidCopies}/${campaign?.fullyPaidTarget ?? 40} fully paid`,
+                    `प्रगति: ${ed.counts.paidReservations}/${campaign?.reservationTarget ?? 40} आरक्षण • ${ed.counts.fullyPaidCopies}/${campaign?.fullyPaidTarget ?? 40} पूर्ण भुगतान`
+                  )}
             </Text>
           </View>
 
