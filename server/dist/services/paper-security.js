@@ -17,13 +17,17 @@ function markFreeSamplePapers(catalog) {
     const counts = {
         full_mocks: 0,
         topic_wise: 0,
+        uppsc: 0,
         tgt: 0,
         pgt: 0,
     };
     const freeSet = new Set();
     for (const item of catalog) {
         const fn = item.filename || '';
-        if (item.isAlwaysFree || item.isFree || item.price === 0 || fn.startsWith('uppsc/')) {
+        if (item.isAlwaysFree ||
+            item.isFree ||
+            item.price === 0 ||
+            fn === 'uppsc/uppcs_prelims_2026_gs1.json') {
             item.isFreeSample = true;
             freeSet.add(fn);
             continue;
@@ -33,6 +37,8 @@ function markFreeSamplePapers(catalog) {
             bucket = 'full_mocks';
         else if (fn.startsWith('topic_wise/'))
             bucket = 'topic_wise';
+        else if (fn.startsWith('uppsc/'))
+            bucket = 'uppsc';
         else if (fn.startsWith('tgt_pgt/')) {
             bucket = item.series === 'pgt' || fn.includes('pgt_') ? 'pgt' : 'tgt';
         }
