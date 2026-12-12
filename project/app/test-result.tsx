@@ -620,27 +620,27 @@ export default function TestResultScreen() {
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginBottom: 6 }}>
               <Sparkles size={18} color={colors.accent} />
               <Text style={{ fontSize: 15, fontWeight: '800', color: colors.text, flex: 1 }}>
-                Enjoyed this test? Unlock Full Preparation Starting at ₹79/month!
+                Enjoyed this test? Unlock Full Preparation Starting at ₹49/month!
               </Text>
             </View>
             <Text style={{ fontSize: 13, color: colors.muted, lineHeight: 19, marginBottom: 12 }}>
-              Choose ₹79/mo (All Mock Tests), ₹99/mo (Daily PDFs & Chapterwise Mocks), ₹149/mo (Both Notes + All Mocks), ₹299/mo (+ Daily Video Lectures), or ₹399 for Complete Lifetime Access!
+              Choose ₹49/mo (All Mock Tests), ₹49/mo (Daily PDFs & Chapterwise Mocks), ₹99/mo (Both Notes + All Mocks), ₹199/mo (+ Daily Video Lectures), or ₹299 for Complete Lifetime Access!
             </Text>
             <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
               <Button
-                title="₹99/mo Notes"
+                title="₹49/mo Notes"
                 variant="secondary"
                 size="sm"
                 onPress={() => router.push({ pathname: '/premium', params: { plan: 'notes_monthly' } } as any)}
               />
               <Button
-                title="₹149/mo Both (Notes + Mocks)"
+                title="₹99/mo Both (Notes + Mocks)"
                 variant="primary"
                 size="sm"
                 onPress={() => router.push({ pathname: '/premium', params: { plan: 'combo_monthly' } } as any)}
               />
               <Button
-                title="₹399 Lifetime Access"
+                title="₹299 Lifetime Access"
                 variant="secondary"
                 size="sm"
                 onPress={() => router.push({ pathname: '/premium', params: { plan: 'lifetime' } } as any)}
@@ -1265,7 +1265,7 @@ export default function TestResultScreen() {
                 '1,000+ Full-Length & Topic-Wise Bilingual Mock Tests',
                 'Daily Exam Notes, Current Affairs & High-Priority PDFs',
                 'Detailed Solutions, Rank Analytics & Unlimited Retakes',
-                'Minimal Plans: ₹79/mo (Mocks) • ₹149/mo (Notes + Mocks) • ₹399 Lifetime',
+                'Minimal Plans: ₹49/mo (Mocks) • ₹99/mo (Notes + Mocks) • ₹299 Lifetime',
               ].map((feat, i) => (
                 <View key={i} style={{ flexDirection: 'row', alignItems: 'flex-start', gap: 8 }}>
                   <Check size={16} color={colors.success} style={{ marginTop: 2 }} />
@@ -1277,7 +1277,7 @@ export default function TestResultScreen() {
             </View>
 
             <Button
-              title="Subscribe Now — Starting ₹79/mo"
+              title="Subscribe Now — Starting ₹49/mo"
               variant="primary"
               size="lg"
               onPress={() => {

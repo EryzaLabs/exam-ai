@@ -275,7 +275,7 @@ router.get('/pdf/:filename', optionalAuth, async (req: AuthenticatedRequest, res
       const access = await getSubscriptionAccess(req.authUid);
       if (!access.hasNotesAccess) {
         return res.status(403).json({
-          error: 'Daily PDF & Chapterwise Notes Pass (₹99/month) required to view this PDF.',
+          error: 'Daily PDF & Chapterwise Notes Pass (₹49/month) required to view this PDF.',
           code: 'NOTES_SUBSCRIPTION_REQUIRED',
         });
       }

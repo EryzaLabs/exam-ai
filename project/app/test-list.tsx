@@ -225,7 +225,7 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
         description: info.tagline,
         testCount: examPapers.length || 20,
         isOwned: isSubscribed,
-        price: 79,
+        price: 49,
         originalPrice: 299,
       },
     ];

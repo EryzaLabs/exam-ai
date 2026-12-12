@@ -95,8 +95,8 @@ exports.SUBSCRIPTION_PLANS = {
         id: 'notes_monthly',
         name: 'Daily PDFs & Chapterwise Mocks',
         tagline: 'Daily Study Notes PDFs + Chapterwise Mock Tests',
-        price: 99,
-        originalPrice: 299,
+        price: 49,
+        originalPrice: 149,
         durationLabel: '30 Days',
         periodDays: 30,
         badge: 'Notes + Chapterwise',
@@ -105,8 +105,8 @@ exports.SUBSCRIPTION_PLANS = {
         id: 'mocks_monthly',
         name: 'All Mock Tests Monthly Pass',
         tagline: 'All 150+ Full Mocks, Topic Tests & Previous Year Papers',
-        price: 79,
-        originalPrice: 249,
+        price: 49,
+        originalPrice: 199,
         durationLabel: '30 Days',
         periodDays: 30,
         badge: 'All Mocks Only',
@@ -115,8 +115,8 @@ exports.SUBSCRIPTION_PLANS = {
         id: 'combo_monthly',
         name: 'All Mocks + Daily PDFs Combo',
         tagline: 'All Full Mocks + Daily Notes PDFs & Chapterwise Mocks',
-        price: 149,
-        originalPrice: 499,
+        price: 99,
+        originalPrice: 299,
         durationLabel: '30 Days',
         periodDays: 30,
         badge: 'Best Monthly Combo',
@@ -125,8 +125,8 @@ exports.SUBSCRIPTION_PLANS = {
         id: 'monthly',
         name: 'Pro Monthly + Video Lectures',
         tagline: 'All Mocks + Daily PDFs + Daily Video Lectures',
-        price: 299,
-        originalPrice: 699,
+        price: 199,
+        originalPrice: 499,
         durationLabel: '30 Days',
         periodDays: 30,
         badge: 'With Video Lectures',
@@ -136,8 +136,8 @@ exports.SUBSCRIPTION_PLANS = {
         id: 'lifetime',
         name: 'Complete App Lifetime Pass',
         tagline: 'Forever Complete App Access · Never Pay Again',
-        price: 399,
-        originalPrice: 999,
+        price: 299,
+        originalPrice: 1499,
         durationLabel: 'Forever',
         periodDays: 36500,
         badge: 'LIFETIME · BEST VALUE',
@@ -152,15 +152,13 @@ function resolvePlanAndPeriod(planId, amount) {
     const amt = Math.round(Number(amount) || 0);
     if (amt === 9)
         return { plan: exports.SUBSCRIPTION_PLANS.daily, periodDays: 1 };
-    if (amt === 79)
-        return { plan: exports.SUBSCRIPTION_PLANS.mocks_monthly, periodDays: 30 };
-    if (amt === 99)
+    if (amt === 49)
         return { plan: exports.SUBSCRIPTION_PLANS.notes_monthly, periodDays: 30 };
-    if (amt === 149)
+    if (amt === 99)
         return { plan: exports.SUBSCRIPTION_PLANS.combo_monthly, periodDays: 30 };
-    if (amt === 299)
+    if (amt === 199)
         return { plan: exports.SUBSCRIPTION_PLANS.monthly, periodDays: 30 };
-    if (amt === 399 || amt === 499)
+    if (amt === 299 || amt === 399 || amt === 499)
         return { plan: exports.SUBSCRIPTION_PLANS.lifetime, periodDays: 36500 };
     return { plan: exports.SUBSCRIPTION_PLANS.lifetime, periodDays: 36500 };
 }
@@ -238,7 +236,7 @@ exports.COUPONS = {
         code: 'SAVE50',
         discountType: 'flat',
         value: 50,
-        description: 'Flat ₹50 OFF • Pro Monthly ₹299 → ₹249',
+        description: 'Flat ₹50 OFF • Pro Monthly ₹199 → ₹149',
         active: true,
         allowedPlanIds: ['monthly'],
     },
@@ -246,16 +244,16 @@ exports.COUPONS = {
         code: 'MOCKS49',
         discountType: 'fixed_price',
         value: 49,
-        description: 'Special ₹49 Offer • All Mock Tests Monthly Pass (₹79 → ₹49)',
+        description: 'Special ₹49 Offer • All Mock Tests Monthly Pass',
         active: true,
         allowedPlanIds: ['mocks_monthly'],
     },
 };
 function getCouponPlanMismatchMessage(coupon) {
     if (coupon.allowedPlanIds?.includes('mocks_monthly')) {
-        return `Coupon ${coupon.code} is only valid on the ₹79 All Mock Tests Monthly Pass`;
+        return `Coupon ${coupon.code} is only valid on the ₹49 All Mock Tests Monthly Pass`;
     }
-    return `Coupon ${coupon.code} is only valid on the ₹299 Pro Monthly plan`;
+    return `Coupon ${coupon.code} is only valid on the ₹199 Pro Monthly plan`;
 }
 function isCouponValidForPlan(coupon, planId) {
     if (!coupon.allowedPlanIds || coupon.allowedPlanIds.length === 0)

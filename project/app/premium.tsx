@@ -77,8 +77,8 @@ export const PLANS: PlanTier[] = [
     name: 'Daily PDFs & Chapterwise Mocks',
     durationLabel: '30 Days',
     periodDays: 30,
-    price: 99,
-    originalPrice: 299,
+    price: 49,
+    originalPrice: 149,
     description: 'Daily study notes PDFs & chapterwise mock tests inside the app (30 days)',
   },
   {
@@ -86,8 +86,8 @@ export const PLANS: PlanTier[] = [
     name: 'All Mock Tests Monthly Pass',
     durationLabel: '30 Days',
     periodDays: 30,
-    price: 79,
-    originalPrice: 249,
+    price: 49,
+    originalPrice: 199,
     description: 'All 150+ Full Mock Tests, Topic Tests & Previous Year Papers (30 days)',
   },
   {
@@ -95,8 +95,8 @@ export const PLANS: PlanTier[] = [
     name: 'All Mocks + Daily PDFs',
     durationLabel: '30 Days',
     periodDays: 30,
-    price: 149,
-    originalPrice: 499,
+    price: 99,
+    originalPrice: 299,
     badge: 'Best monthly combo',
     description: 'All 150+ full mocks, topic tests, previous year papers, daily PDFs & chapterwise mocks (30 days)',
   },
@@ -105,8 +105,8 @@ export const PLANS: PlanTier[] = [
     name: 'Pro + Video Lectures',
     durationLabel: '30 Days',
     periodDays: 30,
-    price: 299,
-    originalPrice: 699,
+    price: 199,
+    originalPrice: 499,
     popular: true,
     description: 'Everything in the Combo + Daily Video Lectures & Full Bilingual Explanations (30 days)',
   },
@@ -115,8 +115,8 @@ export const PLANS: PlanTier[] = [
     name: 'Complete Lifetime Pass',
     durationLabel: 'Lifetime',
     periodDays: 36500,
-    price: 399,
-    originalPrice: 999,
+    price: 299,
+    originalPrice: 1499,
     badge: 'Best value',
     bestValue: true,
     description: 'Everything in Pro, forever: All Mocks, Daily PDFs, Video Lectures, UPSC, UPPSC, TGT & PGT',
@@ -1484,7 +1484,7 @@ export default function PremiumScreen() {
           {
             id: 'lifetime',
             name: 'Complete Lifetime Pass',
-            price: 399,
+            price: 299,
             validity: 'Pay once, no renewal',
             tag: 'Best value',
             features: [
@@ -1496,7 +1496,7 @@ export default function PremiumScreen() {
           {
             id: 'monthly',
             name: 'Pro + Video Lectures',
-            price: 299,
+            price: 199,
             validity: '30 days, your current pick',
           },
         ]
@@ -1506,7 +1506,7 @@ export default function PremiumScreen() {
                 {
                   id: 'combo_monthly' as const,
                   name: 'Mocks + Daily PDFs Combo',
-                  price: 149,
+                  price: 99,
                   validity: '30 days',
                   tag: 'Recommended',
                   features: [
@@ -1520,7 +1520,7 @@ export default function PremiumScreen() {
           {
             id: 'monthly',
             name: 'Pro + Video Lectures',
-            price: 299,
+            price: 199,
             validity: '30 days',
             tag: isSubscribed ? 'Recommended' : undefined,
             features: [
@@ -1532,7 +1532,7 @@ export default function PremiumScreen() {
           {
             id: 'lifetime',
             name: 'Complete Lifetime Pass',
-            price: 399,
+            price: 299,
             validity: 'Pay once, no renewal',
             features: [
               'Everything, forever',
@@ -1792,10 +1792,10 @@ export default function PremiumScreen() {
                 >
                   <Text style={{ fontSize: 13.5, color: colors.muted, textDecorationLine: 'underline' }}>
                     {isMonthlyPick
-                      ? 'Continue with ₹299 (30 days) only'
+                      ? 'Continue with ₹199 (30 days) only'
                       : isMocksPick
-                      ? 'Continue with ₹79 All Mocks only'
-                      : 'Continue with ₹99 Daily PDFs only'}
+                      ? 'Continue with ₹49 All Mocks only'
+                      : 'Continue with ₹49 Daily PDFs only'}
                   </Text>
                 </TouchableOpacity>
               </View>

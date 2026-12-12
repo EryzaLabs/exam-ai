@@ -581,7 +581,7 @@ export default function HomeScreen() {
                     seriesName={
                       examMode === 'pgt' || examMode === 'tgt'
                         ? `${currentExamInfo.shortName} Complete Pass 2026`
-                        : `${currentExamInfo.shortName} Plans — Starting ₹79`
+                        : `${currentExamInfo.shortName} Plans — Starting ₹49`
                     }
                     description={currentExamInfo.tagline}
                     originalPrice={activeSeriesOriginal}
@@ -596,14 +596,14 @@ export default function HomeScreen() {
                     ctaLabel={
                       examMode === 'pgt' || examMode === 'tgt'
                         ? undefined
-                        : 'View all plans (from ₹79)'
+                        : 'View all plans (from ₹49)'
                     }
                     onPressUnlock={() => router.push('/premium' as any)}
                     features={[
-                      'All 150+ Full-length CBT mocks (₹79 Mocks Pass)',
-                      'Daily Study PDFs & Chapterwise Mocks (₹99 Notes Pass)',
-                      'Both Mocks + Daily PDFs Combo (₹149 Combo)',
-                      'Video Lectures (₹299 Pro) or Lifetime (₹399)',
+                      'All 150+ Full-length CBT mocks (₹49 Mocks Pass)',
+                      'Daily Study PDFs & Chapterwise Mocks (₹49 Notes Pass)',
+                      'Both Mocks + Daily PDFs Combo (₹99 Combo)',
+                      'Video Lectures (₹199 Pro) or Lifetime (₹299)',
                     ]}
                   />
                 )}
@@ -837,7 +837,7 @@ export default function HomeScreen() {
                     <Pill label="NEW • DAY 1 FREE" variant="accent" />
                   </View>
                   <Text style={{ fontSize: 13, color: colors.muted, lineHeight: 19, marginBottom: 12 }}>
-                    Read Day 1 RTE Act 2009 Notes & attempt the 64-Q Mock FREE — or try yesterday’s UPPCS Prelims 2026 GS-I (150 Qs Solved)! Upgrade starting at ₹79/mo (Mocks), ₹99/mo (Notes), ₹149/mo (Combo), ₹299/mo (+ Video Lectures), or ₹399 Lifetime.
+                    Read Day 1 RTE Act 2009 Notes & attempt the 64-Q Mock FREE — or try yesterday’s UPPCS Prelims 2026 GS-I (150 Qs Solved)! Upgrade starting at ₹49/mo (Mocks), ₹49/mo (Notes), ₹99/mo (Combo), ₹199/mo (+ Video Lectures), or ₹299 Lifetime.
                   </Text>
                   <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
                     <Button
@@ -880,7 +880,7 @@ export default function HomeScreen() {
                       seriesName={
                         examMode === 'pgt' || examMode === 'tgt'
                           ? `${currentExamInfo.shortName} Complete Pass`
-                          : `${currentExamInfo.shortName} Plans — Starting ₹79`
+                          : `${currentExamInfo.shortName} Plans — Starting ₹49`
                       }
                       description="Get complete access to Daily PDFs, full-length mocks, solved previous papers, and video lectures."
                       originalPrice={activeSeriesOriginal}
@@ -895,7 +895,7 @@ export default function HomeScreen() {
                       ctaLabel={
                         examMode === 'pgt' || examMode === 'tgt'
                           ? undefined
-                          : 'View all plans (from ₹79)'
+                          : 'View all plans (from ₹49)'
                       }
                       onPressUnlock={() => router.push('/premium' as any)}
                       features={[

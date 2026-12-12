@@ -251,27 +251,27 @@ export default function DailyNotesScreen() {
                 <Text style={[styles.bannerTitle, { color: colors.text }]}>
                   {isExistingMockSubscriber
                     ? 'Your Existing Mock Pass is Active — Upgrade for Daily PDFs & Video Lectures!'
-                    : 'Unlock All Daily PDFs & Chapterwise Mocks — Starting at ₹99/month'}
+                    : 'Unlock All Daily PDFs & Chapterwise Mocks — Starting at ₹49/month'}
                 </Text>
               </View>
               <Text style={[styles.bannerSub, { color: colors.muted }]}>
                 {isExistingMockSubscriber
                   ? 'Your earlier mock test subscription remains 100% intact. Upgrade below to add Daily Study PDFs, Chapterwise Mocks, or Daily Video Lectures!'
-                  : 'Day 1 RTE Act 2009 PDF is free to preview! Subscribe for ₹99/mo (Daily PDFs + Chapterwise Mocks), ₹149/mo (Both Notes + All Full Mocks), ₹299/mo (+ Daily Video Lectures), or ₹399 Lifetime (Complete App Forever).'}
+                  : 'Day 1 RTE Act 2009 PDF is free to preview! Subscribe for ₹49/mo (Daily PDFs + Chapterwise Mocks), ₹99/mo (Both Notes + All Full Mocks), ₹199/mo (+ Daily Video Lectures), or ₹299 Lifetime (Complete App Forever).'}
               </Text>
               <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10 }}>
                 <Button
-                  title="₹99/mo • Notes & Chapterwise"
+                  title="₹49/mo • Notes & Chapterwise"
                   variant="secondary"
                   onPress={() => router.push({ pathname: '/premium', params: { plan: 'notes_monthly' } } as any)}
                 />
                 <Button
-                  title="₹149/mo • Both Notes + All Mocks"
+                  title="₹99/mo • Both Notes + All Mocks"
                   variant="primary"
                   onPress={() => router.push({ pathname: '/premium', params: { plan: 'combo_monthly' } } as any)}
                 />
                 <Button
-                  title="₹399 • Lifetime Complete App"
+                  title="₹299 • Lifetime Complete App"
                   variant="secondary"
                   onPress={() => router.push({ pathname: '/premium', params: { plan: 'lifetime' } } as any)}
                 />
@@ -303,7 +303,7 @@ export default function DailyNotesScreen() {
                       {entry.isFreePreview ? (
                         <Pill label="FREE PREVIEW" variant="success" />
                       ) : !unlocked ? (
-                        <Pill label="₹99/mo PASS" variant="neutral" />
+                        <Pill label="₹49/mo PASS" variant="neutral" />
                       ) : (
                         <Pill label="UNLOCKED" variant="success" />
                       )}
@@ -377,7 +377,7 @@ export default function DailyNotesScreen() {
                     >
                       {unlocked ? <Play size={14} color="#fff" /> : <Crown size={14} color="#fff" />}
                       <Text style={styles.iconBtnText}>
-                        {unlocked ? 'Start Mock' : 'Unlock ₹99'}
+                        {unlocked ? 'Start Mock' : 'Unlock ₹49'}
                       </Text>
                     </TouchableOpacity>
                   </View>
@@ -433,7 +433,7 @@ export default function DailyNotesScreen() {
                   }}
                 >
                   <Text style={{ color: colors.text, fontSize: 13, fontWeight: '600', flex: 1 }}>
-                    Unlock all Daily PDFs & Chapterwise Mocks for ₹99/mo — or get Both Mocks + PDFs for ₹149/mo!
+                    Unlock all Daily PDFs & Chapterwise Mocks for ₹49/mo — or get Both Mocks + PDFs for ₹99/mo!
                   </Text>
                   <TouchableOpacity
                     style={[styles.iconBtn, { backgroundColor: colors.accent }]}
