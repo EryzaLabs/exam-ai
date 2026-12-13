@@ -60,14 +60,14 @@ def call_llm_batch(api_key: str, batch: list, model: str = "openai/gpt-4o-mini")
         })
 
     prompt = (
-        "You are an expert UPSC/UPESSC exam editor. Each MCQ below currently has a bloated/overlong "
-        "correct option compared to shorter distractors, making the correct answer obvious by length.\n"
-        "For EACH item, rewrite the 4 options so that:\n"
+        "You are an expert UPSC/UPESSC exam editor. Each MCQ below currently has a correct option "
+        "longer than its distractors, making the correct answer obvious by length.\n"
+        "For EACH item, rewrite all 4 options so that:\n"
         "1. The correct option (at `correct_answer` index) keeps the EXACT same factual meaning and stays 100% unambiguously right.\n"
-        "2. All 4 options are concise (~35-80 chars in English), crisp, exam-style, and balanced in length. "
-        "CRITICAL RULE: The correct option (at `correct_answer` index) MUST NOT be the single longest option — "
-        "make at least one plausible distractor 4 to 12 characters LONGER than the correct option.\n"
-        "3. If `options_hindi` is provided (non-null), also rewrite `options_hindi` to match your new English options with balanced Hindi lengths.\n"
+        "2. All 4 options MUST be concise and balanced (~45-75 chars in English). "
+        "Condense the correct option AND expand the 3 distractors with realistic, plausible exam details "
+        "so that AT LEAST TWO distractors are equal to or LONGER than the correct option.\n"
+        "3. If `options_hindi` is provided (non-null), also rewrite `options_hindi` to match your new English options with equally balanced Hindi lengths.\n"
         "4. NEVER change which option index (`correct_answer`) is correct.\n"
         "Return ONLY a valid JSON array of objects with keys: `idx`, `options_english` (4 strings), and `options_hindi` (4 strings or null).\n\n"
         + json.dumps(items_payload, ensure_ascii=False)
@@ -98,8 +98,10 @@ def call_llm_batch(api_key: str, batch: list, model: str = "openai/gpt-4o-mini")
     return []
 
 
-def process_folder(folder: str, api_key: str, max_files: int = 0, workers: int = 8):
+def process_folder(folder: str, api_key: str, start_file: int = 0, max_files: int = 0, workers: int = 12):
     files = sorted(glob.glob(os.path.join(BASE_DIR, "tests_json", folder, "*.json")))
+    if start_file > 0:
+        files = files[start_file:]
     if max_files > 0:
         files = files[:max_files]
 
@@ -163,8 +165,9 @@ def process_folder(folder: str, api_key: str, max_files: int = 0, workers: int =
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--folders", nargs="+", default=["custom_mocks"])
+    parser.add_argument("--start-file", type=int, default=0)
     parser.add_argument("--max-files", type=int, default=0)
-    parser.add_argument("--workers", type=int, default=8)
+    parser.add_argument("--workers", type=int, default=12)
     args = parser.parse_args()
 
     api_key = load_vlm_key()
@@ -172,7 +175,7 @@ def main():
         raise RuntimeError("VLM_API_KEY not found in server/.env")
 
     for folder in args.folders:
-        process_folder(folder, api_key, max_files=args.max_files, workers=args.workers)
+        process_folder(folder, api_key, start_file=args.start_file, max_files=args.max_files, workers=args.workers)
 
 
 if __name__ == "__main__":

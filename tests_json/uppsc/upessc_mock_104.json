@@ -886,10 +886,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "63. कौन सा विकल्प प्रस्तुतकर्ता को एक आभासी प्रस्तुति के दौरान सिस्टम ध्वनि आउटपुट (जैसे, वीडियो क्लिप के अंदर ऑडियो) साझा करने की अनुमति देता है?\nस्क्रीन साझा करने की सेटिंग में 'कंप्यूटर ऑडियो साझा करें' सक्षम करना।",
       "options_hindi": [
-        "ऑप्शन ए",
-        "ऑप्शन बी",
-        "ऑप्शन सी",
-        "ऑप्शन डी"
+        "स्क्रीन शेयर सेटिंग में 'कंप्यूटर ऑडियो साझा करें' सक्षम करना।",
+        "प्रस्तुति उपकरण में ऑडियो साझा करने की सुविधा को सक्रिय करना।",
+        "स्क्रीन शेयर के दौरान ऑडियो साझा करने का विकल्प चुनना।",
+        "प्रस्तुति में सिस्टम ध्वनि शामिल करने के लिए सेटिंग्स को समायोजित करना।"
       ],
       "option_labels": [
         "A",
@@ -903,9 +903,9 @@
       "question_english": "Which option allows a presenter to share system sound output (e.g., audio inside a video clip) during a virtual presentation?\nEnabling ‘Share Computer Audio’ in screen share settings.",
       "options_english": [
         "Enabling ‘Share Computer Audio’ in screen share settings.",
-        "ऑप्शन बी",
-        "ऑप्शन सी",
-        "ऑप्शन डी"
+        "Activating the audio sharing feature in the presentation tool.",
+        "Selecting the option to share audio during the screen share.",
+        "Adjusting settings to include system sound in the presentation."
       ],
       "correct_answer": "a",
       "explanation_english": "Transmitting video clip audio or multimedia content during virtual presentations requires enabling system audio pass-through within screen sharing configurations. Activating this option routes digital audio directly from the computer sound card into the meeting stream, ensuring clear high-fidelity sound playback for remote attendees. Relying on external room microphones to capture speaker playback results in muffled, distorted audio output.",
@@ -974,16 +974,16 @@
       "question_english": "Which major 1958 Parliament Resolution drafted with Nehru's personal involvement articulated India's national commitment to science education and research?",
       "question_hindi": "1958 में नेहरूजी की व्यक्तिगत भागीदारी से तैयार किस प्रमुख संसदीय प्रस्ताव ने विज्ञान शिक्षा और शोध के प्रति भारत की राष्ट्रीय प्रतिबद्धता व्यक्त की?",
       "options_english": [
-        "Macaulay's Minute",
+        "Macaulay's Minute on education policy",
         "Scientific Policy Resolution (SPR), 1958",
-        "Charter Act of 1813",
-        "Industrial Policy of 1991"
+        "Charter Act of 1813 on trade regulation",
+        "Industrial Policy of 1991 for economic reforms"
       ],
       "options_hindi": [
-        "मैकाले का विवरण-पत्र",
+        "मैकाले का शिक्षा नीति पर विवरण-पत्र",
         "वैज्ञानिक नीति संकल्प (Scientific Policy Resolution), 1958",
-        "1813 का चार्टर अधिनियम",
-        "1991 की औद्योगिक नीति"
+        "1813 का चार्टर अधिनियम व्यापार नियमों के लिए",
+        "1991 की औद्योगिक नीति आर्थिक सुधारों के लिए"
       ],
       "correct_answer": "b",
       "explanation_english": "The Scientific Policy Resolution (4 March 1958) pledged to foster, promote, and sustain science and scientific research and train scientific personnel on an adequate scale.",
@@ -1035,15 +1035,15 @@
       "question_hindi": "वंचित छात्रों के लिए 'मानवाधिकार शिक्षा / आत्म-सम्मान' से अंबेडकर का क्या आशय था?",
       "options_english": [
         "Teaching students to accept subordination quietly",
-        "Encouraging fatalism",
-        "Avoiding history and law",
-        "Education must erase internalized inferiority ('slave mentality') and instill fearless self-respect so oppressed youth claim equal citizenship rather than begging for favours"
+        "Encouraging a mindset of fatalism among youth",
+        "Avoiding history and law in the curriculum",
+        "Education should eliminate internalized inferiority and promote self-respect, empowering marginalized youth to claim equal rights"
       ],
       "options_hindi": [
         "छात्रों को चुपचाप अधीनता स्वीकारना सिखाना",
-        "भाग्यवाद को बढ़ावा देना",
-        "इतिहास और विधि से बचना",
-        "शिक्षा को अंतर्निहित हीनभावना ('दास मानसिकता') को मिटाकर निर्भीक आत्म-सम्मान जगाना चाहिए ताकि वंचित युवा दया की भीख न माँगकर समान नागरिकता का दावा करें"
+        "युवाओं में भाग्यवाद का मानसिकता बढ़ावा देना",
+        "पाठ्यक्रम में इतिहास और विधि से बचना",
+        "शिक्षा को अंतर्निहित हीनभावना मिटाकर आत्म-सम्मान बढ़ाना चाहिए, ताकि वंचित युवा समान अधिकार मांग सकें"
       ],
       "correct_answer": "d",
       "explanation_english": "Breaking psychological slavery was as vital to Ambedkar as legal abolition of untouchability (Article 17).",
@@ -1094,15 +1094,15 @@
       "question_english": "What was the Radhakrishnan Commission's recommendation on 'University Finance'?",
       "question_hindi": "'विश्वविद्यालय वित्त' पर राधाकृष्णन आयोग की क्या सिफारिश थी?",
       "options_english": [
-        "Taxing university libraries",
-        "Zero Central funding",
-        "Substantial recurring & non-recurring Central grants via the UGC, State matching support, and exemption of private educational endowments from income tax",
-        "Requiring universities to run purely on student fines"
+        "Taxing university libraries for revenue",
+        "Zero Central funding for higher education",
+        "UGC to provide substantial grants with state support and tax exemptions for private endowments",
+        "Requiring universities to operate solely on student fines"
       ],
       "options_hindi": [
         "विश्वविद्यालय पुस्तकालयों पर कर लगाना",
-        "शून्य केंद्रीय निधि",
-        "UGC के माध्यम से पर्याप्त आवर्ती व अनावर्ती केंद्रीय अनुदान, राज्य अंशदान और निजी शैक्षिक दानों को आयकर से छूट",
+        "उच्च शिक्षा के लिए शून्य केंद्रीय निधि",
+        "UGC को राज्य समर्थन और निजी दानों पर कर छूट के साथ पर्याप्त अनुदान देना",
         "विश्वविद्यालयों को केवल छात्र जुर्माने पर चलाना"
       ],
       "correct_answer": "c",
@@ -1124,16 +1124,16 @@
       "question_english": "Under the Kothari Commission's goal of linking Education to Productivity, which four programmes were emphasized?",
       "question_hindi": "शिक्षा को उत्पादकता से जोड़ने के कोठारी आयोग के लक्ष्य के अंतर्गत किन चार कार्यक्रमों पर बल दिया गया?",
       "options_english": [
-        "Science as a basic component, Work Experience as an integral part of general education, Vocationalization of secondary education, and improvement of Scientific & Agricultural/Technological research",
-        "Focusing exclusively on classical poetry",
-        "Replacing all workshops with rote examinations",
-        "Abolishing laboratories, banning crafts, cutting engineering seats, and removing maths"
+        "Science as a core subject, Work Experience in education, Vocational training for secondary students, and enhancing research in Science and Agriculture",
+        "Focusing exclusively on classical poetry in curriculum",
+        "Replacing all workshops with rote learning methods",
+        "Abolishing labs, banning crafts, reducing engineering seats, and eliminating math courses"
       ],
       "options_hindi": [
-        "विज्ञान को आधारभूत घटक बनाना, सामान्य शिक्षा के अभिन्न अंग के रूप में कार्य-अनुभव (Work Experience), माध्यमिक शिक्षा का व्यवसायीकरण, तथा वैज्ञानिक व कृषि/तकनीकी अनुसंधान में सुधार",
-        "केवल शास्त्रीय कविता पर ध्यान केंद्रित करना",
-        "सभी कार्यशालाओं को रटंत परीक्षाओं से बदलना",
-        "प्रयोगशालाएँ बंद करना, शिल्प पर रोक, इंजीनियरिंग सीटें घटाना और गणित हटाना"
+        "विज्ञान को मुख्य विषय बनाना, शिक्षा में कार्य-अनुभव, माध्यमिक छात्रों के लिए व्यावसायिक प्रशिक्षण, और विज्ञान व कृषि में अनुसंधान को बढ़ावा देना",
+        "पाठ्यक्रम में केवल शास्त्रीय कविता पर ध्यान केंद्रित करना",
+        "सभी कार्यशालाओं को रटंत शिक्षा विधियों से बदलना",
+        "प्रयोगशालाओं को बंद करना, शिल्प पर रोक लगाना, इंजीनियरिंग सीटें घटाना और गणित पाठ्यक्रम समाप्त करना"
       ],
       "correct_answer": "a",
       "explanation_english": "Work Experience was defined as participation in productive work in school, home, workshop, farm, or factory.",
@@ -1154,16 +1154,16 @@
       "question_english": "How was 'Basic Education' later divided into stages in the 1940s–50s (e.g., Nai Talim expansion)?",
       "question_hindi": "1940–50 के दशक में (नई तालीम के विस्तार में) 'बुनियादी शिक्षा' को बाद में किन चरणों में विभाजित किया गया?",
       "options_english": [
-        "Only Primary Class 1–2",
-        "Post-Doctoral Basic only",
-        "Military Basic & Naval Basic",
-        "Pre-Basic (below 7 yrs), Basic (7–14 yrs: Junior Basic I–V & Senior Basic VI–VIII), Post-Basic (14–18 yrs), and Adult/Social Education"
+        "Only Primary Class 1–2 education stages",
+        "Post-Doctoral Basic education framework",
+        "Military Basic and Naval Basic education systems",
+        "Stages include Pre-Basic (under 7), Basic (7–14: Junior Basic I–V & Senior Basic VI–VIII), Post-Basic (14–18), and Adult/Social Education"
       ],
       "options_hindi": [
-        "केवल प्राथमिक कक्षा 1–2",
-        "केवल पोस्ट-डॉक्टोरल बेसिक",
-        "सैन्य बेसिक और नौसैनिक बेसिक",
-        "पूर्व-बुनियादी (7 वर्ष से कम), बुनियादी (7–14 वर्ष: जूनियर व सीनियर बेसिक), उत्तर-बुनियादी (14–18 वर्ष) और प्रौढ़ शिक्षा"
+        "केवल प्राथमिक कक्षा 1–2 की शिक्षा",
+        "पोस्ट-डॉक्टोरल बेसिक शिक्षा ढांचा",
+        "सैन्य बेसिक और नौसैनिक बेसिक शिक्षा प्रणाली",
+        "चरणों में पूर्व-बुनियादी (7 वर्ष से कम), बुनियादी (7–14 वर्ष: जूनियर व सीनियर बेसिक), उत्तर-बुनियादी (14–18 वर्ष) और प्रौढ़/सामाजिक शिक्षा"
       ],
       "correct_answer": "d",
       "explanation_english": "Gandhi expanded Wardha into comprehensive lifelong 'Nai Talim' from Pre-Basic (cradle/pre-school) through Post-Basic.",
@@ -1214,16 +1214,16 @@
       "question_english": "What did J. Krishnamurti mean by 'The Observer is the Observed' in the context of self-knowledge?",
       "question_hindi": "आत्म-ज्ञान के संदर्भ में जे. कृष्णमूर्ति का 'प्रेक्षक ही प्रेक्षित है' (The Observer is the Observed) से क्या आशय था?",
       "options_english": [
-        "There is no separate 'higher ego' standing outside anger or fear to control it",
-        "Teachers and textbooks are identical",
-        "Students should never look at microscopes",
-        "Science experiments are impossible"
+        "There is no separate 'higher ego' outside anger or fear",
+        "Teachers and textbooks are identical in content",
+        "Students should never use microscopes in labs",
+        "Conducting science experiments is deemed impossible"
       ],
       "options_hindi": [
-        "क्रोध या भय से बाहर खड़ा होकर उसे नियंत्रित करने वाला कोई अलग 'अहं' नहीं है",
-        "शिक्षक और पाठ्यपुस्तक एक ही हैं",
-        "छात्रों को कभी सूक्ष्मदर्शी नहीं देखना चाहिए",
-        "विज्ञान प्रयोग असंभव हैं"
+        "क्रोध या भय से बाहर खड़ा कोई अलग 'अहं' नहीं है",
+        "शिक्षक और पाठ्यपुस्तक सामग्री में एक समान हैं",
+        "छात्रों को प्रयोगशालाओं में कभी सूक्ष्मदर्शी का उपयोग नहीं करना चाहिए",
+        "विज्ञान प्रयोगों को असंभव माना जाता है"
       ],
       "correct_answer": "a",
       "explanation_english": "This core psychological insight underpins Krishnamurti's approach to overcoming conflict without artificial willpower suppression.",
@@ -1244,15 +1244,15 @@
       "question_english": "Why did the Rs. 1 lakh annual grant under Clause 43 remain largely unutilized for nearly a decade (1813–1823)?",
       "question_hindi": "खंड 43 के अंतर्गत ₹1 लाख का वार्षिक अनुदान लगभग एक दशक (1813–1823) तक मुख्यतः अप्रयुक्त क्यों रहा?",
       "options_english": [
-        "The entire sum was diverted to Fort William College in London",
+        "The entire sum was diverted to Fort William College",
         "Indian elites boycotted all Company funds until 1823",
-        "The Act left the agency, medium, and method of expenditure undefined, and Court of Directors' 1814 despatch favoured traditional learning over English institutions",
-        "Parliament repealed Clause 43 in 1815 due to the Maratha wars"
+        "The Act did not define expenditure methods, favoring traditional learning over English institutions",
+        "Parliament repealed Clause 43 in 1815 due to ongoing Maratha wars"
       ],
       "options_hindi": [
-        "पूरी राशि लंदन के फ़ोर्ट विलियम कॉलेज को मोड़ दी गई",
+        "पूरी राशि फ़ोर्ट विलियम कॉलेज को मोड़ दी गई",
         "भारतीय अभिजन वर्ग ने 1823 तक कंपनी की सभी निधियों का बहिष्कार किया",
-        "अधिनियम ने व्यय की एजेंसी, माध्यम और पद्धति अपरिभाषित छोड़ी थी, तथा कोर्ट ऑफ़ डायरेक्टर्स के 1814 के पत्र ने पारंपरिक शिक्षा को प्राथमिकता दी",
+        "अधिनियम ने व्यय के तरीकों को स्पष्ट नहीं किया, पारंपरिक शिक्षा को प्राथमिकता दी",
         "मराठा युद्धों के कारण संसद ने 1815 में खंड 43 निरस्त कर दिया"
       ],
       "correct_answer": "c",
@@ -1275,15 +1275,15 @@
       "question_hindi": "जिला स्तर पर 'जिला माध्यमिक शिक्षा अनुश्रवण' व्यवस्था की प्रमुख विशेषता क्या है?",
       "options_english": [
         "Chaired by the local railway station master",
-        "Chaired by the District Magistrate (DM) with CDO and DIOS as Member-Secretary, reviewing Project Alankar, attendance, board preparedness, and Samagra Shiksha works",
-        "Meets once every 10 years",
-        "Reviews only university Ph.D. theses"
+        "Chaired by the District Magistrate (DM) with CDO and DIOS as Member-Secretary, overseeing education projects and attendance",
+        "Meets once every decade to review educational progress",
+        "Reviews only university-level Ph.D. theses and dissertations"
       ],
       "options_hindi": [
         "स्थानीय रेलवे स्टेशन मास्टर की अध्यक्षता में",
-        "जिलाधिकारी (DM) की अध्यक्षता में (CDO और सदस्य-सचिव के रूप में DIOS सहित) प्रोजेक्ट अलंकार, उपस्थिति, बोर्ड परीक्षा तैयारी और समग्र शिक्षा कार्यों की समीक्षा",
-        "हर 10 वर्ष में केवल एक बार बैठक",
-        "केवल विश्वविद्यालय पीएच.डी. शोध प्रबंधों की समीक्षा"
+        "जिलाधिकारी (DM) की अध्यक्षता में (CDO और सदस्य-सचिव DIOS के साथ) शिक्षा परियोजनाओं और उपस्थिति की समीक्षा",
+        "शिक्षा प्रगति की समीक्षा के लिए हर दशक में एक बार बैठक",
+        "केवल विश्वविद्यालय स्तर के पीएच.डी. शोध प्रबंधों की समीक्षा"
       ],
       "correct_answer": "b",
       "explanation_english": "District Magistrate oversight integrates district administration (PWD, Rural Engineering, Treasury) with DIOS execution.",
@@ -1306,13 +1306,13 @@
       "options_english": [
         "Foreign tourist visas",
         "Only military gallantry awards",
-        "NTSE (National Talent Search Examination — started 1963 as NSTS) and NMMS (National Means-cum-Merit Scholarship) academic/portal coordination",
+        "NTSE (National Talent Search Examination) and NMMS (National Means-cum-Merit Scholarship) coordination",
         "Corporate IPO allotments"
       ],
       "options_hindi": [
         "विदेशी पर्यटक वीजा",
         "केवल सैन्य वीरता पुरस्कार",
-        "NTSE (राष्ट्रीय प्रतिभा खोज परीक्षा — 1963 में प्रारंभ) और NMMS (राष्ट्रीय आय एवं योग्यता आधारित छात्रवृत्ति) का शैक्षणिक समन्वय",
+        "NTSE (राष्ट्रीय प्रतिभा खोज परीक्षा) और NMMS (राष्ट्रीय आय एवं योग्यता आधारित छात्रवृत्ति) का समन्वय",
         "कॉर्पोरेट IPO आवंटन"
       ],
       "correct_answer": "c",
@@ -1336,13 +1336,13 @@
       "options_english": [
         "Exempted from all audits and UCs",
         "Routed through private stockbrokers",
-        "E-transfer via PFMS/dedicated bank accounts to SIS and onwards to SMDC accounts, subject to Chartered Accountant statutory audit, CAG audit, and Utilization Certificates (UCs)",
+        "E-transfer via PFMS to SIS and SMDC accounts, with audits and UCs",
         "Cash distribution in envelopes without receipts"
       ],
       "options_hindi": [
         "सभी ऑडिट और UCs से मुक्त",
         "निजी शेयर दलालों के माध्यम से हस्तांतरित",
-        "PFMS/समर्पित बैंक खातों के माध्यम से SIS और आगे SMDC खातों में ई-हस्तांतरण, चार्टर्ड अकाउंटेंट वैधानिक ऑडिट, CAG ऑडिट और उपयोगिता प्रमाण-पत्र (UCs) के अधीन",
+        "PFMS के माध्यम से SIS और SMDC खातों में ई-हस्तांतरण, ऑडिट और UCs के साथ",
         "रसीदों के बिना लिफाफों में नकद वितरण"
       ],
       "correct_answer": "c",
@@ -1365,13 +1365,13 @@
       "question_hindi": "बेसिक शिक्षा निदेशालय (उ.प्र.) के जिला-स्तरीय पदानुक्रम में जिले से विद्यालय तक सटीक प्रशासनिक श्रृंखला क्या है?",
       "options_english": [
         "DIOS -> Tehsildar -> School",
-        "Basic Shiksha Adhikari (BSA) at District -> Block Education Officer (BEO / खंड शिक्षा अधिकारी) at Block -> Nyaya Panchayat / Sankul (ARP/SRG academic support) -> Headmaster/School",
+        "BSA at District -> BEO at Block -> Nyaya Panchayat -> Headmaster/School",
         "Governor -> Village Pradhan -> School",
         "Joint Director -> Manager -> School only"
       ],
       "options_hindi": [
         "DIOS -> तहसीलदार -> विद्यालय",
-        "जिला स्तर पर बेसिक शिक्षा अधिकारी (BSA) -> ब्लॉक स्तर पर खंड शिक्षा अधिकारी (BEO) -> न्याय पंचायत/संकुल (ARP/SRG शैक्षणिक सहयोग) -> प्रधानाध्यापक/विद्यालय",
+        "जिला स्तर पर BSA -> ब्लॉक स्तर पर BEO -> न्याय पंचायत -> प्रधानाध्यापक/विद्यालय",
         "राज्यपाल -> ग्राम प्रधान -> विद्यालय",
         "संयुक्त निदेशक -> प्रबंधक -> विद्यालय"
       ],
@@ -1396,14 +1396,14 @@
       "options_english": [
         "Adopted foreign UK GCSE textbooks exclusively",
         "Dropped Mathematics from Class X",
-        "Replaced all science textbooks with 19th-century manuals",
-        "Adopted NCERT textbooks and curriculum pattern (especially in Science, Mathematics, Commerce, Social Sciences, etc.) to ensure parity with CBSE and national competitive exams (JEE/NEET)"
+        "Replaced all science textbooks with outdated manuals",
+        "Adopted NCERT textbooks and curriculum to ensure parity with CBSE"
       ],
       "options_hindi": [
         "केवल विदेशी UK GCSE पाठ्यपुस्तकें अपनाना",
         "कक्षा X से गणित हटाना",
-        "सभी विज्ञान पाठ्यपुस्तकों को 19वीं सदी के मैनुअल से बदलना",
-        "CBSE और राष्ट्रीय प्रतियोगी परीक्षाओं (JEE/NEET) के साथ समरूपता सुनिश्चित करने हेतु NCERT पाठ्यपुस्तकें व पाठ्यक्रम पैटर्न अपनाना"
+        "सभी विज्ञान पाठ्यपुस्तकों को पुरानी पुस्तकों से बदलना",
+        "CBSE के साथ समरूपता सुनिश्चित करने हेतु NCERT पाठ्यपुस्तकें अपनाना"
       ],
       "correct_answer": "d",
       "explanation_english": "Adopting NCERT books bridged the historical syllabus gap between UP Board students and national entrance tests.",
@@ -1424,13 +1424,13 @@
       "question_english": "At the State level in Uttar Pradesh, which post was created in recent years to bring unified administrative coordination across Basic, Secondary, and Samagra Shiksha?",
       "question_hindi": "हाल के वर्षों में उ.प्र. में बेसिक, माध्यमिक और समग्र शिक्षा के बीच एकीकृत प्रशासनिक समन्वय लाने हेतु राज्य स्तर पर कौन-सा पद सृजित किया गया?",
       "options_english": [
-        "Director General of School Education (महानिदेशक, स्कूल शिक्षा — DGSE), Lucknow",
+        "Director General of School Education (DGSE), Lucknow",
         "Chief Justice of School Education",
         "Governor General of Schools",
         "Inspector General of Universities"
       ],
       "options_hindi": [
-        "महानिदेशक, स्कूल शिक्षा (Director General of School Education - DGSE), लखनऊ",
+        "महानिदेशक, स्कूल शिक्षा (DGSE), लखनऊ",
         "स्कूल शिक्षा के मुख्य न्यायाधीश",
         "विद्यालयों के गवर्नर जनरल",
         "विश्वविद्यालयों के महानिरीक्षक"
@@ -1456,13 +1456,13 @@
       "options_english": [
         "Booking railway freight wagons",
         "Playing video games",
-        "Door-to-door survey registration and tagging of non-literate learners and Volunteer Teachers (VTs), tracking learning progress, and accessing multilingual digital primers",
+        "Door-to-door survey registration and tracking of non-literate learners",
         "Managing hospital pharmacies"
       ],
       "options_hindi": [
         "रेलवे माल डिब्बे बुक करने के लिए",
         "वीडियो गेम खेलने के लिए",
-        "असाक्षर शिक्षार्थियों और स्वयंसेवी शिक्षकों (VTs) का घर-घर सर्वेक्षण पंजीकरण व टैगिंग, अधिगम प्रगति ट्रैकिंग और बहुभाषी डिजिटल प्रवेशिकाओं तक पहुँच",
+        "असाक्षर शिक्षार्थियों का घर-घर सर्वेक्षण पंजीकरण और ट्रैकिंग",
         "अस्पताल फार्मेसी प्रबंधन के लिए"
       ],
       "correct_answer": "c",
@@ -1486,7 +1486,7 @@
       "options_english": [
         "To reduce members from 12 to 1",
         "To shift UPESSC headquarters to New Delhi",
-        "To broaden and relax the eligibility criteria for appointment of the Chairperson",
+        "To broaden and relax eligibility criteria for Chairperson appointment",
         "To abolish the post of Chairperson"
       ],
       "options_hindi": [
@@ -1515,13 +1515,13 @@
       "question_hindi": "हर्से और ब्लैंचर्ड के 'परिस्थितिजन्य नेतृत्व सिद्धांत' (Situational Leadership Theory) में यह कौन तय करता है कि प्रधानाचार्य को कौन-सी शैली (निर्देशन, समझाने, सहभागिता, प्रत्यायोजन) अपनानी चाहिए?",
       "options_english": [
         "The age of the school building",
-        "The 'Readiness / Maturity Level' (competence + commitment) of the individual teacher or team for that specific task",
+        "The 'Readiness Level' of the teacher or team for the task",
         "Always using one rigid authoritarian style for everyone",
         "The Principal's mood on Monday morning"
       ],
       "options_hindi": [
         "स्कूल भवन की आयु",
-        "उस विशिष्ट कार्य के लिए संबंधित शिक्षक या टीम की 'तत्परता / परिपक्वता स्तर'",
+        "शिक्षक या टीम की उस कार्य के लिए 'तत्परता स्तर'",
         "सभी के लिए सदैव एक ही कठोर सत्तावादी शैली का उपयोग",
         "सोमवार सुबह प्रधानाचार्य का मूड"
       ],
@@ -1544,16 +1544,16 @@
       "question_english": "What does 'Instructional Time Protection' by a Principal entail?",
       "question_hindi": "प्रधानाचार्य द्वारा 'शिक्षण समय की रक्षा' (Instructional Time Protection) का क्या अर्थ है?",
       "options_english": [
-        "Replacing all lessons with morning assemblies",
-        "Minimizing unscheduled interruptions, non-academic assemblies, loudspeaker announcements, and mid-day teacher pull-outs so classroom teaching time is maximized",
-        "Cancelling recess breaks",
-        "Extending school hours until midnight"
+        "Replacing lessons with morning assemblies",
+        "Minimizing interruptions, assemblies, and announcements to maximize teaching time",
+        "Cancelling all recess breaks for students",
+        "Extending school hours until midnight every day"
       ],
       "options_hindi": [
-        "सभी पाठों को प्रातःकालीन सभाओं से बदलना",
-        "अनिर्धारित व्यवधानों, गैर-शैक्षणिक सभाओं, लाउडस्पीकर घोषणाओं और कक्षा के बीच शिक्षकों को बाहर बुलाने को न्यूनतम कर कक्षा शिक्षण समय को अधिकतम करना",
-        "मध्यावकाश रद्द करना",
-        "स्कूल के घंटे आधी रात तक बढ़ाना"
+        "पाठों को प्रातःकालीन सभाओं से बदलना",
+        "अनिर्धारित व्यवधानों, सभाओं और घोषणाओं को न्यूनतम कर शिक्षण समय को अधिकतम करना",
+        "छात्रों के लिए सभी मध्यावकाश रद्द करना",
+        "हर दिन स्कूल के घंटे आधी रात तक बढ़ाना"
       ],
       "correct_answer": "b",
       "explanation_english": "Protecting uninterrupted classroom time is one of the simplest, highest-leverage principal practices.",
@@ -1574,16 +1574,16 @@
       "question_english": "What does the 'Organizing' function of a Principal specifically involve?",
       "question_hindi": "प्रधानाचार्य के 'संगठन' (Organizing) कार्य में विशेष रूप से क्या शामिल होता है?",
       "options_english": [
-        "Cancelling the academic calendar",
-        "Establishing formal structures of roles, grouping tasks into departments/committees, assigning qualified staff, allocating resources/timetables, and delegating authority with clear accountability",
-        "Working completely alone without committees or staff",
-        "Writing personal poetry in the office"
+        "Cancelling the academic calendar entirely",
+        "Creating formal structures for roles, tasks, and resource allocation with accountability",
+        "Working independently without any committees or staff support",
+        "Writing personal poetry during office hours without any supervision"
       ],
       "options_hindi": [
-        "शैक्षणिक कैलेंडर रद्द करना",
-        "भूमिकाओं की औपचारिक संरचना बनाना, कार्यों को विभागों/समितियों में बांटना, योग्य स्टाफ को दायित्व देना, संसाधन/समय-सारणी आवंटित करना और स्पष्ट जवाबदेही के साथ अधिकार प्रत्यायोजन करना",
-        "समितियों या स्टाफ के बिना पूरी तरह अकेले काम करना",
-        "कार्यालय में व्यक्तिगत कविता लिखना"
+        "शैक्षणिक कैलेंडर को पूरी तरह से रद्द करना",
+        "भूमिकाओं, कार्यों और संसाधनों के लिए औपचारिक संरचना बनाना और जवाबदेही सुनिश्चित करना",
+        "बिना किसी समिति या स्टाफ के स्वतंत्र रूप से काम करना",
+        "कार्यालय के समय में व्यक्तिगत कविता लिखना, बिना किसी पर्यवेक्षण के"
       ],
       "correct_answer": "b",
       "explanation_english": "Good organization turns strategic plans into smooth, predictable daily school operations.",
@@ -1604,16 +1604,16 @@
       "question_english": "During a classroom observation, what should an effective Principal primarily observe FIRST according to modern pedagogical leadership frameworks?",
       "question_hindi": "आधुनिक शैक्षणिक नेतृत्व ढाँचों के अनुसार, कक्षा अवलोकन के दौरान एक प्रभावी प्रधानाचार्य को सबसे पहले मुख्य रूप से क्या देखना चाहिए?",
       "options_english": [
-        "What STUDENTS are doing, thinking, saying, and learning (student engagement, understanding, equity of participation) alongside how the teacher facilitates it",
-        "Whether all students sit silently like statues with zero questions",
-        "Only whether the blackboard date is written in cursive",
-        "Whether the teacher's shoes are polished"
+        "What STUDENTS are doing, thinking, and learning during class",
+        "Whether all students are sitting silently without asking questions",
+        "Only if the blackboard date is written correctly in cursive",
+        "Whether the teacher's shoes are clean and polished"
       ],
       "options_hindi": [
-        "छात्र क्या कर रहे हैं, क्या सोच रहे हैं, क्या बोल रहे हैं और क्या सीख रहे हैं (छात्र सहभागिता, समझ, समान अवसर) तथा शिक्षक इसे कैसे सुगम बना रहे हैं",
-        "क्या सभी छात्र बिना प्रश्न पूछे मूर्तियों की तरह चुप बैठे हैं",
-        "केवल यह कि श्यामपट्ट पर तिथि कर्सिव में लिखी है या नहीं",
-        "क्या शिक्षक के जूते पॉलिश किए हुए हैं"
+        "कक्षा में छात्र क्या कर रहे हैं, क्या सोच रहे हैं और क्या सीख रहे हैं",
+        "क्या सभी छात्र बिना प्रश्न पूछे चुपचाप बैठे हैं",
+        "केवल यह कि श्यामपट्ट पर तिथि सही ढंग से कर्सिव में लिखी गई है",
+        "क्या शिक्षक के जूते साफ और पॉलिश किए हुए हैं"
       ],
       "correct_answer": "a",
       "explanation_english": "Focusing on 'the learning' rather than solely 'teacher performance' shifts observation from judgment to student impact.",
@@ -1634,16 +1634,16 @@
       "question_english": "What role does 'Controller of Examinations (CoE)' play in an Autonomous College?",
       "question_hindi": "एक स्वायत्त महाविद्यालय में 'परीक्षा नियंत्रक' (Controller of Examinations - CoE) की क्या भूमिका होती है?",
       "options_english": [
-        "Managing college bus routes",
-        "Teaching only 1st-year English",
-        "Managing confidential question-paper setting (external/internal), exam scheduling, evaluation/moderation, timely result declaration, and grade-sheet security under the Principal's overall supervision",
-        "Auditing canteen bills"
+        "Managing college bus routes efficiently",
+        "Teaching English only to first-year students",
+        "Overseeing question-paper setting, exam scheduling, and result declaration under supervision",
+        "Conducting audits of canteen bills for financial accuracy"
       ],
       "options_hindi": [
-        "कॉलेज बस मार्गों का प्रबंधन करना",
-        "केवल प्रथम वर्ष की अंग्रेजी पढ़ाना",
-        "प्राचार्य के समग्र पर्यवेक्षण में गोपनीय प्रश्नपत्र निर्माण, परीक्षा समय-सारणी, मूल्यांकन/मॉडरेशन, समयबद्ध परिणाम घोषणा और अंकपत्र सुरक्षा का प्रबंधन करना",
-        "कैंटीन बिलों का ऑडिट करना"
+        "कॉलेज बस मार्गों का कुशल प्रबंधन करना",
+        "केवल प्रथम वर्ष के छात्रों को अंग्रेजी पढ़ाना",
+        "प्राचार्य के पर्यवेक्षण में प्रश्नपत्र निर्माण, परीक्षा समय-सारणी और परिणाम घोषणा का प्रबंधन करना",
+        "वित्तीय सटीकता के लिए कैंटीन बिलों का ऑडिट करना"
       ],
       "correct_answer": "c",
       "explanation_english": "Autonomous colleges maintain strict separation between teaching and confidential exam-cell operations.",
@@ -1665,15 +1665,15 @@
       "question_hindi": "निरंतर व्यवधानों के बीच 'समय प्रबंधन' (Eisenhower Matrix) करने वाले प्रधानाचार्य के लिए कौन-सा कौशल सर्वाधिक महत्वपूर्ण है?",
       "options_english": [
         "Never using a daily schedule or calendar",
-        "Treating every trivial interruption as a top emergency",
-        "Locking the office door all day every day",
-        "Distinguishing 'Important & Urgent' crises from 'Important & Not Urgent' strategic work (instructional coaching, planning)—scheduling protected blocks for Quadrant II rather than drowning in Quadrant I/III busywork"
+        "Treating every minor interruption as a major emergency",
+        "Locking the office door throughout the day",
+        "Distinguishing between 'Important & Urgent' and 'Important & Not Urgent' tasks for effective time management"
       ],
       "options_hindi": [
         "दैनिक अनुसूची या कैलेंडर का कभी उपयोग न करना",
-        "हर तुच्छ व्यवधान को शीर्ष आपातकाल मानना",
-        "प्रतिदिन पूरे दिन कार्यालय का दरवाजा बंद रखना",
-        "'महत्वपूर्ण व अत्यावश्यक' संकटों से 'महत्वपूर्ण किंतु गैर-अत्यावश्यक' रणनीतिक कार्य (शैक्षणिक कोचिंग, नियोजन) को अलग करना—चतुर्थांश II के लिए सुरक्षित समय निर्धारित करना"
+        "हर छोटे व्यवधान को बड़े आपातकाल के रूप में मानना",
+        "पूरे दिन कार्यालय का दरवाजा बंद रखना",
+        "'महत्वपूर्ण एवं अत्यावश्यक' और 'महत्वपूर्ण किंतु गैर-अत्यावश्यक' कार्यों के बीच अंतर करना"
       ],
       "correct_answer": "d",
       "explanation_english": "Quadrant II focus (Stephen Covey / Eisenhower) separates proactive pedagogical leaders from perpetually stressed crisis-chasers.",
@@ -1693,16 +1693,16 @@
       "question_english": "Which foundational numeracy skill is expected by the end of Grade 2 under NIPUN Lakshya?",
       "question_hindi": "निपुण लक्ष्य के अंतर्गत कक्षा 2 के अंत तक कौन-सा बुनियादी संख्याज्ञान कौशल अपेक्षित है?",
       "options_english": [
-        "Only count up to 5",
-        "Compute corporate GST returns",
-        "Solve differential calculus equations",
-        "Read and write numbers up to 999, perform addition and subtraction up to 99 (two-digit), and solve simple daily-life word problems"
+        "Only counting up to 5",
+        "Calculating corporate GST returns accurately",
+        "Solving complex differential calculus equations",
+        "Reading and writing numbers up to 999, adding and subtracting two-digit numbers, and solving basic word problems"
       ],
       "options_hindi": [
         "केवल 5 तक गिनती करना",
-        "कॉर्पोरेट GST रिटर्न की गणना करना",
-        "अवकलन कलन समीकरण हल करना",
-        "999 तक की संख्याएं पढ़ना और लिखना, 99 तक (दो-अंकीय) जोड़ और घटाव करना, और सरल दैनिक जीवन के शाब्दिक प्रश्न हल करना"
+        "कॉर्पोरेट GST रिटर्न की सटीक गणना करना",
+        "जटिल अवकलन कलन समीकरण हल करना",
+        "999 तक की संख्याएं पढ़ना और लिखना, दो-अंकीय जोड़ और घटाव करना, और सरल शाब्दिक प्रश्न हल करना"
       ],
       "correct_answer": "d",
       "explanation_english": "NIPUN Lakshya progresses systematically: Grade 1 (numbers up to 99, single-digit +/-), Grade 2 (up to 999, 2-digit +/-), Grade 3 (up to 9999, simple multiplication/division).",
@@ -1722,16 +1722,16 @@
       "question_english": "Why are Sanskrit Vidyalaya teachers and Principals also included in UP's teacher award framework?",
       "question_hindi": "यूपी के शिक्षक पुरस्कार ढांचे में संस्कृत विद्यालय के शिक्षकों और प्रधानाचार्यों को भी क्यों शामिल किया गया है?",
       "options_english": [
-        "Only for foreign tourists",
-        "To promote classical Sanskrit language preservation, Indian Knowledge Systems (IKS), and parity of esteem for Sanskrit educators alongside modern secondary schools",
-        "To close Sanskrit schools",
-        "Because Sanskrit has no grammar"
+        "Only for foreign tourists visiting India",
+        "To promote the preservation of classical Sanskrit and respect for its educators",
+        "To close down all Sanskrit schools across the state",
+        "Because Sanskrit language is believed to have no grammar rules"
       ],
       "options_hindi": [
-        "केवल विदेशी पर्यटकों के लिए",
-        "शास्त्रीय संस्कृत भाषा संरक्षण, भारतीय ज्ञान प्रणाली (IKS) और आधुनिक माध्यमिक विद्यालयों के साथ संस्कृत शिक्षकों के लिए सम्मान की समानता को बढ़ावा देने हेतु",
-        "संस्कृत विद्यालयों को बंद करने के लिए",
-        "क्योंकि संस्कृत में कोई व्याकरण नहीं है"
+        "केवल भारत आने वाले विदेशी पर्यटकों के लिए",
+        "शास्त्रीय संस्कृत के संरक्षण और इसके शिक्षकों के प्रति सम्मान को बढ़ावा देने हेतु",
+        "राज्य में सभी संस्कृत विद्यालयों को बंद करने के लिए",
+        "क्योंकि संस्कृत भाषा में कोई व्याकरण नियम नहीं है ऐसा माना जाता है"
       ],
       "correct_answer": "b",
       "explanation_english": "Recognizing Sanskrit educators aligns with NEP 2020's promotion of classical languages and Indian Knowledge Systems.",
@@ -1751,16 +1751,16 @@
       "question_english": "What is 'Component / Scheme Mapping' in PFMS when booking school expenditure?",
       "question_hindi": "विद्यालय व्यय दर्ज करते समय PFMS में 'घटक / योजना मैपिंग' (Component Mapping) क्या है?",
       "options_english": [
-        "Leaving component blank",
-        "Booking Sports bills under Mid-Day Meal",
-        "Picking any random component code",
-        "Selecting the exact approved scheme component code (e.g., Composite School Grant, Sports Grant, Youth & Eco-Club, Science Lab) so expenditure aligns strictly with PAB-sanctioned heads"
+        "Leaving the component field blank during booking",
+        "Booking sports-related expenses under the Mid-Day Meal category",
+        "Selecting any random component code without checking",
+        "Choosing the correct approved scheme component code to ensure proper expenditure alignment"
       ],
       "options_hindi": [
-        "घटक खाली छोड़ना",
-        "मध्याह्न भोजन के तहत खेल बिल दर्ज करना",
-        "कोई भी यादृच्छिक घटक कोड चुनना",
-        "ठीक अनुमोदित योजना घटक कोड (जैसे कंपोजिट स्कूल ग्रांट, खेल अनुदान, यूथ एवं इको-क्लब, विज्ञान लैब) का चयन करना ताकि व्यय सख्ती से PAB-स्वीकृत मदों के अनुरूप रहे"
+        "बुकिंग के दौरान घटक क्षेत्र को खाली छोड़ना",
+        "खेल से संबंधित खर्चों को मध्याह्न भोजन श्रेणी के तहत दर्ज करना",
+        "बिना जांच किए कोई भी यादृच्छिक घटक कोड चुनना",
+        "सही अनुमोदित योजना घटक कोड का चयन करना ताकि व्यय का सही अनुरूप सुनिश्चित हो"
       ],
       "correct_answer": "d",
       "explanation_english": "Accurate component-wise booking generates clean Utilization Certificates automatically.",
@@ -1781,15 +1781,15 @@
       "question_hindi": "RTE धारा 4 / शारदा कार्यक्रम के अंतर्गत मुख्यधारा में लाए गए OOSC को दिए जाने वाले 'विशेष प्रशिक्षण (Special Training)' की अवधि क्या है?",
       "options_english": [
         "10 years before entering Class 1",
-        "Typically 3 months to 2 years (most commonly 9-month / condensed bridge modules) depending on the child's learning gap",
-        "2 days only",
-        "No training is given"
+        "Typically 3 months to 2 years based on learning gaps",
+        "Only 2 days of training provided for all students",
+        "No training is provided to any child at all"
       ],
       "options_hindi": [
         "कक्षा 1 में प्रवेश से पहले 10 वर्ष",
-        "बच्चे के सीखने के अंतर के आधार पर सामान्यतः 3 माह से 2 वर्ष",
-        "केवल 2 दिन",
-        "कोई प्रशिक्षण नहीं दिया जाता"
+        "सीखने के अंतर के आधार पर सामान्यतः 3 माह से 2 वर्ष",
+        "सभी छात्रों के लिए केवल 2 दिन का प्रशिक्षण",
+        "किसी भी बच्चे को प्रशिक्षण नहीं दिया जाता"
       ],
       "correct_answer": "b",
       "explanation_english": "Depending on age and baseline assessment, Special Training lasts 3 months to 2 years using condensed bridge curricula (e.g., Fulwari / Sharda modules).",
@@ -1809,16 +1809,16 @@
       "question_english": "What is the etiquette and statutory respect expected when singing the 'National Anthem (Jana Gana Mana)' at the end of Morning Assembly?",
       "question_hindi": "प्रातःकालीन सभा के अंत में 'राष्ट्रगान (जन गण मन)' गाते समय क्या शिष्टाचार और वैधानिक सम्मान अपेक्षित होता है?",
       "options_english": [
-        "Standing at attention respectfully in ~52 seconds (with appropriate sensitivity/accommodations for CWSN mobility-impaired students), singing clearly in unison",
-        "Walking around and talking during the anthem",
-        "Singing in 10 seconds at triple speed",
-        "Skipping the National Anthem completely"
+        "Standing at attention respectfully in ~52 seconds, singing clearly",
+        "Walking around and talking during the anthem is inappropriate",
+        "Singing at triple speed in just 10 seconds is not allowed",
+        "Skipping the National Anthem is against assembly protocol"
       ],
       "options_hindi": [
-        "लगभग 52 सेकंड में सम्मानपूर्वक सावधान मुद्रा में खड़े होकर (CWSN गतिशीलता-बाधित छात्रों हेतु उचित संवेदनशीलता सहित) एक स्वर में स्पष्ट गायन",
-        "राष्ट्रगान के दौरान घूमना और बातें करना",
-        "तिगुनी गति से 10 सेकंड में गाना",
-        "राष्ट्रगान को पूरी तरह छोड़ देना"
+        "लगभग 52 सेकंड में सम्मानपूर्वक सावधान मुद्रा में खड़े होकर गाना",
+        "राष्ट्रगान के दौरान घूमना और बातें करना अनुचित है",
+        "10 सेकंड में तिगुनी गति से गाना अनुमत नहीं है",
+        "राष्ट्रगान को छोड़ना सभा के नियमों के खिलाफ है"
       ],
       "correct_answer": "a",
       "explanation_english": "Respectful rendition fosters national unity and civic pride.",
@@ -1838,16 +1838,16 @@
       "question_english": "Which digital check prevents 'fake/ghost enrolment' during School Chalo Abhiyan?",
       "question_hindi": "स्कूल चलो अभियान के दौरान कौन-सी डिजिटल जांच 'फर्जी/घोस्ट नामांकन' को रोकती है?",
       "options_english": [
-        "Registering the same child in 5 schools simultaneously",
-        "Disabling UDISE+",
-        "Student Aadhaar verification, APAAR ID / UDISE+ PEN (Permanent Education Number), and Prerna DBT deduplication",
-        "Accepting verbal names without father's/mother's details"
+        "Registering the same child in 5 schools is not allowed",
+        "Disabling UDISE+ can lead to enrollment issues",
+        "Student Aadhaar verification and UDISE+ PEN prevent fraud",
+        "Accepting names without parental details is not permitted"
       ],
       "options_hindi": [
-        "एक ही बच्चे को एक साथ 5 विद्यालयों में पंजीकृत करना",
-        "UDISE+ को अक्षम करना",
-        "छात्र आधार सत्यापन, APAAR ID / UDISE+ PEN (स्थायी शिक्षा संख्या), और प्रेरणा DBT डी-डुप्लीकेशन",
-        "माता-पिता के विवरण के बिना मौखिक नाम स्वीकार करना"
+        "एक ही बच्चे को 5 विद्यालयों में पंजीकृत करना अनुमति नहीं है",
+        "UDISE+ को अक्षम करना पंजीकरण में समस्याएँ उत्पन्न कर सकता है",
+        "छात्र आधार सत्यापन और UDISE+ PEN धोखाधड़ी को रोकते हैं",
+        "माता-पिता के विवरण के बिना नाम स्वीकार करना अनुमति नहीं है"
       ],
       "correct_answer": "c",
       "explanation_english": "PEN/APAAR and Aadhaar-authenticated Prerna DBT ensure every enrolled child is genuine and avoid duplicate counting across schools.",
@@ -1868,15 +1868,15 @@
       "question_hindi": "उ.प्र. ज्येष्ठता नियमावली, 1991 के नियम 8 के अंतर्गत जब नियुक्तियाँ पदोन्नति और सीधी भर्ती दोनों द्वारा होती हैं, तो ज्येष्ठता कैसे निर्धारित होती है?",
       "options_english": [
         "Promotees always rank below all direct recruits",
-        "Determined by lottery",
-        "Direct recruits always rank below all promotees of the next 10 years",
-        "Based on the 'Year of Recruitment' and substantive appointment order, interleaving promotees and direct recruits of the same recruitment year cyclically in proportion to their respective quotas (Rota-Quota)"
+        "Seniority is determined by a random lottery system",
+        "Direct recruits rank below promotees for the next decade",
+        "Based on 'Year of Recruitment' and appointment order, interleaved"
       ],
       "options_hindi": [
         "पदोन्नत सदैव सभी सीधी भर्ती वालों से कनिष्ठ रहते हैं",
-        "लॉटरी से तय होती है",
-        "सीधी भर्ती वाले सदैव अगले 10 वर्षों के पदोन्नतों से कनिष्ठ रहते हैं",
-        "'भर्ती वर्ष' और मौलिक नियुक्ति आदेश के आधार पर, एक ही भर्ती वर्ष के पदोन्नत कर्मियों और सीधी भर्ती वालों को उनके संबंधित कोटे के अनुपात में चक्रीय रूप से (Rota-Quota) अंतर्ग्रथित करके"
+        "सीनियॉरिटी एक यादृच्छिक लॉटरी प्रणाली द्वारा तय होती है",
+        "सीधी भर्ती वाले अगले दशक के पदोन्नतों से कनिष्ठ रहते हैं",
+        "'भर्ती वर्ष' और नियुक्ति आदेश के आधार पर अंतर्ग्रथित किया जाता है"
       ],
       "correct_answer": "d",
       "explanation_english": "Rule 8 prevents either direct recruits or promotees from cornering seniority unfairly when one stream's process is delayed.",
@@ -1897,15 +1897,15 @@
       "question_hindi": "मध्याह्न भोजन नियम, 2015 (NFSA के अंतर्गत) के तहत पात्र बच्चों को 'खाद्य सुरक्षा भत्ता (FSA)' कब देय होता है?",
       "options_english": [
         "Only during summer vacation without exception",
-        "If the school fails to provide cooked mid-day meal for 3 consecutive school days or 5 days in a month due to non-availability of foodgrains/fuel/cook",
-        "Whenever a student scores 100% in Maths",
-        "When a school refuses to buy textbooks"
+        "If school fails to provide meals for 3 days or 5 in a month",
+        "Whenever a student scores 100% in any subject",
+        "When a school refuses to purchase necessary textbooks"
       ],
       "options_hindi": [
         "केवल ग्रीष्मावकाश के दौरान बिना किसी अपवाद के",
-        "यदि विद्यालय खाद्यान्न/ईंधन/रसोइये की अनुपलब्धता के कारण लगातार 3 विद्यालय दिवसों या एक माह में 5 दिनों तक पका हुआ भोजन देने में विफल रहता है",
-        "जब कोई छात्र गणित में 100% अंक लाए",
-        "जब विद्यालय पाठ्यपुस्तकें खरीदने से मना करे"
+        "यदि विद्यालय 3 दिनों या एक माह में 5 दिनों तक भोजन नहीं देता है",
+        "जब कोई छात्र किसी विषय में 100% अंक लाए",
+        "जब विद्यालय आवश्यक पाठ्यपुस्तकें खरीदने से मना करे"
       ],
       "correct_answer": "b",
       "explanation_english": "NFSA Mid-Day Meal Rules mandate payment of Food Security Allowance (foodgrain quantity + cooking cost equivalent) by the 15th of the succeeding month if meals lapse beyond threshold days.",
@@ -1925,16 +1925,16 @@
       "question_english": "What is 'Statutory Examination Fee' pass-through accounting in UPMSP / University-affiliated colleges?",
       "question_hindi": "UPMSP / विश्वविद्यालय-संबद्ध महाविद्यालयों में 'वैधानिक परीक्षा शुल्क' पास-थ्रू लेखांकन क्या है?",
       "options_english": [
-        "Exam fees are never remitted",
-        "Exam fees collected from students strictly at Board/University-notified rates must be remitted in full via challan/online to UPMSP/University within deadlines—not retained by the college",
-        "College keeps 90% of Board exam fees",
-        "College charges 5x Board fee"
+        "Exam fees are never remitted by the colleges",
+        "Fees collected must be remitted fully to UPMSP/University",
+        "Colleges retain 90% of the Board exam fees collected",
+        "Colleges charge students 5 times the Board exam fee"
       ],
       "options_hindi": [
-        "परीक्षा शुल्क कभी प्रेषित नहीं होता",
-        "बोर्ड/विश्वविद्यालय द्वारा अधिसूचित दरों पर छात्रों से एकत्रित परीक्षा शुल्क समय-सीमा के भीतर चालान/ऑनलाइन द्वारा पूर्णतः UPMSP/विश्वविद्यालय को प्रेषित किया जाना चाहिए—कॉलेज द्वारा रोका नहीं जा सकता",
-        "कॉलेज 90% बोर्ड परीक्षा शुल्क रख लेता है",
-        "कॉलेज 5 गुना बोर्ड शुल्क लेता है"
+        "कॉलेज परीक्षा शुल्क कभी प्रेषित नहीं करते",
+        "एकत्रित शुल्क को पूर्णतः UPMSP/विश्वविद्यालय को प्रेषित करना चाहिए",
+        "कॉलेज 90% बोर्ड परीक्षा शुल्क रख लेते हैं",
+        "कॉलेज छात्रों से बोर्ड परीक्षा शुल्क 5 गुना लेते हैं"
       ],
       "correct_answer": "b",
       "explanation_english": "Retaining or overcharging Board/University exam fees attracts strict disaffiliation action.",
@@ -1954,16 +1954,16 @@
       "question_english": "In the UP Budget Process, what are 'B.E. (Budget Estimates)', 'R.E. (Revised Estimates)', and 'Actuals'?",
       "question_hindi": "उ.प्र. बजट प्रक्रिया में 'B.E. (बजट अनुमान)', 'R.E. (संशोधित अनुमान)' और 'Actuals (वास्तविक आंकड़े)' क्या हैं?",
       "options_english": [
-        "Bachelor of Engineering grades",
-        "Three types of student exams",
-        "Three types of bank cheques",
-        "Three-column standard budget presentation: Previous Year's Actuals, Current Year's B.E. & R.E. (mid-year mid-course update around Oct–Nov), and Next Year's proposed B.E."
+        "Bachelor of Engineering grades are not relevant here",
+        "Three types of student exams are not applicable",
+        "Three types of bank cheques are unrelated to budgeting",
+        "Three-column budget presentation: Previous Actuals, Current B.E. & R.E."
       ],
       "options_hindi": [
-        "बैचलर ऑफ इंजीनियरिंग ग्रेड",
-        "तीन प्रकार की छात्र परीक्षाएँ",
-        "तीन प्रकार के बैंक चेक",
-        "तीन-स्तंभ मानक बजट प्रस्तुति: पिछले वर्ष के वास्तविक आंकड़े (Actuals), चालू वर्ष के B.E. व R.E. (अक्टूबर–नवंबर के मध्य-सत्र अद्यतन), और आगामी वर्ष का प्रस्तावित B.E."
+        "बैचलर ऑफ इंजीनियरिंग ग्रेड यहाँ प्रासंगिक नहीं हैं",
+        "छात्र परीक्षाओं के तीन प्रकार लागू नहीं हैं",
+        "बैंक चेक के तीन प्रकार बजट से संबंधित नहीं हैं",
+        "तीन-स्तंभ बजट प्रस्तुति: पिछले वास्तविक आंकड़े, चालू B.E. और R.E."
       ],
       "correct_answer": "d",
       "explanation_english": "R.E. allows institutions to surrender anticipated savings or request supplementary funds mid-year.",
@@ -1983,16 +1983,16 @@
       "question_english": "Under UP Leave Rules, what is 'Prefixing and Suffixing' holidays to regular leave?",
       "question_hindi": "उ.प्र. अवकाश नियमों के अंतर्गत नियमित अवकाश के साथ अवकाशों का 'प्रिफिक्सिंग और सफिक्सिंग' (Prefixing & Suffixing) क्या है?",
       "options_english": [
-        "Converting holidays into working days",
-        "Permitting Sunday/gazetted holidays immediately preceding (prefix) or following (suffix) sanctioned leave (with permission) so those holidays are NOT counted against the leave account",
-        "Counting Sundays twice as penalty",
-        "Forbidding employees from taking leave near weekends"
+        "Converting holidays into working days is not allowed",
+        "Permitting holidays immediately before or after sanctioned leave",
+        "Counting Sundays twice as a penalty is not permitted",
+        "Forbidding leave near weekends is against employee rights"
       ],
       "options_hindi": [
-        "अवकाशों को कार्य दिवस में बदलना",
-        "स्वीकृत अवकाश के ठीक पहले (Prefix) या ठीक बाद (Suffix) पड़ने वाले रविवार/राजपत्रित अवकाश को अनुमति सहित जोड़ना ताकि वे दिन अवकाश खाते से न कटें",
-        "दंड के रूप में रविवार की दोहरी गिनती",
-        "सप्ताहांत के पास अवकाश लेने पर रोक"
+        "अवकाशों को कार्य दिवस में बदलना अनुमति नहीं है",
+        "स्वीकृत अवकाश के ठीक पहले या बाद में छुट्टियों की अनुमति",
+        "दंड के रूप में रविवार की दोहरी गिनती अनुमति नहीं है",
+        "सप्ताहांत के पास अवकाश लेने पर रोक कर्मचारी अधिकारों के खिलाफ है"
       ],
       "correct_answer": "b",
       "explanation_english": "However, holidays falling IN BETWEEN two days of Earned/Medical leave generally count as part of the leave (unlike CL).",
@@ -2012,16 +2012,16 @@
       "question_english": "What is 'PfmsKnowYourPayments' / 'Track NSP Payment' used for in scholarship administration?",
       "question_hindi": "छात्रवृत्ति प्रशासन में 'PFMS Know Your Payments' / 'Track NSP Payment' का उपयोग किसलिए किया जाता है?",
       "options_english": [
-        "Allowing students and institutional nodal officers to track sanction status, PFMS validation, and bank credit/failure reasons transparently",
-        "Editing student Board exam marks",
-        "Downloading GeM tenders",
-        "Applying for teacher transfers"
+        "Track sanction status, PFMS validation, and bank credit reasons",
+        "Editing student Board exam marks for accuracy and fairness",
+        "Downloading GeM tenders for procurement processes",
+        "Applying for teacher transfers within the state education system"
       ],
       "options_hindi": [
-        "छात्रों और संस्थागत नोडल अधिकारियों को स्वीकृति स्थिति, PFMS सत्यापन और बैंक क्रेडिट/विफलता कारणों को पारदर्शी रूप से ट्रैक करने की अनुमति देना",
-        "छात्र के बोर्ड परीक्षा अंकों को संपादित करना",
-        "GeM निविदाएं डाउनलोड करना",
-        "शिक्षक स्थानांतरण के लिए आवेदन करना"
+        "स्वीकृति स्थिति, PFMS सत्यापन और बैंक क्रेडिट कारणों को ट्रैक करना",
+        "सटीकता और निष्पक्षता के लिए छात्र के बोर्ड परीक्षा अंकों को संपादित करना",
+        "खरीद प्रक्रियाओं के लिए GeM निविदाएं डाउनलोड करना",
+        "राज्य शिक्षा प्रणाली में शिक्षक स्थानांतरण के लिए आवेदन करना"
       ],
       "correct_answer": "a",
       "explanation_english": "PFMS provides public payment tracking so students can check whether funds are pending at District/State level, under PFMS processing, or failed due to account issues.",
@@ -2041,16 +2041,16 @@
       "question_english": "Which elements should appear in a teacher's Weekly Syllabus Plan template?",
       "question_hindi": "शिक्षक के साप्ताहिक पाठ्यक्रम योजना प्रारूप में कौन-से तत्व शामिल होने चाहिए?",
       "options_english": [
-        "Only Holiday List",
-        "Only Teacher's Name and Signature",
-        "Week Dates, Chapter/Unit Name, Target Learning Outcomes (LOs), Day-wise Sub-topics/Activities, TLM/ICT needed, Homework, and Weekly Formative Check/Remedial Note",
-        "Only Student Roll Numbers"
+        "Only the list of holidays for the academic year",
+        "Only the teacher's name and signature for verification",
+        "Week Dates, Chapter/Unit Name, Learning Outcomes, Activities, and Homework",
+        "Only student roll numbers for attendance tracking purposes"
       ],
       "options_hindi": [
-        "केवल अवकाश सूची",
-        "केवल शिक्षक का नाम और हस्ताक्षर",
-        "सप्ताह की तिथियाँ, अध्याय/इकाई नाम, लक्षित अधिगम प्रतिफल (LOs), दिन-वार उप-विषय/गतिविधियाँ, आवश्यक TLM/ICT, गृहकार्य, और साप्ताहिक आकलन/उपचार टिप्पणी",
-        "केवल छात्र अनुक्रमांक"
+        "केवल शैक्षणिक वर्ष के लिए अवकाशों की सूची",
+        "केवल शिक्षक का नाम और हस्ताक्षर सत्यापन के लिए",
+        "सप्ताह की तिथियाँ, अध्याय/इकाई नाम, अधिगम प्रतिफल, गतिविधियाँ, और गृहकार्य",
+        "केवल उपस्थिति ट्रैकिंग के लिए छात्र अनुक्रमांक"
       ],
       "correct_answer": "c",
       "explanation_english": "Including TLM and assessment in the weekly plan guarantees preparedness ahead of Monday morning.",
@@ -2099,16 +2099,16 @@
       "question_english": "How many hours of Regular Activities and Special Camping must an NSS volunteer complete over two consecutive years to qualify for the NSS Certificate?",
       "question_hindi": "NSS प्रमाणपत्र के लिए अर्हता प्राप्त करने हेतु एक NSS स्वयंसेवक को लगातार दो वर्षों में कितनी अवधि की नियमित गतिविधियां और विशेष शिविर पूरा करना होता है?",
       "options_english": [
-        "240 hours of Regular Activities (120 hours/year) + 1 Special Camp of 7 days' duration",
-        "Only attending a 1-day seminar",
-        "1,000 hours in 1 month",
-        "20 hours total without any camp"
+        "240 hours of Regular Activities and 1 Special Camp of 7 days",
+        "Only attending a 1-day seminar without any practical work",
+        "1,000 hours of service in a single month for certification",
+        "20 hours of community service without any camping requirement"
       ],
       "options_hindi": [
-        "240 घंटे की नियमित गतिविधियां (120 घंटे/वर्ष) + 7 दिनों का 1 विशेष शिविर",
-        "केवल 1-दिवसीय सेमिनार में भाग लेना",
-        "1 माह में 1,000 घंटे",
-        "बिना किसी शिविर के कुल 20 घंटे"
+        "240 घंटे की नियमित गतिविधियाँ और 7 दिनों का 1 विशेष शिविर",
+        "केवल 1-दिवसीय सेमिनार में भाग लेना बिना किसी व्यावहारिक कार्य के",
+        "प्रमाणन के लिए एक माह में 1,000 घंटे सेवा",
+        "बिना किसी शिविर की आवश्यकता के 20 घंटे सामुदायिक सेवा"
       ],
       "correct_answer": "a",
       "explanation_english": "Per the NSS Manual, an NSS volunteer must log 120 hours per year (240 hours over 2 years) under Regular Activities plus one 7-day Special Camp.",
@@ -2129,15 +2129,15 @@
       "question_hindi": "उच्च शिक्षा डेटा संग्रह में 'AISHE' का पूर्ण रूप क्या है, और इसका प्रमुख आउटपुट क्या है?",
       "options_english": [
         "Association of Indian Science & History Educators",
-        "All India Survey on Higher Education (conducted by MoE)",
-        "All India School Health Evaluation",
-        "Automated Income System for Higher Employees"
+        "All India Survey on Higher Education conducted by the Ministry of Education",
+        "All India School Health Evaluation for student health metrics",
+        "Automated Income System for Higher Education Employees"
       ],
       "options_hindi": [
         "एसोसिएशन ऑफ इंडियन साइंस एंड हिस्ट्री एजुकेटर्स",
-        "अखिल भारतीय उच्च शिक्षा सर्वेक्षण (शिक्षा मंत्रालय द्वारा संचालित)",
-        "अखिल भारतीय विद्यालय स्वास्थ्य मूल्यांकन",
-        "उच्च कर्मचारियों हेतु स्वचालित आय प्रणाली"
+        "शिक्षा मंत्रालय द्वारा संचालित अखिल भारतीय उच्च शिक्षा सर्वेक्षण",
+        "छात्र स्वास्थ्य मैट्रिक्स के लिए अखिल भारतीय विद्यालय स्वास्थ्य मूल्यांकन",
+        "उच्च शिक्षा कर्मचारियों के लिए स्वचालित आय प्रणाली"
       ],
       "correct_answer": "b",
       "explanation_english": "Every degree college and university must appoint an AISHE Nodal Officer to upload accurate annual DCF data.",
@@ -2159,14 +2159,14 @@
       "options_english": [
         "The Armed Forces Special Powers Act, 1958",
         "The National Cadet Corps Act, 1948 (Act XXXI of 1948)",
-        "The University Grants Commission Act, 1956",
-        "The Intermediate Education Act, 1921"
+        "The University Grants Commission Act, 1956 for higher education",
+        "The Intermediate Education Act, 1921 for school education"
       ],
       "options_hindi": [
         "सशस्त्र बल विशेषाधिकार अधिनियम, 1958",
-        "राष्ट्रीय कैडेट कोर अधिनियम, 1948",
-        "विश्वविद्यालय अनुदान आयोग अधिनियम, 1956",
-        "इंटरमीडिएट शिक्षा अधिनियम, 1921"
+        "राष्ट्रीय कैडेट कोर अधिनियम, 1948 (अधिनियम XXXI, 1948)",
+        "उच्च शिक्षा के लिए विश्वविद्यालय अनुदान आयोग अधिनियम, 1956",
+        "विद्यालय शिक्षा के लिए इंटरमीडिएट शिक्षा अधिनियम, 1921"
       ],
       "correct_answer": "b",
       "explanation_english": "Based on the Kunzru Committee (1946) report, the NCC Act, 1948 was enacted, bringing NCC into existence on 16 July 1948 under the Ministry of Defence.",
@@ -2186,16 +2186,16 @@
       "question_english": "Why should 'TLM (Teaching-Learning Materials)' and 'ICT Aids' be explicitly listed in a Lesson Plan?",
       "question_hindi": "पाठ योजना में 'TLM (शिक्षण-अधिगम सामग्री)' और 'ICT सहायक सामग्री' को स्पष्ट रूप से क्यों सूचीबद्ध किया जाना चाहिए?",
       "options_english": [
-        "TLM is unnecessary after Class II",
-        "To lock TLM inside cupboards",
-        "Only to make the diary look longer",
-        "So apparatus, charts, models, flashcards, or DIKSHA videos are arranged BEFORE class starts—avoiding mid-period disruption"
+        "TLM is unnecessary after Class II for effective teaching",
+        "To lock TLM inside cupboards and avoid misuse",
+        "Only to make the lesson diary appear more comprehensive",
+        "So materials like charts and videos are ready before class starts"
       ],
       "options_hindi": [
-        "कक्षा II के बाद TLM अनावश्यक है",
-        "TLM को अलमारी में बंद रखने हेतु",
-        "केवल डायरी को लंबा दिखाने हेतु",
-        "ताकि उपकरण, चार्ट, मॉडल, फ्लैशकार्ड या DIKSHA वीडियो कक्षा शुरू होने से पहले ही तैयार रहें—और कालांश के बीच व्यवधान न हो"
+        "कक्षा II के बाद प्रभावी शिक्षण के लिए TLM अनावश्यक है",
+        "TLM को अलमारी में बंद रखने और दुरुपयोग से बचाने हेतु",
+        "केवल पाठ योजना को अधिक व्यापक दिखाने हेतु",
+        "ताकि चार्ट और वीडियो जैसे सामग्री कक्षा शुरू होने से पहले तैयार रहें"
       ],
       "correct_answer": "d",
       "explanation_english": "Prepared TLM maximizes active learning time inside the 35–40 minute period.",
@@ -2215,16 +2215,16 @@
       "question_english": "How should an SMC's 'Social Audit / Public Display' of grants work?",
       "question_hindi": "अनुदानों का SMC द्वारा 'सामाजिक ऑडिट / सार्वजनिक प्रदर्शन' कैसे कार्य करना चाहिए?",
       "options_english": [
-        "Hiding grant amounts from the village",
-        "Printing figures in unreadable 4-pt font",
-        "Destroying cash books after March 31",
-        "Painting/displaying received grants (Composite Grant, MDM, Kayakalp) and major expenditures on the school's outer Transparency Wall (पारदर्शिता पट्ट) and reviewing them in Gram Sabha/PTM"
+        "Hiding grant amounts from the village community members",
+        "Printing financial figures in unreadable small font sizes",
+        "Destroying cash books after March 31 to avoid scrutiny",
+        "Displaying received grants and expenditures on the school's Transparency Wall"
       ],
       "options_hindi": [
-        "गाँव से अनुदान राशि छिपाना",
-        "अस्पष्ट छोटे अक्षरों में आंकड़े छापना",
-        "31 मार्च के बाद रोकड़ बही नष्ट करना",
-        "प्राप्त अनुदानों (कंपोजिट ग्रांट, MDM, कायाकल्प) और प्रमुख व्यय को विद्यालय की बाहरी 'पारदर्शिता पट्ट' (Transparency Wall) पर प्रदर्शित करना तथा ग्राम सभा/PTM में समीक्षा करना"
+        "गाँव के समुदाय के सदस्यों से अनुदान राशि छिपाना",
+        "वित्तीय आंकड़े अस्पष्ट छोटे अक्षरों में छापना",
+        "31 मार्च के बाद रोकड़ बही नष्ट करना ताकि जांच से बचा जा सके",
+        "विद्यालय की पारदर्शिता पट्ट पर प्राप्त अनुदान और व्यय प्रदर्शित करना"
       ],
       "correct_answer": "d",
       "explanation_english": "Wall-display transparency builds immense public trust in government schools.",
@@ -2244,16 +2244,16 @@
       "question_english": "What does 'Vouching & Verification' mean in educational finance?",
       "question_hindi": "शैक्षिक वित्त में 'वाउचिंग एवं सत्यापन' (Vouching & Verification) का क्या अर्थ है?",
       "options_english": [
-        "Destroying bills after payment",
-        "Accepting verbal promises",
-        "Checking every payment entry in the Cash Book against an original stamped/signed receipt, invoice, sanction order, and Stock Register entry",
-        "Guessing expenses at year-end"
+        "Destroying bills after payment to avoid record keeping",
+        "Accepting verbal promises without any written documentation",
+        "Checking each payment entry against original receipts and invoices",
+        "Guessing expenses at year-end without proper documentation"
       ],
       "options_hindi": [
-        "भुगतान के बाद बिल नष्ट करना",
-        "मौखिक वादे स्वीकार करना",
-        "रोकड़ बही में प्रत्येक भुगतान प्रविष्टि का मूल मुहरबंद/हस्ताक्षरित रसीद, चालान, स्वीकृति आदेश और स्टॉक पंजिका प्रविष्टि से मिलान करना",
-        "वर्ष के अंत में व्यय का अनुमान लगाना"
+        "भुगतान के बाद बिल नष्ट करना ताकि रिकॉर्ड रखने से बचा जा सके",
+        "लिखित दस्तावेज़ के बिना मौखिक वादे स्वीकार करना",
+        "मूल रसीदों और चालानों के खिलाफ प्रत्येक भुगतान प्रविष्टि की जांच करना",
+        "सही दस्तावेज़ के बिना वर्ष के अंत में व्यय का अनुमान लगाना"
       ],
       "correct_answer": "c",
       "explanation_english": "No voucher, no payment—this is the bedrock of public accounting.",
@@ -2302,10 +2302,10 @@
       "created_at": "2026-10-26T00:00:00.000+00:00",
       "question_hindi": "संस्थागत रणनीतिक योजना और पूर्वानुमान के दौरान जब कोई शैक्षिक प्रशासक 'डेल्फ़ी तकनीक' (Delphi Technique) का उपयोग करता है, तो इसमें मुख्य रूप से क्या शामिल होता है?",
       "options_hindi": [
-        "नीतिगत निर्णयों पर बहुमत से मतदान कराने के लिए विद्यार्थियों और शिक्षकों की आम सभाएं आयोजित करना",
-        "प्रत्यक्ष संपर्क के बिना, अज्ञात (गुमनाम) प्रश्नावली के क्रमिक चरणों और प्रतिपुष्टि (फीडबैक) के माध्यम से विशेषज्ञों की आम सहमति प्राप्त करना",
-        "बिना मानवीय हस्तक्षेप के स्वचालित कंप्यूटर सॉफ्टवेयर द्वारा मास्टर टाइम-टेबल तैयार करना",
-        "संस्थागत लक्ष्यों के निर्धारण का पूरा अधिकार स्थानीय सामुदायिक प्रतिनिधियों को सौंपना"
+        "नीतिगत बदलावों पर मतदान के लिए विद्यार्थियों की सभा आयोजित करना।",
+        "गुमनाम सर्वेक्षणों और फीडबैक के माध्यम से विशेषज्ञों की राय जुटाना।",
+        "मानव हस्तक्षेप के बिना मास्टर शेड्यूल बनाने के लिए एल्गोरिदम का उपयोग करना।",
+        "स्थानीय सामुदायिक प्रतिनिधियों को निर्णय लेने का अधिकार सौंपना।"
       ],
       "option_labels": [
         "A",
@@ -2318,10 +2318,10 @@
       "language": "bilingual",
       "question_english": "A school administrator utilizes the 'Delphi Technique' during institutional planning and strategic forecasting. This technique fundamentally involves:",
       "options_english": [
-        "Convening student body assemblies to cast direct democratic votes regarding major school policy changes.",
-        "Collecting expert consensus via iterative rounds of anonymous questionnaires and aggregated feedback without direct interaction.",
-        "Deploying automated computational algorithms to generate master timetable schedules without human intervention.",
-        "Transferring full decision-making authority over institutional goals to local community representatives."
+        "Holding assemblies for students to vote on major policy changes.",
+        "Gathering expert opinions through anonymous surveys and feedback rounds.",
+        "Using algorithms to create master schedules without human input.",
+        "Delegating decision-making power to local community representatives."
       ],
       "correct_answer": "b",
       "explanation_english": "The Delphi Technique is a structured, systematic communication and forecasting method used in institutional planning to achieve a reliable consensus among a panel of experts. Developed by the RAND Corporation, it relies on multiple rounds of sequential, anonymous questionnaires interspersed with controlled summary feedback. Because panelists remain anonymous to one another and do not meet face-to-face, the process prevents dominant personalities, status hierarchies, peer pressure, or 'groupthink' from distorting collective professional judgment. Therefore, option (b) correctly describes the Delphi Technique.",
