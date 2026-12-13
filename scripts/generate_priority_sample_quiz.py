@@ -215,15 +215,44 @@ def main():
         max_len = max(lengths)
         return lengths[idx] == max_len and lengths.count(max_len) == 1
 
-    # Sort pool by toughness descending with mild randomness among top tough items
-    # Penalize questions where the correct option is noticeably longer than distractors
+    def option_balance_score(q):
+        oe = q.get("options_english") or []
+        lengths = [len(str(o or "").strip()) for o in oe]
+        if not lengths or min(lengths) == 0:
+            return -500
+        max_l = max(lengths)
+        min_l = min(lengths)
+        ratio = max_l / min_l
+        score = 0
+        # Prefer concise, exam-crisp options (not bloated paragraphs)
+        if max_l <= 95:
+            score += 180
+        elif max_l <= 130:
+            score += 80
+        else:
+            score -= min(240, max_l - 130)
+        # Prefer balanced option lengths so no single option stands out
+        if ratio <= 1.45:
+            score += 160
+        elif ratio <= 1.85:
+            score += 60
+        else:
+            score -= int((ratio - 1.85) * 120)
+        return score
+
+    # Sort pool by toughness + option balance, penalizing longest-option-correct
     pool.sort(
-        key=lambda q: (toughness_score(q) - (220 if is_longest_correct(q) else 0) + rng.randint(0, 80)),
+        key=lambda q: (
+            toughness_score(q)
+            + option_balance_score(q)
+            - (260 if is_longest_correct(q) else 0)
+            + rng.randint(0, 70)
+        ),
         reverse=True,
     )
 
-    # Balance selection so at most 25% of questions have the longest option as correct
-    max_longest = max(1, q_count // 4)
+    # Balance selection so at most ~20% of questions have the longest option as correct
+    max_longest = max(1, q_count // 5)
     selected = []
     longest_used = 0
     overflow = []
