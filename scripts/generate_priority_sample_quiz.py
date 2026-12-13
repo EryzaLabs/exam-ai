@@ -205,9 +205,41 @@ def main():
             sc += 120
         return sc
 
+    def is_longest_correct(q):
+        oe = q.get("options_english") or []
+        ans = str(q.get("correct_answer") or "").strip().lower()
+        if len(oe) != 4 or ans not in ("a", "b", "c", "d"):
+            return False
+        idx = ord(ans) - ord("a")
+        lengths = [len(str(o or "").strip()) for o in oe]
+        max_len = max(lengths)
+        return lengths[idx] == max_len and lengths.count(max_len) == 1
+
     # Sort pool by toughness descending with mild randomness among top tough items
-    pool.sort(key=lambda q: (toughness_score(q) + rng.randint(0, 80)), reverse=True)
-    selected = pool[:q_count]
+    # Penalize questions where the correct option is noticeably longer than distractors
+    pool.sort(
+        key=lambda q: (toughness_score(q) - (220 if is_longest_correct(q) else 0) + rng.randint(0, 80)),
+        reverse=True,
+    )
+
+    # Balance selection so at most 25% of questions have the longest option as correct
+    max_longest = max(1, q_count // 4)
+    selected = []
+    longest_used = 0
+    overflow = []
+    for q in pool:
+        if len(selected) >= q_count:
+            break
+        if is_longest_correct(q):
+            if longest_used < max_longest:
+                selected.append(q)
+                longest_used += 1
+            else:
+                overflow.append(q)
+        else:
+            selected.append(q)
+    while len(selected) < q_count and overflow:
+        selected.append(overflow.pop(0))
     for i, q in enumerate(selected, 1):
         q["id"] = i
 
