@@ -53,6 +53,35 @@ function isValidQuestion(q) {
   return true;
 }
 
+function isLongestCorrect(q) {
+  const opts = Array.isArray(q.options_english) ? q.options_english : [];
+  const ans = String(q.correct_answer || '').trim().toLowerCase();
+  if (opts.length !== 4 || !['a', 'b', 'c', 'd'].includes(ans)) return false;
+  const idx = ans.charCodeAt(0) - 97;
+  const lens = opts.map((o) => String(o || '').trim().length);
+  const maxL = Math.max(...lens);
+  return lens[idx] === maxL && lens.filter((l) => l === maxL).length === 1;
+}
+
+function optionBalanceScore(q) {
+  const opts = Array.isArray(q.options_english) ? q.options_english : [];
+  if (opts.length !== 4) return 0;
+  const lens = opts.map((o) => String(o || '').trim().length);
+  const maxL = Math.max(...lens);
+  const minL = Math.min(...lens);
+  if (minL === 0) return -300;
+  const ratio = maxL / minL;
+  let s = 0;
+  if (maxL <= 95) s += 160;
+  else if (maxL <= 130) s += 70;
+  else s -= Math.min(220, maxL - 130);
+  if (ratio <= 1.45) s += 140;
+  else if (ratio <= 1.85) s += 50;
+  else s -= Math.round((ratio - 1.85) * 110);
+  if (isLongestCorrect(q)) s -= 240;
+  return s;
+}
+
 function scoreQuestionQuality(q) {
   const diff = String(q.difficulty || 'medium').toLowerCase();
   let score = 0;
@@ -70,6 +99,7 @@ function scoreQuestionQuality(q) {
   if (explHi.length > 40) score += 40;
   if (String(q.question_hindi || '').trim().length > 15) score += 30;
   if (Array.isArray(q.options_hindi) && q.options_hindi.length >= 4) score += 20;
+  score += optionBalanceScore(q);
   return score;
 }
 

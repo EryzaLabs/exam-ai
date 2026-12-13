@@ -48,13 +48,13 @@
       "question_english": "What are the two distinct user roles created at a School/College/SMC Agency level on PFMS for secure Maker-Checker e-payments?",
       "question_hindi": "सुरक्षित मेकर-चेकर ई-भुगतान के लिए PFMS पर विद्यालय/महाविद्यालय/SMC एजेंसी स्तर पर कौन-सी दो पृथक उपयोगकर्ता भूमिकाएँ बनाई जाती हैं?",
       "options_english": [
-        "Data Operator (Maker — prepares expenditure/PPA/vendor entry) and Data Approver (Checker — verifies & digitally approves payment via OTP/DSC)",
+        "Data Operator (Maker — prepares expenditure/PPA/vendor entry) and Data Approver",
         "Student and Peon",
         "Only one single login with zero verification",
         "Auditor and Contractor"
       ],
       "options_hindi": [
-        "डेटा ऑपरेटर (Maker — व्यय/PPA/विक्रेता प्रविष्टि तैयार करता है) और डेटा अप्रूवर (Checker — OTP/DSC से सत्यापित व अनुमोदित करता है)",
+        "डेटा ऑपरेटर (Maker — व्यय/PPA/विक्रेता प्रविष्टि तैयार करता है) और डेटा अप्रूवर",
         "छात्र और चपरासी",
         "बिना सत्यापन के केवल एक ही लॉगिन",
         "ऑडिटर और ठेकेदार"
@@ -225,13 +225,13 @@
         "Banks reject payments on Tuesdays",
         "Because PFMS never validates accounts",
         "Because student marks are too high",
-        "PFMS pre-validates account number, IFSC (updated post-bank mergers), and name match with the bank; dormant/KYC-pending/merged-IFSC/mismatch accounts get rejected until corrected"
+        "PFMS pre-validates account number, IFSC (updated post-bank mergers), and name match with the bank"
       ],
       "options_hindi": [
         "बैंक मंगलवार को भुगतान अस्वीकार करते हैं",
         "क्योंकि PFMS कभी खाते सत्यापित नहीं करता",
         "क्योंकि छात्र अंक बहुत अधिक हैं",
-        "PFMS बैंक के साथ खाता संख्या, IFSC (बैंक विलय के बाद अद्यतन) और नाम मिलान का पूर्व-सत्यापन करता है; निष्क्रिय/KYC-लंबित/पुराने IFSC/बेमेल खाते सुधार होने तक अस्वीकृत हो जाते हैं"
+        "PFMS बैंक के साथ खाता संख्या, IFSC (बैंक विलय के बाद अद्यतन) और नाम मिलान का पूर्व-सत्यापन करता है"
       ],
       "correct_answer": "d",
       "explanation_english": "Checking merged-bank IFSCs and Aadhaar-seeding saves huge scholarship renewal delays.",
@@ -281,13 +281,13 @@
       "question_hindi": "SMCs/संस्थाओं के लिए PFMS दिशानिर्देशों के अंतर्गत 'नकद निकासी प्रतिबंध' क्या है?",
       "options_english": [
         "100% of grant must be withdrawn in cash on Day 1",
-        "Bulk cash withdrawal via self-cheque is strictly prohibited; payments must go electronically (PPA/e-Payment) directly to registered vendors or verified beneficiaries",
+        "Bulk cash withdrawal via self-cheque is strictly prohibited",
         "No restriction on cash withdrawal",
         "Only ₹50 lakh cash withdrawal allowed"
       ],
       "options_hindi": [
         "अनुदान का 100% पहले दिन नकद निकाला जाए",
-        "स्वयं-चेक द्वारा थोक नकद निकासी सख्ती से निषिद्ध है; भुगतान इलेक्ट्रॉनिक रूप से (PPA/ई-पेमेंट) सीधे पंजीकृत विक्रेताओं या सत्यापित लाभार्थियों को जाना चाहिए",
+        "स्वयं-चेक द्वारा थोक नकद निकासी सख्ती से निषिद्ध है",
         "नकद निकासी पर कोई प्रतिबंध नहीं",
         "केवल ₹50 लाख नकद निकासी अनुमन्य"
       ],
@@ -454,7 +454,7 @@
       "question_english": "Which PFMS feature tracks 'GeM (Government e-Marketplace)' procurements linked to CSS grants?",
       "question_hindi": "कौन-सी PFMS सुविधा केंद्र प्रायोजित योजना (CSS) अनुदानों से जुड़ी 'GeM' खरीद को ट्रैक करती है?",
       "options_english": [
-        "GeM–PFMS Integration (allowing direct payment of GeM CRAC/invoices through PFMS within statutory timelines)",
+        "GeM–PFMS Integration",
         "IRCTC integration",
         "UPI gaming integration",
         "No link exists between GeM and PFMS"
@@ -512,13 +512,13 @@
       "question_english": "What happens if a PPA is generated on PFMS and NOT deposited in the bank within 10 days?",
       "question_hindi": "यदि PFMS पर कोई PPA जनरेट किया जाए और 10 दिनों के भीतर बैंक में जमा न किया जाए, तो क्या होता है?",
       "options_english": [
-        "The PPA expires automatically after 10 days; the Data Operator must cancel/re-initiate the payment entry",
+        "The PPA expires automatically after 10 days",
         "The bank pays double money",
         "It stays valid for 1 year",
         "The vendor receives cash automatically"
       ],
       "options_hindi": [
-        "PPA 10 दिनों के बाद स्वतः समाप्त हो जाता है; डेटा ऑपरेटर को भुगतान प्रविष्टि रद्द कर पुनः प्रारंभ करनी होती है",
+        "PPA 10 दिनों के बाद स्वतः समाप्त हो जाता है",
         "बैंक दोगुना धन देता है",
         "यह 1 वर्ष तक वैध रहता है",
         "विक्रेता को स्वतः नकदी मिल जाती है"
