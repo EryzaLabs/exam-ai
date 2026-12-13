@@ -1,6 +1,6 @@
 import React from 'react';
 import { View, Text, TouchableOpacity, StyleSheet, Platform } from 'react-native';
-import { Bookmark, Flag, Globe, CheckCircle2 } from 'lucide-react-native';
+import { Bookmark, Flag, Globe, CheckCircle2, AlertTriangle } from 'lucide-react-native';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import OptionButton from './OptionButton';
 
@@ -20,6 +20,7 @@ export interface QuestionCardProps {
   onToggleBookmark?: () => void;
   isMarkedForReview?: boolean;
   onToggleMarkForReview?: () => void;
+  onReport?: () => void;
   language?: 'english' | 'hindi';
   onToggleLanguage?: () => void;
   hasHindi?: boolean;
@@ -53,6 +54,7 @@ export default function QuestionCard({
   onToggleBookmark,
   isMarkedForReview = false,
   onToggleMarkForReview,
+  onReport,
   language = 'english',
   onToggleLanguage,
   hasHindi = false,
@@ -149,6 +151,22 @@ export default function QuestionCard({
                 color={isBookmarked ? colors.accentText : colors.muted}
                 fill={isBookmarked ? colors.accentText : 'none'}
               />
+            </TouchableOpacity>
+          )}
+
+          {onReport && (
+            <TouchableOpacity
+              style={[
+                styles.iconButton,
+                {
+                  backgroundColor: colors.surface2,
+                  borderColor: colors.line,
+                },
+              ]}
+              onPress={onReport}
+              accessibilityLabel="Report question"
+            >
+              <AlertTriangle size={14} color={colors.muted} />
             </TouchableOpacity>
           )}
         </View>

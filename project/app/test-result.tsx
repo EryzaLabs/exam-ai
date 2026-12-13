@@ -33,8 +33,10 @@ import {
   Globe,
   X,
   Check,
+  AlertTriangle,
 } from 'lucide-react-native';
 import { shareScoreOnWhatsApp } from '@/utils/whatsapp-share';
+import ReportQuestionModal, { ReportQuestionTarget } from '@/components/chalkboard/ReportQuestionModal';
 import SSCCGLService, {
   TestAnalytics,
   ParsedMockTest,
@@ -91,6 +93,7 @@ export default function TestResultScreen() {
     'all' | 'correct' | 'wrong' | 'unattempted' | 'bookmarked'
   >('all');
   const [bookmarkedSet, setBookmarkedSet] = useState<Set<string>>(new Set());
+  const [reportTarget, setReportTarget] = useState<ReportQuestionTarget | null>(null);
   const [resultViewMode, setResultViewMode] = useState<'solutions' | 'topics'>('solutions');
   const [reviewLang, setReviewLang] = useState<'english' | 'hindi'>(
     testLanguage === 'hindi' ? 'hindi' : 'english'
@@ -925,6 +928,29 @@ export default function TestResultScreen() {
                           Ask AI
                         </Text>
                       </TouchableOpacity>
+
+                      <TouchableOpacity
+                        style={[
+                          styles.reviewActionBtn,
+                          { backgroundColor: colors.surface2, borderColor: colors.line },
+                        ]}
+                        onPress={() =>
+                          setReportTarget({
+                            questionId: q.id,
+                            questionNumber: q.globalIndex,
+                            questionText: cleanHtml(displayQuestion),
+                            testId: testId || String(params.filename || result?.testId || 'unknown'),
+                            testTitle: result?.testTitle || paper?.title || String(params.title || ''),
+                            filename: params.filename ? String(params.filename) : undefined,
+                          })
+                        }
+                        accessibilityLabel="Report this question"
+                      >
+                        <AlertTriangle size={14} color={colors.muted} />
+                        <Text style={[styles.askAIText, { color: colors.muted }]}>
+                          Report
+                        </Text>
+                      </TouchableOpacity>
                     </View>
                   </View>
 
@@ -1298,6 +1324,12 @@ export default function TestResultScreen() {
           </View>
         </View>
       </Modal>
+
+      <ReportQuestionModal
+        visible={!!reportTarget}
+        target={reportTarget}
+        onClose={() => setReportTarget(null)}
+      />
     </AppShell>
   );
 }

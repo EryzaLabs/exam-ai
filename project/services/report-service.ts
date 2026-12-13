@@ -1,7 +1,6 @@
-import { Platform } from 'react-native';
 import { auth } from './firebaseConfig';
 
-const API_URL = process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/api';
+const API_URL = process.env.EXPO_PUBLIC_API_URL || 'https://astra-backend.eryzalabs.cloud/api';
 
 export type ReportType = 'wrong_answer' | 'incorrect_question' | 'typo' | 'inappropriate' | 'other';
 export type ReportStatus = 'pending' | 'reviewed' | 'resolved' | 'dismissed';
@@ -12,11 +11,14 @@ export interface QuestionReport {
   userEmail?: string;
   testId: string;
   testTitle?: string;
+  filename?: string;
   questionId: string;
+  questionNumber?: number;
   questionText: string;
   reportType: ReportType;
   description: string;
   status?: ReportStatus;
+  timestamp?: string;
   createdAt?: number;
   updatedAt?: number;
   adminNotes?: string;
@@ -29,27 +31,30 @@ const ReportService = {
   async submitReport(report: QuestionReport): Promise<{ success: boolean; reportId: string; message: string }> {
     try {
       const user = auth.currentUser;
+      const idToken = await user?.getIdToken().catch(() => null);
       const reportData = {
         ...report,
-        userId: user?.uid || report.userId,
+        userId: user?.uid || report.userId || 'guest',
         userEmail: user?.email || report.userEmail,
       };
 
+      const headers: Record<string, string> = {
+        'Content-Type': 'application/json',
+      };
+      if (idToken) headers.Authorization = `Bearer ${idToken}`;
+
       const response = await fetch(`${API_URL}/reports/question`, {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
+        headers,
         body: JSON.stringify(reportData),
       });
 
       if (!response.ok) {
-        const error = await response.json();
+        const error = await response.json().catch(() => ({}));
         throw new Error(error.error || 'Failed to submit report');
       }
 
-      const result = await response.json();
-      return result;
+      return await response.json();
     } catch (error) {
       console.error('Error submitting report:', error);
       throw error;
@@ -59,9 +64,9 @@ const ReportService = {
   /**
    * Get all reports (admin only)
    */
-  async getAllReports(status?: 'pending' | 'reviewed' | 'resolved' | 'dismissed'): Promise<any[]> {
+  async getAllReports(status?: ReportStatus): Promise<QuestionReport[]> {
     try {
-      const url = status 
+      const url = status
         ? `${API_URL}/reports?status=${status}`
         : `${API_URL}/reports`;
 
@@ -98,8 +103,7 @@ const ReportService = {
         throw new Error('Failed to fetch report stats');
       }
 
-      const stats = await response.json();
-      return stats;
+      return await response.json();
     } catch (error) {
       console.error('Error fetching report stats:', error);
       throw error;
@@ -110,8 +114,8 @@ const ReportService = {
    * Update report status (admin only)
    */
   async updateReportStatus(
-    reportId: string, 
-    status: 'pending' | 'reviewed' | 'resolved' | 'dismissed',
+    reportId: string,
+    status: ReportStatus,
     adminNotes?: string
   ): Promise<void> {
     try {
@@ -134,7 +138,7 @@ const ReportService = {
       console.error('Error updating report:', error);
       throw error;
     }
-  }
+  },
 };
 
 export default ReportService;

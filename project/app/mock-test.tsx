@@ -25,6 +25,7 @@ import {
   Globe,
   RotateCcw,
   Send,
+  AlertTriangle,
 } from 'lucide-react-native';
 import SSCCGLService, {
   ParsedMockTest,
@@ -42,6 +43,7 @@ import { useLanguage } from '@/context/language-context';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import Button from '@/components/chalkboard/Button';
 import Modal from '@/components/chalkboard/Modal';
+import ReportQuestionModal, { ReportQuestionTarget } from '@/components/chalkboard/ReportQuestionModal';
 
 interface QuestionState {
   answered: boolean;
@@ -89,6 +91,7 @@ export default function MockTestScreen() {
 
   const [showSubmitConfirm, setShowSubmitConfirm] = useState(false);
   const [showBackConfirm, setShowBackConfirm] = useState(false);
+  const [reportTarget, setReportTarget] = useState<ReportQuestionTarget | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [lastSavedTime, setLastSavedTime] = useState<number | null>(null);
   const [isBookmarked, setIsBookmarked] = useState(false);
@@ -1395,6 +1398,30 @@ export default function MockTestScreen() {
                       fill={isBookmarked ? colors.accentText : 'none'}
                     />
                   </TouchableOpacity>
+
+                  <TouchableOpacity
+                    style={[
+                      styles.actionIconButton,
+                      {
+                        backgroundColor: colors.surface2,
+                        borderColor: colors.line,
+                      },
+                    ]}
+                    onPress={() => {
+                      if (!currentQuestion) return;
+                      setReportTarget({
+                        questionId: currentQuestion.id,
+                        questionNumber: currentQuestionIndex + 1,
+                        questionText: cleanHtml(qText),
+                        testId: test?.id || String(params.filename || 'unknown'),
+                        testTitle: test?.title || String(params.title || ''),
+                        filename: params.filename ? String(params.filename) : undefined,
+                      });
+                    }}
+                    accessibilityLabel="Report question"
+                  >
+                    <AlertTriangle size={14} color={colors.muted} />
+                  </TouchableOpacity>
                 </View>
               </View>
 
@@ -1658,6 +1685,12 @@ export default function MockTestScreen() {
           </View>
         </View>
       </Modal>
+
+      <ReportQuestionModal
+        visible={!!reportTarget}
+        target={reportTarget}
+        onClose={() => setReportTarget(null)}
+      />
     </SafeAreaView>
   );
 }

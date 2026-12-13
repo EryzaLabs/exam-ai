@@ -97,9 +97,11 @@ export default function AdminReportsScreen() {
       ? reports
       : reports.filter((r) => r.status === filterStatus);
 
-  const formatDate = (timestamp: number) => {
+  const formatDate = (timestamp: number | string) => {
     const date = new Date(timestamp);
-    return date.toLocaleDateString() + ' ' + date.toLocaleTimeString();
+    return Number.isNaN(date.getTime())
+      ? ''
+      : `${date.toLocaleDateString()} ${date.toLocaleTimeString()}`;
   };
 
   return (
@@ -203,17 +205,22 @@ export default function AdminReportsScreen() {
 
                 <View style={styles.reportMeta}>
                   <Text style={styles.reportMetaText}>
-                    Test: {report.testTitle || 'Unknown'}
+                    Test: {report.testTitle || report.filename || report.testId || 'Unknown'}
+                    {report.questionNumber ? ` • Q#${report.questionNumber}` : ''}
                   </Text>
                   <Text style={styles.reportMetaText}>
-                    {formatDate(report.createdAt || Date.now())}
+                    {formatDate(report.timestamp || report.createdAt || Date.now())}
                   </Text>
                 </View>
+
+                <Text style={[styles.reportMetaText, { marginBottom: 8 }]}>
+                  By: {report.userEmail || report.userId || 'guest'} • ID: {report.questionId}
+                </Text>
 
                 {report.questionText && (
                   <View style={styles.questionPreview}>
                     <Text style={styles.questionPreviewLabel}>Question:</Text>
-                    <Text style={styles.questionPreviewText} numberOfLines={2}>
+                    <Text style={styles.questionPreviewText}>
                       {report.questionText}
                     </Text>
                   </View>
