@@ -206,39 +206,6 @@ exports.DAILY_NOTES_CATALOG = [
             durationMinutes: 45,
         },
     },
-    {
-        id: 'day6_rti_act_2005',
-        day: 6,
-        title: 'Day 6: RTI Act, 2005 — Sections 1–31, Exemptions & Appeals',
-        chapter: 'Right to Information (RTI) Act, 2005',
-        description: 'Complete bilingual notes & 50-question chapterwise mock covering Sections 2(f)/(h)/(j), Proactive Disclosure u/s 4(1)(b), Timelines (30d / 48h / 35d / 40d), Exemptions u/s 8(1)(a)–(j), 2019 Amendment, Appeals u/s 19, Penalties u/s 20 & Principal as PIO.',
-        isFreePreview: false,
-        pdfs: [
-            {
-                id: 'day6_rti_notes_en',
-                label: 'Day 6 Study Notes (English PDF)',
-                language: 'English',
-                filename: 'day6_rti_act_2005_english.pdf',
-                pages: 4,
-                kind: 'notes',
-            },
-            {
-                id: 'day6_rti_notes_hi',
-                label: 'Day 6 Study Notes (Hindi PDF)',
-                language: 'Hindi',
-                filename: 'day6_rti_act_2005_hindi.pdf',
-                pages: 3,
-                kind: 'notes',
-            },
-        ],
-        mockTest: {
-            testId: 'notes_day6_rti_act_2005_mock',
-            filename: 'notes_mocks/day6_rti_act_2005_mock.json',
-            title: 'Day 6: RTI Act, 2005 • Chapterwise Mock (50 Qs)',
-            questionCount: 50,
-            durationMinutes: 55,
-        },
-    },
 ];
 // GET /api/notes - List daily notes PDFs & chapterwise mocks
 router.get('/', auth_1.optionalAuth, async (req, res) => {
