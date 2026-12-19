@@ -39,199 +39,995 @@ export interface DailyNoteEntry {
 
 export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
   {
-    id: 'day1_rte_2009',
-    day: 1,
-    title: 'Day 1: RTE Act 2009 — Admissions & School Obligations',
-    chapter: 'Right to Education (RTE) Act, 2009',
-    description:
-      'Handwritten-style comprehensive study notes (English & Hindi) covering Sec. 3, Sec. 4, 25% EWS/DG floor (Sec. 12(1)(c)), Sec. 16 detention rules, SMC norms, and 2026 Supreme Court updates.',
-    isFreePreview: true,
-    pdfs: [
+    "id": "day1_rte_act_2009",
+    "day": 1,
+    "title": "Day 1: RTE Act 2009 (Admissions, Teachers, SMC & Rules)",
+    "chapter": "RTE Act 2009 (Admissions, Teachers, SMC & Rules)",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 64-question chapterwise mock on RTE Act 2009 (Admissions, Teachers, SMC & Rules).",
+    "isFreePreview": true,
+    "pdfs": [
       {
-        id: 'day1_rte_notes_en',
-        label: 'Day 1 Study Notes (English PDF)',
-        language: 'English',
-        filename: 'day1_rte_act_2009_notes.pdf',
-        pages: 14,
-        kind: 'notes',
+        "id": "day1_notes_en",
+        "label": "Day 1 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day1_rte_act_2009_english.pdf",
+        "pages": 29,
+        "kind": "notes"
       },
       {
-        id: 'day1_rte_notes_hi',
-        label: 'Day 1 Study Notes (Hindi PDF)',
-        language: 'Hindi',
-        filename: 'day1_rte_act_2009_notes_hindi.pdf',
-        pages: 4,
-        kind: 'notes',
-      },
-      {
-        id: 'day1_rte_mcqs_en',
-        label: 'Day 1 Practice MCQs — 64 Qs with Reasons (English PDF)',
-        language: 'English',
-        filename: 'day1_rte_act_2009_mcqs.pdf',
-        pages: 10,
-        kind: 'mcqs',
-      },
+        "id": "day1_notes_hi",
+        "label": "Day 1 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day1_rte_act_2009_hindi.pdf",
+        "pages": 15,
+        "kind": "notes"
+      }
     ],
-    mockTest: {
-      testId: 'notes_day1_rte_act_2009_mock',
-      filename: 'notes_mocks/day1_rte_act_2009_mock.json',
-      title: 'Day 1: RTE Act 2009 • Chapterwise Mock (64 Qs)',
-      questionCount: 64,
-      durationMinutes: 70,
-    },
+    "mockTest": {
+      "testId": "notes_day1_rte_act_2009_mock",
+      "filename": "notes_mocks/day1_rte_act_2009_mock.json",
+      "title": "Day 1: RTE Act 2009 (Admissions, Teachers, SMC & Rules) • Chapterwise Mock (64 Qs)",
+      "questionCount": 64,
+      "durationMinutes": 70
+    }
   },
   {
-    id: 'day2_nep_2020',
-    day: 2,
-    title: 'Day 2: NEP 2020 & 5+3+3+4 School Structure',
-    chapter: 'National Education Policy (NEP) 2020',
-    description:
-      'Complete study notes & 30 UPSC Principal/VP level chapterwise bilingual MCQs with detailed explanations covering Foundational, Preparatory, Middle & Secondary stages, FLN, PARAKH & CBSE reforms.',
-    isFreePreview: false,
-    pdfs: [
+    "id": "day2_nep_stages",
+    "day": 2,
+    "title": "Day 2: NEP 2020 · Stages and curriculum",
+    "chapter": "NEP 2020 · Stages and curriculum",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 24-question chapterwise mock on NEP 2020 · Stages and curriculum.",
+    "isFreePreview": false,
+    "pdfs": [
       {
-        id: 'day2_nep_notes_en',
-        label: 'Day 2 Study Notes (English PDF)',
-        language: 'English',
-        filename: 'day2_nep_2020_notes_english.pdf',
-        pages: 30,
-        kind: 'notes',
+        "id": "day2_notes_en",
+        "label": "Day 2 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day2_nep_stages_english.pdf",
+        "pages": 8,
+        "kind": "notes"
       },
       {
-        id: 'day2_nep_notes_hi',
-        label: 'Day 2 Study Notes (Hindi PDF)',
-        language: 'Hindi',
-        filename: 'day2_nep_2020_notes_hindi.pdf',
-        pages: 32,
-        kind: 'notes',
-      },
-      {
-        id: 'day2_nep_mcqs_en',
-        label: 'Day 2 Practice Set (English PDF)',
-        language: 'English',
-        filename: 'day2_nep_2020_mcqs_english.pdf',
-        pages: 11,
-        kind: 'mcqs',
-      },
-      {
-        id: 'day2_nep_mcqs_hi',
-        label: 'Day 2 Practice Set (Hindi PDF)',
-        language: 'Hindi',
-        filename: 'day2_nep_2020_mcqs_hindi.pdf',
-        pages: 10,
-        kind: 'mcqs',
-      },
+        "id": "day2_notes_hi",
+        "label": "Day 2 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day2_nep_stages_hindi.pdf",
+        "pages": 8,
+        "kind": "notes"
+      }
     ],
-    mockTest: {
-      testId: 'notes_day2_nep_2020_mock',
-      filename: 'notes_mocks/day2_nep_2020_structure_mock.json',
-      title: 'Day 2: NEP 2020 & 5+3+3+4 Structure • Chapterwise Mock (30 Qs)',
-      questionCount: 30,
-      durationMinutes: 35,
-    },
+    "mockTest": {
+      "testId": "notes_day2_nep_stages_mock",
+      "filename": "notes_mocks/day2_nep_stages_mock.json",
+      "title": "Day 2: NEP 2020 · Stages and curriculum • Chapterwise Mock (24 Qs)",
+      "questionCount": 24,
+      "durationMinutes": 26
+    }
   },
   {
-    id: 'day3_eval_safal',
-    day: 3,
-    title: 'Day 3: Educational Evaluation, PARAKH & SAFAL',
-    chapter: 'Educational Evaluation & Assessment (SAFAL)',
-    description:
-      'Complete 14-page notes in English & Hindi on Test vs Measurement vs Evaluation, Norm/Criterion/Ipsative grading, SAFAL KSA 2025-26, PARAKH Rashtriya Sarvekshan, and exam traps.',
-    isFreePreview: false,
-    pdfs: [
+    "id": "day3_nep_governance",
+    "day": 3,
+    "title": "Day 3: NEP 2020 · Assessment, teachers and governance",
+    "chapter": "NEP 2020 · Assessment, teachers and governance",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 24-question chapterwise mock on NEP 2020 · Assessment, teachers and governance.",
+    "isFreePreview": false,
+    "pdfs": [
       {
-        id: 'day3_eval_notes_en',
-        label: 'Day 3 Study Notes (English PDF)',
-        language: 'English',
-        filename: 'day3_educational_evaluation_safal_english.pdf',
-        pages: 14,
-        kind: 'notes',
+        "id": "day3_notes_en",
+        "label": "Day 3 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day3_nep_governance_english.pdf",
+        "pages": 8,
+        "kind": "notes"
       },
       {
-        id: 'day3_eval_notes_hi',
-        label: 'Day 3 Study Notes (Hindi PDF)',
-        language: 'Hindi',
-        filename: 'day3_educational_evaluation_safal_hindi.pdf',
-        pages: 14,
-        kind: 'notes',
-      },
+        "id": "day3_notes_hi",
+        "label": "Day 3 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day3_nep_governance_hindi.pdf",
+        "pages": 8,
+        "kind": "notes"
+      }
     ],
-    mockTest: {
-      testId: 'notes_day3_eval_safal_mock',
-      filename: 'notes_mocks/day3_educational_evaluation_safal_mock.json',
-      title: 'Day 3: Educational Evaluation & SAFAL • Chapterwise Mock (30 Qs)',
-      questionCount: 30,
-      durationMinutes: 35,
-    },
+    "mockTest": {
+      "testId": "notes_day3_nep_governance_mock",
+      "filename": "notes_mocks/day3_nep_governance_mock.json",
+      "title": "Day 3: NEP 2020 · Assessment, teachers and governance • Chapterwise Mock (24 Qs)",
+      "questionCount": 24,
+      "durationMinutes": 26
+    }
   },
   {
-    id: 'day4_csmop_2022',
-    day: 4,
-    title: 'Day 4: Office Procedure & CSMOP 2022 (Noting & Drafting)',
-    chapter: 'Central Secretariat Manual of Office Procedure (16th Ed.)',
-    description:
-      'Complete 16-chapter notes in English & Hindi on CSMOP 2022 (16th Edition): dak/receipts, noting & drafting, 23 communication forms, file management, record retention (A/B/C), eOffice & security.',
-    isFreePreview: false,
-    pdfs: [
+    "id": "day4_ccs_conduct",
+    "day": 4,
+    "title": "Day 4: CCS (Conduct) Rules, 1964",
+    "chapter": "CCS (Conduct) Rules, 1964",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 24-question chapterwise mock on CCS (Conduct) Rules, 1964.",
+    "isFreePreview": false,
+    "pdfs": [
       {
-        id: 'day4_csmop_notes_en',
-        label: 'Day 4 Study Notes (English PDF)',
-        language: 'English',
-        filename: 'day4_csmop_office_procedure_english.pdf',
-        pages: 19,
-        kind: 'notes',
+        "id": "day4_notes_en",
+        "label": "Day 4 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day4_ccs_conduct_english.pdf",
+        "pages": 8,
+        "kind": "notes"
       },
       {
-        id: 'day4_csmop_notes_hi',
-        label: 'Day 4 Study Notes (Hindi PDF)',
-        language: 'Hindi',
-        filename: 'day4_csmop_office_procedure_hindi.pdf',
-        pages: 17,
-        kind: 'notes',
-      },
+        "id": "day4_notes_hi",
+        "label": "Day 4 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day4_ccs_conduct_hindi.pdf",
+        "pages": 8,
+        "kind": "notes"
+      }
     ],
-    mockTest: {
-      testId: 'notes_day4_csmop_office_procedure_mock',
-      filename: 'notes_mocks/day4_csmop_office_procedure_mock.json',
-      title: 'Day 4: CSMOP & Office Procedure • Chapterwise Mock (72 Qs)',
-      questionCount: 72,
-      durationMinutes: 75,
-    },
+    "mockTest": {
+      "testId": "notes_day4_ccs_conduct_mock",
+      "filename": "notes_mocks/day4_ccs_conduct_mock.json",
+      "title": "Day 4: CCS (Conduct) Rules, 1964 • Chapterwise Mock (24 Qs)",
+      "questionCount": 24,
+      "durationMinutes": 26
+    }
   },
   {
-    id: 'day5_ccs_ltc_1988',
-    day: 5,
-    title: 'Day 5: CCS (LTC) Rules, 1988 — Complete Rules 1–19',
-    chapter: 'Central Civil Services (Leave Travel Concession) Rules, 1988',
-    description:
-      'Complete bilingual notes & 40-question chapterwise mock covering Rules 1–19, 2026–2029 Block, DoPT Consolidated O.M. (30.04.2024), DoPT FAQs (01.07.2025), Vande Bharat / Tejas Rajdhani (14.01.2025), 3 ATAs, Special Dispensation till 25.09.2028, Advance & Leave Encashment.',
-    isFreePreview: false,
-    pdfs: [
+    "id": "day5_ccs_cca",
+    "day": 5,
+    "title": "Day 5: CCS (CCA) Rules, 1965",
+    "chapter": "CCS (CCA) Rules, 1965",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 24-question chapterwise mock on CCS (CCA) Rules, 1965.",
+    "isFreePreview": false,
+    "pdfs": [
       {
-        id: 'day5_ltc_notes_en',
-        label: 'Day 5 Study Notes (English PDF)',
-        language: 'English',
-        filename: 'day5_ccs_ltc_rules_english.pdf',
-        pages: 10,
-        kind: 'notes',
+        "id": "day5_notes_en",
+        "label": "Day 5 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day5_ccs_cca_english.pdf",
+        "pages": 8,
+        "kind": "notes"
       },
       {
-        id: 'day5_ltc_notes_hi',
-        label: 'Day 5 Study Notes (Hindi PDF)',
-        language: 'Hindi',
-        filename: 'day5_ccs_ltc_rules_hindi.pdf',
-        pages: 8,
-        kind: 'notes',
-      },
+        "id": "day5_notes_hi",
+        "label": "Day 5 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day5_ccs_cca_hindi.pdf",
+        "pages": 8,
+        "kind": "notes"
+      }
     ],
-    mockTest: {
-      testId: 'notes_day5_ccs_ltc_rules_mock',
-      filename: 'notes_mocks/day5_ccs_ltc_rules_mock.json',
-      title: 'Day 5: CCS (LTC) Rules, 1988 • Chapterwise Mock (40 Qs)',
-      questionCount: 40,
-      durationMinutes: 45,
-    },
+    "mockTest": {
+      "testId": "notes_day5_ccs_cca_mock",
+      "filename": "notes_mocks/day5_ccs_cca_mock.json",
+      "title": "Day 5: CCS (CCA) Rules, 1965 • Chapterwise Mock (24 Qs)",
+      "questionCount": 24,
+      "durationMinutes": 26
+    }
   },
+  {
+    "id": "day6_delhi_school_education",
+    "day": 6,
+    "title": "Day 6: Delhi School Education Act & Rules, 1973",
+    "chapter": "Delhi School Education Act & Rules, 1973",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 24-question chapterwise mock on Delhi School Education Act & Rules, 1973.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day6_notes_en",
+        "label": "Day 6 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day6_delhi_school_education_english.pdf",
+        "pages": 9,
+        "kind": "notes"
+      },
+      {
+        "id": "day6_notes_hi",
+        "label": "Day 6 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day6_delhi_school_education_hindi.pdf",
+        "pages": 9,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day6_delhi_school_education_mock",
+      "filename": "notes_mocks/day6_delhi_school_education_mock.json",
+      "title": "Day 6: Delhi School Education Act & Rules, 1973 • Chapterwise Mock (24 Qs)",
+      "questionCount": 24,
+      "durationMinutes": 26
+    }
+  },
+  {
+    "id": "day7_review_days_1_6",
+    "day": 7,
+    "title": "Day 7: Cumulative review · Days 1–6",
+    "chapter": "Cumulative review · Days 1–6",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 24-question chapterwise mock on Cumulative review · Days 1–6.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day7_notes_en",
+        "label": "Day 7 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day7_review_days_1_6_english.pdf",
+        "pages": 9,
+        "kind": "notes"
+      },
+      {
+        "id": "day7_notes_hi",
+        "label": "Day 7 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day7_review_days_1_6_hindi.pdf",
+        "pages": 9,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day7_review_days_1_6_mock",
+      "filename": "notes_mocks/day7_review_days_1_6_mock.json",
+      "title": "Day 7: Cumulative review · Days 1–6 • Chapterwise Mock (24 Qs)",
+      "questionCount": 24,
+      "durationMinutes": 26
+    }
+  },
+  {
+    "id": "day8_constitution",
+    "day": 8,
+    "title": "Day 8: Constitution and education",
+    "chapter": "Constitution and education",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 24-question chapterwise mock on Constitution and education.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day8_notes_en",
+        "label": "Day 8 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day8_constitution_english.pdf",
+        "pages": 8,
+        "kind": "notes"
+      },
+      {
+        "id": "day8_notes_hi",
+        "label": "Day 8 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day8_constitution_hindi.pdf",
+        "pages": 8,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day8_constitution_mock",
+      "filename": "notes_mocks/day8_constitution_mock.json",
+      "title": "Day 8: Constitution and education • Chapterwise Mock (24 Qs)",
+      "questionCount": 24,
+      "durationMinutes": 26
+    }
+  },
+  {
+    "id": "day9_fr_leave",
+    "day": 9,
+    "title": "Day 9: Fundamental Rules and CCS Leave Rules, 1972",
+    "chapter": "Fundamental Rules and CCS Leave Rules, 1972",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 24-question chapterwise mock on Fundamental Rules and CCS Leave Rules, 1972.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day9_notes_en",
+        "label": "Day 9 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day9_fr_leave_english.pdf",
+        "pages": 8,
+        "kind": "notes"
+      },
+      {
+        "id": "day9_notes_hi",
+        "label": "Day 9 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day9_fr_leave_hindi.pdf",
+        "pages": 8,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day9_fr_leave_mock",
+      "filename": "notes_mocks/day9_fr_leave_mock.json",
+      "title": "Day 9: Fundamental Rules and CCS Leave Rules, 1972 • Chapterwise Mock (24 Qs)",
+      "questionCount": 24,
+      "durationMinutes": 26
+    }
+  },
+  {
+    "id": "day10_rti",
+    "day": 10,
+    "title": "Day 10: Right to Information Act, 2005",
+    "chapter": "Right to Information Act, 2005",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 24-question chapterwise mock on Right to Information Act, 2005.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day10_notes_en",
+        "label": "Day 10 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day10_rti_english.pdf",
+        "pages": 8,
+        "kind": "notes"
+      },
+      {
+        "id": "day10_notes_hi",
+        "label": "Day 10 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day10_rti_hindi.pdf",
+        "pages": 8,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day10_rti_mock",
+      "filename": "notes_mocks/day10_rti_mock.json",
+      "title": "Day 10: Right to Information Act, 2005 • Chapterwise Mock (24 Qs)",
+      "questionCount": 24,
+      "durationMinutes": 26
+    }
+  },
+  {
+    "id": "day11_gfr",
+    "day": 11,
+    "title": "Day 11: GFR 2017 · Financial powers and procurement",
+    "chapter": "GFR 2017 · Financial powers and procurement",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 24-question chapterwise mock on GFR 2017 · Financial powers and procurement.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day11_notes_en",
+        "label": "Day 11 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day11_gfr_english.pdf",
+        "pages": 8,
+        "kind": "notes"
+      },
+      {
+        "id": "day11_notes_hi",
+        "label": "Day 11 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day11_gfr_hindi.pdf",
+        "pages": 8,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day11_gfr_mock",
+      "filename": "notes_mocks/day11_gfr_mock.json",
+      "title": "Day 11: GFR 2017 · Financial powers and procurement • Chapterwise Mock (24 Qs)",
+      "questionCount": 24,
+      "durationMinutes": 26
+    }
+  },
+  {
+    "id": "day12_inclusion",
+    "day": 12,
+    "title": "Day 12: Inclusive education and POCSO",
+    "chapter": "Inclusive education and POCSO",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 24-question chapterwise mock on Inclusive education and POCSO.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day12_notes_en",
+        "label": "Day 12 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day12_inclusion_english.pdf",
+        "pages": 8,
+        "kind": "notes"
+      },
+      {
+        "id": "day12_notes_hi",
+        "label": "Day 12 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day12_inclusion_hindi.pdf",
+        "pages": 8,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day12_inclusion_mock",
+      "filename": "notes_mocks/day12_inclusion_mock.json",
+      "title": "Day 12: Inclusive education and POCSO • Chapterwise Mock (24 Qs)",
+      "questionCount": 24,
+      "durationMinutes": 26
+    }
+  },
+  {
+    "id": "day13_ncf_samagra",
+    "day": 13,
+    "title": "Day 13: NCF-SE 2023 and Samagra Shiksha",
+    "chapter": "NCF-SE 2023 and Samagra Shiksha",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 24-question chapterwise mock on NCF-SE 2023 and Samagra Shiksha.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day13_notes_en",
+        "label": "Day 13 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day13_ncf_samagra_english.pdf",
+        "pages": 8,
+        "kind": "notes"
+      },
+      {
+        "id": "day13_notes_hi",
+        "label": "Day 13 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day13_ncf_samagra_hindi.pdf",
+        "pages": 8,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day13_ncf_samagra_mock",
+      "filename": "notes_mocks/day13_ncf_samagra_mock.json",
+      "title": "Day 13: NCF-SE 2023 and Samagra Shiksha • Chapterwise Mock (24 Qs)",
+      "questionCount": 24,
+      "durationMinutes": 26
+    }
+  },
+  {
+    "id": "day14_review_8_13",
+    "day": 14,
+    "title": "Day 14: Review · Days 8–13",
+    "chapter": "Review · Days 8–13",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 48-question chapterwise mock on Review · Days 8–13.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day14_notes_en",
+        "label": "Day 14 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day14_review_8_13_english.pdf",
+        "pages": 11,
+        "kind": "notes"
+      },
+      {
+        "id": "day14_notes_hi",
+        "label": "Day 14 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day14_review_8_13_hindi.pdf",
+        "pages": 11,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day14_review_8_13_mock",
+      "filename": "notes_mocks/day14_review_8_13_mock.json",
+      "title": "Day 14: Review · Days 8–13 • Chapterwise Mock (48 Qs)",
+      "questionCount": 48,
+      "durationMinutes": 48
+    }
+  },
+  {
+    "id": "day15_development",
+    "day": 15,
+    "title": "Day 15: Child development and learning theories",
+    "chapter": "Child development and learning theories",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 24-question chapterwise mock on Child development and learning theories.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day15_notes_en",
+        "label": "Day 15 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day15_development_english.pdf",
+        "pages": 8,
+        "kind": "notes"
+      },
+      {
+        "id": "day15_notes_hi",
+        "label": "Day 15 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day15_development_hindi.pdf",
+        "pages": 8,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day15_development_mock",
+      "filename": "notes_mocks/day15_development_mock.json",
+      "title": "Day 15: Child development and learning theories • Chapterwise Mock (24 Qs)",
+      "questionCount": 24,
+      "durationMinutes": 26
+    }
+  },
+  {
+    "id": "day16_pedagogy",
+    "day": 16,
+    "title": "Day 16: Pedagogy and teaching methods",
+    "chapter": "Pedagogy and teaching methods",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 24-question chapterwise mock on Pedagogy and teaching methods.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day16_notes_en",
+        "label": "Day 16 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day16_pedagogy_english.pdf",
+        "pages": 8,
+        "kind": "notes"
+      },
+      {
+        "id": "day16_notes_hi",
+        "label": "Day 16 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day16_pedagogy_hindi.pdf",
+        "pages": 8,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day16_pedagogy_mock",
+      "filename": "notes_mocks/day16_pedagogy_mock.json",
+      "title": "Day 16: Pedagogy and teaching methods • Chapterwise Mock (24 Qs)",
+      "questionCount": 24,
+      "durationMinutes": 26
+    }
+  },
+  {
+    "id": "day17_assessment",
+    "day": 17,
+    "title": "Day 17: Assessment and evaluation",
+    "chapter": "Assessment and evaluation",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 24-question chapterwise mock on Assessment and evaluation.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day17_notes_en",
+        "label": "Day 17 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day17_assessment_english.pdf",
+        "pages": 8,
+        "kind": "notes"
+      },
+      {
+        "id": "day17_notes_hi",
+        "label": "Day 17 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day17_assessment_hindi.pdf",
+        "pages": 8,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day17_assessment_mock",
+      "filename": "notes_mocks/day17_assessment_mock.json",
+      "title": "Day 17: Assessment and evaluation • Chapterwise Mock (24 Qs)",
+      "questionCount": 24,
+      "durationMinutes": 26
+    }
+  },
+  {
+    "id": "day18_leadership",
+    "day": 18,
+    "title": "Day 18: School leadership and management",
+    "chapter": "School leadership and management",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 24-question chapterwise mock on School leadership and management.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day18_notes_en",
+        "label": "Day 18 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day18_leadership_english.pdf",
+        "pages": 8,
+        "kind": "notes"
+      },
+      {
+        "id": "day18_notes_hi",
+        "label": "Day 18 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day18_leadership_hindi.pdf",
+        "pages": 8,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day18_leadership_mock",
+      "filename": "notes_mocks/day18_leadership_mock.json",
+      "title": "Day 18: School leadership and management • Chapterwise Mock (24 Qs)",
+      "questionCount": 24,
+      "durationMinutes": 26
+    }
+  },
+  {
+    "id": "day19_teacher_education",
+    "day": 19,
+    "title": "Day 19: Teacher education · NCTE and NCFTE",
+    "chapter": "Teacher education · NCTE and NCFTE",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 24-question chapterwise mock on Teacher education · NCTE and NCFTE.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day19_notes_en",
+        "label": "Day 19 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day19_teacher_education_english.pdf",
+        "pages": 8,
+        "kind": "notes"
+      },
+      {
+        "id": "day19_notes_hi",
+        "label": "Day 19 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day19_teacher_education_hindi.pdf",
+        "pages": 8,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day19_teacher_education_mock",
+      "filename": "notes_mocks/day19_teacher_education_mock.json",
+      "title": "Day 19: Teacher education · NCTE and NCFTE • Chapterwise Mock (24 Qs)",
+      "questionCount": 24,
+      "durationMinutes": 26
+    }
+  },
+  {
+    "id": "day20_ccs_pension",
+    "day": 20,
+    "title": "Day 20: CCS (Pension) Rules, 2021",
+    "chapter": "CCS (Pension) Rules, 2021",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 24-question chapterwise mock on CCS (Pension) Rules, 2021.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day20_notes_en",
+        "label": "Day 20 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day20_ccs_pension_english.pdf",
+        "pages": 8,
+        "kind": "notes"
+      },
+      {
+        "id": "day20_notes_hi",
+        "label": "Day 20 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day20_ccs_pension_hindi.pdf",
+        "pages": 8,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day20_ccs_pension_mock",
+      "filename": "notes_mocks/day20_ccs_pension_mock.json",
+      "title": "Day 20: CCS (Pension) Rules, 2021 • Chapterwise Mock (24 Qs)",
+      "questionCount": 24,
+      "durationMinutes": 26
+    }
+  },
+  {
+    "id": "day21_review_15_20",
+    "day": 21,
+    "title": "Day 21: Review · Days 15–20",
+    "chapter": "Review · Days 15–20",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 48-question chapterwise mock on Review · Days 15–20.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day21_notes_en",
+        "label": "Day 21 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day21_review_15_20_english.pdf",
+        "pages": 11,
+        "kind": "notes"
+      },
+      {
+        "id": "day21_notes_hi",
+        "label": "Day 21 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day21_review_15_20_hindi.pdf",
+        "pages": 11,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day21_review_15_20_mock",
+      "filename": "notes_mocks/day21_review_15_20_mock.json",
+      "title": "Day 21: Review · Days 15–20 • Chapterwise Mock (48 Qs)",
+      "questionCount": 48,
+      "durationMinutes": 48
+    }
+  },
+  {
+    "id": "day22_education_policy",
+    "day": 22,
+    "title": "Day 22: Sectional · Education and policy",
+    "chapter": "Sectional · Education and policy",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 60-question chapterwise mock on Sectional · Education and policy.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day22_notes_en",
+        "label": "Day 22 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day22_education_policy_english.pdf",
+        "pages": 14,
+        "kind": "notes"
+      },
+      {
+        "id": "day22_notes_hi",
+        "label": "Day 22 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day22_education_policy_hindi.pdf",
+        "pages": 14,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day22_education_policy_mock",
+      "filename": "notes_mocks/day22_education_policy_mock.json",
+      "title": "Day 22: Sectional · Education and policy • Chapterwise Mock (60 Qs)",
+      "questionCount": 60,
+      "durationMinutes": 60
+    }
+  },
+  {
+    "id": "day23_service_matters",
+    "day": 23,
+    "title": "Day 23: Sectional · Service matters",
+    "chapter": "Sectional · Service matters",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 60-question chapterwise mock on Sectional · Service matters.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day23_notes_en",
+        "label": "Day 23 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day23_service_matters_english.pdf",
+        "pages": 14,
+        "kind": "notes"
+      },
+      {
+        "id": "day23_notes_hi",
+        "label": "Day 23 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day23_service_matters_hindi.pdf",
+        "pages": 14,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day23_service_matters_mock",
+      "filename": "notes_mocks/day23_service_matters_mock.json",
+      "title": "Day 23: Sectional · Service matters • Chapterwise Mock (60 Qs)",
+      "questionCount": 60,
+      "durationMinutes": 60
+    }
+  },
+  {
+    "id": "day24_full_mock_1",
+    "day": 24,
+    "title": "Day 24: Full mock 1",
+    "chapter": "Full mock 1",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 120-question chapterwise mock on Full mock 1.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day24_notes_en",
+        "label": "Day 24 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day24_full_mock_1_english.pdf",
+        "pages": 26,
+        "kind": "notes"
+      },
+      {
+        "id": "day24_notes_hi",
+        "label": "Day 24 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day24_full_mock_1_hindi.pdf",
+        "pages": 26,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day24_full_mock_1_mock",
+      "filename": "notes_mocks/day24_full_mock_1_mock.json",
+      "title": "Day 24: Full mock 1 • Chapterwise Mock (120 Qs)",
+      "questionCount": 120,
+      "durationMinutes": 120
+    }
+  },
+  {
+    "id": "day25_full_mock_2",
+    "day": 25,
+    "title": "Day 25: Full mock 2",
+    "chapter": "Full mock 2",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 120-question chapterwise mock on Full mock 2.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day25_notes_en",
+        "label": "Day 25 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day25_full_mock_2_english.pdf",
+        "pages": 27,
+        "kind": "notes"
+      },
+      {
+        "id": "day25_notes_hi",
+        "label": "Day 25 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day25_full_mock_2_hindi.pdf",
+        "pages": 26,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day25_full_mock_2_mock",
+      "filename": "notes_mocks/day25_full_mock_2_mock.json",
+      "title": "Day 25: Full mock 2 • Chapterwise Mock (120 Qs)",
+      "questionCount": 120,
+      "durationMinutes": 120
+    }
+  },
+  {
+    "id": "day26_full_mock_3",
+    "day": 26,
+    "title": "Day 26: Full mock 3",
+    "chapter": "Full mock 3",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 120-question chapterwise mock on Full mock 3.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day26_notes_en",
+        "label": "Day 26 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day26_full_mock_3_english.pdf",
+        "pages": 27,
+        "kind": "notes"
+      },
+      {
+        "id": "day26_notes_hi",
+        "label": "Day 26 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day26_full_mock_3_hindi.pdf",
+        "pages": 26,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day26_full_mock_3_mock",
+      "filename": "notes_mocks/day26_full_mock_3_mock.json",
+      "title": "Day 26: Full mock 3 • Chapterwise Mock (120 Qs)",
+      "questionCount": 120,
+      "durationMinutes": 120
+    }
+  },
+  {
+    "id": "day27_full_mock_4",
+    "day": 27,
+    "title": "Day 27: Full mock 4",
+    "chapter": "Full mock 4",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 120-question chapterwise mock on Full mock 4.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day27_notes_en",
+        "label": "Day 27 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day27_full_mock_4_english.pdf",
+        "pages": 26,
+        "kind": "notes"
+      },
+      {
+        "id": "day27_notes_hi",
+        "label": "Day 27 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day27_full_mock_4_hindi.pdf",
+        "pages": 26,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day27_full_mock_4_mock",
+      "filename": "notes_mocks/day27_full_mock_4_mock.json",
+      "title": "Day 27: Full mock 4 • Chapterwise Mock (120 Qs)",
+      "questionCount": 120,
+      "durationMinutes": 120
+    }
+  },
+  {
+    "id": "day28_full_mock_5",
+    "day": 28,
+    "title": "Day 28: Full mock 5",
+    "chapter": "Full mock 5",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 120-question chapterwise mock on Full mock 5.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day28_notes_en",
+        "label": "Day 28 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day28_full_mock_5_english.pdf",
+        "pages": 27,
+        "kind": "notes"
+      },
+      {
+        "id": "day28_notes_hi",
+        "label": "Day 28 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day28_full_mock_5_hindi.pdf",
+        "pages": 27,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day28_full_mock_5_mock",
+      "filename": "notes_mocks/day28_full_mock_5_mock.json",
+      "title": "Day 28: Full mock 5 • Chapterwise Mock (120 Qs)",
+      "questionCount": 120,
+      "durationMinutes": 120
+    }
+  },
+  {
+    "id": "day29_full_mock_6",
+    "day": 29,
+    "title": "Day 29: Full mock 6",
+    "chapter": "Full mock 6",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 120-question chapterwise mock on Full mock 6.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day29_notes_en",
+        "label": "Day 29 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day29_full_mock_6_english.pdf",
+        "pages": 27,
+        "kind": "notes"
+      },
+      {
+        "id": "day29_notes_hi",
+        "label": "Day 29 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day29_full_mock_6_hindi.pdf",
+        "pages": 26,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day29_full_mock_6_mock",
+      "filename": "notes_mocks/day29_full_mock_6_mock.json",
+      "title": "Day 29: Full mock 6 • Chapterwise Mock (120 Qs)",
+      "questionCount": 120,
+      "durationMinutes": 120
+    }
+  },
+  {
+    "id": "day30_final_review",
+    "day": 30,
+    "title": "Day 30: Final revision · Weak topics",
+    "chapter": "Final revision · Weak topics",
+    "description": "Bilingual study notes (English & Hindi PDFs) + 24-question chapterwise mock on Final revision · Weak topics.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day30_notes_en",
+        "label": "Day 30 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day30_final_review_english.pdf",
+        "pages": 7,
+        "kind": "notes"
+      },
+      {
+        "id": "day30_notes_hi",
+        "label": "Day 30 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day30_final_review_hindi.pdf",
+        "pages": 7,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "notes_day30_final_review_mock",
+      "filename": "notes_mocks/day30_final_review_mock.json",
+      "title": "Day 30: Final revision · Weak topics • Chapterwise Mock (24 Qs)",
+      "questionCount": 24,
+      "durationMinutes": 26
+    }
+  }
 ];
 
 // GET /api/notes - List daily notes PDFs & chapterwise mocks
@@ -268,6 +1064,8 @@ router.get('/pdf/:filename', optionalAuth, async (req: AuthenticatedRequest, res
     }
 
     const isFreePreview =
+      filename === 'day1_rte_act_2009_english.pdf' ||
+      filename === 'day1_rte_act_2009_hindi.pdf' ||
       filename === 'day1_rte_act_2009_notes.pdf' ||
       filename === 'day1_rte_act_2009_notes_hindi.pdf' ||
       filename === 'day1_rte_act_2009_mcqs.pdf';
