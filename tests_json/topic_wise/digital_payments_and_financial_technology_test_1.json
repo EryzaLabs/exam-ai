@@ -399,6 +399,45 @@
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
+      "id": "80c857e4-0e3a-4c7b-8680-8a06a73188b3",
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "निम्नलिखित में से कौन-से कथन सही हैं?\nA. लॉगिन से पहले बैंक का सही डोमेन और सुरक्षित कनेक्शन जाँचें।\nB. सार्वजनिक या साझा साइबर कैफे कंप्यूटर पर कभी भी बैंकिंग पासवर्ड न डालें।\nC. त्वरित पहुंच के लिए इंटरनेट ब्राउज़र ऑटो-फिल सेटिंग्स में बैंकिंग पासवर्ड सहेजें।\nD. लेनदेन पूरा करने के बाद हमेशा नेट बैंकिंग सत्र से लॉग आउट करें।",
+      "options_hindi": [
+        "केवल A, B, D",
+        "केवल A, B, C",
+        "केवल A, B",
+        "केवल A"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "Statements recovered from options and edited. Answer combinations rebuilt.",
+      "subject": "Digital Literacy",
+      "language": "bilingual",
+      "question_english": "Which of the following statements are correct?\nA. Verify the bank’s domain and a secure connection before logging in.\nB. Never enter banking passwords on public or shared cyber café computers.\nC. Save banking passwords in internet browser auto-fill settings for quick access.\nD. Always log out of the net banking session after completing transactions.",
+      "options_english": [
+        "A, B, D only",
+        "A, B, C only",
+        "A, B only",
+        "A only"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "Secure internet banking practices involve checking for secure browser encryption indicators, avoiding banking transactions on shared public terminals, and logging out immediately after completing sessions. Saving banking passwords inside browser auto-fill memory poses severe cyber risks, as unencrypted saved credentials can be extracted by unauthorized users or malicious software gaining access to the local browser profile.",
+      "explanation_hindi": "सही उत्तर (a) है। सुरक्षित इंटरनेट बैंकिंग प्रथाओं में सुरक्षित ब्राउज़र एन्क्रिप्शन संकेतकों की जांच करना, साझा सार्वजनिक टर्मिनलों पर बैंकिंग लेनदेन से बचना और सत्र समाप्त करने के तुरंत बाद लॉग आउट करना शामिल है। ब्राउज़र ऑटो-फिल मेमोरी में बैंकिंग पासवर्ड को सहेजना गंभीर साइबर जोखिम पैदा करता है, क्योंकि असुरक्षित सहेजे गए क्रेडेंशियल्स को अनधिकृत उपयोगकर्ताओं या स्थानीय ब्राउज़र प्रोफ़ाइल तक पहुंच प्राप्त करने वाले दुर्भावनापूर्ण सॉफ़्टवेयर द्वारा निकाला जा सकता है।",
+      "topic": "Digital Payments and Financial Technology",
+      "difficulty": "medium",
+      "key_facts": [
+        "Always check for 'https://' and padlock icon for secure connections.",
+        "Avoid entering banking passwords on public computers.",
+        "Printed answer key: (A) A, B and D only"
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
       "id": "2bff3273-8e11-4286-a6ec-1b5323f63083",
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "97. कौन सा डिजिटल भुगतान तंत्र मोबाइल उपकरणों और भुगतान टर्मिनलों के बीच एन्क्रिप्टेड लेनदेन डेटा को प्रसारित करने के लिए ध्वनि तरंगों का उपयोग करता है?",
