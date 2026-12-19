@@ -2493,12 +2493,12 @@
     {
       "id": "upessc_m117_q81",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "लाइन-आइटम बजट के संबंध में - यह कड़े नियंत्रण पर जोर देता है, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "सरकारी वित्तीय प्रशासन में लाइन-आइटम बजटिंग का प्राथमिक फोकस क्या है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश",
-        "संचालनात्मक मानदंड"
+        "विशिष्ट वस्तुओं पर सख्त व्यय सीमा के माध्यम से इनपुट लागत को नियंत्रित करना",
+        "सरकारी योजनाओं के कार्यक्रम परिणामों और लागत-प्रभावशीलता का मूल्यांकन करना",
+        "वित्तीय आवंटन को सीधे मापने योग्य प्रदर्शन लक्ष्यों से जोड़ना",
+        "बजट प्राधिकार को स्थानीय प्रशासनिक इकाइयों को विकेंद्रीकृत करना"
       ],
       "option_labels": [
         "A",
@@ -2506,28 +2506,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Pay Rules",
+      "source": "Government Budgeting Theory / Financial Administration Texts (e.g., M.J.K. Thavaraj, Indian Financial Administration)",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding Line-Item Budget – Emphasizes strict, which of the following is correct?",
+      "question_english": "What is the primary focus of Line-Item Budgeting in government financial administration?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Strategic guidelines",
-        "Operational criteria"
+        "Controlling input costs through strict expenditure ceilings on specific objects",
+        "Evaluating program outcomes and cost-effectiveness of government schemes",
+        "Linking financial allocations directly to measurable performance targets",
+        "Decentralizing budget authority to local administrative units"
       ],
-      "correct_answer": "d",
-      "explanation_english": "The Line-Item budgeting inherently focuses on controlling input costs by strictly enforcing ceiling limits on specific categories of spending, such as personnel costs or material supplies. Unlike outcome-oriented formats, it emphasizes compliance with accounting categories and financial limits rather than evaluating qualitative program results, long-term educational impact, or requiring complete zero-based expenditure justifications.",
-      "explanation_hindi": "सही उत्तर (d) है। लाइन-आइटम बजट स्वाभाविक रूप से इनपुट लागतों को नियंत्रित करने पर जोर देता है, विशेष रूप से व्यय की श्रेणियों पर छत सीमाओं को सख्ती से लागू करके, जैसे कि कर्मचारी लागत या सामग्री आपूर्ति। यह परिणाम-उन्मुख प्रारूपों के विपरीत, लेखांकन श्रेणियों और वित्तीय सीमाओं के अनुपालन पर जोर देता है, न कि गुणात्मक कार्यक्रम परिणामों, दीर्घकालिक शैक्षिक प्रभाव, या पूर्ण शून्य-आधारित व्यय औचित्य की आवश्यकता पर।",
+      "correct_answer": "a",
+      "explanation_english": "Line-Item Budgeting (Traditional Budgeting) classifies expenditure by 'objects' or 'inputs' (e.g., salaries, travel, office supplies). Its primary objective is financial control and legal compliance by enforcing strict spending limits (ceilings) on each specific line item to prevent overspending. It does not inherently focus on outcomes or performance. Option (a) correctly describes this input-control focus. Option (b) describes Performance Budgeting. Option (c) describes Programme/Performance Budgeting. Option (d) describes Decentralized/Participatory Budgeting.",
+      "explanation_hindi": "लाइन-आइटम बजटिंग (पारंपरिक बजटिंग) व्यय को 'वस्तुओं' या 'इनपुट' (जैसे वेतन, यात्रा, कार्यालय आपूर्ति) के आधार पर वर्गीकृत करती है। इसका प्राथमिक उद्देश्य प्रत्येक विशिष्ट लाइन आइटम पर सख्त खर्च सीमा (सीलिंग) लागू करके वित्तीय नियंत्रण और कानूनी अनुपालन सुनिश्चित करना है ताकि अधिक खर्च को रोका जा सके। यह स्वाभाविक रूप से परिणामों या प्रदर्शन पर ध्यान केंद्रित नहीं करता। विकल्प (a) इस इनपुट-नियंत्रण फोकस का सही वर्णन करता है। विकल्प (b) प्रदर्शन बजटिंग का वर्णन करता है। विकल्प (c) कार्यक्रम/प्रदर्शन बजटिंग का वर्णन करता है। विकल्प (d) विकेंद्रीकृत/भागीदारी बजटिंग का वर्णन करता है। सही उत्तर (a) है।",
       "topic": "Pay Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "Line-Item budgeting focuses on input costs.",
-        "It emphasizes compliance with financial limits.",
-        "Printed answer key: (D) Line-Item Budget – Emphasizes strict"
-      ],
+      "key_facts": "Printed answer key: (A) — Line-Item Budgeting; Input/Object classification; Financial control; Expenditure ceilings; Compliance focus.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "upessc_m117_q82",

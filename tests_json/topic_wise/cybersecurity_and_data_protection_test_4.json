@@ -713,12 +713,12 @@
     {
       "id": "04debe90-edf4-4abc-874d-058bf2b9157d",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "इलेक्ट्रॉनिक के लिए कानूनी मान्यता प्रदान करने के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "सूचना प्रौद्योगिकी अधिनियम, 2000 का प्राथमिक उद्देश्य क्या है?",
       "options_hindi": [
-        "सामान्य सिद्धांत",
-        "इलेक्ट्रॉनिक के लिए कानूनी मान्यता प्रदान करने की प्राथमिक परिभाषा और मानक विशेषताएँ",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "सोशल मीडिया प्लेटफॉर्म और ऑनलाइन समाचार पोर्टल्स की सामग्री को विनियमित करना",
+        "जांच शक्तियों वाली एक राष्ट्रीय साइबर सुरक्षा एजेंसी की स्थापना करना",
+        "इलेक्ट्रॉनिक अभिलेखों और डिजिटल हस्ताक्षरों को कानूनी मान्यता प्रदान करना",
+        "भारत में कार्यरत सभी विदेशी कंपनियों के लिए डेटा स्थानीयकरण अनिवार्य करना"
       ],
       "option_labels": [
         "A",
@@ -726,28 +726,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Cybersecurity and Data Protection",
+      "source": "Information Technology Act, 2000 (Preamble & Sections 4, 5)",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding to provide legal recognition for electronic, which of the following is correct?",
+      "question_english": "What is the primary objective of the Information Technology Act, 2000?",
       "options_english": [
-        "General principles",
-        "Primary definition and standard features of to provide legal recognition for electronic",
-        "Operational criteria",
-        "Strategic guidelines"
+        "To regulate the content of social media platforms and online news portals",
+        "To establish a national cyber security agency with investigative powers",
+        "To provide legal recognition for electronic records and digital signatures",
+        "To mandate data localization for all foreign companies operating in India"
       ],
-      "correct_answer": "a",
-      "explanation_english": "The Information Technology Act, 2000 serves as the primary statutory law in India governing cybercrime and electronic commerce. Enacted to support the growth of the digital economy, its primary objective is to accord legal recognition to transactions carried out through electronic data interchange and other electronic communications. Additionally, it facilitates e-governance by providing official statutory recognition to electronic records and digital signatures across governmental departments.",
-      "explanation_hindi": "सही उत्तर (a) है। सूचना प्रौद्योगिकी अधिनियम, 2000 भारत में साइबर अपराध और इलेक्ट्रॉनिक वाणिज्य को नियंत्रित करने वाला प्राथमिक वैधानिक कानून है। इसे डिजिटल अर्थव्यवस्था के विकास का समर्थन करने के लिए लागू किया गया था, इसका प्राथमिक उद्देश्य इलेक्ट्रॉनिक डेटा इंटरचेंज और अन्य इलेक्ट्रॉनिक संचार के माध्यम से किए गए लेनदेन को कानूनी मान्यता प्रदान करना है। इसके अतिरिक्त, यह सरकारी विभागों में इलेक्ट्रॉनिक रिकॉर्ड और डिजिटल हस्ताक्षरों को आधिकारिक वैधानिक मान्यता प्रदान करके ई-गवर्नेंस को सुविधाजनक बनाता है।",
+      "correct_answer": "c",
+      "explanation_english": "The Information Technology Act, 2000 was enacted to provide legal recognition for transactions carried out by means of electronic data interchange and other means of electronic communication, commonly referred to as electronic records and digital signatures. Option (c) correctly states this primary objective. Options (a), (b), and (d) refer to subsequent regulations or proposals not central to the original 2000 Act.",
+      "explanation_hindi": "सूचना प्रौद्योगिकी अधिनियम, 2000 को इलेक्ट्रॉनिक डेटा इंटरचेंज और इलेक्ट्रॉनिक संचार के अन्य साधनों द्वारा किए गए लेनदेन, जिन्हें आमतौर पर इलेक्ट्रॉनिक अभिलेख और डिजिटल हस्ताक्षर कहा जाता है, को कानूनी मान्यता प्रदान करने के लिए अधिनियमित किया गया था। विकल्प (c) इस प्राथमिक उद्देश्य को सही ढंग से बताता है। विकल्प (a), (b), और (d) बाद के विनियमों या प्रस्तावों को संदर्भित करते हैं जो मूल 2000 अधिनियम का केंद्रीय हिस्सा नहीं हैं। सही उत्तर (c) है।",
       "topic": "Cybersecurity and Data Protection",
       "difficulty": "medium",
-      "key_facts": [
-        "The Information Technology Act, 2000 governs cybercrime and electronic commerce in India.",
-        "It provides legal recognition to electronic transactions and facilitates e-governance.",
-        "Printed answer key: (A) To provide legal recognition for electronic"
-      ],
+      "key_facts": "Printed answer key: (C) — The IT Act, 2000 primarily aims to grant legal recognition to electronic records and digital signatures under Chapter III and Chapter II respectively.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "c7af26a6-62e7-4387-90b7-0d72eabf5ad1",

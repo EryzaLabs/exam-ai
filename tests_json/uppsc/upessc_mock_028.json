@@ -2348,12 +2348,12 @@
     {
       "id": "upessc_m28_q78",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "II, IV, I, III के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "GFR 2017 के तहत मानक सरकारी खरीद चक्र में निम्नलिखित चरणों का सही कालानुक्रमिक क्रम क्या है?\nI. तकनीकी और वित्तीय बोलियों का मूल्यांकन\nII. निविदा सूचना का प्रकाशन\nIII. अनुबंध का प्रदान\nIV. आवश्यकताओं का निर्धारण और विशिष्टताओं का निर्माण",
       "options_hindi": [
-        "प्रभावी कार्यान्वयन सुनिश्चित करने के लिए संचालनात्मक मानदंड",
-        "संचालन और प्रथाओं को मार्गदर्शित करने वाले सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और स्थापित वैधानिक ढांचा",
-        "कार्यान्वयन और परिणामों को निर्देशित करने वाले रणनीतिक दिशानिर्देश"
+        "IV → II → I → III",
+        "IV → I → II → III",
+        "II → IV → I → III",
+        "I → IV → II → III"
       ],
       "option_labels": [
         "A",
@@ -2361,27 +2361,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; General Financial Rules GFR 2017",
+      "source": "General Financial Rules (GFR) 2017, Chapter 6 (Procurement of Goods and Services).",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding II, IV, I, III, which of the following is correct?",
+      "question_english": "What is the correct chronological sequence of the following steps in the standard government procurement cycle under GFR 2017?\nI. Evaluation of technical and financial bids\nII. Publication of tender notice\nIII. Award of contract\nIV. Determination of requirements and framing of specifications",
       "options_english": [
-        "Operational criteria that ensure effective implementation",
-        "General principles guiding operations and practices",
-        "Primary definition and the legal framework established",
-        "Strategic guidelines that direct execution and outcomes"
+        "IV → II → I → III",
+        "IV → I → II → III",
+        "II → IV → I → III",
+        "I → IV → II → III"
       ],
-      "correct_answer": "c",
-      "explanation_english": "The standard procurement cycle follows a systematic chronological order. First, the procuring entity determines operational requirements and frames technical specifications. Next, the entity publishes the tender invitation to attract vendor offers. Following tender submission, the committee systematically evaluates technical and financial bids against pre-established criteria. Finally, the competent authority approves the selection and issues the formal contract award.",
-      "explanation_hindi": "सही उत्तर (c) है। मानक खरीद चक्र एक व्यवस्थित कालानुक्रमिक क्रम का पालन करता है। सबसे पहले, खरीदने वाली संस्था संचालनात्मक आवश्यकताओं को निर्धारित करती है और तकनीकी विशिष्टताओं को तैयार करती है। इसके बाद, संस्था विक्रेता प्रस्तावों को आकर्षित करने के लिए निविदा आमंत्रण प्रकाशित करती है। निविदा प्रस्तुत करने के बाद, समिति पूर्व-निर्धारित मानदंडों के खिलाफ तकनीकी और वित्तीय बोलियों का व्यवस्थित मूल्यांकन करती है। अंत में, सक्षम प्राधिकरण चयन को मंजूरी देता है और औपचारिक अनुबंध पुरस्कार जारी करता है।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct. The standard procurement cycle under GFR 2017 follows: (IV) Determination of requirements & specifications → (II) Publication of tender notice → (I) Evaluation of bids → (III) Award of contract. Option (a) places evaluation before tender publication. Option (c) starts with tender publication before defining requirements. Option (d) starts with evaluation, which is logically impossible.",
+      "explanation_hindi": "विकल्प (b) सही है। GFR 2017 के तहत मानक खरीद चक्र इस प्रकार है: (IV) आवश्यकताओं और विशिष्टताओं का निर्धारण → (II) निविदा सूचना का प्रकाशन → (I) बोलियों का मूल्यांकन → (III) अनुबंध का प्रदान। विकल्प (a) मूल्यांकन को निविदा प्रकाशन से पहले रखता है। विकल्प (c) आवश्यकताओं को परिभाषित करने से पहले निविदा प्रकाशन से शुरू होता है। विकल्प (d) मूल्यांकन से शुरू होता है, जो तार्किक रूप से असंभव है। सही उत्तर (b) है।",
       "topic": "General Financial Rules GFR 2017",
       "difficulty": "medium",
-      "key_facts": [
-        "Standard procurement cycle involves systematic steps.",
-        "Printed answer key: (C) II, IV, I, III"
-      ],
+      "key_facts": "Printed answer key: (B) — GFR 2017 Procurement Cycle: Requirement → Tender → Evaluation → Award.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template"
+      ]
     },
     {
       "id": "upessc_m28_q79",

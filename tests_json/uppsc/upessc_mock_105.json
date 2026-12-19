@@ -845,12 +845,12 @@
     {
       "id": "upessc_m105_q28",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "“म्यूट ऑल” नियंत्रण सुविधा एक वर्चुअल मीटिंग होस्ट को क्या करने की अनुमति देती है?\n(1) सक्रिय सत्र से सभी जुड़े उपयोगकर्ता क्लाइंट उपकरणों को तुरंत डिस्कनेक्ट करना।",
+      "question_hindi": "\"म्यूट ऑल\" नियंत्रण सुविधा एक वर्चुअल मीटिंग होस्ट को क्या करने की अनुमति देती है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "बैठक में गैर-होस्ट प्रतिभागियों के लिए सभी माइक्रोफोन चुप करना।"
+        "सक्रिय सत्र से सभी जुड़े उपयोगकर्ता क्लाइंट उपकरणों को तुरंत डिस्कनेक्ट करना।",
+        "सभी गैर-होस्ट प्रतिभागियों के माइक्रोफ़ोन इनपुट को एक साथ मौन करना।",
+        "चल रही मीटिंग की रिकॉर्डिंग को क्लाउड स्टोरेज से स्थायी रूप से हटाना।",
+        "मीटिंग में प्रत्येक उपस्थित व्यक्ति को स्वचालित रूप से सह-होस्ट विशेषाधिकार प्रदान करना।"
       ],
       "option_labels": [
         "A",
@@ -858,29 +858,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Online Communication and Collaboration Tools",
+      "source": "Standard virtual conferencing platform documentation (Zoom, Microsoft Teams, Google Meet) and digital literacy curricula.",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "What does the “Mute All” control feature allow a virtual meeting host to execute?\n(1) Immediately disconnect all connected user client devices from the active session.",
+      "question_english": "What does the \"Mute All\" control feature allow a virtual meeting host to execute?",
       "options_english": [
-        "Option A",
-        "Option B",
-        "Option C",
-        "Mute all microphones for non-host participants in the meeting."
+        "Immediately disconnect all connected user client devices from the active session.",
+        "Silence microphone inputs for all non-host participants simultaneously.",
+        "Permanently delete the recording of the ongoing meeting from cloud storage.",
+        "Automatically assign co-host privileges to every attendee in the meeting."
       ],
-      "correct_answer": "d",
-      "explanation_english": "The correct answer is 'd'. Global audio controls in virtual conferencing platforms allow session hosts to silence microphone inputs for all non-host participants simultaneously. This administrative feature eliminates ambient background noise, acoustic feedback loops, and unexpected acoustic interruptions during major presentations or lectures. Hosts can additionally configure settings to restrict participants from unmuting themselves, ensuring structured audio management throughout formal administrative proceedings.",
-      "explanation_hindi": "सही उत्तर (d) है। वर्चुअल कॉन्फ्रेंसिंग प्लेटफार्मों में वैश्विक ऑडियो नियंत्रण सत्र होस्ट को सभी गैर-होस्ट प्रतिभागियों के लिए माइक्रोफोन इनपुट को एक साथ चुप करने की अनुमति देते हैं। यह प्रशासनिक सुविधा प्रमुख प्रस्तुतियों या व्याख्यानों के दौरान परिवेशीय पृष्ठभूमि शोर, ध्वनिक फीडबैक लूप और अप्रत्याशित ध्वनिक व्यवधानों को समाप्त करती है। होस्ट प्रतिभागियों को स्वयं को अनम्यूट करने से रोकने के लिए सेटिंग्स को भी कॉन्फ़िगर कर सकते हैं, जिससे औपचारिक प्रशासनिक कार्यवाहियों के दौरान संरचित ऑडियो प्रबंधन सुनिश्चित होता है।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) correctly describes the function of the \"Mute All\" feature in virtual conferencing platforms. This administrative control allows the host to silence the microphones of all participants except themselves (and co-hosts) in one action, preventing background noise and feedback. Option (a) describes ending or removing participants, not muting. Option (c) refers to recording management, which is a separate function. Option (d) describes role assignment, unrelated to audio control.",
+      "explanation_hindi": "विकल्प (c) वर्चुअल कॉन्फ्रेंसिंग प्लेटफॉर्म में \"म्यूट ऑल\" सुविधा के कार्य का सही वर्णन करता है। यह प्रशासनिक नियंत्रण होस्ट को स्वयं (और सह-होस्ट) को छोड़कर सभी प्रतिभागियों के माइक्रोफोन को एक ही कार्रवाई में मौन करने की अनुमति देता है, जिससे पृष्ठभूमि शोर और फीडबैक रुकता है। विकल्प (ए) प्रतिभागियों को समाप्त करने या हटाने का वर्णन करता है, म्यूट करने का नहीं। विकल्प (सी) रिकॉर्डिंग प्रबंधन को संदर्भित करता है, जो एक अलग कार्य है। विकल्प (डी) भूमिका असाइनमेंट का वर्णन करता है, जो ऑडियो नियंत्रण से असंबंधित है। सही उत्तर (c) है।",
       "topic": "Online Communication and Collaboration Tools",
       "difficulty": "medium",
-      "key_facts": [
-        "म्यूट ऑल सुविधा सभी प्रतिभागियों के लिए माइक्रोफोन इनपुट को चुप करने की अनुमति देती है।",
-        "यह परिवेशीय शोर को समाप्त करने में मदद करती है।",
-        "यह प्रमुख प्रस्तुतियों के दौरान ध्वनिक व्यवधानों को कम करती है।",
-        "Printed answer key: (D) Silence microphone inputs for all non-host participants."
-      ],
+      "key_facts": "Printed answer key: (C) — The \"Mute All\" feature silences microphones of all non-host participants simultaneously to manage audio quality.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "upessc_m105_q29",

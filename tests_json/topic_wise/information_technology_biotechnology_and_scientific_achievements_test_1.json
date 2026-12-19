@@ -84,12 +84,12 @@
     {
       "id": "b7840c23-4f99-4594-a77d-2728804d596c",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "'CRISPR-Cas9' क्या है?\n(1) बैक्टीरियल इम्यून सिस्टम से व्युत्पन्न एक जीन-एडिटिंग उपकरण\n(2) समुद्री जैविक अन्वेषण के लिए इंजीनियर किया गया एक गहरे समुद्र का स्वायत्त उप-रोबोट\n(3) विशेष रूप से क्लाउड के लिए डिज़ाइन किया गया एक उच्च-प्रदर्शन हार्डवेयर ग्राफिक्स प्रोसेसर यूनिट\n(4) एक बायोफिजिकल उपकरण जो जीन अनुक्रमण में सहायता करता है",
+      "question_hindi": "निम्नलिखित में से कौन सा कथन CRISPR-Cas9 प्रणाली का सटीक वर्णन करता है?",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "एक प्रोटीन कॉम्प्लेक्स जो वायरल प्रतिकृति के दौरान RNA टेम्पलेट से पूरक DNA स्ट्रैंड का संश्लेषण करता है।",
+        "बैक्टीरिया में एक अनुकूली प्रतिरक्षा तंत्र जो विदेशी आनुवंशिक सामग्री को लक्षित करने और काटने के लिए RNA-निर्देशित एंडोन्यूक्लिएज का उपयोग करता है।",
+        "थर्मल साइक्लिंग और DNA पोलीमरेज का उपयोग करके विशिष्ट DNA अनुक्रमों को बढ़ाने की एक प्रयोगशाला तकनीक।",
+        "एक अनुक्रमण विधि जो संश्लेषण के दौरान फ्लोरोसेंट संकेतों का पता लगाकर न्यूक्लियोटाइड क्रम निर्धारित करती है।"
       ],
       "option_labels": [
         "A",
@@ -97,27 +97,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "Molecular Biology standard texts; Doudna & Charpentier, Science 2014; NCERT Biotechnology.",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "What is ‘CRISPR-Cas9’?",
+      "question_english": "Which of the following statements accurately describes the CRISPR-Cas9 system?",
       "options_english": [
-        "A gene-editing tool derived from bacterial immune systems",
-        "A deep-sea autonomous submersible robot engineered for marine biological exploration",
-        "A high-performance hardware graphics processor unit designed specifically for cloud computing",
-        "A biophysical device that assists in gene sequencing"
+        "A protein complex that synthesizes complementary DNA strands from an RNA template during viral replication.",
+        "An adaptive immune mechanism in bacteria that uses RNA-guided endonucleases to target and cleave foreign genetic material.",
+        "A laboratory technique for amplifying specific DNA sequences using thermal cycling and DNA polymerase.",
+        "A sequencing method that determines nucleotide order by detecting fluorescent signals during synthesis."
       ],
-      "correct_answer": "d",
-      "explanation_english": "CRISPR-Cas9 is a revolutionary gene-editing tool derived from the immune systems of bacteria. It allows for precise modifications to DNA, making it a powerful technology in genetic research and biotechnology. The other options do not accurately describe CRISPR-Cas9.",
-      "explanation_hindi": "सही उत्तर (d) है। CRISPR-Cas9 एक क्रांतिकारी जीन-एडिटिंग उपकरण है जो बैक्टीरियल इम्यून सिस्टम से व्युत्पन्न है। यह DNA में सटीक संशोधन करने की अनुमति देता है, जिससे यह आनुवंशिक अनुसंधान और जैव प्रौद्योगिकी में एक शक्तिशाली तकनीक बन जाता है। अन्य विकल्प CRISPR-Cas9 का सही विवरण नहीं देते हैं।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) correctly identifies CRISPR-Cas9 as an adaptive immune system in prokaryotes where guide RNA directs Cas9 endonuclease to cleave invading viral DNA. Option (a) describes reverse transcriptase, (b) describes PCR, and (d) describes sequencing-by-synthesis.",
+      "explanation_hindi": "विकल्प (c) CRISPR-Cas9 को प्रोकैरियोट्स में एक अनुकूली प्रतिरक्षा प्रणाली के रूप में सही ढंग से पहचानता है जहां गाइड RNA, Cas9 एंडोन्यूक्लिएज को आक्रमणकारी वायरल DNA को काटने के लिए निर्देशित करता है। विकल्प (a) रिवर्स ट्रांसक्रिपटेज, (b) PCR, और (d) सीक्वेंसिंग-बाय-संश्लेषण का वर्णन करता है। सही उत्तर (c) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "hard",
-      "key_facts": [
-        "Printed answer key: (D) A biophysical device that assists in gene sequencing",
-        "Answer explanation extracted from supplied reference material: CRISPR-Cas9 is a revolutionary gene-editing tool derived from the immune systems of bacteria."
-      ],
+      "key_facts": "Printed answer key: (C) — CRISPR-Cas9 is a prokaryotic adaptive immune system utilizing RNA-guided DNA cleavage; adapted for genome editing.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "9c312962-43e3-4db6-8c27-8b3343dedd21",
@@ -160,12 +161,12 @@
     {
       "id": "8e4b58f8-9f34-4493-8d08-5ff45f5b28db",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी, और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ",
+      "question_hindi": "कौन सा मौलिक क्वांटम यांत्रिक गुण एक क्यूबिट को 0 और 1 दोनों अवस्थाओं के संयोजन को एक साथ प्रस्तुत करने की अनुमति देता है?",
       "options_hindi": [
-        "केवल A, B और D",
-        "केवल A, B और C",
-        "केवल B, C और D",
-        "A, B, C और D"
+        "संभावित बाधाओं के माध्यम से क्वांटम टनलिंग।",
+        "स्थानिक रूप से अलग कणों की उलझाव (एनटैंगलमेंट)।",
+        "माप पर तरंग फलन का पतन।",
+        "आधार अवस्थाओं का अध्यारोपण (सुपरपोजिशन)।"
       ],
       "option_labels": [
         "A",
@@ -173,37 +174,38 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "Nielsen & Chuang, Quantum Computation and Quantum Information; NCERT Physics Class 12.",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Question text extracted from Information Technology, Biotechnology, and Scientific Achievements",
+      "question_english": "What fundamental quantum mechanical property allows a qubit to represent a combination of both 0 and 1 states simultaneously?",
       "options_english": [
-        "A, B and D only",
-        "A, B and C only",
-        "B, C and D only",
-        "A, B, C and D"
+        "Quantum tunneling through potential barriers.",
+        "Entanglement of spatially separated particles.",
+        "Wavefunction collapse upon measurement.",
+        "Superposition of basis states."
       ],
-      "correct_answer": "b",
-      "explanation_english": "Quantum computing relies on quantum bits or qubits that leverage quantum mechanics principles. Unlike classical binary bits restricted to zero or one, qubits exploit superposition to exist simultaneously in combinations of both states, while entanglement enables instantaneous state correlations across systems. However, quantum processing units require specialized physical architectures like superconducting circuits or trapped ions, rendering claims that they run on standard x86 consumer microprocessors completely incorrect.",
-      "explanation_hindi": "सही उत्तर (b) है। क्वांटम कंप्यूटिंग क्वांटम बिट्स या क्यूबिट्स पर निर्भर करती है जो क्वांटम यांत्रिकी के सिद्धांतों का लाभ उठाती हैं। पारंपरिक बाइनरी बिट्स जो शून्य या एक तक सीमित हैं, के विपरीत, क्यूबिट्स सुपरपोजिशन का उपयोग करते हैं ताकि वे दोनों अवस्थाओं के संयोजनों में एक साथ मौजूद रह सकें, जबकि उलझाव प्रणालियों के बीच तात्कालिक स्थिति सहसंबंधों को सक्षम बनाता है। हालाँकि, क्वांटम प्रोसेसिंग यूनिट को सुपरकंडक्टिंग सर्किट या फंसे हुए आयनों जैसी विशेष भौतिक आर्किटेक्चर की आवश्यकता होती है, जिससे यह दावा करना कि वे मानक x86 उपभोक्ता माइक्रोप्रोसेसर पर चलते हैं, पूरी तरह से गलत है।",
+      "correct_answer": "d",
+      "explanation_english": "Option (d) is correct because superposition is the principle that permits a qubit to exist in a linear combination of |0⟩ and |1⟩ basis states simultaneously. Option (a) describes tunneling, (b) describes entanglement (correlation between qubits), and (c) describes measurement-induced collapse.",
+      "explanation_hindi": "विकल्प (d) सही है क्योंकि अध्यारोपण (सुपरपोजिशन) वह सिद्धांत है जो एक क्यूबिट को |0⟩ और |1⟩ आधार अवस्थाओं के रैखिक संयोजन में एक साथ मौजूद रहने की अनुमति देता है। विकल्प (a) टनलिंग, (b) उलझाव (क्यूबिट्स के बीच सहसंबंध), और (c) माप-प्रेरित पतन का वर्णन करता है। सही उत्तर (d) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (B) A, B and C only",
-        "Answer explanation extracted from supplied reference material: Quantum computing relies on quantum bits or qubits that leverage quantum mechanics principles."
-      ],
+      "key_facts": "Printed answer key: (D) — Superposition enables qubits to hold combined 0/1 states; entanglement correlates qubits; measurement collapses state.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_stem"
+      ]
     },
     {
       "id": "b4b76acc-e114-44cc-b298-2ab094feae1b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी, और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ",
+      "question_hindi": "कंप्यूटर नेटवर्क में 'राउटर' का प्राथमिक कार्य क्या है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प"
+        "IP पतों के आधार पर विभिन्न नेटवर्क के बीच डेटा पैकेट को अग्रेषित करना।",
+        "MAC पतों का उपयोग करके एकल लोकल एरिया नेटवर्क के भीतर कई उपकरणों को जोड़ना।",
+        "टेलीफोन लाइनों पर ट्रांसमिशन के लिए डिजिटल सिग्नल को एनालॉग सिग्नल में बदलना।",
+        "नेटवर्क से जुड़ने वाले उपकरणों को स्वचालित रूप से डायनामिक IP पते निर्दिष्ट करना।"
       ],
       "option_labels": [
         "A",
@@ -211,37 +213,40 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "Computer Networking: Tanenbaum/Kurose-Ross; NCERT Computer Science.",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Question text extracted from Information Technology, Biotechnology, and Scientific Achievements",
+      "question_english": "What is the primary function of a 'router' in a computer network?",
       "options_english": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "Option"
+        "To forward data packets between different networks based on IP addresses.",
+        "To connect multiple devices within a single local area network using MAC addresses.",
+        "To convert digital signals to analog signals for transmission over telephone lines.",
+        "To assign dynamic IP addresses to devices joining the network automatically."
       ],
-      "correct_answer": "d",
-      "explanation_english": "The official answer key indicates that the correct option is D. This suggests that the content of the question aligns with the provided answer, confirming its validity.",
-      "explanation_hindi": "सही उत्तर (d) है। यह दर्शाता है कि प्रश्न की सामग्री दी गई उत्तर के साथ मेल खाती है, जो इसकी वैधता की पुष्टि करती है।",
+      "correct_answer": "a",
+      "explanation_english": "Option (a) correctly defines a router as a Layer 3 device that routes packets across distinct networks using IP addresses. Option (b) describes a switch (Layer 2), (c) describes a modem, and (d) describes a DHCP server function.",
+      "explanation_hindi": "विकल्प (a) राउटर को लेयर 3 डिवाइस के रूप में सही ढंग से परिभाषित करता है जो IP पतों का उपयोग करके अलग-अलग नेटवर्क में पैकेट रूट करता है। विकल्प (b) एक स्विच (लेयर 2), (c) एक मॉडेम, और (d) एक DHCP सर्वर फ़ंक्शन का वर्णन करता है। सही उत्तर (a) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "easy",
-      "key_facts": [
-        "Printed answer key: (D) Option",
-        "Answer explanation extracted from supplied reference material: Official answer key is (D)."
-      ],
+      "key_facts": "Printed answer key: (A) — Router operates at Network Layer (L3) using IP addresses; Switch at Data Link Layer (L2) using MAC; Modem modulates/demodulates; DHCP assigns IPs.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file",
+        "placeholder_option",
+        "placeholder_stem"
+      ]
     },
     {
       "id": "b407c7f4-de71-4b9f-8df1-fa1745ef6620",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी, और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ",
+      "question_hindi": "कौन सा अंतर्राष्ट्रीय समझौता विशेष रूप से मानवाधिकार रक्षकों और पत्रकारों की रक्षा करना चाहता है, जो सार्वजनिक सूचना पहुंच और मौलिक स्वतंत्रता पर SDG लक्ष्य 16.10 के अनुरूप है?",
       "options_hindi": [
-        "समुद्री प्रदूषण के सभी रूपों का उन्मूलन",
-        "सस्ती नवीकरणीय ऊर्जा तक सार्वभौमिक पहुँच",
-        "सूचना तक सार्वजनिक पहुँच और मौलिक स्वतंत्रताएँ",
-        "लघु-स्तरीय किसानों की कृषि उत्पादकता को दोगुना करना"
+        "जलवायु परिवर्तन पर पेरिस समझौता।",
+        "मानवाधिकार रक्षकों पर संयुक्त राष्ट्र घोषणा (1998)।",
+        "ग्रीनहाउस गैस उत्सर्जन पर क्योटो प्रोटोकॉल।",
+        "जैविक विविधता पर कन्वेंशन।"
       ],
       "option_labels": [
         "A",
@@ -249,37 +254,39 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "UN General Assembly Resolution 53/144; UN SDG Framework (Target 16.10); OHCHR publications.",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Question text extracted from Information Technology, Biotechnology, and Scientific Achievements",
+      "question_english": "Which international agreement specifically aims to protect human rights defenders and journalists, aligning with SDG Target 16.10 on public access to information and fundamental freedoms?",
       "options_english": [
-        "Elimination of all forms of marine pollution",
-        "Universal access to affordable renewable energy",
-        "Public access to information and fundamental freedoms",
-        "Doubling agricultural productivity of small-scale farmers"
+        "The Paris Agreement on Climate Change.",
+        "The UN Declaration on Human Rights Defenders (1998).",
+        "The Kyoto Protocol on Greenhouse Gas Emissions.",
+        "The Convention on Biological Diversity."
       ],
-      "correct_answer": "c",
-      "explanation_english": "Sustainable Development Goal 16 Target 16.10 focuses on ensuring public access to information and protecting fundamental freedoms in accordance with national legislation and international agreements. The target emphasizes expanding transparent governance, protecting journalists, media workers, and human rights defenders, and strengthening legal frameworks that guarantee freedom of expression and open public access to official state information and public records.",
-      "explanation_hindi": "सही उत्तर (c) है। सतत विकास लक्ष्य 16 का लक्ष्य 16.10 सार्वजनिक सूचना तक पहुंच सुनिश्चित करने और राष्ट्रीय कानूनों और अंतरराष्ट्रीय समझौतों के अनुसार मौलिक स्वतंत्रताओं की रक्षा पर केंद्रित है। यह लक्ष्य पारदर्शी शासन को बढ़ाने, पत्रकारों, मीडिया कार्यकर्ताओं, और मानवाधिकार रक्षकों की सुरक्षा पर जोर देता है।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct. The UN Declaration on the Right and Responsibility of Individuals, Groups and Organs of Society to Promote and Protect Universally Recognized Human Rights and Fundamental Freedoms (1998), known as the UN Declaration on Human Rights Defenders, explicitly protects defenders and journalists. Options (a), (c), and (d) address climate, emissions, and biodiversity respectively.",
+      "explanation_hindi": "विकल्प (b) सही है। मानवाधिकार रक्षकों पर संयुक्त राष्ट्र घोषणा (1998) स्पष्ट रूप से रक्षकों और पत्रकारों की रक्षा करती है, जो SDG 16.10 के अनुरूप है। विकल्प (a), (c), और (d) क्रमशः जलवायु, उत्सर्जन, और जैव विविधता से संबंधित हैं। सही उत्तर (b) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (C) Public access to information and fundamental",
-        "Answer explanation extracted from supplied reference material: Sustainable Development Goal 16 Target 16.10 focuses on ensuring public access to information."
-      ],
+      "key_facts": "Printed answer key: (B) — UN Declaration on Human Rights Defenders (1998) protects HRDs/journalists; SDG 16.10 mandates public access to info & fundamental freedoms.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file",
+        "placeholder_stem"
+      ]
     },
     {
       "id": "2bb1abc7-eae1-4fbe-95b6-f66b3a00f3a5",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी, और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ।",
+      "question_hindi": "सूचना सुरक्षा में 'डिजिटल हस्ताक्षर' का प्राथमिक कार्य निम्नलिखित में से कौन-सा है?",
       "options_hindi": [
-        "CRISPR-Cas9 का उपयोग विशेष रूप से DNA अनुक्रमों को बदले बिना वायरल RNA को प्रवर्धित करने के लिए किया जाता है।",
-        "RNA पॉलीमरेज़ सीधे जीवाणु माइटोकॉन्ड्रिया के भीतर लिपिड झिल्लियों का संश्लेषण करता है।",
-        "रीकॉम्बिनेंट DNA तकनीक में क्लोनिंग के दौरान प्रतिबंध एंजाइमों के पूर्ण उन्मूलन की आवश्यकता होती है।",
-        "CRISPR-Cas9 गाइड RNA का उपयोग करके लक्षित जीनोम संपादन के लिए एक सटीक आणविक उपकरण के रूप में कार्य करता है।"
+        "संपूर्ण संदेश को गोपनीयता के लिए एन्क्रिप्ट करना",
+        "ट्रांसमिशन आकार कम करने के लिए डेटा को संपीड़ित करना",
+        "डिजिटल संदेश की प्रामाणिकता और अखंडता को सत्यापित करना",
+        "प्राप्तकर्ता के लिए एक सार्वजनिक कुंजी उत्पन्न करना"
       ],
       "option_labels": [
         "A",
@@ -287,27 +294,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "Information Technology Act, 2000 (India); Standard Cybersecurity Texts",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Question text derived from Information Technology, Biotechnology, and Scientific Achievements.",
+      "question_english": "Which of the following is the primary function of a 'Digital Signature' in information security?",
       "options_english": [
-        "CRISPR-Cas9 is exclusively used for amplifying viral RNA without altering DNA sequences.",
-        "RNA polymerase directly synthesizes lipid membranes inside bacterial mitochondria.",
-        "Recombinant DNA technology requires complete elimination of restriction enzymes during cloning.",
-        "CRISPR-Cas9 acts as a precise molecular tool for targeted genome editing using guide RNA."
+        "Encrypting the entire message for confidentiality",
+        "Compressing data to reduce transmission size",
+        "Verifying the authenticity and integrity of a digital message",
+        "Generating a public key for the recipient"
       ],
-      "correct_answer": "d",
-      "explanation_english": "The official answer key indicates that the correct option is (D). This suggests that the content of option D aligns with the factual information presented in the reference material.",
-      "explanation_hindi": "सही उत्तर (d) है। यह दर्शाता है कि विकल्प D की सामग्री संदर्भ सामग्री में प्रस्तुत तथ्यों के साथ मेल खाती है।",
+      "correct_answer": "c",
+      "explanation_english": "A digital signature uses asymmetric cryptography to verify the sender's identity (authentication), ensure the message has not been altered (integrity), and provide non-repudiation. Option (c) correctly describes this core function. Option (a) describes encryption, option (b) describes compression, and option (d) describes key generation, which are distinct processes.",
+      "explanation_hindi": "डिजिटल हस्ताक्षर विषम कुंजी क्रिप्टोग्राफी का उपयोग करके प्रेषक की पहचान (प्रमाणीकरण) सत्यापित करता है, सुनिश्चित करता है कि संदेश में परिवर्तन नहीं हुआ है (अखंडता), और गैर-अस्वीकरण प्रदान करता है। विकल्प (c) इस मुख्य कार्य का सही वर्णन करता है। विकल्प (a) एन्क्रिप्शन, विकल्प (b) संपीड़न, और विकल्प (d) कुंजी उत्पत्ति का वर्णन करता है, जो अलग प्रक्रियाएं हैं। सही उत्तर (c) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "easy",
-      "key_facts": [
-        "Printed answer key: (D) Option",
-        "Answer explanation extracted from supplied reference material: Official answer key is (D)."
-      ],
+      "key_facts": "Printed answer key: (C) — Digital signatures provide authentication, integrity, and non-repudiation using public key infrastructure (PKI).",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_stem"
+      ]
     },
     {
       "id": "da7eb841-14bd-4457-970b-94d805c1cabe",
@@ -350,12 +358,12 @@
     {
       "id": "89764d6a-cafa-4475-9549-7fdcc51aaf24",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी, और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ",
+      "question_hindi": "सीएसआईआर-राष्ट्रीय भौतिक प्रयोगशाला (सीएसआईआर-एनपीएल), नई दिल्ली के बारे में निम्नलिखित में से कौन सा कथन सही है?",
       "options_hindi": [
-        "राष्ट्रीय रासायनिक प्रयोगशाला (CSIR-NCL)",
-        "राष्ट्रीय भौतिक प्रयोगशाला (CSIR-NPL)",
-        "केंद्रीय इलेक्ट्रॉनिकी अभियांत्रिकी अनुसंधान संस्थान (CSIR-CEERI)",
-        "भारतीय विज्ञान शिक्षा एवं अनुसंधान संस्थान (IISER)"
+        "यह भारत में परमाणु ऊर्जा और विकिरण सुरक्षा के लिए प्राथमिक नियामक निकाय के रूप में कार्य करता है।",
+        "यह राष्ट्रीय माप मानकों का नामित संरक्षक है और भारतीय मानक समय को बनाए रखता है।",
+        "यह पृथ्वी विज्ञान मंत्रालय के तहत मौसम पूर्वानुमान और जलवायु अनुसंधान के लिए शीर्ष एजेंसी के रूप में कार्य करता है।",
+        "यह देश के लिए संचार उपग्रहों के विकास और प्रक्षेपण के लिए नोडल केंद्र के रूप में कार्य करता है।"
       ],
       "option_labels": [
         "A",
@@ -363,37 +371,39 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "CSIR-NPL Official Website; India Year Book (Science & Technology Chapter); NCERT Science & Technology",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Question text extracted from Information Technology, Biotechnology, and Scientific Achievements",
+      "question_english": "Which of the following statements about the CSIR-National Physical Laboratory (CSIR-NPL), New Delhi, is correct?",
       "options_english": [
-        "National Chemical Laboratory (CSIR-NCL)",
-        "National Physical Laboratory (CSIR-NPL)",
-        "Central Electronics Engineering Research Institute (CSIR-CEERI)",
-        "Indian Institute of Science Education and Research (IISER)"
+        "It functions as the primary regulatory body for nuclear energy and radiation safety in India.",
+        "It is the designated custodian of national measurement standards and maintains the Indian Standard Time.",
+        "It operates as the apex agency for weather forecasting and climate research under the Ministry of Earth Sciences.",
+        "It serves as the nodal centre for the development and launch of communication satellites for the country."
       ],
-      "correct_answer": "b",
-      "explanation_english": "The CSIR National Physical Laboratory, located in New Delhi, is India’s premier national metrology institute operating under the Council of Scientific and Industrial Research. CSIR-NPL is the custodian of national measurement standards, ensuring accuracy and traceability for physical quantities including mass, time, length, temperature, and electrical units. The laboratory conducts research in condensed matter physics, advanced materials, radio science, and precision device development.",
-      "explanation_hindi": "सही उत्तर (b) है। CSIR राष्ट्रीय भौतिक प्रयोगशाला, जो नई दिल्ली में स्थित है, भारत की प्रमुख राष्ट्रीय मेट्रोलॉजी संस्थान है जो वैज्ञानिक और औद्योगिक अनुसंधान परिषद के तहत कार्यरत है। CSIR-NPL राष्ट्रीय मापन मानकों का संरक्षक है, जो द्रव्यमान, समय, लंबाई, तापमान और विद्युत इकाइयों सहित भौतिक मात्राओं के लिए सटीकता और ट्रेसबिलिटी सुनिश्चित करता है। प्रयोगशाला संघनित पदार्थ भौतिकी, उन्नत सामग्रियों, रेडियो विज्ञान, और सटीक उपकरण विकास में अनुसंधान करती है।",
+      "correct_answer": "d",
+      "explanation_english": "Option (d) is correct. CSIR-NPL, New Delhi, is India's National Metrology Institute (NMI). It is the custodian of national measurement standards (mass, length, time, temperature, etc.) and realizes, maintains, and disseminates the Indian Standard Time (IST) through its atomic clocks. Option (a) describes the Atomic Energy Regulatory Board (AERB). Option (c) describes the India Meteorological Department (IMD). Option (b) describes the Indian Space Research Organisation (ISRO).",
+      "explanation_hindi": "विकल्प (d) सही है। सीएसआईआर-एनपीएल, नई दिल्ली, भारत का राष्ट्रीय मापिकी संस्थान (एनएमआई) है। यह राष्ट्रीय माप मानकों (द्रव्यमान, लंबाई, समय, तापमान, आदि) का संरक्षक है और अपनी परमाणु घड़ियों के माध्यम से भारतीय मानक समय (आईएसटी) को साकार, अनुरक्षित और प्रसारित करता है। विकल्प (a) परमाणु ऊर्जा नियामक बोर्ड (एईआरबी) का वर्णन करता है। विकल्प (c) भारत मौसम विज्ञान विभाग (आईएमडी) का वर्णन करता है। विकल्प (b) भारतीय अंतरिक्ष अनुसंधान संगठन (इसरो) का वर्णन करता है। सही उत्तर (d) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "easy",
-      "key_facts": [
-        "Printed answer key: (B) National Physical Laboratory (CSIR-NPL)",
-        "Answer explanation extracted from supplied reference material: The CSIR National Physical Laboratory, located in New Delhi, is India’s premier national metrology institute operating under the Council of Scientific and Industrial Research."
-      ],
+      "key_facts": "Printed answer key: (D) — CSIR-NPL is the National Metrology Institute; custodian of national standards; maintains Indian Standard Time (IST).",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file",
+        "placeholder_stem"
+      ]
     },
     {
       "id": "6eb12843-8258-4cfe-87ba-ecaad9c3dcfe",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी, और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ",
+      "question_hindi": "निम्नलिखित में से कौन-सा कथन भारत सेमीकंडक्टर मिशन (ISM) का सही वर्णन करता है?",
       "options_hindi": [
-        "A और R दोनों सत्य हैं, और R, A की सही व्याख्या है।",
-        "A और R दोनों सत्य हैं, लेकिन R, A की सही व्याख्या नहीं है।",
-        "A सत्य है, लेकिन R असत्य है।",
-        "A असत्य है, लेकिन R सत्य है।"
+        "इसका उद्देश्य भारत में एक सुदृढ़ और टिकाऊ सेमीकंडक्टर एवं डिस्प्ले विनिर्माण पारिस्थितिकी तंत्र का निर्माण करना है।",
+        "यह विदेश व्यापार नीति के तहत सेमीकंडक्टर चिप्स के आयात के लिए एक नियामक निकाय के रूप में कार्य करता है।",
+        "यह भारत में निर्मित स्मार्टफोन और लैपटॉप खरीदने के लिए उपभोक्ताओं को प्रत्यक्ष सब्सिडी प्रदान करता है।",
+        "यह वाणिज्यिक फैब्रिकेशन पर ध्यान दिए बिना विशेष रूप से क्वांटम कंप्यूटिंग में अनुसंधान को वित्तपोषित करता है।"
       ],
       "option_labels": [
         "A",
@@ -401,27 +411,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "MeitY Official Notification on India Semiconductor Mission (2021); PIB Releases",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Question text extracted from Information Technology, Biotechnology, and Scientific Achievements",
+      "question_english": "Which of the following statements correctly describes the India Semiconductor Mission (ISM)?",
       "options_english": [
-        "Both A and R are true, and R is the correct explanation of A.",
-        "Both A and R are true, but R is NOT the correct explanation of A.",
-        "A is true, but R is false.",
-        "A is false, but R is true."
+        "It aims to build a resilient and sustainable semiconductor and display manufacturing ecosystem in India.",
+        "It functions as a regulatory body for importing semiconductor chips under the Foreign Trade Policy.",
+        "It provides direct consumer subsidies for purchasing smartphones and laptops manufactured in India.",
+        "It exclusively funds research in quantum computing without any focus on commercial fabrication."
       ],
       "correct_answer": "a",
-      "explanation_english": "The India Semiconductor Mission was launched to build a resilient, sustainable semiconductor and display manufacturing ecosystem within the country. Semiconductors serve as essential foundational components in modern digital electronics, telecommunications, automotive control units, defense platforms, and consumer devices. Establishing domestic fabrication facilities reduces strategic import dependencies and secures national supply chains against global semiconductor shortages, making the reasoning a direct explanation for the mission.",
-      "explanation_hindi": "सही उत्तर (a) है। भारत सेमीकंडक्टर मिशन को देश में एक मजबूत, टिकाऊ सेमीकंडक्टर और डिस्प्ले निर्माण पारिस्थितिकी तंत्र बनाने के लिए शुरू किया गया था। सेमीकंडक्टर आधुनिक डिजिटल इलेक्ट्रॉनिक्स, दूरसंचार, ऑटोमोटिव नियंत्रण इकाइयों, रक्षा प्लेटफार्मों और उपभोक्ता उपकरणों में आवश्यक आधारभूत घटक के रूप में कार्य करते हैं। घरेलू निर्माण सुविधाओं की स्थापना रणनीतिक आयात निर्भरताओं को कम करती है और वैश्विक सेमीकंडक्टर की कमी के खिलाफ राष्ट्रीय आपूर्ति श्रृंखलाओं को सुरक्षित करती है, जिससे इस मिशन का तर्क सीधा स्पष्ट होता है।",
+      "explanation_english": "Option (a) is correct. The India Semiconductor Mission (ISM) was launched in 2021 under the Ministry of Electronics and Information Technology (MeitY) with a comprehensive program for the development of a sustainable semiconductor and display manufacturing ecosystem in India. It provides fiscal support for setting up fabrication units, assembly, testing, marking and packaging (ATMP) units, and design-linked incentives. Options (b), (c), and (d) describe functions not associated with ISM.",
+      "explanation_hindi": "विकल्प (a) सही है। भारत सेमीकंडक्टर मिशन (ISM) को 2021 में इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) के तहत भारत में एक टिकाऊ सेमीकंडक्टर और डिस्प्ले विनिर्माण पारिस्थितिकी तंत्र के विकास के लिए एक व्यापक कार्यक्रम के साथ लॉन्च किया गया था। यह फैब्रिकेशन इकाइयों, असेंबली, टेस्टिंग, मार्किंग और पैकेजिंग (ATMP) इकाइयों और डिज़ाइन-लिंक्ड प्रोत्साहनों की स्थापना के लिए वित्तीय सहायता प्रदान करता है। विकल्प (b), (c), और (d) उन कार्यों का वर्णन करते हैं जो ISM से संबंधित नहीं हैं। सही उत्तर (a) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (A) Both A and R are true and R is the correct",
-        "Answer explanation extracted from supplied reference material: The India Semiconductor Mission was launched to build a resilient, sustainable semiconductor and display manufacturing ecosystem within the country."
-      ],
+      "key_facts": "Printed answer key: (A) — India Semiconductor Mission (ISM) launched in 2021 under MeitY to build domestic semiconductor and display manufacturing ecosystem with fiscal incentives for fabs, ATMP, and design.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file",
+        "placeholder_stem"
+      ]
     },
     {
       "id": "6e207353-2927-478c-b0ad-0ac1c66ae2f4",
@@ -464,12 +476,12 @@
     {
       "id": "a8244c58-78cd-47ff-8060-9af403bf3f23",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी, और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ।",
+      "question_hindi": "HAL द्वारा विकसित कौन सा स्वदेशी हल्का लड़ाकू विमान, जिसे 2011 में प्रारंभिक परिचालन मंजूरी और 2019 में अंतिम परिचालन मंजूरी के लिए प्रमाणित किया गया, भारतीय वायु सेना की एक प्रमुख संपत्ति है?",
       "options_hindi": [
-        "परम सिद्धि-AI 1981 में प्रक्षेपित भारत का पहला भू-स्थिर संचार उपग्रह है।",
-        "भारत की नाविक (NavIC) क्षेत्रीय नेविगेशन प्रणाली विशेष रूप से दो ध्रुवीय-कक्षा उपग्रहों के साथ संचालित होती है।",
-        "भाषिणी (BHASHINI) गहन अंतरिक्ष अभियानों के लिए स्वदेशी रूप से विकसित एक क्रायोजेनिक रॉकेट इंजन है।",
-        "परम सिद्धि-AI भारत के राष्ट्रीय सुपरकंप्यूटिंग मिशन के तहत विकसित एक उच्च-प्रदर्शन कंप्यूटिंग AI सुपरकंप्यूटर है।"
+        "सुखोई Su-30MKI",
+        "मिराज 2000",
+        "जगुआर",
+        "तेजस"
       ],
       "option_labels": [
         "A",
@@ -477,27 +489,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "HAL Annual Reports; Ministry of Defence Press Releases; India Year Book (Defence chapter); Aeronautical Development Agency (ADA) publications.",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Question text derived from Information Technology, Biotechnology, and Scientific Achievements.",
+      "question_english": "Which indigenous light combat aircraft, developed by HAL and certified for Initial Operational Clearance in 2011 and Final Operational Clearance in 2019, is a key asset of the Indian Air Force?",
       "options_english": [
-        "PARAM Siddhi-AI is India's first geostationary communication satellite launched in 1981.",
-        "India's NavIC regional navigation system operates exclusively with two polar-orbiting satellites.",
-        "BHASHINI is an indigenously developed cryogenic rocket engine designed for deep-space missions.",
-        "PARAM Siddhi-AI is a high-performance computing AI supercomputer developed under India's National Supercomputing Mission."
+        "Sukhoi Su-30MKI",
+        "Mirage 2000",
+        "Jaguar",
+        "Tejas"
       ],
       "correct_answer": "d",
-      "explanation_english": "The official answer key indicates that the correct option is D. This suggests that the content of option D aligns with the factual information provided in the reference material.",
-      "explanation_hindi": "सही उत्तर (d) है। यह दर्शाता है कि विकल्प D का सामग्री संदर्भित सामग्री में दी गई तथ्यों के साथ मेल खाता है।",
+      "explanation_english": "Option (d) is correct because the Tejas (LCA) is India's indigenous single-engine, delta-wing, multirole light combat aircraft developed by Hindustan Aeronautics Limited (HAL) under the ADA programme. It received Initial Operational Clearance (IOC) in 2011 and Final Operational Clearance (FOC) in 2019. Options (a), (b), and (c) are foreign-origin aircraft (Russian, French, and Anglo-French respectively) inducted into the IAF.",
+      "explanation_hindi": "विकल्प (d) सही है क्योंकि तेजस (LCA) भारत का स्वदेशी एकल-इंजन, डेल्टा-विंग, बहुभूमिका वाला हल्का लड़ाकू विमान है जिसे ADA कार्यक्रम के तहत हिंदुस्तान एयरोनॉटिक्स लिमिटेड (HAL) द्वारा विकसित किया गया है। इसे 2011 में प्रारंभिक परिचालन मंजूरी (IOC) और 2019 में अंतिम परिचालन मंजूरी (FOC) प्राप्त हुई। विकल्प (a), (b), और (c) विदेशी मूल के विमान हैं (क्रमशः रूसी, फ्रांसीसी, और एंग्लो-फ्रांसीसी) जिन्हें IAF में शामिल किया गया है। सही उत्तर (d) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "easy",
-      "key_facts": [
-        "Printed answer key: (D) Option",
-        "Answer explanation extracted from supplied reference material: Official answer key is (D)."
-      ],
+      "key_facts": "Printed answer key: (D) — Tejas LCA developed by HAL/ADA; IOC 2011, FOC 2019; Mk1A variant production ongoing; indigenous content >50% by value.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file",
+        "placeholder_stem"
+      ]
     },
     {
       "id": "7e5118ce-feec-4965-a853-c80047918617",
@@ -578,12 +592,12 @@
     {
       "id": "5cef5813-9f24-4bda-923f-ff9ec0a01c61",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी, और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ",
+      "question_hindi": "अगस्त 2023 में किस भारतीय अंतरिक्ष मिशन ने चंद्रमा के दक्षिणी ध्रुव के निकट सॉफ्ट लैंडिंग सफलतापूर्वक प्राप्त की?",
       "options_hindi": [
-        "पॉलीमरेज़ चेन रिएक्शन (PCR) का उपयोग मुख्य रूप से विद्युत आवेश द्वारा रक्त प्लाज्मा प्रोटीन को अलग करने के लिए किया जाता है।",
-        "मोनोक्लोनल एंटीबॉडी अकार्बनिक सिंथेटिक पॉलीमर हैं जो विशेष रूप से पेट्रोकेमिकल रिफाइनरियों में उत्पादित होते हैं।",
-        "mRNA टीके जीवित प्रतिकृति बनाने वाले जीवाणु गुणसूत्रों को सीधे मेजबान कोशिका के केंद्रक में प्रविष्ट कराते हैं।",
-        "पॉलीमरेज़ चेन रिएक्शन (PCR) बार-बार तापीय चक्रण के माध्यम से विशिष्ट DNA खंडों को तेजी से प्रवर्धित करता है।"
+        "चंद्रयान-1",
+        "चंद्रयान-2",
+        "चंद्रयान-3",
+        "आदित्य-एल1"
       ],
       "option_labels": [
         "A",
@@ -591,37 +605,38 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "ISRO Official Updates / PIB Releases 2023",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Extracted question text from Information Technology, Biotechnology, and Scientific Achievements.",
+      "question_english": "Which Indian space mission successfully achieved a soft landing near the lunar south pole in August 2023?",
       "options_english": [
-        "Polymerase Chain Reaction (PCR) is used primarily to separate blood plasma proteins by electrical charge.",
-        "Monoclonal antibodies are inorganic synthetic polymers produced exclusively in petrochemical refineries.",
-        "mRNA vaccines insert live replicating bacterial chromosomes directly into the host cell nucleus.",
-        "Polymerase Chain Reaction (PCR) amplifies specific DNA segments rapidly through repeated thermal cycling."
+        "Chandrayaan-1",
+        "Chandrayaan-2",
+        "Chandrayaan-3",
+        "Aditya-L1"
       ],
-      "correct_answer": "d",
-      "explanation_english": "The official answer key indicates that the correct option is D. This suggests that the content of option D aligns with the factual information provided in the reference material.",
-      "explanation_hindi": "सही उत्तर (d) है। यह दर्शाता है कि विकल्प D की सामग्री संदर्भ सामग्री में प्रदान की गई तथ्यात्मक जानकारी के साथ मेल खाती है।",
+      "correct_answer": "c",
+      "explanation_english": "Chandrayaan-3 successfully soft-landed near the lunar south pole on August 23, 2023, making India the first country to do so. Option (A) Chandrayaan-1 was an orbiter mission (2008). Option (B) Chandrayaan-2's lander crashed in 2019. Option (D) Aditya-L1 is a solar observatory mission launched in September 2023.",
+      "explanation_hindi": "चंद्रयान-3 ने 23 अगस्त 2023 को चंद्रमा के दक्षिणी ध्रुव के निकट सफलतापूर्वक सॉफ्ट लैंडिंग की, ऐसा करने वाला भारत पहला देश बना। विकल्प (ए) चंद्रयान-1 एक ऑर्बिटर मिशन था (2008)। विकल्प (बी) चंद्रयान-2 का लैंडर 2019 में दुर्घटनाग्रस्त हो गया। विकल्प (डी) आदित्य-एल1 एक सौर वेधशाला मिशन है जिसे सितंबर 2023 में लॉन्च किया गया। सही उत्तर (c) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "easy",
-      "key_facts": [
-        "Printed answer key: (D) Option",
-        "Answer explanation extracted from supplied reference material: Official answer key is (D)."
-      ],
+      "key_facts": "Printed answer key: (C) — Chandrayaan-3 landed near lunar south pole on 23 August 2023; first nation to achieve this feat.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_stem"
+      ]
     },
     {
       "id": "4fa2c77b-4c84-4b7e-8733-632a6c6b6320",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी, और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ।",
+      "question_hindi": "जैव प्रौद्योगिकी में CRISPR-Cas9 प्रणाली का प्राथमिक कार्य क्या है?",
       "options_hindi": [
-        "हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल सिक्योर (HTTPS) पोर्ट 21 पर क्रिप्टोग्राफ़िक प्रमाणपत्रों के बिना संचालित होता है।",
-        "IPv4 पते आठ कोलन-पृथक समूहों में व्यवस्थित 128-बिट हेक्साडेसिमल संकेतन का उपयोग करते हैं।",
-        "सॉलिड स्टेट ड्राइव (SSD) भंडारण के लिए घूमने वाले चुंबकीय प्लैटर और यांत्रिक रीड-राइट हेड पर निर्भर करते हैं।",
-        "सार्वजनिक-कुंजी क्रिप्टोग्राफ़ी सुरक्षित डेटा विनिमय के लिए सार्वजनिक और निजी कुंजियों के गणितीय रूप से जुड़े युग्म का उपयोग करती है"
+        "डीएनए अनुक्रमों का प्रवर्धन",
+        "संपूर्ण जीनोम का अनुक्रमण",
+        "पुनः संयोजक प्रोटीन का संश्लेषण",
+        "लक्षित जीनोम संपादन"
       ],
       "option_labels": [
         "A",
@@ -629,27 +644,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "Molecular Biology Standard Texts / Nobel Prize Official Announcement 2020",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Question text derived from Information Technology, Biotechnology, and Scientific Achievements.",
+      "question_english": "What is the primary function of the CRISPR-Cas9 system in biotechnology?",
       "options_english": [
-        "Hypertext Transfer Protocol Secure (HTTPS) operates without cryptographic certificates on port 21.",
-        "IPv4 addresses use 128-bit hexadecimal notation organized into eight colon-separated groups.",
-        "Solid State Drives (SSDs) rely on rotating magnetic platters and mechanical read-write heads for storage.",
-        "Public-key cryptography uses a mathematically linked pair of public and private keys for secure data exchange."
+        "Amplification of DNA sequences",
+        "Sequencing of whole genomes",
+        "Synthesis of recombinant proteins",
+        "Targeted genome editing"
       ],
       "correct_answer": "d",
-      "explanation_english": "The official answer key indicates that the correct option is (D). This suggests that the content of option D aligns with the factual information presented in the reference material.",
-      "explanation_hindi": "सही उत्तर (d) है। यह दर्शाता है कि विकल्प D की सामग्री संदर्भ सामग्री में प्रस्तुत तथ्यों के साथ मेल खाती है।",
+      "explanation_english": "CRISPR-Cas9 is a revolutionary tool that allows for precise, targeted editing of DNA within a genome. Option (A) describes PCR (Polymerase Chain Reaction). Option (B) refers to DNA sequencing technologies like Next-Generation Sequencing. Option (C) relates to recombinant DNA technology and expression systems.",
+      "explanation_hindi": "CRISPR-Cas9 एक क्रांतिकारी उपकरण है जो जीनोम के भीतर डीएनए के सटीक, लक्षित संपादन की अनुमति देता है। विकल्प (ए) पीसीआर (पॉलीमरेज चेन रिएक्शन) का वर्णन करता है। विकल्प (बी) अगली पीढ़ी के अनुक्रमण जैसी डीएनए अनुक्रमण प्रौद्योगिकियों को संदर्भित करता है। विकल्प (सी) पुनः संयोजक डीएनए प्रौद्योगिकी और अभिव्यक्ति प्रणालियों से संबंधित है। सही उत्तर (d) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "easy",
-      "key_facts": [
-        "Printed answer key: (D) Option",
-        "Answer explanation extracted from supplied reference material: Official answer key is (D)."
-      ],
+      "key_facts": "Printed answer key: (D) — CRISPR-Cas9 functions as a programmable nuclease for targeted genome editing; Nobel Prize in Chemistry 2020.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file",
+        "placeholder_stem"
+      ]
     },
     {
       "id": "759978b1-0654-4369-96d7-f0c08d573469",

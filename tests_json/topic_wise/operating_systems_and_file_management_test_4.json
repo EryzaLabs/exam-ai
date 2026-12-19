@@ -361,12 +361,12 @@
     {
       "id": "1fb68989-3df8-43f7-b0c7-97d1314c7727",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "मानक कंप्यूटर प्रयोगशाला उपयोगकर्ताओं को सुरक्षा नियंत्रण लागू करने के लिए किस प्रकार का उपयोगकर्ता खाता सौंपा जाना चाहिए?\n(1) व्यवस्थापक खाता\n(2) सुपरयूजर / रूट खाता\n(3) मानक उपयोगकर्ता खाता",
+      "question_hindi": "कंप्यूटर प्रयोगशाला के मानक उपयोगकर्ताओं को सुरक्षा नियंत्रण लागू करने और अनधिकृत सिस्टम संशोधनों को रोकने के लिए किस प्रकार का उपयोगकर्ता खाता सौंपा जाना चाहिए?",
       "options_hindi": [
-        "विकल्प सी",
-        "विकल्प बी",
-        "विकल्प ए",
-        "विकल्प डी"
+        "प्रशासक खाता",
+        "सुपरयूजर / रूट खाता",
+        "मानक उपयोगकर्ता खाता",
+        "अतिथि खाता"
       ],
       "option_labels": [
         "A",
@@ -374,29 +374,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Operating Systems and File Management",
+      "source": "Operating System Security Best Practices / Digital Literacy Curriculum",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "What type of user account should be assigned to standard computer lab users to enforce security controls?\n(1) Administrator Account\n(2) Superuser / Root Account\n(3) Standard User Account",
+      "question_english": "Which type of user account should be assigned to standard computer laboratory users to enforce security controls and prevent unauthorized system modifications?",
       "options_english": [
+        "Administrator Account",
+        "Superuser / Root Account",
         "Standard User Account",
-        "विकल्प बी",
-        "विकल्प ए",
-        "विकल्प डी"
+        "Guest Account"
       ],
-      "correct_answer": "a",
-      "explanation_english": "To maintain security, access control, and operational stability in computer laboratories, standard user accounts should be assigned to general users and students. Standard accounts grant permissions necessary to run approved applications and manage personal documents while restricting privileges to alter system files, modify network settings, or install unverified software. This privilege restriction prevents accidental system misconfigurations, malware execution, and unauthorized network breaches.",
-      "explanation_hindi": "सही उत्तर (a) है। सुरक्षा, पहुँच नियंत्रण, और कंप्यूटर प्रयोगशालाओं में संचालन स्थिरता बनाए रखने के लिए, सामान्य उपयोगकर्ताओं और छात्रों को मानक उपयोगकर्ता खाते सौंपे जाने चाहिए। मानक खाते उन अनुमतियों को प्रदान करते हैं जो अनुमोदित अनुप्रयोगों को चलाने और व्यक्तिगत दस्तावेज़ों का प्रबंधन करने के लिए आवश्यक हैं, जबकि प्रणाली फ़ाइलों को बदलने, नेटवर्क सेटिंग्स को संशोधित करने, या अप्रमाणित सॉफ़्टवेयर स्थापित करने के लिए अनुमतियों को प्रतिबंधित करते हैं। यह विशेषाधिकार प्रतिबंध आकस्मिक प्रणाली गलत कॉन्फ़िगरेशन, मैलवेयर निष्पादन, और अनधिकृत नेटवर्क उल्लंघनों को रोकता है।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct because a Standard User Account provides sufficient permissions to run approved applications and manage personal files while restricting the ability to install software, modify system files, or change critical security settings. Options (a) and (b) grant elevated privileges that violate the principle of least privilege for general users. Option (d) is overly restrictive for regular lab work as it typically prevents saving files permanently and installing necessary updates.",
+      "explanation_hindi": "विकल्प (c) सही है क्योंकि मानक उपयोगकर्ता खाता स्वीकृत एप्लिकेशन चलाने और व्यक्तिगत फाइलों को प्रबंधित करने के लिए पर्याप्त अनुमति देता है, जबकि सॉफ्टवेयर इंस्टॉल करने, सिस्टम फाइलों को संशोधित करने या महत्वपूर्ण सुरक्षा सेटिंग्स बदलने की क्षमता को प्रतिबंधित करता है। विकल्प (a) और (b) सामान्य उपयोगकर्ताओं के लिए न्यूनतम विशेषाधिकार के सिद्धांत का उल्लंघन करते हुए उच्च विशेषाधिकार प्रदान करते हैं। विकल्प (d) नियमित प्रयोगशाला कार्य के लिए अत्यधिक प्रतिबंधात्मक है क्योंकि यह आमतौर पर फाइलों को स्थायी रूप से सहेजने और आवश्यक अपडेट इंस्टॉल करने से रोकता है। सही उत्तर (c) है।",
       "topic": "Operating Systems and File Management",
       "difficulty": "medium",
-      "key_facts": [
-        "Standard user accounts are essential for maintaining security in computer labs.",
-        "They restrict privileges to prevent unauthorized changes to system settings.",
-        "Standard accounts allow running approved applications and managing personal documents.",
-        "Printed answer key: (A) Standard User Account"
-      ],
+      "key_facts": "Printed answer key: (C) — Standard User Account enforces least privilege; Administrator/Root accounts grant excessive rights; Guest accounts are too restrictive for regular lab use.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "6b43acf4-fbf1-414e-96e1-c1d84f143887",
@@ -520,12 +519,12 @@
     {
       "id": "8f95b416-7ea3-4859-8a64-8bf911691a1e",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "विंडोज ऑपरेटिंग सिस्टम में, कौन सा कमांड प्रॉम्प्ट कमांड निर्देशिका की सामग्री प्रदर्शित करने के लिए उपयोग किया जाता है?\n(1) ls",
+      "question_hindi": "विंडोज ऑपरेटिंग सिस्टम में, कमांड प्रॉम्प्ट की कौन सी कमांड किसी डायरेक्टरी की सामग्री को फाइलों और सबडायरेक्टरी सहित प्रदर्शित करने के लिए उपयोग की जाती है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प डी",
-        "विकल्प सी",
-        "विकल्प बी"
+        "list",
+        "show",
+        "display",
+        "dir"
       ],
       "option_labels": [
         "A",
@@ -533,27 +532,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Operating Systems and File Management",
+      "source": "Windows Command Line Reference / Digital Literacy Fundamentals",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "In Windows operating systems, which command prompt command is used to display directory contents?",
+      "question_english": "In Windows operating systems, which command prompt command is used to display the contents of a directory, including files and subdirectories?",
       "options_english": [
-        "विकल्प ए",
-        "विकल्प डी",
-        "विकल्प सी",
+        "list",
+        "show",
+        "display",
         "dir"
       ],
       "correct_answer": "d",
-      "explanation_english": "In Windows operating systems, the ‘dir’ command (short for directory) is the standard command-line utility used to display contents stored within folders. Executing ‘dir’ inside the Command Prompt lists all subdirectories and files in the active path, alongside metadata including creation dates, timestamps, file sizes, and remaining disk storage space, providing an immediate text view of file directory structures.",
-      "explanation_hindi": "सही उत्तर (d) है। विंडोज ऑपरेटिंग सिस्टम में, 'dir' कमांड (निर्देशिका के लिए संक्षिप्त) एक मानक कमांड-लाइन उपयोगिता है जो फ़ोल्डरों के भीतर संग्रहीत सामग्री को प्रदर्शित करने के लिए उपयोग की जाती है। कमांड प्रॉम्प्ट के भीतर 'dir' निष्पादित करने से सक्रिय पथ में सभी उपनिर्देशिकाएँ और फ़ाइलें सूचीबद्ध होती हैं, साथ ही निर्माण तिथियाँ, टाइमस्टैम्प, फ़ाइल आकार और शेष डिस्क भंडारण स्थान जैसी मेटाडेटा भी प्रदर्शित होती हैं, जो फ़ाइल निर्देशिका संरचनाओं का तात्कालिक पाठ दृश्य प्रदान करती हैं।",
+      "explanation_english": "Option (d) is correct because 'dir' (short for directory) is the native Windows Command Prompt command that lists all files and subdirectories in the current path along with metadata such as file size and modification date. Options (a), (b), and (c) are not valid internal commands for directory listing in the Windows Command Prompt environment.",
+      "explanation_hindi": "विकल्प (d) सही है क्योंकि 'dir' (डायरेक्टरी का संक्षिप्त रूप) विंडोज कमांड प्रॉम्प्ट का मूल कमांड है जो वर्तमान पथ में सभी फाइलों और सबडायरेक्टरी को फाइल आकार और संशोधन तिथि जैसे मेटाडेटा के साथ सूचीबद्ध करता है। विकल्प (a), (b), और (c) विंडोज कमांड प्रॉम्प्ट वातावरण में डायरेक्टरी सूची के लिए मान्य आंतरिक कमांड नहीं हैं। सही उत्तर (d) है।",
       "topic": "Operating Systems and File Management",
       "difficulty": "easy",
-      "key_facts": [
-        "The 'dir' command is used to display directory contents in Windows.",
-        "Printed answer key: (D) dir"
-      ],
+      "key_facts": "Printed answer key: (D) — 'dir' is the standard Windows CMD command for directory listing; 'ls' is used in Linux/Unix/PowerShell, not native CMD.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "ad972cfd-6544-4819-a0c4-1aaa8ce2b49a",

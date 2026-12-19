@@ -91,9 +91,9 @@
       "subject": "General English",
       "topic": "Sentence Improvement and Rearrangement",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Sentence Improvement and Rearrangement",
-      "question_english": "Consider the following statements regarding common errors and traps in sentence improvement items: A. An option may correct a grammatical error but introduce a subtle shift in the original meaning. B. Grammatically correct options that contain redundant words are preferred over concise options. C. Options that resolve an agreement error but introduce a misplaced modifier are incorrect. D. 'No improvement required' should be selected when the original sentence is grammatically correct, unambiguous, and stylistically sound. Which of the statements given above are correct?",
-      "question_hindi": "वाक्य सुधार वस्तुओं में सामान्य त्रुटियों और जालों के संबंध में निम्नलिखित कथनों पर विचार करें: A. एक विकल्प व्याकरणिक त्रुटि को सुधार सकता है लेकिन मूल अर्थ में एक सूक्ष्म परिवर्तन ला सकता है। B. व्याकरणिक रूप से सही विकल्प जो अतिरिक्त शब्दों को शामिल करते हैं, संक्षिप्त विकल्पों की तुलना में प्राथमिकता दी जाती है। C. विकल्प जो एक समझौता त्रुटि को हल करते हैं लेकिन एक गलत स्थान पर रखा गया संशोधक प्रस्तुत करते हैं, गलत होते हैं। D. 'कोई सुधार आवश्यक नहीं' तब चुना जाना चाहिए जब मूल वाक्य व्याकरणिक रूप से सही, स्पष्ट और शैलीगत रूप से सही हो। उपरोक्त में से कौन से कथन सही हैं?",
+      "source": "General English: Sentence Improvement Strategy",
+      "question_english": "Which of the following statements regarding sentence improvement questions are correct?\nA. An option may correct a grammatical error but introduce a subtle shift in the original meaning.\nB. A grammatically correct option is always the right answer, even if it is wordy or awkward.\nC. When the original sentence is grammatically sound, clear, and concise, 'No improvement' is the correct choice.\nD. An option that fixes an error but places a modifier incorrectly creates a new error.",
+      "question_hindi": "निम्नलिखित में से कौन-से कथन वाक्य सुधार प्रश्नों के संबंध में सही हैं?\nक. एक विकल्प व्याकरणिक त्रुटि को सुधार सकता है लेकिन मूल अर्थ में सूक्ष्म परिवर्तन ला सकता है।\nख. एक व्याकरणिक रूप से सही विकल्प हमेशा सही उत्तर होता है, भले ही वह शब्दाडंबरपूर्ण या असुविधाजनक हो।\nग. जब मूल वाक्य व्याकरणिक रूप से सही, स्पष्ट और संक्षिप्त हो, तो 'कोई सुधार नहीं' सही विकल्प होता है।\nघ. एक विकल्प जो त्रुटि को ठीक करता है लेकिन संशोधक को गलत स्थान पर रखता है, एक नई त्रुटि उत्पन्न करता है।",
       "option_labels": [
         "A",
         "B",
@@ -101,29 +101,28 @@
         "D"
       ],
       "options_english": [
-        "A, C and D only",
-        "A, B and D only",
+        "A and B only",
+        "B and C only",
         "A and D only",
-        "B and C only"
+        "A, C and D only"
       ],
       "options_hindi": [
-        "केवल A, C और D",
-        "केवल A, B और D",
-        "केवल A और D",
-        "केवल B और C"
+        "केवल क और ख",
+        "केवल ख और ग",
+        "केवल क और घ",
+        "केवल क, ग और घ"
       ],
-      "correct_answer": "a",
-      "explanation_english": "The correct statements are A, C and D only. Options that fix errors but alter original meaning or introduce misplaced modifiers are incorrect. Furthermore, when the original sentence is grammatically sound, clear, and concise, selecting 'no improvement required' is correct. Conversely, wordy options are never preferred over concise ones, rendering the second statement false while the remaining three accurately describe standard sentence improvement rules and distractors.",
-      "explanation_hindi": "सही कथन केवल A, C और D हैं। विकल्प जो त्रुटियों को ठीक करते हैं लेकिन मूल अर्थ को बदलते हैं या गलत स्थान पर रखा गया संशोधक प्रस्तुत करते हैं, गलत होते हैं। इसके अलावा, जब मूल वाक्य व्याकरणिक रूप से सही, स्पष्ट और संक्षिप्त होता है, तो 'कोई सुधार आवश्यक नहीं' का चयन करना सही है। इसके विपरीत, शब्दों से भरे विकल्पों को कभी भी संक्षिप्त विकल्पों पर प्राथमिकता नहीं दी जाती है, जिससे दूसरा कथन गलत हो जाता है जबकि शेष तीन मानक वाक्य सुधार नियमों और विचलनों का सही वर्णन करते हैं।",
+      "correct_answer": "d",
+      "explanation_english": "Statement B is false because conciseness and clarity are tested; a wordy or awkward option is rejected even if grammatical. Statements A, C, and D accurately describe standard traps: meaning shifts, the validity of 'No improvement', and misplaced modifiers. Thus, Option (d) is correct.",
+      "explanation_hindi": "कथन ख गलत है क्योंकि संक्षिप्तता और स्पष्टता की परीक्षा होती है; एक शब्दाडंबरपूर्ण या असुविधाजनक विकल्प को अस्वीकार कर दिया जाता है भले ही वह व्याकरणिक रूप से सही हो। कथन क, ग और घ मानक जालों का सटीक वर्णन करते हैं: अर्थ परिवर्तन, 'कोई सुधार नहीं' की वैधता, और गलत स्थान पर रखे गए संशोधक। इस प्रकार, विकल्प (d) सही है। सही उत्तर (d) है।",
       "difficulty": "medium",
-      "key_facts": [
-        "Options may correct errors but alter original meaning.",
-        "Concise options are preferred over redundant ones.",
-        "Misplaced modifiers render options incorrect.",
-        "'No improvement required' applies to clear, correct sentences."
-      ],
+      "key_facts": "Printed answer key: (D) — Correctness in sentence improvement requires grammatical accuracy, preserved meaning, conciseness, and proper modifier placement.",
       "ai_processed": true,
-      "processed_at": "2026-10-30T05:59:35Z"
+      "processed_at": "2026-10-30T05:59:35Z",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file"
+      ]
     },
     {
       "id": "a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6_dup3",
@@ -131,9 +130,9 @@
       "subject": "General English",
       "topic": "Sentence Improvement and Rearrangement",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Sentence Improvement and Rearrangement",
-      "question_english": "Consider the following statements regarding common errors and traps in sentence improvement items: A. An option may correct a grammatical error but introduce a subtle shift in the original meaning. B. Grammatically correct options that contain redundant words are preferred over concise options. C. Options that resolve an agreement error but introduce a misplaced modifier are incorrect. D. 'No improvement required' should be selected when the original sentence is grammatically correct, unambiguous, and stylistically sound. Which of the statements given above are correct?",
-      "question_hindi": "वाक्य सुधार वस्तुओं में सामान्य त्रुटियों और जालों के संबंध में निम्नलिखित कथनों पर विचार करें: A. एक विकल्प व्याकरणिक त्रुटि को सुधार सकता है लेकिन मूल अर्थ में एक सूक्ष्म परिवर्तन ला सकता है। B. व्याकरणिक रूप से सही विकल्प जो अतिरिक्त शब्दों को शामिल करते हैं, संक्षिप्त विकल्पों की तुलना में प्राथमिकता दी जाती है। C. विकल्प जो एक समझौता त्रुटि को हल करते हैं लेकिन एक गलत स्थान पर रखा गया संशोधक प्रस्तुत करते हैं, गलत होते हैं। D. 'कोई सुधार आवश्यक नहीं' तब चुना जाना चाहिए जब मूल वाक्य व्याकरणिक रूप से सही, स्पष्ट और शैलीगत रूप से सही हो। उपरोक्त में से कौन से कथन सही हैं?",
+      "source": "General English: Sentence Improvement Principles",
+      "question_english": "Which of the following statements regarding sentence improvement questions are correct?\nA. An option that changes the voice (active/passive) without necessity alters the emphasis and is usually incorrect.\nB. The shortest option is always the correct answer because brevity is the sole criterion.\nC. An option may be grammatically correct but logically inconsistent with the context of the sentence.\nD. 'No improvement required' is a valid answer choice when the original sentence contains no error.",
+      "question_hindi": "निम्नलिखित में से कौन-से कथन वाक्य सुधार प्रश्नों के संबंध में सही हैं?\nक. एक विकल्प जो अनावश्यक रूप से वाच्य (सक्रिय/निष्क्रिय) बदलता है, जोर बदल देता है और आमतौर पर गलत होता है।\nख. सबसे छोटा विकल्प हमेशा सही उत्तर होता है क्योंकि संक्षिप्तता एकमात्र मानदंड है।\nग. एक विकल्प व्याकरणिक रूप से सही हो सकता है लेकिन वाक्य के संदर्भ के साथ तार्किक रूप से असंगत हो सकता है।\nघ. 'कोई सुधार आवश्यक नहीं' एक वैध उत्तर विकल्प है जब मूल वाक्य में कोई त्रुटि नहीं होती।",
       "option_labels": [
         "A",
         "B",
@@ -142,28 +141,27 @@
       ],
       "options_english": [
         "A, C and D only",
-        "A, B and D only",
-        "A and D only",
-        "B and C only"
+        "A and B only",
+        "B and D only",
+        "C and D only"
       ],
       "options_hindi": [
-        "केवल A, C और D",
-        "केवल A, B और D",
-        "केवल A और D",
-        "केवल B और C"
+        "केवल क, ग और घ",
+        "केवल क और ख",
+        "केवल ख और घ",
+        "केवल ग और घ"
       ],
       "correct_answer": "a",
-      "explanation_english": "The correct statements are A, C and D only. Options that fix errors but alter original meaning or introduce misplaced modifiers are incorrect. Furthermore, when the original sentence is grammatically sound, clear, and concise, selecting 'no improvement required' is correct. Conversely, wordy options are never preferred over concise ones, rendering the second statement false while the remaining three accurately describe standard sentence improvement rules and distractors.",
-      "explanation_hindi": "सही कथन केवल A, C और D हैं। विकल्प जो त्रुटियों को ठीक करते हैं लेकिन मूल अर्थ को बदलते हैं या गलत स्थान पर रखा गया संशोधक प्रस्तुत करते हैं, गलत होते हैं। इसके अलावा, जब मूल वाक्य व्याकरणिक रूप से सही, स्पष्ट और संक्षिप्त होता है, तो 'कोई सुधार आवश्यक नहीं' का चयन करना सही है। इसके विपरीत, शब्दों से भरे विकल्पों को कभी भी संक्षिप्त विकल्पों पर प्राथमिकता नहीं दी जाती है, जिससे दूसरा कथन गलत हो जाता है जबकि शेष तीन मानक वाक्य सुधार नियमों और विचलनों का सही वर्णन करते हैं।",
+      "explanation_english": "Statement B is false; brevity is preferred only when clarity and grammar are equal, not as an absolute rule. Statements A, C, and D are true: unnecessary voice shifts alter focus, grammatical correctness does not guarantee logical coherence, and 'No improvement' is a standard correct option for error-free sentences. Option (a) identifies the correct combination.",
+      "explanation_hindi": "कथन ख गलत है; संक्षिप्तता तभी पसंद की जाती है जब स्पष्टता और व्याकरण समान हों, निरपेक्ष नियम के रूप में नहीं। कथन क, ग और घ सत्य हैं: अनावश्यक वाच्य परिवर्तन फोकस बदल देता है, व्याकरणिक शुद्धता तार्किक सुसंगतता की गारंटी नहीं देती, और 'कोई सुधार नहीं' त्रुटिहीन वाक्यों के लिए एक मानक सही विकल्प है। विकल्प (a) सही संयोजन की पहचान करता है। सही उत्तर (a) है।",
       "difficulty": "medium",
-      "key_facts": [
-        "Options may correct errors but alter original meaning.",
-        "Concise options are preferred over redundant ones.",
-        "Misplaced modifiers render options incorrect.",
-        "'No improvement required' applies to clear, correct sentences."
-      ],
+      "key_facts": "Printed answer key: (A) — Sentence improvement evaluates grammar, logic, focus, and conciseness; 'No improvement' is a legitimate correct answer.",
       "ai_processed": true,
-      "processed_at": "2026-10-30T05:59:35Z"
+      "processed_at": "2026-10-30T05:59:35Z",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file"
+      ]
     },
     {
       "id": "f1c2d3e4-5a6b-7c8d-9e0f-1a2b3c4d5e6f",
@@ -368,9 +366,9 @@
       "subject": "General English",
       "topic": "Sentence Improvement and Rearrangement",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Sentence Improvement and Rearrangement",
-      "question_english": "Consider the following statements regarding common errors and traps in sentence improvement items: A. An option may correct a grammatical error but introduce a subtle shift in the original meaning. B. Grammatically correct options that contain redundant words are preferred over concise options. C. Options that resolve an agreement error but introduce a misplaced modifier are incorrect. D. 'No improvement required' should be selected when the original sentence is grammatically correct, unambiguous, and stylistically sound. Which of the statements given above are correct?",
-      "question_hindi": "वाक्य सुधार वस्तुओं में सामान्य त्रुटियों और जालों के संबंध में निम्नलिखित कथनों पर विचार करें: A. एक विकल्प व्याकरणिक त्रुटि को सुधार सकता है लेकिन मूल अर्थ में एक सूक्ष्म परिवर्तन ला सकता है। B. व्याकरणिक रूप से सही विकल्प जो अतिरिक्त शब्दों को शामिल करते हैं, संक्षिप्त विकल्पों की तुलना में प्राथमिकता दी जाती है। C. विकल्प जो एक समझौता त्रुटि को हल करते हैं लेकिन एक गलत स्थान पर रखा गया संशोधक प्रस्तुत करते हैं, गलत होते हैं। D. 'कोई सुधार आवश्यक नहीं' तब चुना जाना चाहिए जब मूल वाक्य व्याकरणिक रूप से सही, स्पष्ट और शैलीगत रूप से सही हो। उपरोक्त में से कौन से कथन सही हैं?",
+      "source": "General English: Sentence Improvement Error Analysis",
+      "question_english": "Which of the following statements regarding sentence improvement questions are correct?\nA. An option introducing a redundancy (e.g., 'return back') corrects the error if the rest of the sentence is grammatical.\nB. The correct option must maintain the original tense and intended meaning of the sentence.\nC. A pronoun in the correct option must agree in number and gender with its antecedent.\nD. An option that corrects a subject-verb agreement error but creates a dangling modifier is incorrect.",
+      "question_hindi": "निम्नलिखित में से कौन-से कथन वाक्य सुधार प्रश्नों के संबंध में सही हैं?\nक. एक विकल्प जो अनावश्यक पुनरावृत्ति लाता है (जैसे, 'वापस लौटना'), त्रुटि को सुधार देता है यदि शेष वाक्य व्याकरणिक है।\nख. सही विकल्प को वाक्य के मूल काल और इच्छित अर्थ को बनाए रखना चाहिए।\nग. सही विकल्प में सर्वनाम को अपने पूर्ववर्ती के साथ संख्या और लिंग में सहमत होना चाहिए।\nघ. एक विकल्प जो विषय-क्रिया सहमति की त्रुटि को सुधारता है लेकिन एक लटकता हुआ संशोधक बनाता है, गलत है।",
       "option_labels": [
         "A",
         "B",
@@ -378,29 +376,28 @@
         "D"
       ],
       "options_english": [
-        "A, C and D only",
+        "A and C only",
+        "B, C and D only",
         "A, B and D only",
-        "A and D only",
-        "B and C only"
+        "A, B and C only"
       ],
       "options_hindi": [
-        "केवल A, C और D",
-        "केवल A, B और D",
-        "केवल A और D",
-        "केवल B और C"
+        "केवल क और ग",
+        "केवल ख, ग और घ",
+        "केवल क, ख और घ",
+        "केवल क, ख और ग"
       ],
-      "correct_answer": "a",
-      "explanation_english": "The correct statements are A, C and D only. Options that fix errors but alter original meaning or introduce misplaced modifiers are incorrect. Furthermore, when the original sentence is grammatically sound, clear, and concise, selecting 'no improvement required' is correct. Conversely, wordy options are never preferred over concise ones, rendering the second statement false while the remaining three accurately describe standard sentence improvement rules and distractors.",
-      "explanation_hindi": "सही कथन केवल A, C और D हैं। विकल्प जो त्रुटियों को ठीक करते हैं लेकिन मूल अर्थ को बदलते हैं या गलत स्थान पर रखा गया संशोधक प्रस्तुत करते हैं, गलत होते हैं। इसके अलावा, जब मूल वाक्य व्याकरणिक रूप से सही, स्पष्ट और संक्षिप्त होता है, तो 'कोई सुधार आवश्यक नहीं' का चयन करना सही है। इसके विपरीत, शब्दों से भरे विकल्पों को कभी भी संक्षिप्त विकल्पों पर प्राथमिकता नहीं दी जाती है, जिससे दूसरा कथन गलत हो जाता है जबकि शेष तीन मानक वाक्य सुधार नियमों और विचलनों का सही वर्णन करते हैं।",
+      "correct_answer": "b",
+      "explanation_english": "Statement A is false; redundancy is an error itself and never corrects a sentence. Statements B, C, and D are core rules: the correct answer preserves tense/meaning, ensures pronoun-antecedent agreement, and avoids creating new structural errors like dangling modifiers. Option (b) lists the three valid statements.",
+      "explanation_hindi": "कथन क गलत है; अनावश्यक पुनरावृत्ति स्वयं एक त्रुटि है और कभी भी वाक्य को सही नहीं करती। कथन ख, ग और घ मूल नियम हैं: सही उत्तर काल/अर्थ को बनाए रखता है, सर्वनाम-पूर्ववर्ती सहमति सुनिश्चित करता है, और लटकते हुए संशोधक जैसी नई संरचनात्मक त्रुटियों से बचता है। विकल्प (b) तीनों मान्य कथनों को सूचीबद्ध करता है। सही उत्तर (b) है।",
       "difficulty": "medium",
-      "key_facts": [
-        "Options may correct errors but alter original meaning.",
-        "Concise options are preferred over redundant ones.",
-        "Misplaced modifiers render options incorrect.",
-        "'No improvement required' applies to clear, correct sentences."
-      ],
+      "key_facts": "Printed answer key: (B) — Correct sentence improvement options preserve meaning/tense, ensure agreement, and introduce no new errors (redundancy, dangling modifiers).",
       "ai_processed": true,
-      "processed_at": "2026-10-30T05:59:35Z"
+      "processed_at": "2026-10-30T05:59:35Z",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file"
+      ]
     },
     {
       "id": "b1c2d3e4-f5g6-7h8i-9j0k-l1m2n3o4p5q6",

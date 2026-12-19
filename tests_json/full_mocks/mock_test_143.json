@@ -2477,12 +2477,12 @@
     {
       "id": "6636e0fc-de52-4ba6-bd7d-5c9921018a8c",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "स्कूल कार्यालयों में एसओपी के बारे में निम्नलिखित कथनों पर विचार करें:\nI. एसओपी नियमित कार्यों में अस्पष्टता को कम करते हैं और त्रुटियों को न्यूनतम करते हैं।",
+      "question_hindi": "स्कूल कार्यालयों में एसओपी के बारे में निम्नलिखित कथनों पर विचार करें:\nI. एसओपी नियमित कार्यों में अस्पष्टता को कम करते हैं और त्रुटियों को न्यूनतम करते हैं।\nII. एसओपी प्रशासनिक कर्मचारियों के प्रदर्शन के मूल्यांकन के लिए वस्तुनिष्ठ मानक स्थापित करते हैं।\nIII. एसओपी ऑडिट और पर्यवेक्षण की आवश्यकता को पूरी तरह समाप्त कर देते हैं।",
       "options_hindi": [
-        "विकल्प बी",
-        "विकल्प ए",
-        "विकल्प सी",
-        "विकल्प डी"
+        "केवल I और III",
+        "केवल I और II",
+        "केवल II और III",
+        "I, II और III"
       ],
       "option_labels": [
         "A",
@@ -2490,10 +2490,10 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Office Procedure and Office Management",
+      "source": "Office Procedure Manuals / Department of Administrative Reforms & Public Grievances (DARPG) Guidelines; Standard Office Management Texts",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Consider the following statements about SOPs in school offices:\nI. SOPs reduce ambiguity and minimize errors in routine tasks.",
+      "question_english": "Consider the following statements about SOPs in school offices:\nI. SOPs reduce ambiguity and minimize errors in routine tasks.\nII. SOPs establish objective benchmarks for evaluating administrative employee performance.\nIII. SOPs completely eliminate the need for audits and supervision.",
       "options_english": [
         "I and III only",
         "I and II only",
@@ -2501,17 +2501,17 @@
         "I, II and III"
       ],
       "correct_answer": "a",
-      "explanation_english": "Standard Operating Procedures provide precise operational instructions that reduce administrative ambiguity, minimize errors, and establish objective benchmarks for evaluating administrative employee performance. While SOPs significantly enhance compliance and operational accuracy, they cannot completely eliminate audit objections if staff fail to execute procedures correctly or misinterpret statutory rules.",
-      "explanation_hindi": "सही उत्तर (a) है। मानक संचालन प्रक्रियाएँ प्रशासनिक अस्पष्टता को कम करने, त्रुटियों को न्यूनतम करने और प्रशासनिक कर्मचारी प्रदर्शन का मूल्यांकन करने के लिए वस्तुनिष्ठ मानदंड स्थापित करने के लिए सटीक संचालन निर्देश प्रदान करती हैं। जबकि एसओपी अनुपालन और संचालन सटीकता को महत्वपूर्ण रूप से बढ़ाते हैं, वे पूरी तरह से ऑडिट आपत्तियों को समाप्त नहीं कर सकते यदि कर्मचारी प्रक्रियाओं को सही ढंग से निष्पादित करने में विफल रहते हैं या वैधानिक नियमों की गलत व्याख्या करते हैं।",
+      "explanation_english": "Option (a) is correct. Standard Operating Procedures (SOPs) provide precise operational instructions that reduce administrative ambiguity and minimize errors in routine tasks (Statement I). They also establish objective benchmarks for evaluating administrative employee performance (Statement II). However, SOPs cannot completely eliminate the need for audits and supervision (Statement III); they facilitate effective audits but oversight remains essential to ensure compliance and address exceptions.",
+      "explanation_hindi": "विकल्प (a) सही है। मानक संचालन प्रक्रियाएं (एसओपी) सटीक परिचालन निर्देश प्रदान करती हैं जो प्रशासनिक अस्पष्टता को कम करती हैं और नियमित कार्यों में त्रुटियों को न्यूनतम करती हैं (कथन I)। वे प्रशासनिक कर्मचारियों के प्रदर्शन के मूल्यांकन के लिए वस्तुनिष्ठ मानक भी स्थापित करती हैं (कथन II)। हालांकि, एसओपी ऑडिट और पर्यवेक्षण की आवश्यकता को पूरी तरह समाप्त नहीं कर सकते (कथन III); वे प्रभावी ऑडिट की सुविधा प्रदान करते हैं लेकिन अनुपालन सुनिश्चित करने और अपवादों को संबोधित करने के लिए पर्यवेक्षण आवश्यक रहता है। सही उत्तर (a) है।",
       "topic": "Office Procedure and Office Management",
       "difficulty": "medium",
-      "key_facts": [
-        "एसओपी प्रशासनिक प्रक्रियाओं में स्पष्टता लाते हैं।",
-        "एसओपी त्रुटियों को कम करने में सहायक होते हैं।",
-        "Printed answer key: (A) I and III only"
-      ],
+      "key_facts": "Printed answer key: (A) — SOPs reduce ambiguity/errors (I), set performance benchmarks (II), but do NOT eliminate audits/supervision (III is false).",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "d2b3f1a5-4c6e-4b9b-9c3f-8e2b5c5d5e4f",

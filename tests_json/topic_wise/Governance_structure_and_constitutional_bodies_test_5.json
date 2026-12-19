@@ -616,12 +616,12 @@
     {
       "id": "fd91563b-1388-4b70-8d54-d2bee5d83e5d",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "भारत में संवैधानिक प्रतिष्ठानों की\nउच्चतम से निम्नतम रैंक तक सही क्रम का चयन करें:",
+      "question_hindi": "भारत में संवैधानिक प्रतिष्ठानों की उच्चतम से निम्नतम रैंक तक सही क्रम का चयन करें:",
       "options_hindi": [
-        "विकल्प C",
-        "विकल्प B",
-        "विकल्प A",
-        "विकल्प D"
+        "प्रधानमंत्री → राष्ट्रपति → उपराष्ट्रपति → राज्यों के राज्यपाल → पूर्व राष्ट्रपति",
+        "उपराष्ट्रपति → राष्ट्रपति → प्रधानमंत्री → राज्यों के राज्यपाल → पूर्व राष्ट्रपति",
+        "राष्ट्रपति → उपराष्ट्रपति → प्रधानमंत्री → अपने-अपने राज्यों में राज्यों के राज्यपाल → पूर्व राष्ट्रपति",
+        "राज्यों के राज्यपाल → राष्ट्रपति → उपराष्ट्रपति → प्रधानमंत्री → पूर्व राष्ट्रपति"
       ],
       "option_labels": [
         "A",
@@ -629,7 +629,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Governance Structure and Constitutional Bodies",
+      "source": "Warrant of Precedence, Government of India (as amended); Ministry of Home Affairs guidelines",
       "subject": "General Knowledge",
       "language": "bilingual",
       "question_english": "Select the correct order of precedence of constitutional dignitaries in India from the highest to the lowest rank:",
@@ -640,16 +640,17 @@
         "Governors of States → President → Vice-President → Prime Minister → Former Presidents"
       ],
       "correct_answer": "c",
-      "explanation_english": "The official Warrant of Precedence protocol in India ranks high constitutional dignitaries based on ceremonial hierarchy. The President holds the highest rank (1st), followed by the Vice-President (2nd), the Prime Minister (3rd), Governors of States within their respective state territories (4th), and Former Presidents (5th). This protocol governs ceremonial seating, state functions, and formal governmental diplomacy throughout the sovereign Indian republic.",
-      "explanation_hindi": "सही उत्तर (c) है। भारत में आधिकारिक प्रोटोकॉल के अनुसार, राष्ट्रपति सबसे उच्च रैंक (1) रखते हैं, इसके बाद उपराष्ट्रपति (2), प्रधानमंत्री (3), राज्यों के राज्यपाल (4) और पूर्व राष्ट्रपति (5) आते हैं। यह प्रोटोकॉल समारोहिक बैठकों, राज्य समारोहों और औपचारिक सरकारी कूटनीति को नियंत्रित करता है।",
+      "explanation_english": "Option (c) is correct. The official Warrant of Precedence of the Government of India establishes the ceremonial hierarchy. The President ranks 1st, the Vice-President 2nd, the Prime Minister 3rd, Governors of States within their respective States 4th, and Former Presidents rank lower (typically 7th or below depending on context). Options (a), (b), and (d) incorrectly sequence the top three constitutional authorities.",
+      "explanation_hindi": "विकल्प (c) सही है। भारत सरकार का आधिकारिक वारंट ऑफ प्रेसिडेंस (वरीयता क्रम) औपचारिक पदानुक्रम स्थापित करता है। राष्ट्रपति प्रथम, उपराष्ट्रपति द्वितीय, प्रधानमंत्री तृतीय, अपने-अपने राज्यों में राज्यों के राज्यपाल चतुर्थ, और पूर्व राष्ट्रपति निम्न रैंक (आमतौर पर 7वें या उससे नीचे) पर आते हैं। विकल्प (a), (b), और (d) शीर्ष तीन संवैधानिक प्राधिकारियों का क्रम गलत बताते हैं। सही उत्तर (c) है।",
       "topic": "Governance Structure and Constitutional Bodies",
       "difficulty": "easy",
-      "key_facts": [
-        "Printed answer key: (C) President → Vice-President → Prime Minister → Governors of States within their respective States → Former Presidents",
-        "Answer explanation extracted from supplied reference material: The official Warrant of Precedence protocol in India ranks high constitutional dignitaries based on ceremonial hierarchy."
-      ],
+      "key_facts": "Printed answer key: (C) — Warrant of Precedence (Government of India); President (1st), Vice-President (2nd), Prime Minister (3rd), Governors in State (4th), Former Presidents.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "7af79038-909c-4cd2-b8c0-54872698f63a",

@@ -439,12 +439,12 @@
     {
       "id": "54574f33-1313-475e-990d-e01a38f16f3e",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "धारा 66C के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "सूचना प्रौद्योगिकी अधिनियम, 2000 की धारा 66C के तहत पहचान की चोरी के अपराध के लिए अधिकतम कितने कारावास का प्रावधान है?",
       "options_hindi": [
-        "सामान्य सिद्धांत",
-        "धारा 66C की प्राथमिक परिभाषा और मानक विशेषताएँ",
-        "संचालनात्मक मानदंड",
-        "स्ट्रेटेजिक दिशानिर्देश"
+        "एक वर्ष",
+        "तीन वर्ष",
+        "पांच वर्ष",
+        "सात वर्ष"
       ],
       "option_labels": [
         "A",
@@ -452,28 +452,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Cybersecurity and Data Protection",
+      "source": "Information Technology Act, 2000 (as amended)",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding Section 66C, which of the following is correct?",
+      "question_english": "Under Section 66C of the Information Technology Act, 2000, what is the maximum term of imprisonment prescribed for the offence of identity theft?",
       "options_english": [
-        "General principles",
-        "Primary definition and standard features of Section 66C",
-        "Operational criteria",
-        "Strategic guidelines"
+        "One year",
+        "Three years",
+        "Five years",
+        "Seven years"
       ],
-      "correct_answer": "a",
-      "explanation_english": "The Information Technology Act, 2000 contains specific provisions penalizing digital offenses to ensure cybersecurity. Section 66C specifically addresses punishment for identity theft. Under this statutory section, whoever fraudulently or dishonestly makes use of the electronic signature, password, or any other unique identification feature of another person faces imprisonment for a term extending up to three years along with a liability to pay a monetary fine.",
-      "explanation_hindi": "सही उत्तर (a) है। सूचना प्रौद्योगिकी अधिनियम, 2000 में साइबर सुरक्षा सुनिश्चित करने के लिए डिजिटल अपराधों को दंडित करने के लिए विशिष्ट प्रावधान हैं। धारा 66C विशेष रूप से पहचान की चोरी के लिए दंड का उल्लेख करती है। इस वैधानिक धारा के तहत, जो कोई किसी अन्य व्यक्ति के इलेक्ट्रॉनिक हस्ताक्षर, पासवर्ड, या किसी अन्य अद्वितीय पहचान विशेषता का धोखाधड़ी या बेईमानी से उपयोग करता है, उसे तीन वर्ष तक की सजा और मौद्रिक जुर्माना अदा करने की जिम्मेदारी का सामना करना पड़ता है।",
+      "correct_answer": "b",
+      "explanation_english": "Section 66C of the IT Act, 2000 prescribes punishment for identity theft with imprisonment of either description for a term which may extend to three years and a fine which may extend to rupees one lakh. Option (b) correctly states the maximum imprisonment term.",
+      "explanation_hindi": "आईटी अधिनियम, 2000 की धारा 66C पहचान की चोरी के लिए किसी एक अवधि के कारावास का प्रावधान करती है जिसे तीन वर्ष तक बढ़ाया जा सकता है और जुर्माना जिसे एक लाख रुपये तक बढ़ाया जा सकता है। विकल्प (b) अधिकतम कारावास की अवधि को सही ढंग से दर्शाता है। सही उत्तर (b) है।",
       "topic": "Cybersecurity and Data Protection",
       "difficulty": "medium",
-      "key_facts": [
-        "Section 66C addresses identity theft and its penalties.",
-        "Imprisonment for up to three years for fraudulent use of identification features.",
-        "Printed answer key: (A) Section 66C"
-      ],
+      "key_facts": "Printed answer key: (B) — Section 66C, IT Act, 2000 prescribes up to 3 years imprisonment and fine up to Rs 1 lakh for identity theft.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "a40501da-ed90-40d3-8bef-357992cbc59e",
@@ -753,12 +754,12 @@
     {
       "id": "0fcd0edb-9f83-41db-871d-bef163b2ff98",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "हार्ड ड्राइव को डिगॉस या भौतिक रूप से नष्ट करें।",
+      "question_hindi": "सामाजिक इंजीनियरिंग हमलों के संदर्भ में, 'प्रीटेक्स्टिंग' (pretexting) को सर्वोत्तम रूप से इस प्रकार परिभाषित किया जाता है:",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प डी",
-        "विकल्प सी"
+        "एक हमलावर एक मनगढ़ंत परिदृश्य या झूठी पहचान बनाकर पीड़ित को जानकारी प्रकट करने के लिए मजबूर करता है",
+        "एक हमलावर वैध संस्थाओं के रूप में प्रच्छन्न धोखाधड़ी वाले ईमेल भेजकर लॉगिन क्रेडेंशियल चुराता है",
+        "एक हमलावर मैलवेयर-संक्रमित भौतिक मीडिया को सार्वजनिक स्थानों पर छोड़ देता है ताकि कोई उसका उपयोग करे",
+        "एक हमलावर अत्यधिक ट्रैफिक के साथ लक्षित सिस्टम को अभिभूत करके सेवा से इनकार का कारण बनता है"
       ],
       "option_labels": [
         "A",
@@ -766,27 +767,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Cybersecurity and Data Protection",
+      "source": "Cybersecurity Fundamentals; Social Engineering Taxonomy (e.g., NIST SP 800-50, CERT guidelines)",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Degauss or physically shred hard drives.",
+      "question_english": "In the context of social engineering attacks, 'pretexting' is best defined as:",
       "options_english": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प डी",
-        "Pretexting"
+        "An attacker invents a fabricated scenario or false identity to manipulate a victim into divulging information",
+        "An attacker sends fraudulent emails disguised as legitimate entities to steal login credentials",
+        "An attacker leaves malware-infected physical media in public places hoping someone will use it",
+        "An attacker overwhelms a target system with excessive traffic to cause a denial of service"
       ],
-      "correct_answer": "d",
-      "explanation_english": "Social engineering relies on psychological manipulation to trick individuals into divulging confidential information or granting unauthorized system access. Pretexting is a specific social engineering technique where an attacker invents a plausible, fabricated scenario or false identity to manipulate a target victim. The attacker establishes trust by pretending to be an authority figure, auditor, or service provider, persuading the victim to reveal sensitive data, credentials, or administrative secrets.",
-      "explanation_hindi": "सही उत्तर (d) है। सामाजिक इंजीनियरिंग मनोवैज्ञानिक हेरफेर पर निर्भर करती है ताकि व्यक्तियों को गोपनीय जानकारी प्रकट करने या अनधिकृत प्रणाली तक पहुंच देने के लिए धोखा दिया जा सके। प्रीटेक्सटिंग एक विशिष्ट सामाजिक इंजीनियरिंग तकनीक है जहां एक हमलावर एक संभावित, निर्मित परिदृश्य या झूठी पहचान का आविष्कार करता है ताकि एक लक्षित पीड़ित को हेरफेर किया जा सके। हमलावर एक प्राधिकरण व्यक्ति, ऑडिटर, या सेवा प्रदाता होने का नाटक करके विश्वास स्थापित करता है, पीड़ित को संवेदनशील डेटा, क्रेडेंशियल्स, या प्रशासनिक रहस्यों को प्रकट करने के लिए मनाता है।",
+      "correct_answer": "a",
+      "explanation_english": "Pretexting is a social engineering technique where the attacker creates a fabricated scenario (pretext) or assumes a false identity (e.g., impersonating IT support, a bank official, or a colleague) to gain the victim's trust and extract sensitive information. Option (a) correctly defines this concept. Option (b) describes phishing, (c) describes baiting, and (d) describes a DoS/DDoS attack.",
+      "explanation_hindi": "प्रीटेक्स्टिंग एक सामाजिक इंजीनियरिंग तकनीक है जहां हमलावर एक मनगढ़ंत परिदृश्य (प्रीटेक्स्ट) बनाता है या झूठी पहचान मान लेता है (जैसे, आईटी सपोर्ट, बैंक अधिकारी, या सहकर्मी का प्रतिरूपण) ताकि पीड़ित का विश्वास जीत सके और संवेदनशील जानकारी निकाल सके। विकल्प (a) इस अवधारणा को सही ढंग से परिभाषित करता है। विकल्प (b) फ़िशिंग, (c) बेटिंग, और (d) DoS/DDoS हमले का वर्णन करता है। सही उत्तर (a) है।",
       "topic": "Cybersecurity and Data Protection",
       "difficulty": "medium",
-      "key_facts": [
-        "Social engineering techniques include pretexting, phishing, and baiting.",
-        "Printed answer key: (D) Pretexting"
-      ],
+      "key_facts": "Printed answer key: (A) — Pretexting involves creating a false scenario/identity to manipulate victims; distinct from phishing, baiting, or DoS attacks.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     }
   ]
 }

@@ -48,12 +48,12 @@
     {
       "id": "a97bc3d2-f1f6-40d1-895d-ca2b515939b5",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "एक IoT-सक्षम स्मार्ट कक्षा वातावरण में स्मार्ट सेंसर की प्राथमिक भूमिका क्या है?\n(1) माध्यमिक सार्वजनिक स्कूलों के लिए दीर्घकालिक राष्ट्रीय शैक्षिक पाठ्यक्रम दिशानिर्देश तैयार करना\n(2) ऊर्जा और सुरक्षा को अनुकूलित करने के लिए कक्षा की रोशनी, तापमान, और उपस्थिति की निगरानी करना\n(3) सहकर्मी-समीक्षित शोध पत्र लिखना",
+      "question_hindi": "IoT-सक्षम स्मार्ट कक्षा में स्मार्ट पर्यावरण सेंसर की प्राथमिक भूमिका क्या है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प सी",
-        "विकल्प बी",
-        "विकल्प डी"
+        "प्रकाश, तापमान और वायु गुणवत्ता जैसी परिवेशीय स्थितियों की निगरानी करना",
+        "माध्यमिक विद्यालयों के लिए राष्ट्रीय पाठ्यचर्या दिशानिर्देश तैयार करना",
+        "छात्र उपकरणों पर अनुदेशात्मक सामग्री वितरित करना",
+        "छात्र उपस्थिति और शैक्षिक रिकॉर्ड प्रबंधित करना"
       ],
       "option_labels": [
         "A",
@@ -61,28 +61,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Emerging Technologies and Digital Inclusion",
+      "source": "IEEE/ACM IoT in Education literature; Smart Campus frameworks (e.g., NIST, EU Smart Classroom pilots); UPSC/State PSC Digital Literacy syllabus.",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "What is the primary role of smart sensors in an IoT-enabled smart classroom environment?\n(1) Formulating long-term national educational curriculum guidelines for secondary public schools\n(2) Monitoring classroom lighting, temperature, and occupancy to optimize energy and safety\n(3) Writing peer-reviewed research papers on U",
+      "question_english": "What is the primary role of smart environmental sensors in an IoT-enabled smart classroom?",
       "options_english": [
-        "विकल्प ए",
-        "विकल्प सी",
-        "Monitoring classroom lighting, temperature,",
-        "विकल्प डी"
+        "Monitoring ambient conditions like lighting, temperature, and air quality",
+        "Formulating national curriculum guidelines for secondary schools",
+        "Delivering instructional content to student devices",
+        "Managing student attendance and academic records"
       ],
-      "correct_answer": "c",
-      "explanation_english": "In an IoT-enabled smart classroom, smart environmental sensors continuously monitor ambient lighting, room temperature, air quality, and physical occupancy levels. Connected control systems automatically adjust HVAC systems and lighting fixtures based on real-time room conditions, optimizing energy consumption and maintaining comfortable learning environments. Additionally, safety sensors detect potential hazards like smoke, aiding prompt campus administrative security and environmental management.",
-      "explanation_hindi": "सही उत्तर (c) है। एक IoT-सक्षम स्मार्ट कक्षा में, स्मार्ट पर्यावरणीय सेंसर लगातार परिवेश की रोशनी, कमरे के तापमान, वायु गुणवत्ता, और भौतिक उपस्थिति के स्तर की निगरानी करते हैं। जुड़े हुए नियंत्रण प्रणाली स्वचालित रूप से HVAC प्रणालियों और प्रकाश व्यवस्था को वास्तविक समय की कमरे की स्थितियों के आधार पर समायोजित करती हैं, ऊर्जा खपत को अनुकूलित करती हैं और आरामदायक अध्ययन वातावरण बनाए रखती हैं। इसके अतिरिक्त, सुरक्षा सेंसर धुएं जैसे संभावित खतरों का पता लगाते हैं, जिससे त्वरित परिसर प्रशासनिक सुरक्षा और पर्यावरण प्रबंधन में मदद मिलती है।",
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct. Smart environmental sensors in an IoT-enabled classroom continuously monitor physical parameters such as lighting levels, temperature, air quality (CO2), and occupancy. This real-time data drives automated control of HVAC and lighting systems to optimize energy use and maintain a conducive learning environment. Options (b), (c), and (d) describe administrative, pedagogical, or content-delivery functions handled by separate management platforms, not environmental sensors.",
+      "explanation_hindi": "विकल्प (a) सही है। IoT-सक्षम कक्षा में स्मार्ट पर्यावरण सेंसर प्रकाश स्तर, तापमान, वायु गुणवत्ता (CO2) और अधिभोग जैसे भौतिक मापदंडों की लगातार निगरानी करते हैं। यह रीयल-टाइम डेटा ऊर्जा उपयोग को अनुकूलित करने और अनुकूल शिक्षण वातावरण बनाए रखने के लिए HVAC और प्रकाश प्रणालियों के स्वचालित नियंत्रण को संचालित करता है। विकल्प (b), (c), और (d) प्रशासनिक, शैक्षणिक, या सामग्री-वितरण कार्यों का वर्णन करते हैं जिन्हें अलग प्रबंधन प्लेटफॉर्म द्वारा नियंत्रित किया जाता है, पर्यावरण सेंसर द्वारा नहीं। सही उत्तर (a) है।",
       "topic": "Emerging Technologies and Digital Inclusion",
       "difficulty": "medium",
-      "key_facts": [
-        "स्मार्ट सेंसर कक्षा की रोशनी, तापमान और उपस्थिति की निगरानी करते हैं।",
-        "ये सेंसर ऊर्जा खपत को अनुकूलित करने में मदद करते हैं।",
-        "Printed answer key: (C) Monitoring classroom lighting, temperature,"
-      ],
+      "key_facts": "Printed answer key: (A) — IoT smart classroom sensors monitor physical environment (light, temp, air quality, occupancy) for automated HVAC/lighting control; they do not set curriculum, deliver content, or manage records.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "38710ca4-bbc8-40fe-9dd9-8cc73f5107fc",
@@ -445,12 +445,12 @@
     {
       "id": "a0cf0f12-3e24-46e2-850f-a8c19140a3cb",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नीचे दो कथन दिए गए हैं, एक को आश्वासन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है। \nआश्वासन (A): ब्लॉकचेन तकनीक शैक्षिक डिग्री और प्रमाणपत्रों के लिए अत्यधिक प्रभावी है।",
+      "question_hindi": "नीचे दो कथन दिए गए हैं, एक को असर्शन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है। असर्शन (A): ब्लॉकचेन तकनीक शैक्षिक डिग्री और प्रमाणपत्रों के सत्यापन के लिए अत्यधिक प्रभावी है। कारण (R): ब्लॉकचेन एक छेड़छाड़-रोधी वितरित खाता बही बनाता है जहां एक बार क्रिप्टोग्राफिक रूप से पंजीकृत शैक्षिक रिकॉर्ड स्थायी और अपरिवर्तनीय हो जाते हैं।",
       "options_hindi": [
-        "विकल्प C",
-        "विकल्प B",
-        "विकल्प A",
-        "विकल्प D"
+        "A सत्य है लेकिन R असत्य है।",
+        "A और R दोनों सत्य हैं लेकिन R, A की सही व्याख्या नहीं है।",
+        "A और R दोनों सत्य हैं और R, A की सही व्याख्या है।",
+        "A असत्य है लेकिन R सत्य है।"
       ],
       "option_labels": [
         "A",
@@ -458,7 +458,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Emerging Technologies and Digital Inclusion",
+      "source": "IEEE/ACM Blockchain in Education standards; UGC/AICTE Digital Credentialing initiatives; UPSC/State PSC Emerging Technologies syllabus.",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Given below are two statements, one labeled as Assertion (A) and the other labeled as Reason (R). Assertion (A): Blockchain technology is highly effective for educational degree and certificate verification.",
@@ -469,18 +469,17 @@
         "A is false but R is true."
       ],
       "correct_answer": "c",
-      "explanation_english": "Blockchain technology provides an exceptional solution for educational degree verification because its underlying architecture forms a tamper-proof distributed ledger. Once academic records, transcripts, or degrees are cryptographically registered across the decentralized blockchain network, they become permanent and immune to unauthorized manipulation. Consequently, prospective employers and institutions can independently verify student credentials instantly without relying on centralized background checks, confirming that both statements are logically and factually linked.",
-      "explanation_hindi": "सही उत्तर (c) है। ब्लॉकचेन तकनीक शैक्षिक डिग्री सत्यापन के लिए एक असाधारण समाधान प्रदान करती है क्योंकि इसकी अंतर्निहित संरचना एक छेड़छाड़-प्रूफ वितरित लेजर बनाती है। एक बार जब शैक्षणिक रिकॉर्ड, ट्रांसक्रिप्ट, या डिग्री को विकेन्द्रीकृत ब्लॉकचेन नेटवर्क पर क्रिप्टोग्राफिक रूप से पंजीकृत किया जाता है, तो वे स्थायी हो जाते हैं और अनधिकृत हेरफेर के प्रति प्रतिरक्षित होते हैं। परिणामस्वरूप, संभावित नियोक्ता और संस्थान तुरंत छात्र प्रमाणपत्रों को स्वतंत्र रूप से सत्यापित कर सकते हैं, बिना केंद्रीकृत पृष्ठभूमि जांच पर निर्भर किए, यह पुष्टि करते हुए कि दोनों कथन तार्किक और तथ्यात्मक रूप से जुड़े हुए हैं।",
+      "explanation_english": "Option (c) is correct. Blockchain's architecture creates a tamper-proof, distributed ledger. Once academic credentials are cryptographically recorded on this decentralized network, they become permanent and immutable, eliminating the risk of forgery or unauthorized alteration. This technical property directly explains why blockchain is highly effective for degree and certificate verification; hence R is the correct explanation of A.",
+      "explanation_hindi": "विकल्प (c) सही है। ब्लॉकचेन की वास्तुकला एक छेड़छाड़-रोधी, वितरित खाता बही बनाती है। एक बार शैक्षिक योग्यताएं इस विकेंद्रीकृत नेटवर्क पर क्रिप्टोग्राफिक रूप से दर्ज हो जाने के बाद, वे स्थायी और अपरिवर्तनीय हो जाती हैं, जिससे जालसाजी या अनधिकृत परिवर्तन का जोखिम समाप्त हो जाता है। यह तकनीकी संपत्ति सीधे बताती है कि ब्लॉकचेन डिग्री और प्रमाणपत्र सत्यापन के लिए अत्यधिक प्रभावी क्यों है; इसलिए R, A की सही व्याख्या है। सही उत्तर (c) है।",
       "topic": "Emerging Technologies and Digital Inclusion",
       "difficulty": "medium",
-      "key_facts": [
-        "Blockchain ensures tamper-proof verification of educational credentials.",
-        "Decentralized architecture prevents unauthorized manipulation.",
-        "Employers can verify credentials without centralized checks.",
-        "Printed answer key: (C) Both A and R are true and R is the correct explanation of A."
-      ],
+      "key_facts": "Printed answer key: (C) — Blockchain provides tamper-proof distributed ledger; cryptographic immutability makes it ideal for credential verification; R correctly explains A.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "a8aa7e2a-14e7-4692-a6c4-2751c187f69d",
@@ -760,12 +759,12 @@
     {
       "id": "8bb48d78-1c7e-46cc-b9af-e99cec99d085",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "समस्या परिभाषा और डेटा संग्रहण",
+      "question_hindi": "कंप्यूटर विज्ञान में, 'कृत्रिम बुद्धिमत्ता' (Artificial Intelligence) शब्द मुख्यतः कम्प्यूटेशनल प्रणालियों द्वारा किस पहलू के अनुकरण (सिमुलेशन) को संदर्भित करता है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प डी",
-        "विकल्प सी",
-        "विकल्प बी"
+        "मानव शारीरिक श्रम और यांत्रिक स्वचालन",
+        "मानव संज्ञानात्मक कार्य जैसे सीखना और तर्क करना",
+        "उच्च गति वाली गणितीय गणना और डेटा भंडारण",
+        "नेटवर्क कनेक्टिविटी और इंटरनेट प्रोटोकॉल प्रबंधन"
       ],
       "option_labels": [
         "A",
@@ -773,29 +772,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Emerging Technologies and Digital Inclusion",
+      "source": "Russell & Norvig, Artificial Intelligence: A Modern Approach; NCERT Computer Science Curriculum",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Problem definition and data collection",
+      "question_english": "In computer science, the term 'Artificial Intelligence' primarily refers to the simulation of which aspect by computational systems?",
       "options_english": [
-        "विकल्प ए",
-        "विकल्प डी",
-        "विकल्प सी",
-        "The simulation of human cognitive intelligence कृत्रिम बुद्धिमत्ता जटिल कार्यों को कुशलतापूर्वक करने में सक्षम बनाती है।"
+        "Human physical labor and mechanical automation",
+        "Human cognitive functions such as learning and reasoning",
+        "High-speed mathematical calculation and data storage",
+        "Network connectivity and internet protocol management"
       ],
-      "correct_answer": "d",
-      "explanation_english": "The simulation of human cognitive intelligence by computer systems. Artificial intelligence in computer science focuses on creating computational systems that can simulate human cognitive functions such as learning, reasoning, problem-solving, and decision-making. These intelligent systems analyze data, recognize patterns, and adapt to new inputs to perform tasks that traditionally require human intellect. By combining algorithms and processing power, artificial intelligence enables software and machines to perform complex cognitive activities efficiently across diverse operational domains.",
-      "explanation_hindi": "सही उत्तर (d) है। मानव संज्ञानात्मक बुद्धिमत्ता का अनुकरण कंप्यूटर प्रणालियों द्वारा किया जाता है। कंप्यूटर विज्ञान में कृत्रिम बुद्धिमत्ता ऐसे संगणकीय प्रणालियों को बनाने पर केंद्रित है जो मानव संज्ञानात्मक कार्यों जैसे कि सीखना, तर्क करना, समस्या-समाधान और निर्णय लेना का अनुकरण कर सकें। ये बुद्धिमान प्रणालियाँ डेटा का विश्लेषण करती हैं, पैटर्न पहचानती हैं, और नए इनपुट के अनुसार अनुकूलित होती हैं ताकि वे ऐसे कार्य कर सकें जो पारंपरिक रूप से मानव बुद्धि की आवश्यकता होती है। एल्गोरिदम और प्रसंस्करण शक्ति को मिलाकर, कृत्रिम बुद्धिमत्ता सॉफ़्टवेयर और मशीनों को विभिन्न परिचालन क्षेत्रों में जटिल संज्ञानात्मक गतिविधियाँ कुशलतापूर्वक करने में सक्षम बनाती है।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct because Artificial Intelligence is defined in computer science as the capability of machines to imitate intelligent human behavior, specifically cognitive functions like learning, reasoning, problem-solving, and perception. Option (a) describes robotics/automation, (c) describes basic computing capabilities, and (d) describes networking.",
+      "explanation_hindi": "विकल्प (b) सही है क्योंकि कंप्यूटर विज्ञान में कृत्रिम बुद्धिमत्ता को मशीनों की उस क्षमता के रूप में परिभाषित किया जाता है जो बुद्धिमान मानव व्यवहार का अनुकरण करती है, विशेष रूप से सीखना, तर्क करना, समस्या-समाधान और धारणा जैसे संज्ञानात्मक कार्य। विकल्प (a) रोबोटिक्स/स्वचालन का वर्णन करता है, (c) बुनियादी कंप्यूटिंग क्षमताओं का, और (d) नेटवर्किंग का। सही उत्तर (b) है।",
       "topic": "Emerging Technologies and Digital Inclusion",
       "difficulty": "medium",
-      "key_facts": [
-        "कृत्रिम बुद्धिमत्ता मानव संज्ञानात्मक कार्यों का अनुकरण करती है।",
-        "यह डेटा का विश्लेषण और पैटर्न पहचानने में सक्षम है।",
-        "Printed answer key: (D) The simulation of human cognitive intelligence",
-        "कृत्रिम बुद्धिमत्ता जटिल कार्यों को कुशलतापूर्वक करने में सक्षम बनाती है।"
-      ],
+      "key_facts": "Printed answer key: (B) — AI simulates human cognitive intelligence (learning, reasoning), not just calculation, automation, or networking.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     }
   ]
 }

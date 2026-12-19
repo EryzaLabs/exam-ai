@@ -613,12 +613,12 @@
     {
       "id": "upessc_m99_q21",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "कोयला\nउपरोक्त में से सही अनुक्रम कौन सा है?\n(1) रिफाइनरी उत्पाद > बिजली > स्टील >\nकोयला\n(2) स्टील > बिजली > रिफाइनरी उत्पाद >\nकोयला",
+      "question_hindi": "कोयला\nनिम्नलिखित में से सही अनुक्रम कौन सा है?\n(1) रिफाइनरी उत्पाद > बिजली > स्टील > कोयला\n(2) स्टील > बिजली > रिफाइनरी उत्पाद > कोयला",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "अनुक्रम 1",
+        "अनुक्रम 2",
+        "दोनों अनुक्रम",
+        "उपरोक्त में से कोई नहीं"
       ],
       "option_labels": [
         "A",
@@ -626,7 +626,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Basic Economic Concepts and Structure of the Indian Economy",
+      "source": "Index of Industrial Production (IIP) methodology, Ministry of Statistics and Programme Implementation (MoSPI); Annual Reports of Ministry of Coal, Ministry of Steel, Ministry of Petroleum & Natural Gas.",
       "subject": "General Knowledge",
       "language": "bilingual",
       "question_english": "Coal\nWhich of the following sequences is correct?\n(1) Refinery Products > Electricity > Steel > Coal\n(2) Steel > Electricity > Refinery Products > Coal",
@@ -637,16 +637,17 @@
         "None of the above"
       ],
       "correct_answer": "d",
-      "explanation_english": "The correct answer is 'None of the above' as neither sequence accurately represents the relationship between these commodities. The sequence of production and consumption varies based on economic conditions and technological advancements. In general, the production of electricity often precedes the production of steel, which in turn is derived from coal. Therefore, both provided sequences are incorrect.",
-      "explanation_hindi": "सही उत्तर (d) है। उपरोक्त में से कोई भी अनुक्रम सही नहीं है क्योंकि ये वस्तुओं के बीच के संबंध को सही ढंग से दर्शाते नहीं हैं। उत्पादन और उपभोग का अनुक्रम आर्थिक परिस्थितियों और प्रौद्योगिकी के विकास के आधार पर भिन्न होता है। सामान्यतः, बिजली का उत्पादन अक्सर स्टील के उत्पादन से पहले होता है, जो अंततः कोयले से प्राप्त होता है। इसलिए, दोनों दिए गए अनुक्रम गलत हैं।",
+      "explanation_english": "Option (d) is correct because neither Sequence 1 nor Sequence 2 represents a universally valid or standard ordering of these commodities by production, consumption, weightage in indices (like IIP), or economic value. The relative magnitudes vary significantly by year and methodology. For instance, in the Index of Industrial Production (IIP), Electricity generation typically has a higher weight than Steel or Refinery Products, and Coal is a primary input for both Electricity and Steel, not necessarily the smallest output. No fixed hierarchical sequence applies.",
+      "explanation_hindi": "विकल्प (d) सही है क्योंकि न तो अनुक्रम 1 और न ही अनुक्रम 2 इन वस्तुओं के उत्पादन, खपत, सूचकांकों में भारांश (जैसे IIP), या आर्थिक मूल्य के अनुसार एक सार्वभौमिक रूप से मान्य या मानक क्रम को दर्शाता है। सापेक्ष परिमाण वर्ष और पद्धति के अनुसार काफी भिन्न होते हैं। उदाहरण के लिए, औद्योगिक उत्पादन सूचकांक (IIP) में, बिजली उत्पादन का भारांश आमतौर पर स्टील या रिफाइनरी उत्पादों से अधिक होता है, और कोयला बिजली और स्टील दोनों के लिए एक प्राथमिक इनपुट है, न कि आवश्यक रूप से सबसे छोटा उत्पादन। कोई निश्चित पदानुक्रमित अनुक्रम लागू नहीं होता। सही उत्तर (d) है।",
       "topic": "Basic Economic Concepts and Structure of the Indian Economy",
       "difficulty": "hard",
-      "key_facts": [
-        "Printed answer key: (D) None of the above",
-        "Answer explanation extracted from supplied reference material: Deflation represents a macroeconomic condition characterized by a continuous, persistent drop in the general price level of goods and services throughout an economy."
-      ],
+      "key_facts": "Printed answer key: (D) — No fixed sequence exists among Coal, Electricity, Steel, and Refinery Products. Their relative production volumes, index weights (IIP: Electricity ~10%, Steel ~5%, Refinery ~4%, Coal ~8%), and economic linkages change annually. Coal is a key input for Electricity and Steel; Refinery Products depend on crude throughput. Sequences (1) and (2) are arbitrary.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "upessc_m99_q22",

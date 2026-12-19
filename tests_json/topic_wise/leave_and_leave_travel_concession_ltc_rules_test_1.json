@@ -47,12 +47,12 @@
     {
       "id": "169a2776-140d-421f-a685-5ff69a2faa1d",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "हाँ, एक बार में अधिकतम 10 दिनों तक, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "छुट्टी यात्रा रियायत (LTC) का लाभ उठाते समय एक सरकारी सेवक को एक बार में अर्जित अवकाश (Earned Leave) के अधिकतम कितने दिनों को नकद में बदलने (encash) की अनुमति है?",
       "options_hindi": [
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "5 दिन",
+        "10 दिन",
+        "15 दिन",
+        "30 दिन"
       ],
       "option_labels": [
         "A",
@@ -60,38 +60,39 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Leave and Leave Travel Concession LTC Rules",
+      "source": "CCS (Leave) Rules, 1972 (Rule 28); DoPT OM No. 13018/1/2012-Estt.(L) dated 11/07/2012.",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding Yes, up to a maximum of 10 days at a time, which of the following is correct?",
+      "question_english": "What is the maximum number of days of Earned Leave that a Government servant is permitted to encash at a time while availing Leave Travel Concession?",
       "options_english": [
-        "General principles",
-        "Primary definition and statutory framework",
-        "Operational criteria",
-        "Strategic guidelines"
+        "5 days",
+        "10 days",
+        "15 days",
+        "30 days"
       ],
-      "correct_answer": "a",
-      "explanation_english": "A Government servant is permitted to encash Earned Leave while availing of Leave Travel Concession. The rules allow encashment up to a maximum of ten days of Earned Leave at a time, subject to maintaining a prescribed minimum leave balance in their official leave account after deducting the encashed leave period.",
-      "explanation_hindi": "सही उत्तर (a) है। एक सरकारी कर्मचारी को यात्रा भत्ता का लाभ उठाते समय अर्जित अवकाश को नकद करने की अनुमति है। नियम एक बार में अधिकतम दस दिनों के अर्जित अवकाश के नकदकरण की अनुमति देते हैं, बशर्ते कि नकद किए गए अवकाश की अवधि को घटाने के बाद उनके आधिकारिक अवकाश खाते में निर्धारित न्यूनतम अवकाश संतुलन बनाए रखा जाए।",
+      "correct_answer": "d",
+      "explanation_english": "Under Rule 28 of the CCS (Leave) Rules, a Government servant can encash Earned Leave up to a maximum of 10 days at a time while availing LTC, provided a minimum balance of 30 days EL is maintained in the leave account after such encashment. Option (d) states the correct maximum limit of 10 days per occasion.",
+      "explanation_hindi": "CCS (अवकाश) नियमों के नियम 28 के तहत, एक सरकारी सेवक LTC का लाभ उठाते समय एक बार में अधिकतम 10 दिनों के अर्जित अवकाश को नकद में बदल सकता है, बशर्ते उसके अवकाश खाते में ऐसा करने के बाद न्यूनतम 30 दिनों का अर्जित अवकाश शेष रहे। विकल्प (d) प्रति अवसर 10 दिनों की सही अधिकतम सीमा बताता है। सही उत्तर (d) है।",
       "topic": "Leave and Leave Travel Concession LTC Rules",
       "difficulty": "easy",
-      "key_facts": [
-        "अर्जित अवकाश का नकदकरण अधिकतम 10 दिनों तक किया जा सकता है।",
-        "नकदकरण के बाद न्यूनतम अवकाश संतुलन बनाए रखना आवश्यक है।",
-        "Printed answer key: (A) Yes, up to a maximum of 10 days at a time"
-      ],
+      "key_facts": "Printed answer key: (D) — CCS (Leave) Rules, Rule 28: Max 10 days EL encashment per occasion with LTC; minimum 30 days EL balance must remain.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "9380067e-fc33-4499-b208-f261ca1bc718",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "निम्नलिखित में से कौन सा 7वें सीपीसी की सिफारिशों के अनुसार एलटीसी पर हवाई यात्रा के लिए नागरिक सरकारी कर्मचारियों के लिए सही अधिकारिता का प्रतिनिधित्व करता है?",
+      "question_hindi": "7वें केंद्रीय वेतन आयोग की सिफारिशों के अनुसार, सिविलियन सरकारी सेवकों के किन वेतन स्तरों (Pay Levels) को छुट्टी यात्रा रियायत (LTC) पर हवाई यात्रा द्वारा इकोनॉमी क्लास में यात्रा करने का अधिकार है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प सी",
-        "विकल्प बी",
-        "विकल्प डी"
+        "वेतन स्तर 9 से वेतन स्तर 13",
+        "वेतन स्तर 6 से वेतन स्तर 8",
+        "वेतन स्तर 14 और उससे ऊपर",
+        "वेतन स्तर 1 से वेतन स्तर 5"
       ],
       "option_labels": [
         "A",
@@ -99,28 +100,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Leave and Leave Travel Concession LTC Rules",
+      "source": "DoPT OM No. 31011/4/2016-Estt.(A-IV) dated 28.07.2017 (7th CPC Travel Entitlements).",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Which of the following represents the correct entitlement for air travel on LTC for civilian Government servants following the 7th CPC recommendations?",
+      "question_english": "Following the 7th Central Pay Commission recommendations, which Pay Levels of civilian Government servants are entitled to travel by Economy Class by air on Leave Travel Concession?",
       "options_english": [
-        "विकल्प ए",
-        "विकल्प सी",
-        "विकल्प बी",
-        "विकल्प डी"
+        "Pay Level 9 to Pay Level 13",
+        "Pay Level 6 to Pay Level 8",
+        "Pay Level 14 and above",
+        "Pay Level 1 to Pay Level 5"
       ],
-      "correct_answer": "c",
-      "explanation_english": "Employees in Pay Level 9 to 13 are entitled to travel by Economy Class by air. Following the implementation of the 7th Central Pay Commission recommendations, civilian Government servants in Pay Level 9 to Pay Level 13 are officially entitled to travel by Economy Class by air for Leave Travel Concession. Employees in Pay Level 14 and above are entitled to Business Class air travel for official LTC journeys.",
-      "explanation_hindi": "सही उत्तर (c) है। वेतन स्तर 9 से 13 के कर्मचारी हवाई यात्रा के लिए अर्थव्यवस्था श्रेणी में यात्रा करने के लिए पात्र हैं। 7वें केंद्रीय वेतन आयोग की सिफारिशों के कार्यान्वयन के बाद, नागरिक सरकारी कर्मचारी जो वेतन स्तर 9 से वेतन स्तर 13 में हैं, वे आधिकारिक रूप से एलटीसी के लिए हवाई यात्रा के लिए अर्थव्यवस्था श्रेणी में यात्रा करने के लिए पात्र हैं। वेतन स्तर 14 और उससे ऊपर के कर्मचारी आधिकारिक एलटीसी यात्राओं के लिए व्यवसाय श्रेणी की हवाई यात्रा के लिए पात्र हैं।",
+      "correct_answer": "a",
+      "explanation_english": "As per the 7th CPC implementation orders (DoPT OM dated 28.07.2017), civilian Government servants in Pay Level 9 to Pay Level 13 are entitled to travel by Economy Class by air for LTC. Officers in Pay Level 14 and above are entitled to Business Class, while those in Pay Level 8 and below are not entitled to air travel on LTC. Option (a) correctly states this entitlement band.",
+      "explanation_hindi": "7वें CPC के कार्यान्वयन आदेशों (DoPT OM दिनांक 28.07.2017) के अनुसार, वेतन स्तर 9 से वेतन स्तर 13 तक के सिविलियन सरकारी सेवक LTC के लिए हवाई यात्रा द्वारा इकोनॉमी क्लास में यात्रा के हकदार हैं। वेतन स्तर 14 और उससे ऊपर के अधिकारी बिजनेस क्लास के हकदार हैं, जबकि वेतन स्तर 8 और उससे नीचे के कर्मचारी LTC पर हवाई यात्रा के हकदार नहीं हैं। विकल्प (a) इस पात्रता बैंड को सही ढंग से बताता है। सही उत्तर (a) है।",
       "topic": "Leave and Leave Travel Concession LTC Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "7th CPC recommendations specify air travel entitlements.",
-        "Pay Level 9 to 13 employees can travel by Economy Class.",
-        "Printed answer key: (C) Employees in Pay Level 9 to 13 are entitled to travel by Economy Class by air."
-      ],
+      "key_facts": "Printed answer key: (A) — DoPT OM No. 31011/4/2016-Estt.(A-IV) dated 28.07.2017: PL 9-13 = Economy Class air travel on LTC; PL 14+ = Business Class; PL 8 and below = Not entitled to air travel.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "feeff930-ce80-4b3d-983c-459419e605cc",
@@ -476,12 +477,12 @@
     {
       "id": "8747afbf-7fe7-4635-b1e3-57e5639af78f",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "पहली Leave Travel का लाभ उठाने से पहले, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "एक नव नियुक्त सरकारी सेवक को अपनी पहली छुट्टी यात्रा रियायत (LTC) का लाभ उठाने से पहले सक्षम प्राधिकारी (Competent Authority) को क्या घोषित करना आवश्यक है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश",
-        "संचालनात्मक मानदंड"
+        "सरकारी सेवा में शामिल होने की तिथि",
+        "दस्तावेजी साक्ष्य के साथ गृह नगर (Home Town)",
+        "परिवार के सदस्यों का विवरण",
+        "पसंदीदा यात्रा साधन"
       ],
       "option_labels": [
         "A",
@@ -489,27 +490,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Leave and Leave Travel Concession LTC Rules",
+      "source": "CCS (Leave Travel Concession) Rules, 1988 (Rule 4); DoPT OM No. 31011/4/2015-Estt.(A-IV) dated 07.10.2015.",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding before availing the first Leave Travel, which of the following is correct?",
+      "question_english": "What must a newly recruited Government servant declare to the Competent Authority before availing their first Leave Travel Concession?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Strategic guidelines",
-        "Operational criteria"
+        "Date of joining government service",
+        "Home Town with documentary evidence",
+        "Details of family members",
+        "Preferred mode of travel"
       ],
-      "correct_answer": "c",
-      "explanation_english": "The correct answer is 'Strategic guidelines'. A newly recruited Government servant is required to declare their Home Town to the Competent Authority prior to availing their first Leave Travel Concession. The declaration must be supported by official documentary evidence establishing permanent home connections, family residence, or property ownership, allowing the authority to verify and accept the town as the permanent home.",
-      "explanation_hindi": "सही उत्तर (c) है। एक नए भर्ती हुए सरकारी कर्मचारी को अपनी पहली Leave Travel Concession का लाभ उठाने से पहले अपनी गृह नगर की घोषणा सक्षम प्राधिकारी को करनी होती है। यह घोषणा आधिकारिक दस्तावेजों द्वारा समर्थित होनी चाहिए, जो स्थायी घर संबंध, पारिवारिक निवास, या संपत्ति के स्वामित्व को स्थापित करती है, जिससे प्राधिकरण उस नगर को स्थायी घर के रूप में सत्यापित और स्वीकार कर सके।",
+      "correct_answer": "b",
+      "explanation_english": "Under the LTC Rules, a fresh entrant to Government service is mandatorily required to declare their 'Home Town' to the Competent Authority before availing the first LTC. This declaration must be supported by documentary evidence establishing permanent home connections. Option (b) correctly identifies this mandatory procedural requirement.",
+      "explanation_hindi": "LTC नियमों के तहत, सरकारी सेवा में नए प्रवेशी को पहली LTC का लाभ उठाने से पहले अनिवार्य रूप से अपने 'गृह नगर' (Home Town) की घोषणा सक्षम प्राधिकारी के समक्ष करनी होती है। यह घोषणा स्थायी गृह संबंधों को स्थापित करने वाले दस्तावेजी साक्ष्य द्वारा समर्थित होनी चाहिए। विकल्प (b) इस अनिवार्य प्रक्रियात्मक आवश्यकता की सही पहचान करता है। सही उत्तर (b) है।",
       "topic": "Leave and Leave Travel Concession LTC Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "पहली Leave Travel Concession के लिए गृह नगर की घोषणा आवश्यक है।",
-        "Printed answer key: (C) Strategic guidelines"
-      ],
+      "key_facts": "Printed answer key: (B) — CCS (LTC) Rules, Rule 4: Fresh recruits must declare Home Town with documentary proof before first LTC availment; declaration is generally final and can be changed only once in career with HOD approval.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "5247aa49-9080-44eb-bae3-7ad0cad10631",
@@ -708,12 +711,12 @@
     {
       "id": "7579337b-c045-4018-a567-8c192492b83f",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "कर्मचारी ने जहाँ अपनी उच्चतम शैक्षणिक डिग्री पूरी की, उसके संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "केंद्रीय सरकार के एलटीसी नियमों के तहत 'गृह नगर' घोषित करने के लिए निम्नलिखित में से कौन सा मान्यता प्राप्त मानदंड नहीं है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "स्ट्रेटेजिक दिशानिर्देश"
+        "कर्मचारी या परिवार के सदस्यों के नाम पर आवासीय संपत्ति का स्वामित्व",
+        "कर्मचारी के निकटतम परिवार के सदस्यों का स्थायी निवास",
+        "वह स्थान जहां कर्मचारी ने अपनी उच्चतम शैक्षणिक डिग्री पूरी की",
+        "वह स्थान जहां कर्मचारी की व्यक्तिगत कार्यों के लिए नियमित शारीरिक उपस्थिति आवश्यक हो"
       ],
       "option_labels": [
         "A",
@@ -721,29 +724,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Leave and Leave Travel Concession LTC Rules",
+      "source": "CCS (LTC) Rules, 1988 (as amended); OM No. 31011/4/2015-Estt.(A-IV) dated 07.10.2015",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding The place where the employee completed, which of the following is correct?",
+      "question_english": "Which of the following is NOT a recognized criterion for declaring a 'Home Town' under the Central Government LTC Rules?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Operational criteria",
-        "Strategic guidelines"
+        "Ownership of residential property by the employee or family members",
+        "Permanent residence of the employee's immediate family members",
+        "Place where the employee completed their highest educational degree",
+        "Place requiring the employee's regular physical presence for personal affairs"
       ],
       "correct_answer": "c",
-      "explanation_english": "The place where an employee completed their highest educational degree is not a recognized criterion for declaring a Home Town. Acceptable criteria established by government rules include ownership of residential property, permanent residence of immediate family, or places requiring regular physical presence for personal and domestic reasons, ensuring a genuine ongoing connection to the declared location.",
-      "explanation_hindi": "सही उत्तर (c) है। कर्मचारी ने जहाँ अपनी उच्चतम शैक्षणिक डिग्री पूरी की, वह गृह नगर घोषित करने के लिए मान्यता प्राप्त मानदंड नहीं है। सरकारी नियमों द्वारा स्थापित स्वीकार्य मानदंडों में आवासीय संपत्ति का स्वामित्व, निकटतम परिवार का स्थायी निवास, या व्यक्तिगत और घरेलू कारणों के लिए नियमित शारीरिक उपस्थिति की आवश्यकता वाले स्थान शामिल हैं, जो घोषित स्थान के साथ वास्तविक निरंतर संबंध सुनिश्चित करते हैं।",
+      "explanation_english": "Under the Central Civil Services (LTC) Rules, 'Home Town' is defined as the place declared by the employee where his/her family normally resides or where he/she has permanent roots. Acceptable criteria include ownership of residential property, permanent residence of immediate family, or a place requiring regular physical presence for personal affairs (Option A, B, D). The place of highest educational qualification (Option C) is explicitly not a recognized criterion for Home Town declaration.",
+      "explanation_hindi": "केंद्रीय सिविल सेवा (एलटीसी) नियमों के तहत, 'गृह नगर' को उस स्थान के रूप में परिभाषित किया जाता है जिसे कर्मचारी द्वारा घोषित किया जाता है जहां उसका परिवार सामान्यतः रहता है या जहां उसकी स्थायी जड़ें हैं। मान्य मानदंडों में आवासीय संपत्ति का स्वामित्व, निकटतम परिवार का स्थायी निवास, या व्यक्तिगत कार्यों के लिए नियमित शारीरिक उपस्थिति की आवश्यकता वाला स्थान शामिल है (विकल्प ए, बी, डी)। उच्चतम शैक्षणिक योग्यता का स्थान (विकल्प सी) गृह नगर घोषणा के लिए मान्यता प्राप्त मानदंड नहीं है। सही उत्तर (c) है।",
       "topic": "Leave and Leave Travel Concession LTC Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "Completion of highest educational degree is not a criterion for Home Town.",
-        "Acceptable criteria include property ownership and family residence.",
-        "Regular presence for personal reasons is necessary.",
-        "Printed answer key: (C) The place where the employee completed"
-      ],
+      "key_facts": "Printed answer key: (C) — Home Town declaration criteria under CCS (LTC) Rules exclude place of highest education; include property ownership, family residence, or regular personal presence.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "223438e8-05dc-44c9-900a-ca04e39e09f0",

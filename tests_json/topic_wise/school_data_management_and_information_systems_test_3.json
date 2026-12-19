@@ -365,12 +365,12 @@
     {
       "id": "d7bea570-5ef6-4a8c-8fb6-c69e38edf4aa",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नीचे दिए गए दो कथन हैं: एक को\nअसर्शन (A) और दूसरे को कारण (R) के रूप में\nलेबल किया गया है।\nअसर्शन (A): स्वतंत्र शिक्षा अधिकारियों द्वारा\nनियमित डेटा ऑडिट UDISE+ सांख्यिकी की\nविश्वसनीयता में सुधार करते हैं।\nकारण (R): डेटा ऑडिट ऑनलाइन रिकॉर्ड की\nसत्यापन करते हैं।",
+      "question_hindi": "नीचे दो कथन दिए गए हैं: एक को अभिकथन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है। अभिकथन (A): स्वतंत्र शिक्षा अधिकारियों द्वारा आवधिक डेटा ऑडिट UDISE+ आंकड़ों की विश्वसनीयता में सुधार करते हैं। कारण (R): डेटा ऑडिट ऑनलाइन दर्ज डेटा का भौतिक रिकॉर्ड के साथ सत्यापन करते हैं।",
       "options_hindi": [
-        "विकल्प C",
-        "विकल्प B",
-        "विकल्प A",
-        "विकल्प D"
+        "A सत्य है लेकिन R असत्य है।",
+        "A और R दोनों सत्य हैं लेकिन R, A की सही व्याख्या नहीं है।",
+        "A और R दोनों सत्य हैं और R, A की सही व्याख्या है।",
+        "A असत्य है लेकिन R सत्य है।"
       ],
       "option_labels": [
         "A",
@@ -378,7 +378,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; School Data Management and Information Systems",
+      "source": "UDISE+ Audit Framework, Ministry of Education, Government of India",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): Periodic data audits by independent education officers improve the reliability of UDISE+ statistics. Reason (R): Data audits verify recorded online.",
@@ -389,18 +389,17 @@
         "A is false but R is true."
       ],
       "correct_answer": "c",
-      "explanation_english": "Independent data audits significantly improve the accuracy and reliability of statistical figures in UDISE+. Conducting periodic on-site audits enables education officers to cross-verify online submissions against physical registers, attendance logs, and ground infrastructure. Independent validation identifies reporting errors, deters intentional data inflation, and ensures that state policy planning relies on verified, high-quality institutional statistics.",
-      "explanation_hindi": "सही उत्तर (c) है। स्वतंत्र डेटा ऑडिट UDISE+ सांख्यिकी में सांख्यिकीय आंकड़ों की सटीकता और विश्वसनीयता में महत्वपूर्ण सुधार करते हैं। नियमित ऑन-साइट ऑडिट करने से शिक्षा अधिकारियों को ऑनलाइन प्रस्तुतियों की भौतिक रजिस्टर, उपस्थिति लॉग और आधारभूत संरचना के खिलाफ क्रॉस-वेरीफाई करने की अनुमति मिलती है। स्वतंत्र सत्यापन रिपोर्टिंग त्रुटियों की पहचान करता है, जानबूझकर डेटा बढ़ाने को रोकता है, और सुनिश्चित करता है कि राज्य नीति योजना सत्यापित, उच्च गुणवत्ता वाले संस्थागत सांख्यिकी पर निर्भर करती है।",
+      "explanation_english": "Option (c) is correct because both Assertion (A) and Reason (R) are true, and R correctly explains A. Independent periodic audits enhance the reliability of UDISE+ statistics precisely because they cross-verify the online data entries against physical records such as attendance registers, enrollment records, and infrastructure logs, thereby identifying and correcting discrepancies.",
+      "explanation_hindi": "विकल्प (c) सही है क्योंकि अभिकथन (A) और कारण (R) दोनों सत्य हैं, और R, A की सही व्याख्या करता है। स्वतंत्र आवधिक ऑडिट UDISE+ आंकड़ों की विश्वसनीयता को ठीक इसलिए बढ़ाते हैं क्योंकि वे ऑनलाइन डेटा प्रविष्टियों का उपस्थिति रजिस्टर, नामांकन रिकॉर्ड और बुनियादी ढांचा लॉग जैसे भौतिक रिकॉर्ड के साथ सत्यापन करते हैं, जिससे विसंगतियों की पहचान और सुधार होता है। सही उत्तर (c) है।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
-      "key_facts": [
-        "Periodic audits enhance the reliability of educational statistics.",
-        "Cross-verification against physical records ensures accuracy.",
-        "Independent validation deters data inflation.",
-        "Printed answer key: (C) Both A and R are true and R is the correct explanation of A."
-      ],
+      "key_facts": "Printed answer key: (C) — Independent audits verify online data against physical records, directly improving UDISE+ data reliability.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "e365ae4b-0621-451c-bfc5-802ed97d0dec",

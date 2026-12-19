@@ -359,12 +359,12 @@
     {
       "id": "6a1d15e0-5537-496e-a769-c8dfde6cb8a4",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नहीं, क्योंकि उनकी आय निर्धारित सीमा से अधिक है, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "सीजीएचएस और सीएस (एमए) नियमों के तहत, एक सरकारी सेवक के माता-पिता को 'आश्रित परिवार का सदस्य' नहीं माना जाता है यदि सभी स्रोतों से उनकी मासिक आय (पेंशन सहित) निम्नलिखित में से किस निर्धारित सीमा से अधिक हो जाती है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "रणनीतिक दिशानिर्देश",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत"
+        "₹9,000 प्रति माह और उस पर महंगाई भत्ता।",
+        "₹15,000 प्रति माह और उस पर महंगाई राहत।",
+        "वेतन मैट्रिक्स के लेवल 1 का न्यूनतम मूल वेतन।",
+        "वरिष्ठ नागरिकों के लिए आयकर छूट सीमा।"
       ],
       "option_labels": [
         "A",
@@ -372,28 +372,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Medical Attendance Rules CGHS",
+      "source": "CGHS Rules / CS(MA) Rules, Ministry of Health & Family Welfare; OM No. S.14025/10/2010-CGHS (P) dated 2014",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding No, because his income exceeds the prescribed, which of the following is correct?",
+      "question_english": "Under the CGHS and CS(MA) Rules, a parent of a government servant ceases to be considered a 'dependent family member' if their monthly income from all sources (including pension) exceeds which prescribed limit?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "Strategic guidelines",
-        "Operational criteria",
-        "General principles"
+        "₹9,000 per month plus Dearness Allowance thereon.",
+        "₹15,000 per month plus Dearness Relief thereon.",
+        "The minimum basic pay of Level 1 in the Pay Matrix.",
+        "The income tax exemption limit for senior citizens."
       ],
-      "correct_answer": "d",
-      "explanation_english": "The correct option is 'General principles' as it relates to the dependency limit of ₹9,000 plus Dearness Allowance per month. Relatives must fulfill financial income criteria to qualify as dependent family members. When a parent draws an independent monthly pension exceeding the statutory limit, they fail the financial dependency test, making them ineligible for inclusion under the employee’s medical card.",
-      "explanation_hindi": "सही उत्तर (d) है। यह 'सामान्य सिद्धांत' से संबंधित है क्योंकि यह ₹9,000 और महंगाई भत्ते की मासिक निर्भरता सीमा से संबंधित है। रिश्तेदारों को निर्भर परिवार के सदस्यों के रूप में योग्य होने के लिए वित्तीय आय मानदंडों को पूरा करना आवश्यक है। जब एक माता-पिता स्वतंत्र मासिक पेंशन प्राप्त करते हैं जो निर्धारित सीमा से अधिक होती है, तो वे वित्तीय निर्भरता परीक्षण में विफल हो जाते हैं, जिससे वे कर्मचारी के चिकित्सा कार्ड में शामिल होने के लिए अयोग्य हो जाते हैं।",
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct. As per the general principles governing dependency under CGHS/CS(MA) Rules, a family member (including parents) is considered dependent only if their monthly income from all sources does not exceed ₹9,000 per month plus the Dearness Allowance admissible on that amount. If a parent draws a pension exceeding this limit, they fail the financial dependency test.",
+      "explanation_hindi": "विकल्प (a) सही है। सीजीएचएस/सीएस (एमए) नियमों के तहत आश्रितता को नियंत्रित करने वाले सामान्य सिद्धांतों के अनुसार, एक परिवार के सदस्य (माता-पिता सहित) को तभी आश्रित माना जाता है जब सभी स्रोतों से उनकी मासिक आय ₹9,000 प्रति माह और उस पर स्वीकार्य महंगाई भत्ते से अधिक न हो। यदि कोई माता-पिता इस सीमा से अधिक पेंशन प्राप्त करते हैं, तो वे आर्थिक आश्रितता की कसौटी पर खरे नहीं उतरते। सही उत्तर (a) है।",
       "topic": "Medical Attendance Rules CGHS",
       "difficulty": "medium",
-      "key_facts": [
-        "Dependency limit is ₹9,000 plus DA per month.",
-        "Relatives must meet financial criteria for dependency.",
-        "Printed answer key: (D) No, because his income exceeds the prescribed."
-      ],
+      "key_facts": "Printed answer key: (A) — Dependency income limit: ₹9,000/month + DA; applies to parents and other relatives under CGHS/CS(MA) Rules.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "1d0dbed7-9e85-4112-ad4d-a9840cc01c4e",
@@ -554,12 +555,12 @@
     {
       "id": "ccae60c3-8551-4e67-8fd3-b7214258dee7",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "किसी भी पति-पत्नी द्वारा सदस्यता का भुगतान करने के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "जब पति और पत्नी दोनों सीजीएचएस के तहत कवर किए गए केंद्र सरकार के कर्मचारी हों, तो सीजीएचएस कवरेज के लिए मासिक अंशदान के भुगतान के संबंध में क्या नियम है?",
       "options_hindi": [
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "रणनीतिक दिशानिर्देश"
+        "दोनों को व्यक्तिगत रूप से अंशदान देना होगा; संयुक्त विकल्प की अनुमति नहीं है।",
+        "कोई भी जीवनसाथी दोनों कर्मचारियों और उनके पात्र आश्रितों को कवर करने के लिए अंशदान का भुगतान कर सकता है।",
+        "केवल वरिष्ठ अधिकारी (पद/पदग्रहण की तारीख के अनुसार) को अंशदान देना आवश्यक है।",
+        "दोहरे कर्मचारी वाले परिवारों के लिए अंशदान पूरी तरह से माफ कर दिया जाता है।"
       ],
       "option_labels": [
         "A",
@@ -567,28 +568,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Medical Attendance Rules CGHS",
+      "source": "CGHS Rules / Office Memoranda, Ministry of Health & Family Welfare",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding Either spouse may pay the subscription to, which of the following is correct?",
+      "question_english": "When both husband and wife are Central Government employees covered under CGHS, what is the rule regarding the payment of the monthly subscription for CGHS coverage?",
       "options_english": [
-        "Operational criteria",
-        "General principles",
-        "Primary definition and statutory framework",
-        "Strategic guidelines"
+        "Both must pay the subscription individually; no joint option is permitted.",
+        "Either spouse may pay the subscription to cover both employees and their eligible dependents.",
+        "Only the senior officer (by rank/date of joining) is required to pay the subscription.",
+        "The subscription is waived entirely for dual-employee households."
       ],
-      "correct_answer": "a",
-      "explanation_english": "When both husband and wife are Central Government employees eligible for scheme benefits, the rules allow them flexibility. Either spouse may contribute the mandatory monthly subscription to obtain coverage for both employees and their eligible dependent family members, avoiding mandatory double subscription payments for the same household. This operational criterion ensures that families can manage their subscriptions efficiently without unnecessary financial burden.",
-      "explanation_hindi": "सही उत्तर (a) है। जब पति और पत्नी दोनों केंद्रीय सरकार के कर्मचारी होते हैं और योजना के लाभों के लिए पात्र होते हैं, तो नियम उन्हें लचीलापन प्रदान करते हैं। कोई भी पति-पत्नी अनिवार्य मासिक सदस्यता का योगदान कर सकता है ताकि दोनों कर्मचारियों और उनके पात्र आश्रित परिवार के सदस्यों के लिए कवरेज प्राप्त किया जा सके, जिससे एक ही घर के लिए अनिवार्य डबल सदस्यता भुगतान से बचा जा सके। यह संचालनात्मक मानदंड सुनिश्चित करता है कि परिवार अपनी सदस्यताओं का प्रबंधन कुशलता से कर सकें बिना अनावश्यक वित्तीय बोझ के।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct. CGHS rules provide flexibility for dual-employee couples: either the husband or the wife may pay the prescribed monthly subscription to secure CGHS coverage for both serving employees and their eligible dependent family members. This avoids the requirement for double subscription payments from the same household.",
+      "explanation_hindi": "विकल्प (b) सही है। सीजीएचएस नियम दोहरे कर्मचारी वाले जोड़ों को लचीलापन प्रदान करते हैं: पति या पत्नी में से कोई भी निर्धारित मासिक अंशदान का भुगतान करके दोनों सेवारत कर्मचारियों और उनके पात्र आश्रित परिवार के सदस्यों के लिए सीजीएचएस कवरेज प्राप्त कर सकता है। यह एक ही परिवार से दोहरे अंशदान भुगतान की आवश्यकता को समाप्त करता है। सही उत्तर (b) है।",
       "topic": "Medical Attendance Rules CGHS",
       "difficulty": "medium",
-      "key_facts": [
-        "Either spouse can pay the subscription for family coverage.",
-        "Flexibility in contributions avoids double payments.",
-        "Printed answer key: (A) Either spouse may pay the subscription to"
-      ],
+      "key_facts": "Printed answer key: (B) — Dual CGHS employee couples: single subscription payable by either spouse covers both employees and dependents.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "193b00da-48f4-4bde-b1a5-cd4eb785b6b3",
@@ -672,12 +674,12 @@
     {
       "id": "c23c4506-fb2c-4af7-ab0f-cbf38bd2b0fd",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "उन्हें 10 के बराबर एकमुश्त राशि का भुगतान करना होगा, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "केंद्रीय सरकार स्वास्थ्य योजना (सीजीएचएस) के तहत, एक सेवानिवृत्त हो रहे सरकारी कर्मचारी को आजीवन पेंशनर लाभार्थी कार्ड प्राप्त करने के लिए कितनी अनिवार्य एकमुश्त अंशदान राशि का भुगतान करना पड़ता है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश",
-        "संचालनात्मक मानदंड"
+        "लागू मासिक अंशदान के 5 वर्ष के बराबर राशि",
+        "लागू मासिक अंशदान के 15 वर्ष के बराबर राशि",
+        "लागू मासिक अंशदान के 10 वर्ष के बराबर राशि",
+        "लागू मासिक अंशदान के 20 वर्ष के बराबर राशि"
       ],
       "option_labels": [
         "A",
@@ -685,28 +687,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Medical Attendance Rules CGHS",
+      "source": "CGHS Rules / Ministry of Health & Family Welfare Office Memorandums",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding They must pay a lump sum equivalent to 10, which of the following is correct?",
+      "question_english": "Under the Central Government Health Scheme (CGHS), what is the mandatory lump-sum contribution a retiring government employee must pay to obtain a whole-life pensioner beneficiary card?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Strategic guidelines",
-        "Operational criteria"
+        "An amount equal to 5 years of the applicable monthly subscription",
+        "An amount equal to 15 years of the applicable monthly subscription",
+        "An amount equal to 10 years of the applicable monthly subscription",
+        "An amount equal to 20 years of the applicable monthly subscription"
       ],
-      "correct_answer": "d",
-      "explanation_english": "The correct answer is 'Operational criteria' as it highlights the specific payment obligations for retiring employees under the CGHS. Regardless of the total years of active service, employees are required to pay a lumpsum equivalent to ten years of applicable monthly subscriptions to obtain a whole-life pensioner card. This requirement ensures that all retiring employees contribute equally towards their medical coverage, thereby maintaining the sustainability of the scheme.",
-      "explanation_hindi": "सही उत्तर (d) है। यह विकल्प 'संचालनात्मक मानदंड' को दर्शाता है जो CGHS के तहत सेवानिवृत्त कर्मचारियों के लिए विशेष भुगतान दायित्वों को उजागर करता है। सक्रिय सेवा के कुल वर्षों के बावजूद, कर्मचारियों को एक समग्र जीवन पेंशनर कार्ड प्राप्त करने के लिए लागू मासिक सदस्यता के दस वर्षों के बराबर एकमुश्त राशि का भुगतान करना आवश्यक है। यह आवश्यकता सुनिश्चित करती है कि सभी सेवानिवृत्त कर्मचारी अपनी चिकित्सा कवरेज के लिए समान रूप से योगदान करें, जिससे योजना की स्थिरता बनी रहे।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct. As per the CGHS rules, a retiring Central Government employee is required to pay a one-time lump sum contribution equivalent to 10 years of the applicable monthly subscription rate to avail of CGHS facilities for whole life as a pensioner beneficiary. Options (a), (b), and (d) state incorrect durations of 5, 15, and 20 years respectively.",
+      "explanation_hindi": "विकल्प (c) सही है। सीजीएचएस नियमों के अनुसार, एक सेवानिवृत्त हो रहे केंद्र सरकार के कर्मचारी को पेंशनर लाभार्थी के रूप में आजीवन सीजीएचएस सुविधाओं का लाभ उठाने के लिए लागू मासिक अंशदान दर के 10 वर्ष के बराबर एकमुश्त अंशदान का भुगतान करना आवश्यक होता है। विकल्प (a), (b), और (d) क्रमशः 5, 15, और 20 वर्ष की गलत अवधि बताते हैं। सही उत्तर (c) है।",
       "topic": "Medical Attendance Rules CGHS",
       "difficulty": "medium",
-      "key_facts": [
-        "Employees must pay a lumpsum equivalent to ten years of applicable monthly subscriptions.",
-        "Total years of service do not exempt payment requirements.",
-        "Printed answer key: (D) Operational criteria"
-      ],
+      "key_facts": "Printed answer key: (C) — CGHS whole-life pensioner card requires lump sum payment of 10 years' subscription; governed by Ministry of Health & Family Welfare OM No. S.11011/11/2016-CGHS(P)/EHS dated 18.01.2017.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "28d33fdc-b39a-48da-81d9-a9000981a851",

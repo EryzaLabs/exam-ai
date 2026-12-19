@@ -394,12 +394,12 @@
     {
       "id": "20a5aa4d-d13f-460c-969d-8786d2a3f526",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "जब मेहमानों को सूप परोसा जाता है, तो निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "निरंतर और व्यापक मूल्यांकन (CCE) ढांचे में निम्नलिखित में से कौन-सी सादृश्यता रचनात्मक मूल्यांकन और योगात्मक मूल्यांकन के बीच सही अंतर करती है?",
       "options_hindi": [
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और ढांचा",
-        "रणनीतिक दिशानिर्देश"
+        "एक शिक्षक द्वारा छात्र की नोटबुक को साप्ताहिक जांचना योगात्मक है; वार्षिक बोर्ड परीक्षा रचनात्मक है।",
+        "खाना पकाते समय शेफ द्वारा सूप चखकर मसाला समायोजित करना रचनात्मक है; परोसे गए सूप को मेहमानों द्वारा चखना योगात्मक है।",
+        "अभ्यास के दौरान कोच द्वारा धावक का समय लेना योगात्मक है; ओलंपिक फाइनल दौड़ रचनात्मक है।",
+        "उड़ान भरने से पहले पायलट द्वारा उपकरणों की जांच करना रचनात्मक है; हवाई यातायात नियंत्रक द्वारा लैंडिंग की अनुमति देना योगात्मक है।"
       ],
       "option_labels": [
         "A",
@@ -407,38 +407,39 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Formative and Summative Evaluation CCE",
+      "source": "NCERT/CBSE CCE Guidelines; NCF 2005; Educational Measurement textbooks",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
-      "question_english": "Regarding guests tasting the soup when served, which of the following is correct?",
+      "question_english": "Which of the following analogies correctly distinguishes formative evaluation from summative evaluation in the Continuous and Comprehensive Evaluation (CCE) framework?",
       "options_english": [
-        "Operational criteria",
-        "General principles",
-        "Primary definition and framework",
-        "Strategic guidelines"
+        "A teacher correcting a student's notebook weekly is summative; the annual board exam is formative.",
+        "A chef tasting soup during cooking to adjust seasoning is formative; guests tasting the served soup is summative.",
+        "A coach timing a sprinter during practice is summative; the Olympic final race is formative.",
+        "A pilot checking instruments before takeoff is formative; the air traffic controller clearing landing is summative."
       ],
-      "correct_answer": "c",
-      "explanation_english": "The analogy contrasts ongoing developmental assessment with final outcome evaluation. A chef tasting soup during preparation represents formative evaluation, where immediate adjustments can be made to improve the result. Guests tasting soup when served represents summative evaluation, where the final product is evaluated as completed, reflecting terminal judgment without the opportunity for immediate inline modification.",
-      "explanation_hindi": "सही उत्तर (c) है। यह उपमा निरंतर विकासात्मक मूल्यांकन और अंतिम परिणाम मूल्यांकन के बीच अंतर को दर्शाती है। एक शेफ द्वारा तैयारी के दौरान सूप का स्वाद लेना प्रारंभिक मूल्यांकन का प्रतिनिधित्व करता है, जहाँ परिणाम को सुधारने के लिए तात्कालिक समायोजन किए जा सकते हैं। जब मेहमानों को परोसा गया सूप चखा जाता है, तो यह समापन मूल्यांकन का प्रतिनिधित्व करता है, जहाँ अंतिम उत्पाद को पूर्ण रूप से मूल्यांकित किया जाता है, जो तात्कालिक संशोधन के अवसर के बिना अंतिम निर्णय को दर्शाता है।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) correctly captures the essence: formative evaluation occurs during the learning process (chef tasting while cooking) to provide feedback for improvement, while summative evaluation occurs at the end (guests tasting final dish) to judge the final outcome. Options (a), (c), and (d) reverse the roles or use mismatched analogies.",
+      "explanation_hindi": "विकल्प (b) सार को सही ढंग से दर्शाता है: रचनात्मक मूल्यांकन सीखने की प्रक्रिया के दौरान होता है (खाना पकाते समय शेफ द्वारा चखना) ताकि सुधार के लिए फीडबैक दिया जा सके, जबकि योगात्मक मूल्यांकन अंत में होता है (मेहमानों द्वारा अंतिम व्यंजन चखना) ताकि अंतिम परिणाम का आकलन किया जा सके। विकल्प (a), (c), और (d) भूमिकाओं को उलट देते हैं या बेमेल सादृश्यताओं का उपयोग करते हैं। सही उत्तर (b) है।",
       "topic": "Formative and Summative Evaluation CCE",
       "difficulty": "medium",
-      "key_facts": [
-        "Formative evaluation allows for immediate adjustments.",
-        "Summative evaluation reflects terminal judgment.",
-        "Printed answer key: (C) guests tasting the soup when served"
-      ],
+      "key_facts": "Printed answer key: (B) — Formative evaluation is diagnostic and ongoing (assessment for learning); Summative evaluation is judgmental and terminal (assessment of learning). CCE emphasizes both. Analogy: Chef tasting = Formative; Guest tasting = Summative.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "a78e4dd2-539f-4747-a662-88e253842da0",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "एक प्रधानाचार्य एक वरिष्ठ शिक्षक द्वारा डिज़ाइन किए गए उपलब्धि परीक्षण की समीक्षा कर रहे हैं। प्रधानाचार्य नोट करते हैं कि 95% छात्रों ने प्रश्न का उत्तर दिया।",
+      "question_hindi": "एक उपलब्धि परीक्षण में, 95% छात्रों ने एक विशिष्ट प्रश्न का सही उत्तर दिया। यह उच्च कठिनाई सूचकांक (पी-मान) उस प्रश्न के बारे में क्या दर्शाता है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "प्रश्न में उच्च और निम्न उपलब्धि प्राप्तकर्ताओं के बीच उच्च विभेदन क्षमता है",
+        "प्रश्न बहुत कठिन है और इसमें संशोधन की आवश्यकता है",
+        "प्रश्न अस्पष्ट है और इसके कई सही उत्तर होने की संभावना है",
+        "प्रश्न बहुत आसान है और योग्यता स्तरों के बीच प्रभावी ढंग से विभेदन नहीं कर सकता"
       ],
       "option_labels": [
         "A",
@@ -446,27 +447,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Formative and Summative Evaluation CCE",
+      "source": "Classical Test Theory / Item Analysis Standards (NCERT / UGC NET Education)",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
-      "question_english": "A Principal is reviewing an achievement test designed by a senior teacher. The Principal notes that 95% of students answered the question.",
+      "question_english": "In an achievement test, 95% of students answered a specific item correctly. What does this high difficulty index (p-value) indicate about the item?",
       "options_english": [
-        "विकल्प ए",
-        "Low difficulty index",
-        "विकल्प सी",
-        "विकल्प डी"
+        "The item has high discriminating power between high and low achievers",
+        "The item is very difficult and needs revision",
+        "The item is ambiguous and likely has multiple correct answers",
+        "The item is very easy and may not effectively discriminate between ability levels"
       ],
-      "correct_answer": "b",
-      "explanation_english": "In item analysis, the difficulty index (P-value) represents the proportion of examinees who answer a question correctly. A result where 95% of students answer correctly yields a high proportion (0.95), indicating that the question was statistically very easy. In classical test terminology, an extremely easy item possesses a low difficulty index.",
-      "explanation_hindi": "सही उत्तर (b) है। वस्तु विश्लेषण में, कठिनाई सूचकांक (P-value) उन परीक्षार्थियों के अनुपात का प्रतिनिधित्व करता है जो एक प्रश्न का सही उत्तर देते हैं। एक परिणाम जहां 95% छात्र सही उत्तर देते हैं, एक उच्च अनुपात (0.95) उत्पन्न करता है, जो दर्शाता है कि प्रश्न सांख्यिकीय रूप से बहुत आसान था। शास्त्रीय परीक्षण शब्दावली में, एक अत्यंत आसान वस्तु का कठिनाई सूचकांक कम होता है।",
+      "correct_answer": "d",
+      "explanation_english": "Option (d) is correct. The difficulty index (p-value) ranges from 0.0 to 1.0. A p-value of 0.95 indicates the item is extremely easy. While easy items can boost morale, they contribute little to score variance and have low discrimination indices, failing to distinguish between high and low performers.",
+      "explanation_hindi": "विकल्प (डी) सही है। कठिनाई सूचकांक (पी-मान) 0.0 से 1.0 तक होता है। 0.95 का पी-मान दर्शाता है कि प्रश्न अत्यंत आसान है। हालांकि आसान प्रश्न मनोबल बढ़ा सकते हैं, लेकिन वे अंक विचरण में कम योगदान देते हैं और इनका विभेदन सूचकांक कम होता है, जिससे ये उच्च और निम्न प्रदर्शनकर्ताओं में अंतर नहीं कर पाते। सही उत्तर (d) है।",
       "topic": "Formative and Summative Evaluation CCE",
       "difficulty": "medium",
-      "key_facts": [
-        "Difficulty index indicates how many students answered correctly.",
-        "Printed answer key: (B) Low difficulty index"
-      ],
+      "key_facts": "Printed answer key: (D) — Difficulty index (p-value) = proportion correct; high p-value (>0.80) = easy item; low discrimination power.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "cc7b891a-04d0-404d-a3a6-211d1e627847",

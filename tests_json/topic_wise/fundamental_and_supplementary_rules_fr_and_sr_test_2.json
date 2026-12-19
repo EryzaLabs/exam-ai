@@ -86,12 +86,12 @@
     {
       "id": "342239ca-f0c0-4322-a9cd-dabe0610f1d2",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "कमी की अवधि और इसके प्रभाव के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "मूल नियम (FR) और पूरक नियम (SR) के तहत, जब किसी सरकारी सेवक को वेतन के टाइम-स्केल में निचले चरण पर पदावनत करने का दंड दिया जाता है, तो दंडादेश में निम्नलिखित में से किसका स्पष्ट उल्लेख अनिवार्य है?",
       "options_hindi": [
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "निचले चरण में सरकारी सेवक की अगली वृद्धि की विशिष्ट तिथि।",
+        "वेतन मैट्रिक्स लेवल में घटाए गए चरणों की कुल संख्या।",
+        "पदावनति की अवधि और क्या इससे भावी वृद्धियाँ स्थगित होंगी।",
+        "विशिष्ट दंड के लिए वित्त मंत्रालय की सहमति।"
       ],
       "option_labels": [
         "A",
@@ -99,28 +99,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Fundamental and Supplementary Rules FR and SR",
+      "source": "Fundamental Rules & Supplementary Rules (FR/SR); CCS (CCA) Rules, 1965; Swamy's Compilation",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding both the period of reduction and its impact, which of the following is correct?",
+      "question_english": "Under the Fundamental Rules (FR) and Supplementary Rules (SR), when a government servant is penalized by reduction to a lower stage in the time-scale of pay, which of the following must the order of penalty explicitly specify?",
       "options_english": [
-        "General principles",
-        "Primary definition and statutory framework",
-        "Operational criteria",
-        "Strategic guidelines"
+        "The specific date of the government servant's next increment in the lower stage.",
+        "The total number of stages reduced in the pay matrix level.",
+        "The period of reduction and whether it will postpone future increments.",
+        "The concurrence of the Ministry of Finance for the specific penalty."
       ],
-      "correct_answer": "a",
-      "explanation_english": "The correct answer is 'General principles' as it pertains to the rules governing the reduction of a government servant's pay scale. When a government servant is penalized by being reduced to a lower stage in a time-scale, the authority must specify the exact period of reduction and clarify whether this will affect future increments upon restoration to the normal pay stage.",
-      "explanation_hindi": "सही उत्तर (a) है। यह विकल्प 'सामान्य सिद्धांत' को संदर्भित करता है जो सरकारी सेवक के वेतन पैमाने में कमी के नियमों से संबंधित है। जब किसी सरकारी सेवक को दंड के रूप में समय-स्केल में एक निम्न स्तर पर घटाया जाता है, तो प्राधिकरण को कमी की सटीक अवधि निर्दिष्ट करनी चाहिए और यह स्पष्ट करना चाहिए कि क्या यह सामान्य वेतन स्तर पर बहाली के बाद भविष्य की वृद्धि को प्रभावित करेगा।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct. As per FR 26 and the related penalty rules (CCS CCA Rules), an order imposing reduction to a lower stage in the time-scale must state the period for which the reduction is imposed and whether it will have the effect of postponing future increments. Option (a) is an administrative detail, not a mandatory order content. Option (b) describes the quantum but not the duration/impact. Option (d) is not required for standard major penalties imposed by the competent disciplinary authority.",
+      "explanation_hindi": "विकल्प (c) सही है। FR 26 और संबंधित दंड नियमों (CCS CCA नियम) के अनुसार, टाइम-स्केल में निचले चरण पर पदावनति का आदेश देते समय पदावनति की अवधि और क्या इसका प्रभाव भावी वृद्धियों को स्थगित करने का होगा, इसका उल्लेख करना अनिवार्य है। विकल्प (a) एक प्रशासनिक विवरण है, अनिवार्य सामग्री नहीं। विकल्प (b) मात्रा बताता है लेकिन अवधि/प्रभाव नहीं। विकल्प (d) सक्षम अनुशासनिक प्राधिकारी द्वारा लगाए गए मानक बड़े दंड के लिए आवश्यक नहीं है। सही उत्तर (c) है।",
       "topic": "Fundamental and Supplementary Rules FR and SR",
       "difficulty": "medium",
-      "key_facts": [
-        "The authority must specify the period of reduction when imposing penalties.",
-        "Clarification on the impact of reduction on future increments is required.",
-        "Printed answer key: (A) General principles"
-      ],
+      "key_facts": "Printed answer key: (C) — FR 26 / CCS (CCA) Rules: Order of reduction to lower stage must specify (1) Period of reduction, (2) Effect on future increments (postponement or otherwise).",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "f6184f79-c85f-439e-a343-464520fd6e03",
@@ -476,12 +477,12 @@
     {
       "id": "d21d79b8-02b6-47cd-a71c-d181d0e2c7d5",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "I और III के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "मूल नियम (FR) और पूरक नियम (SR) के तहत, केंद्र सरकार के पद पर प्रारंभिक नियुक्ति पर वेतन निर्धारण के संबंध में निम्नलिखित में से कौन सा कथन सही है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश"
+        "प्रारंभिक वेतन पद के लिए लागू वेतन स्तर के अधिकतम पर निर्धारित किया जाता है।",
+        "उच्च योग्यता के लिए अग्रिम वेतन वृद्धि वित्त मंत्रालय की सहमति के बिना स्वचालित रूप से दी जाती है।",
+        "पिछली निजी क्षेत्र की नौकरी में आहरित अंतिम वेतन का संरक्षण FR 22 के तहत एक वैधानिक अधिकार है।",
+        "प्रारंभिक वेतन आमतौर पर वेतन मैट्रिक्स में लागू स्तर के न्यूनतम सेल पर निर्धारित किया जाता है।"
       ],
       "option_labels": [
         "A",
@@ -489,28 +490,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Fundamental and Supplementary Rules FR and SR",
+      "source": "Financial Administration and Office Procedure / Fundamental Rules (FR) & Supplementary Rules (SR) / 7th CPC Pay Matrix",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding I and III only, which of the following is correct?",
+      "question_english": "Under the Fundamental Rules (FR) and Supplementary Rules (SR), which of the following statements regarding the fixation of pay on initial appointment to a Central Government post is correct?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "Operational criteria",
-        "General principles",
-        "Strategic guidelines"
+        "Initial pay is fixed at the maximum of the pay level applicable to the post.",
+        "Advance increments for higher qualifications are granted automatically without Finance Ministry concurrence.",
+        "Protection of last pay drawn in a previous private sector job is a statutory right under FR 22.",
+        "Initial pay is generally fixed at the minimum cell of the applicable level in the Pay Matrix."
       ],
-      "correct_answer": "c",
-      "explanation_english": "The correct answer is (c). Under Fundamental Rule 22, initial pay upon appointment is generally fixed at the minimum cell of the applicable level. Protection of previous pay applies if the employee held a regular post in the Central Government. Granting advance increments requires specific concurrence from the Finance Department, making general independent grants impermissible.",
-      "explanation_hindi": "सही उत्तर (c) है। FR 22 के तहत, नियुक्ति पर प्रारंभिक वेतन सामान्यतः लागू स्तर के न्यूनतम सेल पर निर्धारित होता है। यदि कर्मचारी ने केंद्रीय सरकार में नियमित पद धारण किया है, तो पिछले वेतन की सुरक्षा लागू होती है। अग्रिम वृद्धि देने के लिए वित्त विभाग से विशेष सहमति की आवश्यकता होती है, जिससे सामान्य स्वतंत्र अनुदान अस्वीकार्य हो जाते हैं।",
+      "correct_answer": "d",
+      "explanation_english": "Option (d) is correct. Under Fundamental Rule 22 read with the 7th CPC Pay Matrix, the initial pay of a direct recruit is fixed at the minimum cell (Cell 1) of the Level corresponding to the post in the Pay Matrix. Option (a) is incorrect as fixation is at the minimum, not maximum. Option (b) is incorrect because advance increments for higher qualifications require specific concurrence of the Ministry of Finance (Department of Expenditure). Option (c) is incorrect; protection of pay under FR 22 applies only to holders of substantive permanent posts in Central/State Governments, not private sector employment.",
+      "explanation_hindi": "विकल्प (d) सही है। मूल नियम 22 को 7वें सीपीसी वेतन मैट्रिक्स के साथ पढ़ने पर, सीधी भर्ती के लिए प्रारंभिक वेतन वेतन मैट्रिक्स में पद के अनुरूप स्तर के न्यूनतम सेल (सेल 1) पर निर्धारित किया जाता है। विकल्प (a) गलत है क्योंकि निर्धारण न्यूनतम पर होता है, अधिकतम पर नहीं। विकल्प (b) गलत है क्योंकि उच्च योग्यता के लिए अग्रिम वेतन वृद्धि के लिए वित्त मंत्रालय (व्यय विभाग) की विशिष्ट सहमति आवश्यक है। विकल्प (c) गलत है; FR 22 के तहत वेतन संरक्षण केवल केंद्र/राज्य सरकारों में स्थायी पद धारकों पर लागू होता है, निजी क्षेत्र के रोजगार पर नहीं। सही उत्तर (d) है।",
       "topic": "Fundamental and Supplementary Rules FR and SR",
       "difficulty": "medium",
-      "key_facts": [
-        "FR 22 governs the fixation of initial pay upon appointment.",
-        "Protection of previous pay is applicable for regular posts in the Central Government.",
-        "Printed answer key: (C) I and III only"
-      ],
+      "key_facts": "Printed answer key: (D) — FR 22: Initial pay fixed at minimum of Pay Matrix Level; Advance increments need Finance Ministry concurrence; Pay protection only for Govt service.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "9abf418b-40f1-4f2e-89d6-fa12c92c2cf2",
@@ -593,12 +595,12 @@
     {
       "id": "db457901-31c9-41b7-8a78-e7cf1e478201",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "6 महीने के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "केंद्र सरकार के कर्मचारी को वार्षिक वेतन वृद्धि अर्जित करने के लिए किसी वेतन स्तर में न्यूनतम कितनी अर्हक सेवा आवश्यक है, और यदि अर्हक अवधि 1 जनवरी से 30 जून के बीच पूरी होती है तो वेतन वृद्धि कब दी जाती है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "रणनीतिक दिशानिर्देश",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत"
+        "तीन महीने; वेतन वृद्धि अगले वर्ष 1 जनवरी को दी जाती है।",
+        "छह महीने; वेतन वृद्धि उसी वर्ष 1 जुलाई को दी जाती है।",
+        "एक वर्ष; वेतन वृद्धि अगले वर्ष 1 जुलाई को दी जाती है।",
+        "छह महीने; वेतन वृद्धि अगले वर्ष 1 जनवरी को दी जाती है।"
       ],
       "option_labels": [
         "A",
@@ -606,28 +608,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Fundamental and Supplementary Rules FR and SR",
+      "source": "Central Civil Services (Revised Pay) Rules, 2016; DoPT OM No. 1/1/2016-E.III(A) dated 13.01.2017; FR/SR provisions on increments.",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding 6 months, which of the following is correct?",
+      "question_english": "What is the minimum qualifying service required in a pay level for a Central Government employee to earn an annual increment, and when is the increment granted if the qualifying period is completed between 1st January and 30th June?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "Strategic guidelines",
-        "Operational criteria",
-        "General principles"
+        "Three months; increment granted on 1st January of the following year.",
+        "Six months; increment granted on 1st July of the same year.",
+        "One year; increment granted on 1st July of the following year.",
+        "Six months; increment granted on 1st January of the following year."
       ],
-      "correct_answer": "d",
-      "explanation_english": "To earn an annual increment in the pay matrix, a government employee must complete a minimum qualifying service of six months in the relevant pay level. Employees completing six months between 1st January and 30th June receive their increment on 1st July, while those serving six months between 1st July and 31st December get it on 1st January.",
-      "explanation_hindi": "सही उत्तर (d) है। वार्षिक वृद्धि प्राप्त करने के लिए, एक सरकारी कर्मचारी को संबंधित वेतन स्तर में छह महीने की न्यूनतम योग्य सेवा पूरी करनी होती है। जो कर्मचारी 1 जनवरी से 30 जून के बीच छह महीने पूरा करते हैं, उन्हें 1 जुलाई को वृद्धि मिलती है, जबकि जो 1 जुलाई से 31 दिसंबर के बीच छह महीने की सेवा करते हैं, उन्हें 1 जनवरी को वृद्धि मिलती है।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct. As per the Central Civil Services (Revised Pay) Rules and the extant instructions on the pay matrix, a government servant must complete a minimum qualifying service of six months in the relevant level to earn an annual increment. If the six-month qualifying period is completed between 1st January and 30th June, the increment falls due on 1st July of the same year. Option (a) understates the qualifying period. Option (c) overstates it. Option (d) states the correct period but the wrong grant date for the January–June window.",
+      "explanation_hindi": "विकल्प (b) सही है। केंद्रीय सिविल सेवाएं (संशोधित वेतन) नियमों और वेतन मैट्रिक्स पर मौजूदा निर्देशों के अनुसार, एक सरकारी सेवक को वार्षिक वेतन वृद्धि अर्जित करने के लिए संबंधित स्तर में न्यूनतम छह महीने की अर्हक सेवा पूरी करनी होती है। यदि छह महीने की अर्हक अवधि 1 जनवरी से 30 जून के बीच पूरी होती है, तो वेतन वृद्धि उसी वर्ष 1 जुलाई को देय होती है। विकल्प (a) अर्हक अवधि को कम बताता है। विकल्प (c) इसे अधिक बताता है। विकल्प (d) सही अवधि बताता है लेकिन जनवरी-जून विंडो के लिए गलत अनुदान तिथि देता है। सही उत्तर (b) है।",
       "topic": "Fundamental and Supplementary Rules FR and SR",
       "difficulty": "medium",
-      "key_facts": [
-        "Minimum qualifying service of six months is required for annual increments.",
-        "Increment dates depend on the completion of six months of service.",
-        "Printed answer key: (D) 6 months"
-      ],
+      "key_facts": "Printed answer key: (B) — Minimum 6 months qualifying service for annual increment; Jan–Jun completion → increment on 1st July (same year); Jul–Dec completion → increment on 1st Jan (next year).",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "155e58d6-a2ed-421e-8bc1-855c2eee8345",

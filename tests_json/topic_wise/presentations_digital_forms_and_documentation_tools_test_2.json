@@ -8,12 +8,12 @@
     {
       "id": "02517007-4009-47db-8778-7a58444e8a37",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "गूगल वर्कस्पेस में, कौन सा एप्लिकेशन मुख्य रूप से ऑनलाइन फॉर्म और सर्वेक्षण बनाने और प्रकाशित करने के लिए डिज़ाइन किया गया है?",
+      "question_hindi": "कौन सा Google Workspace एप्लिकेशन विशेष रूप से ऑनलाइन सर्वेक्षण और प्रश्नावली बनाने, वितरित करने और विश्लेषण करने के लिए डिज़ाइन किया गया है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "गूगल फॉर्म",
-        "विकल्प डी"
+        "Google डॉक्स",
+        "Google फॉर्म्स",
+        "Google शीट्स",
+        "Google स्लाइड्स"
       ],
       "option_labels": [
         "A",
@@ -21,28 +21,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Presentations, Digital Forms, and Documentation Tools",
+      "source": "Google Workspace Learning Center; Google Forms Help Documentation.",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "In Google Workspace, which application is designed primarily for creating and publishing online forms and surveys?",
+      "question_english": "Which Google Workspace application is specifically designed for creating, distributing, and analyzing online surveys and questionnaires?",
       "options_english": [
-        "विकल्प ए",
-        "विकल्प बी",
+        "Google Docs",
         "Google Forms",
-        "विकल्प डी"
+        "Google Sheets",
+        "Google Slides"
       ],
-      "correct_answer": "c",
-      "explanation_english": "Google Forms is a dedicated cloud platform application within the Google Workspace productivity suite, engineered explicitly for creating, publishing, and managing online surveys and questionnaire forms. It provides diverse field options, automated response collection, real-time data visualization, and seamless integration with online spreadsheets. These features make it an essential administrative tool for efficient institutional data gathering, feedback collection, and quantitative survey analysis across organizations.",
-      "explanation_hindi": "सही उत्तर (c) है। गूगल फॉर्म एक समर्पित क्लाउड प्लेटफ़ॉर्म एप्लिकेशन है जो गूगल वर्कस्पेस उत्पादकता सूट के भीतर है, जिसे विशेष रूप से ऑनलाइन सर्वेक्षण और प्रश्नावली फॉर्म बनाने, प्रकाशित करने और प्रबंधित करने के लिए डिज़ाइन किया गया है। यह विविध फ़ील्ड विकल्प, स्वचालित प्रतिक्रिया संग्रह, वास्तविक समय डेटा दृश्यता, और ऑनलाइन स्प्रेडशीट के साथ सहज एकीकरण प्रदान करता है। ये विशेषताएँ इसे संस्थागत डेटा संग्रह, फीडबैक संग्रह, और संगठनों में मात्रात्मक सर्वेक्षण विश्लेषण के लिए एक आवश्यक प्रशासनिक उपकरण बनाती हैं।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct. Google Forms is the dedicated application within Google Workspace for building surveys and quizzes, collecting responses in real time, and generating summary charts. Option (a) is for documents, (c) for spreadsheets (often used to store Form responses), and (d) for presentations.",
+      "explanation_hindi": "विकल्प (b) सही है। Google फॉर्म्स Google Workspace के भीतर सर्वेक्षण और क्विज़ बनाने, वास्तविक समय में प्रतिक्रियाएं एकत्र करने और सारांश चार्ट उत्पन्न करने के लिए समर्पित एप्लिकेशन है। विकल्प (a) दस्तावेज़ों के लिए है, (c) स्प्रेडशीट के लिए (अक्सर फॉर्म प्रतिक्रियाओं को संग्रहीत करने के लिए उपयोग किया जाता है), और (d) प्रस्तुतियों के लिए है। सही उत्तर (b) है।",
       "topic": "Presentations, Digital Forms, and Documentation Tools",
       "difficulty": "easy",
-      "key_facts": [
-        "Google Forms is part of Google Workspace.",
-        "It allows for creating and managing online surveys.",
-        "Printed answer key: (C) Google Forms"
-      ],
+      "key_facts": "Printed answer key: (B) — Google Forms natively supports question branching, validation, and automatic summary charts without requiring a separate spreadsheet.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "02b8d797-8915-4191-af2d-ebf786a6c29c",

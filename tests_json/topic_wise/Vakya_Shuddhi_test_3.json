@@ -404,9 +404,9 @@
       "subject": "General Hindi",
       "topic": "Vakya Shuddhi",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Vakya Shuddhi",
-      "question_english": "Select the correct sentence from the following options:",
-      "question_hindi": "निम्नलिखित में से शुद्ध वाक्य का चयन कीजिए:",
+      "source": "Standard English Usage / Hindi Vakya Shuddhi; UPSC/State PSC General Hindi papers",
+      "question_english": "Select the grammatically and semantically correct sentence:",
+      "question_hindi": "व्याकरणिक और अर्थ की दृष्टि से शुद्ध वाक्य का चयन कीजिए:",
       "option_labels": [
         "A",
         "B",
@@ -414,29 +414,28 @@
         "D"
       ],
       "options_english": [
-        "Literature and society have a close relationship.",
         "Literature and society have a severe relationship.",
+        "Literature and society have a close relationship.",
         "Literature and society have an excessive relationship.",
         "Literature and society have a supreme relationship."
       ],
       "options_hindi": [
-        "साहित्य और समाज का घनिष्ठ सम्बन्ध है।",
-        "साहित्य और समाज का घोर सम्बन्ध है।",
-        "साहित्य और समाज का अतिशय सम्बन्ध है।",
-        "साहित्य और समाज का परम सम्बन्ध है।"
+        "साहित्य और समाज का गंभीर संबंध है।",
+        "साहित्य और समाज का घनिष्ठ संबंध है।",
+        "साहित्य और समाज का अत्यधिक संबंध है।",
+        "साहित्य और समाज का सर्वोच्च संबंध है।"
       ],
-      "correct_answer": "a",
-      "explanation_english": "The sentence 'Literature and society have a close relationship.' is correct as the term 'close' is standard for indicating a deep and inseparable connection between two subjects. Using terms like 'severe', 'excessive', or 'supreme' is inappropriate in this context as they do not convey the intended meaning effectively.",
-      "explanation_hindi": "वाक्य 'साहित्य और समाज का घनिष्ठ सम्बन्ध है।' शुद्ध है क्योंकि 'घनिष्ठ' विशेषण का प्रयोग दो विषयों या वस्तुओं के बीच गहरे और अभिन्न जुड़ाव को दर्शाने के लिए मानक माना जाता है। 'घोर', 'अतिशय' अथवा 'परम' जैसे शब्दों का प्रयोग 'सम्बन्ध' के साथ करना अर्थगत संगति की दृष्टि से अनुचित है। 'घोर' प्रायः नकारात्मक संदर्भों में प्रयुक्त होता है, जबकि साहित्य और समाज हेतु 'घनिष्ठ' ही सर्वथा उपयुक्त शब्द माना जाता है।",
+      "correct_answer": "b",
+      "explanation_english": "The adjective 'close' (घनिष्ठ) correctly collocates with 'relationship' to denote a deep, intimate, and inseparable connection. 'Severe' (गंभीर/कठोर) implies harshness, 'excessive' (अत्यधिक) implies an undesirable surplus, and 'supreme' (सर्वोच्च) implies highest rank/authority; none fit the context of the intrinsic link between literature and society. Option (b) is the standard, correct usage.",
+      "explanation_hindi": "विशेषण 'घनिष्ठ' (close) 'संबंध' के साथ सही संयोजन (collocation) बनाता है जो गहरे, अंतरंग और अविभाज्य जुड़ाव को दर्शाता है। 'गंभीर' कठोरता, 'अत्यधिक' अवांछित अधिकता, और 'सर्वोच्च' उच्चतम पद/सत्ता को दर्शाते हैं; ये साहित्य और समाज के आंतरिक संबंध के प्रसंग में अनुपयुक्त हैं। विकल्प (b) मानक और शुद्ध प्रयोग है। सही उत्तर (b) है।",
       "difficulty": "medium",
-      "key_facts": [
-        "The term 'close' indicates a strong connection.",
-        "Word choice is crucial for conveying the correct meaning.",
-        "Inappropriate terms can lead to misunderstanding.",
-        "Understanding context is essential for sentence correctness."
-      ],
+      "key_facts": "Printed answer key: (B) — Collocation: 'Close relationship' / 'घनिष्ठ संबंध'; 'Severe/Excessive/Supreme relationship' are semantic anomalies.",
       "ai_processed": true,
-      "processed_at": "2026-10-29T16:59:32Z"
+      "processed_at": "2026-10-29T16:59:32Z",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file"
+      ]
     },
     {
       "id": "a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6_dup3",

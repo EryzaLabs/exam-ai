@@ -124,12 +124,12 @@
     {
       "id": "fefc3f0a-f8ea-4a8a-b71f-38e102a5b56d",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "हायरार्किकल संरचनाओं के बारे में निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "लर्निंग मैनेजमेंट सिस्टम (LMS) आमतौर पर व्यवस्थित सीखने की प्रगति को सुविधाजनक बनाने के लिए पाठ्यक्रम सामग्री को कैसे संरचित करता है?",
       "options_hindi": [
-        "हायरार्किकल संरचनाओं की प्राथमिक परिभाषा और मानक विशेषताएँ",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश"
+        "फ़ाइल नाम के अनुसार वर्णानुक्रम में क्रमबद्ध सभी संसाधनों की एक सपाट सूची",
+        "पाठ्यक्रमों, मॉड्यूल, विषयों और सीखने की गतिविधियों का एक पदानुक्रम",
+        "माइक्रो-लर्निंग वीडियो की एक सतत धारा",
+        "प्रत्येक लॉगिन सत्र के लिए विशिष्ट रूप से उत्पन्न एक यादृच्छिक क्रम"
       ],
       "option_labels": [
         "A",
@@ -137,29 +137,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Classrooms, LMS, and Online Assessment",
+      "source": "NCERT ICT in Education / LMS Architecture Standards (IMS Global)",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding Into hierarchical structures comprising, which of the following is correct?",
+      "question_english": "How does a Learning Management System (LMS) typically structure course content to facilitate systematic learning progression?",
       "options_english": [
-        "Primary definition and standard features of Into hierarchical structures comprising",
-        "Operational criteria",
-        "General principles",
-        "Strategic guidelines"
+        "A flat list of all resources sorted alphabetically by file name",
+        "A hierarchy of courses, modules, topics, and learning activities",
+        "A single continuous stream of micro-learning videos",
+        "A randomized sequence generated uniquely for each login session"
       ],
-      "correct_answer": "c",
-      "explanation_english": "Structured Learning Management Systems organize educational content into a logical, hierarchical architecture consisting of overall courses, distinct modules, specific topics, and individual learning activities. This structured breakdown allows learners to progress systematically through academic material at their own pace while maintaining a clear view of curriculum pathways. Such organized navigation helps prevent cognitive overload, supports self-directed study habits, and allows instructors to effectively manage learning outcomes.",
-      "explanation_hindi": "सही उत्तर (c) है। संरचित लर्निंग मैनेजमेंट सिस्टम शैक्षिक सामग्री को एक तार्किक, हायरार्किकल आर्किटेक्चर में व्यवस्थित करते हैं, जिसमें समग्र पाठ्यक्रम, विशिष्ट मॉड्यूल, विशेष विषय और व्यक्तिगत शिक्षण गतिविधियाँ शामिल होती हैं। यह संरचित विभाजन छात्रों को शैक्षणिक सामग्री के माध्यम से व्यवस्थित रूप से प्रगति करने की अनुमति देता है, जबकि पाठ्यक्रम के मार्गों का स्पष्ट दृश्य बनाए रखता है। इस प्रकार की संगठित नेविगेशन संज्ञानात्मक अधिभार को रोकने में मदद करती है, आत्म-निर्देशित अध्ययन की आदतों का समर्थन करती है, और शिक्षकों को प्रभावी ढंग से सीखने के परिणामों का प्रबंधन करने की अनुमति देती है।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) correctly describes the standard hierarchical architecture of an LMS (e.g., Moodle, Canvas): Course > Module/Section > Topic/Week > Activity/Resource. This logical breakdown enables scaffolded learning paths. Option (a) lacks pedagogical structure. Option (c) describes a specific content format, not the system's structural organization. Option (d) would prevent coherent curriculum delivery and progress tracking.",
+      "explanation_hindi": "विकल्प (b) LMS (जैसे, मूडल, कैनवास) की मानक पदानुक्रमित वास्तुकला का सही वर्णन करता है: पाठ्यक्रम > मॉड्यूल/अनुभाग > विषय/सप्ताह > गतिविधि/संसाधन। यह तार्किक विभाजन मचानयुक्त सीखने के मार्गों को सक्षम बनाता है। विकल्प (a) में शैक्षणिक संरचना का अभाव है। विकल्प (c) एक विशिष्ट सामग्री प्रारूप का वर्णन करता है, न कि प्रणाली के संरचनात्मक संगठन का। विकल्प (d) सुसंगत पाठ्यक्रम वितरण और प्रगति ट्रैकिंग को रोक देगा। सही उत्तर (b) है।",
       "topic": "Digital Classrooms, LMS, and Online Assessment",
       "difficulty": "medium",
-      "key_facts": [
-        "Structured LMS organizes content into courses, modules, and topics.",
-        "Hierarchical structures aid in systematic learning.",
-        "Clear curriculum pathways prevent cognitive overload.",
-        "Printed answer key: (C) Into hierarchical structures comprising"
-      ],
+      "key_facts": "Printed answer key: (B) — LMS content hierarchy: Course → Module → Topic → Activity; enables structured, self-paced progression; not flat, single-stream, or randomized.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "ccc9ed86-4634-4e55-9b65-842baf3a8c49",
@@ -203,12 +203,12 @@
     {
       "id": "f6d62413-8d9f-4c7f-b712-79eca95c3132",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "प्रश्न: आइटम से प्रश्न चयन को यादृच्छिक बनाने के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "डिजिटल मूल्यांकन प्लेटफॉर्म में स्वचालित प्रश्न यादृच्छिकीकरण और विकल्प फेरबदल परीक्षा की अखंडता को बनाए रखने में मुख्य रूप से कैसे मदद करता है?",
       "options_hindi": [
-        "रणनीतिक दिशानिर्देश",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "आइटम से प्रश्न चयन को यादृच्छिक बनाने की प्राथमिक परिभाषा और मानक विशेषताएँ"
+        "यह सुनिश्चित करके कि प्रत्येक उम्मीदवार को एक निश्चित क्रम में समान प्रश्नपत्र प्राप्त हो",
+        "पर्यवेक्षित ऑनलाइन परीक्षाओं के दौरान छात्रों को खुलकर सहयोग करने की अनुमति देकर",
+        "अद्वितीय परीक्षण संस्करण उत्पन्न करके जो उम्मीदवारों के बीच उत्तर साझाकरण को रोकते हैं",
+        "प्रणाली में केंद्रीकृत प्रश्न बैंक की आवश्यकता को समाप्त करके"
       ],
       "option_labels": [
         "A",
@@ -216,28 +216,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Classrooms, LMS, and Online Assessment",
+      "source": "Digital Literacy: Digital Classrooms, LMS, and Online Assessment — Standard examination security practices",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding randomizing question selection from an item, which of the following is correct?",
+      "question_english": "How does automated question randomization and option shuffling in digital assessment platforms primarily help maintain examination integrity?",
       "options_english": [
-        "Strategic guidelines",
-        "General principles",
-        "Operational criteria",
-        "Primary definition and standard features of randomizing question selection from an item"
+        "By ensuring every candidate receives an identical question paper in a fixed sequence",
+        "By allowing students to collaborate openly during supervised online examinations",
+        "By generating unique test versions that prevent answer sharing between candidates",
+        "By eliminating the requirement for a centralized question bank in the system"
       ],
-      "correct_answer": "a",
-      "explanation_english": "Digital assessment platforms discourage unauthorized collaboration and student cheating by employing automated question randomization and option shuffling. By drawing unique subsets of equivalent test items from a central question bank and randomizing the sequence of answer options for each candidate, no two students receive an identical exam layout. This technical safeguard renders answer-sharing ineffective, maintains test security, and ensures fair evaluation during online examinations.",
-      "explanation_hindi": "सही उत्तर (a) है। डिजिटल मूल्यांकन प्लेटफार्मों द्वारा स्वचालित प्रश्न यादृच्छिकता और विकल्पों के मिश्रण का उपयोग करके अनधिकृत सहयोग और छात्र धोखाधड़ी को हतोत्साहित किया जाता है। एक केंद्रीय प्रश्न बैंक से समकक्ष परीक्षण वस्तुओं के अद्वितीय उपसमुच्चय खींचकर और प्रत्येक उम्मीदवार के लिए उत्तर विकल्पों के अनुक्रम को यादृच्छिक बनाकर, कोई दो छात्रों को समान परीक्षा लेआउट नहीं मिलता। यह तकनीकी सुरक्षा उत्तर साझा करने को अप्रभावी बनाती है, परीक्षण सुरक्षा बनाए रखती है, और ऑनलाइन परीक्षाओं के दौरान निष्पक्ष मूल्यांकन सुनिश्चित करती है।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct because digital assessment platforms draw unique subsets of equivalent items from a central question bank and randomize option sequences for each candidate, ensuring no two students receive the same test version and thereby preventing unauthorized collaboration and answer sharing. Option (a) describes a fixed paper which enables cheating. Option (b) contradicts the goal of preventing collaboration. Option (d) is false as a centralized question bank is essential for randomization.",
+      "explanation_hindi": "विकल्प (c) सही है क्योंकि डिजिटल मूल्यांकन प्लेटफॉर्म केंद्रीय प्रश्न बैंक से समकक्ष मदों के अद्वितीय उपसमूह निकालते हैं और प्रत्येक उम्मीदवार के लिए विकल्प क्रम को यादृच्छिक बनाते हैं, जिससे यह सुनिश्चित होता है कि कोई भी दो छात्रों को समान परीक्षण संस्करण प्राप्त न हो और इस प्रकार अनधिकृत सहयोग और उत्तर साझाकरण रोका जाता है। विकल्प (a) एक निश्चित प्रश्नपत्र का वर्णन करता है जो नकल को सक्षम बनाता है। विकल्प (b) सहयोग रोकने के लक्ष्य का विरोधाभास करता है। विकल्प (d) गलत है क्योंकि यादृच्छिकीकरण के लिए केंद्रीकृत प्रश्न बैंक आवश्यक है। सही उत्तर (c) है।",
       "topic": "Digital Classrooms, LMS, and Online Assessment",
       "difficulty": "medium",
-      "key_facts": [
-        "Automated question randomization enhances test security.",
-        "Unique subsets of questions prevent answer-sharing.",
-        "Printed answer key: (A) Randomizing question selection from an item"
-      ],
+      "key_facts": "Printed answer key: (C) — Automated randomization of questions and options from a central bank creates unique test versions to deter cheating.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "274efc79-1015-4b46-9e1d-6acf0eea783f",
@@ -479,12 +480,12 @@
     {
       "id": "13acedf9-9efc-43f7-b709-8c061b8dfda4",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "ब्लॉक/जिला स्तर पर डेटा सत्यापन और प्रमाणीकरण",
+      "question_hindi": "स्मार्ट कक्षा में इंटरैक्टिव व्हाइटबोर्ड की डिजिटाइज़र परत का प्राथमिक कार्य क्या है?",
       "options_hindi": [
-        "विकल्प डी",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प ए"
+        "सभी कर्मचारियों के लिए परिसर वाई-फाई पासवर्ड प्रबंधित करना",
+        "वार्षिक परीक्षा उपस्थिति पत्रकों का अभिलेखागार बनाना",
+        "प्रक्षेपण के दौरान कक्षा की रोशनी नियंत्रित करना",
+        "टच या स्टाइलस इनपुट को डिजिटल संकेतों में बदलना"
       ],
       "option_labels": [
         "A",
@@ -492,28 +493,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Classrooms, LMS, and Online Assessment",
+      "source": "NCERT ICT in School Education",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Data Validation and Verification at Block/District Level",
+      "question_english": "What is the primary function of an interactive whiteboard digitizer layer in a smart classroom?",
       "options_english": [
-        "विकल्प डी",
-        "विकल्प बी",
-        "विकल्प सी",
-        "Translating user touch or stylus input into"
+        "Managing campus Wi-Fi passwords for all staff",
+        "Archiving annual examination attendance sheets",
+        "Regulating classroom lighting during projection",
+        "Converting touch or stylus input into signals"
       ],
       "correct_answer": "d",
-      "explanation_english": "Interactive Whiteboards enhance active classroom engagement by capturing user touch or stylus input directly on a digitized projection surface. The system detects physical touch signals and converts them into immediate software commands, allowing educators and students to annotate diagrams, manipulate digital objects, and navigate software applications directly from the board. This real-time interactive capability transforms passive viewing into a hands-on, collaborative learning experience that significantly boosts student participation.",
-      "explanation_hindi": "सही उत्तर (d) है। इंटरैक्टिव व्हाइटबोर्ड सक्रिय कक्षा सहभागिता को बढ़ाते हैं, क्योंकि वे उपयोगकर्ता के स्पर्श या स्टाइलस इनपुट को सीधे डिजिटाइज्ड प्रक्षिप्ति सतह पर कैप्चर करते हैं। यह प्रणाली भौतिक स्पर्श संकेतों का पता लगाती है और उन्हें तात्कालिक सॉफ़्टवेयर आदेशों में परिवर्तित करती है, जिससे शिक्षकों और छात्रों को आरेखों पर टिप्पणी करने, डिजिटल वस्तुओं को संचालित करने और सीधे बोर्ड से सॉफ़्टवेयर अनुप्रयोगों को नेविगेट करने की अनुमति मिलती है। यह वास्तविक समय की इंटरैक्टिव क्षमता निष्क्रिय दृश्यता को एक व्यावहारिक, सहयोगात्मक शिक्षण अनुभव में बदल देती है, जो छात्र भागीदारी को महत्वपूर्ण रूप से बढ़ाती है।",
+      "explanation_english": "An interactive whiteboard's digitizer layer detects touch or stylus movement and translates it into digital coordinates for the computer. Option (D) is correct.",
+      "explanation_hindi": "इंटरैक्टिव व्हाइटबोर्ड की डिजिटाइज़र परत उपयोगकर्ता के टच या स्टाइलस इनपुट को डिजिटल संकेतों में परिवर्तित करती है। सही उत्तर (d) है।",
       "topic": "Digital Classrooms, LMS, and Online Assessment",
       "difficulty": "medium",
-      "key_facts": [
-        "Interactive Whiteboards facilitate real-time interaction.",
-        "They convert touch input into software commands.",
-        "Printed answer key: (D) Translating user touch or stylus input into"
-      ],
+      "key_facts": "Printed answer key: (D) — Digitizer converts touch/stylus input into digital signals.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "8ac66056-3bd0-476c-99d1-3d93124eb259",

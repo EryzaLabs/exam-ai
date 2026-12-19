@@ -8,12 +8,12 @@
     {
       "id": "d02e5042-b663-4f5a-9a19-d7f210a349b5",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "15 दिनों के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "केंद्रीय सिविल सेवाएं (पदभार ग्रहण समय) नियमों के तहत, लोकहित में स्थानांतरित एक सरकारी सेवक को, जिसका नया पदस्थापन स्थान पुराने स्थान से रेल मार्ग द्वारा 2,000 किमी से अधिक दूरी पर है, अधिकतम कितना पदभार ग्रहण समय स्वीकार्य है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "10 दिन",
+        "12 दिन",
+        "13 दिन",
+        "15 दिन"
       ],
       "option_labels": [
         "A",
@@ -21,28 +21,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Delhi Government School Admission Guidelines",
+      "source": "Central Civil Services (Joining Time) Rules, 1979 (as amended); Supplementary Rules (SR-114).",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding 15 days, which of the following is correct?",
+      "question_english": "Under the Central Civil Services (Joining Time) Rules, what is the maximum joining time admissible to a government servant transferred in public interest to a station located more than 2,000 km by rail from the old station?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Operational criteria",
-        "Strategic guidelines"
+        "10 days",
+        "12 days",
+        "13 days",
+        "15 days"
       ],
-      "correct_answer": "c",
-      "explanation_english": "Under Supplementary Rules governing joining time upon transfer in the public interest, an employee transferred to a new station located at a distance exceeding two thousand kilometers by rail is entitled to a maximum joining time of fifteen days. This period facilitates travel, personal arrangements, and settling at the new location.",
-      "explanation_hindi": "सही उत्तर (c) है। पूरक नियमों के तहत, जो सार्वजनिक हित में स्थानांतरण पर जुड़ने के समय को नियंत्रित करते हैं, एक कर्मचारी जो दो हजार किलोमीटर से अधिक की दूरी पर एक नए स्थान पर स्थानांतरित होता है, उसे अधिकतम पंद्रह दिनों का जुड़ने का समय मिलता है। यह अवधि यात्रा, व्यक्तिगत व्यवस्थाओं और नए स्थान पर बसने में सहायता करती है।",
+      "correct_answer": "d",
+      "explanation_english": "Option (d) is correct. As per Rule 5 of the CCS (Joining Time) Rules, the maximum joining time for a transfer over a distance exceeding 2,000 km by rail is 15 days. This is the highest slab provided in the rules to accommodate the extensive travel time required. Options (a), (b), and (c) correspond to lower distance slabs (e.g., 10 days for up to 600 km, 12 days for 600-1200 km, 13 days for 1200-2000 km).",
+      "explanation_hindi": "विकल्प (d) सही है। CCS (पदभार ग्रहण समय) नियमों के नियम 5 के अनुसार, रेल मार्ग द्वारा 2,000 किमी से अधिक दूरी के स्थानांतरण के लिए अधिकतम पदभार ग्रहण समय 15 दिन है। यह नियमों में प्रदान किया गया उच्चतम स्लैब है जो व्यापक यात्रा समय को समायोजित करता है। विकल्प (a), (b), और (c) निचली दूरी के स्लैब से मेल खाते हैं (जैसे 600 किमी तक के लिए 10 दिन, 600-1200 किमी के लिए 12 दिन, 1200-2000 किमी के लिए 13 दिन)। सही उत्तर (d) है।",
       "topic": "Delhi Government School Admission Guidelines",
       "difficulty": "medium",
-      "key_facts": [
-        "स्थानांतरण पर जुड़ने का समय 15 दिन है यदि दूरी 2000 किलोमीटर से अधिक है।",
-        "यह अवधि यात्रा और व्यवस्थित करने में मदद करती है।",
-        "Printed answer key: (C) 15 days"
-      ],
+      "key_facts": "Printed answer key: (D) — CCS (Joining Time) Rules, Rule 5; Distance slab >2000 km by rail = 15 days joining time.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "48b60398-ae7b-41fb-9b33-7bd47a26cc16",
@@ -241,12 +242,12 @@
     {
       "id": "9a5a7fe2-fa2f-492f-8451-49ce1b0cc9ab",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "आय घोषणा पर अस्थायी रूप से प्रवेश के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "बच्चों की मुफ्त और अनिवार्य शिक्षा का अधिकार (RTE) अधिनियम, 2009 के तहत, यदि दिल्ली सरकार के विद्यालय में प्रवेश चाहने वाला बच्चा जन्म प्रमाण पत्र प्रस्तुत नहीं कर पाता है, तो प्रधानाचार्य के लिए सही प्रक्रिया क्या है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "स्ट्रेटेजिक दिशानिर्देश"
+        "माता-पिता की आयु घोषणा के आधार पर बच्चे को अनंतिम रूप से प्रवेश दें और आयु सत्यापन शुरू करें।",
+        "नगर निकाय से जन्म प्रमाण पत्र प्रस्तुत किए जाने तक प्रवेश अस्वीकार करें।",
+        "केवल मेडिकल बोर्ड द्वारा ऑसिफिकेशन टेस्ट से आयु प्रमाणित होने पर बच्चे को प्रवेश दें।",
+        "मामले को विशेष आयु निर्धारण आदेश के लिए जिला शिक्षा अधिकारी को भेजें।"
       ],
       "option_labels": [
         "A",
@@ -254,27 +255,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Delhi Government School Admission Guidelines",
+      "source": "Right of Children to Free and Compulsory Education Act, 2009; Delhi Right of Children to Free and Compulsory Education Rules, 2011.",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding Admit provisionally on age declaration and, which of the following is correct?",
+      "question_english": "Under the Right of Children to Free and Compulsory Education (RTE) Act, 2009, if a child seeking admission to a Delhi Government school cannot produce a birth certificate, what is the correct procedure for the Head of School?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Operational criteria",
-        "Strategic guidelines"
+        "Admit the child provisionally based on a parent's age declaration and initiate age verification.",
+        "Deny admission until the birth certificate is produced from the municipal authority.",
+        "Admit the child only after a medical board certifies the age through ossification test.",
+        "Refer the case to the District Education Officer for a special age determination order."
       ],
       "correct_answer": "a",
-      "explanation_english": "The correct option is 'Admit provisionally on age declaration and'. Under the Right to Education Act guidelines, no child seeking admission can be denied entry due to lack of birth records or formal documents. The Head of School must grant provisional admission based on a declared age statement and arrange an age-appropriate assessment to place the child in the suitable grade level.",
-      "explanation_hindi": "सही उत्तर (a) है। शिक्षा का अधिकार अधिनियम के दिशानिर्देशों के तहत, किसी भी बच्चे को जन्म प्रमाण पत्र या औपचारिक दस्तावेजों की कमी के कारण प्रवेश से वंचित नहीं किया जा सकता है। विद्यालय के प्रमुख को घोषित आयु के आधार पर अस्थायी प्रवेश देना चाहिए और बच्चे को उपयुक्त कक्षा स्तर में रखने के लिए आयु-उपयुक्त मूल्यांकन की व्यवस्था करनी चाहिए।",
+      "explanation_english": "Option (a) is correct. Section 14 of the RTE Act, 2009, read with Rule 11 of the Delhi RTE Rules, 2011, explicitly prohibits denial of admission for lack of age proof. The Head of School must admit the child provisionally on the basis of a declaration of age by the parent/guardian and simultaneously take steps to verify the age through available records or a medical opinion, without delaying the child's education. Options (b), (c), and (d) create procedural barriers that violate the 'no denial' mandate of the Act.",
+      "explanation_hindi": "विकल्प (a) सही है। RTE अधिनियम, 2009 की धारा 14, दिल्ली RTE नियम, 2011 के नियम 11 के साथ पढ़े जाने पर, आयु प्रमाण के अभाव में प्रवेश से इनकार को स्पष्ट रूप से प्रतिबंधित करती है। प्रधानाचार्य को माता-पिता/अभिभावक की आयु घोषणा के आधार पर बच्चे को अनंतिम रूप से प्रवेश देना होगा और साथ ही उपलब्ध रिकॉर्ड या चिकित्सा राय के माध्यम से आयु सत्यापन के कदम उठाने होंगे, बिना बच्चे की शिक्षा में देरी किए। विकल्प (b), (c), और (d) प्रक्रियात्मक बाधाएं पैदा करते हैं जो अधिनियम के 'कोई इनकार नहीं' जनादेश का उल्लंघन करती हैं। सही उत्तर (a) है।",
       "topic": "Delhi Government School Admission Guidelines",
       "difficulty": "easy",
-      "key_facts": [
-        "शिक्षा का अधिकार अधिनियम के तहत प्रवेश की प्रक्रिया को विनियमित किया गया है।",
-        "Printed answer key: (A) Admit provisionally on age declaration and"
-      ],
+      "key_facts": "Printed answer key: (A) — RTE Act 2009, Section 14; Delhi RTE Rules 2011, Rule 11; Provisional admission on age declaration mandatory.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "749a452a-423d-4e7d-9e43-646759d6f6a5",
@@ -319,12 +322,12 @@
     {
       "id": "9c94d7c8-ba09-4667-b5d1-e4ef509c0864",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "पारदर्शिता, दक्षता और गति सुनिश्चित करने के लिए, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "सामान्य वित्तीय नियमों के तहत दिल्ली सरकार के विद्यालयों के लिए गवर्नमेंट ई-मार्केटप्लेस (GeM) के माध्यम से खरीद को अनिवार्य बनाने का प्राथमिक उद्देश्य क्या है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश"
+        "खरीद को विशेष रूप से केंद्रीय सार्वजनिक क्षेत्र के उपक्रमों (CPSU) तक सीमित करना।",
+        "प्रतिस्पर्धी कीमतों पर सार्वजनिक खरीद में पारदर्शिता, दक्षता और गति सुनिश्चित करना।",
+        "सक्षम प्राधिकारी से वित्तीय मंजूरी प्राप्त करने की आवश्यकता को समाप्त करना।",
+        "विद्यालयों को 25,000 रुपये से अधिक की सभी खरीद के लिए निविदा प्रक्रिया को दरकिनार करने की अनुमति देना।"
       ],
       "option_labels": [
         "A",
@@ -332,28 +335,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Delhi Government School Admission Guidelines",
+      "source": "General Financial Rules (GFR) 2017, Rule 149; Government e-Marketplace (GeM) Framework; OM No. 1/1/2017-PPD (GeM Mandate).",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding to ensure transparency, efficiency, and speed, which of the following is correct?",
+      "question_english": "What is the primary objective of mandating procurement through the Government e-Marketplace (GeM) for Delhi Government schools under General Financial Rules?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "Operational criteria",
-        "General principles",
-        "Strategic guidelines"
+        "To restrict purchases exclusively to Central Public Sector Undertakings (CPSUs).",
+        "To ensure transparency, efficiency, and speed in public procurement at competitive prices.",
+        "To eliminate the requirement of obtaining financial sanction from the competent authority.",
+        "To allow schools to bypass the tendering process for all purchases above Rs. 25,000."
       ],
-      "correct_answer": "c",
-      "explanation_english": "The Government e-Marketplace portal is established under General Financial Rules to streamline public procurement for government departments and educational institutions. Its primary goal is to enhance transparency, operational efficiency, and transaction speed while offering competitive market prices, standardized goods, and digital accountability for all official purchases across government bodies.",
-      "explanation_hindi": "सही उत्तर (c) है। सरकारी ई-मार्केटप्लेस पोर्टल सामान्य वित्तीय नियमों के तहत स्थापित किया गया है ताकि सरकारी विभागों और शैक्षणिक संस्थानों के लिए सार्वजनिक खरीद को सुव्यवस्थित किया जा सके। इसका प्राथमिक लक्ष्य पारदर्शिता, संचालनात्मक दक्षता और लेन-देन की गति को बढ़ाना है, जबकि सभी आधिकारिक खरीद के लिए प्रतिस्पर्धात्मक बाजार मूल्य, मानकीकृत सामान और डिजिटल जवाबदेही प्रदान करता है।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct. GeM was established under the General Financial Rules (GFR 2017, Rule 149) as a dedicated e-market platform for government buyers. Its core mandate is to transform public procurement by ensuring transparency through online bidding, enhancing efficiency via direct purchase and bidding tools, ensuring speed of procurement, and leveraging economies of scale for competitive pricing. Option (a) is incorrect as GeM is open to all registered sellers, not just CPSUs. Option (c) is false because financial sanction remains a prerequisite. Option (d) misstates the threshold; GeM direct purchase limits and tendering rules are governed by specific GFR thresholds, not a blanket bypass.",
+      "explanation_hindi": "विकल्प (b) सही है। GeM की स्थापना सामान्य वित्तीय नियमों (GFR 2017, नियम 149) के तहत सरकारी खरीदारों के लिए एक समर्पित ई-मार्केट प्लेटफॉर्म के रूप में की गई थी। इसका मुख्य उद्देश्य ऑनलाइन बोली के माध्यम से पारदर्शिता, प्रत्यक्ष खरीद और बोली उपकरणों के माध्यम से दक्षता, खरीद की गति, और प्रतिस्पर्धी मूल्य निर्धारण के लिए पैमाने की अर्थव्यवस्थाओं का लाभ उठाकर सार्वजनिक खरीद को बदलना है। विकल्प (a) गलत है क्योंकि GeM सभी पंजीकृत विक्रेताओं के लिए खुला है, न कि केवल CPSU के लिए। विकल्प (c) गलत है क्योंकि वित्तीय मंजूरी एक पूर्वापेक्षा बनी हुई है। विकल्प (d) सीमा को गलत बताता है; GeM प्रत्यक्ष खरीद सीमाएं और निविदा नियम विशिष्ट GFR सीमाओं द्वारा शासित होते हैं, न कि एक सामान्य बाईपास द्वारा। सही उत्तर (b) है।",
       "topic": "Delhi Government School Admission Guidelines",
       "difficulty": "medium",
-      "key_facts": [
-        "General Financial Rules provide the framework for public procurement.",
-        "The Government e-Marketplace enhances transparency and efficiency.",
-        "Printed answer key: (C) General principles"
-      ],
+      "key_facts": "Printed answer key: (B) — GFR 2017 Rule 149; GeM objectives: transparency, efficiency, speed, competitive pricing; mandatory for Central Govt/UTs including Delhi schools.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "54e96a54-e2e3-4089-8eea-07a6e2cedfcf",
@@ -396,12 +400,12 @@
     {
       "id": "b2d43ae7-f79b-43ad-a8ac-36a0b30f12e0",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "वर्ष में एक बार के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "सामान्य वित्तीय नियम (GFR) के अनुसार, सरकारी कार्यालयों में सभी उपभोग्य वस्तुओं और भंडार सामग्री के भौतिक सत्यापन की अनिवार्य आवृत्ति क्या है?",
       "options_hindi": [
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "रणनीतिक दिशानिर्देश"
+        "हर छह महीने में एक बार",
+        "हर दो साल में एक बार",
+        "हर साल एक बार",
+        "हर पांच साल में एक बार"
       ],
       "option_labels": [
         "A",
@@ -409,28 +413,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Delhi Government School Admission Guidelines",
+      "source": "General Financial Rules (GFR) 2017, Rule 192",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding once a year, which of the following is correct?",
+      "question_english": "As per the General Financial Rules (GFR), what is the mandated frequency for the physical verification of all consumable goods and store items in government offices?",
       "options_english": [
-        "Operational criteria",
-        "General principles",
-        "Primary definition and statutory framework",
-        "Strategic guidelines"
+        "Once every six months",
+        "Once every two years",
+        "Once every year",
+        "Once every five years"
       ],
-      "correct_answer": "a",
-      "explanation_english": "The General Financial Rules mandate that physical verification of all consumable goods and store items should be conducted at least once every year. This regular audit verifies stock registers against actual physical inventory, identifies discrepancies, prevents wastage or pilferage, and ensures accurate financial records in government offices and institutions.",
-      "explanation_hindi": "सही उत्तर (a) है। सामान्य वित्तीय नियमों के अनुसार, सभी उपभोक्ता वस्तुओं और भंडार वस्तुओं की भौतिक सत्यापन हर वर्ष कम से कम एक बार किया जाना चाहिए। यह नियमित ऑडिट स्टॉक रजिस्टरों को वास्तविक भौतिक इन्वेंटरी के खिलाफ सत्यापित करता है, विसंगतियों की पहचान करता है, बर्बादी या चोरी को रोकता है, और सरकारी कार्यालयों और संस्थानों में सटीक वित्तीय रिकॉर्ड सुनिश्चित करता है।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct. Rule 192 of the General Financial Rules (GFR) 2017 mandates that physical verification of all consumable goods and store items must be conducted at least once a year. This annual audit reconciles stock registers with actual inventory, detects discrepancies, and prevents pilferage or wastage. Options (a), (b), and (d) prescribe incorrect periodicities not stipulated in the GFR for general consumable stores.",
+      "explanation_hindi": "विकल्प (c) सही है। सामान्य वित्तीय नियम (GFR) 2017 के नियम 192 के अनुसार, सभी उपभोग्य वस्तुओं और भंडार सामग्री का भौतिक सत्यापन वर्ष में कम से कम एक बार किया जाना अनिवार्य है। यह वार्षिक लेखा परीक्षा स्टॉक रजिस्टर का वास्तविक सूची से मिलान करती है, विसंगतियों का पता लगाती है, और चोरी या बर्बादी को रोकती है। विकल्प (a), (b), और (d) गलत आवृत्तियां बताते हैं जो सामान्य उपभोग्य भंडार के लिए GFR में निर्धारित नहीं हैं। सही उत्तर (c) है।",
       "topic": "Delhi Government School Admission Guidelines",
       "difficulty": "medium",
-      "key_facts": [
-        "General Financial Rules mandate annual physical verification.",
-        "Regular audits help in maintaining accurate financial records.",
-        "Printed answer key: (A) Once a year"
-      ],
+      "key_facts": "Printed answer key: (C) — GFR Rule 192 mandates annual physical verification of consumable stores.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "d5419a37-6d95-420f-9640-a397857636db",

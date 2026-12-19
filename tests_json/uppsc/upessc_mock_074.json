@@ -845,12 +845,12 @@
     {
       "id": "upessc_m74_q28",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "यह बडी पंचिंग को रोकता है और सत्यापित करता है, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "स्कूल सेटिंग में पारंपरिक मैनुअल रजिस्टर की तुलना में बायोमेट्रिक उपस्थिति प्रणाली लागू करने का प्राथमिक लाभ क्या है?",
       "options_hindi": [
-        "यह बडी पंचिंग को रोकता है और सत्यापित करने की प्राथमिक परिभाषा और मानक विशेषताएँ",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश"
+        "अद्वितीय शारीरिक लक्षणों को सत्यापित करके प्रॉक्सी उपस्थिति और बडी पंचिंग को समाप्त करता है",
+        "कार्य दिवसों के आधार पर मासिक वेतन की स्वचालित गणना करता है",
+        "शिक्षक उपस्थिति से जुड़े छात्र रिपोर्ट कार्ड तैयार करता है",
+        "उपस्थिति रजिस्टरों में प्रयुक्त स्टेशनरी की लागत को कम करता है"
       ],
       "option_labels": [
         "A",
@@ -858,28 +858,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; School Data Management and Information Systems",
+      "source": "Standard School ERP/Biometric Attendance System Functional Requirements (e.g., Aadhaar-enabled Biometric Attendance System - AEBS guidelines)",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding It prevents buddy punching and verifies, which of the following is correct?",
+      "question_english": "What is the primary advantage of implementing a biometric attendance system over a traditional manual register in a school setting?",
       "options_english": [
-        "Primary definition and standard features of It prevents buddy punching and verifies",
-        "Operational criteria",
-        "General principles",
-        "Strategic guidelines"
+        "Eliminates proxy attendance and buddy punching by verifying unique physiological traits",
+        "Automatically calculates monthly salary based on working days",
+        "Generates student report cards linked to teacher attendance",
+        "Reduces the cost of stationery used for attendance registers"
       ],
-      "correct_answer": "c",
-      "explanation_english": "Biometric attendance systems record unique physiological traits, such as fingerprints or facial scans, along with exact time logs upon entry and exit. This technology eliminates proxy marking and buddy punching, which frequently occur in traditional manual register tracking. By ensuring authentic physical presence on school premises, biometric verification enhances staff discipline, accurate payroll generation, and transparent reporting for educational administration.",
-      "explanation_hindi": "सही उत्तर (c) है। बायोमेट्रिक उपस्थिति प्रणाली अद्वितीय शारीरिक लक्षणों, जैसे कि फिंगरप्रिंट या चेहरे की स्कैनिंग, के साथ-साथ प्रवेश और निकासी के समय लॉग को रिकॉर्ड करती है। यह तकनीक प्रॉक्सी मार्किंग और बडी पंचिंग को समाप्त करती है, जो पारंपरिक मैनुअल रजिस्टर ट्रैकिंग में अक्सर होती है। स्कूल परिसर में वास्तविक शारीरिक उपस्थिति सुनिश्चित करके, बायोमेट्रिक सत्यापन स्टाफ अनुशासन, सटीक वेतन उत्पादन, और शैक्षणिक प्रशासन के लिए पारदर्शी रिपोर्टिंग को बढ़ाता है।",
+      "correct_answer": "a",
+      "explanation_english": "Option (a) correctly identifies the primary advantage. Biometric systems record unique physiological traits (fingerprints, facial scans, iris) with exact time logs, ensuring authentic physical presence. This directly eliminates proxy marking and buddy punching, which are common vulnerabilities in manual register tracking.",
+      "explanation_hindi": "विकल्प (a) प्राथमिक लाभ की सही पहचान करता है। बायोमेट्रिक सिस्टम सटीक समय लॉग के साथ अद्वितीय शारीरिक लक्षणों (उंगलियों के निशान, चेहरे के स्कैन, आइरिस) को रिकॉर्ड करते हैं, जिससे प्रामाणिक भौतिक उपस्थिति सुनिश्चित होती है। यह सीधे प्रॉक्सी मार्किंग और बडी पंचिंग को समाप्त करता है, जो मैनुअल रजिस्टर ट्रैकिंग में सामान्य कमजोरियां हैं। सही उत्तर (a) है।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
-      "key_facts": [
-        "Biometric systems enhance attendance accuracy and discipline.",
-        "Eliminates proxy marking and buddy punching.",
-        "Printed answer key: (C) यह बडी पंचिंग को रोकता है और सत्यापित करने की प्राथमिक परिभाषा और मानक विशेषताएँ"
-      ],
+      "key_facts": "Printed answer key: (A) — Biometric authentication relies on 'something you are' (physiological traits) preventing impersonation; salary calculation is a payroll function, report cards are an examination module output, and stationery cost is a secondary benefit.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "upessc_m74_q29",

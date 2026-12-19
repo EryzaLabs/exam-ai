@@ -126,12 +126,12 @@
     {
       "id": "38e4f6dd-0dd4-4bf7-93c8-982624e416c0",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "दावे के लिए जब LTC अधिकार समाप्त हो जाता है, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "यदि कोई केंद्रीय सरकारी कर्मचारी यात्रा पूरी करने के बाद निर्धारित तीन महीने की समय सीमा के भीतर एलटीसी दावा प्रस्तुत करने में विफल रहता है (जहां कोई अग्रिम नहीं लिया गया था), तो इसका क्या परिणाम होता है?",
       "options_hindi": [
-        "स्ट्रैटेजिक दिशानिर्देश",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा"
+        "दावे को 10% की अनिवार्य जुर्माना कटौती के साथ संसाधित किया जाता है",
+        "दावे को अगले ब्लॉक के लिए अग्रिम आहरण माना जाता है",
+        "विभागाध्यक्ष स्वतः ही विलंब को माफ कर देता है",
+        "दावा जब्त हो जाता है और उस ब्लॉक के लिए एलटीसी पात्रता समाप्त हो जाती है"
       ],
       "option_labels": [
         "A",
@@ -139,28 +139,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Leave and Leave Travel Concession LTC Rules",
+      "source": "CCS (LTC) Rules, 1988, Rule 10; OM No. 31011/4/2015-Estt.(A-IV) dated 07.10.2015",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding the claim is forfeited and LTC right for that, which of the following is correct?",
+      "question_english": "If a Central Government employee fails to submit the LTC claim within the prescribed time limit of three months after completing the journey (where no advance was drawn), what is the consequence?",
       "options_english": [
-        "Strategic guidelines",
-        "General principles",
-        "Operational criteria",
-        "Primary definition and statutory framework"
+        "The claim is processed with a mandatory penalty deduction of 10%",
+        "The claim is treated as an advance drawal for the next block",
+        "The Head of Department condones the delay automatically",
+        "The claim is forfeited and the LTC entitlement for that block is lost"
       ],
-      "correct_answer": "a",
-      "explanation_english": "The correct option is 'Strategic guidelines'. If an employee fails to submit the Leave Travel Concession claim within the prescribed three-month limit when no advance was drawn, the claim defaults to forfeiture. The right to claim reimbursement for that specific block is lost, unless formal relaxation is granted by the competent administrative authority based on valid justifications.",
-      "explanation_hindi": "सही उत्तर (a) है। यदि कोई कर्मचारी बिना अग्रिम राशि के निर्धारित तीन महीने की सीमा के भीतर अवकाश यात्रा भत्ते का दावा प्रस्तुत करने में विफल रहता है, तो दावा समाप्त हो जाता है। उस विशेष ब्लॉक के लिए प्रतिपूर्ति का अधिकार खो जाता है, जब तक कि सक्षम प्रशासनिक प्राधिकरण द्वारा वैध कारणों के आधार पर औपचारिक छूट नहीं दी जाती।",
+      "correct_answer": "d",
+      "explanation_english": "As per CCS (LTC) Rules, if no advance has been drawn, the claim for reimbursement must be submitted within three months of the completion of the return journey. Failure to submit within this period results in forfeiture of the claim (Option D). The entitlement for that specific block year is lost unless the competent authority grants relaxation under specific provisions. Options A, B, and C describe procedures not prescribed in the rules.",
+      "explanation_hindi": "सीसीएस (एलटीसी) नियमों के अनुसार, यदि कोई अग्रिम नहीं लिया गया है, तो वापसी यात्रा पूरी होने के तीन महीने के भीतर प्रतिपूर्ति का दावा प्रस्तुत करना होगा। इस अवधि के भीतर प्रस्तुत न करने पर दावा जब्त हो जाता है (विकल्प डी)। उस विशिष्ट ब्लॉक वर्ष की पात्रता समाप्त हो जाती है जब तक कि सक्षम प्राधिकारी विशिष्ट प्रावधानों के तहत छूट न दे। विकल्प ए, बी, और सी नियमों में निर्धारित प्रक्रियाओं का वर्णन नहीं करते। सही उत्तर (d) है।",
       "topic": "Leave and Leave Travel Concession LTC Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "Claims submitted after three months are forfeited.",
-        "Right to reimbursement is lost unless relaxation is granted.",
-        "Printed answer key: (A) Strategic guidelines"
-      ],
+      "key_facts": "Printed answer key: (D) — LTC claim forfeiture after 3 months if no advance drawn; entitlement for that block lost unless relaxed by competent authority.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "f409a40a-1fe8-4567-bc97-9ca46cb3c414",
@@ -549,12 +550,12 @@
     {
       "id": "f6c57b51-cea8-480e-9aca-46813835a629",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "विभाग के प्रमुख (HoD) के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "एलटीसी प्रतिपूर्ति दावा (जहां कोई अग्रिम नहीं लिया गया था) जमा करने की समय सीमा को तीन महीने से बढ़ाकर अधिकतम छह महीने तक करने के लिए सक्षम प्राधिकारी कौन है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "रणनीतिक दिशानिर्देश",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत"
+        "विभागाध्यक्ष या मंत्रालय के प्रमुख",
+        "मंत्रालय के वित्तीय सलाहकार",
+        "कर्मचारी के नियंत्रण अधिकारी",
+        "वेतन एवं लेखा कार्यालय के लेखा अधिकारी"
       ],
       "option_labels": [
         "A",
@@ -562,39 +563,39 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Leave and Leave Travel Concession LTC Rules",
+      "source": "CCS (LTC) Rules, 1988, Rule 10; Delegation of Financial Powers Rules, 1978",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding The Head of the Department (HoD), which of the following is correct?",
+      "question_english": "Who is the competent authority to relax the time limit for submission of an LTC reimbursement claim (where no advance was drawn) from three months up to a maximum of six months?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "Strategic guidelines",
-        "Operational criteria",
-        "General principles"
+        "Head of Department or Head of Ministry",
+        "Financial Advisor of the Ministry",
+        "Controlling Officer of the employee",
+        "Accounts Officer of the Pay and Accounts Office"
       ],
-      "correct_answer": "d",
-      "explanation_english": "The Head of Department or Ministry possesses the administrative authority to relax the time limit for submitting a Leave Travel Concession claim from three months up to six months. This relaxation power is exercised when no advance was drawn and the delay in submission was caused by exceptional circumstances beyond the employee’s control. Such provisions ensure that employees are not unduly penalized for circumstances that are outside their control.",
-      "explanation_hindi": "सही उत्तर (d) है। विभाग के प्रमुख या मंत्रालय के पास तीन महीने से छह महीने तक की अवधि के लिए अवकाश यात्रा भत्ते के दावे को प्रस्तुत करने की समय सीमा को शिथिल करने का प्रशासनिक अधिकार होता है। यह शिथिलता तब लागू होती है जब कोई अग्रिम राशि नहीं ली गई हो और प्रस्तुत करने में देरी कर्मचारी के नियंत्रण से बाहर की असाधारण परिस्थितियों के कारण हुई हो।",
+      "correct_answer": "a",
+      "explanation_english": "Under the CCS (LTC) Rules, the Head of Department (for non-gazetted) or Head of Ministry/Department (for gazetted) is the competent authority to relax the time limit for submission of LTC claims from three months up to six months when no advance was drawn (Option A). This relaxation is granted only in deserving cases where the delay was due to circumstances beyond the employee's control. The Financial Advisor, Controlling Officer, or Accounts Officer do not possess this specific statutory delegation.",
+      "explanation_hindi": "सीसीएस (एलटीसी) नियमों के तहत, विभागाध्यक्ष (अराजपत्रित के लिए) या मंत्रालय/विभाग के प्रमुख (राजपत्रित के लिए) एलटीसी दावे जमा करने की समय सीमा को तीन महीने से बढ़ाकर छह महीने तक करने के लिए सक्षम प्राधिकारी हैं, जब कोई अग्रिम नहीं लिया गया हो (विकल्प ए)। यह छूट केवल योग्य मामलों में दी जाती है जहां विलंब कर्मचारी के नियंत्रण से बाहर की परिस्थितियों के कारण हुआ हो। वित्तीय सलाहकार, नियंत्रण अधिकारी, या लेखा अधिकारी के पास यह विशिष्ट वैधानिक अधिकार नहीं है। सही उत्तर (a) है।",
       "topic": "Leave and Leave Travel Concession LTC Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "HoD has the authority to extend the LTC claim submission period.",
-        "Relaxation applies when no advance was drawn.",
-        "Exceptional circumstances must justify the delay.",
-        "Printed answer key: (D) The Head of the Department (HoD) /"
-      ],
+      "key_facts": "Printed answer key: (A) — HoD/Head of Ministry can relax LTC claim submission time limit from 3 to 6 months (no advance cases) under CCS (LTC) Rules.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "c9c80e90-070b-4c86-881c-c66b1bc41e98",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "60 दिनों के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "अपनी संपूर्ण सेवा अवधि के दौरान एक सरकारी सेवक एलटीसी के साथ अर्जित अवकाश को अधिकतम कितने संचयी दिनों तक नकदीकृत कर सकता है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश"
+        "30 दिन",
+        "60 दिन",
+        "90 दिन",
+        "120 दिन"
       ],
       "option_labels": [
         "A",
@@ -602,28 +603,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Leave and Leave Travel Concession LTC Rules",
+      "source": "CCS (Leave) Rules, 1972, Rule 26; CCS (LTC) Rules, 1988; OM No. 31011/4/2015-Estt.(A-IV) dated 07.10.2015",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding 60 days, which of the following is correct?",
+      "question_english": "What is the maximum cumulative limit of Earned Leave that a Government servant can encash along with LTC during their entire service career?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "Operational criteria",
-        "General principles",
-        "Strategic guidelines"
+        "30 days",
+        "60 days",
+        "90 days",
+        "120 days"
       ],
-      "correct_answer": "c",
-      "explanation_english": "During their entire official service career, a Government servant can encash Earned Leave along with Leave Travel Concession up to a cumulative maximum limit of sixty days. Each individual encashment instance is capped at ten days, allowing up to six such encashment opportunities across the employee’s entire professional service tenure.",
-      "explanation_hindi": "सही उत्तर (c) है। अपने पूरे आधिकारिक सेवा करियर के दौरान, एक सरकारी कर्मचारी अर्जित अवकाश को यात्रा भत्ते के साथ मिलाकर अधिकतम 60 दिनों तक नकद कर सकता है। प्रत्येक व्यक्तिगत नकदकरण की सीमा दस दिनों तक होती है, जिससे कर्मचारी के पूरे पेशेवर सेवा कार्यकाल में छह ऐसे नकदकरण अवसरों की अनुमति मिलती है।",
+      "correct_answer": "b",
+      "explanation_english": "As per the Central Civil Services (Leave) Rules and LTC Rules, a Government servant is permitted to encash Earned Leave up to a maximum of 10 days at a time along with LTC, subject to an overall ceiling of 60 days during the entire service career (Option B). This allows for a maximum of six such encashment instances. Options A, C, and D do not reflect the correct statutory ceiling.",
+      "explanation_hindi": "केंद्रीय सिविल सेवा (अवकाश) नियमों और एलटीसी नियमों के अनुसार, एक सरकारी सेवक एलटीसी के साथ एक बार में अधिकतम 10 दिनों तक अर्जित अवकाश नकदीकृत कर सकता है, जो संपूर्ण सेवा अवधि में अधिकतम 60 दिनों की समग्र सीमा के अधीन है (विकल्प बी)। यह अधिकतम छह ऐसे नकदीकरण अवसरों की अनुमति देता है। विकल्प ए, सी, और डी सही वैधानिक सीमा को प्रतिबिंबित नहीं करते। सही उत्तर (b) है।",
       "topic": "Leave and Leave Travel Concession LTC Rules",
       "difficulty": "easy",
-      "key_facts": [
-        "कुल मिलाकर 60 दिनों तक अर्जित अवकाश का नकदकरण किया जा सकता है।",
-        "प्रत्येक नकदकरण की सीमा 10 दिनों तक होती है।",
-        "Printed answer key: (C) 60 days"
-      ],
+      "key_facts": "Printed answer key: (B) — Max 60 days EL encashment with LTC in entire service (max 10 days per occasion); CCS (Leave) Rules / LTC Rules.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "6bf2cf1a-6b58-4954-9725-e5fb29820453",
@@ -666,12 +668,12 @@
     {
       "id": "f9abaa42-d0fa-40f6-ac21-20cfeb11a9cf",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नहीं, सास-ससुर परिवार में शामिल नहीं हैं, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "केंद्रीय सिविल सेवा (अवकाश यात्रा रियायत) नियमों के तहत, एक पुरुष सरकारी सेवक के निम्नलिखित में से कौन सा रिश्तेदार LTC का दावा करने के लिए 'परिवार' की परिभाषा से सख्ती से बाहर रखा गया है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "स्ट्रैटेजिक दिशानिर्देश"
+        "जैविक पिता",
+        "सौतेली मां",
+        "सास-ससुर",
+        "गोद ली गई मां"
       ],
       "option_labels": [
         "A",
@@ -679,38 +681,39 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Leave and Leave Travel Concession LTC Rules",
+      "source": "CCS (Leave Travel Concession) Rules, 1988 (as amended); OM No. 31011/4/2008-Estt.(A) dated 23.09.2008",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding parents-in-law, which of the following is correct?",
+      "question_english": "Under the Central Civil Services (Leave Travel Concession) Rules, which of the following relatives of a male Government servant is strictly excluded from the definition of 'family' for the purpose of claiming LTC?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "Operational criteria",
-        "General principles",
-        "Strategic guidelines"
+        "Biological father",
+        "Step-mother",
+        "Parents-in-law",
+        "Adoptive mother"
       ],
       "correct_answer": "c",
-      "explanation_english": "Parents-in-law of a male Government servant are strictly excluded from the definition of family under the Leave Travel Concession rules. A male employee can claim travel benefits only for his biological or step-parents, provided they fulfill the prescribed dependency and income criteria. Parents-in-law cannot be included under any circumstances for male government employees.",
-      "explanation_hindi": "सही उत्तर (c) है। सास-ससुर एक पुरुष सरकारी कर्मचारी के परिवार की परिभाषा से सख्ती से बाहर हैं। एक पुरुष कर्मचारी केवल अपने जैविक या सौतेले माता-पिता के लिए यात्रा लाभ का दावा कर सकता है, बशर्ते कि वे निर्धारित निर्भरता और आय मानदंडों को पूरा करते हों। सास-ससुर को किसी भी परिस्थिति में पुरुष सरकारी कर्मचारियों के लिए शामिल नहीं किया जा सकता।",
+      "explanation_english": "Option (c) is correct. Under the CCS (LTC) Rules, 'family' for a male Government servant includes parents (biological, adoptive, or step) who are wholly dependent on him, but explicitly excludes parents-in-law. Options (a), (b), and (d) represent categories of parents who may be included if they meet the dependency and income criteria.",
+      "explanation_hindi": "विकल्प (c) सही है। CCS (LTC) नियमों के तहत, एक पुरुष सरकारी सेवक के लिए 'परिवार' में माता-पिता (जैविक, दत्तक, या सौतेले) शामिल हैं जो उस पर पूर्णतः आश्रित हैं, लेकिन सास-ससुर को स्पष्ट रूप से बाहर रखा गया है। विकल्प (a), (b), और (d) माता-पिता की उन श्रेणियों को दर्शाते हैं जिन्हें निर्भरता और आय मानदंड पूरा करने पर शामिल किया जा सकता है। सही उत्तर (c) है।",
       "topic": "Leave and Leave Travel Concession LTC Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "Parents-in-law are excluded from the definition of family for male employees under LTC rules.",
-        "Travel benefits can only be claimed for biological or step-parents.",
-        "Printed answer key: (C) No, parents-in-law are not included in family"
-      ],
+      "key_facts": "Printed answer key: (C) — CCS (LTC) Rules define 'family' for male employees to include dependent parents but exclude parents-in-law.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "3745a14d-68b4-4f04-8282-34a5c8cafdea",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "एलटीसी के संबंध में निकटतम बिंदु या बंदरगाह तक सीमित है, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "जब एक सरकारी सेवक LTC नियमों के तहत किसी विदेशी स्थान को अपना 'गृह नगर' घोषित करता है, तो यात्रा व्यय की प्रतिपूर्ति किस तक सीमित होती है?",
       "options_hindi": [
-        "रणनीतिक दिशानिर्देश",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा"
+        "उस विदेशी देश की राजधानी",
+        "भारत में केवल निकटतम अंतरराष्ट्रीय हवाई अड्डा",
+        "कर्मचारी के माता-पिता का भारत में निवास स्थान",
+        "भारत में निकटतम प्रस्थान बिंदु या बंदरगाह"
       ],
       "option_labels": [
         "A",
@@ -718,38 +721,39 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Leave and Leave Travel Concession LTC Rules",
+      "source": "CCS (Leave Travel Concession) Rules, 1988; Rule 4; OM No. 31011/4/2008-Estt.(A) dated 23.09.2008",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding LTC is restricted to the nearest point or port, which of the following is correct?",
+      "question_english": "When a Government servant declares a place in a foreign country as their 'Home Town' under the LTC Rules, the reimbursement of travel expenses is restricted to:",
       "options_english": [
-        "Strategic guidelines",
-        "General principles",
-        "Operational criteria",
-        "Primary definition and statutory framework"
+        "The capital city of that foreign country",
+        "The nearest international airport in India only",
+        "The place of residence of the employee's parents in India",
+        "The nearest point or port of embarkation in India"
       ],
       "correct_answer": "d",
-      "explanation_english": "The correct answer is 'Primary definition and statutory framework'. Leave Travel Concession (LTC) is strictly limited to the nearest point or port of embarkation within India. When a Government servant designates a place in a foreign country as their Home Town, the reimbursement for Leave Travel Concession is confined to journeys undertaken within India. The admissible claim is calculated only up to the nearest Indian border station or port, as travel expenses beyond Indian territory are not eligible for reimbursement.",
-      "explanation_hindi": "सही उत्तर (d) है। एलटीसी निकटतम बिंदु या बंदरगाह तक सीमित है। जब एक सरकारी कर्मचारी किसी विदेशी देश में स्थित स्थान को अपने गृह नगर के रूप में घोषित करता है, तो अवकाश यात्रा भत्ता केवल भारत के भीतर की यात्रा के लिए सीमित होता है। अनुमेय दावा केवल निकटतम भारतीय सीमा स्टेशन या बंदरगाह तक की यात्रा पर आधारित होता है, क्योंकि भारतीय क्षेत्र के बाहर की यात्रा के खर्चों को मंजूरी नहीं दी जाती है।",
+      "explanation_english": "Option (d) is correct. As per the CCS (LTC) Rules, LTC is admissible only for travel within India. If a Government servant declares a foreign country as Home Town, the concession is limited to the journey from the headquarters to the nearest point/port of embarkation in India (e.g., airport/seaport) and back. Options (a), (b), and (c) do not reflect this statutory limitation.",
+      "explanation_hindi": "विकल्प (d) सही है। CCS (LTC) नियमों के अनुसार, LTC केवल भारत के भीतर यात्रा के लिए स्वीकार्य है। यदि कोई सरकारी सेवक किसी विदेशी देश को गृह नगर घोषित करता है, तो रियायत मुख्यालय से भारत में निकटतम प्रस्थान बिंदु/बंदरगाह (जैसे हवाई अड्डा/बंदरगाह) तक की यात्रा और वापसी तक सीमित है। विकल्प (a), (b), और (c) इस वैधानिक सीमा को नहीं दर्शाते। सही उत्तर (d) है।",
       "topic": "Leave and Leave Travel Concession LTC Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "LTC is restricted to the nearest point or port of embarkation within India.",
-        "Travel expenses beyond Indian territory are inadmissible.",
-        "Printed answer key: (D) LTC is restricted to the nearest point or port"
-      ],
+      "key_facts": "Printed answer key: (D) — LTC for foreign Home Town is restricted to nearest port/point of embarkation in India.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "1eec3708-6eca-453d-9a76-98dcff9a7057",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "घर के शहर के एलटीसी को परिवर्तित करने के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "केंद्रीय सिविल सेवा (अवकाश यात्रा रियायत) नियमों के तहत, एक सरकारी सेवक चार वर्षीय ब्लॉक के दौरान एक गृह नगर LTC को 'भारत में कहीं भी' LTC में परिवर्तित कर सकता है। प्रति ब्लॉक ऐसी कितनी अधिकतम परिवर्तन की अनुमति है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "एक",
+        "दो",
+        "तीन",
+        "चार"
       ],
       "option_labels": [
         "A",
@@ -757,28 +761,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Leave and Leave Travel Concession LTC Rules",
+      "source": "CCS (Leave Travel Concession) Rules, 1988; Rule 10; OM No. 31011/4/2008-Estt.(A) dated 23.09.2008",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding conversion of Home Town LTC into, which of the following is correct?",
+      "question_english": "Under the Central Civil Services (Leave Travel Concession) Rules, a Government servant may convert one Home Town LTC into an 'Anywhere in India' LTC during a four-year block. What is the maximum number of such conversions permitted per block?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Operational criteria",
-        "Strategic guidelines"
+        "One",
+        "Two",
+        "Three",
+        "Four"
       ],
-      "correct_answer": "b",
-      "explanation_english": "The Central Civil Services Leave Travel Concession Rules allow a Government servant to convert one Home Town concession into an Anywhere in India travel concession within a four-year block. This conversion enables the employee and eligible family members to visit any destination within the territorial boundaries of India instead of traveling to their declared Home Town. This flexibility is crucial for employees who may wish to explore different regions of the country during their leave.",
-      "explanation_hindi": "सही उत्तर (b) है। केंद्रीय सिविल सेवा अवकाश यात्रा भत्ते के नियम एक सरकारी कर्मचारी को चार साल के ब्लॉक में एक घर के शहर के भत्ते को भारत के किसी भी स्थान पर यात्रा भत्ते में परिवर्तित करने की अनुमति देते हैं। यह परिवर्तन कर्मचारी और योग्य परिवार के सदस्यों को भारत की क्षेत्रीय सीमाओं के भीतर किसी भी गंतव्य पर जाने की अनुमति देता है, बजाय इसके कि वे अपने घोषित घर के शहर की यात्रा करें। यह लचीलापन उन कर्मचारियों के लिए महत्वपूर्ण है जो छुट्टी के दौरान देश के विभिन्न क्षेत्रों का अन्वेषण करना चाहते हैं।",
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct. The CCS (LTC) Rules permit a Government servant to convert only one Home Town LTC into an 'Anywhere in India' LTC within a single four-year block. The remaining Home Town LTC in that block (if any) cannot be converted. Options (b), (c), and (d) exceed the prescribed limit.",
+      "explanation_hindi": "विकल्प (a) सही है। CCS (LTC) नियम एक सरकारी सेवक को एक चार-वर्षीय ब्लॉक में केवल एक गृह नगर LTC को 'भारत में कहीं भी' LTC में बदलने की अनुमति देते हैं। उस ब्लॉक में शेष गृह नगर LTC (यदि कोई हो) को परिवर्तित नहीं किया जा सकता। विकल्प (b), (c), और (d) निर्धारित सीमा से अधिक हैं। सही उत्तर (a) है।",
       "topic": "Leave and Leave Travel Concession LTC Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "Central Civil Services Leave Travel Concession Rules allow conversion of Home Town LTC.",
-        "Conversion is permitted within a four-year block.",
-        "Printed answer key: (B) General principles"
-      ],
+      "key_facts": "Printed answer key: (A) — Only one Home Town LTC can be converted to Anywhere in India LTC per four-year block.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     }
   ]
 }

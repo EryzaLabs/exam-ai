@@ -322,12 +322,12 @@
     {
       "id": "48a806dc-2fbe-4418-9fda-64448d3fe457",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "केंद्रीय सिविल सेवा (जॉइनिंग टाइम) नियम, 1979 के तहत, जॉइनिंग टाइम वेतन बराबर है:\n(A) पुराने पद पर चार्ज छोड़ने से पहले का वेतन\n(B) नए पद से सीधे जुड़े हुए स्थायी या कार्यकारी वेतन\n(C) औसत वेतन जो कि",
+      "question_hindi": "केंद्रीय सिविल सेवा (पदभार ग्रहण समय) नियम, 1979 के अनुसार, किसी अन्य स्टेशन पर स्थानांतरित सरकारी कर्मचारी का पदभार ग्रहण समय वेतन किससे निर्धारित होता है?",
       "options_hindi": [
-        "नए पद से जुड़े स्थायी या कार्यकारी वेतन",
-        "चार्ज छोड़ने से पहले का वेतन",
-        "औसत वेतन जो कि",
-        "अन्य विकल्प"
+        "नए पद पर पदभार ग्रहण करने के बाद आहरित वेतन",
+        "पुराने और नए पद पर आहरित वेतन का औसत",
+        "पुराने स्टेशन पर अंतिम आहरित वेतन और वहां स्वीकार्य भत्ते",
+        "नए पद का वेतन घटा लागू कटौतियां"
       ],
       "option_labels": [
         "A",
@@ -335,38 +335,38 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Fundamental and Supplementary Rules FR and SR",
+      "source": "Central Civil Services (Joining Time) Rules, 1979",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Under the Central Civil Services (Joining Time) Rules, 1979, the joining time pay is equal to:\nPay drawn before relinquishing charge at the old post.",
+      "question_english": "Under the Central Civil Services (Joining Time) Rules, 1979, what constitutes the joining time pay for a government servant transferred to a new station?",
       "options_english": [
-        "The substantive or officiating pay attached directly to the new post",
-        "Pay drawn before relinquishing charge at the old post",
-        "The average pay calculated between the",
-        "अन्य विकल्प"
+        "Pay drawn at the new post after joining",
+        "Average of pay drawn at old and new posts",
+        "Last pay drawn at the old post plus applicable allowances admissible at the old station",
+        "Pay of the new post minus applicable deductions"
       ],
-      "correct_answer": "b",
-      "explanation_english": "Under the Central Civil Services Joining Time Rules 1979, joining time pay is equal to the pay drawn by the government servant immediately before relinquishing charge at the old post. The employee also continues to draw applicable Dearness Allowance and House Rent Allowance admissible at the old station during transit.",
-      "explanation_hindi": "सही उत्तर (b) है। केंद्रीय सिविल सेवा जॉइनिंग टाइम नियम 1979 के तहत, जॉइनिंग टाइम वेतन उस सरकारी कर्मचारी द्वारा चार्ज छोड़ने से पहले प्राप्त वेतन के बराबर होता है। कर्मचारी ट्रांजिट के दौरान पुराने स्थान पर लागू महंगाई भत्ता और हाउस रेंट भत्ता भी प्राप्त करता है।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct. Rule 11 of the CCS (Joining Time) Rules, 1979 stipulates that joining time pay equals the pay drawn immediately before relinquishing charge at the old post, plus Dearness Allowance and House Rent Allowance admissible at the old station. Options (a), (b), and (d) incorrectly reference the new post or averaging methods not prescribed in the rules.",
+      "explanation_hindi": "विकल्प (c) सही है। CCS (पदभार ग्रहण समय) नियम, 1979 के नियम 11 के अनुसार, पदभार ग्रहण समय वेतन, पुराने पद का प्रभार त्यागने से ठीक पहले आहरित वेतन के बराबर होता है, साथ ही पुराने स्टेशन पर स्वीकार्य महंगाई भत्ता और मकान किराया भत्ता भी देय होता है। विकल्प (a), (b), और (d) गलत तरीके से नए पद या औसत विधि का उल्लेख करते हैं जो नियमों में निर्धारित नहीं है। सही उत्तर (c) है।",
       "topic": "Fundamental and Supplementary Rules FR and SR",
       "difficulty": "easy",
-      "key_facts": [
-        "Central Civil Services (Joining Time) Rules, 1979",
-        "Joining time pay is equal to pay drawn before relinquishing charge.",
-        "Printed answer key: (B) Pay drawn before relinquishing charge at the"
-      ],
+      "key_facts": "Printed answer key: (C) — CCS (Joining Time) Rules, 1979, Rule 11; Joining time pay = last pay at old post + DA + HRA at old station.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "b4c94c88-a924-486b-b072-670a3b239c0b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "निम्नलिखित में से कौन सा सही है जब एक वृद्धि निम्न स्तर में दी जाती है?",
+      "question_hindi": "मूल नियम 22(I)(क)(1) के अनुसार, जब एक सरकारी सेवक को अधिक महत्व के कर्तव्यों वाले पद पर पदोन्नत किया जाता है, तो उसका वेतन कैसे निर्धारित किया जाता है？",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "वेतन को उच्च पद के वेतन मैट्रिक्स के न्यूनतम पर बिना किसी वृद्धि के निर्धारित किया जाता है।",
+        "वेतन को निम्न स्तर में दो वृद्धि जोड़कर और फिर मैट्रिक्स में अगले उच्च सेल पर रखकर निर्धारित किया जाता है।",
+        "वेतन को निम्न स्तर में एक वृद्धि जोड़कर और फिर वेतन मैट्रिक्स में समान या अगले उच्च सेल पर रखकर निर्धारित किया जाता है।",
+        "वेतन को मूल वेतन के दस प्रतिशत के बराबर एकमुश्त वृद्धि देकर निर्धारित किया जाता है।"
       ],
       "option_labels": [
         "A",
@@ -374,39 +374,39 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Fundamental and Supplementary Rules FR and SR",
+      "source": "Fundamental Rules (FR) 22(I)(a)(1), Government of India",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding one increment granted in the lower level, which of the following is correct?",
+      "question_english": "Under Fundamental Rule 22(I)(a)(1), how is the pay of a government servant fixed upon promotion to a post involving duties of greater importance?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Operational criteria",
-        "Strategic guidelines"
+        "Pay is fixed at the minimum of the higher post's pay matrix without granting any increment.",
+        "Pay is fixed by adding two increments in the lower level and then placing at the next higher cell in the matrix.",
+        "Pay is fixed by adding one increment in the lower level and placing at the equal or next higher cell in the pay matrix.",
+        "Pay is fixed by granting a lump-sum increase equal to ten percent of the basic pay in the matrix."
       ],
-      "correct_answer": "d",
-      "explanation_english": "The correct option is 'Strategic guidelines'. Under Fundamental Rule 22(I)(a)(1), when a government servant is promoted to a post involving duties of greater importance, pay is fixed by adding one increment in the lower level. The resulting figure is then placed at the equal stage or next higher cell in the pay matrix of the promoted post.",
-      "explanation_hindi": "सही उत्तर (d) है। जब एक सरकारी कर्मचारी को अधिक महत्वपूर्ण कर्तव्यों वाले पद पर पदोन्नत किया जाता है, तो वेतन को निम्न स्तर में एक वृद्धि जोड़कर निर्धारित किया जाता है। इसके बाद, प्राप्त आंकड़ा पदोन्नत पद के वेतन मैट्रिक्स में समान स्तर या अगले उच्च सेल पर रखा जाता है।",
+      "correct_answer": "c",
+      "explanation_english": "Option (C) correctly states that pay is fixed by adding one increment in the lower level and then placing it at the equal stage or next higher cell in the pay matrix, as per FR 22(I)(a)(1). The other options describe incorrect methods of pay fixation.",
+      "explanation_hindi": "विकल्प (C) सही ढंग से बताता है कि वेतन को निम्न स्तर में एक वृद्धि जोड़कर और फिर उसे वेतन मैट्रिक्स में समान या अगले उच्च सेल पर रखकर निर्धारित किया जाता है, जैसा कि मूल नियम 22(I)(क)(1) में प्रावधान है। अन्य विकल्प वेतन निर्धारण की गलत विधियों का वर्णन करते हैं। सही उत्तर (c) है।",
       "topic": "Fundamental and Supplementary Rules FR and SR",
       "difficulty": "medium",
-      "key_facts": [
-        "Fundamental Rule 22(I)(a)(1) specifies pay fixation upon promotion.",
-        "One increment is added in the lower level for pay fixation.",
-        "The new pay is placed at the equal or next higher cell in the pay matrix.",
-        "Printed answer key: (D) One increment is granted in the lower level,"
-      ],
+      "key_facts": "Printed answer key: (C) — Pay fixation on promotion under FR 22(I)(a)(1) involves one increment in the lower level and placement at equal or next higher cell in the pay matrix.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "72d1d83c-fd31-40c6-bb2e-2f63778849bc",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "I, II और IV के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "1000 किलोमीटर से अधिक दूरी पर स्थित स्टेशन पर स्थानांतरित एक सरकारी सेवक को स्वीकार्य अधिकतम ज्वाइनिंग समय क्या है, और अनुपयोगी ज्वाइनिंग समय का उपचार कैसे किया जाता है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "रणनीतिक दिशानिर्देश",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत"
+        "अधिकतम 10 दिन; अनुपयोगी ज्वाइनिंग समय जब्त हो जाता है।",
+        "अधिकतम 15 दिन; अनुपयोगी ज्वाइनिंग समय अर्जित अवकाश खाते में जमा किया जाता है।",
+        "अधिकतम 20 दिन; अनुपयोगी ज्वाइनिंग समय अर्ध-वेतन अवकाश में परिवर्तित हो जाता है।",
+        "अधिकतम 15 दिन; अनुपयोगी ज्वाइनिंग समय जब्त हो जाता है।"
       ],
       "option_labels": [
         "A",
@@ -414,29 +414,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Fundamental and Supplementary Rules FR and SR",
+      "source": "Supplementary Rules (SR), Rules 114 and 117; Central Civil Services (Joining Time) Rules.",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding I, II and IV, which of the following is correct?",
+      "question_english": "What is the maximum joining time admissible to a government servant transferred to a station more than 1000 kilometers away, and how is unutilized joining time treated?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "Strategic guidelines",
-        "Operational criteria",
-        "General principles"
+        "Maximum 10 days; unutilized joining time is forfeited.",
+        "Maximum 15 days; unutilized joining time is credited to earned leave account.",
+        "Maximum 20 days; unutilized joining time is converted to half-pay leave.",
+        "Maximum 15 days; unutilized joining time is forfeited."
       ],
-      "correct_answer": "d",
-      "explanation_english": "Joining time enables government servants to join a new post at the same or a different station in public interest. Maximum joining time is 15 days for distances exceeding 1000 kilometers. Unutilized joining time can be credited to earned leave rather than forfeited, and joining time is not admissible for voluntary transfer requests.",
-      "explanation_hindi": "सही उत्तर (d) है।joining time सरकारी कर्मचारियों को सार्वजनिक हित में एक नए पद पर उसी या किसी अन्य स्थान पर शामिल होने की अनुमति देता है। 1000 किलोमीटर से अधिक की दूरी के लिए अधिकतम joining time 15 दिन है। अप्रयुक्त joining time को अर्जित अवकाश में श्रेय दिया जा सकता है, न कि जब्त किया जा सकता है, और स्वैच्छिक स्थानांतरण अनुरोधों के लिए joining time स्वीकार्य नहीं है।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct. Under SR 114, the maximum joining time for distances exceeding 1000 km is 15 days. As per SR 117, any unutilized portion of joining time is credited to the government servant's earned leave account, not forfeited. Option (a) understates the maximum limit and misstates the treatment. Option (c) overstates the limit and cites an incorrect leave conversion. Option (d) states the correct maximum limit but incorrectly states that unutilized time is forfeited.",
+      "explanation_hindi": "विकल्प (ख) सही है। पूरक नियम 114 के तहत, 1000 किमी से अधिक दूरी के लिए अधिकतम ज्वाइनिंग समय 15 दिन है। पूरक नियम 117 के अनुसार, ज्वाइनिंग समय के किसी भी अनुपयोगी भाग को सरकारी सेवक के अर्जित अवकाश खाते में जमा किया जाता है, जब्त नहीं किया जाता। विकल्प (क) अधिकतम सीमा को कम बताता है और उपचार को गलत बताता है। विकल्प (ग) सीमा को बढ़ा-चढ़ाकर बताता है और गलत अवकाश रूपांतरण का हवाला देता है। विकल्प (घ) सही अधिकतम सीमा बताता है लेकिन गलत तरीके से बताता है कि अनुपयोगी समय जब्त हो जाता है। सही उत्तर (b) है।",
       "topic": "Fundamental and Supplementary Rules FR and SR",
       "difficulty": "medium",
-      "key_facts": [
-        "Joining time is a provision for government servants to transition to new posts.",
-        "Maximum joining time is 15 days for distances over 1000 kilometers.",
-        "Unutilized joining time can be credited to earned leave.",
-        "Printed answer key: (D) General principles"
-      ],
+      "key_facts": "Printed answer key: (B) — SR 114: Max joining time 15 days for distance >1000 km; SR 117: Unutilized joining time credited to earned leave.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "07cb70c1-f3c9-4d24-a341-0d7e2658fc90",

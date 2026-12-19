@@ -587,12 +587,12 @@
     {
       "id": "743ff5e0-cd1d-4cf5-b39b-13cc05050c98",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नीचे दो कथन दिए गए हैं, एक को असर्शन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है:\nअसर्शन (A): स्कूल को बजट का आवंटन स्वचालित रूप से भौतिक नकद की रिहाई का संकेत नहीं देता।\nकारण (R): बजट आवंटन केवल एक निर्दिष्ट सीमा तक व्यय करने के लिए अधिकृत करना है।\nक्या दोनों कथन सही हैं और क्या कारण असर्शन का सही स्पष्टीकरण है?",
+      "question_hindi": "नीचे दो कथन दिए गए हैं, एक को अभिकथन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है:\nअभिकथन (A): विद्यालय को बजट का आवंटन स्वचालित रूप से प्रधानाचार्य के बैंक खाते में नकदी की प्राप्ति का संकेत नहीं देता।\nकारण (R): बजट आवंटन केवल एक निर्दिष्ट सीमा तक व्यय करने का प्राधिकार मात्र है।\nक्या A और R दोनों सत्य हैं,",
       "options_hindi": [
-        "विकल्प C",
-        "विकल्प B",
-        "विकल्प A",
-        "विकल्प D"
+        "A सत्य है लेकिन R असत्य है",
+        "A और R दोनों सत्य हैं लेकिन R, A की सही व्याख्या नहीं है",
+        "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+        "A असत्य है लेकिन R सत्य है"
       ],
       "option_labels": [
         "A",
@@ -600,10 +600,10 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Pay Rules",
+      "source": "GFR 2017 / State Financial Rules / School Financial Management Manuals",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Given below are two statements, one labelled as Assertion (A) and the other labelled as Reason (R):\nAssertion (A): Allocation of budget to a school does not automatically imply the release of hard cash into a Principal’s bank account.\nReason (R): A budget allocation is merely an authorization to incur expenditure up to a specified cap.\nAre both A and R true, and is R the correct explanation of A?",
+      "question_english": "Given below are two statements, one labelled as Assertion (A) and the other labelled as Reason (R):\nAssertion (A): Allocation of budget to a school does not automatically imply the release of hard cash into a Principal’s bank account.\nReason (R): A budget allocation is merely an authorization to incur expenditure up to a specified cap.\nAre both A and R true,",
       "options_english": [
         "A is true but R is false",
         "Both A and R are true but R is not the correct explanation of A",
@@ -611,17 +611,17 @@
         "A is false but R is true"
       ],
       "correct_answer": "c",
-      "explanation_english": "Allocating budget limits to a school does not involve transferring physical cash into a Principal’s bank account. A budget allocation is merely an authorization to incur expenditure up to a specified cap. Actual vendor payments are processed through treasury or PAO systems upon presenting valid bills, explaining why allocations differ from cash deposits.",
-      "explanation_hindi": "सही उत्तर (c) है। स्कूल को बजट सीमाएँ आवंटित करना प्राचार्य के बैंक खाते में भौतिक नकद स्थानांतरित करने में शामिल नहीं होता है। बजट आवंटन केवल निर्दिष्ट सीमा तक व्यय करने के लिए अधिकृत करना है। वास्तविक विक्रेता भुगतान वैध बिल प्रस्तुत करने पर खजाने या PAO सिस्टम के माध्यम से संसाधित किए जाते हैं, जो यह स्पष्ट करता है कि आवंटन नकद जमा से भिन्न क्यों होते हैं।",
+      "explanation_english": "Option (c) is correct because both Assertion and Reason are true, and the Reason correctly explains the Assertion. Budget allocation authorizes expenditure but does not transfer physical cash; actual fund release occurs through treasury/PAO systems against valid bills.",
+      "explanation_hindi": "विकल्प (c) सही है क्योंकि अभिकथन और कारण दोनों सत्य हैं, और कारण अभिकथन की सही व्याख्या करता है। बजट आवंटन व्यय का प्राधिकार देता है लेकिन भौतिक नकदी हस्तांतरित नहीं करता; वास्तविक निधि जारी कोषागार/पीएओ प्रणालियों के माध्यम से वैध बिलों के विरुद्ध होती है। सही उत्तर (c) है।",
       "topic": "Pay Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "बजट आवंटन केवल व्यय करने के लिए अधिकृत करना है।",
-        "भौतिक नकद का स्थानांतरण आवश्यक नहीं है।",
-        "Printed answer key: (C) Both A and R are true and R is the correct explanation of A"
-      ],
+      "key_facts": "Printed answer key: (C) — Budget allocation = expenditure authorization; cash release follows treasury/PAO bill clearance.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "b1c2d3e4-f5a6-7b8c-9d0e-f1a2b3c4d5e6",

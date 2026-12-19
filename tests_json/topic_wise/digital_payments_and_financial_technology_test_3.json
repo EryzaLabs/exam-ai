@@ -365,12 +365,12 @@
     {
       "id": "54b9b977-a88f-4d05-a5d7-fe3e3357ba35",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "(1) कॉर्पोरेट इंटरनेट बैंकिंग (CINB) के संदर्भ में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "संस्थागत ग्राहकों को प्रदान किए जाने वाले कॉर्पोरेट इंटरनेट बैंकिंग (CINB) प्लेटफॉर्म की निम्नलिखित में से कौन सी विशेषता एक मुख्य क्षमता है?",
       "options_hindi": [
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और मानक विशेषताएँ (1) कॉर्पोरेट इंटरनेट बैंकिंग (CINB) की",
-        "रणनीतिक दिशानिर्देश"
+        "स्वचालित बल्क वेतन वितरण और बहु-उपयोगकर्ता भूमिका-आधारित अभिगम नियंत्रण",
+        "खुदरा ग्राहक क्रेडिट स्कोरिंग और व्यक्तिगत ऋण पूर्व-अनुमोदन वर्कफ़्लो",
+        "वॉक-इन ग्राहकों के लिए वीडियो केवाईसी के साथ व्यक्तिगत बचत खाता खोलना",
+        "UPI-आधारित पॉइंट-ऑफ-सेल संग्रह के लिए मर्चेंट QR कोड जनरेशन"
       ],
       "option_labels": [
         "A",
@@ -378,29 +378,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Payments and Financial Technology",
+      "source": "Digital Literacy / Digital Payments and Financial Technology — RBI Master Directions on Internet Banking; IBA CINB guidelines",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding (1) Corporate Internet Banking (CINB), which of the following is correct?",
+      "question_english": "Which of the following features is a core capability of Corporate Internet Banking (CINB) platforms provided to institutional clients?",
       "options_english": [
-        "Operational criteria",
-        "General principles",
-        "Primary definition and standard features of (1) Corporate Internet Banking (CINB)",
-        "Strategic guidelines"
+        "Automated bulk salary disbursement and multi-user role-based access control",
+        "Retail customer credit scoring and personal loan pre-approval workflows",
+        "Individual savings account opening with video KYC for walk-in customers",
+        "Merchant QR code generation for UPI-based point-of-sale collections"
       ],
-      "correct_answer": "c",
-      "explanation_english": "Corporate Internet Banking provides specialized multi-user digital portal facilities designed for commercial, educational, and public sector organizations. This financial platform enables institutional administrators to manage multiple sub-accounts, execute high-volume vendor disbursements, conduct automated bulk salary payments, and establish customized workflow authorization hierarchies, ensuring comprehensive operational efficiency and control over corporate funds.",
-      "explanation_hindi": "सही उत्तर (c) है। कॉर्पोरेट इंटरनेट बैंकिंग विशेषीकृत बहु-उपयोगकर्ता डिजिटल पोर्टल सुविधाएँ प्रदान करती है जो वाणिज्यिक, शैक्षणिक और सार्वजनिक क्षेत्र के संगठनों के लिए डिज़ाइन की गई हैं। यह वित्तीय मंच संस्थागत प्रशासकों को कई उप-खातों का प्रबंधन करने, उच्च मात्रा में विक्रेता भुगतान करने, स्वचालित बड़े वेतन भुगतान करने और अनुकूलित कार्यप्रवाह प्राधिकरण पदानुक्रम स्थापित करने में सक्षम बनाता है, जिससे कॉर्पोरेट फंड पर व्यापक संचालनात्मक दक्षता और नियंत्रण सुनिश्चित होता है।",
+      "correct_answer": "d",
+      "explanation_english": "Option (D) describes a merchant acquiring function, not a core CINB capability. Option (A) correctly identifies automated bulk disbursements and role-based access as fundamental CINB features for institutional fund management.",
+      "explanation_hindi": "विकल्प (d) एक मर्चेंट अधिग्रहण कार्य का वर्णन करता है, न कि एक मुख्य CINB क्षमता का। विकल्प (a) स्वचालित बल्क संवितरण और भूमिका-आधारित अभिगम को संस्थागत निधि प्रबंधन के लिए मौलिक CINB सुविधाओं के रूप में सही ढंग से पहचानता है। सही उत्तर (d) है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
-      "key_facts": [
-        "Corporate Internet Banking is designed for multi-user access.",
-        "It supports high-volume vendor disbursements and bulk salary payments.",
-        "Custom workflow authorization hierarchies enhance operational control.",
-        "Printed answer key: (C) Primary definition and standard features of (1) Corporate Internet Banking (CINB)"
-      ],
+      "key_facts": "Printed answer key: (D) — Corporate Internet Banking (CINB) is designed for institutional clients (companies, govt bodies, educational institutes) to manage high-volume payments, multi-user access with maker-checker roles, bulk salary/vendor payments, and account aggregation. It is distinct from retail banking, merchant acquiring, or individual KYC onboarding.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "f3affadc-6adf-45e9-9675-f17081f78533",

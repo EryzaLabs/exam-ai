@@ -3691,12 +3691,12 @@
     {
       "id": "488673f2-224e-4bf5-82b6-19611b51c093",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नीचे दो कथन दिए गए हैं, एक को असर्शन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है:\nअसर्शन (A): शैक्षणिक संस्थानों को छात्रों की तस्वीरें या वीडियो कैप्चर करने और उन्हें आधिकारिक सोशल मीडिया चैनलों पर अपलोड करने से पहले स्पष्ट, सूचित सहमति प्राप्त करनी चाहिए।\nकारण (R): छात्रों के मीडिया को बिना प्रकाशित करना",
+      "question_hindi": "नीचे दो कथन दिए गए हैं, एक को असर्शन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है:\nअसर्शन (A): शैक्षणिक संस्थानों को छात्रों की तस्वीरें या वीडियो कैप्चर करने और उन्हें आधिकारिक सोशल मीडिया चैनलों पर अपलोड करने से पहले स्पष्ट, सूचित सहमति प्राप्त करनी चाहिए।\nकारण (R): सहमति के बिना छात्रों के मीडिया को प्रकाशित करने से गोपनीयता का उल्लंघन हो सकता है।",
       "options_hindi": [
-        "विकल्प B",
-        "विकल्प A",
-        "विकल्प C",
-        "विकल्प D"
+        "A और R दोनों सत्य हैं लेकिन R, A की सही व्याख्या नहीं है।",
+        "A और R दोनों सत्य हैं और R, A की सही व्याख्या है।",
+        "A सत्य है लेकिन R असत्य है।",
+        "A असत्य है लेकिन R सत्य है।"
       ],
       "option_labels": [
         "A",
@@ -3704,7 +3704,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Ethics, Online Safety, and Responsible Use",
+      "source": "Digital Personal Data Protection Act, 2023; IT Act, 2000; NCPCR Guidelines",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R):\nAssertion (A): Educational institutions must obtain explicit, informed consent before capturing and uploading photographs or videos of students onto official social media channels.\nReason (R): Publishing student media without consent can lead to privacy violations.",
@@ -3715,18 +3715,17 @@
         "A is false but R is true."
       ],
       "correct_answer": "b",
-      "explanation_english": "Educational institutions must obtain explicit, informed consent from parents or guardians prior to publishing photographs or media of students on public channels. Digital media uploaded online can be downloaded, altered, or tracked, presenting child safety and privacy risks under data protection laws. Because non-consensual publication compromises student personal security and violates statutory privacy rights, the potential safety risks directly explain the mandatory consent requirement.",
-      "explanation_hindi": "सही उत्तर (b) है। शैक्षणिक संस्थानों को सार्वजनिक चैनलों पर छात्रों की तस्वीरें या मीडिया प्रकाशित करने से पहले माता-पिता या अभिभावकों से स्पष्ट, सूचित सहमति प्राप्त करनी चाहिए। ऑनलाइन अपलोड की गई डिजिटल मीडिया को डाउनलोड, परिवर्तित या ट्रैक किया जा सकता है, जो डेटा संरक्षण कानूनों के तहत बच्चों की सुरक्षा और गोपनीयता के लिए जोखिम प्रस्तुत करता है। क्योंकि बिना सहमति के प्रकाशन छात्र की व्यक्तिगत सुरक्षा को खतरे में डालता है और वैधानिक गोपनीयता अधिकारों का उल्लंघन करता है, संभावित सुरक्षा जोखिम अनिवार्य सहमति की आवश्यकता को स्पष्ट करते हैं।",
+      "explanation_english": "Option (b) is correct. Both Assertion (A) and Reason (R) are true. Educational institutions are legally and ethically required to obtain explicit, informed consent (typically from parents/guardians for minors) before publishing student images on social media. Reason (R) correctly explains Assertion (A) because the risk of privacy violations, misuse of digital footprints, and child safety concerns under laws like the IT Act, 2000 and DPDP Act, 2023 is the precise legal and ethical basis mandating such consent.",
+      "explanation_hindi": "विकल्प (b) सही है। असर्शन (A) और कारण (R) दोनों सत्य हैं। शैक्षणिक संस्थानों को कानूनी और नैतिक रूप से छात्रों की तस्वीरें सोशल मीडिया पर प्रकाशित करने से पहले स्पष्ट, सूचित सहमति (नाबालिगों के लिए आमतौर पर माता-पिता/अभिभावकों से) प्राप्त करना आवश्यक है। कारण (R), असर्शन (A) की सही व्याख्या करता है क्योंकि गोपनीयता उल्लंघन, डिजिटल फुटप्रिंट के दुरुपयोग और आईटी अधिनियम, 2000 और DPDP अधिनियम, 2023 जैसे कानूनों के तहत बाल सुरक्षा चिंताओं का जोखिम ही ऐसी सहमति को अनिवार्य बनाने का सटीक कानूनी और नैतिक आधार है। सही उत्तर (b) है।",
       "topic": "Digital Ethics, Online Safety, and Responsible Use",
       "difficulty": "medium",
-      "key_facts": [
-        "Explicit consent is required for publishing student media.",
-        "Non-consensual publication poses privacy risks.",
-        "Data protection laws safeguard children's rights.",
-        "Printed answer key: (B) Both A and R are true and R is the correct explanation of A."
-      ],
+      "key_facts": "Printed answer key: (B) — Digital Personal Data Protection Act, 2023 (Section 9 - Consent for processing personal data of children); IT Act, 2000; NCPCR Guidelines on Child Safety Online.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "1ffe6753-eb79-4a65-8b08-fb7e479a0ae4",

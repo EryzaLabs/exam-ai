@@ -362,12 +362,12 @@
     {
       "id": "d95244fa-5871-4654-bd93-39747a82c587",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "दस्तावेज़ निर्माण और समीक्षा संपादन को पूरा करें",
+      "question_hindi": "वर्ड प्रोसेसर में कौन सी सुविधा उपयोगकर्ता को लागू शीर्षक शैलियों के आधार पर किसी दस्तावेज़ का संरचित अवलोकन स्वचालित रूप से उत्पन्न करने की अनुमति देती है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प डी",
-        "विकल्प सी",
-        "विकल्प बी"
+        "मेल मर्ज",
+        "विषय सूची",
+        "परिवर्तन ट्रैक करें",
+        "दस्तावेज़ निरीक्षक"
       ],
       "option_labels": [
         "A",
@@ -375,29 +375,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Word Processing and Spreadsheet Applications",
+      "source": "Digital Literacy / Office Automation Standard Syllabus",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Complete document creation and review edits.",
+      "question_english": "Which feature in a word processor allows a user to automatically generate a structured overview of a document based on applied heading styles?",
       "options_english": [
-        "विकल्प ए",
-        "विकल्प डी",
-        "विकल्प सी",
-        "To create, edit, format, and save text-based Streamlines administrative efficiency and communication."
+        "Mail Merge",
+        "Table of Contents",
+        "Track Changes",
+        "Document Inspector"
       ],
       "correct_answer": "d",
-      "explanation_english": "Word processing software is specifically designed to facilitate the creation, editing, formatting, and saving of textual material in professional office environments. These applications offer comprehensive utilities for typography management, layout design, document structure configuration, and digital storage. By streamlining document preparation processes, word processors enhance administrative efficiency, enable standardized organizational communication, and maintain consistent output quality across routine correspondence, reports, circulars, and institutional documentation.",
-      "explanation_hindi": "सही उत्तर (d) है। शब्द प्रसंस्करण सॉफ़्टवेयर विशेष रूप से पेशेवर कार्यालय वातावरण में पाठ्य सामग्री के निर्माण, संपादन, प्रारूपण और सहेजने की सुविधा के लिए डिज़ाइन किया गया है। ये अनुप्रयोग टाइपोग्राफी प्रबंधन, लेआउट डिज़ाइन, दस्तावेज़ संरचना कॉन्फ़िगरेशन और डिजिटल भंडारण के लिए व्यापक उपयोगिताएँ प्रदान करते हैं। दस्तावेज़ तैयारी प्रक्रियाओं को सरल बनाकर, शब्द प्रसंस्करण उपकरण प्रशासनिक दक्षता को बढ़ाते हैं, मानकीकृत संगठनात्मक संचार को सक्षम करते हैं, और नियमित पत्राचार, रिपोर्ट, परिपत्र और संस्थागत दस्तावेज़ों में निरंतर आउटपुट गुणवत्ता बनाए रखते हैं।",
+      "explanation_english": "Option (d) is correct. The Document Inspector feature in word processors like Microsoft Word is used to check for hidden metadata, personal information, and other content before sharing a document. Option (a) Mail Merge is for creating multiple documents from a template and data source. Option (b) Table of Contents generates a structured overview based on heading styles. Option (c) Track Changes records edits made by collaborators.",
+      "explanation_hindi": "विकल्प (d) सही है। वर्ड प्रोसेसर में दस्तावेज़ निरीक्षक सुविधा का उपयोग किसी दस्तावेज़ को साझा करने से पहले छिपे मेटाडेटा, व्यक्तिगत जानकारी और अन्य सामग्री की जांच के लिए किया जाता है। विकल्प (a) मेल मर्ज टेम्पलेट और डेटा स्रोत से एकाधिक दस्तावेज़ बनाने के लिए है। विकल्प (b) विषय सूची शीर्षक शैलियों के आधार पर एक संरचित अवलोकन उत्पन्न करती है। विकल्प (c) परिवर्तन ट्रैक करें सहयोगियों द्वारा किए गए संपादनों को रिकॉर्ड करता है। सही उत्तर (d) है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
-      "key_facts": [
-        "Word processing software enhances document creation and management.",
-        "It offers utilities for formatting, editing, and saving text.",
-        "Printed answer key: (D) To create, edit, format, and save text-based",
-        "Streamlines administrative efficiency and communication."
-      ],
+      "key_facts": "Printed answer key: (D) — Document Inspector checks for hidden data; Table of Contents auto-generates from heading styles; Mail Merge creates bulk letters; Track Changes logs edits.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "6cfb2363-3fb7-4f15-9650-876c804a08e3",

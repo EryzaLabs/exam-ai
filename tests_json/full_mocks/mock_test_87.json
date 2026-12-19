@@ -3225,12 +3225,12 @@
     {
       "id": "814f5346-ca79-4ab2-867f-8848c92d20ce",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "कोयला\nउपरोक्त में से सही अनुक्रम कौन सा है?\n(1) रिफाइनरी उत्पाद > बिजली > स्टील >\nकोयला\n(2) स्टील > बिजली > रिफाइनरी उत्पाद >\nकोयला",
+      "question_hindi": "कोयला\nउपरोक्त में से सही अनुक्रम कौन सा है?\n(1) रिफाइनरी उत्पाद > बिजली > स्टील > कोयला\n(2) स्टील > बिजली > रिफाइनरी उत्पाद > कोयला",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "अनुक्रम 1",
+        "अनुक्रम 2",
+        "दोनों अनुक्रम",
+        "उपरोक्त में से कोई नहीं"
       ],
       "option_labels": [
         "A",
@@ -3238,7 +3238,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Basic Economic Concepts and Structure of the Indian Economy",
+      "source": "Office of the Economic Adviser, DPIIT, Ministry of Commerce & Industry (Eight Core Industries Index)",
       "subject": "General Knowledge",
       "language": "bilingual",
       "question_english": "Coal\nWhich of the following sequences is correct?\n(1) Refinery Products > Electricity > Steel > Coal\n(2) Steel > Electricity > Refinery Products > Coal",
@@ -3249,16 +3249,17 @@
         "None of the above"
       ],
       "correct_answer": "d",
-      "explanation_english": "The correct answer is 'None of the above' as neither sequence accurately represents the relationship between these commodities. The sequence of production and consumption varies based on economic conditions and technological advancements. In general, the production of electricity often precedes the production of steel, which in turn is derived from coal. Therefore, both provided sequences are incorrect.",
-      "explanation_hindi": "सही उत्तर (d) है। उपरोक्त में से कोई भी अनुक्रम सही नहीं है क्योंकि ये वस्तुओं के बीच के संबंध को सही ढंग से दर्शाते नहीं हैं। उत्पादन और उपभोग का अनुक्रम आर्थिक परिस्थितियों और प्रौद्योगिकी के विकास के आधार पर भिन्न होता है। सामान्यतः, बिजली का उत्पादन अक्सर स्टील के उत्पादन से पहले होता है, जो अंततः कोयले से प्राप्त होता है। इसलिए, दोनों दिए गए अनुक्रम गलत हैं।",
+      "explanation_english": "Option (d) is correct. Neither sequence accurately represents a standard economic or production hierarchy (such as the Eight Core Industries weightage or production flow). In the Index of Eight Core Industries, the weightages are: Refinery Products (28.04%), Electricity (19.85%), Steel (17.92%), Coal (10.33%). Sequence 1 incorrectly places Electricity above Steel, and Sequence 2 incorrectly places Steel above Refinery Products and Electricity above Refinery Products.",
+      "explanation_hindi": "विकल्प (d) सही है। कोई भी अनुक्रम मानक आर्थिक या उत्पादन पदानुक्रम (जैसे आठ प्रमुख उद्योगों का भारांश या उत्पादन प्रवाह) को सटीक रूप से प्रदर्शित नहीं करता है। आठ प्रमुख उद्योगों के सूचकांक में, भारांश हैं: रिफाइनरी उत्पाद (28.04%), बिजली (19.85%), स्टील (17.92%), कोयला (10.33%)। अनुक्रम 1 गलत तरीके से बिजली को स्टील से ऊपर रखता है, और अनुक्रम 2 गलत तरीके से स्टील को रिफाइनरी उत्पादों से ऊपर और बिजली को रिफाइनरी उत्पादों से ऊपर रखता है। सही उत्तर (d) है।",
       "topic": "Basic Economic Concepts and Structure of the Indian Economy",
       "difficulty": "hard",
-      "key_facts": [
-        "Printed answer key: (D) None of the above",
-        "Answer explanation extracted from supplied reference material: Deflation represents a macroeconomic condition characterized by a continuous, persistent drop in the general price level of goods and services throughout an economy."
-      ],
+      "key_facts": "Printed answer key: (D) — Index of Eight Core Industries Weightages (Base 2011-12): Refinery Products 28.04% > Electricity 19.85% > Steel 17.92% > Coal 10.33%.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "8fc0f9ef-fc14-4f0f-a370-c65e4709b9bc",

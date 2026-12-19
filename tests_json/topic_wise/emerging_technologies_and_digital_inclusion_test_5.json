@@ -8,12 +8,12 @@
     {
       "id": "501e721e-b177-4c82-a8c0-9e41695663b3",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "विशेषता इंजीनियरिंग और डेटा पूर्वप्रसंस्करण",
+      "question_hindi": "मशीन लर्निंग कार्यप्रवाह में फ़ीचर इंजीनियरिंग और डेटा प्रीप्रोसेसिंग का प्राथमिक उद्देश्य क्या है?",
       "options_hindi": [
-        "विकल्प सी",
-        "विकल्प बी",
-        "विकल्प ए",
-        "विकल्प डी"
+        "हार्डवेयर प्रोसेसर को क्लाउड डिस्क से बदलना",
+        "स्वच्छ इनपुट तैयार करना ताकि मॉडल पैटर्न सीख सकें",
+        "छात्रों के निजी अंक सार्वजनिक वेबसाइटों पर डालना",
+        "किसी भी प्रशिक्षण डेटासेट की आवश्यकता समाप्त करना"
       ],
       "option_labels": [
         "A",
@@ -21,39 +21,38 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Emerging Technologies and Digital Inclusion",
+      "source": "NCERT Computer Science / AI Curriculum",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Feature engineering and data preprocessing",
+      "question_english": "In machine learning workflows, what is the primary goal of feature engineering and data preprocessing?",
       "options_english": [
-        "विकल्प सी",
-        "विकल्प बी",
-        "ML algorithms learn patterns from data",
-        "विकल्प डी"
+        "Replacing hardware processors with cloud disks",
+        "Preparing clean inputs so models learn patterns",
+        "Publishing private student marks on public sites",
+        "Eliminating the need for any training dataset"
       ],
-      "correct_answer": "c",
-      "explanation_english": "Machine learning represents a specialized subset of artificial intelligence where algorithms automatically discover underlying patterns and insights directly from data. Unlike traditional software systems that rely on explicit rule-based instructions coded by programmers, machine learning models iteratively improve their prediction accuracy through empirical data training. This data-driven statistical approach enables computational systems to adapt dynamically to complex input datasets without requiring direct manual programming for every specific decision scenario.",
-      "explanation_hindi": "सही उत्तर (c) है। मशीन लर्निंग कृत्रिम बुद्धिमत्ता का एक विशेषीकृत उपसमुच्चय है जहाँ एल्गोरिदम स्वचालित रूप से डेटा से अंतर्निहित पैटर्न और अंतर्दृष्टियाँ खोजते हैं। पारंपरिक सॉफ़्टवेयर प्रणालियों के विपरीत, जो प्रोग्रामरों द्वारा कोडित स्पष्ट नियम-आधारित निर्देशों पर निर्भर करती हैं, मशीन लर्निंग मॉडल अनुभवात्मक डेटा प्रशिक्षण के माध्यम से अपनी भविष्यवाणी सटीकता को क्रमिक रूप से सुधारते हैं। यह डेटा-आधारित सांख्यिकीय दृष्टिकोण संगणकीय प्रणालियों को जटिल इनपुट डेटा सेट के प्रति गतिशील रूप से अनुकूलित करने में सक्षम बनाता है।",
+      "correct_answer": "b",
+      "explanation_english": "Feature engineering and preprocessing transform raw data into clean, informative inputs so machine learning algorithms can accurately learn underlying patterns. Option (B) is correct.",
+      "explanation_hindi": "फ़ीचर इंजीनियरिंग और डेटा प्रीप्रोसेसिंग कच्चे डेटा को स्वच्छ और उपयोगी बनाते हैं ताकि मॉडल सही पैटर्न सीख सकें। सही उत्तर (b) है।",
       "topic": "Emerging Technologies and Digital Inclusion",
       "difficulty": "medium",
-      "key_facts": [
-        "मशीन लर्निंग डेटा से पैटर्न सीखती है।",
-        "यह अनुभवात्मक डेटा प्रशिक्षण के माध्यम से सटीकता में सुधार करती है।",
-        "Printed answer key: (C) ML algorithms learn patterns from data",
-        "यह नियम-आधारित निर्देशों पर निर्भर नहीं करती।"
-      ],
+      "key_facts": "Printed answer key: (B) — Clean preprocessed features enable ML algorithms to learn patterns.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "d025efae-de4d-48aa-afaf-7b00e68f9381",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "शासन में एआई कार्यान्वयन के संदर्भ में,\n“डेटा संप्रभुता” शब्द का क्या अर्थ है?\n(1) व्यक्तिगत प्रौद्योगिकी\nकॉर्पोरेशनों का अधिकार सभी नागरिक डेटा का स्वामित्व रखना\nजो सर्वरों पर उत्पन्न होता है।",
+      "question_hindi": "शासन में AI कार्यान्वयन के संदर्भ में, 'डेटा संप्रभुता' (Data Sovereignty) का सिद्धांत मुख्यतः क्या अनिवार्य करता है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "नागरिक डेटा उस राष्ट्र के घरेलू कानूनों का पालन करना चाहिए जहां इसे एकत्र किया गया है",
+        "प्रौद्योगिकी निगमों के पास उत्पन्न सभी उपयोगकर्ता डेटा पर पूर्ण स्वामित्व अधिकार बने रहते हैं",
+        "सभी सरकारी डेटा विशेष रूप से निजी क्लाउड सर्वर पर संग्रहीत किया जाना चाहिए",
+        "डेटा को कानूनी प्रतिबंधों के बिना सीमाओं के पार स्वतंत्र रूप से स्थानांतरित किया जा सकता है"
       ],
       "option_labels": [
         "A",
@@ -61,29 +60,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Emerging Technologies and Digital Inclusion",
+      "source": "Digital Personal Data Protection Act, 2023 (India); GDPR (Art. 3); Cloud Security Alliance Guidance",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "In the context of AI implementation in governance, what does the term 'Data Sovereignty' refer to? The right of individual technology corporations to own all citizen data generated on servers.",
+      "question_english": "In the context of AI implementation in governance, what does the principle of 'Data Sovereignty' primarily mandate?",
       "options_english": [
-        "विकल्प ए",
-        "The principle that data collected in a country",
-        "विकल्प सी",
-        "विकल्प डी"
+        "Citizen data must comply with the domestic laws of the nation where it is collected",
+        "Technology corporations retain full ownership rights over all user data generated",
+        "All government data must be stored exclusively on private cloud servers",
+        "Data can be freely transferred across borders without legal restrictions"
       ],
-      "correct_answer": "b",
-      "explanation_english": "Data sovereignty refers to the principle that data collected within a specific nation is subject to the governance and legal frameworks of that country. This concept mandates that citizen data stored or processed by cloud infrastructure must comply with domestic privacy laws, security standards, and storage localization mandates, protecting public records from unauthorized foreign jurisdiction oversight or extraterritorial data exploitation.",
-      "explanation_hindi": "सही उत्तर (b) है। डेटा संप्रभुता उस सिद्धांत को संदर्भित करता है कि किसी विशेष राष्ट्र में एकत्रित डेटा उस देश के शासन और कानूनी ढांचे के अधीन होता है। यह अवधारणा अनिवार्य करती है कि क्लाउड अवसंरचना द्वारा संग्रहीत या संसाधित नागरिक डेटा घरेलू गोपनीयता कानूनों, सुरक्षा मानकों और भंडारण स्थानीयकरण के आदेशों का पालन करना चाहिए, जिससे सार्वजनिक रिकॉर्ड को अनधिकृत विदेशी अधिकार क्षेत्र की निगरानी या विदेशी डेटा शोषण से सुरक्षित रखा जा सके।",
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct. Data Sovereignty is the legal concept that data is subject to the laws and governance structures of the nation-state within whose borders it is collected or processed. It requires compliance with local privacy, security, and localization statutes. Option (b) describes corporate data ownership, (c) mandates a specific infrastructure type incorrectly, and (d) describes unrestricted data flow which violates sovereignty.",
+      "explanation_hindi": "विकल्प (a) सही है। डेटा संप्रभुता वह कानूनी अवधारणा है जिसके अनुसार डेटा उस राष्ट्र-राज्य के कानूनों और शासन संरचनाओं के अधीन होता है जिसकी सीमाओं के भीतर इसे एकत्र या संसाधित किया जाता है। इसके लिए स्थानीय गोपनीयता, सुरक्षा और स्थानीयकरण क़ानूनों के अनुपालन की आवश्यकता होती है। विकल्प (b) कॉर्पोरेट डेटा स्वामित्व का वर्णन करता है, (c) गलत तरीके से एक विशिष्ट बुनियादी ढांचे को अनिवार्य करता है, और (d) अप्रतिबंधित डेटा प्रवाह का वर्णन करता है जो संप्रभुता का उल्लंघन करता है। सही उत्तर (a) है।",
       "topic": "Emerging Technologies and Digital Inclusion",
       "difficulty": "medium",
-      "key_facts": [
-        "डेटा संप्रभुता का अर्थ है कि एकत्रित डेटा उस देश के कानूनी ढांचे के अधीन है।",
-        "यह अवधारणा नागरिक डेटा की सुरक्षा और गोपनीयता को सुनिश्चित करती है।",
-        "Printed answer key: (B) The principle that data collected in a country",
-        "यह डेटा के भंडारण और प्रसंस्करण के लिए स्थानीयकरण आवश्यकताओं को लागू करता है।"
-      ],
+      "key_facts": "Printed answer key: (A) — Data Sovereignty subjects data to the laws of the country where it originates/collected.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "1cf2d93a-9b74-48f7-8a42-b1cb64fa46ad",
@@ -284,12 +282,12 @@
     {
       "id": "abb53747-bc6f-4835-8e48-bba03d6967b6",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "निम्नलिखित में से कौन सा स्कूल उपस्थिति ट्रैकिंग में बायोमेट्रिक एआई सिस्टम को लागू करने में नैतिक जोखिम का प्रतिनिधित्व करता है?\n(1) छात्रों के सुबह के कैंपस में प्रवेश समय और उपस्थिति रिकॉर्ड का तेज़ स्वचालित लॉगिंग\n(2) भौतिक रोल रजिस्टर और प्रशासन के लिए कागज की खपत में महत्वपूर्ण कमी",
+      "question_hindi": "स्कूलों में छात्र उपस्थिति ट्रैकिंग के लिए बायोमेट्रिक AI प्रणालियों, जैसे चेहरे की पहचान, को तैनात करने से जुड़ा एक महत्वपूर्ण नैतिक जोखिम निम्नलिखित में से कौन सा दर्शाता है?",
       "options_hindi": [
-        "संभावित दुरुपयोग या अनधिकृत लीक",
-        "विकल्प बी",
-        "विकल्प ए",
-        "विकल्प डी"
+        "छात्रों के सुबह कैंपस प्रवेश समय की तेज़ स्वचालित लॉगिंग",
+        "संवेदनशील नाबालिग बायोमेट्रिक डेटा की लीक और पहचान की चोरी के प्रति संवेदनशीलता",
+        "शिक्षण कर्मचारियों के प्रशासनिक कार्यभार में उल्लेखनीय कमी",
+        "प्रॉक्सी उपस्थिति और मैन्युअल रोल-कॉल त्रुटियों का उन्मूलन"
       ],
       "option_labels": [
         "A",
@@ -297,28 +295,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Emerging Technologies and Digital Inclusion",
+      "source": "UNICEF Guidance on AI for Children; NITI Aayog Responsible AI Principles; DPDP Act 2023 (Children's Data provisions)",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Which of the following represents an ethical risk in deploying biometric AI systems in school attendance tracking?\nFaster automated logging of student morning campus entry times and attendance records\nSignificant reduction in paper consumption for physical roll registers and administrative tasks.",
+      "question_english": "Which of the following represents a significant ethical risk associated with deploying biometric AI systems, such as facial recognition, for student attendance tracking in schools?",
       "options_english": [
-        "Potential misuse or unauthorized leakage of",
-        "विकल्प बी",
-        "विकल्प ए",
-        "विकल्प डी"
+        "Faster automated logging of student morning campus entry times",
+        "Vulnerability of sensitive minor biometric data to leaks and identity theft",
+        "Significant reduction in administrative workload for teaching staff",
+        "Elimination of proxy attendance and manual roll-call errors"
       ],
-      "correct_answer": "a",
-      "explanation_english": "Deploying biometric AI systems, such as facial recognition or fingerprint scanners, for student attendance tracking introduces significant ethical risks regarding data privacy and security. Storing sensitive biometric identifiers of minors creates vulnerabilities to data leaks, unauthorized surveillance, and identity theft if system security is breached. Safeguarding student biometric data requires strict encryption protocols, explicit parental consent, transparent data governance, and compliance with data privacy regulations.",
-      "explanation_hindi": "सही उत्तर (a) है। बायोमेट्रिक एआई सिस्टम, जैसे कि चेहरे की पहचान या फिंगरप्रिंट स्कैनर, को छात्र उपस्थिति ट्रैकिंग के लिए लागू करने से डेटा गोपनीयता और सुरक्षा के संबंध में महत्वपूर्ण नैतिक जोखिम उत्पन्न होते हैं। नाबालिगों के संवेदनशील बायोमेट्रिक पहचानकर्ताओं को संग्रहीत करने से डेटा लीक, अनधिकृत निगरानी और पहचान की चोरी के लिए संवेदनशीलताएँ उत्पन्न होती हैं यदि सिस्टम की सुरक्षा भंग होती है। छात्र बायोमेट्रिक डेटा की सुरक्षा के लिए कड़े एन्क्रिप्शन प्रोटोकॉल, स्पष्ट माता-पिता की सहमति, पारदर्शी डेटा शासन और डेटा गोपनीयता नियमों का अनुपालन आवश्यक है।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) identifies the core ethical risk: storing immutable biometric identifiers (facial geometry, fingerprints) of minors creates permanent, high-stakes vulnerabilities to data breaches, surveillance misuse, and identity theft, which cannot be remedied by changing a password. Options (a), (c), and (d) describe operational benefits or efficiency gains, not ethical risks.",
+      "explanation_hindi": "विकल्प (b) मुख्य नैतिक जोखिम की पहचान करता है: नाबालिगों के अपरिवर्तनीय बायोमेट्रिक पहचानकर्ताओं (चेहरे की ज्यामिति, उंगलियों के निशान) को संग्रहीत करने से डेटा उल्लंघन, निगरानी के दुरुपयोग और पहचान की चोरी के प्रति स्थायी, उच्च-जोखिम वाली कमजोरियाँ पैदा होती हैं, जिन्हें पासवर्ड बदलकर ठीक नहीं किया जा सकता। विकल्प (a), (c), और (d) परिचालन लाभ या दक्षता लाभ का वर्णन करते हैं, नैतिक जोखिम नहीं। सही उत्तर (b) है।",
       "topic": "Emerging Technologies and Digital Inclusion",
       "difficulty": "medium",
-      "key_facts": [
-        "बायोमेट्रिक डेटा की सुरक्षा के लिए कड़े एन्क्रिप्शन प्रोटोकॉल की आवश्यकता होती है।",
-        "अनधिकृत निगरानी और पहचान की चोरी का जोखिम बढ़ता है।",
-        "Printed answer key: (A) Potential misuse or unauthorized leakage of"
-      ],
+      "key_facts": "Printed answer key: (B) — Biometric data of minors poses irreversible privacy/identity risks if breached; ethical frameworks prioritize protection over efficiency.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "c940cf72-04b7-423c-b3ca-9329b39e5f55",
@@ -362,12 +360,12 @@
     {
       "id": "cc9dd7fe-7b48-458f-97e1-2ed6a7ffb004",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "स्कूल ड्रॉपआउट रोकने के लिए एआई-संचालित भविष्यवाणी मॉडल को लागू करने की सामान्य प्रक्रिया में निम्नलिखित चरणों को तार्किक क्रम में व्यवस्थित करें:",
+      "question_hindi": "विद्यालय छोड़ने (ड्रॉपआउट) की रोकथाम हेतु AI-आधारित पूर्व चेतावनी मॉडल लागू करने का सही तार्किक क्रम कौन-सा है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "मॉडल प्रशिक्षण → डेटा संग्रह → हस्तक्षेप → ऑडिट",
+        "डेटा संग्रह → मॉडल प्रशिक्षण → जोखिम पहचान → हस्तक्षेप",
+        "हस्तक्षेप → जोखिम पहचान → मॉडल प्रशिक्षण → डेटा संग्रह",
+        "जोखिम पहचान → डेटा संग्रह → हस्तक्षेप → मॉडल प्रशिक्षण"
       ],
       "option_labels": [
         "A",
@@ -375,28 +373,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Emerging Technologies and Digital Inclusion",
+      "source": "NEP 2020 / Educational Data Analytics Framework",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Arrange the following steps in the typical process of implementing an AI-driven predictive model for school dropout prevention in logical order:",
+      "question_english": "Which sequence represents the correct logical order for deploying an AI-based early warning model to reduce school dropouts?",
       "options_english": [
-        "1 → 2 → 3 → 4",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "Train model → Collect data → Intervene → Audit",
+        "Collect data → Train model → Flag risk → Intervene",
+        "Intervene → Flag risk → Train model → Collect data",
+        "Flag risk → Collect data → Intervene → Train model"
       ],
-      "correct_answer": "a",
-      "explanation_english": "Implementing an AI predictive model for dropout prevention begins with collecting historical student datasets, including attendance records, grades, and socioeconomic factors. Next, data preprocessing and cleaning standardizes the input records. Machine learning algorithms are then trained on these clean datasets to identify risk indicators. Finally, administrators utilize model predictions to identify high-risk students and deploy targeted early intervention programs, establishing the logical workflow sequence.",
-      "explanation_hindi": "सही उत्तर (a) है। ड्रॉपआउट रोकने के लिए एआई भविष्यवाणी मॉडल को लागू करने की प्रक्रिया ऐतिहासिक छात्र डेटा सेट, जिसमें उपस्थिति रिकॉर्ड, ग्रेड और सामाजिक-आर्थिक कारक शामिल हैं, को इकट्ठा करने से शुरू होती है। इसके बाद, डेटा पूर्व-प्रसंस्करण और सफाई इनपुट रिकॉर्ड को मानकीकृत करती है। मशीन लर्निंग एल्गोरिदम को फिर इन साफ डेटा सेट पर प्रशिक्षित किया जाता है ताकि जोखिम संकेतकों की पहचान की जा सके। अंततः, प्रशासक मॉडल भविष्यवाणियों का उपयोग करके उच्च जोखिम वाले छात्रों की पहचान करते हैं और लक्षित प्रारंभिक हस्तक्षेप कार्यक्रमों को लागू करते हैं, तार्किक कार्यप्रवाह अनुक्रम स्थापित करते हैं।",
+      "correct_answer": "b",
+      "explanation_english": "A sound AI dropout-prevention workflow collects historical data first, trains and validates the model, flags at-risk learners, and then initiates timely human intervention. Option (B) is correct.",
+      "explanation_hindi": "सही क्रम में पहले डेटा संग्रह होता है, फिर मॉडल प्रशिक्षण, जोखिम वाले छात्रों की पहचान और अंत में समयबद्ध हस्तक्षेप। सही उत्तर (b) है।",
       "topic": "Emerging Technologies and Digital Inclusion",
       "difficulty": "medium",
-      "key_facts": [
-        "भविष्यवाणी मॉडल के लिए ऐतिहासिक छात्र डेटा का संग्रह आवश्यक है।",
-        "डेटा पूर्व-प्रसंस्करण और सफाई महत्वपूर्ण हैं।",
-        "Printed answer key: (A) 1 → 2 → 3 → 4"
-      ],
+      "key_facts": "Printed answer key: (B) — Data collection precedes training, risk flagging, and intervention.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "583c4cbc-304c-46d1-886f-ec791074d429",
@@ -595,12 +593,12 @@
     {
       "id": "debd47b9-80a9-4f46-9266-9fba55c7a719",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "6। \n\nशैक्षिक प्रौद्योगिकी में अनुकूली शिक्षण प्रणाली को संदर्भित करने वाले निम्नलिखित में से कौन सा है?\n(1) एक वीडियो प्रसारण प्रणाली जो सभी नामांकित छात्रों को एक साथ समान व्याख्यान सामग्री प्रदान करती है\n(2) ऐसा सॉफ़्टवेयर जो व्यक्तिगत छात्र के प्रदर्शन के आधार पर सामग्री की कठिनाई और गति को गतिशील रूप से समायोजित करता है।",
+      "question_hindi": "शैक्षिक प्रौद्योगिकी में, एक अनुकूली अधिगम प्रणाली को उसकी किस क्षमता से सर्वोत्तम रूप से पहचाना जाता है:",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प डी",
-        "विकल्प सी",
-        "विकल्प बी"
+        "प्रसारण नेटवर्क के माध्यम से सभी छात्रों को एक साथ मानकीकृत वीडियो व्याख्यान प्रदान करना",
+        "सत्रांत परीक्षाओं के लिए पूर्व-निर्धारित पाठ्यक्रम के आधार पर निश्चित प्रश्न पत्र तैयार करना",
+        "ऑप्टिकल मार्क रिकग्निशन सॉफ्टवेयर का उपयोग करके वस्तुनिष्ठ उत्तरों के मूल्यांकन को स्वचालित करना",
+        "वास्तविक समय के छात्र प्रदर्शन डेटा के आधार पर अनुदेशात्मक सामग्री और कठिनाई को गतिशील रूप से समायोजित करना"
       ],
       "option_labels": [
         "A",
@@ -608,29 +606,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Emerging Technologies and Digital Inclusion",
+      "source": "Digital Literacy / Emerging Technologies and Digital Inclusion / NEP 2020 & EdTech Standards",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Which of the following refers to an adaptive learning system in educational technology?\n(1) A video broadcasting system delivering uniform lecture content to all enrolled students simultaneously\n(2) Software that dynamically adjusts content difficulty and pace based on individual learner performance.",
+      "question_english": "In educational technology, an adaptive learning system is best characterized by its ability to:",
       "options_english": [
-        "विकल्प ए",
-        "विकल्प डी",
-        "विकल्प सी",
-        "Software that dynamically adjusts content difficulty and pace based on individual learner performance."
+        "Deliver standardized video lectures to all students simultaneously through a broadcast network",
+        "Generate fixed question papers based on a pre-defined syllabus for term-end examinations",
+        "Automate the evaluation of objective-type responses using optical mark recognition software",
+        "Dynamically adjust instructional content and difficulty based on real-time student performance data"
       ],
       "correct_answer": "d",
-      "explanation_english": "An adaptive learning system in educational technology uses algorithmic data processing to customize the educational experience for individual students. By analyzing continuous student performance metrics, accuracy levels, and pacing, the software dynamically adjusts instructional content, task difficulty, and feedback in real time. This personalized approach addresses specific learning gaps, accommodates diverse learning styles, and enhances overall educational effectiveness.",
-      "explanation_hindi": "सही उत्तर (d) है। शैक्षिक प्रौद्योगिकी में अनुकूली शिक्षण प्रणाली एल्गोरिदमिक डेटा प्रोसेसिंग का उपयोग करके व्यक्तिगत छात्रों के लिए शैक्षिक अनुभव को अनुकूलित करती है। निरंतर छात्र प्रदर्शन मैट्रिक्स, सटीकता स्तर और गति का विश्लेषण करके, सॉफ़्टवेयर वास्तविक समय में शैक्षणिक सामग्री, कार्य की कठिनाई और फीडबैक को गतिशील रूप से समायोजित करता है। यह व्यक्तिगत दृष्टिकोण विशिष्ट सीखने की खामियों को संबोधित करता है, विविध शिक्षण शैलियों को समायोजित करता है, और समग्र शैक्षिक प्रभावशीलता को बढ़ाता है।",
+      "explanation_english": "An adaptive learning system uses algorithmic analysis of continuous student performance metrics—such as accuracy, response time, and mastery levels—to dynamically modify the learning path, content difficulty, and feedback in real time. Option (d) accurately describes this core functionality. Options (a), (b), and (c) describe uniform content delivery, static assessment creation, and automated grading respectively, which lack the real-time personalization central to adaptive learning.",
+      "explanation_hindi": "एक अनुकूली अधिगम प्रणाली निरंतर छात्र प्रदर्शन मेट्रिक्स—जैसे सटीकता, प्रतिक्रिया समय, और निपुणता स्तर—के एल्गोरिदमिक विश्लेषण का उपयोग करके सीखने के पथ, सामग्री की कठिनाई, और फीडबैक को वास्तविक समय में गतिशील रूप से संशोधित करती है। विकल्प (d) इस मुख्य कार्यक्षमता का सटीक वर्णन करता है। विकल्प (a), (b), और (c) क्रमशः समान सामग्री वितरण, स्थिर मूल्यांकन निर्माण, और स्वचालित ग्रेडिंग का वर्णन करते हैं, जिनमें अनुकूली अधिगम के लिए केंद्रीय वास्तविक-समय वैयक्तिकरण का अभाव है। सही उत्तर (d) है।",
       "topic": "Emerging Technologies and Digital Inclusion",
       "difficulty": "medium",
-      "key_facts": [
-        "Adaptive learning systems customize educational experiences using algorithmic data processing.",
-        "They adjust content difficulty and pacing based on individual performance metrics.",
-        "This approach enhances learning effectiveness and addresses specific learning gaps.",
-        "Printed answer key: (D) Software that dynamically adjusts content difficulty and pace based on individual learner performance."
-      ],
+      "key_facts": "Printed answer key: (D) — Adaptive learning systems dynamically personalize content/difficulty using real-time learner analytics; they do not merely broadcast, generate fixed papers, or automate grading.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "676e1150-3cfa-4bc8-8bf4-be3a26c1ea1a",

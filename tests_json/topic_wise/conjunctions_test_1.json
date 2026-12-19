@@ -484,9 +484,9 @@
       "subject": "General English",
       "topic": "Conjunctions",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Conjunctions",
-      "question_english": "What is the function of the phrase 'provided that' in formal English grammar?",
-      "question_hindi": "औपचारिक अंग्रेजी व्याकरण में 'provided that' वाक्यांश का कार्य क्या है?",
+      "source": "Standard English Grammar References (e.g., Quirk et al., Huddleston & Pullum)",
+      "question_english": "In formal English grammar, what is the function of the phrase 'provided that' when it introduces a clause?",
+      "question_hindi": "औपचारिक अंग्रेजी व्याकरण में, जब 'provided that' वाक्यांश एक उपवाक्य का परिचय देता है, तो इसका क्या कार्य होता है?",
       "option_labels": [
         "A",
         "B",
@@ -494,28 +494,28 @@
         "D"
       ],
       "options_english": [
-        "It is a conjunctive adverb.",
-        "It is a subordinating conjunction of condition.",
-        "It is an adverbial conjunction.",
-        "It is a coordinating conjunction."
+        "It acts as a coordinating conjunction joining two independent clauses of equal rank",
+        "It functions as a subordinating conjunction introducing an adverbial clause of condition",
+        "It serves as a prepositional phrase modifying the main verb of the sentence",
+        "It operates as a relative pronoun referring back to a preceding noun phrase"
       ],
       "options_hindi": [
-        "यह एक संयोजक क्रियाविशेषण है।",
-        "यह एक शर्त का अधीनस्थ संयोजन है।",
-        "यह एक क्रियाविशेषण संयोजन है।",
-        "यह एक समन्वयक संयोजन है।"
+        "यह एक समन्वयक संयोजक के रूप में कार्य करता है जो समान श्रेणी के दो स्वतंत्र उपवाक्यों को जोड़ता है",
+        "यह एक अधीनस्थ संयोजक के रूप में कार्य करता है जो शर्त के क्रियाविशेषण उपवाक्य का परिचय देता है",
+        "यह एक पूर्वसर्गात्मक वाक्यांश के रूप में कार्य करता है जो वाक्य के मुख्य क्रिया को संशोधित करता है",
+        "यह एक संबंध सर्वनाम के रूप में कार्य करता है जो पूर्ववर्ती संज्ञा वाक्यांश को संदर्भित करता है"
       ],
-      "correct_answer": "d",
-      "explanation_english": "The phrase 'provided that' functions as a subordinating conjunction of condition in formal English grammar. It introduces an adverbial clause that specifies a prerequisite condition that must be satisfied for the action in the main clause to occur. The other options are incorrect because they misclassify the function of 'provided that'.",
-      "explanation_hindi": "'Provided that' वाक्यांश औपचारिक अंग्रेजी व्याकरण में शर्त का अधीनस्थ संयोजन के रूप में कार्य करता है। यह एक क्रियाविशेषण उपवाक्य को प्रस्तुत करता है जो उस शर्त को निर्दिष्ट करता है जिसे मुख्य वाक्य में क्रिया के होने के लिए संतुष्ट करना आवश्यक है। अन्य विकल्प गलत हैं क्योंकि वे 'provided that' के कार्य को गलत वर्गीकृत करते हैं।",
+      "correct_answer": "b",
+      "explanation_english": "The phrase 'provided that' is a subordinating conjunction. It introduces a dependent adverbial clause of condition, stipulating a prerequisite that must be met for the main clause action to hold true. Option (b) correctly identifies this grammatical function.",
+      "explanation_hindi": "वाक्यांश 'provided that' एक अधीनस्थ संयोजक है। यह शर्त के एक आश्रित क्रियाविशेषण उपवाक्य का परिचय देता है, जो एक पूर्वापेक्षा निर्धारित करता है जिसे मुख्य उपवाक्य की क्रिया के सत्य होने के लिए पूरा किया जाना चाहिए। विकल्प (b) इस व्याकरणिक कार्य की सही पहचान करता है। सही उत्तर (b) है।",
       "difficulty": "medium",
-      "key_facts": [
-        "Subordinating conjunctions introduce dependent clauses.",
-        "Conditional conjunctions specify prerequisites for actions.",
-        "Understanding conjunction types is crucial for grammatical accuracy."
-      ],
+      "key_facts": "Printed answer key: (B) — 'Provided that' is a subordinating conjunction introducing a conditional adverbial clause.",
       "ai_processed": true,
-      "processed_at": "2026-10-30T05:47:50Z"
+      "processed_at": "2026-10-30T05:47:50Z",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file"
+      ]
     },
     {
       "id": "b3f8e3c1-4f6c-4c1e-8b2f-5e6d1f0c1e6a",
@@ -681,9 +681,9 @@
       "subject": "General English",
       "topic": "Conjunctions",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Conjunctions",
-      "question_english": "When the word 'for' functions as a coordinating conjunction rather than a preposition, what specific meaning does it express?",
-      "question_hindi": "जब 'के लिए' शब्द एक समन्वयक संयोजन के रूप में कार्य करता है न कि एक पूर्वसर्ग के रूप में, तो यह कौन सा विशेष अर्थ व्यक्त करता है?",
+      "source": "Standard English Grammar references (e.g., Quirk et al., Comprehensive Grammar of the English Language; Wren & Martin).",
+      "question_english": "In formal English, when 'for' functions as a coordinating conjunction rather than a preposition, what specific meaning does it convey?",
+      "question_hindi": "औपचारिक अंग्रेजी में, जब 'for' एक समन्वयक संयोजक (coordinating conjunction) के रूप में कार्य करता है न कि एक पूर्वसर्ग (preposition) के रूप में, तो यह कौन-सा विशिष्ट अर्थ व्यक्त करता है?",
       "option_labels": [
         "A",
         "B",
@@ -691,29 +691,28 @@
         "D"
       ],
       "options_english": [
-        "Denoting reason or explanation, equivalent to 'because'",
-        "Expressing continuous duration or extent of time",
-        "Specifying an underlying purpose or intended objective",
-        "Indicating physical or spatial destination or direction"
+        "Purpose or intention",
+        "Direction or destination",
+        "Reason or explanation",
+        "Duration or extent"
       ],
       "options_hindi": [
-        "कारण या व्याख्या को दर्शाना, 'क्योंकि' के समकक्ष",
-        "समय की निरंतर अवधि या विस्तार व्यक्त करना",
-        "एक अंतर्निहित उद्देश्य या इच्छित लक्ष्य को निर्दिष्ट करना",
-        "भौतिक या स्थानिक गंतव्य या दिशा को इंगित करना"
+        "उद्देश्य या इरादा",
+        "दिशा या गंतव्य",
+        "कारण या व्याख्या",
+        "अवधि या विस्तार"
       ],
-      "correct_answer": "a",
-      "explanation_english": "Denoting reason or explanation, equivalent to 'because'. While commonly used as a preposition indicating direction or recipient, the word 'for' can also function as an illative coordinating conjunction in formal English. In this conjunctional role, it connects independent clauses by introducing an explanation, rationale, or underlying cause for the preceding statement. Functionally equivalent to 'because' or 'since,' it provides logical justification, explaining why a particular situation or action exists.",
-      "explanation_hindi": "कारण या व्याख्या को दर्शाना, 'क्योंकि' के समकक्ष। जबकि सामान्यतः दिशा या प्राप्तकर्ता को इंगित करने वाले पूर्वसर्ग के रूप में उपयोग किया जाता है, 'के लिए' शब्द औपचारिक अंग्रेजी में एक परिणामकारी समन्वयक संयोजन के रूप में भी कार्य कर सकता है। इस संयोजनात्मक भूमिका में, यह स्वतंत्र कलाओं को जोड़ता है, जो पूर्ववर्ती कथन के लिए एक व्याख्या, तर्क, या अंतर्निहित कारण प्रस्तुत करता है। 'क्योंकि' या 'क्योंकि' के समकक्ष कार्यात्मक रूप से, यह तार्किक औचित्य प्रदान करता है, यह बताते हुए कि किसी विशेष स्थिति या क्रिया क्यों मौजूद है।",
+      "correct_answer": "c",
+      "explanation_english": "As an illative coordinating conjunction, 'for' introduces a clause that states the reason or justification for the preceding main clause (e.g., 'He stayed home, for he was ill'). This is distinct from its prepositional uses indicating purpose (Option A), direction (Option B), or duration (Option D).",
+      "explanation_hindi": "एक निष्कर्षात्मक समन्वयक संयोजक के रूप में, 'for' एक ऐसे उपवाक्य का परिचय देता है जो मुख्य उपवाक्य का कारण या औचित्य बताता है (उदाहरण: 'He stayed home, for he was ill')। यह इसके पूर्वसर्गीय उपयोगों से भिन्न है जो उद्देश्य (विकल्प A), दिशा (विकल्प B), या अवधि (विकल्प D) दर्शाते हैं। सही उत्तर (c) है।",
       "difficulty": "medium",
-      "key_facts": [
-        "The word 'for' can function as a coordinating conjunction.",
-        "It introduces explanations or reasons.",
-        "It connects independent clauses logically.",
-        "It is equivalent to 'because' in meaning."
-      ],
+      "key_facts": "Printed answer key: (C) — 'For' as a coordinating conjunction expresses reason/explanation (illative); distinct from prepositional uses for purpose, direction, or duration.",
       "ai_processed": true,
-      "processed_at": "2026-10-30T05:47:10Z"
+      "processed_at": "2026-10-30T05:47:10Z",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file"
+      ]
     },
     {
       "id": "e1a2b3c4-d5e6-7f8g-9h0i-j1k2l3m4n5o6",

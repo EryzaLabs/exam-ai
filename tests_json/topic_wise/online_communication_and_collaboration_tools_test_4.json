@@ -483,12 +483,12 @@
     {
       "id": "0df43d7e-5207-44db-9e1c-eba3017e0436",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नीचे दिए गए दो कथन हैं: एक को आश्वासन (A) के रूप में लेबल किया गया है और दूसरे को कारण (R) के रूप में लेबल किया गया है। \nआश्वासन (A): किसी बाहरी हितधारक को क्लाउड दस्तावेज़ पर \"संपादक\" पहुँच देना केवल आवश्यकता के आधार पर किया जाना चाहिए। \nकारण (R): \"संपादक\" विशेषाधिकार प्राप्तकर्ता को सामग्री को संशोधित, अधिलेखित, हटाने और संभावित रूप से दस्तावेज़ अनुमति स्तरों को बदलने की अनुमति देते हैं।",
+      "question_hindi": "नीचे दो कथन दिए गए हैं: एक को अभिकथन (A) के रूप में लेबल किया गया है और दूसरे को कारण (R) के रूप में लेबल किया गया है।\nअभिकथन (A): किसी बाहरी हितधारक को क्लाउड दस्तावेज़ पर \"संपादक\" पहुँच देना केवल आवश्यकता के आधार पर सख्ती से किया जाना चाहिए।\nकारण (R): \"संपादक\" विशेषाधिकार प्राप्तकर्ता को सामग्री को संशोधित करने, अधिलेखित करने, हटाने और संभावित रूप से दस्तावेज़ साझाकरण अनुमतियों को बदलने की अनुमति देते हैं।",
       "options_hindi": [
-        "विकल्प B",
-        "विकल्प A",
-        "विकल्प C",
-        "विकल्प D"
+        "A और R दोनों सत्य हैं लेकिन R, A की सही व्याख्या नहीं है।",
+        "A और R दोनों सत्य हैं और R, A की सही व्याख्या है।",
+        "A सत्य है लेकिन R असत्य है।",
+        "A असत्य है लेकिन R सत्य है।"
       ],
       "option_labels": [
         "A",
@@ -496,10 +496,10 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Online Communication and Collaboration Tools",
+      "source": "UPSC / UPPSC Principal & Vice Principal Exam Practice Material - Digital Literacy & Cybersecurity",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). \nAssertion (A): Granting “Editor” access to an external stakeholder on a cloud document should be done strictly on a need-to-have basis. \nReason (R): “Editor” privileges allow the recipient to modify, overwrite, delete content, and potentially alter document permission levels.",
+      "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). \nAssertion (A): Granting “Editor” access to an external stakeholder on a cloud document should be done strictly on a need-to-have basis. \nReason (R): “Editor” privileges allow the recipient to modify, overwrite, delete content, and potentially alter docu",
       "options_english": [
         "Both A and R are true but R is not the correct explanation of A.",
         "Both A and R are true and R is the correct explanation of A.",
@@ -507,18 +507,17 @@
         "A is false but R is true."
       ],
       "correct_answer": "b",
-      "explanation_english": "Managing file permissions on cloud documents requires strict adherence to security principles like least privilege. Assigning full editing access to external stakeholders permits them to modify core text, delete content, upload secondary attachments, and alter document sharing permissions. Restricting editor rights strictly to verified personnel with a clear need protects institutional data integrity, prevents accidental data corruption, and guards against unauthorized information leakage.",
-      "explanation_hindi": "सही उत्तर (b) है। क्लाउड दस्तावेज़ों पर फ़ाइल अनुमतियों का प्रबंधन सुरक्षा सिद्धांतों जैसे न्यूनतम विशेषाधिकार के प्रति सख्त पालन की आवश्यकता होती है। बाहरी हितधारकों को पूर्ण संपादन पहुँच देना उन्हें मूल पाठ को संशोधित करने, सामग्री को हटाने, द्वितीयक अटैचमेंट अपलोड करने और दस्तावेज़ साझा करने की अनुमतियों को बदलने की अनुमति देता है। संपादक अधिकारों को केवल सत्यापित कर्मियों तक सीमित करना जो स्पष्ट आवश्यकता रखते हैं, संस्थागत डेटा की अखंडता की रक्षा करता है, आकस्मिक डेटा भ्रष्टाचार को रोकता है, और अनधिकृत जानकारी के रिसाव से बचाता है।",
+      "explanation_english": "Option (b) is correct. Assertion (A) is true because the principle of least privilege dictates that editor access should only be granted when strictly necessary. Reason (R) is true because editor privileges indeed allow modification, deletion, and permission changes. R correctly explains A because the extensive capabilities of the editor role (modify, delete, alter permissions) are precisely why access must be restricted to a need-to-have basis.",
+      "explanation_hindi": "विकल्प (b) सही है। अभिकथन (A) सत्य है क्योंकि न्यूनतम विशेषाधिकार का सिद्धांत निर्देश देता है कि संपादक पहुँच केवल तभी दी जानी चाहिए जब यह सख्ती से आवश्यक हो। कारण (R) सत्य है क्योंकि संपादक विशेषाधिकार वास्तव में संशोधन, विलोपन और अनुमति परिवर्तन की अनुमति देते हैं। R, A की सही व्याख्या करता है क्योंकि संपादक भूमिका की व्यापक क्षमताएँ (संशोधन, हटाना, अनुमतियाँ बदलना) ही वह कारण हैं जिनकी वजह से पहुँच को आवश्यकता-आधारित आधार पर प्रतिबंधित किया जाना चाहिए। सही उत्तर (b) है।",
       "topic": "Online Communication and Collaboration Tools",
       "difficulty": "medium",
-      "key_facts": [
-        "Managing permissions requires adherence to least privilege principles.",
-        "Full editing access allows modification and deletion of content.",
-        "Restricting access protects data integrity and prevents leaks.",
-        "Printed answer key: (B) Both A and R are true and R is the correct explanation of A."
-      ],
+      "key_facts": "Printed answer key: (B) — Principle of least privilege; Editor role capabilities include modify, delete, share/permission changes.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "ae4248c3-15bc-4e08-8bd6-491c817c868f",

@@ -522,12 +522,12 @@
     {
       "id": "29c6651a-e3b5-401c-8d7f-c62da973cc16",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "वर्चुअल लैब के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "ICT के माध्यम से शिक्षा पर राष्ट्रीय मिशन के तहत वर्चुअल लैब्स प्लेटफॉर्म का प्राथमिक कार्य क्या है?",
       "options_hindi": [
-        "वर्चुअल लैब की प्राथमिक परिभाषा और मानक विशेषताएँ",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश"
+        "सिमुलेशन-आधारित विज्ञान और इंजीनियरिंग प्रयोगों तक रिमोट एक्सेस प्रदान करना।",
+        "विश्वविद्यालय क्रेडिट के लिए बड़े पैमाने पर खुले ऑनलाइन पाठ्यक्रम (MOOCs) होस्ट करना।",
+        "स्कूलों के लिए डिजिटल उपस्थिति और मूल्यांकन रिकॉर्ड प्रबंधित करना।",
+        "स्नातक छात्रों को मुफ्त टैबलेट और लैपटॉप वितरित करना।"
       ],
       "option_labels": [
         "A",
@@ -535,28 +535,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; National ICT in Education Platforms",
+      "source": "Virtual Labs Project (vlabs.ac.in), National Mission on Education through ICT (NME-ICT), Ministry of Education",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding Virtual Labs, which of the following is correct?",
+      "question_english": "What is the primary function of the Virtual Labs platform under the National Mission on Education through ICT?",
       "options_english": [
-        "Primary definition and standard features of Virtual Labs",
-        "Operational criteria",
-        "General principles",
-        "Strategic guidelines"
+        "To provide remote access to simulation-based science and engineering experiments.",
+        "To host massive open online courses (MOOCs) for university credit.",
+        "To manage digital attendance and assessment records for schools.",
+        "To distribute free tablets and laptops to undergraduate students."
       ],
-      "correct_answer": "b",
-      "explanation_english": "Performing practical science and engineering experiments remotely is enabled through specialized web-based simulation platforms. Virtual Labs allows students to conduct complex physics, chemistry, and engineering laboratory procedures in a simulated digital environment. By offering web-enabled interactive instruments and analytical feedback tools, this remote learning solution overcomes physical lab space limitations, costly apparatus requirements, and geographic barriers, ensuring equal access to high-quality practical science and engineering education.",
-      "explanation_hindi": "सही उत्तर (b) है। वर्चुअल लैब के माध्यम से विज्ञान और इंजीनियरिंग प्रयोगों को दूरस्थ रूप से करने की सुविधा विशेषीकृत वेब-आधारित सिमुलेशन प्लेटफार्मों के माध्यम से उपलब्ध है। वर्चुअल लैब छात्रों को एक सिमुलेटेड डिजिटल वातावरण में जटिल भौतिकी, रसायन विज्ञान और इंजीनियरिंग प्रयोगशाला प्रक्रियाओं को करने की अनुमति देती है। यह दूरस्थ शिक्षण समाधान भौतिक प्रयोगशाला स्थान की सीमाओं, महंगे उपकरणों की आवश्यकताओं और भौगोलिक बाधाओं को पार करता है, जिससे उच्च गुणवत्ता वाली व्यावहारिक विज्ञान और इंजीनियरिंग शिक्षा तक समान पहुंच सुनिश्चित होती है।",
+      "correct_answer": "a",
+      "explanation_english": "Option (a) correctly identifies that Virtual Labs enables students to perform practical laboratory experiments remotely via web-based simulation interfaces, covering disciplines like physics, chemistry, and engineering, without requiring physical lab infrastructure.",
+      "explanation_hindi": "विकल्प (a) सही ढंग से पहचानता है कि वर्चुअल लैब्स छात्रों को वेब-आधारित सिमुलेशन इंटरफेस के माध्यम से भौतिकी, रसायन विज्ञान और इंजीनियरिंग जैसे विषयों में प्रायोगिक प्रयोगों को दूरस्थ रूप से करने में सक्षम बनाता है, बिना भौतिक प्रयोगशाला बुनियादी ढांचे की आवश्यकता के। सही उत्तर (a) है।",
       "topic": "National ICT in Education Platforms",
       "difficulty": "medium",
-      "key_facts": [
-        "Virtual Labs enable remote practical experiments.",
-        "They provide interactive instruments and feedback tools.",
-        "Printed answer key: (B) Virtual Labs"
-      ],
+      "key_facts": "Printed answer key: (A) — Virtual Labs provides remote, simulation-based access to science/engineering experiments under NME-ICT.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "bd5abcf2-f985-4ddf-beb1-1fc60f5eefbe",

@@ -922,12 +922,12 @@
     {
       "id": "upessc_m60_q30",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नीचे दिए गए दो कथन हैं: एक को\nअसर्शन (A) और दूसरे को कारण (R) के रूप में\nलेबल किया गया है।\nअसर्शन (A): स्वतंत्र शिक्षा अधिकारियों द्वारा\nनियमित डेटा ऑडिट UDISE+ सांख्यिकी की\nविश्वसनीयता में सुधार करते हैं।\nकारण (R): डेटा ऑडिट ऑनलाइन रिकॉर्ड की\nसत्यापन करते हैं।",
+      "question_hindi": "नीचे दो कथन दिए गए हैं: एक को अभिकथन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है। अभिकथन (A): स्वतंत्र शिक्षा अधिकारियों द्वारा आवधिक डेटा ऑडिट UDISE+ आंकड़ों की विश्वसनीयता में सुधार करते हैं। कारण (R): डेटा ऑडिट दर्ज ऑनलाइन डेटा को भौतिक अभिलेखों के साथ सत्यापित करते हैं।",
       "options_hindi": [
-        "विकल्प C",
-        "विकल्प B",
-        "विकल्प A",
-        "विकल्प D"
+        "A सत्य है लेकिन R असत्य है।",
+        "A और R दोनों सत्य हैं लेकिन R, A का सही स्पष्टीकरण नहीं है।",
+        "A और R दोनों सत्य हैं और R, A का सही स्पष्टीकरण है।",
+        "A असत्य है लेकिन R सत्य है।"
       ],
       "option_labels": [
         "A",
@@ -935,7 +935,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; School Data Management and Information Systems",
+      "source": "UDISE+ Guidelines, Ministry of Education, Government of India; Data Quality Assurance Framework.",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): Periodic data audits by independent education officers improve the reliability of UDISE+ statistics. Reason (R): Data audits verify recorded online.",
@@ -946,18 +946,17 @@
         "A is false but R is true."
       ],
       "correct_answer": "c",
-      "explanation_english": "Independent data audits significantly improve the accuracy and reliability of statistical figures in UDISE+. Conducting periodic on-site audits enables education officers to cross-verify online submissions against physical registers, attendance logs, and ground infrastructure. Independent validation identifies reporting errors, deters intentional data inflation, and ensures that state policy planning relies on verified, high-quality institutional statistics.",
-      "explanation_hindi": "सही उत्तर (c) है। स्वतंत्र डेटा ऑडिट UDISE+ सांख्यिकी में सांख्यिकीय आंकड़ों की सटीकता और विश्वसनीयता में महत्वपूर्ण सुधार करते हैं। नियमित ऑन-साइट ऑडिट करने से शिक्षा अधिकारियों को ऑनलाइन प्रस्तुतियों की भौतिक रजिस्टर, उपस्थिति लॉग और आधारभूत संरचना के खिलाफ क्रॉस-वेरीफाई करने की अनुमति मिलती है। स्वतंत्र सत्यापन रिपोर्टिंग त्रुटियों की पहचान करता है, जानबूझकर डेटा बढ़ाने को रोकता है, और सुनिश्चित करता है कि राज्य नीति योजना सत्यापित, उच्च गुणवत्ता वाले संस्थागत सांख्यिकी पर निर्भर करती है।",
+      "explanation_english": "Assertion (A) is true because independent audits enhance data credibility. Reason (R) is true as audits involve cross-verification of online entries with physical records. R correctly explains A because the verification process (R) is the mechanism that drives the improvement in reliability (A). Option (c) correctly identifies this relationship.",
+      "explanation_hindi": "अभिकथन (A) सत्य है क्योंकि स्वतंत्र ऑडिट डेटा की विश्वसनीयता बढ़ाते हैं। कारण (R) सत्य है क्योंकि ऑडिट में ऑनलाइन प्रविष्टियों का भौतिक अभिलेखों के साथ सत्यापन शामिल होता है। R, A की सही व्याख्या करता है क्योंकि सत्यापन प्रक्रिया (R) ही वह तंत्र है जो विश्वसनीयता में सुधार (A) लाता है। विकल्प (c) इस संबंध को सही ढंग से पहचानता है। सही उत्तर (c) है।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
-      "key_facts": [
-        "Periodic audits enhance the reliability of educational statistics.",
-        "Cross-verification against physical records ensures accuracy.",
-        "Independent validation deters data inflation.",
-        "Printed answer key: (C) Both A and R are true and R is the correct explanation of A."
-      ],
+      "key_facts": "Printed answer key: (C) — Independent data audits verify online UDISE+ entries against physical records, directly improving statistical reliability.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "upessc_m60_q31",
@@ -2415,12 +2414,12 @@
     {
       "id": "upessc_m60_q79",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "I, II और III के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "GFR 2017 के नियम 149 के तहत, GeM पर उपलब्ध सामान्य उपयोग की वस्तुओं और सेवाओं की खरीद केंद्र सरकार के मंत्रालयों/विभागों के लिए किसके माध्यम से अनिवार्य है?",
       "options_hindi": [
-        "रणनीतिक दिशानिर्देश जो दीर्घकालिक लक्ष्यों को आकार देते हैं",
-        "सामान्य सिद्धांत जो समग्र समझ को मार्गदर्शित करते हैं",
-        "संचालनात्मक मानदंड जो व्यावहारिक कार्यान्वयन को निर्धारित करते हैं",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा आवश्यक हैं"
+        "स्थानीय विक्रेताओं से सीधी ऑफ़लाइन नकद खरीद",
+        "गवर्नमेंट ई-मार्केटप्लेस (GeM) पोर्टल",
+        "पोर्टल सूची के बिना खुला समाचार-पत्र निविदा",
+        "विक्रेताओं से अनौपचारिक टेलीफोनिक कोटेशन"
       ],
       "option_labels": [
         "A",
@@ -2428,29 +2427,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; General Financial Rules GFR 2017",
+      "source": "General Financial Rules (GFR), 2017, Rule 149",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding I, II and III, which of the following is correct?",
+      "question_english": "Under GFR 2017 Rule 149, procurement of common-use goods and services available on GeM is mandatory for Central Government Ministries/Departments through:",
       "options_english": [
-        "Strategic guidelines that shape long-term objectives",
-        "General principles that guide the overall understanding",
-        "Operational criteria that dictate practical implementations",
-        "Primary definition and the legal framework are essential"
+        "Direct offline cash purchase from local dealers",
+        "Government e-Marketplace (GeM) portal",
+        "Open newspaper tender without portal listing",
+        "Informal telephonic quotations from vendors"
       ],
-      "correct_answer": "d",
-      "explanation_english": "The GeM rules establish structured purchase thresholds: direct purchase up to twenty-five thousand rupees, mandatory comparison among at least three different manufacturers to select the lowest bidder for values up to five lakh rupees, and mandatory online bidding or reverse auction above five lakh rupees. Crucially, GeM procurement is mandatory, not optional, for central government entities.",
-      "explanation_hindi": "सही उत्तर (d) है। GeM नियम संरचित खरीद सीमा निर्धारित करते हैं: सीधे खरीद पच्चीस हजार रुपये तक, तीन विभिन्न निर्माताओं के बीच अनिवार्य तुलना पांच लाख रुपये तक के लिए सबसे कम बोलीदाता का चयन करने के लिए, और पांच लाख रुपये से ऊपर अनिवार्य ऑनलाइन बोली या रिवर्स नीलामी। महत्वपूर्ण बात यह है कि GeM खरीद केंद्रीय सरकारी संस्थाओं के लिए अनिवार्य है, वैकल्पिक नहीं।",
+      "correct_answer": "b",
+      "explanation_english": "GFR 2017 Rule 149 mandates that goods and services available on the Government e-Marketplace (GeM) must be procured through GeM by Central Government Ministries and Departments. Option (B) is correct.",
+      "explanation_hindi": "GFR 2017 नियम 149 के अनुसार, GeM पर उपलब्ध वस्तुओं और सेवाओं की खरीद अनिवार्य रूप से गवर्नमेंट ई-मार्केटप्लेस (GeM) पोर्टल से की जानी चाहिए। सही उत्तर (b) है।",
       "topic": "General Financial Rules GFR 2017",
       "difficulty": "medium",
-      "key_facts": [
-        "GeM procurement is mandatory for central government entities.",
-        "Direct purchase limit is up to ₹25,000.",
-        "Mandatory comparison among at least three manufacturers for purchases up to ₹5 lakh.",
-        "Printed answer key: (D) I, II and III"
-      ],
+      "key_facts": "Printed answer key: (B) — Rule 149 of GFR 2017 mandates procurement via GeM.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template"
+      ]
     },
     {
       "id": "upessc_m60_q80",

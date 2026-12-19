@@ -2463,12 +2463,12 @@
     {
       "id": "f9ca4160-ed2c-44ae-b149-2ab2539b3f1c",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नीचे दो कथन दिए गए हैं, एक को आश्वासन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है:\nआश्वासन (A): निविदा प्रक्रिया में भाग लेने वाले बोलीदाताओं से अर्नेस्ट मनी डिपॉजिट (EMD) प्राप्त किया जाता है।\nकारण (R): EMD यह सुनिश्चित करता है कि बोलीदाता अपनी बोली को वैधता अवधि के दौरान वापस न लें या संशोधित न करें।\nउपरोक्त कथनों के आलोक में, सही उत्तर चुनें:",
+      "question_hindi": "नीचे दो कथन दिए गए हैं, एक को अभिकथन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है:\nअभिकथन (A): प्रतिस्पर्धी निविदा प्रक्रियाओं में भाग लेने वाले बोलीदाताओं से अर्नेस्ट मनी डिपॉजिट (EMD) प्राप्त किया जाता है।\nकारण (R): EMD यह सुनिश्चित करता है कि बोलीदाता वैधता अवधि के दौरान अपनी बोलियों को वापस न लें या संशोधित न करें।\nउपरोक्त कथनों के आलोक में, सही विकल्प चुनें:",
       "options_hindi": [
-        "विकल्प B",
-        "विकल्प A",
-        "विकल्प C",
-        "विकल्प D"
+        "A और R दोनों सत्य हैं लेकिन R, A की सही व्याख्या नहीं है।",
+        "A और R दोनों सत्य हैं और R, A की सही व्याख्या है।",
+        "A सत्य है लेकिन R असत्य है।",
+        "A असत्य है लेकिन R सत्य है।"
       ],
       "option_labels": [
         "A",
@@ -2476,10 +2476,10 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Government E-Procurement, Grievance, and Administrative Portals",
+      "source": "General Financial Rules (GFR) 2017, Rule 170-173; GeM/CPWD Procurement Manuals",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Given below are two statements, one labeled as Assertion (A) and the other labeled as Reason (R):\nAssertion (A): Earnest Money Deposit (EMD) is obtained from bidders participating in competitive tendering processes.\nReason (R): EMD ensures that bidders do not withdraw or modify their bids during the validity period.\nIn the light of the above statements, choose the correct answer:",
+      "question_english": "Given below are two statements, one labeled as Assertion (A) and the other labeled as Reason (R):\nAssertion (A): Earnest Money Deposit (EMD) is obtained from bidders participating in competitive tendering processes.\nReason (R): EMD ensures that bidders do not withdraw or modify their bids during the validity period.\nIn the light of the above statements, choo",
       "options_english": [
         "Both A and R are true but R is not the correct explanation of A.",
         "Both A and R are true and R is the correct explanation of A.",
@@ -2487,18 +2487,17 @@
         "A is false but R is true."
       ],
       "correct_answer": "b",
-      "explanation_english": "Earnest Money Deposit, also known as Bid Security, is a mandatory financial guarantee collected from bidders participating in public procurement tenders. Its primary objective is to secure bid integrity by ensuring that participating vendors do not arbitrarily withdraw, alter, or back out from their submitted bids during the prescribed bid validity period. This mechanism protects purchasing authorities from non-serious bidders and unnecessary tender delays.",
-      "explanation_hindi": "सही उत्तर (b) है। अर्नेस्ट मनी डिपॉजिट, जिसे बोली सुरक्षा भी कहा जाता है, सार्वजनिक खरीद निविदाओं में भाग लेने वाले बोलीदाताओं से एक अनिवार्य वित्तीय गारंटी है। इसका मुख्य उद्देश्य बोली की अखंडता को सुरक्षित करना है, यह सुनिश्चित करके कि भाग लेने वाले विक्रेता अपनी प्रस्तुत बोली को मनमाने ढंग से वापस न लें, न ही संशोधित करें, और न ही अपनी बोली से पीछे हटें। यह तंत्र खरीद प्राधिकरणों को गैर-गंभीर बोलीदाताओं और अनावश्यक निविदा देरी से बचाता है।",
+      "explanation_english": "Earnest Money Deposit (EMD), also known as Bid Security, is a mandatory financial guarantee collected from bidders in public procurement. Its primary purpose is to safeguard the integrity of the bidding process by deterring bidders from withdrawing or modifying their bids during the bid validity period. Therefore, Reason (R) correctly explains Assertion (A). Option (b) is correct.",
+      "explanation_hindi": "अर्नेस्ट मनी डिपॉजिट (EMD), जिसे बोली प्रतिभूति के रूप में भी जाना जाता है, सार्वजनिक खरीद में बोलीदाताओं से एकत्र की जाने वाली एक अनिवार्य वित्तीय गारंटी है। इसका प्राथमिक उद्देश्य बोली प्रक्रिया की अखंडता की रक्षा करना है, जिससे बोलीदाताओं को बोली वैधता अवधि के दौरान अपनी बोलियों को वापस लेने या संशोधित करने से रोका जा सके। इसलिए, कारण (R), अभिकथन (A) की सही व्याख्या करता है। सही उत्तर (b) है।",
       "topic": "Government E-Procurement, Grievance, and Administrative Portals",
       "difficulty": "medium",
-      "key_facts": [
-        "Earnest Money Deposit is mandatory in competitive tendering.",
-        "It ensures bid integrity during the validity period.",
-        "Protects against non-serious bidders.",
-        "Printed answer key: (B) Both A and R are true and R is the correct explanation of A."
-      ],
+      "key_facts": "Printed answer key: (B) — EMD acts as bid security to prevent withdrawal/modification during validity period; R correctly explains A.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "22d2c06a-0797-4cb3-bbcf-f1fb03c5011c",

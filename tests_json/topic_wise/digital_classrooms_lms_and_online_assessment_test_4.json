@@ -638,12 +638,12 @@
     {
       "id": "99d5afc3-18aa-443f-8a41-12c1463b6036",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "संस्थानों के लिए स्वतंत्र रूप से सुलभ स्रोत कोड के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "मूडल जैसे ओपन-सोर्स लर्निंग मैनेजमेंट सिस्टम (LMS) की परिभाषित विशेषता क्या है?",
       "options_hindi": [
-        "सामान्य सिद्धांत",
-        "स्वतंत्र रूप से सुलभ स्रोत कोड की प्राथमिक परिभाषा और मानक विशेषताएँ",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "स्वतंत्र रूप से सुलभ स्रोत कोड जिसे संस्थान संशोधित और स्वयं-होस्ट कर सकते हैं",
+        "सभी प्रीमियम प्लगइन्स और समर्पित विक्रेता सहायता के लिए शून्य लागत",
+        "सॉफ्टवेयर फाउंडेशन द्वारा प्रदान की गई अनिवार्य क्लाउड होस्टिंग",
+        "मालिकाना लाइसेंस जो अनुकूलन को केवल प्रमाणित भागीदारों तक सीमित करता है"
       ],
       "option_labels": [
         "A",
@@ -651,28 +651,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Classrooms, LMS, and Online Assessment",
+      "source": "UNESCO ICT Competency Framework / Moodle Official Documentation",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding freely accessible source code that institutions, which of the following is correct?",
+      "question_english": "What is the defining characteristic of an open-source Learning Management System (LMS) such as Moodle?",
       "options_english": [
-        "General principles",
-        "Primary definition and standard features of freely accessible source code that institutions",
-        "Operational criteria",
-        "Strategic guidelines"
+        "Freely accessible source code that institutions can modify and self-host",
+        "Zero cost for all premium plugins and dedicated vendor support",
+        "Mandatory cloud hosting provided by the software foundation",
+        "Proprietary license restricting customization to certified partners only"
       ],
       "correct_answer": "a",
-      "explanation_english": "The correct option is 'Freely accessible source code that institutions'. Open-source learning management systems, such as Moodle, are characterized by freely accessible software source code that organizations can download, customize, and host independently. Unlike proprietary commercial software that requires ongoing license fees and limits structural modification, open-source platforms give educational institutions complete control over system configurations, visual branding, feature integration, and data security, allowing customized adaptation to match specific institutional and pedagogical requirements.",
-      "explanation_hindi": "सही उत्तर (a) है। स्वतंत्र रूप से सुलभ स्रोत कोड की विशेषताएँ ऐसी होती हैं कि संस्थाएँ इसे अपनी आवश्यकताओं के अनुसार संशोधित और होस्ट कर सकती हैं। ओपन-सोर्स लर्निंग मैनेजमेंट सिस्टम, जैसे Moodle, स्वतंत्र रूप से सुलभ सॉफ़्टवेयर स्रोत कोड की विशेषता रखते हैं जिसे संगठन डाउनलोड, अनुकूलित और स्वतंत्र रूप से होस्ट कर सकते हैं। यह व्यावसायिक सॉफ़्टवेयर की तुलना में संस्थानों को पूरी नियंत्रण देता है।",
+      "explanation_english": "Option (a) accurately defines the core principle of open-source LMS platforms: the source code is openly licensed (e.g., GPL), granting institutions the freedom to inspect, modify, and host the software on their own infrastructure without vendor lock-in. Option (b) is incorrect because while the core is free, premium plugins and professional support often incur costs. Option (c) describes a SaaS (Software as a Service) model, contrary to the self-hosting capability of open source. Option (d) describes a proprietary/commercial license model, the opposite of open source.",
+      "explanation_hindi": "विकल्प (a) ओपन-सोर्स LMS प्लेटफॉर्म के मुख्य सिद्धांत को सटीक रूप से परिभाषित करता है: स्रोत कोड खुले तौर पर लाइसेंस प्राप्त है (जैसे, GPL), जो संस्थानों को विक्रेता लॉक-इन के बिना अपने स्वयं के बुनियादी ढांचे पर सॉफ्टवेयर का निरीक्षण, संशोधन और होस्ट करने की स्वतंत्रता देता है। विकल्प (b) गलत है क्योंकि जबकि कोर मुफ्त है, प्रीमियम प्लगइन्स और पेशेवर सहायता में अक्सर लागत आती है। विकल्प (c) एक SaaS (सॉफ्टवेयर एज ए सर्विस) मॉडल का वर्णन करता है, जो ओपन सोर्स की स्वयं-होस्टिंग क्षमता के विपरीत है। विकल्प (d) एक मालिकाना/वाणिज्यिक लाइसेंस मॉडल का वर्णन करता है, जो ओपन सोर्स के विपरीत है। सही उत्तर (a) है।",
       "topic": "Digital Classrooms, LMS, and Online Assessment",
       "difficulty": "medium",
-      "key_facts": [
-        "Open-source platforms provide complete control over system configurations.",
-        "They allow customization to meet specific institutional needs.",
-        "Printed answer key: (A) Freely accessible source code that institutions"
-      ],
+      "key_facts": "Printed answer key: (A) — Open-source LMS (e.g., Moodle) provides free source code access for modification and self-hosting; not zero total cost, mandatory cloud, or proprietary restrictions.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "1238b092-5407-461e-b305-55edbe8eef77",

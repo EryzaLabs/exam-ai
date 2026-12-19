@@ -515,12 +515,12 @@
     {
       "id": "5c987a5e-bc1b-4f00-9a49-ed617215d813",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "रोज़गार समाप्त होने पर किसी भी कारण से,\nठेकेदार को श्रमिक को कौन सा दस्तावेज़ जारी करना चाहिए?",
+      "question_hindi": "ठेका श्रमिक (विनियमन और उन्मूलन) अधिनियम, 1970 के तहत, रोजगार की समाप्ति पर ठेकेदार द्वारा श्रमिक को मजदूरी का भुगतान करने की अधिकतम अवधि क्या है?",
       "options_hindi": [
-        "मानक प्रशासनिक प्रक्रिया",
-        "अन्य विकल्प",
-        "विकल्प सी",
-        "विकल्प डी"
+        "समाप्ति की तारीख से दो कार्य दिवस",
+        "समाप्ति की तारीख से सात कैलेंडर दिन",
+        "समाप्ति की तारीख से पंद्रह कैलेंडर दिन",
+        "अगली निर्धारित मासिक मजदूरी भुगतान तिथि"
       ],
       "option_labels": [
         "A",
@@ -528,27 +528,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Contract Labour Abolition and Regulation Act 1970",
+      "source": "Contract Labour (Regulation and Abolition) Central Rules, 1971, Rule 81(2)",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "On termination of employment for any reason, what document must the contractor issue to the workman?",
+      "question_english": "Under the Contract Labour (Regulation and Abolition) Act, 1970, what is the maximum period within which a contractor must pay wages to a workman upon termination of employment?",
       "options_english": [
-        "Standard Administrative Procedure",
-        "अन्य विकल्प",
-        "विकल्प सी",
-        "विकल्प डी"
+        "Two working days from the date of termination",
+        "Seven calendar days from the date of termination",
+        "Fifteen calendar days from the date of termination",
+        "The next scheduled monthly wage payment date"
       ],
       "correct_answer": "a",
-      "explanation_english": "The statutory rule prescribes option (A) as the correct answer. Upon termination of employment, it is mandatory for the contractor to issue a Standard Administrative Procedure document to the workman. This ensures that the worker is informed of their rights and the reasons for termination, which is crucial for maintaining transparency and compliance with labor laws.",
-      "explanation_hindi": "सही उत्तर (a) है। रोजगार समाप्त होने पर, ठेकेदार के लिए श्रमिक को मानक प्रशासनिक प्रक्रिया का दस्तावेज़ जारी करना अनिवार्य है। यह सुनिश्चित करता है कि श्रमिक को उनके अधिकारों और समाप्ति के कारणों के बारे में जानकारी मिले, जो श्रम कानूनों के अनुपालन और पारदर्शिता बनाए रखने के लिए महत्वपूर्ण है।",
+      "explanation_english": "Option (A) is correct. Rule 81(2) of the Contract Labour (Regulation and Abolition) Central Rules, 1971 stipulates that where the employment of any workman is terminated by or on behalf of the contractor, the wages earned by him shall be paid before the expiry of the second working day from the day on which his employment is terminated. Option (B) applies to the Payment of Wages Act, 1936 for certain establishments but not the specific CLRA Central Rule for termination. Option (C) and (D) are incorrect statutory periods for this specific provision.",
+      "explanation_hindi": "विकल्प (A) सही है। ठेका श्रमिक (विनियमन और उन्मूलन) केंद्रीय नियम, 1971 के नियम 81(2) के अनुसार, जहां किसी श्रमिक का रोजगार ठेकेदार द्वारा या उसकी ओर से समाप्त किया जाता है, उसके द्वारा अर्जित मजदूरी का भुगतान उस दिन से दूसरे कार्य दिवस की समाप्ति से पहले किया जाएगा जिस दिन उसका रोजगार समाप्त हुआ है। विकल्प (B) मजदूरी भुगतान अधिनियम, 1936 के तहत कुछ प्रतिष्ठानों पर लागू होता है, लेकिन समाप्ति के लिए विशिष्ट CLRA केंद्रीय नियम पर नहीं। विकल्प (C) और (D) इस विशिष्ट प्रावधान के लिए गलत वैधानिक अवधि हैं। सही उत्तर (a) है।",
       "topic": "Contract Labour Abolition and Regulation Act 1970",
       "difficulty": "easy",
-      "key_facts": [
-        "Section 9 of the Act mandates the issuance of a termination document.",
-        "Printed answer key: (A) Standard Administrative Procedure"
-      ],
+      "key_facts": "Printed answer key: (A) — Rule 81(2) CLRA Central Rules, 1971 mandates wage payment within 2 working days of termination.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "052c4fb4-d867-401b-838e-ca629eaa6965",
@@ -709,12 +710,12 @@
     {
       "id": "0f15b40c-5ef2-4002-9923-6268ed021109",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "प्रश्न: मानक प्रशासनिक प्रक्रिया क्या है?",
+      "question_hindi": "ठेका श्रम (विनियमन और उत्पादन) अधिनियम, 1970 की धारा 16 के तहत, कितने ठेका श्रमिकों को नियोजित करने वाले प्रतिष्ठान में कैंटीन अनिवार्य है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "पचास या अधिक ठेका श्रमिक",
+        "एक सौ या अधिक ठेका श्रमिक",
+        "पच्चीस या अधिक ठेका श्रमिक",
+        "दो सौ या अधिक ठेका श्रमिक"
       ],
       "option_labels": [
         "A",
@@ -722,27 +723,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Contract Labour Abolition and Regulation Act 1970",
+      "source": "Contract Labour (Regulation and Abolition) Act, 1970, Section 16",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "What is the standard administrative procedure?",
+      "question_english": "Under Section 16 of the Contract Labour (Regulation and Abolition) Act, 1970, a canteen is mandatory in an establishment employing how many contract labourers?",
       "options_english": [
-        "Standard Administrative Procedure",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "Fifty or more contract labourers",
+        "One hundred or more contract labourers",
+        "Twenty-five or more contract labourers",
+        "Two hundred or more contract labourers"
       ],
-      "correct_answer": "a",
-      "explanation_english": "The statutory rule prescribes option (A) as the standard administrative procedure. This option aligns with the established guidelines for administrative practices under the Contract Labour Abolition and Regulation Act, 1970, ensuring compliance and efficiency in managing contract labor.",
-      "explanation_hindi": "सही उत्तर (a) है। यह वैधानिक नियम मानक प्रशासनिक प्रक्रिया के रूप में विकल्प (A) को निर्धारित करता है। यह विकल्प संविदा श्रम उन्मूलन और विनियमन अधिनियम, 1970 के तहत प्रशासनिक प्रथाओं के लिए स्थापित दिशानिर्देशों के साथ मेल खाता है, जो संविदा श्रम के प्रबंधन में अनुपालन और दक्षता सुनिश्चित करता है।",
+      "correct_answer": "b",
+      "explanation_english": "Under Section 16 of the Contract Labour (Regulation and Abolition) Act, 1970, the appropriate Government may make rules requiring a canteen where 100 or more contract labourers are ordinarily employed. Option (B) is correct.",
+      "explanation_hindi": "ठेका श्रम (विनियमन और उत्सादन) अधिनियम, 1970 की धारा 16 के अनुसार, जहाँ 100 या अधिक ठेका श्रमिक सामान्यतः नियोजित हों, वहाँ कैंटीन की व्यवस्था अनिवार्य है। सही उत्तर (b) है।",
       "topic": "Contract Labour Abolition and Regulation Act 1970",
       "difficulty": "easy",
-      "key_facts": [
-        "The Act aims to regulate the employment of contract labor.",
-        "Printed answer key: (A) Standard Administrative Procedure"
-      ],
+      "key_facts": "Printed answer key: (B) — Section 16 mandates a canteen for 100 or more contract labourers.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "4be6e5a2-a3d6-455a-8d96-e4a3c6858ba5",

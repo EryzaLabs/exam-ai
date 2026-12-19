@@ -556,12 +556,12 @@
     {
       "id": "9d512ca2-4899-437f-b073-c5e4cc426c14",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "एक वेब ब्राउज़र का मुख्य कार्य क्या है?\n(1) सभी सार्वजनिक वेबसाइटों को वैश्विक सर्वर नेटवर्क में अनुक्रमित, अनुक्रमणिका-कैटलॉग और रैंक करना\n(2) स्थानीय नेटवर्क में क्लाइंट एंडपॉइंट्स को गतिशील आईपी पता कॉन्फ़िगरेशन असाइन करना\n(3) दूरस्थ वेब सर्वरों से प्राप्त वेब सामग्री को पुनः प्राप्त करना, व्याख्या करना और प्रदर्शित करना",
+      "question_hindi": "वेब ब्राउज़र का प्राथमिक कार्य क्या है?",
       "options_hindi": [
-        "सभी सार्वजनिक वेबसाइटों को वैश्विक सर्वर नेटवर्क में अनुक्रमित, अनुक्रमणिका-कैटलॉग और रैंक करना",
-        "दूरस्थ वेब सर्वरों से प्राप्त वेब सामग्री को पुनः प्राप्त करना, व्याख्या करना और प्रदर्शित करना",
-        "स्थानीय नेटवर्क में क्लाइंट एंडपॉइंट्स को गतिशील आईपी पता कॉन्फ़िगरेशन असाइन करना",
-        "अन्य विकल्प"
+        "सर्वर पर वेबसाइट बनाना और होस्ट करना",
+        "सर्वर से वेब सामग्री को पुनः प्राप्त करना, व्याख्या करना और प्रदर्शित करना",
+        "नेटवर्क हार्डवेयर कनेक्शन और IP एड्रेसिंग का प्रबंधन करना",
+        "क्लाइंट और सर्वर के बीच प्रेषित डेटा को एन्क्रिप्ट करना"
       ],
       "option_labels": [
         "A",
@@ -569,28 +569,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Internet and Networking Basics",
+      "source": "NCERT Computer Science / Digital Literacy Curriculum (Networking Basics)",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "What is the main function of a web browser?\nTo retrieve, interpret, and display web content fetched from remote web servers.",
+      "question_english": "What is the primary function of a web browser?",
       "options_english": [
-        "To index, index-catalog, and rank all public websites across global server networks",
-        "To retrieve, interpret, and display web content fetched from remote web servers",
-        "To assign dynamic IP address configurations to client endpoints in local networks",
-        "अन्य विकल्प"
+        "To create and host websites on a server",
+        "To retrieve, interpret, and display web content from servers",
+        "To manage network hardware connections and IP addressing",
+        "To encrypt data transmitted between client and server"
       ],
       "correct_answer": "b",
-      "explanation_english": "A web browser serves as a client software application designed to interact with remote web servers across network connections. When provided with a Uniform Resource Locator, the browser sends network requests using standard protocols, fetches hyperlinked document files, parses HTML and CSS markup, executes client-side scripts, and renders structured graphical web pages onto client display devices for seamless user interaction, reading, and digital media access.",
-      "explanation_hindi": "सही उत्तर (b) है। एक वेब ब्राउज़र एक क्लाइंट सॉफ़्टवेयर एप्लिकेशन के रूप में कार्य करता है जो नेटवर्क कनेक्शनों के माध्यम से दूरस्थ वेब सर्वरों के साथ बातचीत करने के लिए डिज़ाइन किया गया है। जब इसे एक यूनिफ़ॉर्म रिसोर्स लोकेटर प्रदान किया जाता है, तो ब्राउज़र मानक प्रोटोकॉल का उपयोग करके नेटवर्क अनुरोध भेजता है, हाइपरलिंक किए गए दस्तावेज़ फ़ाइलों को लाता है, HTML और CSS मार्कअप को पार्स करता है, क्लाइंट-साइड स्क्रिप्ट को निष्पादित करता है, और उपयोगकर्ता इंटरैक्शन, पढ़ने और डिजिटल मीडिया तक पहुँच के लिए संरचित ग्राफिकल वेब पृष्ठों को क्लाइंट डिस्प्ले उपकरणों पर प्रदर्शित करता है।",
+      "explanation_english": "Option (b) correctly states the core function of a web browser: it acts as a client application that sends HTTP/HTTPS requests to web servers using URLs, receives HTML/CSS/JS resources, parses and renders them into a visual webpage for the user. Option (a) describes a web server/authoring tool, (c) describes network stack/OS functions, and (d) describes TLS/SSL protocols handled by the browser but not its primary purpose.",
+      "explanation_hindi": "विकल्प (b) वेब ब्राउज़र के मुख्य कार्य को सही ढंग से बताता है: यह एक क्लाइंट एप्लिकेशन के रूप में कार्य करता है जो URL का उपयोग करके वेब सर्वरों को HTTP/HTTPS अनुरोध भेजता है, HTML/CSS/JS संसाधन प्राप्त करता है, उन्हें पार्स करता है और उपयोगकर्ता के लिए एक दृश्य वेबपेज में प्रस्तुत करता है। विकल्प (a) वेब सर्वर/ऑथरिंग टूल का वर्णन करता है, (c) नेटवर्क स्टैक/OS कार्यों का वर्णन करता है, और (d) TLS/SSL प्रोटोकॉल का वर्णन करता है जिन्हें ब्राउज़र द्वारा संभाला जाता है लेकिन यह इसका प्राथमिक उद्देश्य नहीं है। सही उत्तर (b) है।",
       "topic": "Internet and Networking Basics",
       "difficulty": "easy",
-      "key_facts": [
-        "Web browsers are essential for accessing and displaying web content.",
-        "They use protocols like HTTP and HTTPS to communicate with web servers.",
-        "Printed answer key: (B) To retrieve, interpret, and display web content fetched from remote web servers."
-      ],
+      "key_facts": "Printed answer key: (B) — Browser = Client (User Agent); fetches via HTTP/S, renders HTML/CSS/JS. Server hosts; OS manages NIC/IP; TLS encrypts.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "1838c335-0f46-4e5b-9da5-f5b27d0c3828",

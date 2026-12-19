@@ -123,12 +123,12 @@
     {
       "id": "127179ee-14d7-493d-9cd8-ad8ce27da82a",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "ईडब्ल्यूएस संपत्ति मानदंडों के तहत, एक परिवार को ईडब्ल्यूएस स्थिति से बाहर रखा जाता है, चाहे उनकी",
+      "question_hindi": "केंद्र सरकार के आर्थिक रूप से कमजोर वर्ग (EWS) मानदंडों के तहत, एक परिवार EWS दर्जे के लिए अयोग्य हो जाता है यदि उसके पास कृषि भूमि है:",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प डी",
-        "विकल्प सी"
+        "पांच एकड़ या अधिक",
+        "तीन एकड़ या अधिक",
+        "एक हेक्टेयर या अधिक",
+        "दो हेक्टेयर या अधिक"
       ],
       "option_labels": [
         "A",
@@ -136,28 +136,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Constitutional Provisions for PwBD EWS SC ST and Disadvantaged Groups",
+      "source": "DoPT OM No. 36039/1/2019-Estt (Res) dated 31.01.2019; Constitution (103rd Amendment) Act 2019",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Under the EWS asset criteria, a family is excluded from EWS status regardless of their",
+      "question_english": "Under the Central Government's criteria for Economically Weaker Sections (EWS), a family is disqualified from EWS status if it owns agricultural land of:",
       "options_english": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प डी",
-        "विकल्प सी"
+        "Five acres or more",
+        "Three acres or more",
+        "One hectare or more",
+        "Two hectares or more"
       ],
-      "correct_answer": "d",
-      "explanation_english": "Under the Central Government criteria for EWS status, asset ownership serves as an exclusion filter alongside income. Regardless of annual income, a family is disqualified from claiming EWS reservation if they own or possess agricultural land measuring five acres and above, ensuring benefits reach genuinely destitute households.",
-      "explanation_hindi": "सही उत्तर (d) है। केंद्रीय सरकार के ईडब्ल्यूएस मानदंडों के तहत, संपत्ति का स्वामित्व आय के साथ-साथ एक बहिष्करण फ़िल्टर के रूप में कार्य करता है। वार्षिक आय की परवाह किए बिना, यदि किसी परिवार के पास पांच एकड़ या उससे अधिक कृषि भूमि है, तो वे ईडब्ल्यूएस आरक्षण का दावा करने के लिए अयोग्य होते हैं, जिससे लाभ वास्तव में गरीब परिवारों तक पहुंच सके।",
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct. The DoPT OM No. 36039/1/2019-Estt (Res) dated 31 Jan 2019 excludes families possessing agricultural land of 5 acres and above from EWS reservation, irrespective of income. Option (b) 3 acres is not the prescribed threshold. Options (c) and (d) use metric units not specified in the notification.",
+      "explanation_hindi": "विकल्प (a) सही है। DoPT कार्यालय ज्ञापन संख्या 36039/1/2019-स्था (आरक्षण) दिनांक 31 जनवरी 2019, पांच एकड़ और उससे अधिक कृषि भूमि रखने वाले परिवारों को आय की परवाह किए बिना EWS आरक्षण से बाहर करता है। विकल्प (b) तीन एकड़ निर्धारित सीमा नहीं है। विकल्प (c) और (d) मीट्रिक इकाइयों का उपयोग करते हैं जो अधिसूचना में निर्दिष्ट नहीं हैं। सही उत्तर (a) है।",
       "topic": "Constitutional Provisions for PwBD EWS SC ST and Disadvantaged Groups",
       "difficulty": "medium",
-      "key_facts": [
-        "ईडब्ल्यूएस के लिए संपत्ति मानदंड: 5 एकड़ और ऊपर",
-        "आय के बावजूद संपत्ति स्वामित्व का प्रभाव",
-        "Printed answer key: (D) 5 acres and above"
-      ],
+      "key_facts": "Printed answer key: (A) — DoPT OM 31 Jan 2019; EWS asset criteria: agricultural land ≥5 acres; residential plot ≥100 sq yd (notified municipality) / ≥200 sq yd (other); residential flat ≥1000 sq ft.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "e1eb21fe-28c2-4ccb-80a3-d6f8c6461e94",

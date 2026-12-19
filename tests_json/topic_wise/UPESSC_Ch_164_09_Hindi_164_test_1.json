@@ -277,23 +277,29 @@
         "C",
         "D"
       ],
-      "question_english": "निम्नलिखित प्रश्न में, चार विकल्पों में से, उस विकल्प का चयन करें जो दिए गए वाक्य के लिए वृत्ति के भेद का सबसे अच्छा विकल्प है।\nकृपया पुस्तकालय जाने का रास्ता बताइए |",
-      "question_hindi": "निम्नलिखित प्रश्न में, चार विकल्पों में से, उस विकल्प का चयन करें जो दिए गए वाक्य के लिए वृत्ति के भेद का सबसे अच्छा विकल्प है।\nकृपया पुस्तकालय जाने का रास्ता बताइए |",
+      "question_english": "Identify the type of 'Vritti' (mood/function) in the following sentence: 'Please tell me the way to the railway station.'",
+      "question_hindi": "निम्नलिखित वाक्य में वृत्ति का भेद पहचानिए: 'कृपया मुझे रेलवे स्टेशन जाने का रास्ता बताइए।'",
       "options_english": [
-        "संकेतार्थ",
-        "विध्यर्थ",
-        "सम्भावनार्थ",
-        "संदेहार्थ"
+        "Indicative (संकेतार्थ)",
+        "Imperative (विध्यर्थ)",
+        "Optative (इच्छार्थ)",
+        "Potential (सामर्थ्यार्थ)"
       ],
       "options_hindi": [
         "संकेतार्थ",
         "विध्यर्थ",
-        "सम्भावनार्थ",
-        "संदेहार्थ"
+        "इच्छार्थ",
+        "सामर्थ्यार्थ"
       ],
       "correct_answer": "a",
-      "explanation_english": "The sentence asks for directions, which indicates a request for information, making it indicative (संकेतार्थ).",
-      "explanation_hindi": "यह वाक्य दिशा पूछ रहा है, जो जानकारी के लिए अनुरोध को दर्शाता है, इसलिए यह संकेतार्थ है।"
+      "explanation_english": "The sentence 'Please tell me the way to the railway station' is a request for information (direction). In Hindi grammar, a sentence that conveys a fact, question, or information falls under 'Sanketarth' (Indicative/Declarative mood), even if framed politely. It is not a command (Vidhyarth), a wish (Iccharth), or an expression of capacity (Samarthyarth). Option (a) is correct.",
+      "explanation_hindi": "वाक्य 'कृपया मुझे रेलवे स्टेशन जाने का रास्ता बताइए' सूचना (दिशा) प्राप्त करने का अनुरोध है। हिंदी व्याकरण में, तथ्य, प्रश्न या सूचना व्यक्त करने वाला वाक्य 'संकेतार्थ' (विधानार्थ/सूचनार्थ) के अंतर्गत आता है, भले ही वह विनम्रता से कहा गया हो। यह आज्ञा (विध्यर्थ), इच्छा (इच्छार्थ) या सामर्थ्य (सामर्थ्यार्थ) व्यक्त नहीं करता। विकल्प (a) सही है। सही उत्तर (a) है।",
+      "key_facts": "Printed answer key: (A) — Sanketarth (Indicative) covers statements, questions, and requests for information; Vidhyarth is for commands/orders.",
+      "source": "NCERT Hindi Vyakaran (Grammar) Class 9/10; Standard Hindi Grammar texts (Vritti Prakar)",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file"
+      ]
     }
   ]
 }

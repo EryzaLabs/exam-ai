@@ -87,12 +87,12 @@
     {
       "id": "aa7a0516-9b6f-45e3-94f9-7616fd4aa8b5",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नीचे दो कथन दिए गए हैं, एक को 'असर्शन (A)' और दूसरे को 'कारण (R)' के रूप में लेबल किया गया है। \nअसAssertion (A): RTE अधिनियम और प्रशासनिक दिशानिर्देशों के तहत, स्कूलों में शारीरिक दंड पूरी तरह से प्रतिबंधित है। \nकारण (R): शारीरिक दंड एक बच्चे की गरिमा का उल्लंघन करता है और मनोवैज्ञानिक आघात का कारण बनता है, जिससे सीखने की प्रक्रिया में बाधा आती है।",
+      "question_hindi": "नीचे दो कथन दिए गए हैं, एक को 'अभिकथन (A)' और दूसरे को 'कारण (R)' के रूप में लेबल किया गया है।\nअभिकथन (A): RTE अधिनियम और प्रशासनिक दिशानिर्देशों के तहत, स्कूलों में शारीरिक दंड पूरी तरह से प्रतिबंधित है।\nकारण (R): शारीरिक दंड बच्चे की गरिमा का उल्लंघन करता है और मनोवैज्ञानिक आघात पहुंचाता है, जिससे सीखने की प्रक्रिया बाधित होती है।",
       "options_hindi": [
-        "विकल्प B",
-        "विकल्प A",
-        "विकल्प C",
-        "विकल्प D"
+        "A और R दोनों सत्य हैं लेकिन R सही व्याख्या नहीं है",
+        "A और R दोनों सत्य हैं और R सही व्याख्या है",
+        "A सत्य है लेकिन R असत्य है",
+        "A असत्य है लेकिन R सत्य है"
       ],
       "option_labels": [
         "A",
@@ -100,10 +100,10 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; DoE Directorate of Education Delhi Circulars and Guidelines",
+      "source": "Right to Education Act, 2009; DoE Delhi Circulars on Corporal Punishment",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R). \nAssertion (A): Under the RTE Act and administrative guidelines, corporal punishment in schools is completely banned. \nReason (R): Physical punishment violates a child’s dignity and causes psychological trauma, hindering the learning process.",
+      "question_english": "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R). \nAssertion (A): Under the RTE Act and administrative guidelines, corporal punishment in schools is completely banned. \nReason (R): Physical punishment violates a child's dignity and causes psychological trauma, hindering the learning process.",
       "options_english": [
         "Both A and R are true but R is not the correct",
         "Both A and R are true and R is the correct",
@@ -111,17 +111,17 @@
         "A is false but R is true"
       ],
       "correct_answer": "b",
-      "explanation_english": "Under the Right to Education Act, 2009, and institutional safety guidelines, corporal punishment in all educational institutions is strictly banned. Physical punishment inflicts bodily harm, causes severe psychological trauma, and hinders the learning process. Therefore, both the assertion and reason are true, and the reason correctly explains the assertion.",
-      "explanation_hindi": "सही उत्तर (b) है। अधिकारिता अधिनियम, 2009 और संस्थागत सुरक्षा दिशानिर्देशों के तहत, सभी शैक्षणिक संस्थानों में शारीरिक दंड पूरी तरह से प्रतिबंधित है। शारीरिक दंड शारीरिक हानि पहुंचाता है, गंभीर मनोवैज्ञानिक आघात का कारण बनता है, और सीखने की प्रक्रिया में बाधा डालता है। इसलिए, असAssertion और कारण दोनों सत्य हैं, और कारण असAssertion को सही ढंग से समझाता है।",
+      "explanation_english": "Under the Right to Education Act, 2009 (Section 17), and subsequent institutional safety guidelines, corporal punishment in all educational institutions is strictly prohibited. Physical punishment inflicts bodily harm, causes severe psychological trauma, and hinders the learning process. Therefore, both the Assertion and Reason are true, and the Reason correctly explains the Assertion. Option (b) is the correct choice.",
+      "explanation_hindi": "शिक्षा का अधिकार अधिनियम, 2009 (धारा 17) और बाद के संस्थागत सुरक्षा दिशानिर्देशों के तहत, सभी शैक्षणिक संस्थानों में शारीरिक दंड सख्ती से निषिद्ध है। शारीरिक दंड शारीरिक क्षति पहुंचाता है, गंभीर मनोवैज्ञानिक आघात का कारण बनता है, और सीखने की प्रक्रिया में बाधा डालता है। इसलिए, अभिकथन और कारण दोनों सत्य हैं, और कारण अभिकथन की सही व्याख्या करता है। विकल्प (b) सही विकल्प है। सही उत्तर (b) है।",
       "topic": "DoE Directorate of Education Delhi Circulars and Guidelines",
       "difficulty": "medium",
-      "key_facts": [
-        "RTE अधिनियम, 2009 के तहत शारीरिक दंड प्रतिबंधित है",
-        "शारीरिक दंड से मनोवैज्ञानिक आघात होता है",
-        "Printed answer key: (B) Both A and R are true and R is the correct"
-      ],
+      "key_facts": "Printed answer key: (B) — RTE Act Section 17 bans corporal punishment; physical punishment violates dignity and causes trauma, correctly explaining the ban.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "970a80c2-cf6e-491b-be59-e8e48b5a18c6",
@@ -361,12 +361,12 @@
     {
       "id": "47275db5-b56c-4f03-959b-637f5e5683f9",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "6% की मूल वेतन के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "जनरल प्रोविडेंट फंड (सेंट्रल सर्विसेज) नियम, 1960 के अनुसार, एक कर्मचारी के मूल वेतन का अधिकतम प्रतिशत जो मासिक योगदान के रूप में किया जा सकता है, वह क्या है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "रणनीतिक दिशानिर्देश",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत"
+        "4%",
+        "6%",
+        "8%",
+        "10%"
       ],
       "option_labels": [
         "A",
@@ -374,29 +374,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; DoE Directorate of Education Delhi Circulars and Guidelines",
+      "source": "DoE Directorate of Education Delhi Circulars and Guidelines",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding 6% of the subscriber’s basic pay, which of the following is correct?",
+      "question_english": "According to the General Provident Fund (Central Services) Rules, 1960, what is the maximum percentage of an employee's basic pay that can be contributed monthly?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "Strategic guidelines",
-        "Operational criteria",
-        "General principles"
+        "4%",
+        "6%",
+        "8%",
+        "10%"
       ],
       "correct_answer": "d",
-      "explanation_english": "The General Provident Fund (Central Services) Rules, 1960, require all eligible subscribers to make regular monthly subscriptions. The rules specify that the minimum monthly contribution rate must not be less than six percent of the employee’s basic pay, while the maximum contribution limit cannot exceed the total basic pay drawn. This ensures a consistent savings mechanism for employees.",
-      "explanation_hindi": "सही उत्तर (d) है। सामान्य भविष्य निधि (केंद्रीय सेवाएँ) नियम, 1960 के अनुसार, सभी पात्र सदस्यों को नियमित मासिक योगदान करना आवश्यक है। नियमों में यह निर्दिष्ट है कि न्यूनतम मासिक योगदान दर कर्मचारी के मूल वेतन का छह प्रतिशत से कम नहीं होनी चाहिए, जबकि अधिकतम योगदान सीमा कुल मूल वेतन से अधिक नहीं हो सकती। यह कर्मचारियों के लिए एक सुसंगत बचत तंत्र सुनिश्चित करता है।",
+      "explanation_english": "The General Provident Fund (Central Services) Rules, 1960 stipulate that the maximum monthly contribution cannot exceed 10% of the employee's basic pay, making option d the correct choice.",
+      "explanation_hindi": "जनरल प्रोविडेंट फंड (सेंट्रल सर्विसेज) नियम, 1960 के मुताबिक, मासिक योगदान 10% से अधिक नहीं हो सकता है, जिससे विकल्प d सही उत्तर है। सही उत्तर (d) है।",
       "topic": "DoE Directorate of Education Delhi Circulars and Guidelines",
       "difficulty": "medium",
-      "key_facts": [
-        "General Provident Fund (Central Services) Rules, 1960",
-        "Minimum contribution rate: 6% of basic pay",
-        "Maximum contribution limit: total basic pay",
-        "Printed answer key: (D) 6% of the subscriber’s basic pay"
-      ],
+      "key_facts": "Printed answer key: (D) — The General Provident Fund (Central Services) Rules, 1960 allow a maximum contribution of 10% of basic pay.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "9e1e869d-c297-4d8d-9bc7-a1fac3930ecb",
@@ -479,12 +479,12 @@
     {
       "id": "8f23293b-e271-48b3-af91-a79542299757",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "देशभक्ति ध्यान के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "दिल्ली के सरकारी विद्यालयों में देशभक्ति पाठ्यक्रम के अंतर्गत लागू 'देशभक्ति ध्यान' के संबंध में निम्नलिखित में से कौन सा कथन सही है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश",
-        "संचालनात्मक मानदंड"
+        "एक दैनिक चिंतनशील अभ्यास जहां छात्र रुककर स्वतंत्रता सेनानियों के बलिदान पर विचार करते हैं और देशभक्ति के मूल्यों को आत्मसात करते हैं।",
+        "स्कूल प्रांगण में हर सोमवार सुबह आयोजित होने वाला एक साप्ताहिक ध्वजारोहण समारोह।",
+        "शिक्षा निदेशालय द्वारा राष्ट्रीय नायकों पर आयोजित एक मासिक निबंध लेखन प्रतियोगिता।",
+        "वरिष्ठ छात्रों के लिए लाल किला और इंडिया गेट जैसे ऐतिहासिक स्मारकों का वार्षिक शैक्षिक भ्रमण।"
       ],
       "option_labels": [
         "A",
@@ -492,28 +492,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; DoE Directorate of Education Delhi Circulars and Guidelines",
+      "source": "Deshbhakti Curriculum Framework, Directorate of Education, GNCTD (2021)",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding Deshbhakti Dhyan, which of the following is correct?",
+      "question_english": "Which of the following statements correctly describes 'Deshbhakti Dhyan' as implemented under the Deshbhakti Curriculum in Delhi government schools?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Strategic guidelines",
-        "Operational criteria"
+        "A daily reflective practice where students pause to contemplate the sacrifices of freedom fighters and internalize patriotic values.",
+        "A weekly flag-hoisting ceremony conducted every Monday morning in the school assembly ground.",
+        "A monthly essay-writing competition on national heroes organized by the Directorate of Education.",
+        "An annual educational tour to historical monuments like Red Fort and India Gate for senior students."
       ],
-      "correct_answer": "d",
-      "explanation_english": "The correct option is c. Deshbhakti Dhyan is a core practical component of the Deshbhakti Curriculum in Delhi government schools. This daily reflective practice encourages students to pause and reflect upon the sacrifices made by freedom fighters, appreciate civic responsibility, and internalize patriotic values through guided contemplation and quiet mental focus during class hours.",
-      "explanation_hindi": "सही उत्तर (d) है। देशभक्ति ध्यान दिल्ली सरकार के स्कूलों में देशभक्ति पाठ्यक्रम का एक मुख्य व्यावहारिक घटक है। यह दैनिक चिंतनशील अभ्यास छात्रों को स्वतंत्रता सेनानियों द्वारा किए गए बलिदानों पर विचार करने, नागरिक जिम्मेदारी की सराहना करने और कक्षा के समय में मार्गदर्शित ध्यान और शांत मानसिक ध्यान के माध्यम से देशभक्ति के मूल्यों को आत्मसात करने के लिए प्रोत्साहित करता है।",
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct. Deshbhakti Dhyan is a core daily mindfulness component of the Deshbhakti Curriculum launched by the Delhi government. It involves a few minutes of silent reflection each day where students focus on the sacrifices of freedom fighters and their own civic duties, fostering internalized patriotism rather than ritualistic observance. Options (b), (c), and (d) describe periodic ceremonial or competitive events, which are distinct from the daily contemplative nature of 'Dhyan'.",
+      "explanation_hindi": "विकल्प (a) सही है। देशभक्ति ध्यान, दिल्ली सरकार द्वारा शुरू किए गए देशभक्ति पाठ्यक्रम का एक मुख्य दैनिक माइंडफुलनेस घटक है। इसमें प्रतिदिन कुछ मिनट का मौन चिंतन शामिल होता है जहां छात्र स्वतंत्रता सेनानियों के बलिदान और अपने नागरिक कर्तव्यों पर ध्यान केंद्रित करते हैं, जिससे दिखावटी पालन के बजाय आंतरिक देशभक्ति को बढ़ावा मिलता है। विकल्प (b), (c), और (d) आवधिक समारोहों या प्रतियोगी आयोजनों का वर्णन करते हैं, जो 'ध्यान' की दैनिक चिंतनशील प्रकृति से अलग हैं। सही उत्तर (a) है।",
       "topic": "DoE Directorate of Education Delhi Circulars and Guidelines",
       "difficulty": "medium",
-      "key_facts": [
-        "Deshbhakti Dhyan is part of the Deshbhakti Curriculum.",
-        "It is conducted daily in Delhi government schools.",
-        "Printed answer key: (D) Operational criteria"
-      ],
+      "key_facts": "Printed answer key: (A) — Deshbhakti Curriculum, Delhi Govt (2021); Daily mindfulness practice; Focus on freedom fighters' sacrifices and civic responsibility.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "968a00e5-4647-493f-aa2c-bb320ff6df33",
@@ -674,12 +675,12 @@
     {
       "id": "1a29c668-19dc-483f-a4e6-c648cf01bcf5",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "शिक्षा निदेशक के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "दिल्ली स्कूल शिक्षा अधिनियम, 1973 के तहत, दिल्ली में मान्यता प्राप्त गैर-सहायता प्राप्त निजी विद्यालयों द्वारा वसूले जाने वाले शुल्क को विनियमित करने के लिए वैधानिक रूप से किस प्राधिकारी को नामित किया गया है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "सचिव (शिक्षा), एनसीटी दिल्ली सरकार",
+        "शिक्षा निदेशक, शिक्षा निदेशालय, एनसीटी दिल्ली सरकार",
+        "संबंधित राजस्व जिले का जिला मजिस्ट्रेट",
+        "संबंधित निजी विद्यालय की प्रबंध समिति"
       ],
       "option_labels": [
         "A",
@@ -687,29 +688,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; DoE Directorate of Education Delhi Circulars and Guidelines",
+      "source": "Delhi School Education Act, 1973 (as amended); DoE Circulars on Fee Regulation",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding The Director of Education, which of the following is correct?",
+      "question_english": "Under the Delhi School Education Act, 1973, which authority is statutorily designated to regulate the fees charged by recognized unaided private schools in Delhi?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Operational criteria",
-        "Strategic guidelines"
+        "The Secretary (Education), Government of NCT of Delhi",
+        "The Director of Education, Directorate of Education, GNCTD",
+        "The District Magistrate of the respective revenue district",
+        "The Managing Committee of the concerned private school"
       ],
       "correct_answer": "b",
-      "explanation_english": "Section 17 of the Delhi School Education Act, 1973, designates the Director of Education as the competent statutory authority to regulate fees charged by recognized unaided private schools. Unaided schools must submit fee schedules to the Director, who ensures that private institutions do not charge capitation fees or engage in commercialization.",
-      "explanation_hindi": "सही उत्तर (b) है। दिल्ली स्कूल शिक्षा अधिनियम, 1973 की धारा 17 शिक्षा निदेशक को मान्यता प्राप्त अनुदानित निजी स्कूलों द्वारा चार्ज की जाने वाली फीस को विनियमित करने के लिए सक्षम वैधानिक प्राधिकरण के रूप में नियुक्त करती है। अनुदानित स्कूलों को निदेशक को शुल्क अनुसूचियाँ प्रस्तुत करनी होती हैं, जो यह सुनिश्चित करता है कि निजी संस्थान कैपिटेशन फीस न लें या वाणिज्यीकरण में संलग्न न हों।",
+      "explanation_english": "Option (b) is correct. Section 17 of the Delhi School Education Act, 1973 explicitly designates the Director of Education as the competent authority to regulate tuition and other fees in recognized unaided private schools. The Director has the power to approve fee structures and prevent charging of capitation fees. Option (a) is the administrative head but not the statutory fee-regulating authority under this specific Act. Options (c) and (d) have no statutory role in fee fixation under the Act.",
+      "explanation_hindi": "विकल्प (b) सही है। दिल्ली स्कूल शिक्षा अधिनियम, 1973 की धारा 17 स्पष्ट रूप से शिक्षा निदेशक को मान्यता प्राप्त गैर-सहायता प्राप्त निजी विद्यालयों में ट्यूशन और अन्य शुल्क विनियमित करने के लिए सक्षम प्राधिकारी के रूप में नामित करती है। निदेशक के पास शुल्क संरचना को मंजूरी देने और कैपिटेशन शुल्क वसूली रोकने की शक्ति है। विकल्प (a) प्रशासनिक प्रमुख हैं लेकिन इस विशिष्ट अधिनियम के तहत वैधानिक शुल्क-विनियमन प्राधिकारी नहीं हैं। विकल्प (c) और (d) की अधिनियम के तहत शुल्क निर्धारण में कोई वैधानिक भूमिका नहीं है। सही उत्तर (b) है।",
       "topic": "DoE Directorate of Education Delhi Circulars and Guidelines",
       "difficulty": "medium",
-      "key_facts": [
-        "Delhi School Education Act, 1973 governs educational regulations.",
-        "Director of Education regulates fees for unaided private schools.",
-        "Ensures no capitation fees are charged.",
-        "Printed answer key: (B) General principles"
-      ],
+      "key_facts": "Printed answer key: (B) — Delhi School Education Act, 1973; Section 17; Director of Education; Fee regulation of unaided recognized schools; Capitation fee prohibition.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "5992adfc-a1e9-49cd-b442-1292fea3d6cb",

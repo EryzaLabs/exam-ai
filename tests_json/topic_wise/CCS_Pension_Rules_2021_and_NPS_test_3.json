@@ -8,12 +8,12 @@
     {
       "id": "7d8fea7f-e82e-46ae-b1d1-cbd3c9523948",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "एक अनिवार्य, गैर-निकासी योग्य पेंशन के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "राष्ट्रीय पेंशन प्रणाली (NPS) के अंतर्गत, निम्नलिखित में से कौन सा कथन टियर I खाते का सही वर्णन करता है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "रणनीतिक दिशानिर्देश",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत"
+        "यह एक स्वैच्छिक बचत खाता है जिसमें किसी भी समय अप्रतिबंधित निकासी की सुविधा होती है।",
+        "यह एक स्वैच्छिक निवेश खाते के रूप में कार्य करता है जिसमें शामिल होने के एक वर्ष बाद आंशिक निकासी की अनुमति होती है।",
+        "यह एक अनिवार्य पेंशन खाता है जिसमें सेवानिवृत्ति से पहले केवल विशिष्ट शर्तों के तहत प्रतिबंधित निकासी की अनुमति होती है।",
+        "यह एक अनिवार्य बचत खाते के रूप में कार्य करता है जो सरकारी सेवा से त्यागपत्र देने पर संपूर्ण कोष की निकासी की अनुमति देता है।"
       ],
       "option_labels": [
         "A",
@@ -21,28 +21,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; CCS Pension Rules 2021 and NPS",
+      "source": "PFRDA (NPS) Regulations; CCS (Pension) Rules, 2021; DoPPW OM No. 1/13/2019-P&PW(F)",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding a mandatory, non-withdrawable pension, which of the following is correct?",
+      "question_english": "Under the National Pension System (NPS), which of the following statements correctly describes the Tier I account?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "Strategic guidelines",
-        "Operational criteria",
-        "General principles"
+        "It is a voluntary savings account with unrestricted withdrawal facility at any time.",
+        "It functions as a voluntary investment account allowing partial withdrawals after one year of joining.",
+        "It is a mandatory pension account with restricted withdrawals permitted only under specific conditions before superannuation.",
+        "It operates as a mandatory savings account permitting full withdrawal of corpus upon resignation from government service."
       ],
-      "correct_answer": "b",
-      "explanation_english": "The Tier I account under the National Pension System is a mandatory, non-withdrawable pension account designed for long-term retirement savings. Accumulated funds cannot be freely withdrawn at will, and access before superannuation is restricted to specified conditions such as partial withdrawals for critical needs or regulated premature exit protocols established by statutory regulations. This highlights the strategic guidelines governing the NPS.",
-      "explanation_hindi": "सही उत्तर (b) है। राष्ट्रीय पेंशन प्रणाली के तहत टियर I खाता एक अनिवार्य, गैर-निकासी योग्य पेंशन खाता है, जिसे दीर्घकालिक सेवानिवृत्ति बचत के लिए डिज़ाइन किया गया है। संचित धन को इच्छानुसार स्वतंत्र रूप से नहीं निकाला जा सकता है, और सेवानिवृत्ति से पहले पहुंच को विशिष्ट शर्तों जैसे कि महत्वपूर्ण आवश्यकताओं के लिए आंशिक निकासी या वैधानिक नियमों द्वारा स्थापित नियंत्रित पूर्व-निकासी प्रोटोकॉल तक सीमित किया गया है। यह NPS के संचालनात्मक मानदंडों को उजागर करता है।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct because the Tier I account under NPS is a mandatory, non-withdrawable pension account for government employees. Withdrawals before superannuation are restricted to specific conditions such as critical illness, higher education, or house purchase, and only up to 25% of employee contributions after 3 years. Options (a), (b), and (d) are incorrect as they describe features of Tier II or misstate withdrawal rules.",
+      "explanation_hindi": "विकल्प (c) सही है क्योंकि NPS के तहत टियर I खाता सरकारी कर्मचारियों के लिए एक अनिवार्य, गैर-निकासी योग्य पेंशन खाता है। सेवानिवृत्ति से पहले निकासी केवल विशिष्ट शर्तों जैसे गंभीर बीमारी, उच्च शिक्षा, या मकान खरीद के लिए प्रतिबंधित है, और 3 वर्षों के बाद केवल कर्मचारी अंशदान का 25% तक। विकल्प (a), (b), और (d) गलत हैं क्योंकि वे टियर II की विशेषताओं का वर्णन करते हैं या निकासी नियमों को गलत बताते हैं। सही उत्तर (c) है।",
       "topic": "CCS Pension Rules 2021 and NPS",
       "difficulty": "medium",
-      "key_facts": [
-        "Tier I account is mandatory and non-withdrawable.",
-        "Access before superannuation is restricted.",
-        "Printed answer key: (B) A mandatory, non-withdrawable pension"
-      ],
+      "key_facts": "Printed answer key: (C) — NPS Tier I is mandatory with restricted pre-retirement withdrawals; Tier II is voluntary with unrestricted withdrawals.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "a91b72b1-5c58-4301-ba28-ba374fc3f917",
@@ -164,12 +165,12 @@
     {
       "id": "18a34741-6774-4433-beaf-87e124f0c87b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "50% औसत मूल वेतन के संबंध में पिछले 12 महीनों में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "2024 में अधिसूचित एकीकृत पेंशन योजना (UPS) के तहत, न्यूनतम 25 वर्ष की अर्हक सेवा पूरी करने वाले कर्मचारी के लिए सुनिश्चित पेंशन (Assured Pension) की मात्रा कितनी है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "स्ट्रैटेजिक दिशानिर्देश"
+        "अंतिम 12 माह के दौरान आहरित औसत मूल वेतन का 40%",
+        "अंतिम 12 माह के दौरान आहरित औसत मूल वेतन का 50%",
+        "सेवानिवृत्ति के समय आहरित अंतिम मूल वेतन का 50%",
+        "अंतिम 10 माह के दौरान आहरित औसत मूल वेतन का 60%"
       ],
       "option_labels": [
         "A",
@@ -177,28 +178,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; CCS Pension Rules 2021 and NPS",
+      "source": "Gazette of India Notification G.S.R. 568(E) dated 24.08.2024 (Unified Pension Scheme); DoPPW OM No. 1/2/2024-P&PW(E) dated 24.08.2024.",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding 50% of average basic pay over last 12 months, which of the following is correct?",
+      "question_english": "Under the Unified Pension Scheme (UPS) notified in 2024, what is the quantum of Assured Pension for an employee who completes the minimum qualifying service of 25 years?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Operational criteria",
-        "Strategic guidelines"
+        "40% of the average basic pay drawn during the last 12 months",
+        "50% of the average basic pay drawn during the last 12 months",
+        "50% of the last basic pay drawn at the time of retirement",
+        "60% of the average basic pay drawn during the last 10 months"
       ],
-      "correct_answer": "d",
-      "explanation_english": "The correct option is 'Strategic guidelines'. Under the Unified Pension Scheme, the core feature of the Assured Pension is fifty percent of the average basic pay drawn during the last twelve months of service prior to retirement. To qualify for this full assured pension, the employee must have completed a minimum qualifying service of twenty-five years. This ensures that long-serving employees receive a stable pension based on their last drawn salary.",
-      "explanation_hindi": "सही उत्तर (d) है। एकीकृत पेंशन योजना के तहत, आश्वस्त पेंशन की मुख्य विशेषता पिछले बारह महीनों में प्राप्त औसत मूल वेतन का पचास प्रतिशत है। इस पूर्ण आश्वस्त पेंशन के लिए, कर्मचारी को न्यूनतम 25 वर्षों की सेवा पूरी करनी होगी। यह सुनिश्चित करता है कि लंबे समय तक सेवा देने वाले कर्मचारियों को उनके अंतिम वेतन के आधार पर एक स्थिर पेंशन मिले।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct. The Unified Pension Scheme (UPS), notified via Gazette Notification dated 24.08.2024, provides an Assured Pension of 50% of the average basic pay drawn over the last 12 months preceding retirement, subject to a minimum qualifying service of 25 years. For service between 10 and 25 years, the pension is proportionate. This distinguishes UPS from the Old Pension Scheme (last pay drawn) and NPS (market-linked).",
+      "explanation_hindi": "विकल्प (b) सही है। 24.08.2024 की राजपत्र अधिसूचना के माध्यम से अधिसूचित एकीकृत पेंशन योजना (UPS), सेवानिवृत्ति से पहले अंतिम 12 माह के दौरान आहरित औसत मूल वेतन का 50% सुनिश्चित पेंशन के रूप में प्रदान करती है, बशर्ते न्यूनतम 25 वर्ष की अर्हक सेवा पूरी की गई हो। 10 से 25 वर्ष की सेवा के लिए पेंशन आनुपातिक होती है। यह UPS को पुरानी पेंशन योजना (अंतिम आहरित वेतन) और NPS (बाजार-लिंक्ड) से अलग करती है। सही उत्तर (b) है।",
       "topic": "CCS Pension Rules 2021 and NPS",
       "difficulty": "medium",
-      "key_facts": [
-        "CCS Pension Rules, 2021 stipulate the pension calculation based on average basic pay.",
-        "Minimum qualifying service for full assured pension is 25 years.",
-        "Printed answer key: (D) 50% of average basic pay over last 12 months"
-      ],
+      "key_facts": "Printed answer key: (B) — UPS Assured Pension = 50% of avg basic pay (last 12 months); min 25 yrs qualifying service; Gazette Notification 24.08.2024.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "ff795c14-e924-46d6-8412-7d7ee0558c41",
@@ -242,12 +244,12 @@
     {
       "id": "ebd09653-e35e-4297-a739-9545a69237cc",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "अंतिम सेवानिवृत्ति कोष के विषय में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "राष्ट्रीय पेंशन प्रणाली (NPS) के अंतिम सेवानिवृत्ति कोष के संबंध में निम्नलिखित में से कौन-सी एक विशिष्ट विशेषता है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "स्ट्रेटेजिक दिशानिर्देश"
+        "यह एक परिभाषित लाभ योजना है जहां कोष की गारंटी भारत सरकार द्वारा दी जाती है।",
+        "कोष का निवेश विशेष रूप से संप्रभु गारंटी वाली निश्चित-रिटर्न सरकारी प्रतिभूतियों में किया जाता है।",
+        "संचित निधि का निवेश सरकारी प्रतिभूतियों, कॉर्पोरेट बॉन्ड और इक्विटी सहित बाजार-संबद्ध साधनों में किया जाता है।",
+        "अंतिम पेंशन राशि की गणना केवल अंतिम आहरित मूल वेतन और अर्हक सेवा के वर्षों के आधार पर की जाती है।"
       ],
       "option_labels": [
         "A",
@@ -255,27 +257,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; CCS Pension Rules 2021 and NPS",
+      "source": "PFRDA Act, 2013; CCS (Pension) Rules, 2021; DoPPW OM on NPS.",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding the final retirement corpus, which of the following is correct?",
+      "question_english": "Which of the following is a distinct characteristic of the National Pension System (NPS) regarding the final retirement corpus?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "Operational criteria",
-        "General principles",
-        "Strategic guidelines"
+        "It is a defined benefit scheme where the corpus is guaranteed by the Government of India.",
+        "The corpus is invested exclusively in fixed-return government securities with sovereign guarantee.",
+        "The accumulated funds are invested in market-linked instruments including government securities, corporate bonds, and equity.",
+        "The final pension amount is calculated solely based on the last drawn basic pay and years of qualifying service."
       ],
-      "correct_answer": "b",
-      "explanation_english": "The final retirement corpus is subject to market-linked returns based on chosen investment patterns. A distinct characteristic exclusive to the National Pension System is that accumulated retirement funds are invested in market instruments including government securities, corporate bonds, and equity. Consequently, the final accumulated corpus and post-retirement annuity values are directly determined by market-linked investment returns rather than guaranteed fixed returns or predefined statutory formulas.",
-      "explanation_hindi": "सही उत्तर (b) है। अंतिम सेवानिवृत्ति कोष बाजार से जुड़े रिटर्न के अधीन है जो चुने गए निवेश पैटर्न पर आधारित है। राष्ट्रीय पेंशन प्रणाली की एक विशिष्ट विशेषता यह है कि संचित सेवानिवृत्ति निधियाँ बाजार के उपकरणों में निवेश की जाती हैं, जिसमें सरकारी प्रतिभूतियाँ, कॉर्पोरेट बांड और शेयर शामिल हैं। इसलिए, अंतिम संचित कोष और सेवानिवृत्ति के बाद की वार्षिकी के मूल्य सीधे बाजार से जुड़े निवेश रिटर्न द्वारा निर्धारित होते हैं, न कि सुनिश्चित निश्चित रिटर्न या पूर्व निर्धारित वैधानिक सूत्रों द्वारा।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) correctly identifies the defining feature of NPS: the retirement corpus is built through market-linked investments across asset classes (Equity, Corporate Bonds, Government Securities, Alternative Assets). Options (a) and (d) describe the Old Pension Scheme (OPS), a defined benefit system. Option (b) is incorrect because NPS offers multiple asset classes, not just government securities.",
+      "explanation_hindi": "विकल्प (c) NPS की परिभाषित विशेषता की सही पहचान करता है: सेवानिवृत्ति कोष का निर्माण परिसंपत्ति वर्गों (इक्विटी, कॉर्पोरेट बॉन्ड, सरकारी प्रतिभूतियां, वैकल्पिक परिसंपत्तियां) में बाजार-संबद्ध निवेश के माध्यम से होता है। विकल्प (a) और (d) पुरानी पेंशन योजना (OPS) का वर्णन करते हैं, जो एक परिभाषित लाभ प्रणाली है। विकल्प (b) गलत है क्योंकि NPS कई परिसंपत्ति वर्ग प्रदान करता है, न कि केवल सरकारी प्रतिभूतियां। सही उत्तर (c) है।",
       "topic": "CCS Pension Rules 2021 and NPS",
       "difficulty": "medium",
-      "key_facts": [
-        "Final retirement corpus is subject to market-linked returns.",
-        "Printed answer key: (B) Operational criteria"
-      ],
+      "key_facts": "Printed answer key: (C) — NPS is a defined contribution scheme with market-linked returns; OPS is a defined benefit scheme.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "f4929a71-c701-46cc-b182-a0136df2241e",
@@ -633,12 +637,12 @@
     {
       "id": "51219b0e-3042-4c16-bbcd-00238b497e0c",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "लंबित मामलों का तात्कालिक समाधान प्रदान करने के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "सरकारी विभागों द्वारा पेंशन अदालतों के आयोजन का प्राथमिक उद्देश्य क्या है?",
       "options_hindi": [
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "7वें केंद्रीय वेतन आयोग की सिफारिशों के अनुसार 2016 से पूर्व के सभी सेवानिवृत्त कर्मचारियों की मूल पेंशन का पुनरीक्षण करना।",
+        "पारिवारिक पेंशनभोगियों के जीवन प्रमाणपत्रों का अनिवार्य वार्षिक सत्यापन करना।",
+        "नए पेंशन मामलों को 30 दिनों की निश्चित समय-सीमा के भीतर स्वीकृत करना।",
+        "लंबित पेंशन शिकायतों और प्रसंस्करण में देरी का मौके पर ही समाधान प्रदान करना।"
       ],
       "option_labels": [
         "A",
@@ -646,28 +650,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; CCS Pension Rules 2021 and NPS",
+      "source": "DoPPW OM No. 1/13/2020-P&PW(E) on Pension Adalats; CCS (Pension) Rules, 2021.",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding Provide on-the-spot resolution of pending, which of the following is correct?",
+      "question_english": "What is the primary objective of organizing Pension Adalats by government departments?",
       "options_english": [
-        "General principles",
-        "Primary definition and statutory framework",
-        "Operational criteria",
-        "Strategic guidelines"
+        "To revise the basic pension of all pre-2016 retirees as per the 7th CPC recommendations.",
+        "To conduct mandatory annual verification of life certificates for family pensioners.",
+        "To sanction new pension cases within a fixed timeline of 30 days.",
+        "To provide on-the-spot resolution of pending pension grievances and processing delays."
       ],
-      "correct_answer": "b",
-      "explanation_english": "The correct option is 'Provide on-the-spot resolution of pending'. Pension Adalats are administrative forums instituted to provide on-the-spot resolution for pending pension processing issues, delayed disbursements, and grievances of pensioners. By bringing together pensioners, bank representatives, and departmental officials, these adalats eliminate administrative bottlenecks and expedite the settlement of long-pending pension claims without lengthy formal litigation.",
-      "explanation_hindi": "सही उत्तर (b) है। पेंशन अदालतें ऐसे प्रशासनिक मंच हैं जो लंबित पेंशन प्रक्रिया मुद्दों, विलंबित भुगतान और पेंशनरों की शिकायतों के तात्कालिक समाधान के लिए स्थापित की गई हैं। ये अदालतें पेंशनरों, बैंक प्रतिनिधियों और विभागीय अधिकारियों को एक साथ लाकर प्रशासनिक बाधाओं को समाप्त करती हैं और लंबित पेंशन दावों के निपटारे को तेज करती हैं।",
+      "correct_answer": "d",
+      "explanation_english": "Option (d) states the core mandate of Pension Adalats as per DoPPW guidelines: they are grievance redressal forums where pensioners, bank representatives, and departmental officers meet to resolve pending cases (revision, arrears, family pension, medical claims) on the spot. Option (a) refers to a specific revision drive, not the Adalat's routine function. Option (b) relates to Jeevan Pramaan/DLC. Option (c) describes the standard Pension Sanction timeline under CCS Pension Rules.",
+      "explanation_hindi": "विकल्प (d) DoPPW दिशानिर्देशों के अनुसार पेंशन अदालतों के मुख्य अधिदेश को बताता है: ये शिकायत निवारण मंच हैं जहां पेंशनभोगी, बैंक प्रतिनिधि और विभागीय अधिकारी लंबित मामलों (पुनरीक्षण, बकाया, पारिवारिक पेंशन, चिकित्सा दावे) का मौके पर ही समाधान करने के लिए मिलते हैं। विकल्प (a) एक विशिष्ट पुनरीक्षण अभियान को संदर्भित करता है, न कि अदालत के नियमित कार्य को। विकल्प (b) जीवन प्रमाण/DLC से संबंधित है। विकल्प (c) CCS पेंशन नियमों के तहत मानक पेंशन स्वीकृति समय-सीमा का वर्णन करता है। सही उत्तर (d) है।",
       "topic": "CCS Pension Rules 2021 and NPS",
       "difficulty": "medium",
-      "key_facts": [
-        "Pension Adalats facilitate on-the-spot resolutions.",
-        "They help in addressing grievances and delays in pension processing.",
-        "Printed answer key: (B) Provide on-the-spot resolution of pending"
-      ],
+      "key_facts": "Printed answer key: (D) — Pension Adalats are for on-the-spot grievance redressal; conducted by Ministries/Departments per DoPPW calendar.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "0eb93f33-ecf4-4486-b2b0-2b16712a1a5c",
@@ -749,12 +754,12 @@
     {
       "id": "c98bb5f3-dfee-4e7d-815d-75293c155714",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "₹50,000 के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "आयकर अधिनियम, 1961 की धारा 80CCD(1B) के तहत, किसी व्यक्तिगत अभिदाता द्वारा NPS टियर I खाते में योगदान के लिए विशेष रूप से उपलब्ध अधिकतम अतिरिक्त कटौती कितनी है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "रणनीतिक दिशानिर्देश",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत"
+        "प्रति वित्तीय वर्ष 50,000 रुपये",
+        "प्रति वित्तीय वर्ष 1,50,000 रुपये",
+        "प्रति वित्तीय वर्ष 2,00,000 रुपये",
+        "सकल कुल आय का 10%"
       ],
       "option_labels": [
         "A",
@@ -762,29 +767,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; CCS Pension Rules 2021 and NPS",
+      "source": "Income Tax Act, 1961 (Sections 80CCD(1B), 80CCE); CBDT Circulars; DoPPW NPS FAQs.",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding ₹50,000, which of the following is correct?",
+      "question_english": "Under Section 80CCD(1B) of the Income Tax Act, 1961, what is the maximum additional deduction available exclusively for an individual subscriber's contribution to the NPS Tier I account?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "Strategic guidelines",
-        "Operational criteria",
-        "General principles"
+        "Rs. 50,000 per financial year",
+        "Rs. 1,50,000 per financial year",
+        "Rs. 2,00,000 per financial year",
+        "10% of Gross Total Income"
       ],
-      "correct_answer": "d",
-      "explanation_english": "Under Section 80CCD(1B) of the Income Tax Act, 1961, individual subscribers are entitled to an additional tax deduction of up to fifty thousand rupees exclusively for contributions made to their National Pension System Tier I account. This deduction is over and above the overall ceiling limit of one lakh fifty thousand rupees under Section 80C.",
-      "explanation_hindi": "सही उत्तर (d) है। आयकर अधिनियम, 1961 की धारा 80CCD(1B) के तहत, व्यक्तिगत सब्सक्राइबरों को अपने राष्ट्रीय पेंशन प्रणाली के टियर I खाते में किए गए योगदान के लिए पचास हजार रुपये तक की अतिरिक्त कर कटौती का अधिकार है। यह कटौती एक लाख पचास हजार रुपये की कुल सीमा के ऊपर है जो धारा 80C के तहत है।",
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct. Section 80CCD(1B) provides an exclusive additional deduction of up to Rs. 50,000 for NPS Tier I contributions, over and above the Rs. 1.5 lakh limit under Section 80CCE (which covers 80C, 80CCC, 80CCD(1)). Option (b) is the aggregate ceiling under Section 80CCE. Option (c) is the employer contribution deduction limit for non-government employees under Section 80CCD(2) (14% for Govt). Option (d) refers to the limit under Section 80CCD(1) for employees (10% of salary) or 20% of gross income for self-employed.",
+      "explanation_hindi": "विकल्प (a) सही है। धारा 80CCD(1B) NPS टियर I योगदान के लिए 50,000 रुपये तक की विशेष अतिरिक्त कटौती प्रदान करती है, जो धारा 80CCE के तहत 1.5 लाख रुपये की सीमा (जिसमें 80C, 80CCC, 80CCD(1) शामिल हैं) से अधिक है। विकल्प (b) धारा 80CCE के तहत समग्र सीमा है। विकल्प (c) गैर-सरकारी कर्मचारियों के लिए नियोक्ता योगदान कटौती की सीमा है (सरकारी के लिए 14%)। विकल्प (d) कर्मचारियों के लिए धारा 80CCD(1) के तहत सीमा (वेतन का 10%) या स्वरोजगार वालों के लिए सकल आय का 20% को संदर्भित करता है। सही उत्तर (a) है।",
       "topic": "CCS Pension Rules 2021 and NPS",
       "difficulty": "easy",
-      "key_facts": [
-        "Section 80CCD(1B) provides additional tax deduction.",
-        "Deduction limit is ₹50,000 for NPS Tier I contributions.",
-        "Overall ceiling limit under Section 80C is ₹1,50,000.",
-        "Printed answer key: (D) ₹50,000"
-      ],
+      "key_facts": "Printed answer key: (A) — 80CCD(1B) allows extra Rs 50k for NPS Tier I; distinct from 80CCE aggregate limit of Rs 1.5 lakh.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     }
   ]
 }

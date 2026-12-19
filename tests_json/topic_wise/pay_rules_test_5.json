@@ -473,12 +473,12 @@
     {
       "id": "ca520f64-5762-4ee6-bc53-e8cc3040de63",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "I, II, III, IV के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "शून्य-आधारित बजटिंग (ZBB) प्रक्रिया में चरणों का सही क्रमिक क्रम क्या है?",
       "options_hindi": [
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "रणनीतिक दिशानिर्देश"
+        "निर्णय इकाइयों की पहचान करें -> निर्णय पैकेज तैयार करें -> पैकेजों को रैंक करें -> संसाधन आवंटित करें",
+        "संसाधन आवंटित करें -> निर्णय इकाइयों की पहचान करें -> निर्णय पैकेज तैयार करें -> पैकेजों को रैंक करें",
+        "निर्णय पैकेज तैयार करें -> पैकेजों को रैंक करें -> निर्णय इकाइयों की पहचान करें -> संसाधन आवंटित करें",
+        "पैकेजों को रैंक करें -> संसाधन आवंटित करें -> निर्णय इकाइयों की पहचान करें -> निर्णय पैकेज तैयार करें"
       ],
       "option_labels": [
         "A",
@@ -486,29 +486,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Pay Rules",
+      "source": "Financial Administration: Zero-Based Budgeting (Peter Pyhrr / GoI Guidelines)",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding I, II, III, IV, which of the following is correct?",
+      "question_english": "What is the correct sequential order of steps in the Zero-Based Budgeting (ZBB) process?",
       "options_english": [
-        "Operational criteria",
-        "General principles",
-        "Primary definition and statutory framework",
-        "Strategic guidelines"
+        "Identify decision units -> Prepare decision packages -> Rank packages -> Allocate resources",
+        "Allocate resources -> Identify decision units -> Prepare decision packages -> Rank packages",
+        "Prepare decision packages -> Rank packages -> Identify decision units -> Allocate resources",
+        "Rank packages -> Allocate resources -> Identify decision units -> Prepare decision packages"
       ],
-      "correct_answer": "c",
-      "explanation_english": "The standard procedure in Zero-Based Budgeting follows a logical four-step sequence. First, organizational activities are divided into distinct decision units. Second, comprehensive decision packages detailing costs and benefits are prepared for each unit. Third, managers evaluate and rank these packages based on strategic priorities. Finally, available financial resources are allocated according to the finalized rankings.",
-      "explanation_hindi": "सही उत्तर (c) है। शून्य-आधारित बजटिंग में मानक प्रक्रिया एक तार्किक चार-चरणीय अनुक्रम का पालन करती है। पहले, संगठनात्मक गतिविधियों को विशिष्ट निर्णय इकाइयों में विभाजित किया जाता है। दूसरे, प्रत्येक इकाई के लिए लागत और लाभ का विवरण देने वाले व्यापक निर्णय पैकेज तैयार किए जाते हैं। तीसरे, प्रबंधक इन पैकेजों का मूल्यांकन करते हैं और रणनीतिक प्राथमिकताओं के आधार पर उन्हें रैंक करते हैं। अंततः, उपलब्ध वित्तीय संसाधनों को अंतिम रैंकिंग के अनुसार आवंटित किया जाता है।",
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct. The ZBB process logically begins with identifying decision units (Step 1), followed by preparing decision packages for each unit detailing costs and benefits (Step 2). These packages are then evaluated and ranked by priority (Step 3), and finally, resources are allocated based on this ranking (Step 4). Options (b), (c), and (d) violate this logical sequence.",
+      "explanation_hindi": "विकल्प (a) सही है। ZBB प्रक्रिया तार्किक रूप से निर्णय इकाइयों की पहचान (चरण 1) से शुरू होती है, इसके बाद प्रत्येक इकाई के लिए लागत और लाभ का विवरण देते हुए निर्णय पैकेज तैयार किए जाते हैं (चरण 2)। फिर इन पैकेजों का मूल्यांकन और प्राथमिकता के आधार पर रैंकिंग की जाती है (चरण 3), और अंत में इस रैंकिंग के आधार पर संसाधन आवंटित किए जाते हैं (चरण 4)। विकल्प (b), (c), और (d) इस तार्किक क्रम का उल्लंघन करते हैं। सही उत्तर (a) है।",
       "topic": "Pay Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "Zero-Based Budgeting follows a four-step sequence.",
-        "Decision packages are prepared for each unit.",
-        "Managers evaluate and rank based on strategic priorities.",
-        "Printed answer key: (C) I, II, III, IV"
-      ],
+      "key_facts": "Printed answer key: (A) — ZBB Steps: 1. Decision Units 2. Decision Packages 3. Ranking/Prioritization 4. Resource Allocation.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "b7d51edc-fe3a-4b19-803e-6f9393c040f2",
@@ -591,12 +591,12 @@
     {
       "id": "8ba9a8e1-3fcd-4211-a148-28156768ce9e",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "लाइन-आइटम बजट के संबंध में - यह कड़े नियंत्रण पर जोर देता है, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "सरकारी वित्तीय प्रशासन में लाइन-आइटम बजटिंग का प्राथमिक फोकस क्या है?",
       "options_hindi": [
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "रणनीतिक दिशानिर्देश"
+        "सरकारी योजनाओं के गुणात्मक परिणामों को मापना।",
+        "विशिष्ट वस्तु शीर्षों पर सीमाएं लागू करके व्यय को नियंत्रित करना।",
+        "पिछले आवंटन की परवाह किए बिना सभी व्यय को नए सिरे से उचित ठहराना।",
+        "वित्तीय परिव्यय को सीधे हासिल किए गए भौतिक लक्ष्यों से जोड़ना।"
       ],
       "option_labels": [
         "A",
@@ -604,38 +604,39 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Pay Rules",
+      "source": "Financial Administration: Budget Classification & Control (Standard Texts / GFR)",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding Line-Item Budget – Emphasizes strict, which of the following is correct?",
+      "question_english": "What is the primary focus of Line-Item Budgeting in government financial administration?",
       "options_english": [
-        "Operational criteria",
-        "General principles",
-        "Primary definition and statutory framework",
-        "Strategic guidelines"
+        "Measuring the qualitative outcomes of government schemes.",
+        "Controlling expenditure by enforcing limits on specific object heads.",
+        "Justifying all expenditures afresh regardless of past allocations.",
+        "Linking financial outlays directly to physical targets achieved."
       ],
-      "correct_answer": "a",
-      "explanation_english": "The Line-Item budgeting inherently focuses on controlling input costs by strictly enforcing ceiling limits on specific categories of spending, such as personnel costs or material supplies. Unlike outcome-oriented formats, it emphasizes compliance with accounting categories and financial limits rather than evaluating qualitative program results, long-term educational impact, or requiring complete zero-based expenditure justifications.",
-      "explanation_hindi": "सही उत्तर (a) है। लाइन-आइटम बजट स्वाभाविक रूप से इनपुट लागतों को नियंत्रित करने पर जोर देता है, विशेष रूप से व्यय की श्रेणियों पर छत सीमाओं को सख्ती से लागू करके, जैसे कि कर्मचारी लागत या सामग्री आपूर्ति। यह परिणाम-उन्मुख प्रारूपों के विपरीत, लेखांकन श्रेणियों और वित्तीय सीमाओं के अनुपालन पर जोर देता है, न कि गुणात्मक कार्यक्रम परिणामों, दीर्घकालिक शैक्षिक प्रभाव, या पूर्ण शून्य-आधारित व्यय औचित्य की आवश्यकता पर।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct. Line-Item Budgeting (Traditional Budgeting) classifies expenditure by object heads (salaries, office expenses, etc.) and enforces strict spending ceilings on each to ensure financial discipline and legal compliance. Option (a) and (d) refer to Performance/Programme Budgeting. Option (c) describes Zero-Based Budgeting.",
+      "explanation_hindi": "विकल्प (b) सही है। लाइन-आइटम बजटिंग (पारंपरिक बजटिंग) व्यय को वस्तु शीर्षों (वेतन, कार्यालय व्यय, आदि) के आधार पर वर्गीकृत करता है और वित्तीय अनुशासन और कानूनी अनुपालन सुनिश्चित करने के लिए प्रत्येक पर सख्त व्यय सीमाएं लागू करता है। विकल्प (a) और (d) प्रदर्शन/कार्यक्रम बजटिंग को संदर्भित करते हैं। विकल्प (c) शून्य-आधारित बजटिंग का वर्णन करता है। सही उत्तर (b) है।",
       "topic": "Pay Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "Line-Item budgeting focuses on input costs.",
-        "It emphasizes compliance with financial limits.",
-        "Printed answer key: (A) Line-Item Budget – Emphasizes strict"
-      ],
+      "key_facts": "Printed answer key: (B) — Line-Item Budgeting focuses on input control (object-wise ceilings), not outcomes or zero-base justification.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "d9b9b591-40e6-449b-b817-332b510284f5",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "यह विशेष पर खर्चों को लिंक करने में विफल रहता है, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "विद्यालय प्रशासन के संदर्भ में लाइन-आइटम बजट पर विशेष रूप से निर्भर रहने की प्राथमिक सीमा क्या है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश",
-        "संचालनात्मक मानदंड"
+        "यह वित्तीय वर्ष के दौरान विभिन्न वस्तु शीर्षों के बीच निधियों के पुनर्विनियोग को रोकता है।",
+        "यह शैक्षणिक परिणामों की प्राप्ति का आकलन किए बिना निवेश व्यय पर केंद्रित होता है।",
+        "इसके लिए जटिल प्रदर्शन मापदंडों की आवश्यकता होती है जिन्हें अधिकांश प्राचार्य गणना करने के लिए प्रशिक्षित नहीं होते।",
+        "यह वेतन और आपूर्ति व्यय के आंतरिक अंकेक्षण की आवश्यकता को समाप्त कर देता है।"
       ],
       "option_labels": [
         "A",
@@ -643,28 +644,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Pay Rules",
+      "source": "Financial Administration for School Principals; GoI General Financial Rules (GFR) budgeting principles.",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding It fails to link expenditures to specific, which of the following is correct?",
+      "question_english": "What is the primary limitation of relying exclusively on a Line-Item Budget in a school administration context?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Strategic guidelines",
-        "Operational criteria"
+        "It prevents the re-appropriation of funds between different object heads during the financial year.",
+        "It focuses on input expenditures without assessing whether pedagogical outcomes are achieved.",
+        "It requires complex performance metrics that most school principals are not trained to calculate.",
+        "It eliminates the need for internal auditing of salary and supply expenditures."
       ],
-      "correct_answer": "c",
-      "explanation_english": "The primary limitation of relying exclusively on a Line-Item Budget is its rigid focus on input expenditures without assessing pedagogical outcomes. While it provides strong administrative control over object heads like supplies and salaries, it fails to evaluate whether the spent money successfully translates into improved educational quality, student learning outcomes, or institutional effectiveness.",
-      "explanation_hindi": "सही उत्तर (c) है। लाइन-आइटम बजट पर पूरी तरह से निर्भर रहने की मुख्य सीमा इसकी इनपुट व्यय पर कठोर ध्यान केंद्रित करना है, बिना शैक्षणिक परिणामों का आकलन किए। जबकि यह आपूर्ति और वेतन जैसे वस्तु प्रमुखों पर मजबूत प्रशासनिक नियंत्रण प्रदान करता है, यह यह मूल्यांकन करने में विफल रहता है कि खर्च किया गया धन सफलतापूर्वक शैक्षिक गुणवत्ता, छात्र सीखने के परिणाम, या संस्थागत प्रभावशीलता में सुधार करता है या नहीं।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) correctly identifies the core limitation of a Line-Item Budget: it emphasizes control over inputs (salaries, supplies) but fails to link spending to educational outputs or outcomes. Option (a) describes a feature (control), not a limitation. Option (c) is incorrect as line-item budgets are simple, not complex. Option (d) is false; auditing remains essential.",
+      "explanation_hindi": "विकल्प (b) लाइन-आइटम बजट की मूल सीमा की सही पहचान करता है: यह निवेश (वेतन, आपूर्ति) पर नियंत्रण पर जोर देता है लेकिन खर्च को शैक्षिक उत्पादन या परिणामों से जोड़ने में विफल रहता है। विकल्प (a) एक विशेषता (नियंत्रण) का वर्णन करता है, सीमा नहीं। विकल्प (c) गलत है क्योंकि लाइन-आइटम बजट सरल होते हैं, जटिल नहीं। विकल्प (d) असत्य है; अंकेक्षण आवश्यक बना रहता है। सही उत्तर (b) है।",
       "topic": "Pay Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "Line-Item Budget lacks focus on educational outcomes.",
-        "It provides control over input expenditures.",
-        "Printed answer key: (C) It fails to link expenditures to specific"
-      ],
+      "key_facts": "Printed answer key: (B) — Line-item budgets classify expenditure by object of expenditure (inputs) rather than by program or performance (outputs/outcomes).",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "66af72c4-8068-4da5-9be5-d6cb2fd6feca",

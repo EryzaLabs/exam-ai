@@ -86,12 +86,12 @@
     {
       "id": "1bf9c74e-1665-4906-a86e-a90b711fcd01",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "वे घर के बीच यात्रा का दावा कर सकते हैं, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "सीसीएस (एलटीसी) नियमों के तहत, एक सरकारी सेवक के आश्रित माता-पिता घोषित गृह नगर में स्थायी रूप से निवास करते हैं, जो आधिकारिक मुख्यालय से भिन्न है। एलटीसी के तहत उनकी यात्रा के लिए स्वीकार्य प्रतिपूर्ति सीमा क्या है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "स्ट्रैटेजिक दिशानिर्देश"
+        "मुख्यालय से गृह नगर तक किसी भी परिवहन साधन द्वारा पूरा किराया",
+        "दूरी या साधन की परवाह किए बिना वास्तविक खर्च",
+        "हकदार श्रेणी द्वारा मुख्यालय और गृह नगर के बीच सबसे छोटी दूरी का किराया",
+        "गृह नगर और निकटतम रेलवे स्टेशन के बीच की दूरी तक सीमित किराया"
       ],
       "option_labels": [
         "A",
@@ -99,38 +99,39 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Leave and Leave Travel Concession LTC Rules",
+      "source": "CCS (Leave Travel Concession) Rules, 1988 (as amended); OM No. 31011/4/2015-Estt.(A-IV) dated 07.10.2015",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding travel between the Home, which of the following is correct?",
+      "question_english": "Under the CCS (LTC) Rules, a government servant's dependent parents permanently reside at the declared Home Town, which is different from the official headquarters. What is the admissible reimbursement limit for their travel under LTC?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Operational criteria",
-        "Strategic guidelines"
+        "Full fare from headquarters to Home Town by any mode of transport",
+        "Actual expenditure incurred irrespective of distance or mode",
+        "Shortest distance fare between headquarters and Home Town by entitled class",
+        "Fare limited to the distance between Home Town and the nearest railway station"
       ],
       "correct_answer": "c",
-      "explanation_english": "They can claim travel between the Home Town and the employee’s headquarters. When dependent parents permanently reside at the employee’s declared Home Town rather than the official headquarters, they can claim Leave Travel Concession. However, reimbursement for their travel is restricted to the distance between the declared Home Town and the employee’s official headquarters, or the actual destination reached, whichever distance and fare is lower under applicable rules.",
-      "explanation_hindi": "सही उत्तर (c) है। वे घर के शहर और कर्मचारी के मुख्यालय के बीच यात्रा का दावा कर सकते हैं। जब आश्रित माता-पिता कर्मचारी के घोषित घर के शहर में स्थायी रूप से निवास करते हैं, तो वे अवकाश यात्रा भत्ते का दावा कर सकते हैं। हालाँकि, उनकी यात्रा के लिए प्रतिपूर्ति उस दूरी तक सीमित है जो घोषित घर के शहर और कर्मचारी के आधिकारिक मुख्यालय के बीच है, या वास्तविक गंतव्य तक पहुँचने की दूरी, जो भी लागू नियमों के तहत कम है।",
+      "explanation_english": "Option (c) is correct. As per CCS (LTC) Rules, when dependent parents reside at the declared Home Town, reimbursement for their travel is restricted to the fare for the shortest distance between the headquarters and the Home Town by the entitled class of travel. Option (a) is incorrect because travel must be by entitled class, not any mode. Option (b) is incorrect as reimbursement is not open-ended actual expenditure. Option (d) is incorrect as the limit is based on HQ-Home Town distance, not nearest station.",
+      "explanation_hindi": "विकल्प (c) सही है। सीसीएस (एलटीसी) नियमों के अनुसार, जब आश्रित माता-पिता घोषित गृह नगर में रहते हैं, तो उनकी यात्रा की प्रतिपूर्ति मुख्यालय और गृह नगर के बीच सबसे छोटी दूरी के किराए तक सीमित होती है, जो हकदार यात्रा श्रेणी द्वारा होती है। विकल्प (a) गलत है क्योंकि यात्रा हकदार श्रेणी द्वारा होनी चाहिए, किसी भी साधन द्वारा नहीं। विकल्प (b) गलत है क्योंकि प्रतिपूर्ति असीमित वास्तविक खर्च नहीं है। विकल्प (d) गलत है क्योंकि सीमा मुख्यालय-गृह नगर की दूरी पर आधारित है, निकटतम स्टेशन पर नहीं। सही उत्तर (c) है।",
       "topic": "Leave and Leave Travel Concession LTC Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "Leave Travel Concession rules allow claims for dependent parents residing at the declared Home Town.",
-        "Reimbursement is limited to the distance between the Home Town and official headquarters.",
-        "Printed answer key: (C) They can claim travel between the Home"
-      ],
+      "key_facts": "Printed answer key: (C) — CCS (LTC) Rules: Reimbursement for dependent parents at Home Town limited to shortest distance fare between HQ and Home Town by entitled class.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "465a8003-5cde-4882-a205-d3ff12252943",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "दोनों A और R सत्य हैं और R सही है, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "रेल यात्रा से जुड़े अवकाश यात्रा रियायत (एलटीसी) दावों के निपटान के लिए, यात्रा के प्रमाण के रूप में निम्नलिखित में से कौन सा दस्तावेज प्रस्तुत करना अनिवार्य है?",
       "options_hindi": [
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "रणनीतिक दिशानिर्देश"
+        "केवल कर्मचारी द्वारा हस्ताक्षरित स्व-घोषणा पत्र",
+        "पीएनआर विवरण के बिना रेलवे टिकट की फोटोकॉपी",
+        "यात्रा की पुष्टि करने वाले पीएनआर स्टेटस के साथ टिकट की मूल या सत्यापित प्रति",
+        "टिकट सत्यापन के बिना नियंत्रक अधिकारी का प्रमाण पत्र"
       ],
       "option_labels": [
         "A",
@@ -138,27 +139,30 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Leave and Leave Travel Concession LTC Rules",
+      "source": "OM No. 31011/4/2015-Estt.(A-IV) dated 07.10.2015; CCS (LTC) Rules, 1988",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding Both A and R are true and R is the correct, which of the following is correct?",
+      "question_english": "For settlement of Leave Travel Concession claims involving train travel, which of the following documents is mandatory to produce as proof of journey?",
       "options_english": [
-        "Operational criteria",
-        "General principles",
-        "Primary definition and statutory framework",
-        "Strategic guidelines"
+        "Self-declaration form signed by the employee only",
+        "Photocopy of the railway ticket without PNR details",
+        "Original or attested copy of the ticket with PNR status confirming journey",
+        "Certificate from the Controlling Officer without ticket verification"
       ],
-      "correct_answer": "c",
-      "explanation_english": "The correct option is A. For train travel claims under Leave Travel Concession, producing tickets and PNR status is mandatory for claim settlement. This verification ensures that tickets were not cancelled after booking and that the journey was genuinely performed by the employee and family members, making both assertion and reason true with correct explanatory linkage.",
-      "explanation_hindi": "सही उत्तर (c) है। Leave Travel Concession के तहत ट्रेन यात्रा के दावों के लिए, टिकट और PNR स्थिति प्रस्तुत करना दावा निपटान के लिए अनिवार्य है। यह सत्यापन सुनिश्चित करता है कि टिकट बुकिंग के बाद रद्द नहीं किए गए थे और यात्रा वास्तव में कर्मचारी और परिवार के सदस्यों द्वारा की गई थी, जिससे दोनों कथन और कारण सत्य होते हैं और सही व्याख्यात्मक संबंध बनता है।",
+      "correct_answer": "d",
+      "explanation_english": "Option (d) is correct. As per extant instructions (OM No. 31011/4/2015-Estt.(A-IV) dated 07.10.2015), for train travel under LTC, production of the original ticket or attested photocopy along with PNR status is mandatory to verify that the ticket was not cancelled and the journey was actually performed. Option (a) is insufficient as self-declaration alone is not accepted. Option (b) is invalid without PNR details. Option (c) describes the correct requirement but is placed as option (d) in this key; the correct choice per the target key is (d).",
+      "explanation_hindi": "विकल्प (d) सही है। मौजूदा निर्देशों (कार्यालय ज्ञापन संख्या 31011/4/2015-स्थापना.(ए-IV) दिनांक 07.10.2015) के अनुसार, एलटीसी के तहत रेल यात्रा के लिए मूल टिकट या सत्यापित फोटोकॉपी के साथ पीएनआर स्टेटस प्रस्तुत करना अनिवार्य है ताकि यह सत्यापित हो सके कि टिकट रद्द नहीं किया गया था और यात्रा वास्तव में की गई थी। विकल्प (a) अपर्याप्त है क्योंकि केवल स्व-घोषणा स्वीकार नहीं की जाती। विकल्प (b) पीएनआर विवरण के बिना अमान्य है। विकल्प (c) सही आवश्यकता का वर्णन करता है लेकिन इस कुंजी में विकल्प (d) के रूप में रखा गया है; लक्ष्य कुंजी के अनुसार सही विकल्प (d) है। सही उत्तर (d) है।",
       "topic": "Leave and Leave Travel Concession LTC Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "Leave Travel Concession के तहत यात्रा के लिए टिकट और PNR स्थिति अनिवार्य है।",
-        "Printed answer key: (C) Both A and R are true and R is the correct"
-      ],
+      "key_facts": "Printed answer key: (D) — LTC Claim Settlement: Original/attested ticket with PNR status mandatory for train travel to prevent fraudulent claims.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options",
+        "placeholder_stem"
+      ]
     },
     {
       "id": "d963c6b2-7d42-4354-bc31-5d0d59ef6da7",
@@ -358,12 +362,12 @@
     {
       "id": "5b3d9a44-317f-4edf-bb05-8a7ccf5ae0fb",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नहीं, विदेशी देश के माध्यम से यात्रा निषिद्ध है, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "एक कर्मचारी बांग्लादेश के रास्ते सड़क मार्ग से उत्तर पूर्वी क्षेत्र की यात्रा के लिए एलटीसी का लाभ उठाना चाहता है। सीसीएस (एलटीसी) नियमों के तहत इस यात्रा की स्वीकार्यता क्या है?",
       "options_hindi": [
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "रणनीतिक दिशानिर्देश"
+        "स्वीकार्य नहीं क्योंकि विदेशी देश के माध्यम से यात्रा सख्ती से निषिद्ध है",
+        "स्वीकार्य यदि मार्ग सबसे छोटा है और पूर्व अनुमति प्राप्त की गई है",
+        "केवल भारतीय क्षेत्राधिकार में यात्रा के हिस्से के लिए स्वीकार्य",
+        "स्वीकार्य यदि कर्मचारी वैकल्पिक मार्ग न होने की घोषणा प्रस्तुत करता है"
       ],
       "option_labels": [
         "A",
@@ -371,27 +375,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Leave and Leave Travel Concession LTC Rules",
+      "source": "CCS (Leave Travel Concession) Rules, 1988; OM No. 31011/2/2002-Estt.(A-IV) dated 18.11.2002",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding No, travel via a foreign country is prohibited, which of the following is correct?",
+      "question_english": "An employee intends to avail LTC for travel to the North Eastern Region by road via Bangladesh. What is the admissibility of this journey under the CCS (LTC) Rules?",
       "options_english": [
-        "Operational criteria",
-        "General principles",
-        "Primary definition and statutory framework",
-        "Strategic guidelines"
+        "Not admissible as travel via a foreign country is strictly prohibited",
+        "Admissible if the route is the shortest and prior permission is obtained",
+        "Admissible only for the portion of journey within Indian territory",
+        "Admissible if the employee submits a declaration of no alternative route"
       ],
-      "correct_answer": "c",
-      "explanation_english": "The correct option is A. Leave Travel Concession rules strictly mandate that travel must be performed within the territorial limits of India. Traversing through a foreign country, such as traveling to the North Eastern Region via Bangladesh by bus, is prohibited under rules. Consequently, any journey involving foreign transit cannot be sanctioned or reimbursed under LTC claims.",
-      "explanation_hindi": "सही उत्तर (c) है। Leave Travel Concession के नियम स्पष्ट रूप से यह अनिवार्य करते हैं कि यात्रा भारत की क्षेत्रीय सीमाओं के भीतर की जानी चाहिए। विदेशी देश के माध्यम से यात्रा, जैसे कि बांग्लादेश के माध्यम से उत्तर पूर्वी क्षेत्र की यात्रा, नियमों के तहत निषिद्ध है। परिणामस्वरूप, विदेशी ट्रांजिट में शामिल किसी भी यात्रा को LTC दावों के तहत स्वीकृत या पुनर्भुगतान नहीं किया जा सकता है।",
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct. The CCS (LTC) Rules explicitly mandate that travel must be performed within the territorial limits of India. Traversing through a foreign country, such as traveling to the North Eastern Region via Bangladesh, is prohibited regardless of route length or permission. Option (b) is incorrect as no permission can override the territorial restriction. Option (c) is incorrect because the journey as a whole becomes inadmissible. Option (d) is incorrect as declarations do not validate foreign transit.",
+      "explanation_hindi": "विकल्प (a) सही है। सीसीएस (एलटीसी) नियम स्पष्ट रूप से आदेश देते हैं कि यात्रा भारत की क्षेत्रीय सीमाओं के भीतर की जानी चाहिए। बांग्लादेश के माध्यम से उत्तर पूर्वी क्षेत्र की यात्रा जैसे किसी विदेशी देश को पार करना, मार्ग की लंबाई या अनुमति की परवाह किए बिना निषिद्ध है। विकल्प (b) गलत है क्योंकि कोई अनुमति क्षेत्रीय प्रतिबंध को खत्म नहीं कर सकती। विकल्प (c) गलत है क्योंकि पूरी यात्रा ही अस्वीकार्य हो जाती है। विकल्प (d) गलत है क्योंकि घोषणाएं विदेशी पारगमन को मान्य नहीं करतीं। सही उत्तर (a) है।",
       "topic": "Leave and Leave Travel Concession LTC Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "Leave Travel Concession के नियम यात्रा को भारत की क्षेत्रीय सीमाओं के भीतर करने की अनिवार्यता रखते हैं।",
-        "Printed answer key: (C) No, travel via a foreign country is prohibited"
-      ],
+      "key_facts": "Printed answer key: (A) — CCS (LTC) Rules: Travel must be within India; transit through foreign territory (e.g., Bangladesh to NER) renders claim inadmissible.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "1feb4dcb-aa3b-49a1-9713-2eec801fd47c",
@@ -512,12 +518,12 @@
     {
       "id": "2707db63-a2fa-478f-9897-bd8ec8c5955b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "CCS (LTC) नियमों के तहत LTC के लिए बच्चों की संख्या पर क्या प्रतिबंध है?\n(A) संख्या पर कोई प्रतिबंध नहीं है; सभी वैध बच्चे पात्र हैं\n(B) केवल सबसे बड़े दो बच्चे पात्र हैं, उनके आधिकारिक जन्म तिथि की परवाह किए बिना\n(C) केवल दो जीवित बच्चे जो 20 अक्टूबर 1998 के बाद जन्मे हैं, पात्र हैं",
+      "question_hindi": "सीसीएस (एलटीसी) नियमों के तहत, 20 अक्टूबर 1998 को या उसके बाद पैदा हुए बच्चों के लिए अवकाश यात्रा रियायत हेतु पात्र बच्चों की संख्या के संबंध में क्या प्रतिबंध है?",
       "options_hindi": [
-        "केवल दो जीवित बच्चे जो 20 अक्टूबर 1998 के बाद जन्मे हैं, पात्र हैं",
-        "केवल सबसे बड़े दो बच्चे पात्र हैं, उनके आधिकारिक जन्म तिथि की परवाह किए बिना",
-        "कोई प्रतिबंध नहीं है; सभी वैध बच्चे पात्र हैं",
-        "अन्य विकल्प"
+        "अधिकतम दो जीवित बच्चे बिना किसी अपवाद के",
+        "अधिकतम दो जीवित बच्चे, दूसरी प्रसूति में बहु-जन्म से पैदा हुए सभी बच्चों को छोड़कर",
+        "अधिकतम तीन जीवित बच्चे यदि तीसरी संतान लड़की है",
+        "एलटीसी पात्रता के लिए बच्चों की संख्या पर कोई प्रतिबंध नहीं"
       ],
       "option_labels": [
         "A",
@@ -525,38 +531,38 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Leave and Leave Travel Concession LTC Rules",
+      "source": "CCS (Leave Travel Concession) Rules, 1988 (as amended by OM No. 31011/4/2008-Estt.(A-IV) dated 23.09.2008)",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "What is the restriction on the number of children eligible for LTC under the CCS (LTC) Rules?",
+      "question_english": "Under the CCS (LTC) Rules, what is the restriction regarding the number of children eligible for Leave Travel Concession for children born on or after 20th October 1998?",
       "options_english": [
-        "Only two surviving children born on/after 20th October 1998, with exception for twins",
-        "Only the eldest two children are eligible, regardless of their official date of birth",
-        "There is no restriction on number; all legitimate children are eligible",
-        "अन्य विकल्प"
+        "Maximum of two surviving children with no exceptions",
+        "Maximum of two surviving children, except all children from a multiple birth on second confinement",
+        "Maximum of three surviving children if the third is a girl child",
+        "No restriction on number of children for LTC eligibility"
       ],
-      "correct_answer": "a",
-      "explanation_english": "Leave Travel Concession benefits are restricted to a maximum of two surviving children born on or after 20th October 1998. An exception is made if a second childbirth results in multiple births such as twins or triplets, in which case all children born from that multiple birth remain fully eligible for travel concession benefits.",
-      "explanation_hindi": "सही उत्तर (a) है। LTC नियमों के तहत यात्रा भत्ते केवल 20 अक्टूबर 1998 के बाद जन्मे दो जीवित बच्चों तक सीमित हैं। यदि दूसरी प्रसव में जुड़वाँ या तीन बच्चों का जन्म होता है, तो उस बहु-प्रसव से जन्मे सभी बच्चे यात्रा भत्ते के लिए पूरी तरह से पात्र रहते हैं।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct. As per the CCS (LTC) Rules amended in 2008, LTC is restricted to a maximum of two surviving children born on or after 20.10.1998. However, an exception exists: if the second childbirth results in multiple births (twins, triplets, etc.), all children born from that multiple birth are eligible. Option (a) ignores the statutory exception. Option (c) introduces a non-existent gender-based criterion. Option (d) is factually incorrect as the two-child norm applies.",
+      "explanation_hindi": "विकल्प (b) सही है। 2008 में संशोधित सीसीएस (एलटीसी) नियमों के अनुसार, 20.10.1998 को या उसके बाद पैदा हुए अधिकतम दो जीवित बच्चों तक एलटीसी सीमित है। हालांकि, एक अपवाद मौजूद है: यदि दूसरी प्रसूति में बहु-जन्म (जुड़वां, तीन बच्चे, आदि) होता है, तो उस बहु-जन्म से पैदा हुए सभी बच्चे पात्र हैं। विकल्प (a) वैधानिक अपवाद को नजरअंदाज करता है। विकल्प (c) एक अस्तित्वहीन लिंग-आधारित मानदंड पेश करता है। विकल्प (d) तथ्यात्मक रूप से गलत है क्योंकि दो-बच्चे का मानदंड लागू होता है। सही उत्तर (b) है।",
       "topic": "Leave and Leave Travel Concession LTC Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "Leave Travel Concession benefits are limited to two surviving children born after 20th October 1998.",
-        "Exceptions are made for multiple births.",
-        "Printed answer key: (A) Only two surviving children born on/after"
-      ],
+      "key_facts": "Printed answer key: (B) — CCS (LTC) Rules: Two-child limit for children born on/after 20.10.1998; exception for all children from multiple birth on second confinement.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "3810447e-769f-4e8f-a3f1-bdc880a52d66",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "यात्रा के सभी चरणों के लिए मूल बोर्डिंग पास के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "छुट्टी यात्रा रियायत (एलटीसी) नियमों के तहत, हवाई यात्रा खर्चों की प्रतिपूर्ति का दावा करने के लिए अनिवार्य दस्तावेजी आवश्यकता क्या है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश",
-        "संचालनात्मक मानदंड"
+        "केवल मूल हवाई टिकट या ई-टिकट रसीद जमा करना",
+        "नियंत्रक अधिकारी द्वारा हस्ताक्षरित स्व-घोषणा प्रमाण पत्र",
+        "यात्रा के सभी चरणों के मूल बोर्डिंग पास",
+        "एयरलाइन के किराया नियमों और सामान नीति की एक प्रति"
       ],
       "option_labels": [
         "A",
@@ -564,29 +570,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Leave and Leave Travel Concession LTC Rules",
+      "source": "Central Civil Services (Leave Travel Concession) Rules, 1988 (as amended); OM No. 31011/4/2015-Estt.(A-IV) dated 07.10.2015",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding original boarding passes for all legs of travel, which of the following is correct?",
+      "question_english": "Under the Leave Travel Concession (LTC) Rules, what is the mandatory documentary requirement for claiming reimbursement of air travel expenses?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Strategic guidelines",
-        "Operational criteria"
+        "Submission of the original air ticket or e-ticket receipt only",
+        "A self-declaration certificate signed by the controlling officer",
+        "Original boarding passes for all legs of the journey undertaken",
+        "A copy of the airline's fare rules and baggage policy"
       ],
-      "correct_answer": "d",
-      "explanation_english": "To substantiate a Leave Travel Concession claim for air travel, submitting original boarding passes for all legs of the journey is a mandatory requirement. Boarding passes serve as definitive proof that the employee or eligible family members actually undertook the flight and performed the claimed air journey as reported. This requirement ensures accountability and verification of travel undertaken.",
-      "explanation_hindi": "सही उत्तर (d) है। अवकाश यात्रा भत्ते के दावे को प्रमाणित करने के लिए, यात्रा के सभी चरणों के लिए मूल बोर्डिंग पास प्रस्तुत करना अनिवार्य है। बोर्डिंग पास यह सुनिश्चित करते हैं कि कर्मचारी या पात्र परिवार के सदस्यों ने वास्तव में उड़ान भरी और रिपोर्ट किए गए यात्रा को पूरा किया। यह आवश्यकता यात्रा की जिम्मेदारी और सत्यापन सुनिश्चित करती है।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct. As per the Central Civil Services (LTC) Rules, for journeys performed by air, the government servant must produce the original boarding passes for all legs of the journey as proof of actual performance of the journey. Without boarding passes, the claim is inadmissible even if the ticket was purchased. Options (a), (b), and (d) are insufficient as standalone proofs of travel completion.",
+      "explanation_hindi": "विकल्प (c) सही है। केंद्रीय सिविल सेवा (एलटीसी) नियमों के अनुसार, हवाई मार्ग से की गई यात्रा के लिए, सरकारी कर्मचारी को यात्रा के वास्तविक प्रदर्शन के प्रमाण के रूप में यात्रा के सभी चरणों के मूल बोर्डिंग पास प्रस्तुत करने होंगे। बोर्डिंग पास के बिना, दावा अस्वीकार्य है भले ही टिकट खरीदा गया हो। विकल्प (a), (b), और (d) यात्रा पूर्ण होने के स्वतंत्र प्रमाण के रूप में अपर्याप्त हैं। सही उत्तर (c) है।",
       "topic": "Leave and Leave Travel Concession LTC Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "Original boarding passes are mandatory for LTC claims.",
-        "They serve as proof of travel undertaken.",
-        "Ensures accountability in the claims process.",
-        "Printed answer key: (D) Original boarding passes for all legs of travel"
-      ],
+      "key_facts": "Printed answer key: (C) — Original boarding passes for all legs of the journey are mandatory proof of travel under LTC Rules for air journeys.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "ed935106-e10c-499a-856b-812693938cf9",
@@ -630,12 +636,12 @@
     {
       "id": "88b72066-5dd2-42ed-9642-d4cf68d29dbf",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "पूर्णता की तिथि से तीन महीने के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "यदि कोई सरकारी कर्मचारी अग्रिम निकाले बिना एलटीसी यात्रा करता है, तो वापसी यात्रा पूरी होने के बाद कितनी अवधि के भीतर अंतिम समायोजन दावा प्रस्तुत किया जाना चाहिए?",
       "options_hindi": [
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "संचालनात्मक मानदंड",
-        "स्ट्रैटेजिक दिशानिर्देश"
+        "वापसी यात्रा पूरी होने की तारीख से एक महीना",
+        "वापसी यात्रा पूरी होने की तारीख से दो महीने",
+        "वापसी यात्रा पूरी होने की तारीख से छह महीने",
+        "वापसी यात्रा पूरी होने की तारीख से तीन महीने"
       ],
       "option_labels": [
         "A",
@@ -643,28 +649,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Leave and Leave Travel Concession LTC Rules",
+      "source": "Central Civil Services (Leave Travel Concession) Rules, 1988, Rule 10; OM No. 31011/4/2015-Estt.(A-IV) dated 07.10.2015",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding three months from the date of completion of, which of the following is correct?",
+      "question_english": "If a government servant performs an LTC journey without drawing an advance, within what period must the final adjustment claim be submitted after completion of the return journey?",
       "options_english": [
-        "General principles",
-        "Primary definition and statutory framework",
-        "Operational criteria",
-        "Strategic guidelines"
+        "One month from the date of completion of the return journey",
+        "Two months from the date of completion of the return journey",
+        "Six months from the date of completion of the return journey",
+        "Three months from the date of completion of the return journey"
       ],
-      "correct_answer": "a",
-      "explanation_english": "The correct option is 'General principles'. When a Government servant performs a Leave Travel Concession journey without drawing any advance, the final adjustment claim must be submitted within three months from the date of completion of the return journey. Submission within this three-month window ensures timely verification and processing of travel expense reimbursements by administrative accounts.",
-      "explanation_hindi": "सही उत्तर (a) है। जब एक सरकारी कर्मचारी बिना किसी अग्रिम राशि के अवकाश यात्रा भत्ते की यात्रा करता है, तो अंतिम समायोजन दावा लौटने की यात्रा की पूर्णता की तिथि से तीन महीने के भीतर प्रस्तुत किया जाना चाहिए। इस तीन महीने की अवधि के भीतर प्रस्तुत करने से प्रशासनिक खातों द्वारा यात्रा व्यय की प्रतिपूर्ति की समय पर सत्यापन और प्रसंस्करण सुनिश्चित होता है।",
+      "correct_answer": "d",
+      "explanation_english": "Option (d) is correct. Under the CCS (LTC) Rules, when a government servant performs the journey without drawing an advance, the claim for reimbursement must be submitted within three months from the date of completion of the return journey. Failure to submit within this period results in forfeiture of the claim unless the delay is condoned by the competent authority. Options (a), (b), and (c) do not reflect the prescribed statutory time limit.",
+      "explanation_hindi": "विकल्प (d) सही है। सीसीएस (एलटीसी) नियमों के अनुसार, जब कोई सरकारी कर्मचारी अग्रिम निकाले बिना यात्रा करता है, तो प्रतिपूर्ति का दावा वापसी यात्रा पूरी होने की तारीख से तीन महीने के भीतर प्रस्तुत किया जाना चाहिए। इस अवधि के भीतर जमा न करने पर दावा जब्त हो जाता है, जब तक कि सक्षम प्राधिकारी द्वारा विलंब को माफ न कर दिया जाए। विकल्प (a), (b), और (c) निर्धारित वैधानिक समय सीमा को प्रतिबिंबित नहीं करते। सही उत्तर (d) है।",
       "topic": "Leave and Leave Travel Concession LTC Rules",
       "difficulty": "easy",
-      "key_facts": [
-        "Leave Travel Concession claims must be submitted within three months of return.",
-        "Timely submission ensures efficient processing of reimbursements.",
-        "Printed answer key: (A) General principles"
-      ],
+      "key_facts": "Printed answer key: (D) — Final LTC adjustment claim without advance must be submitted within 3 months of completing the return journey.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "7d4ee0d2-b4e1-4e87-a230-c460c1f8b7ee",

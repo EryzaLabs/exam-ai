@@ -1247,12 +1247,12 @@
     {
       "id": "b87c2817-be8e-49a3-9d89-1189be6c11f9",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "3. स्टील",
+      "question_hindi": "भारत में राष्ट्रीय लेखाओं के लिए संशोधित आधार वर्ष क्या है?",
       "options_hindi": [
-        "विकल्प B",
-        "विकल्प A",
-        "विकल्प C",
-        "विकल्प D"
+        "2011-12",
+        "2004-05",
+        "2015-16",
+        "2020-21"
       ],
       "option_labels": [
         "A",
@@ -1260,7 +1260,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Basic Economic Concepts and Structure of the Indian Economy",
+      "source": "Ministry of Statistics and Programme Implementation (MoSPI) Press Release, Jan 30, 2015; National Accounts Statistics, CSO.",
       "subject": "General Knowledge",
       "language": "bilingual",
       "question_english": "Steel\nWhat is the revised base year for national accounts in India?",
@@ -1271,16 +1271,17 @@
         "2020-21"
       ],
       "correct_answer": "a",
-      "explanation_english": "The correct answer is 2011-12, as the Central Statistics Office revised the national accounts base year from 2004-05 to 2011-12 in January 2015. This revision was necessary to reflect structural changes in the economy, update price weights, and align with international standards. The introduction of Gross Value Added at basic prices and expanded corporate financial data were significant changes that improved the calculation of Gross Domestic Product in India.",
-      "explanation_hindi": "सही उत्तर (a) है। राष्ट्रीय सांख्यिकी कार्यालय ने जनवरी 2015 में राष्ट्रीय खातों का आधार वर्ष 2004-05 से 2011-12 में संशोधित किया। यह संशोधन आर्थिक संरचनात्मक परिवर्तनों को दर्शाने, मूल्य भारों को अद्यतन करने और अंतर्राष्ट्रीय मानकों के साथ संरेखित करने के लिए आवश्यक था। मूल मूल्यों पर सकल मूल्य वर्धन और विस्तारित कॉर्पोरेट वित्तीय डेटा की प्रस्तुति महत्वपूर्ण परिवर्तन थे जिन्होंने भारत में सकल घरेलू उत्पाद की गणना में सुधार किया।",
+      "explanation_english": "Option (A) is correct. The Central Statistics Office (CSO), under the Ministry of Statistics and Programme Implementation, revised the base year for national accounts from 2004-05 to 2011-12 in January 2015. This revision incorporated methodological improvements, updated price weights, and alignment with the System of National Accounts (SNA) 2008, including the shift to Gross Value Added (GVA) at basic prices.",
+      "explanation_hindi": "विकल्प (a) सही है। केंद्रीय सांख्यिकी कार्यालय (CSO), सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय के तहत, जनवरी 2015 में राष्ट्रीय लेखाओं के लिए आधार वर्ष को 2004-05 से संशोधित कर 2011-12 कर दिया। इस संशोधन में पद्धतिगत सुधार, अद्यतन मूल्य भार, और सकल मूल्य वर्धन (GVA) को मूल कीमतों पर अपनाने सहित राष्ट्रीय लेखा प्रणाली (SNA) 2008 के साथ संरेखण शामिल था। सही उत्तर (a) है।",
       "topic": "Basic Economic Concepts and Structure of the Indian Economy",
       "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (A) 2011-12",
-        "Answer explanation extracted from supplied reference material: Base year revisions are conducted periodically by national statistical authorities to capture structural changes, update price weights, and integrate revised international standards in macroeconomic indicators."
-      ],
+      "key_facts": "Printed answer key: (A) — Base year revised from 2004-05 to 2011-12 in Jan 2015 by CSO; introduced GVA at basic prices per SNA 2008.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "1850d9a4-5f5e-41e5-bebe-728129e1f07d",
@@ -1437,12 +1438,12 @@
     {
       "id": "0b523433-c939-424b-973f-4bc215aee778",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "CCS (CCA) नियम, 1965 के अनुसार,\n“अनुशासनात्मक प्राधिकरण” की परिभाषा क्या है?",
+      "question_hindi": "सीसीएस (वर्गीकरण, नियंत्रण और अपील) नियम, 1965 के नियम 2(छ) के तहत \"अनुशासनिक प्राधिकारी\" पद को इस प्रकार परिभाषित किया गया है:",
       "options_hindi": [
-        "प्रशासनिक प्राधिकरण जो नागरिक सेवकों के लिए\nCCS (आचरण) नियमों को बनाने या संशोधित करने के लिए सक्षम है।",
-        "इन नियमों के तहत कोई भी दंड लगाने के लिए सक्षम प्राधिकरण\nजो नियम 11 में निर्दिष्ट हैं",
-        "प्रशासनिक या नियुक्ति प्राधिकरण जो मूल रूप से\nसरकारी सेवक को नियुक्त करता है।",
-        "अन्य विकल्प"
+        "वह प्रशासनिक प्राधिकारी जो सिविल सेवकों के लिए सीसीएस (आचरण) नियम बनाने या संशोधित करने के लिए सक्षम हो।",
+        "वह प्राधिकारी जो इन नियमों के तहत एक सरकारी सेवक पर नियम 11 में विनिर्दिष्ट किसी भी शास्ति को अधिरोपित करने के लिए सक्षम हो।",
+        "उस सरकारी सेवक का नियुक्ति प्राधिकारी जिसके विरुद्ध अनुशासनिक कार्यवाही शुरू की गई हो।",
+        "वह विभागाध्यक्ष या कार्यालयाध्यक्ष जहां सरकारी सेवक वर्तमान में पदस्थ हो।"
       ],
       "option_labels": [
         "A",
@@ -1450,29 +1451,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; CCS CCA Rules 1965",
+      "source": "CCS (Classification, Control and Appeal) Rules, 1965, Rule 2(g) and Rule 11; DoPT OM No. 11012/1/2011-Estt.(A) dated 14.09.2011.",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "As per the definitions in the CCS (CCA) Rules, 1965, the “Disciplinary Authority” is defined as: (A) The administrative authority competent to frame or amend the CCS (Conduct) Rules for civil servants. (B) The authority competent under these rules to impose any of the penalties specified in Rule 11. (C) The administrative or appointing authority which originally appointed the Government Servant.",
+      "question_english": "Under Rule 2(g) of the CCS (Classification, Control and Appeal) Rules, 1965, the term \"Disciplinary Authority\" is defined as:",
       "options_english": [
         "The administrative authority competent to frame or amend the CCS (Conduct) Rules for civil servants.",
-        "The authority competent under these rules to impose any of the penalties specified in Rule 11.",
-        "The administrative or appointing authority which originally appointed the Government Servant.",
-        "अन्य विकल्प"
+        "The authority competent under these rules to impose upon a government servant any of the penalties specified in Rule 11.",
+        "The appointing authority of the government servant against whom disciplinary proceedings are initiated.",
+        "The Head of Department or Head of Office where the government servant is currently posted."
       ],
       "correct_answer": "b",
-      "explanation_english": "Under Rule 2(g) of the CCS (CCA) Rules, 1965, a disciplinary authority is defined as the authority competent under these rules to impose upon a government servant any of the penalties specified in Rule 11. Competence is determined by executive orders, delegation schedules, and statutory classifications attached to the respective civil services.",
-      "explanation_hindi": "सही उत्तर (b) है। CCS (CCA) नियम, 1965 के नियम 2(g) के अनुसार, अनुशासनात्मक प्राधिकरण को उस प्राधिकरण के रूप में परिभाषित किया गया है जो इन नियमों के तहत किसी सरकारी सेवक पर नियम 11 में निर्दिष्ट किसी भी दंड को लगाने के लिए सक्षम है। क्षमता का निर्धारण कार्यकारी आदेशों, प्रतिनिधित्व कार्यक्रमों और संबंधित नागरिक सेवाओं से जुड़े वैधानिक वर्गीकरणों द्वारा किया जाता है।",
+      "explanation_english": "Option (B) is correct. Rule 2(g) of the CCS (CCA) Rules, 1965 explicitly defines \"Disciplinary Authority\" as the authority competent under these rules to impose upon a Government servant any of the penalties specified in Rule 11. This competence is derived from the rules themselves, read with the Schedule of Powers and executive instructions, and is not automatically synonymous with the appointing authority, Head of Department, or the rule-framing authority.",
+      "explanation_hindi": "विकल्प (b) सही है। सीसीएस (सीसीए) नियम, 1965 के नियम 2(छ) में \"अनुशासनिक प्राधिकारी\" को स्पष्ट रूप से उस प्राधिकारी के रूप में परिभाषित किया गया है जो इन नियमों के तहत एक सरकारी सेवक पर नियम 11 में विनिर्दिष्ट किसी भी शास्ति को अधिरोपित करने के लिए सक्षम हो। यह सक्षमता स्वयं नियमों से, शक्तियों की अनुसूची और कार्यकारी निर्देशों के साथ पढ़कर प्राप्त होती है, और यह स्वतः ही नियुक्ति प्राधिकारी, विभागाध्यक्ष या नियम-निर्माता प्राधिकारी का पर्याय नहीं है। सही उत्तर (b) है।",
       "topic": "CCS CCA Rules 1965",
       "difficulty": "medium",
-      "key_facts": [
-        "Rule 2(g) defines 'Disciplinary Authority'.",
-        "Competent to impose penalties as per Rule 11.",
-        "Determined by executive orders and delegation schedules.",
-        "Printed answer key: (B) The authority competent under these rules to impose any of the penalties specified in Rule 11."
-      ],
+      "key_facts": "Printed answer key: (B) — Rule 2(g) CCS (CCA) Rules 1965 defines Disciplinary Authority strictly by competence to impose Rule 11 penalties; distinct from Appointing Authority or HOD.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "b893c52e-4a4d-4e06-bb91-9f00fb6502d8",

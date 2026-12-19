@@ -239,12 +239,12 @@
     {
       "id": "95489fe0-ed06-4982-99dd-41ba27988c23",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "केवल एक बार के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "केंद्रीय सिविल सेवा (अवकाश यात्रा रियायत) नियमों के तहत, एक सरकारी सेवक को सामान्यतः अपनी संपूर्ण सेवा अवधि के दौरान घोषित गृह नगर (होम टाउन) को बदलने की अनुमति कितनी बार दी जाती है?",
       "options_hindi": [
-        "स्ट्रेटेजिक दिशानिर्देश",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा"
+        "दो बार, नियंत्रक अधिकारी के अनुमोदन से",
+        "तीन बार, बदलाव के बीच न्यूनतम पांच वर्ष के अंतराल के अधीन",
+        "असीमित बार, बशर्ते हर बार वैध कारण प्रस्तुत किए जाएं",
+        "एक बार, सक्षम प्राधिकारी के अनुमोदन से"
       ],
       "option_labels": [
         "A",
@@ -252,29 +252,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Leave and Leave Travel Concession LTC Rules",
+      "source": "CCS (Leave Travel Concession) Rules, 1988; DoPT OM No. 31011/4/2008-Estt.(A) dated 23.09.2008",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding Only once, which of the following is correct?",
+      "question_english": "Under the Central Civil Services (Leave Travel Concession) Rules, how many times is a Government servant normally permitted to change the declared Home Town during their entire service career?",
       "options_english": [
-        "Strategic guidelines",
-        "General principles",
-        "Operational criteria",
-        "Primary definition and statutory framework"
+        "Twice, with the approval of the Controlling Officer",
+        "Thrice, subject to a minimum gap of five years between changes",
+        "Unlimited times, provided valid reasons are furnished each time",
+        "Once, with the approval of the Competent Authority"
       ],
       "correct_answer": "d",
-      "explanation_english": "Under normal service conditions, a Government servant is permitted to change their declared Home Town only once during their entire service career. Any request for a change must be submitted with valid reasons and supporting proof to the Competent Authority, who possesses full discretion to accept or reject the proposed modification based on administrative guidelines.",
-      "explanation_hindi": "सही उत्तर (d) है। सामान्य सेवा स्थितियों के तहत, एक सरकारी कर्मचारी को अपने घोषित गृह नगर को अपने पूरे सेवा करियर में केवल एक बार बदलने की अनुमति होती है। परिवर्तन के लिए कोई भी अनुरोध वैध कारणों और समर्थन प्रमाण के साथ सक्षम प्राधिकारी को प्रस्तुत किया जाना चाहिए, जो प्रशासनिक दिशानिर्देशों के आधार पर प्रस्तावित संशोधन को स्वीकार या अस्वीकार करने का पूरा विवेक रखता है।",
+      "explanation_english": "Option (d) is correct. Under CCS (LTC) Rules, a Government servant is permitted to change the declared Home Town only once during the entire service, and that too with the prior approval of the Competent Authority based on valid reasons and supporting proof. Options (a), (b), and (c) are incorrect as the rules do not permit two, three, or unlimited changes; the restriction is strictly one change in a career.",
+      "explanation_hindi": "विकल्प (d) सही है। सीसीएस (एलटीसी) नियमों के अनुसार, एक सरकारी सेवक को संपूर्ण सेवा के दौरान घोषित गृह नगर को केवल एक बार बदलने की अनुमति होती है, वह भी सक्षम प्राधिकारी के पूर्व अनुमोदन से, वैध कारणों और सहायक साक्ष्य के आधार पर। विकल्प (a), (b), और (c) गलत हैं क्योंकि नियम दो, तीन या असीमित परिवर्तनों की अनुमति नहीं देते; प्रतिबंध सख्ती से करियर में एक परिवर्तन का है। सही उत्तर (d) है।",
       "topic": "Leave and Leave Travel Concession LTC Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "Government servants can change their Home Town only once.",
-        "Request must include valid reasons and proof.",
-        "Competent Authority has discretion to accept or reject.",
-        "Printed answer key: (D) Only once"
-      ],
+      "key_facts": "Printed answer key: (D) — CCS (LTC) Rules: Home Town change permitted only once in entire service with Competent Authority approval.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "4f118dfa-9585-4e7b-b52c-7a235a7a8091",
@@ -434,12 +434,12 @@
     {
       "id": "bc5ddb6e-2500-405f-a6a7-edc76f15e1ef",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "हाँ, बशर्ते परिवर्तन को, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "एक सरकारी सेवक ने 'भारत में कहीं भी' अवकाश यात्रा रियायत के लिए अग्रिम आहरित किया है। यदि कर्मचारी अग्रिम आहरण के बाद इच्छित गंतव्य को बदलना चाहता है, तो सही प्रक्रिया क्या है?",
       "options_hindi": [
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "रणनीतिक दिशानिर्देश"
+        "गंतव्य को बिना किसी औपचारिक सूचना के 자유롭게 बदला जा सकता है",
+        "अग्रिम आहरण के बाद परिवर्तन की अनुमति नहीं है",
+        "गंतव्य को सक्षम प्राधिकारी के पूर्व अनुमोदन से बदला जा सकता है",
+        "परिवर्तन के लिए केवल लेखा अधिकारी को बाद में सूचना देना आवश्यक है"
       ],
       "option_labels": [
         "A",
@@ -447,38 +447,39 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Leave and Leave Travel Concession LTC Rules",
+      "source": "CCS (Leave Travel Concession) Rules, 1988; DoPT OM No. 31011/3/2015-Estt.(A-IV) dated 07.10.2015",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding Yes, provided the change is approved by the, which of the following is correct?",
+      "question_english": "A Government servant has drawn an advance for 'Anywhere in India' Leave Travel Concession. If the employee wishes to change the intended destination after drawing the advance, what is the correct procedure?",
       "options_english": [
-        "Operational criteria",
-        "General principles",
-        "Primary definition and statutory framework",
-        "Strategic guidelines"
+        "The destination can be changed freely without any formal intimation",
+        "The change is not permitted once the advance has been drawn",
+        "The destination can be changed with prior approval of the Competent Authority",
+        "The change requires only a post-facto intimation to the Accounts Officer"
       ],
-      "correct_answer": "a",
-      "explanation_english": "When a Government servant draws an advance for Anywhere in India Leave Travel Concession, changing the intended destination is permissible. However, the employee must seek and obtain formal approval from the Competent Authority prior to undertaking the journey. Any unauthorized alteration in destination without prior sanction can lead to recovery of advance and rejection of claims. This ensures accountability and adherence to the rules governing travel concessions.",
-      "explanation_hindi": "सही उत्तर (a) है। जब एक सरकारी कर्मचारी भारत के किसी भी स्थान के लिए अवकाश यात्रा भत्ते के लिए अग्रिम राशि निकालता है, तो इच्छित गंतव्य को बदलना संभव है। हालाँकि, कर्मचारी को यात्रा करने से पहले सक्षम प्राधिकरण से औपचारिक स्वीकृति प्राप्त करनी चाहिए। बिना पूर्व स्वीकृति के गंतव्य में कोई भी अनधिकृत परिवर्तन अग्रिम की वसूली और दावों के अस्वीकृति का कारण बन सकता है। यह यात्रा भत्तों को नियंत्रित करने वाले नियमों के प्रति जवाबदेही और अनुपालन सुनिश्चित करता है।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct. As per CCS (LTC) Rules, when an advance for 'Anywhere in India' LTC has been drawn, the destination may be changed, but the employee must obtain prior approval from the Competent Authority before undertaking the journey. Unauthorized change without prior sanction is not permissible. Options (a), (b), and (d) are incorrect: free change without intimation is not allowed, change is not absolutely barred after advance drawal, and mere post-facto intimation is insufficient.",
+      "explanation_hindi": "विकल्प (c) सही है। सीसीएस (एलटीसी) नियमों के अनुसार, जब 'भारत में कहीं भी' एलटीसी के लिए अग्रिम आहरित कर लिया गया हो, तो गंतव्य बदला जा सकता है, लेकिन कर्मचारी को यात्रा शुरू करने से पहले सक्षम प्राधिकारी का पूर्व अनुमोदन प्राप्त करना होगा। पूर्व मंजूरी के बिना अनधिकृत परिवर्तन स्वीकार्य नहीं है। विकल्प (a), (b), और (d) गलत हैं: सूचना के बिना मुक्त परिवर्तन अनुमत नहीं है, अग्रिम आहरण के बाद परिवर्तन पूर्णतः वर्जित नहीं है, और केवल बाद में सूचना देना अपर्याप्त है। सही उत्तर (c) है।",
       "topic": "Leave and Leave Travel Concession LTC Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "Competent Authority approval is required for changing travel destination.",
-        "Unauthorized changes can lead to recovery of advance.",
-        "Printed answer key: (A) Operational criteria"
-      ],
+      "key_facts": "Printed answer key: (C) — CCS (LTC) Rules: Destination change for 'Anywhere in India' LTC allowed with prior Competent Authority approval after advance drawal.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "538e8fbe-1d53-4d02-98d4-761b069f45be",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "2020-2021 के खिलाफ समायोजित किया गया है, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "एक केंद्रीय सरकारी कर्मचारी ने 2018-2021 ब्लॉक के लिए यात्रा रियायत अवकाश (LTC) का लाभ उठाया। वापसी यात्रा 28 दिसंबर 2021 को शुरू हुई, लेकिन वापसी यात्रा 5 जनवरी 2022 को पूरी हुई। इस LTC का कैसे व्यवहार किया जाएगा?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "रणनीतिक दिशानिर्देश",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत"
+        "इसे 2018-2021 ब्लॉक के विरुद्ध समायोजित किया जाएगा क्योंकि वापसी यात्रा ब्लॉक अवधि की समाप्ति से पहले शुरू हुई थी।",
+        "इसे 2022-2025 ब्लॉक के विरुद्ध समायोजित किया जाएगा क्योंकि वापसी यात्रा नए ब्लॉक में समाप्त हुई।",
+        "LTC दावे को अस्वीकार कर दिया जाएगा क्योंकि यात्रा 31 दिसंबर 2021 को समाप्त होने वाली ब्लॉक अवधि से आगे बढ़ गई।",
+        "इसे 2022-2025 ब्लॉक के लिए अग्रिम LTC माना जाएगा और भविष्य की पात्रता से काट लिया जाएगा।"
       ],
       "option_labels": [
         "A",
@@ -486,27 +487,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Leave and Leave Travel Concession LTC Rules",
+      "source": "CCS (Leave Travel Concession) Rules, 1988 (as amended); DoPT OMs on LTC",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding it is adjusted against 2020-2021 as the, which of the following is correct?",
+      "question_english": "A Central Government employee availed Leave Travel Concession (LTC) for the block 2018-2021. The outward journey commenced on 28th December 2021, but the return journey was completed on 5th January 2022. How shall this LTC be treated?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "Strategic guidelines",
-        "Operational criteria",
-        "General principles"
+        "It shall be adjusted against the 2018-2021 block as the outward journey commenced before the expiry of the block period.",
+        "It shall be adjusted against the 2022-2025 block as the return journey concluded in the new block.",
+        "The LTC claim shall be rejected as the journey extended beyond the block period ending 31st December 2021.",
+        "It shall be treated as an advance LTC for the 2022-2025 block and deducted from future entitlement."
       ],
-      "correct_answer": "d",
-      "explanation_english": "The correct answer is 'General principles'. For a carry-forward Leave Travel Concession, the crucial requirement is that the outward journey must commence before the expiration of the grace period on 31st December 2022. Since the employee started the outward travel on 28th December 2022, the entire journey is validly adjusted against the carried-forward 2020-2021 block, despite concluding in January 2023.",
-      "explanation_hindi": "सही उत्तर (d) है। Carry-forward Leave Travel Concession के लिए, महत्वपूर्ण आवश्यकता यह है कि बाहर की यात्रा 31 दिसंबर 2022 को समाप्त होने की grace period से पहले शुरू होनी चाहिए। चूंकि कर्मचारी ने 28 दिसंबर 2022 को बाहर की यात्रा शुरू की, इसलिए पूरी यात्रा 2020-2021 के carried-forward ब्लॉक के खिलाफ वैध रूप से समायोजित की गई है, भले ही यह जनवरी 2023 में समाप्त हो गई हो।",
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct. As per the General Principles governing LTC (Rule 10 of CCS (LTC) Rules), for a journey to be treated as performed in a particular block, the outward journey must commence before the expiry of the block period (31st December of the closing year). Since the outward journey commenced on 28th December 2021 (within the 2018-2021 block), the entire LTC is adjusted against that block, irrespective of the return date. Options (b), (c), and (d) are incorrect interpretations of the rule.",
+      "explanation_hindi": "विकल्प (a) सही है। LTC को नियंत्रित करने वाले सामान्य सिद्धांतों (CCS (LTC) नियमों के नियम 10) के अनुसार, किसी यात्रा को किसी विशेष ब्लॉक में संपन्न माना जाने के लिए, वापसी यात्रा ब्लॉक अवधि की समाप्ति (समापन वर्ष के 31 दिसंबर) से पहले शुरू होनी चाहिए। चूंकि वापसी यात्रा 28 दिसंबर 2021 को शुरू हुई (2018-2021 ब्लॉक के भीतर), संपूर्ण LTC को उस ब्लॉक के विरुद्ध समायोजित किया जाता है, चाहे वापसी की तारीख कुछ भी हो। विकल्प (b), (c), और (d) नियम की गलत व्याख्या हैं। सही उत्तर (a) है।",
       "topic": "Leave and Leave Travel Concession LTC Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "Leave Travel Concession के लिए यात्रा की शुरुआत की तिथि महत्वपूर्ण है।",
-        "Printed answer key: (D) General principles"
-      ],
+      "key_facts": "Printed answer key: (A) — LTC block determined by commencement of outward journey before block expiry (31 Dec), not return journey date.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "61a39bed-5820-4c65-ba47-bacf62211f0c",

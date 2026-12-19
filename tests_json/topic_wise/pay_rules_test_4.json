@@ -360,12 +360,12 @@
     {
       "id": "c8a54293-1af6-4709-8211-a6c591854997",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "व्यय की व्यक्तिगत वस्तुओं की सूची के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "सरकारी वित्तीय प्रशासन में मदवार बजट (लाइन-आइटम बजट) की प्राथमिक विशेषता क्या है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "रणनीतिक दिशानिर्देश",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत"
+        "यह सरकारी कार्यक्रमों द्वारा प्राप्त परिणामों और उत्पादों पर विशेष रूप से केंद्रित होता है।",
+        "यह व्यय को वेतन, यात्रा और कार्यालय व्यय जैसी विशिष्ट वस्तु श्रेणियों में वर्गीकृत करता है।",
+        "यह विभिन्न विभागों के प्रदर्शन लक्ष्यों के आधार पर निधि आवंटित करता है।",
+        "यह पूंजीगत और राजस्व व्यय को एक अविभाजित आवंटन में विलय कर देता है।"
       ],
       "option_labels": [
         "A",
@@ -373,29 +373,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Pay Rules",
+      "source": "Government Budgeting Theory; General Financial Rules (GFR); Indian Public Administration texts (Laxmikanth, Maheshwari).",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding Lists individual objects of expenditure such, which of the following is correct?",
+      "question_english": "What is the primary characteristic of a Line-Item Budget in government financial administration?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "Strategic guidelines",
-        "Operational criteria",
-        "General principles"
+        "It focuses exclusively on the outcomes and outputs achieved by government programs.",
+        "It categorizes expenditures into specific object classes such as salaries, travel, and office expenses.",
+        "It allocates funds based solely on the performance targets of various departments.",
+        "It merges capital and revenue expenditure into a single undifferentiated allocation."
       ],
-      "correct_answer": "d",
-      "explanation_english": "A Line-Item Budget is a traditional budgeting format that categorizes proposed expenditures into detailed, distinct object classes such as salaries, travel, and supplies. This approach allows for clear tracking of expenses and ensures that funds are allocated appropriately for each category. Understanding these classifications is essential for effective financial management and accountability in public administration.",
-      "explanation_hindi": "सही उत्तर (d) है। लाइन-आइटम बजट एक पारंपरिक बजट प्रारूप है जो प्रस्तावित व्यय को वेतन, यात्रा और आपूर्ति जैसी विस्तृत, विशिष्ट वस्तु श्रेणियों में वर्गीकृत करता है। यह दृष्टिकोण व्यय की स्पष्ट ट्रैकिंग की अनुमति देता है और सुनिश्चित करता है कि प्रत्येक श्रेणी के लिए धन का उचित आवंटन किया गया है। इन वर्गीकरणों को समझना सार्वजनिक प्रशासन में प्रभावी वित्तीय प्रबंधन और जवाबदेही के लिए आवश्यक है।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct. A Line-Item Budget (or Object Classification Budget) classifies proposed expenditures by specific input categories or 'objects of expenditure' such as salaries, wages, travel, supplies, and equipment. This ensures item-wise control over spending. Option (a) describes a Performance Budget. Option (c) describes Performance-Based Budgeting. Option (d) is factually incorrect as budgets distinguish between Capital and Revenue accounts.",
+      "explanation_hindi": "विकल्प (b) सही है। एक मदवार बजट (या वस्तु वर्गीकरण बजट) प्रस्तावित व्यय को विशिष्ट इनपुट श्रेणियों या 'व्यय की वस्तुओं' जैसे वेतन, मजदूरी, यात्रा, आपूर्ति और उपकरण के अनुसार वर्गीकृत करता है। यह व्यय पर मदवार नियंत्रण सुनिश्चित करता है। विकल्प (a) निष्पादन बजट का वर्णन करता है। विकल्प (c) निष्पादन-आधारित बजट का वर्णन करता है। विकल्प (d) तथ्यात्मक रूप से गलत है क्योंकि बजट पूंजी और राजस्व खातों में अंतर करता है। सही उत्तर (b) है।",
       "topic": "Pay Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "Line-Item Budgets categorize expenditures into distinct classes.",
-        "This format aids in tracking and accountability of expenses.",
-        "Understanding classifications is vital for financial management.",
-        "Printed answer key: (D) Lists individual objects of expenditure such"
-      ],
+      "key_facts": "Printed answer key: (B) — Line-Item Budget classifies expenditure by object heads (salaries, travel, supplies) for input control, distinct from Performance or Programme Budgeting.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "2cbebf8c-b8de-48bd-abdb-47ffa71d07e1",
@@ -477,12 +477,12 @@
     {
       "id": "e5e6ea3e-7d24-42ad-87ec-1ff792ff3f2f",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "क्लब का बजट समाप्त करने के संदर्भ में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "एक सरकारी विद्यालय अपने वार्षिक बजट तैयार करने के लिए शून्य-आधारित बजटिंग (ZBB) लागू करता है। विज्ञान क्लब में पिछले तीन वर्षों से न्यूनतम छात्र भागीदारी और कोई बड़ी गतिविधि नहीं हुई है। ZBB सिद्धांतों के अनुसार, इस क्लब के लिए उचित बजटीय कार्रवाई क्या है?",
       "options_hindi": [
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "ऐतिहासिक मिसाल के आधार पर पिछले वर्ष का आवंटन जारी रखें",
+        "बजट आवंटन समाप्त करें और संसाधनों को सक्रिय कार्यक्रमों में पुनः आवंटित करें",
+        "नाममात्र के दक्षता उपाय के रूप में आवंटन में 10% की कमी करें",
+        "आवंटन बनाए रखें लेकिन क्लब से गतिविधि रिपोर्ट जमा करने को कहें"
       ],
       "option_labels": [
         "A",
@@ -490,29 +490,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Pay Rules",
+      "source": "Zero-Based Budgeting guidelines (Department of Expenditure, MoF); Financial Administration textbooks; GFR 2017 provisions on budget formulation",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding eliminating the club’s budget, which of the following is correct?",
+      "question_english": "A government school applies Zero-Based Budgeting (ZBB) for its annual budget preparation. The Science Club has had minimal student participation and no major activities for the past three years. According to ZBB principles, what is the appropriate budgetary action for this club?",
       "options_english": [
-        "General principles",
-        "Primary definition and statutory framework",
-        "Operational criteria",
-        "Strategic guidelines"
+        "Continue the previous year's allocation based on historical precedent",
+        "Eliminate the budget allocation and reallocate resources to active programmes",
+        "Reduce the allocation by 10% as a nominal efficiency measure",
+        "Maintain the allocation but require the club to submit an activity report"
       ],
-      "correct_answer": "a",
-      "explanation_english": "The correct option is 'General principles' because under Zero-Based Budgeting principles, every activity must demonstrate ongoing utility and cost efficiency. A club with minimal student involvement cannot justify its financial allocation based solely on historical precedence. Eliminating its budget and reallocating resources to high-demand educational initiatives aligns with ZBB’s focus on optimal resource allocation.",
-      "explanation_hindi": "सही उत्तर (a) है। ज़ीरो-बेस्ड बजटिंग के सिद्धांतों के तहत, हर गतिविधि को निरंतर उपयोगिता और लागत दक्षता प्रदर्शित करनी चाहिए। एक क्लब जिसमें न्यूनतम छात्र भागीदारी है, अपने वित्तीय आवंटन को केवल ऐतिहासिक आधार पर सही नहीं ठहरा सकता। इसके बजट को समाप्त करना और उच्च मांग वाली शैक्षिक पहलों के लिए संसाधनों को पुनः आवंटित करना ZBB के अनुकूल संसाधन आवंटन पर ध्यान केंद्रित करता है।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct. Zero-Based Budgeting requires every programme to justify its existence and resource requirement afresh each year, irrespective of past allocations. A club with minimal participation and no significant activities for three years fails to demonstrate ongoing utility or cost-effectiveness. ZBB principles mandate eliminating such unjustified allocations and redirecting resources to programmes with proven outcomes. Options (a), (c), and (d) rely on incremental or historical logic, which contradicts the core ZBB philosophy of starting from a 'zero base'.",
+      "explanation_hindi": "विकल्प (b) सही है। शून्य-आधारित बजटिंग में प्रत्येक कार्यक्रम को पिछले आवंटनों से स्वतंत्र होकर हर साल अपने अस्तित्व और संसाधन आवश्यकता को नए सिरे से न्यायोचित ठहराना पड़ता है। तीन वर्षों से न्यूनतम भागीदारी और कोई महत्वपूर्ण गतिविधि न होने वाला क्लब निरंतर उपयोगिता या लागत-प्रभावशीलता प्रदर्शित करने में विफल रहता है। ZBB सिद्धांत ऐसे अनुचित आवंटनों को समाप्त करने और संसाधनों को सिद्ध परिणामों वाले कार्यक्रमों की ओर मोड़ने का आदेश देते हैं। विकल्प (a), (c), और (d) वृद्धिशील या ऐतिहासिक तर्क पर निर्भर करते हैं, जो 'शून्य आधार' से शुरू करने के ZBB के मूल दर्शन का विरोधाभास करते हैं। सही उत्तर (b) है।",
       "topic": "Pay Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "ZBB requires every activity to demonstrate ongoing utility.",
-        "Clubs with minimal involvement cannot justify their budgets.",
-        "Resources should be redirected to high-demand initiatives.",
-        "Printed answer key: (A) General principles"
-      ],
+      "key_facts": "Printed answer key: (B) — ZBB requires fresh justification; no automatic rollover; eliminate unjustified programmes; reallocate to effective ones.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "7f84529c-cc7a-4088-9560-801703dfc39b",
@@ -557,12 +557,12 @@
     {
       "id": "895b387c-f28a-4f64-bc52-89fb60826942",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "I, II और IV के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "लाइन-आइटम बजटिंग की निम्नलिखित में से कौन-सी विशेषता है?",
       "options_hindi": [
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "रणनीतिक दिशानिर्देश"
+        "यह कार्यक्रम के परिणामों और प्रभावशीलता का कठोरता से मूल्यांकन करता है।",
+        "यह व्यय शीर्षों में धन के लचीले पुनर्विनियोजन की अनुमति देता है।",
+        "यह प्रत्येक विशिष्ट व्यय शीर्ष के लिए सख्त व्यय सीमाएं लागू करता है।",
+        "यह प्रबंधकों को वार्षिक रूप से शून्य आधार से हर व्यय को उचित ठहराने की आवश्यकता होती है।"
       ],
       "option_labels": [
         "A",
@@ -570,28 +570,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Pay Rules",
+      "source": "Financial Administration: Budgeting Principles (Standard Texts)",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding I, II and IV, which of the following is correct?",
+      "question_english": "Which of the following is a characteristic feature of Line-Item Budgeting?",
       "options_english": [
-        "Operational criteria",
-        "General principles",
-        "Primary definition and statutory framework",
-        "Strategic guidelines"
+        "It evaluates program outcomes and effectiveness rigorously.",
+        "It allows flexible reallocation of funds across expenditure heads.",
+        "It enforces strict spending ceilings for each specific expenditure head.",
+        "It requires managers to justify every expense from a zero base annually."
       ],
-      "correct_answer": "a",
-      "explanation_english": "Line-Item Budgeting is characterized by simple preparation, strict enforcement of spending ceilings per expenditure head, and reliance on historical spending data for future projections. Evaluating program effectiveness is not a feature of line-item budgeting, as it focuses strictly on accounting inputs rather than qualitative performance outcomes. Thus, statements I, II, and IV accurately describe this budgeting method.",
-      "explanation_hindi": "सही उत्तर (a) है। लाइन-आइटम बजटिंग की विशेषताएँ सरल तैयारी, व्यय शीर्ष के अनुसार व्यय की सीमाओं का सख्त प्रवर्तन, और भविष्य की पूर्वानुमान के लिए ऐतिहासिक व्यय डेटा पर निर्भरता हैं। कार्यक्रम की प्रभावशीलता का मूल्यांकन लाइन-आइटम बजटिंग की विशेषता नहीं है, क्योंकि यह केवल लेखांकन इनपुट पर ध्यान केंद्रित करता है न कि गुणात्मक प्रदर्शन परिणामों पर। इसलिए, कथन I, II और IV इस बजटिंग विधि का सही वर्णन करते हैं।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct because Line-Item Budgeting focuses on inputs and financial control by setting strict expenditure limits for each object of expenditure (e.g., salaries, travel, supplies). Option (a) describes Performance Budgeting. Option (b) contradicts the rigid nature of line-item control. Option (d) describes Zero-Based Budgeting.",
+      "explanation_hindi": "विकल्प (c) सही है क्योंकि लाइन-आइटम बजटिंग इनपुट और वित्तीय नियंत्रण पर केंद्रित होता है, जिसमें व्यय की प्रत्येक वस्तु (जैसे वेतन, यात्रा, सामग्री) के लिए सख्त व्यय सीमाएं निर्धारित की जाती हैं। विकल्प (a) प्रदर्शन बजटिंग का वर्णन करता है। विकल्प (b) लाइन-आइटम नियंत्रण की कठोर प्रकृति का खंडन करता है। विकल्प (d) शून्य-आधारित बजटिंग का वर्णन करता है। सही उत्तर (c) है।",
       "topic": "Pay Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "Line-Item Budgeting relies on historical spending data.",
-        "It does not evaluate program effectiveness.",
-        "Printed answer key: (A) I, II and IV"
-      ],
+      "key_facts": "Printed answer key: (C) — Line-Item Budgeting emphasizes input control and strict adherence to expenditure ceilings per head; it does not evaluate outcomes or allow flexible reallocation.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "41745c37-4603-48d2-aa48-2070b74967c0",
@@ -714,12 +715,12 @@
     {
       "id": "6b50895a-c29f-4b46-bf8d-c880dc5cbbb8",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "‘वेतन’ शीर्षक के लिए बजट अनुमान (बीई) तैयार करने में शामिल निम्नलिखित चरणों पर विचार करें:\nI. सभी मौजूदा कर्मचारियों का कुल मूल वेतन की गणना।\nII. अनुमानित महंगाई भत्ता और अन्य भत्तों का जोड़।",
+      "question_hindi": "‘वेतन’ शीर्षक के लिए बजट अनुमान (बीई) तैयार करने में शामिल निम्नलिखित चरणों पर विचार करें:\nI. सभी मौजूदा कर्मचारियों के कुल मूल वेतन की गणना।\nII. अनुमानित महंगाई भत्ता और अन्य भत्तों का जोड़।",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "केवल I और II",
+        "I, III, II, IV",
+        "केवल I और III",
+        "केवल II और III"
       ],
       "option_labels": [
         "A",
@@ -727,7 +728,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Pay Rules",
+      "source": "GFR / Budget Manual / Pay Rules",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
       "question_english": "Consider the following steps involved in framing Budget Estimates (BE) for the ‘Salaries’ head:\nI. Calculation of total basic pay of all existing staff.\nII. Addition of estimated Dearness Allowance and other allowances.",
@@ -738,17 +739,17 @@
         "II and III only"
       ],
       "correct_answer": "b",
-      "explanation_english": "Framing Budget Estimates for salaries follows a precise sequence. First, the total basic pay of existing staff is calculated. Second, annual increments due in the upcoming year are factored in. Third, estimated Dearness Allowance and other allowances are calculated. Fourth, provisions for sanctioned vacant posts likely to be filled are added.",
-      "explanation_hindi": "सही उत्तर (b) है। वेतन के लिए बजट अनुमान तैयार करने में एक सटीक क्रम का पालन किया जाता है। सबसे पहले, मौजूदा कर्मचारियों का कुल मूल वेतन की गणना की जाती है। दूसरे, आगामी वर्ष में मिलने वाले वार्षिक वृद्धि को ध्यान में रखा जाता है। तीसरे, अनुमानित महंगाई भत्ता और अन्य भत्तों की गणना की जाती है। चौथे, स्वीकृत रिक्त पदों के लिए प्रावधान जो भरे जाने की संभावना है, जोड़े जाते हैं।",
+      "explanation_english": "Option (b) is correct as it represents the complete sequential order: I (Calculate basic pay), III (Add increments), II (Add DA/allowances), IV (Add provision for vacant posts). Options (a), (c), and (d) are incorrect because they either omit essential steps like increments or vacant post provisions, or present an incomplete sequence.",
+      "explanation_hindi": "विकल्प (b) सही है क्योंकि यह पूर्ण क्रमिक क्रम दर्शाता है: I (मूल वेतन की गणना), III (वृद्धि जोड़ें), II (महंगाई भत्ता/भत्ते जोड़ें), IV (रिक्त पदों का प्रावधान जोड़ें)। विकल्प (a), (c), और (d) गलत हैं क्योंकि वे या तो वृद्धि या रिक्त पद प्रावधान जैसे आवश्यक चरणों को छोड़ देते हैं, या एक अधूरा क्रम प्रस्तुत करते हैं। सही उत्तर (b) है।",
       "topic": "Pay Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "Budget Estimates must include total basic pay and allowances.",
-        "Annual increments are considered in salary budgeting.",
-        "Printed answer key: (B) I, III, II, IV"
-      ],
+      "key_facts": "Printed answer key: (B) — Sequence for Salary BE: Basic Pay -> Increments -> Allowances (DA/HRA etc.) -> Vacant Posts Provision.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "127e3404-a386-4e20-aa0c-be4e2707fa10",

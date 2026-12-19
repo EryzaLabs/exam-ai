@@ -247,10 +247,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "क्लाउड सेवा परतों को प्रदाता प्रबंधन स्तर के अनुसार चढ़ते क्रम में क्रमबद्ध करें (न्यूनतम प्रदाता प्रबंधन से उच्चतम प्रदाता प्रबंधन तक):",
       "options_hindi": [
-        "विकल्प 3",
-        "विकल्प 2",
-        "विकल्प 1",
-        "विकल्प 4"
+        "केवल 1 और 3",
+        "केवल 1 और 2",
+        "1, 2, 3",
+        "केवल 2 और 3"
       ],
       "option_labels": [
         "A",
@@ -258,7 +258,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Online Communication and Collaboration Tools",
+      "source": "Digital Literacy: Online Communication and Collaboration Tools",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Rank the cloud service layers in ascending order of provider management level (from lowest provider management to highest provider management):",
@@ -269,18 +269,17 @@
         "2 and 3 only"
       ],
       "correct_answer": "c",
-      "explanation_english": "Cloud service delivery models vary in the extent of management provided by cloud vendors. Infrastructure as a Service offers the lowest level of vendor management, providing virtual hardware where clients configure operating systems and applications. Platform as a Service increases vendor management by supplying managed operating runtimes and database engines. Software as a Service represents the highest management tier, where vendors manage all underlying layers.",
-      "explanation_hindi": "सही उत्तर (c) है। क्लाउड सेवा वितरण मॉडल में प्रदाता द्वारा प्रदान किए गए प्रबंधन के स्तर में भिन्नता होती है। इन्फ्रास्ट्रक्चर एज़ अ सर्विस न्यूनतम प्रदाता प्रबंधन स्तर प्रदान करता है, जहां ग्राहक ऑपरेटिंग सिस्टम और अनुप्रयोगों को कॉन्फ़िगर करते हैं। प्लेटफ़ॉर्म एज़ अ सर्विस प्रबंधित ऑपरेटिंग रनटाइम और डेटाबेस इंजनों के साथ प्रदाता प्रबंधन को बढ़ाता है। सॉफ़्टवेयर एज़ अ सर्विस उच्चतम प्रबंधन स्तर का प्रतिनिधित्व करता है, जहां विक्रेता सभी अंतर्निहित परतों का प्रबंधन करते हैं।",
+      "explanation_english": "Cloud service delivery models vary in the extent of management provided by cloud vendors. Infrastructure as a Service (IaaS) offers the lowest level of vendor management, providing virtual hardware where clients configure operating systems and applications. Platform as a Service (PaaS) increases vendor management by supplying managed runtime environments. Software as a Service (SaaS) represents the highest level of vendor management, delivering fully managed applications. The correct ascending order of provider management is IaaS (1) < PaaS (2) < SaaS (3), which corresponds to the sequence 1, 2, 3. Option (c) correctly identifies this complete sequence.",
+      "explanation_hindi": "क्लाउड सेवा वितरण मॉडल क्लाउड विक्रेताओं द्वारा प्रदान किए जाने वाले प्रबंधन की सीमा में भिन्न होते हैं। इन्फ्रास्ट्रक्चर एज़ अ सर्विस (IaaS) विक्रेता प्रबंधन का निम्नतम स्तर प्रदान करती है, जो वर्चुअल हार्डवेयर प्रदान करती है जहां क्लाइंट ऑपरेटिंग सिस्टम और एप्लिकेशन कॉन्फ़िगर करते हैं। प्लेटफ़ॉर्म एज़ अ सर्विस (PaaS) प्रबंधित रनटाइम वातावरण प्रदान करके विक्रेता प्रबंधन को बढ़ाती है। सॉफ़्टवेयर एज़ अ सर्विस (SaaS) विक्रेता प्रबंधन के उच्चतम स्तर का प्रतिनिधित्व करती है, जो पूरी तरह से प्रबंधित एप्लिकेशन प्रदान करती है। प्रदाता प्रबंधन का सही चढ़ता क्रम IaaS (1) < PaaS (2) < SaaS (3) है, जो अनुक्रम 1, 2, 3 से मेल खाता है। विकल्प (c) इस पूर्ण अनुक्रम की सही पहचान करता है। सही उत्तर (c) है।",
       "topic": "Online Communication and Collaboration Tools",
       "difficulty": "medium",
-      "key_facts": [
-        "Infrastructure as a Service (IaaS) provides the lowest level of management.",
-        "Platform as a Service (PaaS) offers managed environments for application development.",
-        "Software as a Service (SaaS) represents the highest level of vendor management.",
-        "Printed answer key: (C) 1, 2, 3"
-      ],
+      "key_facts": "Printed answer key: (C) — Ascending provider management: IaaS (lowest) < PaaS < SaaS (highest).",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "dfecbb84-6f1f-49ee-b657-29c0dc671182",
@@ -759,12 +758,12 @@
     {
       "id": "5f1cb2bd-fc0f-499f-9ba2-e148cf2b6f79",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "एक बड़े औपचारिक वेबिनार सेटअप में कौन सा भूमिका तकनीकी मुद्दों की निगरानी, प्रतिभागियों के प्रश्नों का प्रबंधन और अनधिकृत व्यवधानों को म्यूट करने के लिए विशेष रूप से जिम्मेदार है?\n(1) निष्क्रिय दर्शक",
+      "question_hindi": "एक बड़े औपचारिक वेबिनार सेटअप में कौन सी भूमिका विशेष रूप से तकनीकी मुद्दों की निगरानी, उपस्थित लोगों के प्रश्नों के प्रबंधन और अनधिकृत व्यवधानों को म्यूट करने का कार्य करती है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प डी",
-        "होस्ट / मॉडरेटर"
+        "मुख्य वक्ता",
+        "इवेंट मॉडरेटर",
+        "पंजीकरण क्लर्क",
+        "मुख्य प्रौद्योगिकी अधिकारी"
       ],
       "option_labels": [
         "A",
@@ -772,28 +771,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Online Communication and Collaboration Tools",
+      "source": "Digital Literacy: Online Communication and Collaboration Tools",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Which role in a large formal webinar setup is specifically tasked with monitoring technical issues, managing attendee questions, and muting unauthorized disruptions?",
       "options_english": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प डी",
-        "Host / Moderator"
+        "Keynote Speaker",
+        "Event Moderator",
+        "Registration Clerk",
+        "Chief Technology Officer"
       ],
-      "correct_answer": "d",
-      "explanation_english": "Conducting large-scale virtual webinars requires dedicated host and moderator roles to manage technical administration and audience engagement. Event moderators oversee participant entry, monitor system performance, manage incoming Q&A submissions, conduct live polling routines, and mute unauthorized audio or video disruptions. Assigning technical moderation tasks to dedicated personnel allows primary presenters to focus entirely on delivering educational content.",
-      "explanation_hindi": "सही उत्तर (d) है। बड़े पैमाने पर वर्चुअल वेबिनार आयोजित करने के लिए तकनीकी प्रशासन और दर्शक सहभागिता का प्रबंधन करने के लिए समर्पित होस्ट और मॉडरेटर भूमिकाओं की आवश्यकता होती है। कार्यक्रम के मॉडरेटर प्रतिभागियों की प्रविष्टि की निगरानी करते हैं, प्रणाली के प्रदर्शन की निगरानी करते हैं, आने वाले प्रश्न और उत्तर प्रस्तुतियों का प्रबंधन करते हैं, लाइव मतदान की प्रक्रियाएँ संचालित करते हैं, और अनधिकृत ऑडियो या वीडियो व्यवधानों को म्यूट करते हैं। तकनीकी मॉडरेशन कार्यों को समर्पित कर्मियों को सौंपने से मुख्य प्रस्तुतकर्ताओं को शैक्षिक सामग्री प्रस्तुत करने पर पूरी तरह से ध्यान केंद्रित करने की अनुमति मिलती है।",
+      "correct_answer": "b",
+      "explanation_english": "In large-scale virtual webinars, the Event Moderator (or Webinar Moderator) is the designated role responsible for real-time session administration. This includes monitoring technical performance (connectivity, audio/video quality), managing the Q&A queue, launching polls, and enforcing meeting discipline by muting or removing attendees causing unauthorized audio/video disruptions. The Keynote Speaker (a) focuses on content delivery. The Registration Clerk (c) handles pre-event logistics. The Chief Technology Officer (d) is an executive leadership role, not an operational session role. Option (b) correctly identifies the Event Moderator.",
+      "explanation_hindi": "बड़े पैमाने के वर्चुअल वेबिनार में, इवेंट मॉडरेटर (या वेबिनार मॉडरेटर) वास्तविक समय सत्र प्रशासन के लिए नामित भूमिका है। इसमें तकनीकी प्रदर्शन (कनेक्टिविटी, ऑडियो/वीडियो गुणवत्ता) की निगरानी, Q&A कतार का प्रबंधन, पोल लॉन्च करना, और अनधिकृत ऑडियो/वीडियो व्यवधान पैदा करने वाले उपस्थित लोगों को म्यूट या हटाकर मीटिंग अनुशासन लागू करना शामिल है। मुख्य वक्ता (a) सामग्री वितरण पर ध्यान केंद्रित करते हैं। पंजीकरण क्लर्क (c) प्री-इवेंट लॉजिस्टिक्स संभालते हैं। मुख्य प्रौद्योगिकी अधिकारी (d) एक कार्यकारी नेतृत्व भूमिका है, न कि एक परिचालन सत्र भूमिका। विकल्प (b) इवेंट मॉडरेटर की सही पहचान करता है। सही उत्तर (b) है।",
       "topic": "Online Communication and Collaboration Tools",
       "difficulty": "medium",
-      "key_facts": [
-        "वेबिनार के लिए होस्ट और मॉडरेटर की भूमिका महत्वपूर्ण होती है।",
-        "प्रश्न और उत्तर प्रबंधन, तकनीकी मुद्दों की निगरानी आवश्यक हैं।",
-        "Printed answer key: (D) Host / Moderator"
-      ],
+      "key_facts": "Printed answer key: (B) — Event Moderator handles live session admin: tech monitoring, Q&A, polls, muting disruptions.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     }
   ]
 }

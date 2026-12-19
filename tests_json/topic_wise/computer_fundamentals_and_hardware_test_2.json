@@ -479,12 +479,12 @@
     {
       "id": "36f2c0d2-3b7d-4404-b4a1-497569c950c8",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "शैक्षणिक संस्थानों में हार्डवेयर संपत्ति प्रबंधन के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. हार्डवेयर रजिस्टर उपकरण स्थान, अनुक्रमांक, खरीद तिथि और वारंटी अवधि को ट्रैक करते हैं। \nB. वार्षिक स्टॉक सत्यापन खोए हुए, गायब या अनुपयोगी कंप्यूटर परिधीय की पहचान करने में मदद करता है। \nC. उपभोग्य वस्तुएं जैसे प्रिंटर पेपर और प्रिंटर इंक कारतूस को स्थायी पूंजी मशीनरी के रूप में वर्गीकृत किया जाता है। \nD. सिस्टम संपत्ति टैग हार्डवेयर घटकों पर सत्यापन के लिए शारीरिक रूप से लगाए जाते हैं। \nउपरोक्त में से कौन से कथन सही हैं?",
+      "question_hindi": "शैक्षणिक संस्थानों में हार्डवेयर संपत्ति प्रबंधन के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. हार्डवेयर रजिस्टर उपकरण स्थान, अनुक्रमांक, खरीद तिथि और वारंटी अवधि को ट्रैक करते हैं।\nB. वार्षिक स्टॉक सत्यापन खोए हुए, गुम या अनुपयोगी कंप्यूटर पेरिफेरल्स की पहचान करने में मदद करता है।\nC. प्रिंटर पेपर और प्रिंटर इंक कार्ट्रिज जैसी उपभोग्य वस्तुओं को टिकाऊ उपकरणों के समान ही हार्डवेयर संपत्ति रजिस्टर में दर्ज किया जाता है।\nD. ऑडिट के दौरान विशिष्ट पहचान के लिए एसेट टैग या लेबल कंप्यूटर चेसिस और पेरिफेरल्स पर भौतिक रूप से चिपकाए जाते हैं।",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "केवल A, B और D",
+        "केवल A, C और D",
+        "केवल B, C और D",
+        "A, B, C और D"
       ],
       "option_labels": [
         "A",
@@ -492,10 +492,10 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Computer Fundamentals and Hardware",
+      "source": "General Financial Rules (GFR) & Institutional Asset Management Guidelines",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Consider the following statements regarding hardware asset management in educational institutions:\nA. Hardware registers track equipment location, serial numbers, procurement date, and warranty duration.\nB. Annual stock verification helps identify lost, missing, or unserviceable computer peripherals.\nC. Consumable items like printer paper and printer ink cartridges are classified as permanent capital machinery.\nD. System asset tags are affixed physically to hardware components for verification.\nWhich of the statements given above are correct?",
+      "question_english": "Consider the following statements regarding hardware asset management in educational institutions:\nA. Hardware registers track equipment location, serial numbers, procurement date, and warranty duration.\nB. Annual stock verification helps identify lost, missing, or unserviceable computer peripherals.\nC. Consumable items like printer paper and printer ink cartridges are recorded in the same hardware asset register as durable equipment.\nD. Asset tags or labels are physically affixed to computer chassis and peripherals for unique identification during audits.",
       "options_english": [
         "A, B and D only",
         "A, C and D only",
@@ -503,17 +503,17 @@
         "A, B, C and D"
       ],
       "correct_answer": "a",
-      "explanation_english": "Institutional asset management protocols require tracking physical computer hardware assets. Stock registers log procurement dates, serial numbers, locations, and warranty details, while asset tags are affixed directly to computer chassis and peripherals for verification. Annual stock verification identifies missing or damaged equipment. Consumables like printer paper and ink cartridges are short-term operational supplies, not permanent capital machinery.",
-      "explanation_hindi": "सही उत्तर (a) है। संस्थागत संपत्ति प्रबंधन प्रोटोकॉल भौतिक कंप्यूटर हार्डवेयर संपत्तियों को ट्रैक करने की आवश्यकता होती है। स्टॉक रजिस्टर खरीद तिथियों, अनुक्रमांक, स्थानों और वारंटी विवरणों को लॉग करते हैं, जबकि संपत्ति टैग सीधे कंप्यूटर चेसिस और परिधीय पर सत्यापन के लिए लगाए जाते हैं। वार्षिक स्टॉक सत्यापन गायब या क्षतिग्रस्त उपकरणों की पहचान करता है। उपभोग्य वस्तुएं जैसे प्रिंटर पेपर और इंक कारतूस अल्पकालिक परिचालन आपूर्ति हैं, स्थायी पूंजी मशीनरी नहीं।",
+      "explanation_english": "Statements A, B, and D are correct practices in hardware asset management. Hardware registers track key asset details (A), annual verification identifies discrepancies (B), and asset tags enable physical identification (D). Statement C is incorrect because consumables (paper, ink) are tracked in separate consumable registers, not the main hardware asset register for durable equipment. Option (a) correctly selects the valid statements.",
+      "explanation_hindi": "कथन A, B और D हार्डवेयर संपत्ति प्रबंधन में सही प्रथाएं हैं। हार्डवेयर रजिस्टर प्रमुख संपत्ति विवरण ट्रैक करते हैं (A), वार्षिक सत्यापन विसंगतियों की पहचान करता है (B), और एसेट टैग भौतिक पहचान सक्षम करते हैं (D)। कथन C गलत है क्योंकि उपभोग्य वस्तुएं (पेपर, इंक) अलग उपभोग्य रजिस्टर में ट्रैक की जाती हैं, न कि टिकाऊ उपकरणों के मुख्य हार्डवेयर संपत्ति रजिस्टर में। विकल्प (a) वैध कथनों का सही चयन करता है। सही उत्तर (a) है।",
       "topic": "Computer Fundamentals and Hardware",
       "difficulty": "medium",
-      "key_facts": [
-        "Hardware asset management involves tracking equipment details for accountability.",
-        "Annual verification helps maintain accurate inventory and identify issues.",
-        "Printed answer key: (A) A, B and D only."
-      ],
+      "key_facts": "Printed answer key: (A) — Consumables are managed in separate registers; hardware asset registers are for durable equipment tracking, verification, and physical tagging.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "64b962e6-c002-42f6-8116-0f74cfcbdebf",

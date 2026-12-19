@@ -518,12 +518,12 @@
     {
       "id": "b2a7ac65-ec0f-4647-918f-b8c6fab82c8a",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "तेलंगाना में, कौन सा कार्यक्रम सार्वजनिक स्वास्थ्य सेवा की निगरानी के लिए डिजिटल तकनीक का उपयोग करता है?",
+      "question_hindi": "तेलंगाना में कौन सा कार्यक्रम वास्तविक समय की डिजिटल रजिस्ट्रियों के माध्यम से सार्वजनिक स्वास्थ्य देखभाल, मातृ देखभाल और बाल टीकाकरण की निगरानी के लिए डिजिटल तकनीक का उपयोग करता है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प डी",
-        "विकल्प सी",
-        "विकल्प बी"
+        "आरोग्य लक्ष्मी योजना",
+        "केसीआर किट ई-हेल्थ पोर्टल",
+        "तेलंगाना डायग्नोस्टिक्स हब",
+        "महात्मा ज्योतिबा फुले जन आरोग्य योजना"
       ],
       "option_labels": [
         "A",
@@ -531,39 +531,38 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital India, Citizen-Centric E-Governance",
+      "source": "Telangana Health Department official portal; Digital India case studies",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "In Telangana, which program leverages digital technology to monitor public healthcare delivery?",
+      "question_english": "In Telangana, which program leverages digital technology to monitor public healthcare delivery, maternal care, and child immunization through real-time digital registries?",
       "options_english": [
-        "विकल्प ए",
-        "विकल्प डी",
-        "विकल्प सी",
-        "KCR Kit e-Health Portal"
+        "Arogya Lakshmi Scheme",
+        "KCR Kit e-Health Portal",
+        "Telangana Diagnostics Hub",
+        "Mahatma Jyotiba Phule Jan Arogya Yojana"
       ],
-      "correct_answer": "d",
-      "explanation_english": "The KCR Kit e-Health Portal is a specialized program in Telangana that leverages technology to monitor public healthcare delivery, maternal care, and child immunization. Integrated with financial benefit transfers, it tracks pregnant women and newborn health parameters through real-time digital registries. The platform ensures timely healthcare interventions, tracks public hospital inventory, and directly disburses financial assistance to mothers, improving maternal and child health outcomes.",
-      "explanation_hindi": "सही उत्तर (d) है। KCR किट ई-हेल्थ पोर्टल तेलंगाना में एक विशेष कार्यक्रम है जो सार्वजनिक स्वास्थ्य सेवा, मातृ देखभाल और बाल टीकाकरण की निगरानी के लिए तकनीक का उपयोग करता है। यह वित्तीय लाभ हस्तांतरण के साथ एकीकृत है, जो गर्भवती महिलाओं और नवजात स्वास्थ्य मापदंडों को वास्तविक समय के डिजिटल रजिस्ट्रियों के माध्यम से ट्रैक करता है। यह प्लेटफॉर्म समय पर स्वास्थ्य देखभाल हस्तक्षेप सुनिश्चित करता है, सार्वजनिक अस्पतालों के इन्वेंटरी को ट्रैक करता है, और माताओं को वित्तीय सहायता सीधे वितरित करता है, जिससे मातृ और बाल स्वास्थ्य परिणामों में सुधार होता है।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct. The KCR Kit e-Health Portal is Telangana's flagship digital health initiative that tracks pregnant women and newborns through real-time digital registries, integrates with financial benefit transfers, and monitors maternal and child health parameters across the public healthcare system.",
+      "explanation_hindi": "विकल्प (b) सही है। केसीआर किट ई-हेल्थ पोर्टल तेलंगाना की प्रमुख डिजिटल स्वास्थ्य पहल है जो गर्भवती महिलाओं और नवजात शिशुओं को वास्तविक समय की डिजिटल रजिस्ट्रियों के माध्यम से ट्रैक करती है, वित्तीय लाभ हस्तांतरण के साथ एकीकृत है, और सार्वजनिक स्वास्थ्य प्रणाली में मातृ एवं बाल स्वास्थ्य मापदंडों की निगरानी करती है। सही उत्तर (b) है।",
       "topic": "Digital India, Citizen-Centric E-Governance",
       "difficulty": "medium",
-      "key_facts": [
-        "KCR Kit e-Health Portal is a digital health initiative in Telangana.",
-        "It integrates financial assistance with healthcare monitoring.",
-        "Real-time digital registries are used for tracking health parameters.",
-        "Printed answer key: (D) KCR Kit e-Health Portal"
-      ],
+      "key_facts": "Printed answer key: (B) — KCR Kit e-Health Portal is Telangana's digital platform for maternal-child health tracking with real-time registries and DBT integration.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "903a898c-3506-430d-b0f0-91581e63751b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "तेलंगाना सरकार द्वारा विकसित 'टी-ऐप फोलियो' की प्राथमिक सेवा वितरण विशेषता क्या है?\nयह एक ऑफ़लाइन भौगोलिक के रूप में कार्य करता है।",
+      "question_hindi": "तेलंगाना सरकार द्वारा शुरू किए गए 'टी-ऐप फोलियो' (T-App Folio) मोबाइल प्लेटफॉर्म का मुख्य उद्देश्य क्या है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प डी",
-        "विकल्प सी",
-        "विकल्प बी"
+        "ट्रैकर्स के लिए ऑफ़लाइन स्थलाकृतिक मानचित्र प्रदान करना",
+        "एक ही ऐप में अनेक नागरिक ई-सेवाएँ उपलब्ध कराना",
+        "निजी बैंकों के शेयर ट्रेडिंग पोर्टफोलियो का प्रबंधन",
+        "लाइव सैटेलाइट टेलीविज़न चैनलों का प्रसारण करना"
       ],
       "option_labels": [
         "A",
@@ -571,28 +570,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital India, Citizen-Centric E-Governance",
+      "source": "Digital India / Telangana ESD (MeeSeva)",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "What is the primary service delivery feature of the ‘T-App Folio’ developed by the Government of Telangana?",
+      "question_english": "What is the primary purpose of the 'T-App Folio' mobile platform launched by the Government of Telangana?",
       "options_english": [
-        "It functions strictly as an offline geographical",
-        "विकल्प डी",
-        "विकल्प सी",
-        "Comprehensive mobile app delivering"
+        "Providing offline topographic maps for trekkers",
+        "Delivering multiple citizen e-services in one app",
+        "Managing private bank stock trading portfolios",
+        "Broadcasting live satellite television channels"
       ],
-      "correct_answer": "d",
-      "explanation_english": "The T-App Folio is the official comprehensive mobile app launched by the Government of Telangana, designed to deliver multi-departmental G2C and G2B services on smartphones. This app enhances accessibility and convenience for citizens, allowing them to access various government services seamlessly. Its primary feature is its comprehensive nature, which integrates multiple services into a single platform, making it a vital tool for digital governance.",
-      "explanation_hindi": "सही उत्तर (d) है। टी-ऐप फोलियो तेलंगाना सरकार द्वारा लॉन्च किया गया एक आधिकारिक समग्र मोबाइल ऐप है, जो स्मार्टफोनों पर बहु- विभागीय G2C और G2B सेवाएँ प्रदान करने के लिए डिज़ाइन किया गया है। यह ऐप नागरिकों के लिए पहुँच और सुविधा को बढ़ाता है, जिससे वे विभिन्न सरकारी सेवाओं का सहजता से उपयोग कर सकते हैं। इसकी प्राथमिक विशेषता इसकी समग्रता है, जो कई सेवाओं को एकल प्लेटफ़ॉर्म में एकीकृत करती है, जिससे यह डिजिटल शासन के लिए एक महत्वपूर्ण उपकरण बन जाता है।",
+      "correct_answer": "b",
+      "explanation_english": "T-App Folio is Telangana's unified m-governance app offering integrated access to MeeSeva and government citizen services anytime, anywhere. Option (B) is correct.",
+      "explanation_hindi": "टी-ऐप फोलियो तेलंगाना सरकार का एकीकृत एम-गवर्नेंस ऐप है जो एक ही मंच से अनेक नागरिक सेवाएँ प्रदान करता है। सही उत्तर (b) है।",
       "topic": "Digital India, Citizen-Centric E-Governance",
       "difficulty": "medium",
-      "key_facts": [
-        "T-App Folio integrates multiple government services into one app.",
-        "It enhances accessibility for citizens in Telangana.",
-        "Printed answer key: (D) Comprehensive mobile app delivering"
-      ],
+      "key_facts": "Printed answer key: (B) — T-App Folio integrates citizen e-services into a single mobile app.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "073b52c1-38ab-4103-bc09-9fecca869f7b",

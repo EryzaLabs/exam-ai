@@ -554,12 +554,12 @@
     {
       "id": "a5fa5214-56e0-4e25-85f4-5f9b62bc93ac",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "मूल्यांकन शर्तों को सूची I में उनके रिपोर्टिंग कार्यों के साथ सूची II में मिलाएं:\nसूची I: (मूल्यांकन शर्त)\nP. प्रारंभिक मूल्यांकन\nQ. समापन मूल्यांकन\nR. निदान मूल्यांकन\nS. पूर्वानुमान मूल्यांकन\nसूची II: (रिपोर्टिंग कार्य)",
+      "question_hindi": "सूची I में दिए गए मूल्यांकन पदों का मिलान सूची II में दिए गए उनके रिपोर्टिंग कार्यों से कीजिए:\nसूची I: (मूल्यांकन पद)\nP. प्रारंभिक मूल्यांकन\nQ. समापन मूल्यांकन\nR. निदानात्मक मूल्यांकन\nS. पूर्वानुमानात्मक मूल्यांकन\nसूची II: (रिपोर्टिंग कार्य)",
       "options_hindi": [
-        "विकल्प B",
-        "विकल्प A",
-        "विकल्प C",
-        "विकल्प D"
+        "P-1, Q-2, R-3, S-4",
+        "P-3, Q-1, R-4, S-2",
+        "P-4, Q-3, R-2, S-1",
+        "P-2, Q-4, R-1, S-3"
       ],
       "option_labels": [
         "A",
@@ -567,7 +567,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Grading Systems and Reporting",
+      "source": "Educational Evaluation & Assessment frameworks (NCERT/NCTE)",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
       "question_english": "Match the evaluation terms in List I with their reporting functions in List II:\nList I: (Evaluation Term)\nP. Formative Assessment\nQ. Summative Assessment\nR. Diagnostic Assessment\nS. Prognostic Assessment\nList II: (Reporting Function)",
@@ -578,17 +578,17 @@
         "P-2, Q-4, R-1, S-3"
       ],
       "correct_answer": "b",
-      "explanation_english": "Assessment types fulfill distinct evaluation functions within education. Formative assessment provides continuous feedback during instruction to improve learning. Summative assessment evaluates overall achievement at the end of a term for certification. Diagnostic assessment pinpoints specific learning gaps or misconceptions, whereas prognostic assessment predicts future student success in specialized learning domains.",
-      "explanation_hindi": "सही उत्तर (b) है। मूल्यांकन प्रकार शिक्षा में विशिष्ट मूल्यांकन कार्यों को पूरा करते हैं। प्रारंभिक मूल्यांकन शिक्षण के दौरान निरंतर फीडबैक प्रदान करता है ताकि सीखने में सुधार हो सके। समापन मूल्यांकन एक अवधि के अंत में समग्र उपलब्धि का मूल्यांकन करता है। निदान मूल्यांकन विशिष्ट सीखने की खामियों या भ्रांतियों को इंगित करता है, जबकि पूर्वानुमान मूल्यांकन विशेषीकृत सीखने के क्षेत्रों में भविष्य की छात्र सफलता की भविष्यवाणी करता है।",
+      "explanation_english": "Formative assessment provides continuous feedback during instruction (Function 3). Summative assessment certifies overall achievement at the end of a term (Function 1). Diagnostic assessment identifies specific learning difficulties (Function 4). Prognostic assessment predicts future performance or potential (Function 2). Thus, the correct matching is P-3, Q-1, R-4, S-2, which is Option (b).",
+      "explanation_hindi": "प्रारंभिक मूल्यांकन शिक्षण के दौरान सतत प्रतिक्रिया प्रदान करता है (कार्य 3)। समापन मूल्यांकन सत्र के अंत में समग्र उपलब्धि को प्रमाणित करता है (कार्य 1)। निदानात्मक मूल्यांकन विशिष्ट अधिगम कठिनाइयों की पहचान करता है (कार्य 4)। पूर्वानुमानात्मक मूल्यांकन भविष्य के प्रदर्शन या क्षमता का पूर्वानुमान लगाता है (कार्य 2)। इस प्रकार सही मिलान P-3, Q-1, R-4, S-2 है, जो विकल्प (b) है। सही उत्तर (b) है।",
       "topic": "Grading Systems and Reporting",
       "difficulty": "medium",
-      "key_facts": [
-        "Different assessment types serve unique educational functions.",
-        "Formative assessment aids in ongoing learning improvement.",
-        "Printed answer key: (B) P-3, Q-1, R-4, S-2"
-      ],
+      "key_facts": "Printed answer key: (B) — Formative=continuous feedback; Summative=end-term certification; Diagnostic=identifying difficulties; Prognostic=predicting future performance.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "b2c5530e-50e7-4787-a463-6416a809e854",

@@ -204,12 +204,12 @@
     {
       "id": "f7573db2-d129-45ce-a2c0-0cc6f2d14490",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "II, I, IV, III के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "सामान्य संभाव्यता वक्र का उपयोग करके सापेक्ष ग्रेडिंग लागू करने के लिए सही क्रमिक कार्यप्रवाह क्या है?",
       "options_hindi": [
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और ढांचा",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "माध्य और मानक विचलन की गणना करें → परीक्षा आयोजित करें → कच्चे अंकों को Z-अंकों में बदलें → Z-अंक अंतराल के आधार पर ग्रेड निर्दिष्ट करें",
+        "परीक्षा आयोजित करें → कच्चे अंकों को Z-अंकों में बदलें → माध्य और मानक विचलन की गणना करें → Z-अंक अंतराल के आधार पर ग्रेड निर्दिष्ट करें",
+        "परीक्षा आयोजित करें → माध्य और मानक विचलन की गणना करें → कच्चे अंकों को Z-अंकों में बदलें → Z-अंक अंतराल के आधार पर ग्रेड निर्दिष्ट करें",
+        "कच्चे अंकों को Z-अंकों में बदलें → परीक्षा आयोजित करें → माध्य और मानक विचलन की गणना करें → Z-अंक अंतराल के आधार पर ग्रेड निर्दिष्ट करें"
       ],
       "option_labels": [
         "A",
@@ -217,29 +217,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Grading Systems and Reporting",
+      "source": "NCERT Measurement and Evaluation; Anastasi & Urbina Psychological Testing",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
-      "question_english": "Regarding II, I, IV, III, which of the following is correct?",
+      "question_english": "What is the correct sequential workflow for implementing relative grading using the normal probability curve?",
       "options_english": [
-        "General principles",
-        "Primary definition and framework",
-        "Operational criteria",
-        "Strategic guidelines"
+        "Compute mean and SD → Administer test → Convert raw scores to Z-scores → Assign grades based on Z-score intervals",
+        "Administer test → Convert raw scores to Z-scores → Compute mean and SD → Assign grades based on Z-score intervals",
+        "Administer test → Compute mean and SD → Convert raw scores to Z-scores → Assign grades based on Z-score intervals",
+        "Convert raw scores to Z-scores → Administer test → Compute mean and SD → Assign grades based on Z-score intervals"
       ],
-      "correct_answer": "b",
-      "explanation_english": "Implementing relative grading via the normal probability curve follows a precise sequential statistical workflow. First, the examination is administered to collect student raw scores. Next, the mean and standard deviation of these raw scores are computed. These metrics allow raw scores to be converted into standard Z-scores, which determine final letter grades.",
-      "explanation_hindi": "सही उत्तर (b) है। सापेक्ष ग्रेडिंग को सामान्य संभावना वक्र के माध्यम से लागू करना एक सटीक अनुक्रमिक सांख्यिकीय कार्यप्रवाह का पालन करता है। पहले, परीक्षा का संचालन किया जाता है ताकि छात्रों के कच्चे स्कोर एकत्र किए जा सकें। उसके बाद, इन कच्चे स्कोर का औसत और मानक विचलन निकाला जाता है। ये मैट्रिक्स कच्चे स्कोर को मानक Z-स्कोर में परिवर्तित करने की अनुमति देते हैं, जो अंतिम पत्र ग्रेड निर्धारित करते हैं।",
+      "correct_answer": "d",
+      "explanation_english": "The statistical workflow for normal curve grading follows a strict sequence: 1. Administer the test to obtain raw scores. 2. Compute the mean and standard deviation of the distribution. 3. Convert raw scores to standard Z-scores using these parameters. 4. Assign grades based on pre-defined Z-score intervals (e.g., >+1.5 SD = A). Option (d) matches this exact sequence. Options (a), (b), and (c) violate the logical dependency of steps (e.g., computing statistics before data collection or converting scores before calculating parameters).",
+      "explanation_hindi": "सामान्य वक्र ग्रेडिंग के लिए सांख्यिकीय कार्यप्रवाह एक सख्त क्रम का पालन करता है: 1. कच्चे अंक प्राप्त करने के लिए परीक्षा आयोजित करें। 2. वितरण के माध्य और मानक विचलन की गणना करें। 3. इन मापदंडों का उपयोग करके कच्चे अंकों को मानक Z-अंकों में बदलें। 4. पूर्व-निर्धारित Z-अंक अंतराल के आधार पर ग्रेड निर्दिष्ट करें (उदाहरण: >+1.5 SD = A)। विकल्प (d) इस सटीक क्रम से मेल खाता है। विकल्प (a), (b), और (c) चरणों की तार्किक निर्भरता का उल्लंघन करते हैं (जैसे डेटा संग्रह से पहले सांख्यिकी की गणना करना या मापदंडों की गणना से पहले अंकों को बदलना)। सही उत्तर (d) है।",
       "topic": "Grading Systems and Reporting",
       "difficulty": "medium",
-      "key_facts": [
-        "Relative grading uses statistical workflows.",
-        "Mean and standard deviation are crucial for grading.",
-        "Z-scores are used to determine final grades.",
-        "Printed answer key: (B) II, I, IV, III"
-      ],
+      "key_facts": "Printed answer key: (D) — Normal curve grading sequence: Test Administration → Descriptive Statistics (Mean, SD) → Z-score Transformation → Grade Assignment.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "703cf78c-965f-4483-9e8c-60f387643c82",

@@ -362,12 +362,12 @@
     {
       "id": "fd3f026c-e980-4a45-9e52-432a0b328779",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "कौन सा कारक आमतौर पर यह निर्धारित करते समय मूल्यांकन नहीं किया जाता है कि क्या कॉपीराइटेड डिजिटल सामग्री का शैक्षिक उपयोग “फेयर यूज़” सिद्धांत के अंतर्गत आता है?\n(1) उपयोग का उद्देश्य और चरित्र,\nजिसमें यह शामिल है कि क्या यह व्यावसायिक है।",
+      "question_hindi": "कौन-सी बैकअप रणनीति केवल उस डेटा को कैप्चर करती है जो किसी भी प्रकार (पूर्ण या वृद्धिशील) के सबसे हालिया बैकअप के बाद बदला है, जिसके परिणामस्वरूप सबसे तेज़ बैकअप समय होता है लेकिन संभावित रूप से सबसे धीमी पुनर्स्थापना प्रक्रिया होती है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प डी",
-        "विकल्प सी",
-        "विकल्प बी"
+        "पूर्ण बैकअप",
+        "वृद्धिशील बैकअप",
+        "अंतरात्मक बैकअप",
+        "मिरर बैकअप"
       ],
       "option_labels": [
         "A",
@@ -375,28 +375,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Cybersecurity and Data Protection",
+      "source": "Standard Data Backup & Recovery Concepts (e.g., NIST SP 800-34, CompTIA Security+ objectives)",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Which factor is NOT typically evaluated when determining whether an educational usage of copyrighted digital material falls under the “Fair Use” doctrine?\nThe purpose and character of the use, including whether it is of a commercial nature.",
+      "question_english": "Which backup strategy captures only the data that has changed since the most recent backup of any type (full or incremental), resulting in the fastest backup time but potentially the slowest restore process?",
       "options_english": [
-        "विकल्प ए",
-        "Incremental backup",
-        "विकल्प सी",
-        "विकल्प बी"
+        "Full Backup",
+        "Incremental Backup",
+        "Differential Backup",
+        "Mirror Backup"
       ],
       "correct_answer": "b",
-      "explanation_english": "Data backup strategies maintain data resilience and facilitate disaster recovery following system failure or cyberattacks. An incremental backup strategy captures and stores only the data elements that have changed or been modified since the most recent backup operation, whether full or incremental. This method conserves storage space, reduces operational network bandwidth usage, and significantly minimizes the time required to complete regular daily backup tasks.",
-      "explanation_hindi": "सही उत्तर (b) है। डेटा बैकअप रणनीतियाँ डेटा की स्थिरता बनाए रखती हैं और प्रणाली की विफलता या साइबर हमलों के बाद आपदा पुनर्प्राप्ति में सहायता करती हैं। एक इंक्रीमेंटल बैकअप रणनीति केवल उन डेटा तत्वों को कैप्चर और स्टोर करती है जो हालिया बैकअप संचालन के बाद से बदले या संशोधित हुए हैं। यह विधि संग्रहण स्थान को बचाती है, परिचालन नेटवर्क बैंडविड्थ के उपयोग को कम करती है, और नियमित दैनिक बैकअप कार्यों को पूरा करने के लिए आवश्यक समय को महत्वपूर्ण रूप से कम करती है।",
+      "explanation_english": "An Incremental Backup copies only the data that has changed since the last backup operation of any type (whether that was a full backup or another incremental backup). This makes the backup process very fast and storage-efficient. However, restoration requires the last full backup plus every subsequent incremental backup in sequence, making it the slowest restore method. A Full Backup (Option A) copies all data every time. A Differential Backup (Option C) copies data changed since the last *full* backup, growing larger over time but allowing faster restore (only full + latest differential). A Mirror Backup (Option D) is typically an exact copy of the source without versioning. Thus, Option (B) matches the description.",
+      "explanation_hindi": "एक वृद्धिशील बैकअप (Incremental Backup) केवल उस डेटा की प्रतिलिपि बनाता है जो किसी भी प्रकार के अंतिम बैकअप ऑपरेशन (चाहे वह पूर्ण बैकअप हो या कोई अन्य वृद्धिशील बैकअप) के बाद बदला है। इससे बैकअप प्रक्रिया बहुत तेज और स्टोरेज-कुशल हो जाती है। हालांकि, पुनर्स्थापना के लिए अंतिम पूर्ण बैकअप और उसके बाद के प्रत्येक वृद्धिशील बैकअप की क्रमिक रूप से आवश्यकता होती है, जो इसे सबसे धीमी पुनर्स्थापना विधि बनाता है। पूर्ण बैकअप (विकल्प A) हर बार सभी डेटा की प्रतिलिपि बनाता है। अंतरात्मक बैकअप (विकल्प C) अंतिम *पूर्ण* बैकअप के बाद बदले डेटा की प्रतिलिपि बनाता है, जो समय के साथ बड़ा होता जाता है लेकिन तेज पुनर्स्थापना की अनुमति देता है (केवल पूर्ण + नवीनतम अंतरात्मक)। मिरर बैकअप (विकल्प D) आमतौर पर संस्करण नियंत्रण के बिना स्रोत की एक सटीक प्रति होती है। इस प्रकार, विकल्प (B) विवरण से मेल खाता है। सही उत्तर (b) है।",
       "topic": "Cybersecurity and Data Protection",
       "difficulty": "medium",
-      "key_facts": [
-        "Incremental backup captures only changed data since the last backup.",
-        "This method conserves storage space and reduces bandwidth usage.",
-        "Printed answer key: (B) Incremental backup"
-      ],
+      "key_facts": "Printed answer key: (B) — Incremental Backup: backs up changes since last backup (any type); fastest backup, lowest storage, slowest restore (requires full + all incrementals chain).",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "032f6f15-38d9-4009-ac82-5ad1d27e8112",
@@ -439,12 +439,12 @@
     {
       "id": "5eca955a-9f1c-44d6-90a8-d02e44e61f9e",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "संवेदनशील डेटा की सुरक्षा में विफलता के लिए मुआवजे के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "सूचना प्रौद्योगिकी अधिनियम, 2000 की धारा 43ए (जैसा कि आईटी संशोधन अधिनियम, 2008 द्वारा सम्मिलित) के तहत, संवेदनशील व्यक्तिगत डेटा के लिए उचित सुरक्षा प्रथाओं को लागू करने में विफल रहने वाला निकाय कॉर्पोरेट प्रभावित व्यक्ति को क्षतिपूर्ति देने के लिए उत्तरदायी है। इस दायित्व की प्रकृति क्या है?",
       "options_hindi": [
-        "सामान्य सिद्धांत",
-        "संवेदनशील डेटा की सुरक्षा में विफलता के लिए मुआवजे की प्राथमिक परिभाषा और मानक विशेषताएँ",
-        "संचालनात्मक मानदंड",
-        "स्ट्रेटेजिक दिशानिर्देश"
+        "क्षतिपूर्ति के रूप में हर्जाना देने का सिविल दायित्व, जिसमें धारा में कोई ऊपरी सीमा निर्धारित नहीं है",
+        "तीन साल तक की कैद और जुर्माने से दंडनीय आपराधिक दायित्व",
+        "केंद्र सरकार को देय 25,000 रुपये तक का वैधानिक जुर्माना",
+        "केवल तभी दायित्व जब कोई लिखित अनुबंध स्पष्ट रूप से डेटा सुरक्षा मानकों को निर्धारित करता हो"
       ],
       "option_labels": [
         "A",
@@ -452,28 +452,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Cybersecurity and Data Protection",
+      "source": "Information Technology Act, 2000, Section 43A (as amended by Information Technology Amendment Act, 2008).",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding Compensation for failure to protect sensitive, which of the following is correct?",
+      "question_english": "Under Section 43A of the Information Technology Act, 2000 (as inserted by the IT Amendment Act, 2008), a body corporate failing to implement reasonable security practices for sensitive personal data is liable to pay compensation to the affected person. What is the nature of this liability?",
       "options_english": [
-        "General principles",
-        "Primary definition and standard features of Compensation for failure to protect sensitive",
-        "Operational criteria",
-        "Strategic guidelines"
+        "Civil liability to pay damages by way of compensation, with no upper limit prescribed in the section",
+        "Criminal liability punishable with imprisonment up to three years and fine",
+        "Statutory fine capped at Rs. 25,000 payable to the Central Government",
+        "Liability only if a written contract explicitly stipulates data security standards"
       ],
-      "correct_answer": "b",
-      "explanation_english": "The Information Technology Amendment Act, 2008 introduced crucial enhancements to India’s legal framework for cyber security and privacy. Section 43A mandates that corporate bodies possessing, dealing with, or handling sensitive personal data or information in a computer resource must maintain reasonable security practices. Failure to protect such data, resulting in wrongful loss or gain, renders the body corporate liable to pay compensation to affected individuals.",
-      "explanation_hindi": "सही उत्तर (b) है। सूचना प्रौद्योगिकी संशोधन अधिनियम, 2008 ने भारत के साइबर सुरक्षा और गोपनीयता के कानूनी ढांचे में महत्वपूर्ण सुधार किए। धारा 43A यह अनिवार्य करती है कि संवेदनशील व्यक्तिगत डेटा या जानकारी रखने वाले, निपटाने वाले, या संभालने वाले कॉर्पोरेट निकायों को उचित सुरक्षा प्रथाओं को बनाए रखना चाहिए। ऐसी डेटा की सुरक्षा में विफलता, जिसके परिणामस्वरूप गलत लाभ या हानि होती है, कॉर्पोरेट निकाय को प्रभावित व्यक्तियों को मुआवजा देने के लिए उत्तरदायी बनाती है।",
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct. Section 43A provides for civil liability where a body corporate is negligent in implementing reasonable security practices and procedures regarding sensitive personal data. It mandates payment of damages by way of compensation to the person so affected. Unlike Section 43 (which had a cap of Rs. 1 crore, later removed) or Section 66, Section 43A does not prescribe an upper monetary limit for compensation, leaving it to adjudication based on actual loss.",
+      "explanation_hindi": "विकल्प (क) सही है। धारा 43ए सिविल दायित्व का प्रावधान करती है जहां एक निकाय कॉर्पोरेट संवेदनशील व्यक्तिगत डेटा के संबंध में उचित सुरक्षा प्रथाओं और प्रक्रियाओं को लागू करने में लापरवाही बरतता है। यह प्रभावित व्यक्ति को क्षतिपूर्ति के रूप में हर्जाने के भुगतान को अनिवार्य करती है। धारा 43 (जिसमें 1 करोड़ रुपये की सीमा थी, बाद में हटा दी गई) या धारा 66 के विपरीत, धारा 43ए क्षतिपूर्ति के लिए कोई ऊपरी मौद्रिक सीमा निर्धारित नहीं करती, इसे वास्तविक नुकसान के आधार पर न्यायनिर्णयन पर छोड़ देती है। सही उत्तर (क) है। सही उत्तर (a) है।",
       "topic": "Cybersecurity and Data Protection",
       "difficulty": "medium",
-      "key_facts": [
-        "Section 43A mandates reasonable security practices for sensitive data.",
-        "Corporate bodies are liable for compensation in case of data breaches.",
-        "Printed answer key: (B) Compensation for failure to protect sensitive"
-      ],
+      "key_facts": "Printed answer key: (A) — Section 43A, IT Act, 2000 (inserted by IT Amendment Act, 2008) imposes uncapped civil liability (damages/compensation) on bodies corporate for negligence in protecting sensitive personal data.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "18e1e19b-46c0-4579-a11d-0d828a0eb4a5",

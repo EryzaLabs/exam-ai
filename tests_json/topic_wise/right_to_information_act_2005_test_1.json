@@ -474,12 +474,12 @@
     {
       "id": "59259482-077a-48dc-86ed-e2e6a5cda28a",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना का अधिकार अधिनियम के तहत, यदि एक आवेदन सहायक सार्वजनिक सूचना अधिकारी को प्रस्तुत किया जाता है,\nतो गणना में पांच दिन जोड़े जाएंगे।",
+      "question_hindi": "सूचना का अधिकार अधिनियम, 2005 के तहत, यदि सूचना के लिए आवेदन सहायक लोक सूचना अधिकारी को प्रस्तुत किया जाता है, तो लोक सूचना अधिकारी को सूचना प्रदान करने के लिए वैधानिक समय सीमा क्या है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "आवेदन प्राप्त होने की तिथि से 30 दिन",
+        "आवेदन प्राप्त होने की तिथि से 35 दिन",
+        "आवेदन प्राप्त होने की तिथि से 40 दिन",
+        "आवेदन प्राप्त होने की तिथि से 45 दिन"
       ],
       "option_labels": [
         "A",
@@ -487,27 +487,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Right to Information Act 2005",
+      "source": "Right to Information Act, 2005 (Sections 5(2) and 7(1))",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Under the RTI Act, if an application is submitted to an Assistant Public Information Officer, five days shall be added in computing the period for response.",
+      "question_english": "Under the Right to Information Act, 2005, if an application for information is submitted to an Assistant Public Information Officer, what is the statutory time limit within which the Public Information Officer must provide the information?",
       "options_english": [
-        "विकल्प ए",
-        "Five days shall be added in computing the period for response.",
-        "विकल्प सी",
-        "विकल्प डी"
+        "30 days from the date of receipt of the application",
+        "35 days from the date of receipt of the application",
+        "40 days from the date of receipt of the application",
+        "45 days from the date of receipt of the application"
       ],
-      "correct_answer": "b",
-      "explanation_english": "Under Section 5(2) of the Right to Information Act, when an RTI application or appeal is submitted to an Assistant Public Information Officer, an additional period of five days is added to the statutory timeline. This extension accounts for the transmission time required for the Assistant Public Information Officer to forward the document to the designated Public Information Officer.",
-      "explanation_hindi": "सही उत्तर (b) है। सूचना का अधिकार अधिनियम की धारा 5(2) के तहत, जब एक आरटीआई आवेदन या अपील सहायक सार्वजनिक सूचना अधिकारी को प्रस्तुत की जाती है, तो वैधानिक समय सीमा में पांच दिन जोड़े जाते हैं। यह विस्तार सहायक सार्वजनिक सूचना अधिकारी द्वारा दस्तावेज़ को निर्दिष्ट सार्वजनिक सूचना अधिकारी को अग्रेषित करने के लिए आवश्यक संचार समय को ध्यान में रखता है।",
+      "correct_answer": "c",
+      "explanation_english": "Section 7(1) of the RTI Act mandates that information be provided within 30 days of receipt of the request. However, Section 5(2) explicitly states that where an application is given to an Assistant Public Information Officer, a period of five days shall be added in computing the period for response. Therefore, the total statutory limit becomes 30 + 5 = 35 days. Option (c) correctly states 35 days.",
+      "explanation_hindi": "आरटीआई अधिनियम की धारा 7(1) के अनुसार, अनुरोध प्राप्त होने के 30 दिनों के भीतर सूचना प्रदान की जानी चाहिए। हालांकि, धारा 5(2) में स्पष्ट रूप से कहा गया है कि जहां आवेदन सहायक लोक सूचना अधिकारी को दिया जाता है, वहां प्रतिक्रिया की अवधि की गणना में पांच दिन जोड़े जाएंगे। इसलिए, कुल वैधानिक सीमा 30 + 5 = 35 दिन हो जाती है। विकल्प (c) सही ढंग से 35 दिन बताता है। सही उत्तर (c) है।",
       "topic": "Right to Information Act 2005",
       "difficulty": "medium",
-      "key_facts": [
-        "Section 5(2) provides for an extension of five days for response.",
-        "Printed answer key: (B) Five days shall be added in computing the period for response."
-      ],
+      "key_facts": "Printed answer key: (C) — Section 5(2) of the RTI Act, 2005 adds 5 days to the standard 30-day timeline when an application is submitted to an APIO, making the total limit 35 days.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "96dfb85e-11ee-4a0c-a42d-9243da1b7144",

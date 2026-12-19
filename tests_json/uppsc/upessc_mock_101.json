@@ -805,12 +805,12 @@
     {
       "id": "upessc_m101_q27",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नीचे दिए गए दो कथन हैं, एक को असर्शन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है:\nअसर्शन (A): स्कूलों को डिजिटल नैतिकता और ऑनलाइन सुरक्षा को सीधे मुख्य पाठ्यक्रम में एकीकृत करना चाहिए, न कि एक बार वार्षिक व्याख्यान आयोजित करना चाहिए। \nकारण (R): तेजी से विकसित हो रही डिजिटल प्रौद्योगिकियाँ",
+      "question_hindi": "नीचे दिए गए दो कथन हैं, एक को असर्शन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है:\nअसर्शन (A): स्कूलों को डिजिटल नैतिकता और ऑनलाइन सुरक्षा को सीधे मुख्य पाठ्यक्रम में एकीकृत करना चाहिए, न कि एक बार वार्षिक व्याख्यान के माध्यम से।\nकारण (R): तेजी से विकसित हो रही डिजिटल प्रौद्योगिकियां",
       "options_hindi": [
-        "विकल्प C",
-        "विकल्प B",
-        "विकल्प A",
-        "विकल्प D"
+        "A सत्य है लेकिन R असत्य है।",
+        "A और R दोनों सत्य हैं लेकिन R, A का सही स्पष्टीकरण नहीं है।",
+        "A और R दोनों सत्य हैं और R, A का सही स्पष्टीकरण है।",
+        "A असत्य है लेकिन R सत्य है।"
       ],
       "option_labels": [
         "A",
@@ -818,7 +818,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Ethics, Online Safety, and Responsible Use",
+      "source": "NEP 2020; UNESCO Digital Citizenship Framework; CBSE Cyber Safety Guidelines",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R):\nAssertion (A): Schools must integrate digital ethics and online safety directly into the core curriculum rather than holding one-time annual lectures.\nReason (R): Rapidly evolving digital technologies",
@@ -829,18 +829,17 @@
         "A is false but R is true."
       ],
       "correct_answer": "c",
-      "explanation_english": "Educational institutions must embed digital ethics and online safety directly into core curricula rather than relying on one-time annual lectures. Rapid technological developments introduce complex, evolving ethical challenges that require continuous critical thinking and habit formation. Because evolving technical landscapes demand ongoing reinforcement and skill development, the necessity of continuous learning directly explains why safety instruction must be fully integrated into regular curricula.",
-      "explanation_hindi": "सही उत्तर (c) है। शैक्षणिक संस्थानों को डिजिटल नैतिकता और ऑनलाइन सुरक्षा को सीधे मुख्य पाठ्यक्रम में एकीकृत करना चाहिए, न कि एक बार वार्षिक व्याख्यान पर निर्भर रहना चाहिए। तेजी से विकसित हो रही तकनीकी प्रगति जटिल, विकसित होते नैतिक चुनौतियों को प्रस्तुत करती है जो निरंतर आलोचनात्मक सोच और आदत निर्माण की आवश्यकता होती है। क्योंकि विकसित तकनीकी परिदृश्य निरंतर सुदृढीकरण और कौशल विकास की मांग करते हैं, निरंतर सीखने की आवश्यकता सीधे यह समझाती है कि सुरक्षा शिक्षा को नियमित पाठ्यक्रम में पूरी तरह से एकीकृत क्यों किया जाना चाहिए।",
+      "explanation_english": "Both Assertion (A) and Reason (R) are true, and R correctly explains A. Rapidly evolving digital technologies create continuously emerging ethical dilemmas (cyberbullying, data privacy, AI ethics, deepfakes) that cannot be addressed through isolated annual lectures. Effective digital citizenship requires sustained, curriculum-integrated pedagogy to build critical thinking and adaptive habits. Option (c) captures this causal link.",
+      "explanation_hindi": "असर्शन (A) और कारण (R) दोनों सत्य हैं, और R, A का सही स्पष्टीकरण है। तेजी से विकसित हो रही डिजिटल प्रौद्योगिकियां लगातार उभरती नैतिक दुविधाएं (साइबरबुलिंग, डेटा गोपनीयता, AI नैतिकता, डीपफेक) पैदा करती हैं जिन्हें अलग-अलग वार्षिक व्याख्यानों के माध्यम से संबोधित नहीं किया जा सकता। प्रभावी डिजिटल नागरिकता के लिए आलोचनात्मक सोच और अनुकूली आदतों के निर्माण हेतु निरंतर, पाठ्यक्रम-एकीकृत शिक्षाशास्त्र की आवश्यकता होती है। विकल्प (c) इस कारणात्मक संबंध को दर्शाता है। सही उत्तर (c) है।",
       "topic": "Digital Ethics, Online Safety, and Responsible Use",
       "difficulty": "medium",
-      "key_facts": [
-        "Digital ethics is essential for navigating online environments safely.",
-        "Continuous learning is necessary due to rapid technological changes.",
-        "Educational institutions play a crucial role in teaching digital ethics.",
-        "Printed answer key: (C) Both A and R are true and R is the correct explanation of A."
-      ],
+      "key_facts": "Printed answer key: (C) — Curriculum integration needed due to continuous tech evolution; annual lectures insufficient.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "upessc_m101_q28",

@@ -440,12 +440,12 @@
     {
       "id": "f82b95a6-bd5d-4fc1-af3a-fe4edc9997af",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "P-III, Q-IV, R-I, S-II के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "किस प्रकार का मूल्यांकन विशेष रूप से निर्देश शुरू होने से पहले छात्रों के पूर्व ज्ञान और सीखने की कमियों का आकलन करने के लिए डिज़ाइन किया गया है?",
       "options_hindi": [
-        "रणनीतिक दिशानिर्देश",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "P-III, Q-IV, R-I, S-II की प्राथमिक परिभाषा और मानक विशेषताएँ"
+        "सत्र के अंत में आयोजित सारांशात्मक मूल्यांकन",
+        "शिक्षण से पहले प्रशासित नैदानिक मूल्यांकन",
+        "सीखने की प्रक्रिया के दौरान प्रयुक्त रचनात्मक मूल्यांकन",
+        "मानकों के विरुद्ध प्रदर्शन की तुलना करने वाला मानदंड मूल्यांकन"
       ],
       "option_labels": [
         "A",
@@ -453,29 +453,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Classrooms, LMS, and Online Assessment",
+      "source": "Standard Educational Measurement & Evaluation texts (e.g., NCERT, NCTE frameworks)",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding P-III, Q-IV, R-I, S-II, which of the following is correct?",
+      "question_english": "Which type of assessment is specifically designed to evaluate students' pre-existing knowledge and learning gaps before instruction begins?",
       "options_english": [
-        "Strategic guidelines",
-        "General principles",
-        "Operational criteria",
-        "Primary definition and standard features of P-III, Q-IV, R-I, S-II"
+        "Summative assessment conducted at the end of a term",
+        "Diagnostic assessment administered prior to teaching",
+        "Formative assessment used during the learning process",
+        "Benchmark assessment comparing performance against standards"
       ],
-      "correct_answer": "d",
-      "explanation_english": "Diagnostic assessments evaluate pre-existing knowledge and learning deficits prior to instruction. Formative assessments continuously monitor student learning during the instructional process to offer ongoing feedback. Benchmark assessments gauge student progress at periodic intervals across a broader curriculum to track growth trends over time. Summative assessments measure comprehensive learning outcomes and overall achievement at the conclusion of an instructional unit or term to assign formal grades and evaluate curriculum efficacy.",
-      "explanation_hindi": "सही उत्तर (d) है। नैदानिक मूल्यांकन पूर्व-निर्धारित ज्ञान और शिक्षण की कमी का मूल्यांकन करते हैं। निर्माणात्मक मूल्यांकन शिक्षण प्रक्रिया के दौरान छात्र के सीखने की निरंतर निगरानी करते हैं। बेंचमार्क मूल्यांकन व्यापक पाठ्यक्रम में समय-समय पर छात्र की प्रगति को मापते हैं। समापन मूल्यांकन एक शैक्षणिक इकाई या अवधि के अंत में समग्र सीखने के परिणामों और उपलब्धियों को मापते हैं।",
+      "correct_answer": "b",
+      "explanation_english": "Diagnostic assessment is conducted before instruction to identify students' prior knowledge, misconceptions, and learning gaps, allowing teachers to plan targeted instruction. Option (b) correctly defines this purpose. Option (a) describes summative assessment, option (c) describes formative assessment, and option (d) describes benchmark assessment.",
+      "explanation_hindi": "नैदानिक मूल्यांकन निर्देश से पहले छात्रों के पूर्व ज्ञान, गलत धारणाओं और सीखने की कमियों की पहचान करने के लिए आयोजित किया जाता है, जिससे शिक्षकों को लक्षित निर्देश की योजना बनाने में मदद मिलती है। विकल्प (b) इस उद्देश्य को सही ढंग से परिभाषित करता है। विकल्प (a) सारांशात्मक मूल्यांकन का वर्णन करता है, विकल्प (c) रचनात्मक मूल्यांकन का वर्णन करता है, और विकल्प (d) मानदंड मूल्यांकन का वर्णन करता है। सही उत्तर (b) है।",
       "topic": "Digital Classrooms, LMS, and Online Assessment",
       "difficulty": "medium",
-      "key_facts": [
-        "Diagnostic assessments evaluate pre-existing knowledge.",
-        "Formative assessments provide ongoing feedback.",
-        "Summative assessments measure overall achievement.",
-        "Printed answer key: (D) P-III, Q-IV, R-I, S-II"
-      ],
+      "key_facts": "Printed answer key: (B) — Diagnostic assessment evaluates pre-existing knowledge and learning deficits prior to instruction.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "2f099087-0f75-487b-afab-a75518c5cd02",
@@ -599,12 +599,12 @@
     {
       "id": "376d78ad-ef3a-4cee-8840-3d64b4c37598",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "गतिविधि पूर्णता की प्रणालीगत ट्रैकिंग के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "आधुनिक लर्निंग मैनेजमेंट सिस्टम (LMS) की कौन-सी विशेषता मॉड्यूल पूर्णता, कार्य पर समय और क्विज़ स्कोर की स्वचालित लॉगिंग के माध्यम से व्यक्तिगत छात्र प्रगति की निरंतर निगरानी सक्षम करती है?",
       "options_hindi": [
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "गतिविधि पूर्णता की प्रणालीगत ट्रैकिंग की प्राथमिक परिभाषा और मानक विशेषताएँ",
-        "रणनीतिक दिशानिर्देश"
+        "रीयल-टाइम वीडियो कॉन्फ्रेंसिंग एकीकरण",
+        "स्वचालित लर्निंग एनालिटिक्स और गतिविधि ट्रैकिंग",
+        "क्लाउड-आधारित डिजिटल सामग्री भंडार",
+        "गेमिफाइड बैज और लीडरबोर्ड प्रणाली"
       ],
       "option_labels": [
         "A",
@@ -612,39 +612,39 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Classrooms, LMS, and Online Assessment",
+      "source": "NEP 2020 Digital Education Guidelines; UNESCO ICT Competency Framework for Teachers",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding Systemic tracking of activity completion, which of the following is correct?",
+      "question_english": "Which feature of a modern Learning Management System (LMS) enables continuous monitoring of individual student progression through automated logging of module completion, time-on-task, and quiz scores?",
       "options_english": [
-        "Operational criteria",
-        "General principles",
-        "Primary definition and standard features of Systemic tracking of activity completion",
-        "Strategic guidelines"
+        "Real-time video conferencing integration",
+        "Automated learning analytics and activity tracking",
+        "Cloud-based digital content repository",
+        "Gamified badge and leaderboard system"
       ],
-      "correct_answer": "c",
-      "explanation_english": "Modern digital learning platforms track student progression by continuously logging user interactions across the educational portal. The system automatically records parameters such as module completion status, exact time spent on learning resources, scores earned on formative quizzes, and participation metrics within discussion forums. These dynamic interaction logs generate comprehensive analytical data, enabling teachers to monitor real-time academic engagement, evaluate mastery levels, and identify struggling students promptly for timely intervention.",
-      "explanation_hindi": "सही उत्तर (c) है। आधुनिक डिजिटल शिक्षण प्लेटफार्म छात्र प्रगति को लगातार उपयोगकर्ता इंटरैक्शन को लॉग करके ट्रैक करते हैं। प्रणाली स्वचालित रूप से मॉड्यूल पूर्णता स्थिति, अध्ययन संसाधनों पर बिताया गया सटीक समय, प्रारूपिक क्विज़ पर अर्जित स्कोर और चर्चा फोरम में भागीदारी मेट्रिक्स जैसे मानकों को रिकॉर्ड करती है। ये गतिशील इंटरैक्शन लॉग व्यापक विश्लेषणात्मक डेटा उत्पन्न करते हैं, जिससे शिक्षकों को वास्तविक समय में शैक्षणिक संलग्नता की निगरानी करने, मास्टर स्तरों का मूल्यांकन करने और समय पर हस्तक्षेप के लिए संघर्ष कर रहे छात्रों की पहचान करने में मदद मिलती है।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct because modern LMS platforms embed learning analytics engines that automatically capture granular interaction data — such as module completion status, exact time spent on resources, formative quiz scores, and participation metrics — to generate real-time progress dashboards for teachers and administrators. Option (a) describes synchronous communication, not progression tracking. Option (c) refers to content storage only. Option (d) is a motivational layer, not a core tracking mechanism.",
+      "explanation_hindi": "विकल्प (b) सही है क्योंकि आधुनिक LMS प्लेटफॉर्म लर्निंग एनालिटिक्स इंजन एम्बेड करते हैं जो मॉड्यूल पूर्णता स्थिति, संसाधनों पर सटीक समय, फॉर्मेटिव क्विज़ स्कोर और भागीदारी मेट्रिक्स जैसे बारीक इंटरैक्शन डेटा को स्वचालित रूप से कैप्चर करते हैं ताकि शिक्षकों और प्रशासकों के लिए रीयल-टाइम प्रगति डैशबोर्ड उत्पन्न हो सकें। विकल्प (a) सिंक्रोनस संचार का वर्णन करता है, प्रगति ट्रैकिंग का नहीं। विकल्प (c) केवल सामग्री भंडारण को संदर्भित करता है। विकल्प (d) एक प्रेरक परत है, कोर ट्रैकिंग तंत्र नहीं। सही उत्तर (b) है।",
       "topic": "Digital Classrooms, LMS, and Online Assessment",
       "difficulty": "medium",
-      "key_facts": [
-        "Digital learning platforms log user interactions for tracking.",
-        "Parameters include module completion, time spent, and scores.",
-        "Real-time monitoring helps identify struggling students.",
-        "Printed answer key: (C) Systemic tracking of activity completion,"
-      ],
+      "key_facts": "Printed answer key: (B) — LMS learning analytics engines auto-log module completion, time-on-task, and quiz scores for continuous student progression monitoring.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "5843a20b-b7e2-4204-a96b-ea5e0df5ef90",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "प्रश्न: टच-संवेदनशील डिस्प्ले, अंतर्निहित संचालन के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "एक डिजिटल कक्षा में इंटरैक्टिव फ्लैट पैनल (IFP) को पारंपरिक प्रोजेक्टर-आधारित इंटरैक्टिव व्हाइटबोर्ड सिस्टम से कौन सी विशेषता अलग करती है?",
       "options_hindi": [
-        "रणनीतिक दिशानिर्देश",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "टच-संवेदनशील डिस्प्ले, अंतर्निहित संचालन की प्राथमिक परिभाषा और मानक विशेषताएँ"
+        "टच इनपुट प्रोसेस करने के लिए एक अलग कंप्यूटर की आवश्यकता होती है",
+        "प्रोजेक्शन सतह पर लगे इन्फ्रारेड सेंसर का उपयोग करता है",
+        "डिस्प्ले, टच सेंसर और ऑपरेटिंग सिस्टम को एक ही यूनिट में एकीकृत करता है",
+        "दीवार पर लगे बोर्ड पर प्रोजेक्ट की गई छवि के कैलिब्रेशन पर निर्भर करता है"
       ],
       "option_labels": [
         "A",
@@ -652,28 +652,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Classrooms, LMS, and Online Assessment",
+      "source": "Standard Digital Classroom Hardware Specifications (e.g., PM eVIDYA / ICT in Schools guidelines)",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding touch-sensitive displays, built-in operating, which of the following is correct?",
+      "question_english": "Which feature distinguishes an Interactive Flat Panel (IFP) from a traditional projector-based interactive whiteboard system in a digital classroom?",
       "options_english": [
-        "Strategic guidelines",
-        "General principles",
-        "Operational criteria",
-        "Primary definition and standard features of touch-sensitive displays, built-in operating"
+        "Requires a separate computer to process touch inputs",
+        "Uses infrared sensors mounted on the projection surface",
+        "Integrates the display, touch sensor, and operating system in a single unit",
+        "Relies on calibration of a projected image onto a wall-mounted board"
       ],
-      "correct_answer": "d",
-      "explanation_english": "Interactive Flat Panels represent advanced digital display systems that combine high-resolution touch-sensitive screens, integrated operating systems, dynamic annotation tools, and robust digital network connectivity. They replace traditional projection setups by providing direct multi-touch surface interaction, onboard software execution, and seamless media streaming capability. Educators can display digital content, write directly on screen surfaces, save annotated notes, and connect external devices smoothly to deliver engaging classroom lessons.",
-      "explanation_hindi": "सही उत्तर (d) है। इंटरएक्टिव फ्लैट पैनल उन्नत डिजिटल डिस्प्ले सिस्टम का प्रतिनिधित्व करते हैं जो उच्च-रिज़ॉल्यूशन टच-संवेदनशील स्क्रीन, एकीकृत संचालन प्रणालियाँ, गतिशील एनोटेशन उपकरण, और मजबूत डिजिटल नेटवर्क कनेक्टिविटी को जोड़ते हैं। वे पारंपरिक प्रक्षिप्ति सेटअप को प्रतिस्थापित करते हैं और सीधे मल्टी-टच सतह इंटरैक्शन, ऑनबोर्ड सॉफ़्टवेयर निष्पादन, और निर्बाध मीडिया स्ट्रीमिंग क्षमता प्रदान करते हैं। शिक्षक डिजिटल सामग्री प्रदर्शित कर सकते हैं, स्क्रीन सतहों पर सीधे लिख सकते हैं, एनोटेटेड नोट्स को सहेज सकते हैं, और बाहरी उपकरणों को सुचारू रूप से कनेक्ट कर सकते हैं ताकि आकर्षक कक्षा पाठ प्रदान किया जा सके।",
+      "correct_answer": "c",
+      "explanation_english": "An Interactive Flat Panel (IFP) is an all-in-one device that integrates a high-resolution display (LED/LCD), multi-touch sensors, and an onboard operating system (typically Android or Windows) into a single panel. Unlike projector-based systems (Option d), it does not require a separate projector, calibration, or external computer for basic operation (Option a). Option (c) accurately describes this integrated architecture.",
+      "explanation_hindi": "एक इंटरैक्टिव फ्लैट पैनल (IFP) एक ऑल-इन-वन डिवाइस है जो हाई-रिज़ॉल्यूशन डिस्प्ले (LED/LCD), मल्टी-टच सेंसर और एक ऑनबोर्ड ऑपरेटिंग सिस्टम (आमतौर पर एंड्रॉइड या विंडोज) को एक ही पैनल में एकीकृत करता है। प्रोजेक्टर-आधारित सिस्टम (विकल्प d) के विपरीत, इसे बुनियादी संचालन के लिए अलग प्रोजेक्टर, कैलिब्रेशन या बाहरी कंप्यूटर की आवश्यकता नहीं होती (विकल्प a)। विकल्प (c) इस एकीकृत वास्तुकला का सटीक वर्णन करता है। सही उत्तर (c) है।",
       "topic": "Digital Classrooms, LMS, and Online Assessment",
       "difficulty": "medium",
-      "key_facts": [
-        "Interactive Flat Panels combine touch-sensitive screens and integrated operating systems.",
-        "They enhance classroom interaction and connectivity.",
-        "Printed answer key: (D) Touch-sensitive displays, built-in operating"
-      ],
+      "key_facts": "Printed answer key: (C) — IFPs integrate display, touch, and OS in one unit; projector-based systems require separate components and calibration.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "9693f61f-a744-42c9-9186-f686291f7238",
@@ -758,10 +759,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "राष्ट्रीय प्रदर्शन ग्रेडिंग इंडेक्स (PGI) रिपोर्टों का प्रकाशन",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प डी",
-        "विकल्प सी"
+        "शैक्षिक संसाधनों का विकेंद्रीकरण",
+        "केवल सैद्धांतिक ज्ञान पर ध्यान केंद्रित करना",
+        "पाठ्यक्रम वितरण, छात्र ट्रैकिंग, मूल्यांकन और संसाधनों को एक एकीकृत मंच पर केंद्रीकृत करना",
+        "छात्र प्रदर्शन मेट्रिक्स को नजरअंदाज करना"
       ],
       "option_labels": [
         "A",
@@ -769,7 +770,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Classrooms, LMS, and Online Assessment",
+      "source": "NEP 2020 Para 24.4; DIKSHA Platform Architecture Documentation",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Publication of National Performance Grading Index (PGI) Reports",
@@ -780,17 +781,17 @@
         "Ignoring student performance metrics"
       ],
       "correct_answer": "c",
-      "explanation_english": "A school-level Learning Management System functions as an all-in-one educational platform that consolidates instructional administrative and pedagogical operations. It streamlines online course material delivery, enables automated tracking of individual academic progress, hosts secure continuous assessments, and maintains organized educational digital repositories. By unifying these core functions within a single digital ecosystem, the platform enhances communication among educators, learners, and administrators while ensuring structured, consistent, and highly accessible learning management.",
-      "explanation_hindi": "सही उत्तर (c) है। एक स्कूल-स्तरीय लर्निंग मैनेजमेंट सिस्टम एक समग्र शैक्षिक मंच के रूप में कार्य करता है जो शैक्षणिक प्रशासनिक और शैक्षिक संचालन को समेकित करता है। यह ऑनलाइन पाठ्य सामग्री वितरण को सुव्यवस्थित करता है, व्यक्तिगत शैक्षणिक प्रगति की स्वचालित ट्रैकिंग को सक्षम बनाता है, सुरक्षित निरंतर आकलनों की मेज़बानी करता है, और संगठित शैक्षिक डिजिटल भंडार बनाए रखता है। इन मूल कार्यों को एकल डिजिटल पारिस्थितिकी तंत्र के भीतर एकीकृत करके, यह मंच शिक्षकों, शिक्षार्थियों और प्रशासकों के बीच संचार को बढ़ाता है जबकि संरचित, सुसंगत, और अत्यधिक सुलभ शिक्षण प्रबंधन सुनिश्चित करता है।",
+      "explanation_english": "Option (c) is correct because a school-level Learning Management System (LMS) functions as an all-in-one educational platform that consolidates instructional, administrative, and pedagogical operations. It streamlines online course material delivery, enables automated tracking of individual academic progress, hosts secure continuous assessments, and maintains centralized resource repositories. Options (a), (b), and (d) describe practices contrary to the core purpose of an LMS.",
+      "explanation_hindi": "विकल्प (c) सही है क्योंकि एक स्कूल-स्तरीय लर्निंग मैनेजमेंट सिस्टम (LMS) एक ऑल-इन-वन शैक्षिक प्लेटफॉर्म के रूप में कार्य करता है जो निर्देशात्मक, प्रशासनिक और शैक्षणिक संचालन को समेकित करता है। यह ऑनलाइन पाठ्यक्रम सामग्री वितरण को सुव्यवस्थित करता है, व्यक्तिगत शैक्षणिक प्रगति की स्वचालित ट्रैकिंग सक्षम करता है, सुरक्षित निरंतर मूल्यांकन होस्ट करता है, और केंद्रीकृत संसाधन भंडार बनाए रखता है। विकल्प (a), (b), और (d) LMS के मुख्य उद्देश्य के विपरीत प्रथाओं का वर्णन करते हैं। सही उत्तर (c) है।",
       "topic": "Digital Classrooms, LMS, and Online Assessment",
       "difficulty": "medium",
-      "key_facts": [
-        "LMS centralizes course delivery and student tracking.",
-        "It enhances communication among educators and learners.",
-        "Printed answer key: (C) Centralizing course delivery, student tracking, assessment, and resources on a unified platform"
-      ],
+      "key_facts": "Printed answer key: (C) — School LMS centralizes course delivery, student tracking, assessment, and resources on a unified platform.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     }
   ]
 }

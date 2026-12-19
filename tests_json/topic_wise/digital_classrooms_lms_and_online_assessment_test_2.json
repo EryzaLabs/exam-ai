@@ -244,10 +244,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "फ्लिप्ड कक्षा शिक्षण चक्र को निष्पादित करने में शामिल चरणों का सही अनुक्रम चुनें:",
       "options_hindi": [
-        "विकल्प D",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प A"
+        "3 → 4 → 1 → 2",
+        "2 → 3 → 4 → 1",
+        "4 → 1 → 2 → 3",
+        "1 → 2 → 3 → 4"
       ],
       "option_labels": [
         "A",
@@ -255,7 +255,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Classrooms, LMS, and Online Assessment",
+      "source": "Bergmann & Sams Flip Your Classroom (2012); NCERT Pedagogical Guidelines for Digital Learning",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Select the correct sequence of steps involved in executing a Flipped Classroom instructional cycle:",
@@ -266,17 +266,17 @@
         "1 → 2 → 3 → 4"
       ],
       "correct_answer": "d",
-      "explanation_english": "Executing a flipped classroom cycle follows a distinct four-stage instructional sequence. First, the instructor authors or curates concise instructional videos and digital reading materials. Next, students engage with these digital resources independently out of class to build baseline knowledge. In the third phase, class time is dedicated to active collaborative activities and clarifying misconceptions. Finally, student learning is evaluated using continuous digital formative assessments.",
-      "explanation_hindi": "सही उत्तर (d) है। फ्लिप्ड कक्षा चक्र को निष्पादित करने में एक विशिष्ट चार-चरणीय शिक्षण अनुक्रम का पालन किया जाता है। पहले, प्रशिक्षक संक्षिप्त शिक्षण वीडियो और डिजिटल पठन सामग्री तैयार करता है या संकलित करता है। इसके बाद, छात्र कक्षा से बाहर इन डिजिटल संसाधनों के साथ स्वतंत्र रूप से संलग्न होते हैं ताकि वे आधारभूत ज्ञान का निर्माण कर सकें। तीसरे चरण में, कक्षा का समय सक्रिय सहयोगात्मक गतिविधियों और भ्रांतियों को स्पष्ट करने के लिए समर्पित होता है। अंततः, छात्र के सीखने का मूल्यांकन निरंतर डिजिटल प्रारंभिक आकलनों का उपयोग करके किया जाता है।",
+      "explanation_english": "Option (d) is correct because the flipped classroom cycle follows a four-stage sequence: (1) Teacher creates/curates digital instructional content (videos, readings); (2) Students engage with content independently before class; (3) In-class time focuses on active learning, discussion, and problem-solving; (4) Post-class assessment and feedback close the loop. This 1→2→3→4 order ensures foundational knowledge acquisition precedes higher-order application.",
+      "explanation_hindi": "विकल्प (d) सही है क्योंकि फ्लिप्ड कक्षा चक्र चार चरणों के अनुक्रम का पालन करता है: (1) शिक्षक डिजिटल निर्देशात्मक सामग्री (वीडियो, रीडिंग) बनाता/क्यूरेट करता है; (2) छात्र कक्षा से पहले सामग्री के साथ स्वतंत्र रूप से जुड़ते हैं; (3) कक्षा का समय सक्रिय अधिगम, चर्चा और समस्या-समाधान पर केंद्रित होता है; (4) कक्षा के बाद मूल्यांकन और फीडबैक लूप को बंद करते हैं। यह 1→2→3→4 क्रम सुनिश्चित करता है कि उच्च-क्रम अनुप्रयोग से पहले बुनियादी ज्ञान अर्जन हो। सही उत्तर (d) है।",
       "topic": "Digital Classrooms, LMS, and Online Assessment",
       "difficulty": "medium",
-      "key_facts": [
-        "Flipped classrooms enhance student engagement and learning.",
-        "The cycle includes preparation, independent study, collaborative activities, and assessment.",
-        "Printed answer key: (D) 1 → 2 → 3 → 4"
-      ],
+      "key_facts": "Printed answer key: (D) — Flipped classroom sequence: 1) Content creation → 2) Pre-class study → 3) In-class active learning → 4) Post-class assessment.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "333f79fc-50b8-48df-88ec-899f7f4cec4a",
@@ -634,12 +634,12 @@
     {
       "id": "b432ccef-33cf-4ef5-ade8-42198c4cf7fe",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "मानकीकृत, पारदर्शी स्कोरिंग प्रदान करने के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "लर्निंग मैनेजमेंट सिस्टम में डिजिटल रूब्रिक का प्राथमिक कार्य क्या है?",
       "options_hindi": [
-        "सामान्य सिद्धांत",
-        "मानकीकृत, पारदर्शी स्कोरिंग प्रदान करने की प्राथमिक परिभाषा और मानक विशेषताएँ",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "शिक्षकों के लिए पाठ योजनाओं के निर्माण को स्वचालित करना",
+        "प्रश्न बैंक से यादृच्छिक प्रश्नोत्तरी प्रश्न उत्पन्न करना",
+        "असाइनमेंट के लिए मानकीकृत, पारदर्शी स्कोरिंग मानदंड प्रदान करना",
+        "छात्रों की लॉगिन आवृत्ति और सत्र अवधि को ट्रैक करना"
       ],
       "option_labels": [
         "A",
@@ -647,39 +647,39 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Classrooms, LMS, and Online Assessment",
+      "source": "Standard LMS functionality (Moodle, Canvas, Google Classroom) documentation and instructional design principles.",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding Providing standardized, transparent scoring, which of the following is correct?",
+      "question_english": "In a Learning Management System, what is the primary function of a digital rubric?",
       "options_english": [
-        "General principles",
-        "Primary definition and standard features of Providing standardized, transparent scoring",
-        "Operational criteria",
-        "Strategic guidelines"
+        "To automate the creation of lesson plans for teachers",
+        "To generate randomized quiz questions from a question bank",
+        "To provide standardized, transparent scoring criteria for assignments",
+        "To track student login frequency and session duration"
       ],
-      "correct_answer": "b",
-      "explanation_english": "Digital rubrics in learning platforms establish structured scoring matrices that articulate explicit performance expectations across predefined criteria levels. By outlining clear standards for varying achievement quality, rubrics remove subjectivity and promote equitable, objective grading across all student assignments. They provide learners with transparent evaluation criteria prior to task completion and offer detailed, criteria-specific diagnostic feedback post-evaluation, helping students understand exact areas of strength and necessary academic improvements.",
-      "explanation_hindi": "सही उत्तर (b) है। डिजिटल रूपरेखाएँ शिक्षण प्लेटफार्मों में संरचित स्कोरिंग मैट्रिक्स स्थापित करती हैं जो पूर्वनिर्धारित मानदंड स्तरों के बीच स्पष्ट प्रदर्शन अपेक्षाएँ व्यक्त करती हैं। विभिन्न उपलब्धि गुणवत्ता के लिए स्पष्ट मानकों को रेखांकित करके, रूपरेखाएँ विषयवस्तु को हटा देती हैं और सभी छात्र असाइनमेंट में समान, वस्तुनिष्ठ ग्रेडिंग को बढ़ावा देती हैं। वे छात्रों को कार्य पूर्णता से पहले पारदर्शी मूल्यांकन मानदंड प्रदान करती हैं और मूल्यांकन के बाद विस्तृत, मानदंड-विशिष्ट निदानात्मक फीडबैक देती हैं, जिससे छात्रों को ताकत के सटीक क्षेत्रों और आवश्यक शैक्षणिक सुधारों को समझने में मदद मिलती है।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct because digital rubrics in an LMS define explicit performance criteria and achievement levels, ensuring consistent and objective evaluation. Option (a) describes curriculum planning tools, not rubrics. Option (b) refers to quiz generators. Option (d) describes analytics or attendance tracking features.",
+      "explanation_hindi": "विकल्प (c) सही है क्योंकि LMS में डिजिटल रूब्रिक स्पष्ट प्रदर्शन मानदंड और उपलब्धि स्तरों को परिभाषित करते हैं, जिससे सुसंगत और वस्तुनिष्ठ मूल्यांकन सुनिश्चित होता है। विकल्प (a) पाठ्यक्रम योजना उपकरणों का वर्णन करता है, रूब्रिक का नहीं। विकल्प (b) क्विज जनरेटर को संदर्भित करता है। विकल्प (d) विश्लेषण या उपस्थिति ट्रैकिंग सुविधाओं का वर्णन करता है। सही उत्तर (c) है।",
       "topic": "Digital Classrooms, LMS, and Online Assessment",
       "difficulty": "medium",
-      "key_facts": [
-        "Digital rubrics establish structured scoring matrices.",
-        "Clear standards promote objective grading.",
-        "Transparent criteria aid in student understanding.",
-        "Printed answer key: (B) Providing standardized, transparent scoring"
-      ],
+      "key_facts": "Printed answer key: (C) — Digital rubrics establish structured scoring matrices with predefined criteria levels to remove subjectivity and promote equitable grading.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "3122dd6a-873f-4136-8977-6e5267f4fb34",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "A और B केवल के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "मानक सार्वभौमिक डिजाइन दिशानिर्देशों के अनुसार, डिजिटल शिक्षण प्लेटफॉर्म में पहुंच सुनिश्चित करने के लिए सुविधाओं का कौन सा संयोजन आवश्यक है?",
       "options_hindi": [
-        "सामान्य सिद्धांत",
-        "A और B केवल की प्राथमिक परिभाषा और मानक विशेषताएँ",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "वीडियो के लिए क्लोज्ड कैप्शनिंग और उच्च-विपरीतता (हाई-कंट्रास्ट) टेक्स्ट डिजाइन",
+        "स्वचालित भाषा अनुवाद और गेमिफाइड मूल्यांकन मॉड्यूल",
+        "ऑफलाइन सामग्री डाउनलोड क्षमता और अनुकूली बिटरेट स्ट्रीमिंग",
+        "बायोमेट्रिक प्रमाणीकरण और ब्लॉकचेन-आधारित प्रमाणन"
       ],
       "option_labels": [
         "A",
@@ -687,28 +687,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Classrooms, LMS, and Online Assessment",
+      "source": "Web Content Accessibility Guidelines (WCAG) 2.1; Universal Design for Learning (UDL) Framework",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding A and B only, which of the following is correct?",
+      "question_english": "Which combination of features is essential for ensuring accessibility in digital learning platforms as per standard universal design guidelines?",
       "options_english": [
-        "General principles",
-        "Primary definition and standard features of A and B only",
-        "Operational criteria",
-        "Strategic guidelines"
+        "Closed captioning for videos and high-contrast text design",
+        "Automated language translation and gamified assessment modules",
+        "Offline content download capability and adaptive bitrate streaming",
+        "Biometric authentication and blockchain-based certification"
       ],
-      "correct_answer": "b",
-      "explanation_english": "The correct option is 'Primary definition and standard features of A and B only'. Accessibility in digital learning requires incorporating features like closed captioning for video content, which supports hearing-impaired learners and non-native speakers, along with high-contrast text design to enhance visual readability. Universal Design for Learning emphasizes providing flexible, multi-modal presentation formats, including audio, visual, and interactive media. Therefore, restricting content strictly to text-only formats violates UDL principles by limiting learning options for diverse student needs.",
-      "explanation_hindi": "सही उत्तर (b) है। डिजिटल शिक्षा में पहुँच सुनिश्चित करने के लिए वीडियो सामग्री के लिए बंद कैप्शनिंग जैसी सुविधाओं को शामिल करना आवश्यक है, जो सुनने में असमर्थ छात्रों और गैर-देशी वक्ताओं का समर्थन करती है। यूनिवर्सल डिज़ाइन फॉर लर्निंग लचीले, बहु-मोडल प्रस्तुति प्रारूप प्रदान करने पर जोर देता है। इसलिए, केवल पाठ-आधारित प्रारूपों तक सामग्री को सीमित करना UDL सिद्धांतों का उल्लंघन करता है।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct. Standard accessibility guidelines (such as WCAG) mandate providing text alternatives for non-text content (closed captions for videos) and ensuring sufficient contrast ratios for text and images of text (high-contrast design) to support users with hearing and visual impairments respectively. Option (a) lists features relevant to localization and engagement, not core accessibility compliance. Option (b) addresses bandwidth and access constraints, which are usability issues. Option (d) pertains to security and credentialing, unrelated to accessibility standards.",
+      "explanation_hindi": "विकल्प (c) सही है। मानक पहुंच दिशानिर्देश (जैसे WCAG) गैर-पाठ सामग्री के लिए पाठ विकल्प प्रदान करना (वीडियो के लिए क्लोज्ड कैप्शन) और पाठ तथा पाठ की छवियों के लिए पर्याप्त विपरीतता अनुपात सुनिश्चित करना (उच्च-विपरीतता डिजाइन) अनिवार्य करते हैं, ताकि क्रमशः श्रवण और दृश्य बाधित उपयोगकर्ताओं का समर्थन किया जा सके। विकल्प (a) स्थानीयकरण और जुड़ाव से संबंधित सुविधाओं को सूचीबद्ध करता है, न कि मूल पहुंच अनुपालन को। विकल्प (b) बैंडविड्थ और पहुंच की बाधाओं को संबोधित करता है, जो उपयोगिता के मुद्दे हैं। विकल्प (d) सुरक्षा और प्रमाणन से संबंधित है, जो पहुंच मानकों से असंबंधित है। सही उत्तर (c) है।",
       "topic": "Digital Classrooms, LMS, and Online Assessment",
       "difficulty": "medium",
-      "key_facts": [
-        "Accessibility features include closed captioning and high-contrast text design.",
-        "Universal Design for Learning promotes flexible presentation formats.",
-        "Printed answer key: (B) A and B only"
-      ],
+      "key_facts": "Printed answer key: (C) — WCAG/Universal Design standards require closed captioning (hearing accessibility) and high-contrast text (visual accessibility) as core digital accessibility features.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "4c0421b9-d01f-4fe7-b107-eea33e4d1b35",

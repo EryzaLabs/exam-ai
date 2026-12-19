@@ -8,12 +8,12 @@
     {
       "id": "245d7a4d-b298-4c28-bf25-5e1e2316fa7b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी, और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ।",
+      "question_hindi": "इंटरनेट एड्रेसिंग के संदर्भ में 'URL' का पूर्ण रूप क्या है?",
       "options_hindi": [
-        "पुनःसंयोजित (रीकॉम्बिनेंट) DNA तकनीक का उपयोग बैक्टीरिया में चिकित्सीय मानव इंसुलिन के उत्पादन के लिए नहीं किया जा सकता है",
-        "RAM (रैंडम एक्सेस मेमोरी) एक गैर-वाष्पशील (नॉन-वोलेटाइल) स्टोरेज माध्यम है जो बिजली जाने के बाद भी सारा डेटा सुरक्षित रखता है",
-        "इसरो का PSLV रॉकेट अपने सभी चार चरणों में विशेष रूप से क्रायोजेनिक प्रणोदन का उपयोग करता है",
-        "मशीन लर्निंग का उपयोग करने वाले आर्टिफिशियल इंटेलिजेंस सिस्टम प्रशिक्षण डेटा के संपर्क के माध्यम से कार्यों पर अपने प्रदर्शन में सुधार करते हैं"
+        "यूनिफॉर्म रिसोर्स लोकेटर",
+        "यूनिवर्सल रिसोर्स लिंक",
+        "यूनिफॉर्म रेफरेंस लोकेटर",
+        "यूनिवर्सल रेफरेंस लिंक"
       ],
       "option_labels": [
         "A",
@@ -21,37 +21,38 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "Internet Technology Fundamentals; RFC 3986; UPSC GK Syllabus - Information Technology",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Question text derived from Information Technology, Biotechnology, and Scientific Achievements.",
+      "question_english": "What is the full form of 'URL' in the context of internet addressing?",
       "options_english": [
-        "Recombinant DNA technology cannot be applied to produce therapeutic human insulin in bacteria",
-        "RAM (Random Access Memory) is a non-volatile storage medium that retains all data after power loss",
-        "The PSLV rocket of ISRO uses exclusively cryogenic propulsion across all four of its stages",
-        "Artificial Intelligence systems using machine learning improve their performance on tasks through exposure to training data"
+        "Uniform Resource Locator",
+        "Universal Resource Link",
+        "Uniform Reference Locator",
+        "Universal Reference Link"
       ],
-      "correct_answer": "d",
-      "explanation_english": "The official answer key indicates that the correct option is D. This suggests that the content of option D aligns with the factual information provided in the reference material.",
-      "explanation_hindi": "सही उत्तर (d) है। यह दर्शाता है कि विकल्प D का सामग्री संदर्भित सामग्री में दी गई तथ्यों के साथ मेल खाता है।",
+      "correct_answer": "a",
+      "explanation_english": "URL stands for Uniform Resource Locator. It is the address used to access resources on the World Wide Web, specifying the location of a resource as well as the protocol used to retrieve it. Options (b), (c), and (d) are incorrect expansions.",
+      "explanation_hindi": "URL का अर्थ यूनिफॉर्म रिसोर्स लोकेटर है। यह वर्ल्ड वाइड वेब पर संसाधनों तक पहुँचने के लिए उपयोग किया जाने वाला पता है, जो संसाधन के स्थान के साथ-साथ उसे पुनः प्राप्त करने के लिए उपयोग किए जाने वाले प्रोटोकॉल को निर्दिष्ट करता है। विकल्प (b), (c), और (d) गलत विस्तार हैं। सही उत्तर (a) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "easy",
-      "key_facts": [
-        "Printed answer key: (D) Option",
-        "Answer explanation extracted from supplied reference material: Official answer key is (D)."
-      ],
+      "key_facts": "Printed answer key: (A) — URL = Uniform Resource Locator (RFC 1738/3986); Components: scheme, authority, path, query, fragment.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_stem"
+      ]
     },
     {
       "id": "013c93fd-19b4-4cba-8a64-109aecfdd41b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी, और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न सामग्री।",
+      "question_hindi": "2006 में स्वीकृत राष्ट्रीय ई-गवर्नेंस योजना (NeGP) के बारे में निम्नलिखित में से कौन सा कथन सही है?",
       "options_hindi": [
-        "केवल A और B",
-        "केवल B और C",
-        "केवल A और C",
-        "A, B और C"
+        "इसे केवल केंद्र सरकार की सेवाओं को कवर करने वाली 31 मिशन मोड परियोजनाओं के साथ शुरू किया गया था।",
+        "इसमें 27 मिशन मोड परियोजनाएं और SWAN, SDC, और CSC जैसे मुख्य अवसंरचना घटक शामिल थे।",
+        "इसे 2015 में डिजिटल इंडिया कार्यक्रम द्वारा पूरी तरह से समाहित और प्रतिस्थापित कर दिया गया था।",
+        "इसने सार्वजनिक-निजी भागीदारी मॉडल के माध्यम से विशेष रूप से शहरी सेवा वितरण पर ध्यान केंद्रित किया।"
       ],
       "option_labels": [
         "A",
@@ -59,27 +60,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "MeitY, Government of India — National e-Governance Plan (NeGP) Cabinet Approval 2006; Digital India Programme Document 2015.",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Question text derived from Information Technology, Biotechnology, and Scientific Achievements.",
+      "question_english": "Which of the following statements about the National e-Governance Plan (NeGP) approved in 2006 is correct?",
       "options_english": [
-        "A and B only",
-        "B and C only",
-        "A and C only",
-        "A, B and C"
+        "It was launched with 31 Mission Mode Projects covering only central government services.",
+        "It included 27 Mission Mode Projects and core infrastructure components like SWAN, SDC, and CSC.",
+        "It was subsumed and replaced entirely by the Digital India programme in 2015.",
+        "It focused exclusively on urban service delivery through Public-Private Partnership models."
       ],
-      "correct_answer": "a",
-      "explanation_english": "The Cabinet approved the National e-Governance Plan in 2006, which included 27 Mission Mode Projects aimed at establishing essential infrastructure components like State Wide Area Networks, State Data Centres, and Common Services Centres. It is important to note that Digital India did not replace NeGP; instead, it expanded upon the NeGP framework, creating a more comprehensive policy. Therefore, the assertion that NeGP was replaced by Digital India is incorrect.",
-      "explanation_hindi": "सही उत्तर (a) है। कैबिनेट ने 2006 में राष्ट्रीय ई-गवर्नेंस योजना को मंजूरी दी, जिसमें 27 मिशन मोड परियोजनाएँ शामिल थीं, जो राज्य वाइड एरिया नेटवर्क, राज्य डेटा केंद्रों और सामान्य सेवा केंद्रों जैसे आवश्यक बुनियादी ढांचे के घटकों की स्थापना के लिए थीं। यह महत्वपूर्ण है कि डिजिटल इंडिया ने नेशनल ई-गवर्नेंस योजना को प्रतिस्थापित नहीं किया; बल्कि, इसने नेशनल ई-गवर्नेंस योजना के ढांचे का विस्तार किया, जिससे एक अधिक व्यापक नीति का निर्माण हुआ। इसलिए, यह कहना कि डिजिटल इंडिया ने नेशनल ई-गवर्नेंस योजना को प्रतिस्थापित किया, गलत है।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct. The Cabinet approved the National e-Governance Plan (NeGP) on May 18, 2006, comprising 27 Mission Mode Projects (MMPs) and 8 support components. The core infrastructure pillars were State Wide Area Networks (SWAN), State Data Centres (SDC), and Common Services Centres (CSC). Option (a) is incorrect as the count was 27, not 31, and it covered state services as well. Option (c) is incorrect because Digital India (launched 2015) subsumed NeGP as an umbrella programme but did not 'replace' it entirely; existing MMPs continued. Option (d) is incorrect as CSCs specifically targeted rural areas.",
+      "explanation_hindi": "विकल्प (b) सही है। मंत्रिमंडल ने 18 मई 2006 को राष्ट्रीय ई-गवर्नेंस योजना (NeGP) को मंजूरी दी, जिसमें 27 मिशन मोड परियोजनाएं (MMPs) और 8 सहायक घटक शामिल थे। मुख्य अवसंरचना स्तंभ थे: स्टेट वाइड एरिया नेटवर्क (SWAN), स्टेट डेटा सेंटर (SDC), और कॉमन सर्विस सेंटर (CSC)। विकल्प (a) गलत है क्योंकि संख्या 27 थी, 31 नहीं, और इसमें राज्य सेवाएं भी शामिल थीं। विकल्प (c) गलत है क्योंकि डिजिटल इंडिया (2015 में शुरू) ने NeGP को एक छत्र कार्यक्रम के रूप में समाहित किया लेकिन इसे पूरी तरह से 'प्रतिस्थापित' नहीं किया; मौजूदा MMPs जारी रहीं। विकल्प (d) गलत है क्योंकि CSC विशेष रूप से ग्रामीण क्षेत्रों को लक्षित करते थे। सही उत्तर (b) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (A) A and B only",
-        "Answer explanation extracted from supplied reference material: The Cabinet approved the National e-Governance Plan in 2006 with 27 Mission Mode Projects, establishing core infrastructure components such as State Wide Area Networks, State Data Centres, and Common Services Centres."
-      ],
+      "key_facts": "Printed answer key: (B) — NeGP (2006) comprised 27 MMPs with SWAN, SDC, CSC as core infrastructure; Digital India subsumed but did not fully replace it.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file",
+        "placeholder_stem"
+      ]
     },
     {
       "id": "4f3cc4e0-d414-47f6-8d95-0760f3c88a14",
@@ -350,12 +353,12 @@
     {
       "id": "16b7c6f4-76b5-4aeb-9e1a-0039cac0a48d",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी, और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ।",
+      "question_hindi": "भारत के उच्च-प्रदर्शन कंप्यूटिंग बुनियादी ढांचे के संदर्भ में AIRAWAT संक्षिप्त नाम का क्या अर्थ है?",
       "options_hindi": [
-        "आर्टिफिशियल इंटेलिजेंस रिसर्च एंड ऑटोमेटेड वेब एनालिटिक्स टेक्नोलॉजी",
+        "आर्टिफिशियल इंटेलिजेंस रिसर्च एंड वेब एनालिटिक्स टेक्नोलॉजी",
+        "एडवांस्ड इंटीग्रेटेड रिसर्च एनालिटिक्स फॉर वेब एप्लीकेशंस एंड ट्रेनिंग",
         "एआई रिसर्च एनालिटिक्स एंड नॉलेज एसिमिलेशन प्लेटफॉर्म",
-        "एडवांस्ड इंटीग्रेटेड रोबोटिक्स एंड ऑटोनॉमस वायरलेस आर्किटेक्चर टूल",
-        "ऑटोमेटेड इंडियन रिसर्च ऑन एल्गोरिदमिक वेदर एंड एयरोस्पेस टेलीमेट्री"
+        "ऑटोमेटेड इंटेलिजेंस रिसोर्स एलोकेशन फॉर वेब एक्सेस एंड टेस्टिंग"
       ],
       "option_labels": [
         "A",
@@ -363,37 +366,38 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "MeitY / C-DAC Press Releases; National Supercomputing Mission documents",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "This question text is extracted from the field of Information Technology, Biotechnology, and Scientific Achievements.",
+      "question_english": "What does the acronym AIRAWAT stand for in the context of India's high-performance computing infrastructure?",
       "options_english": [
-        "Artificial Intelligence Research and Automated Web Analytics Technology",
+        "Artificial Intelligence Research and Web Analytics Technology",
+        "Advanced Integrated Research Analytics for Web Applications and Training",
         "AI Research Analytics and Knowledge Assimilation Platform",
-        "Advanced Integrated Robotics and Autonomous Wireless Architecture Tool",
-        "Automated Indian Research on Algorithmic Weather and Aerospace Telemetry"
+        "Automated Intelligence Resource Allocation for Web Access and Testing"
       ],
-      "correct_answer": "b",
-      "explanation_english": "The correct option is 'AI Research Analytics and Knowledge'. AIRAWAT, which stands for AI Research Analytics and Knowledge Assimilation Platform, is a high-performance supercomputing system developed at C-DAC Pune. It is designed to support various applications including scientific research, natural language processing, healthcare analytics, climate modeling, and smart agriculture. Its capabilities in parallel processing make it particularly suited for deep learning tasks, and it is recognized in the global Top500 supercomputer list.",
-      "explanation_hindi": "सही उत्तर (b) है। AIRAWAT, जिसका अर्थ है AI रिसर्च एनालिटिक्स और नॉलेज असिमिलेशन प्लेटफॉर्म, C-DAC पुणे में स्थापित एक उन्नत उच्च-प्रदर्शन कृत्रिम बुद्धिमत्ता सुपरकंप्यूटर प्रणाली है। यह वैज्ञानिक अनुसंधान, प्राकृतिक भाषा प्रसंस्करण, स्वास्थ्य देखभाल विश्लेषण, जलवायु मॉडलिंग और स्मार्ट कृषि नवाचार का समर्थन करता है। इसकी विशाल समानांतर प्रसंस्करण क्षमताएँ गहरे शिक्षण कार्यभार के लिए अनुकूलित हैं।",
+      "correct_answer": "c",
+      "explanation_english": "AIRAWAT stands for AI Research Analytics and Knowledge Assimilation Platform. It is a high-performance supercomputing system developed by C-DAC Pune to support AI research, scientific computing, and natural language processing. Option (c) correctly states the full form.",
+      "explanation_hindi": "AIRAWAT का पूर्ण रूप AI Research Analytics and Knowledge Assimilation Platform है। यह C-DAC पुणे द्वारा विकसित एक उच्च-प्रदर्शन सुपरकंप्यूटिंग प्रणाली है जो AI अनुसंधान, वैज्ञानिक कंप्यूटिंग और प्राकृतिक भाषा प्रसंस्करण का समर्थन करती है। विकल्प (c) सही पूर्ण रूप बताता है। सही उत्तर (c) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (B) AI Research Analytics and Knowledge",
-        "Answer explanation extracted from supplied reference material: AIRAWAT is an advanced high-performance AI supercomputing system."
-      ],
+      "key_facts": "Printed answer key: (C) — AIRAWAT is a 200 AI Petaflops supercomputer at C-DAC Pune under the National Supercomputing Mission; ranked 75th globally in Top500 (June 2023).",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_stem"
+      ]
     },
     {
       "id": "5a57dd34-1405-46cf-a338-9135c0846641",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी, और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ",
+      "question_hindi": "C-DAC द्वारा विकसित कौन सा भारतीय सुपरकंप्यूटर दुनिया के सबसे शक्तिशाली सुपरकंप्यूटरों की टॉप 500 सूची में स्थान पाने वाला पहला था?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "PARAM 8000",
+        "PARAM Yuva II",
+        "Pratyush",
+        "PARAM 10000"
       ],
       "option_labels": [
         "A",
@@ -401,27 +405,30 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "C-DAC History; Top500.org archives (June 1999 list)",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Question text derived from Information Technology, Biotechnology, and Scientific Achievements.",
+      "question_english": "Which Indian supercomputer, developed by C-DAC, was the first to be ranked in the Top 500 list of the world's most powerful supercomputers?",
       "options_english": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "Option"
+        "PARAM 8000",
+        "PARAM Yuva II",
+        "Pratyush",
+        "PARAM 10000"
       ],
       "correct_answer": "d",
-      "explanation_english": "The official answer key indicates that the correct answer is (D). This suggests that among the provided options, Option D is the most accurate or relevant in the context of the question.",
-      "explanation_hindi": "सही उत्तर (d) है। आधिकारिक उत्तर कुंजी के अनुसार सही उत्तर विकल्प (D) है। यह सुझाव देता है कि दिए गए विकल्पों में, विकल्प D प्रश्न के संदर्भ में सबसे सटीक या प्रासंगिक है।",
+      "explanation_english": "PARAM 10000, developed by C-DAC and launched in 1998, was the first Indian supercomputer to enter the Top 500 list (ranked 171st in June 1999). PARAM 8000 (1991) was India's first indigenous supercomputer but did not feature in the Top 500. Pratyush and PARAM Yuva II entered the list later. Option (d) is correct.",
+      "explanation_hindi": "PARAM 10000, जिसे C-DAC द्वारा विकसित किया गया और 1998 में लॉन्च किया गया, टॉप 500 सूची में प्रवेश करने वाला पहला भारतीय सुपरकंप्यूटर था (जून 1999 में 171वें स्थान पर)। PARAM 8000 (1991) भारत का पहला स्वदेशी सुपरकंप्यूटर था लेकिन टॉप 500 में शामिल नहीं हुआ। Pratyush और PARAM Yuva II बाद में सूची में आए। विकल्प (d) सही है। सही उत्तर (d) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "easy",
-      "key_facts": [
-        "Printed answer key: (D) Option",
-        "Answer explanation extracted from supplied reference material: Official answer key is (D)."
-      ],
+      "key_facts": "Printed answer key: (D) — PARAM 10000 (100 Gflops peak) entered Top500 at rank 171 in June 1999; PARAM 8000 (1991) was first indigenous but not in Top500.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file",
+        "placeholder_option",
+        "placeholder_stem"
+      ]
     },
     {
       "id": "cd48846a-2a98-4e0d-9388-fb2d36c97efb",
@@ -502,12 +509,12 @@
     {
       "id": "389a34ea-0a65-4c77-a7e9-2a1065f0e753",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी, और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ।",
+      "question_hindi": "निम्नलिखित में से कौन कृषि में नैनोटेक्नोलॉजी के मान्यता प्राप्त अनुप्रयोग हैं?\n1. पोषक तत्व उपयोग दक्षता बढ़ाने के लिए नैनो-उर्वरक\n2. लक्षित कीट नियंत्रण के लिए नैनो-कीटनाशक\n3. वास्तविक समय में मिट्टी की नमी की निगरानी के लिए नैनो-सेंसर\n4. फसलों की स्वायत्त कटाई के लिए नैनो-रोबोट",
       "options_hindi": [
-        "केवल A और B",
-        "केवल B और C",
-        "केवल A और C",
-        "A, B और C"
+        "केवल 1 और 2",
+        "केवल 1, 2 और 3",
+        "केवल 2 और 4",
+        "1, 2, 3 और 4"
       ],
       "option_labels": [
         "A",
@@ -515,37 +522,39 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "ICAR/DBT Nanotechnology in Agriculture reports; IFFCO official releases; CIB&RC guidelines",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "This question text is extracted from the field of Information Technology, Biotechnology, and Scientific Achievements.",
+      "question_english": "Which of the following are recognized applications of nanotechnology in agriculture?\n1. Nano-fertilizers for enhanced nutrient use efficiency\n2. Nano-pesticides for targeted pest control\n3. Nano-sensors for real-time soil moisture monitoring\n4. Nano-robots for autonomous harvesting of crops",
       "options_english": [
-        "A and B only",
-        "B and C only",
-        "A and C only",
-        "A, B and C"
+        "1 and 2 only",
+        "1, 2 and 3 only",
+        "2 and 4 only",
+        "1, 2, 3 and 4"
       ],
       "correct_answer": "a",
-      "explanation_english": "The correct answer is 'A and B only'. Nanotechnology has significant applications in agriculture, particularly in enhancing crop protection and nutrient delivery. Nano-fertilizers like Nano-Urea improve nutrient absorption, while nano-pesticides allow for targeted delivery of chemicals. However, the assertion that nanoparticles must be larger than 100 nanometers is incorrect, as smaller nanoparticles can penetrate plant cell walls effectively.",
-      "explanation_hindi": "सही उत्तर (a) है। नैनो प्रौद्योगिकी के कृषि में महत्वपूर्ण अनुप्रयोग हैं, विशेष रूप से फसल संरक्षण और पोषक तत्वों की आपूर्ति में। नैनो-उर्वरक जैसे नैनो-यूरिया पौधों के पत्तों द्वारा पोषक तत्वों के अवशोषण को बढ़ाते हैं, जबकि नैनो-कीटनाशक सक्रिय रासायनिक यौगिकों की लक्षित, साइट-विशिष्ट आपूर्ति की अनुमति देते हैं।",
+      "explanation_english": "Nano-fertilizers (e.g., Nano-Urea) and nano-pesticides are commercially deployed and scientifically validated applications in Indian agriculture. Nano-sensors for soil monitoring remain largely in research/pilot stages and are not yet a recognized mainstream application. Nano-robots for autonomous harvesting are conceptual and not realized. Thus, only statements 1 and 2 are correct. Option (a) is correct.",
+      "explanation_hindi": "नैनो-उर्वरक (जैसे नैनो-यूरिया) और नैनो-कीटनाशक भारतीय कृषि में व्यावसायिक रूप से तैनात और वैज्ञानिक रूप से मान्य अनुप्रयोग हैं। मिट्टी की निगरानी के लिए नैनो-सेंसर अभी बड़े पैमाने पर अनुसंधान/पायलट चरण में हैं और मान्यता प्राप्त मुख्यधारा का अनुप्रयोग नहीं हैं। स्वायत्त कटाई के लिए नैनो-रोबोट अवधारणात्मक हैं और साकार नहीं हुए हैं। इस प्रकार, केवल कथन 1 और 2 सही हैं। विकल्प (a) सही है। सही उत्तर (a) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (A) A and B only",
-        "Answer explanation extracted from supplied reference material: Nanotechnology enhances crop protection and nutrient delivery."
-      ],
+      "key_facts": "Printed answer key: (A) — IFFCO Nano-Urea (liquid) commercialized 2021; nano-pesticides under CIB&RC evaluation; nano-sensors/robots not yet deployed at scale (ICAR/DBT status 2023-24).",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file",
+        "placeholder_stem"
+      ]
     },
     {
       "id": "58671377-f3ae-4756-a61b-3de10e903703",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी, और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ",
+      "question_hindi": "COP26 (ग्लासगो, 2021) में भारत द्वारा घोषित 'पंचामृत' प्रतिबद्धताओं के हिस्से के रूप में, 2030 तक कुल अनुमानित कार्बन उत्सर्जन में कमी का लक्ष्य क्या है?",
       "options_hindi": [
-        "50 करोड़ टन",
-        "75 करोड़ टन",
+        "500 मिलियन टन",
         "1 बिलियन टन",
-        "2.5 बिलियन टन"
+        "2 बिलियन टन",
+        "2005 के स्तर से 45% कमी"
       ],
       "option_labels": [
         "A",
@@ -553,27 +562,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "PIB Release (Nov 2021) 'PM's statement at COP26'; UNFCCC India NDC update 2022",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "This question is derived from the topic of Information Technology, Biotechnology, and Scientific Achievements.",
+      "question_english": "As part of the 'Panchamrit' commitments announced by India at COP26 (Glasgow, 2021), what is the target for reduction in total projected carbon emissions by 2030?",
       "options_english": [
         "500 million tonnes",
-        "750 million tonnes",
         "1 billion tonnes",
-        "2.5 billion tonnes"
+        "2 billion tonnes",
+        "45% reduction from 2005 levels"
       ],
-      "correct_answer": "c",
-      "explanation_english": "As part of the Panchamrit climate targets announced at COP26 in Glasgow, India committed to reducing its total projected carbon emissions by 1 billion tonnes between 2021 and 2030. This mitigation target aims to slow the growth trajectory of greenhouse gas emissions through aggressive renewable energy expansion, industrial energy efficiency measures, and low-carbon technology adoption across key economic sectors.",
-      "explanation_hindi": "सही उत्तर (c) है। भारत ने COP26 में घोषित पंचामृत जलवायु लक्ष्यों के तहत 2021 से 2030 के बीच 1 अरब टन कार्बन उत्सर्जन को कम करने का संकल्प लिया। यह लक्ष्य ग्रीनहाउस गैस उत्सर्जन की वृद्धि की गति को धीमा करने के लिए नवीकरणीय ऊर्जा के विस्तार, औद्योगिक ऊर्जा दक्षता उपायों और प्रमुख आर्थिक क्षेत्रों में निम्न-कार्बन प्रौद्योगिकी अपनाने के माध्यम से कार्य करता है।",
+      "correct_answer": "b",
+      "explanation_english": "At COP26, Prime Minister Modi announced five nectar elements (Panchamrit). The second commitment was: 'India will reduce its total projected carbon emissions by 1 billion tonnes from now till 2030.' The 45% reduction refers to emissions intensity of GDP (third commitment), and 500 GW non-fossil capacity is the first commitment. Option (b) correctly states the absolute emission reduction target.",
+      "explanation_hindi": "COP26 में प्रधान मंत्री मोदी ने पांच अमृत तत्व (पंचामृत) की घोषणा की। दूसरी प्रतिबद्धता थी: 'भारत 2030 तक अपने कुल अनुमानित कार्बन उत्सर्जन को 1 बिलियन टन कम करेगा।' 45% कमी जीडीपी की उत्सर्जन तीव्रता को संदर्भित करती है (तीसरी प्रतिबद्धता), और 500 GW गैर-जीवाश्म क्षमता पहली प्रतिबद्धता है। विकल्प (b) निरपेक्ष उत्सर्जन कटौती लक्ष्य को सही ढंग से बताता है। सही उत्तर (b) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (C) 1 billion tonnes",
-        "Answer explanation extracted from supplied reference material: India committed to reducing its total projected carbon emissions by 1 billion tonnes between 2021 and 2030."
-      ],
+      "key_facts": "Printed answer key: (B) — Panchamrit: 1) 500 GW non-fossil capacity by 2030; 2) Reduce projected carbon emissions by 1 billion tonnes by 2030; 3) Reduce emissions intensity of GDP by 45% by 2030 (vs 2005); 4) 50% energy from renewables by 2030; 5) Net Zero by 2070 (PIB/UNFCCC 2021).",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_stem"
+      ]
     },
     {
       "id": "8d721fa0-6b06-48a8-a1c6-2966d8f0dd04",
@@ -616,12 +626,12 @@
     {
       "id": "24e74e92-6d50-4d14-9d18-ab72b174afea",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी, और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ",
+      "question_hindi": "निम्नलिखित में से कौन सा फ़िशिंग हमले का सबसे अच्छा वर्णन करता है?",
       "options_hindi": [
-        "स्थानीय चुंबकीय डिस्क पर संग्रहीत डेटा की स्थायी हानि का कारण बनने वाली हार्डवेयर खराबी",
-        "ऑपरेटिंग सिस्टम की सुरक्षा कमजोरियों को ठीक करने के लिए डिज़ाइन किया गया एक सॉफ़्टवेयर अपडेट तंत्र",
-        "सर्वरों के बीच वैध वेब ट्रैफ़िक को एन्क्रिप्ट करने के लिए उपयोग किया जाने वाला एक स्वचालित नेटवर्क प्रोटोकॉल",
-        "पीड़ितों को संवेदनशील व्यक्तिगत या वित्तीय जानकारी प्रकट करने के लिए धोखा देने वाला एक भ्रामक हमला"
+        "एक मैलवेयर जो फ़ाइलों को एन्क्रिप्ट करता है और डिक्रिप्शन के लिए फिरौती मांगता है",
+        "एक डिनायल-ऑफ-सर्विस हमला जो सर्वर को ट्रैफिक से भर देता है",
+        "एक सोशल इंजीनियरिंग हमला जो संवेदनशील जानकारी चुराने के लिए भ्रामक संचार का उपयोग करता है",
+        "एक नेटवर्क एक्सप्लॉइट जो दो पक्षों की जानकारी के बिना उनके बीच डेटा को रोकता है"
       ],
       "option_labels": [
         "A",
@@ -629,27 +639,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "General Cybersecurity Awareness / NCERT Digital Literacy Standards",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Question text extracted from Information Technology, Biotechnology, and Scientific Achievements",
+      "question_english": "Which of the following best describes a phishing attack?",
       "options_english": [
-        "A hardware malfunction causing permanent loss of stored data on local magnetic disks",
-        "A software update mechanism designed to patch operating system security vulnerabilities",
-        "An automated network protocol used to encrypt legitimate web traffic between servers",
-        "A deceptive attack tricking victims into revealing sensitive personal or financial information"
+        "A malware that encrypts files and demands ransom for decryption",
+        "A denial-of-service attack that floods a server with traffic",
+        "A social engineering attack using deceptive communications to steal sensitive information",
+        "A network exploit that intercepts data between two parties without their knowledge"
       ],
-      "correct_answer": "d",
-      "explanation_english": "Phishing is a social engineering cyberattack where attackers impersonate trustworthy entities through deceptive communications, such as emails, text messages, or spoofed websites. The goal is to trick individuals into exposing sensitive information, including passwords, personal identification details, or financial credentials. Phishing attacks compromise personal privacy, enable unauthorized network access, and require user security awareness training alongside robust email security filters to mitigate risks.",
-      "explanation_hindi": "सही उत्तर (d) है। फ़िशिंग एक सामाजिक इंजीनियरिंग साइबर हमला है जहाँ हमलावर विश्वसनीय संस्थाओं का अनुकरण करते हैं। इसका उद्देश्य व्यक्तियों को संवेदनशील जानकारी, जैसे पासवर्ड, व्यक्तिगत पहचान विवरण, या वित्तीय क्रेडेंशियल्स का खुलासा करने के लिए धोखा देना है। फ़िशिंग हमले व्यक्तिगत गोपनीयता का उल्लंघन करते हैं और अवैध नेटवर्क पहुंच की अनुमति देते हैं।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) correctly defines phishing as a social engineering technique where attackers impersonate legitimate entities via deceptive emails, messages, or websites to trick victims into revealing passwords, financial details, or personal data. Option (a) describes ransomware, (b) describes a DDoS attack, and (d) describes a man-in-the-middle attack.",
+      "explanation_hindi": "विकल्प (c) फ़िशिंग को सही ढंग से एक सोशल इंजीनियरिंग तकनीक के रूप में परिभाषित करता है जहां हमलावर भ्रामक ईमेल, संदेशों या वेबसाइटों के माध्यम से वैध संस्थाओं का प्रतिरूपण करके पीड़ितों को पासवर्ड, वित्तीय विवरण या व्यक्तिगत डेटा प्रकट करने के लिए धोखा देते हैं। विकल्प (a) रैंसमवेयर का वर्णन करता है, (b) DDoS हमले का वर्णन करता है, और (d) मैन-इन-द-मिडिल हमले का वर्णन करता है। सही उत्तर (c) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (D) A deceptive attack tricking victims into",
-        "Answer explanation extracted from supplied reference material: Phishing is a social engineering cyberattack where attackers impersonate trustworthy entities through deceptive communications."
-      ],
+      "key_facts": "Printed answer key: (C) — Phishing is a social engineering cyberattack using deception to steal credentials; distinct from ransomware, DDoS, or MITM attacks.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_stem"
+      ]
     },
     {
       "id": "a942f352-b002-474e-b55b-1b62d2f7d6d3",

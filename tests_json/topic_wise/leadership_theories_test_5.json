@@ -236,12 +236,12 @@
     {
       "id": "d74bdf10-cf2d-4df8-aa64-93e2bae72f10",
       "created_at": "2026-10-26T00:00:00.000+00:00",
-      "question_hindi": "शैक्षणिक परियोजना प्रबंधन और प्रशासनिक नियोजन में, 'गैंट चार्ट' (Gantt Chart) का उपयोग मुख्य रूप से किस उद्देश्य के लिए किया जाता है?",
+      "question_hindi": "परियोजना प्रबंधन में क्रिटिकल पाथ मेथड (CPM) विद्यालय विकास अनुसूची में क्या पहचानता है?",
       "options_hindi": [
-        "शिक्षकों के व्यक्तिगत व्यक्तित्व लक्षणों और मनोवैज्ञानिक प्रवृत्तियों का मात्रात्मक मूल्यांकन करना",
-        "औपचारिक प्रशासनिक पदानुक्रम और संगठनात्मक रिपोर्टिंग शृंखला का चित्रात्मक निरूपण करना",
-        "परियोजना गतिविधियों का समय-निर्धारण करना और समय के सापेक्ष उनकी प्रगति की निगरानी करना",
-        "संस्थान के वार्षिक परिचालन व्यय का लेखापरीक्षण और वित्तीय घाटे की गणना करना"
+        "परिसर मरम्मत के लिए सबसे कम लागत वाला विक्रेता",
+        "वैकल्पिक बैठकों का सबसे छोटा क्रम",
+        "अवधि निर्धारित करने वाली सबसे लंबी निर्भर कार्य-श्रृंखला",
+        "भवन में कक्षाओं की कुल संख्या"
       ],
       "option_labels": [
         "A",
@@ -249,27 +249,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Leadership Theories",
+      "source": "Educational Project Management (CPM/PERT)",
       "subject": "Management",
       "language": "bilingual",
-      "question_english": "In educational project management and administrative planning, a 'Gantt Chart' is primarily utilized for:",
+      "question_english": "In project management, what does the Critical Path Method (CPM) identify in a school development schedule?",
       "options_english": [
-        "Quantitatively evaluating individual teacher personality traits and psychological tendencies",
-        "Graphically representing the formal administrative hierarchy and organizational reporting channels",
-        "Scheduling project tasks and tracking activity milestones against a chronological timeline",
-        "Auditing institutional operational expenditure and calculating the annual fiscal deficit"
+        "The lowest-cost vendor for campus repairs",
+        "The shortest sequence of optional meetings",
+        "The longest dependent task chain setting duration",
+        "The total number of classrooms in a building"
       ],
       "correct_answer": "c",
-      "explanation_english": "Developed by Henry Gantt in the 1910s, a Gantt Chart is a fundamental project management tool that visually illustrates a project schedule using horizontal bar charts. It plots activities, task durations, start and completion dates, dependencies, and ongoing progress along a horizontal time axis. In educational management, Gantt charts enable administrators and principals to plan institutional initiatives (such as accreditation preparation, infrastructural expansions, or annual examinations), allocate resources efficiently, and monitor execution milestones against deadlines to prevent operational delays.\n- Option A is incorrect because teacher personality traits and behavioral tendencies are assessed using psychometric inventories, behavioral rubrics, or observational rating scales.\n- Option B is incorrect because mapping the administrative reporting chain and leadership hierarchy is the function of an organizational chart (organogram).\n- Option D is incorrect because auditing institutional expenditures and determining budget deficits are handled through financial auditing ledgers, balance sheets, and fiscal budget reports.",
-      "explanation_hindi": "हेनरी गैंट द्वारा 1910 के दशक में विकसित 'गैंट चार्ट' परियोजना प्रबंधन का एक प्रमुख दृश्य साधन है। यह एक क्षैतिज बार चार्ट के माध्यम से किसी परियोजना की विभिन्न गतिविधियों, उनके प्रारंभ और समापन की तिथियों, कार्य अवधियों तथा समय के सापेक्ष वर्तमान प्रगति को प्रदर्शित करता है। शैक्षणिक प्रबंधन में, प्रधानाचार्य और प्रशासक इसका उपयोग नए शैक्षणिक सत्र की शुरुआत, परीक्षा संचालन, विद्यालय मान्यता और बुनियादी ढांचा विकास जैसी समयबद्ध परियोजनाओं की योजना बनाने, समन्वय करने और निगरानी करने के लिए करते हैं।\n- विकल्प (A) गलत है क्योंकि शिक्षकों के व्यक्तित्व लक्षणों का मूल्यांकन मनोवैज्ञानिक परीक्षणों और व्यवहार रेटिंग पैमानों द्वारा किया जाता है।\n- विकल्प (B) गलत है क्योंकि प्रशासनिक रिपोर्टिंग शृंखला और नेतृत्व पदानुक्रम को दर्शाने के लिए संगठनात्मक चार्ट (ऑर्गेनोग्राम) का उपयोग किया जाता है।\n- विकल्प (D) गलत है क्योंकि परिचालन व्यय और वित्तीय घाटे का विश्लेषण वित्तीय विवरणियों, बैलेंस शीट और बजट लेखापरीक्षा द्वारा किया जाता है।",
+      "explanation_english": "The Critical Path is the longest sequence of dependent activities in a project network; it determines the minimum total completion time. Option (C) is correct.",
+      "explanation_hindi": "क्रिटिकल पाथ निर्भर गतिविधियों की सबसे लंबी श्रृंखला होती है जो परियोजना की न्यूनतम पूर्णता अवधि निर्धारित करती है। सही उत्तर (c) है।",
       "topic": "Leadership Theories",
       "difficulty": "easy",
-      "key_facts": [
-        "Printed answer key: (C) Project scheduling and tracking activity progress against time.",
-        "Answer explanation extracted from supplied reference material: A Gantt Chart is a visual project management tool used to schedule, coordinate, and track tasks over a specified timeline. It displays start dates, durations, dependencies, and completion status for various project activities. In educational management, Gantt charts help administrators plan institutional projects, monitor operational progress, and ensure timely completion of strategic objectives."
-      ],
+      "key_facts": "Printed answer key: (C) — Critical Path is the longest dependent sequence determining total duration.",
       "ai_processed": true,
-      "processed_at": "2026-10-26T00:00:00.000+00:00"
+      "processed_at": "2026-10-26T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file"
+      ]
     },
     {
       "id": "54a92769-2477-48b9-8f08-d4b7b4929d2d",

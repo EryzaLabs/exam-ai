@@ -670,12 +670,12 @@
     {
       "id": "7cc37b84-b8b4-4227-9ec1-93d91775bd55",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नीचे दिए गए दो कथन हैं: एक को \"असर्शन (A)\" और दूसरे को \"कारण (R)\" के रूप में लेबल किया गया है।\nअसर्शन (A): मातृत्व लाभ, जिसमें प्रसव शुल्क शामिल हैं, सीजीएचएस और सीएस (एमए) नियमों के तहत विशेष सीमाओं के अधीन स्वीकार्य हैं।",
+      "question_hindi": "नीचे दो कथन दिए गए हैं: एक को \"अभिकथन (A)\" और दूसरे को \"कारण (R)\" के रूप में लेबल किया गया है।\nअभिकथन (A): मातृत्व लाभ, जिसमें प्रसव शुल्क शामिल हैं, सीजीएचएस और सीएस (एमए) नियमों के तहत विशिष्ट सीमाओं के अधीन स्वीकार्य हैं।",
       "options_hindi": [
-        "विकल्प D",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प A"
+        "अभिकथन (A) गलत है लेकिन कारण (R) सही है",
+        "अभिकथन (A) और कारण (R) दोनों सही हैं लेकिन कारण (R) सही व्याख्या नहीं है",
+        "अभिकथन (A) सही है लेकिन कारण (R) गलत है",
+        "अभिकथन (A) और कारण (R) दोनों सही हैं और कारण (R) सही व्याख्या है"
       ],
       "option_labels": [
         "A",
@@ -683,7 +683,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Medical Attendance Rules CGHS",
+      "source": "CGHS Rules / CS(MA) Rules, Ministry of Health & Family Welfare",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): Maternity benefits, including confinement charges, are admissible under the CGHS and CS(MA) Rules subject to specific limits.",
@@ -694,17 +694,17 @@
         "Both A and R are true and R is the correct"
       ],
       "correct_answer": "d",
-      "explanation_english": "Maternity benefits, including confinement and surgical delivery charges, are fully reimbursable under central health rules as essential healthcare. However, financial provisions restrict these benefits to a maximum of two surviving children, promoting family planning norms while supporting essential maternal healthcare requirements for government servants.",
-      "explanation_hindi": "सही उत्तर (d) है। मातृत्व लाभ, जिसमें प्रसव और शल्य प्रसव शुल्क शामिल हैं, केंद्रीय स्वास्थ्य नियमों के तहत आवश्यक स्वास्थ्य देखभाल के रूप में पूरी तरह से पुनर्भुगतान योग्य हैं। हालाँकि, वित्तीय प्रावधान इन लाभों को अधिकतम दो जीवित बच्चों तक सीमित करते हैं, जो परिवार नियोजन मानदंडों को बढ़ावा देते हैं और सरकारी कर्मचारियों के लिए आवश्यक मातृ स्वास्थ्य देखभाल आवश्यकताओं का समर्थन करते हैं।",
+      "explanation_english": "Option (d) is correct. Maternity benefits including confinement and surgical delivery charges are fully reimbursable under CGHS and CS(MA) Rules as essential healthcare. The Reason (R) correctly explains that financial provisions restrict these benefits to a maximum of two surviving children to promote family planning norms, which is the specific limit referred to in Assertion (A).",
+      "explanation_hindi": "विकल्प (d) सही है। मातृत्व लाभ, जिसमें प्रसव और सर्जिकल डिलीवरी शुल्क शामिल हैं, आवश्यक स्वास्थ्य देखभाल के रूप में सीजीएचएस और सीएस (एमए) नियमों के तहत पूरी तरह से प्रतिपूर्ति योग्य हैं। कारण (R) सही ढंग से बताता है कि वित्तीय प्रावधान इन लाभों को अधिकतम दो जीवित बच्चों तक सीमित करते हैं ताकि परिवार नियोजन मानदंडों को बढ़ावा दिया जा सके, जो अभिकथन (A) में उल्लिखित विशिष्ट सीमा है। सही उत्तर (d) है।",
       "topic": "Medical Attendance Rules CGHS",
       "difficulty": "medium",
-      "key_facts": [
-        "Maternity benefits are subject to specific limits.",
-        "Reimbursement is available for up to two surviving children.",
-        "Printed answer key: (D) Both A and R are true and R is the correct"
-      ],
+      "key_facts": "Printed answer key: (D) — Maternity benefits admissible under CGHS/CS(MA) Rules; restricted to two surviving children as per family planning norms.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "f48488e2-459e-4fe6-8087-cd6b373db7e2",

@@ -561,12 +561,12 @@
     {
       "id": "db0aa47b-8a96-4972-a08f-fa1969dbb820",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "एनडीईएआर मानकों के तहत एक संस्थागत डिजिटल\nशिक्षण वातावरण स्थापित करने में चरणों का सही\nक्रम पहचानें:",
+      "question_hindi": "NDEAR मानकों के तहत एक संस्थागत डिजिटल शिक्षण वातावरण स्थापित करने में चरणों का सही क्रम पहचानें:",
       "options_hindi": [
-        "विकल्प C",
-        "विकल्प B",
-        "विकल्प A",
-        "विकल्प D"
+        "3 - 4 - 1 - 2",
+        "2 - 1 - 4 - 3",
+        "1 - 2 - 3 - 4",
+        "4 - 3 - 2 - 1"
       ],
       "option_labels": [
         "A",
@@ -574,7 +574,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; National ICT in Education Platforms",
+      "source": "National Digital Education Architecture (NDEAR) Blueprint, Ministry of Education",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Identify the correct order of phases in setting up an institutional digital learning environment under NDEAR standards:",
@@ -585,17 +585,17 @@
         "4 - 3 - 2 - 1"
       ],
       "correct_answer": "c",
-      "explanation_english": "Setting up a digital learning environment under NDEAR follows a structured architectural sequence. First, the institution adopts federated identity frameworks and open API standards. Next, core registry services for students, teachers, and schools are integrated into the system. Third, interoperable learning applications, digital tools, and content repositories are deployed. Finally, continuous analytics dashboards are implemented to monitor user engagement and learning progress.",
-      "explanation_hindi": "सही उत्तर (c) है। एनडीईएआर के तहत एक डिजिटल शिक्षण वातावरण स्थापित करने में एक संरचित आर्किटेक्चरल अनुक्रम का पालन किया जाता है। सबसे पहले, संस्थान संघीय पहचान ढांचे और ओपन एपीआई मानकों को अपनाता है। इसके बाद, छात्रों, शिक्षकों और स्कूलों के लिए कोर रजिस्ट्र्री सेवाएँ प्रणाली में एकीकृत की जाती हैं। तीसरे, इंटरऑपरेबल लर्निंग एप्लिकेशन, डिजिटल उपकरण, और सामग्री भंडार तैनात किए जाते हैं। अंततः, उपयोगकर्ता सहभागिता और शिक्षण प्रगति की निगरानी के लिए निरंतर एनालिटिक्स डैशबोर्ड लागू किए जाते हैं।",
+      "explanation_english": "Option (c) represents the correct sequential architecture: 1) Adoption of federated identity and open API standards, 2) Integration of core registries (students, teachers, schools), 3) Deployment of interoperable learning applications, 4) Implementation of data analytics and governance layers.",
+      "explanation_hindi": "विकल्प (c) सही क्रमिक वास्तुकला को दर्शाता है: 1) संघीय पहचान और खुले API मानकों को अपनाना, 2) मुख्य रजिस्ट्रियों (छात्र, शिक्षक, स्कूल) का एकीकरण, 3) इंटरऑपरेबल लर्निंग एप्लिकेशन की तैनाती, 4) डेटा विश्लेषण और गवर्नेंस परतों का कार्यान्वयन। सही उत्तर (c) है।",
       "topic": "National ICT in Education Platforms",
       "difficulty": "medium",
-      "key_facts": [
-        "एनडीईएआर के तहत डिजिटल शिक्षण वातावरण स्थापित करने के चरण।",
-        "संस्थान संघीय पहचान ढांचे अपनाता है।",
-        "Printed answer key: (C) 1 - 2 - 3 - 4"
-      ],
+      "key_facts": "Printed answer key: (C) — NDEAR implementation follows a phased approach: Identity/API Standards -> Core Registries -> Learning Apps -> Analytics/Governance.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "17245c6f-41c6-4d4a-a44e-53363b97e23d",

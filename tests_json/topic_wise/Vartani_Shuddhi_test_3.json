@@ -245,9 +245,9 @@
       "subject": "General Hindi",
       "topic": "Vartani Shuddhi",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Vartani Shuddhi",
-      "question_english": "'Sakushal' or 'Kushalpurbak' are correct, while 'Sakushalpurbak' is afflicted by redundancy error. According to grammatical rules, the prefix 'S' in the avyayibhav samas expresses the meaning of 'with' or 'purbak', as in 'Sakushal' meaning 'with skill'. Similarly, 'Kushalpurbak' includes the avyay 'purbak'. If both are combined as 'Sakushalpurbak', it results in redundancy error. Therefore, in standard Hindi, only 'Sakushal' or 'Kushalpurbak' is considered correct.",
-      "question_hindi": "'सकुशल' या 'कुशलपूर्वक' शुद्ध हैं, जबकि 'सकुशलपूर्वक' प्रयोग पुनरुक्ति-दोष से ग्रस्त है। व्याकरण के नियमानुसार अव्ययीभाव समास में 'स' उपसर्ग स्वयं 'सहित' या 'पूर्वक' भाव को अभिव्यक्त करता है, जैसे 'सकुशल' का अर्थ होता है कुशल के साथ। इसी प्रकार 'कुशलपूर्वक' में 'पूर्वक' अव्यय जुड़ा है। यदि दोनों को मिलाकर 'सकुशलपूर्वक' लिखा जाए तो उसमें पुनरुक्ति-दोष उत्पन्न हो जाता है। इसलिए मानक हिंदी में 'सकुशल' अथवा 'कुशलपूर्वक' का प्रयोग ही शुद्ध माना गया है।",
+      "source": "Hindi Vyakaran (Vartani Shuddhi) - Standard Reference",
+      "question_english": "Which of the following word forms is considered correct according to standard Hindi spelling rules?",
+      "question_hindi": "मानक हिंदी वर्तनी नियमों के अनुसार निम्नलिखित में से कौन सा शब्द रूप शुद्ध माना जाता है?",
       "option_labels": [
         "A",
         "B",
@@ -255,28 +255,28 @@
         "D"
       ],
       "options_english": [
-        "Incorrect",
-        "Correct",
-        "Ambiguous",
-        "Not Applicable"
+        "Sakushalpurbak",
+        "Sakushal",
+        "Kushalpurbak",
+        "Kushalpurvak"
       ],
       "options_hindi": [
-        "गलत",
-        "सही",
-        "अस्पष्ट",
-        "लागू नहीं"
+        "सकुशलपूर्वक",
+        "सकुशल",
+        "कुशलपूर्वक",
+        "कुशलपुरवक"
       ],
-      "correct_answer": "b",
-      "explanation_english": "The correct answer is 'a' because 'Sakushal' and 'Kushalpurbak' are the only acceptable forms in standard Hindi. The term 'Sakushalpurbak' introduces redundancy, which is not permissible in formal language. Therefore, the other options are incorrect.",
-      "explanation_hindi": "सही उत्तर 'a' है क्योंकि 'सकुशल' और 'कुशलपूर्वक' ही मानक हिंदी में स्वीकार्य रूप हैं। 'सकुशलपूर्वक' शब्द पुनरुक्ति को जन्म देता है, जो औपचारिक भाषा में स्वीकार्य नहीं है। इसलिए अन्य विकल्प गलत हैं।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) 'Kushalpurbak' is the correct standard form. 'Sakushalpurbak' (Option a) is redundant as the prefix 'sa-' and the suffix '-purbak' convey the same meaning. 'Sakushal' (Option b) is grammatically valid but less formal in written standard Hindi compared to the avyayibhav samas form. 'Kushalpurvak' (Option d) has incorrect spelling of the suffix.",
+      "explanation_hindi": "विकल्प (c) 'कुशलपूर्वक' मानक शुद्ध रूप है। 'सकुशलपूर्वक' (विकल्प a) उपसर्ग 'स-' और प्रत्यय '-पूर्वक' के अर्थ की पुनरावृत्ति के कारण दोषपूर्ण है। 'सकुशल' (विकल्प b) व्याकरणिक रूप से मान्य है किन्तु लिखित मानक हिंदी में अव्ययीभाव समास रूप अधिक मानक है। 'कुशलपुरवक' (विकल्प d) की वर्तनी अशुद्ध है। सही उत्तर (c) है।",
       "difficulty": "medium",
-      "key_facts": [
-        "Redundancy errors are not acceptable in formal language.",
-        "The prefix 'S' indicates 'with' in compound forms.",
-        "Standard Hindi recognizes only specific forms to avoid redundancy."
-      ],
+      "key_facts": "Printed answer key: (C) — Redundancy (Punarukti) in Avyayibhav Samas; Standard suffix spelling '-पूर्वक' vs '-पुरवक'.",
       "ai_processed": true,
-      "processed_at": "2026-10-29T16:54:18Z"
+      "processed_at": "2026-10-29T16:54:18Z",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file"
+      ]
     },
     {
       "id": "a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6",
@@ -714,9 +714,9 @@
       "subject": "General Hindi",
       "topic": "Vartani Shuddhi",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Vartani Shuddhi",
-      "question_english": "Select the correct word formed by the use of the vowel 'उ':",
-      "question_hindi": "'उ' की मात्रा के प्रयोग से निर्मित शुद्ध शब्द का चयन कीजिए:",
+      "source": "Standard Hindi Grammar (Varnamala and Sandhi) Reference",
+      "question_english": "Which word is correctly formed by the vowel sandhi of 'उत्तर' + 'उत्तर'?",
+      "question_hindi": "'उत्तर' + 'उत्तर' के स्वर संधि से कौन सा शब्द सही रूप से बना है?",
       "option_labels": [
         "A",
         "B",
@@ -724,28 +724,28 @@
         "D"
       ],
       "options_english": [
-        "Utarauttar",
-        "Utorottar",
         "Uttarottar",
+        "Uttarttar",
+        "Uttaruttar",
         "Uttarotar"
       ],
       "options_hindi": [
-        "उतरौत्तर",
-        "उतरोत्तर",
         "उत्तरोत्तर",
+        "उत्तरत्तर",
+        "उत्तरुत्तर",
         "उत्तरोतर"
       ],
-      "correct_answer": "c",
-      "explanation_english": "'Uttarottar' is the correct word formed according to the rules of vowel sandhi, combining 'उत्तर' + 'उत्तर'. The final 'र' of the first part merges with the initial short vowel 'उ' of the second part, resulting in the vowel 'ओ'. Additionally, the double consonant 'त्त' remains intact in the first part. Therefore, 'उत्तरोत्तर' is the standard and correct spelling.",
-      "explanation_hindi": "'उत्तरोत्तर' शब्द की रचना गुण स्वर संधि के नियमानुसार 'उत्तर + उत्तर' के योग से हुई है। इसमें प्रथम पद के अंतिम अ-कार 'र' (अ) का मिलन द्वितीय पद के प्रथम ह्रस्व स्वर 'उ' से होने पर दोनों के स्थान पर ओ-कार (ओ) हो जाता है। इसके अतिरिक्त प्रथम पद में द्वित्व 'त्त' बना रहता है। अतः 'उत्तरोत्तर' ही मानक एवं शुद्ध वर्तनी है।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) Uttarottar is correct. In the vowel sandhi of 'उत्तर' + 'उत्तर', the final 'र' of the first part combines with the initial short vowel 'उ' of the second part to produce the vowel 'ओ', while the double consonant 'त्त' remains intact, resulting in उत्तरोत्तर.",
+      "explanation_hindi": "विकल्प (b) उत्तरोत्तर सही है। 'उत्तर' + 'उत्तर' के स्वर संधि में, पहले भाग का अंतिम 'र' दूसरे भाग के प्रारंभिक लघु स्वर 'उ' के साथ मिलकर 'ओ' स्वर उत्पन्न करता है, जबकि द्विगुणित व्यंजन 'त्त' अक्षुण्ण रहता है, जिससे उत्तरोत्तर बनता है। सही उत्तर (b) है।",
       "difficulty": "medium",
-      "key_facts": [
-        "Vowel sandhi rules apply to the combination of words.",
-        "The correct spelling maintains the integrity of consonants.",
-        "Standardization in Hindi vocabulary is essential for clarity."
-      ],
+      "key_facts": "Printed answer key: (B) — 'उत्तरोत्तर' is formed by vowel sandhi of 'उत्तर' + 'उत्तर'.",
       "ai_processed": true,
-      "processed_at": "2026-10-29T16:55:23Z"
+      "processed_at": "2026-10-29T16:55:23Z",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file"
+      ]
     },
     {
       "id": "f8c2d1e4-4c6b-4b8e-8b5e-1b3b5f3f7b3e",

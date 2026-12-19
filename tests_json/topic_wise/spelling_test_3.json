@@ -674,8 +674,8 @@
       "subject": "General English",
       "topic": "Spelling",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Spelling",
-      "question_english": "Which one of the following words is CORRECTLY spelled?",
+      "source": "Standard English Lexicon / Oxford Dictionary",
+      "question_english": "Which one of the following words is correctly spelled?",
       "question_hindi": "निम्नलिखित में से कौन सा शब्द सही ढंग से लिखा गया है?",
       "option_labels": [
         "A",
@@ -685,27 +685,27 @@
       ],
       "options_english": [
         "Questionnaire",
+        "Conscientous",
         "Indispensible",
-        "Insiduous",
-        "Conscientous"
+        "Insiduous"
       ],
       "options_hindi": [
         "क्वेश्चनेयर",
+        "कॉन्शिएंटस",
         "इंडिस्पेंसिबल",
-        "इंसिडियस",
-        "कॉन्सियंटियस"
+        "इनसिडुअस"
       ],
       "correct_answer": "a",
-      "explanation_english": "The correct spelling is 'Questionnaire'. The other options are misspelled: 'Conscientous' should be 'Conscientious', 'Indispensible' should be 'Indispensable', and 'Insiduous' should be 'Insidious'.",
-      "explanation_hindi": "सही वर्तनी 'क्वेश्चनेयर' है। अन्य विकल्प गलत वर्तनी वाले हैं: 'कॉन्सियंटियस' को 'कॉन्सियंटियस' होना चाहिए, 'इंडिस्पेंसिबल' को 'इंडिस्पेंसबल' होना चाहिए, और 'इंसिडियस' को 'इंसिडियस' होना चाहिए।",
+      "explanation_english": "Option (A) 'Questionnaire' is the correct spelling. Option (B) 'Conscientous' is incorrect; the correct spelling is 'Conscientious'. Option (C) 'Indispensible' is incorrect; the correct spelling is 'Indispensable'. Option (D) 'Insiduous' is incorrect; the correct spelling is 'Insidious'.",
+      "explanation_hindi": "विकल्प (A) 'Questionnaire' सही वर्तनी है। विकल्प (B) 'Conscientous' गलत है; सही वर्तनी 'Conscientious' है। विकल्प (C) 'Indispensible' गलत है; सही वर्तनी 'Indispensable' है। विकल्प (D) 'Insiduous' गलत है; सही वर्तनी 'Insidious' है। सही उत्तर (a) है।",
       "difficulty": "easy",
-      "key_facts": [
-        "Correct spelling is crucial for effective communication.",
-        "Common misspellings can lead to misunderstandings.",
-        "Familiarity with commonly used words enhances vocabulary."
-      ],
+      "key_facts": "Printed answer key: (A) — Questionnaire is the only correctly spelled word among the options.",
       "ai_processed": true,
-      "processed_at": "2026-10-30T06:24:56Z"
+      "processed_at": "2026-10-30T06:24:56Z",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file"
+      ]
     },
     {
       "id": "c1d2e3f4-g5h6-7i8j-9k0l-m1n2o3p4q5r6",

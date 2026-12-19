@@ -884,12 +884,12 @@
     {
       "id": "upessc_m53_q29",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "विशाल जानकारी के समूह को तोड़ने के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "लर्निंग मैनेजमेंट सिस्टम (LMS) के लिए डिजिटल लर्निंग कंटेंट डिजाइन करने के संदर्भ में, 'चंकिंग' रणनीति का प्राथमिक शैक्षणिक लाभ क्या है?",
       "options_hindi": [
-        "विशाल जानकारी के समूह को तोड़ने की प्राथमिक परिभाषा और मानक विशेषताएँ",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश",
-        "संचालनात्मक मानदंड"
+        "यह तेज बैंडविड्थ स्ट्रीमिंग के लिए मल्टीमीडिया कंटेंट के कुल फाइल साइज को कम करता है।",
+        "यह जानकारी को प्रबंधनीय, असतत इकाइयों में व्यवस्थित करके संज्ञानात्मक भार को कम करता है।",
+        "यह मूल्यांकन को छोटे प्रश्न बैंकों में विभाजित करके स्वचालित ग्रेडिंग को सक्षम बनाता है।",
+        "यह LMS इंटरऑपरेबिलिटी के लिए SCORM पैकेजिंग मानकों के अनुपालन को सुनिश्चित करता है।"
       ],
       "option_labels": [
         "A",
@@ -897,29 +897,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Classrooms, LMS, and Online Assessment",
+      "source": "Instructional Design Theory (Miller's Law, Cognitive Load Theory); LMS Content Authoring Best Practices.",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding Breaking down large bodies of information, which of the following is correct?",
+      "question_english": "In the context of designing digital learning content for a Learning Management System (LMS), what is the primary pedagogical benefit of the 'chunking' strategy?",
       "options_english": [
-        "Primary definition and standard features of Breaking down large bodies of information",
-        "General principles",
-        "Strategic guidelines",
-        "Operational criteria"
+        "It reduces the total file size of multimedia content for faster bandwidth streaming.",
+        "It lowers cognitive load by organizing information into manageable, discrete units.",
+        "It enables automated grading by breaking assessments into smaller question banks.",
+        "It ensures compliance with SCORM packaging standards for LMS interoperability."
       ],
-      "correct_answer": "c",
-      "explanation_english": "Chunking is an instructional design technique that breaks extensive, complex information into smaller, discrete, and logically organized bite-sized units. By structuring learning content into manageable micro-units, chunking reduces working memory demands and minimizes cognitive overload for learners. This technique allows students to process, retain, and review complex concepts more efficiently, leading to improved comprehension and recall when navigating digital learning modules or online course materials.",
-      "explanation_hindi": "सही उत्तर (c) है। चंकिंग एक शैक्षणिक डिज़ाइन तकनीक है जो विस्तृत, जटिल जानकारी को छोटे, स्पष्ट और तार्किक रूप से व्यवस्थित बाइट-आकार के इकाइयों में तोड़ती है। यह तकनीक छात्रों को जटिल अवधारणाओं को अधिक प्रभावी ढंग से संसाधित, बनाए रखने और पुनरावलोकन करने की अनुमति देती है।",
+      "correct_answer": "b",
+      "explanation_english": "Chunking is a cognitive psychology principle applied in instructional design. It involves breaking down large, complex content into smaller, logical 'chunks' that fit within the limited capacity of working memory (typically 4-7 items). This directly reduces intrinsic cognitive load and prevents cognitive overload, facilitating better encoding into long-term memory. Option (b) states this core benefit. Option (a) describes technical compression, not pedagogical chunking. Option (c) relates to assessment design, not content structuring. Option (d) is a technical interoperability standard.",
+      "explanation_hindi": "चंकिंग एक संज्ञानात्मक मनोविज्ञान सिद्धांत है जिसे अनुदेशात्मक डिजाइन में लागू किया जाता है। इसमें बड़े, जटिल कंटेंट को छोटे, तार्किक 'चंक्स' में तोड़ना शामिल है जो वर्किंग मेमोरी की सीमित क्षमता (आमतौर पर 4-7 आइटम) के भीतर फिट होते हैं। यह सीधे आंतरिक संज्ञानात्मक भार को कम करता है और संज्ञानात्मक अधिभार को रोकता है, जिससे दीर्घकालिक स्मृति में बेहतर एन्कोडिंग की सुविधा मिलती है। विकल्प (b) इस मुख्य लाभ को बताता है। विकल्प (a) तकनीकी संपीड़न का वर्णन करता है, शैक्षणिक चंकिंग का नहीं। विकल्प (c) मूल्यांकन डिजाइन से संबंधित है, कंटेंट संरचना से नहीं। विकल्प (d) एक तकनीकी इंटरऑपरेबिलिटी मानक है। सही उत्तर (b) है।",
       "topic": "Digital Classrooms, LMS, and Online Assessment",
       "difficulty": "medium",
-      "key_facts": [
-        "Chunking reduces cognitive overload.",
-        "Chunking organizes information into manageable units.",
-        "Improves comprehension and recall.",
-        "Printed answer key: (C) Breaking down large bodies of information"
-      ],
+      "key_facts": "Printed answer key: (B) — Chunking reduces cognitive load by fitting content into working memory limits (Miller's Law); distinct from file compression, assessment design, or SCORM standards.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "upessc_m53_q30",

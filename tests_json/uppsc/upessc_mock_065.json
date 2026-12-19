@@ -2798,12 +2798,12 @@
     {
       "id": "upessc_m65_q89",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "रुपये 25,000/ सामान्य वित्तीय नियम 2017 के नियम 154 के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "सामान्य वित्तीय नियम 2017 के नियम 154 के अनुसार, प्रत्येक अवसर पर औपचारिक कोटेशन या निविदा आमंत्रित किए बिना सीधे खरीदे जा सकने वाले सामान का अधिकतम मूल्य क्या है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश"
+        "10,000 रुपये",
+        "15,000 रुपये",
+        "20,000 रुपये",
+        "25,000 रुपये"
       ],
       "option_labels": [
         "A",
@@ -2811,28 +2811,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; General Financial Rules GFR 2017",
+      "source": "General Financial Rules 2017, Rule 154",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding Rs. 25,000/Rule 154 of the General Financial Rules 2017, which of the following is correct?",
+      "question_english": "According to Rule 154 of the General Financial Rules 2017, what is the maximum value of goods that can be purchased directly without inviting formal quotations or tenders on each occasion?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "Operational criteria",
-        "General principles",
-        "Strategic guidelines"
+        "Rs. 10,000",
+        "Rs. 15,000",
+        "Rs. 20,000",
+        "Rs. 25,000"
       ],
-      "correct_answer": "c",
-      "explanation_english": "The correct option is 'General principles'. Rule 154 permits the direct purchase of goods valued up to twenty-five thousand rupees on each occasion without inviting formal quotations or tenders. This relaxation applies provided the competent authority certifies in writing that the procured goods meet requisite quality standards, suit departmental requirements, and were purchased at a reasonable market price.",
-      "explanation_hindi": "सही उत्तर (c) है। नियम 154 प्रत्येक अवसर पर पच्चीस हजार रुपये तक के मूल्य के सामानों की सीधी खरीद की अनुमति देता है बिना औपचारिक निविदाएँ या कोटेशन आमंत्रित किए। यह छूट तब लागू होती है जब सक्षम प्राधिकारी लिखित में प्रमाणित करता है कि खरीदे गए सामान आवश्यक गुणवत्ता मानकों को पूरा करते हैं, विभागीय आवश्यकताओं के अनुकूल हैं, और उचित बाजार मूल्य पर खरीदे गए हैं।",
+      "correct_answer": "d",
+      "explanation_english": "Rule 154 of GFR 2017 permits direct purchase of goods up to Rs. 25,000 on each occasion without inviting quotations or tenders, provided the competent authority certifies the quality and reasonableness of the rate. Option (d) states the correct monetary limit.",
+      "explanation_hindi": "GFR 2017 का नियम 154, प्रत्येक अवसर पर 25,000 रुपये तक के सामान की सीधी खरीद की अनुमति देता है, बशर्ते सक्षम प्राधिकारी गुणवत्ता और दर की उचितता प्रमाणित करे। विकल्प (d) सही मौद्रिक सीमा बताता है। सही उत्तर (d) है।",
       "topic": "General Financial Rules GFR 2017",
       "difficulty": "easy",
-      "key_facts": [
-        "Rule 154 allows direct purchases up to Rs. 25,000.",
-        "No formal quotations are needed for such purchases.",
-        "Printed answer key: (C) Rs. 25,000/Rule 154 of the General Financial Rules 2017"
-      ],
+      "key_facts": "Printed answer key: (D) — GFR 2017 Rule 154: Direct purchase limit without quotation/tender is Rs. 25,000 per occasion.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "upessc_m65_q90",

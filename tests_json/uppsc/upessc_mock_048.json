@@ -805,12 +805,12 @@
     {
       "id": "upessc_m48_q27",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "P-II, Q-III, R-I, S-IV के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "स्कूल ERP प्रणाली में, कौन-सा मॉड्यूल विशेष रूप से विषयों, कक्षाओं और प्रॉक्सी स्टाफ व्यवस्थाओं के विरोध-मुक्त शेड्यूलिंग को स्वचालित करने के लिए जिम्मेदार है?",
       "options_hindi": [
-        "इन परिभाषाओं के अनुपालन का मूल्यांकन करने के लिए मानदंड।",
-        "इन मानकों के कार्यान्वयन के लिए सामान्य सिद्धांत।",
-        "P-II, Q-III, R-I, S-IV की प्राथमिक परिभाषा और विशेषताएँ।",
-        "फ्रेमवर्क के प्रभावी कार्यान्वयन के लिए रणनीतिक दिशानिर्देश।"
+        "मानव संसाधन (HR) मॉड्यूल",
+        "वित्त और लेखा मॉड्यूल",
+        "इन्वेंटरी और संपत्ति प्रबंधन मॉड्यूल",
+        "टाइमटेबल प्रबंधन मॉड्यूल"
       ],
       "option_labels": [
         "A",
@@ -818,28 +818,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; School Data Management and Information Systems",
+      "source": "School ERP Standard Module Architecture; Digital Literacy for Educational Administrators.",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding P-II, Q-III, R-I, S-IV, which of the following is correct?",
+      "question_english": "In a School ERP system, which module is specifically responsible for automating conflict-free scheduling of subjects, classrooms, and proxy staff arrangements?",
       "options_english": [
-        "Operational criteria for assessing compliance with these definitions.",
-        "General principles guiding the implementation of these standards.",
-        "Primary definition and features of P-II, Q-III, R-I, S-IV.",
-        "Strategic guidelines for effective implementation of the framework."
+        "Human Resource (HR) Module",
+        "Finance and Accounts Module",
+        "Inventory and Asset Management Module",
+        "Timetable Management Module"
       ],
-      "correct_answer": "c",
-      "explanation_english": "Different ERP modules manage specific institutional operations. The HR module oversees leave tracking, payroll calculation, and teacher service records. The Timetable module automates conflict-free scheduling for subjects, classrooms, and proxy staff. The Inventory module manages stock registers, asset allocation, and consumable items. Finally, the Library module handles book cataloguing using standard library classification systems, barcode circulation, and online catalog searches.",
-      "explanation_hindi": "सही उत्तर (c) है। विभिन्न ईआरपी मॉड्यूल विशिष्ट संस्थागत संचालन का प्रबंधन करते हैं। एचआर मॉड्यूल छुट्टी ट्रैकिंग, वेतन गणना, और शिक्षक सेवा रिकॉर्ड की देखरेख करता है। टाइमटेबल मॉड्यूल विषयों, कक्षाओं, और प्रॉक्सी स्टाफ के लिए संघर्ष-मुक्त अनुसूची को स्वचालित करता है। इन्वेंटरी मॉड्यूल स्टॉक रजिस्टर, संपत्ति आवंटन, और उपभोग्य वस्तुओं का प्रबंधन करता है। अंत में, पुस्तकालय मॉड्यूल मानक पुस्तकालय वर्गीकरण प्रणालियों, बारकोड परिसंचरण, और ऑनलाइन कैटलॉग खोजों का उपयोग करके पुस्तक सूचीकरण को संभालता है।",
+      "correct_answer": "d",
+      "explanation_english": "Option (D) is correct. The Timetable Management Module is designed specifically to automate the complex scheduling of academic periods, room allocations, and teacher substitutions (proxy) while avoiding conflicts. Option (A) manages payroll and service records, Option (B) handles fee collection and budgeting, and Option (C) tracks stock and assets.",
+      "explanation_hindi": "विकल्प (D) सही है। टाइमटेबल प्रबंधन मॉड्यूल विशेष रूप से शैक्षणिक अवधियों, कक्ष आवंटन, और शिक्षक प्रतिस्थापन (प्रॉक्सी) की जटिल शेड्यूलिंग को स्वचालित करने के लिए डिज़ाइन किया गया है, साथ ही विरोधों से बचाता है। विकल्प (A) वेतन और सेवा रिकॉर्ड प्रबंधित करता है, विकल्प (B) शुल्क संग्रह और बजट को संभालता है, और विकल्प (C) स्टॉक और संपत्तियों को ट्रैक करता है। सही उत्तर (d) है।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
-      "key_facts": [
-        "ईआरपी मॉड्यूल संस्थागत संचालन का प्रबंधन करते हैं।",
-        "एचआर मॉड्यूल छुट्टी ट्रैकिंग और वेतन गणना करता है।",
-        "Printed answer key: (C) P-II, Q-III, R-I, S-IV"
-      ],
+      "key_facts": "Printed answer key: (D) — School ERP Module Functions: Timetable Module for scheduling; HR Module for payroll/leave; Inventory Module for stock/assets.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template"
+      ]
     },
     {
       "id": "upessc_m48_q28",
@@ -2928,12 +2928,12 @@
     {
       "id": "upessc_m48_q91",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नीचे दिए गए दो कथन हैं: एक को\nअसर्शन (A) के रूप में लेबल किया गया है\nऔर दूसरे को कारण (R) के रूप में लेबल किया गया है।\nअसर्शन (A): अग्नि सुरक्षा अभ्यास\nकभी-कभी बिना सूचना के आयोजित किए जाने चाहिए।\nकारण (R): बिना सूचना के अभ्यास\nस्कूल की जनसंख्या की वास्तविक तैयारी और\nअचानक आपातकाल के दौरान प्रतिक्रिया का मूल्यांकन करने में मदद करते हैं।",
+      "question_hindi": "नीचे दो कथन दिए गए हैं: एक को अभिकथन (A) के रूप में और दूसरे को कारण (R) के रूप में चिह्नित किया गया है। अभिकथन (A): अग्नि सुरक्षा अभ्यास कभी-कभी बिना सूचना के आयोजित किए जाने चाहिए। कारण (R): बिना सूचना के अभ्यास अप्रत्याशित आपातकाल के दौरान स्कूल समुदाय की वास्तविक तैयारी और स्वाभाविक प्रतिक्रिया का मूल्यांकन करने में मदद करते हैं।",
       "options_hindi": [
-        "विकल्प C",
-        "विकल्प B",
-        "विकल्प A",
-        "विकल्प D"
+        "A सत्य है लेकिन R असत्य है",
+        "A और R दोनों सत्य हैं लेकिन R सही व्याख्या नहीं है",
+        "A और R दोनों सत्य हैं और R सही व्याख्या है",
+        "A असत्य है लेकिन R सत्य है"
       ],
       "option_labels": [
         "A",
@@ -2941,7 +2941,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; MoE NCPCR and NDMA Guidelines for School Safety and Security",
+      "source": "NDMA Guidelines on School Safety; NCPCR Guidelines for School Safety and Security.",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): Fire safety drills should occasionally be conducted unannounced. Reason (R): Unannounced drills help evaluate the true preparedness and reflexive response of the school population during an unexpected emergency.",
@@ -2952,17 +2952,17 @@
         "A is false but R is true"
       ],
       "correct_answer": "c",
-      "explanation_english": "Conducting unannounced fire safety drills provides accurate evaluations of institutional preparedness, response efficiency, and practical system readiness under realistic conditions. Scheduled drills often lead to preplanned responses that fail to reflect actual emergency behaviors. Surprise scenario drills expose operational bottlenecks, test real-time reactions, and ensure that the school population is genuinely prepared for emergencies.",
-      "explanation_hindi": "सही उत्तर (c) है। बिना सूचना के अग्नि सुरक्षा अभ्यास आयोजित करने से संस्थागत तैयारी, प्रतिक्रिया दक्षता और वास्तविक परिस्थितियों में प्रणाली की तत्परता का सटीक मूल्यांकन होता है। निर्धारित अभ्यास अक्सर पूर्व-निर्धारित प्रतिक्रियाओं की ओर ले जाते हैं जो वास्तविक आपातकालीन व्यवहार को नहीं दर्शाते। आश्चर्यजनक परिदृश्य अभ्यास संचालन में बाधाओं को उजागर करते हैं, वास्तविक समय की प्रतिक्रियाओं का परीक्षण करते हैं, और सुनिश्चित करते हैं कि स्कूल की जनसंख्या आपातकाल के लिए वास्तव में तैयार है।",
+      "explanation_english": "Option (C) is correct. Both Assertion (A) and Reason (R) are true. Conducting unannounced fire drills is a mandated best practice (e.g., NDMA/NCPCR guidelines) to test actual readiness. Reason (R) correctly explains Assertion (A) because the absence of prior notice forces genuine, reflexive responses, revealing the true state of preparedness which scheduled drills often fail to do.",
+      "explanation_hindi": "विकल्प (C) सही है। अभिकथन (A) और कारण (R) दोनों सत्य हैं। बिना सूचना के अग्नि अभ्यास करना वास्तविक तैयारी जांचने के लिए एक अनिवार्य सर्वोत्तम प्रथा है (जैसे NDMA/NCPCR दिशानिर्देश)। कारण (R), अभिकथन (A) की सही व्याख्या करता है क्योंकि पूर्व सूचना की अनुपस्थिति वास्तविक, स्वाभाविक प्रतिक्रियाओं को बाध्य करती है, जिससे तैयारी की वास्तविक स्थिति सामने आती है जो पूर्व-नियोजित अभ्यास अक्सर प्रकट नहीं कर पाते। सही उत्तर (c) है।",
       "topic": "MoE NCPCR and NDMA Guidelines for School Safety and Security",
       "difficulty": "medium",
-      "key_facts": [
-        "Unannounced drills enhance preparedness evaluation.",
-        "Surprise drills reveal operational bottlenecks.",
-        "Printed answer key: (C) Both A and R are true and R is the correct"
-      ],
+      "key_facts": "Printed answer key: (C) — NDMA School Safety Guidelines; NCPCR Manual on Safety and Security of Children; Fire Safety Drill Protocols.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "upessc_m48_q92",

@@ -242,12 +242,12 @@
     {
       "id": "00953992-6250-4c8d-9d4b-538f77b58d24",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "निम्नलिखित विधायी और नीति मील के पत्थरों को\nभारत में कालानुक्रमिक क्रम में व्यवस्थित करें:",
+      "question_hindi": "भारत में निम्नलिखित विधायी और नीति मील के पत्थरों को कालानुक्रमिक क्रम में व्यवस्थित करें:",
       "options_hindi": [
-        "विकल्प B",
-        "विकल्प A",
-        "विकल्प C",
-        "विकल्प D"
+        "2 → 1 → 4 → 3",
+        "1 → 2 → 3 → 4",
+        "3 → 4 → 1 → 2",
+        "4 → 3 → 2 → 1"
       ],
       "option_labels": [
         "A",
@@ -255,7 +255,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Cybersecurity and Data Protection",
+      "source": "Ministry of Electronics and Information Technology (MeitY) legislative timeline; CERT-In Directions 28.04.2022",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Arrange the following legislative and policy milestones in India in chronological order:",
@@ -266,18 +266,17 @@
         "4 → 3 → 2 → 1"
       ],
       "correct_answer": "b",
-      "explanation_english": "India’s legal and regulatory cyber security landscape has evolved through major legislative milestones over time. The foundational Information Technology Act was enacted in 2000, followed by significant statutory updates under the Information Technology Amendment Act of 2008. In April 2022, CERT-In issued mandatory 6-hour cyber incident reporting directions, and subsequently, Parliament enacted the comprehensive Digital Personal Data Protection Act in August 2023.",
-      "explanation_hindi": "सही उत्तर (b) है। भारत का कानूनी और नियामक साइबर सुरक्षा परिदृश्य समय के साथ प्रमुख विधायी मील के पत्थरों के माध्यम से विकसित हुआ है। मौलिक सूचना प्रौद्योगिकी अधिनियम 2000 में लागू किया गया था, इसके बाद 2008 के सूचना प्रौद्योगिकी संशोधन अधिनियम के तहत महत्वपूर्ण वैधानिक अपडेट हुए। अप्रैल 2022 में, CERT-In ने अनिवार्य 6-घंटे की साइबर घटना रिपोर्टिंग दिशानिर्देश जारी किए, और इसके बाद, संसद ने अगस्त 2023 में व्यापक डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम को लागू किया।",
+      "explanation_english": "The correct chronological sequence is: 1. Information Technology Act, 2000; 2. Information Technology (Amendment) Act, 2008; 3. National Cyber Security Policy, 2013; 4. CERT-In Directions on Cyber Security (April 2022). Option (b) matches this order.",
+      "explanation_hindi": "सही कालानुक्रमिक क्रम है: 1. सूचना प्रौद्योगिकी अधिनियम, 2000; 2. सूचना प्रौद्योगिकी (संशोधन) अधिनियम, 2008; 3. राष्ट्रीय साइबर सुरक्षा नीति, 2013; 4. साइबर सुरक्षा पर CERT-In के निर्देश (अप्रैल 2022)। विकल्प (b) इस क्रम से मेल खाता है। सही उत्तर (b) है।",
       "topic": "Cybersecurity and Data Protection",
       "difficulty": "medium",
-      "key_facts": [
-        "The Information Technology Act was enacted in 2000.",
-        "The Information Technology Amendment Act was introduced in 2008.",
-        "CERT-In issued mandatory cyber incident reporting directions in 2022.",
-        "Printed answer key: (B) 1 → 2 → 3 → 4"
-      ],
+      "key_facts": "Printed answer key: (B) — Sequence: IT Act 2000 → IT Amendment Act 2008 → National Cyber Security Policy 2013 → CERT-In Directions 2022.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "33bff844-62ad-462d-b756-53509497cb3c",

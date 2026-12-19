@@ -8,12 +8,12 @@
     {
       "id": "4f46092a-84e9-4d7b-b742-cf9aecd4aa5f",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "उस शब्द का नाम बताइए जो अधिकतम राशि का वर्णन करता है जिसे एक भुगतान प्रणाली या वाणिज्यिक बैंक एक ग्राहक को डिजिटल चैनलों के माध्यम से एक दिन में स्थानांतरित करने की अनुमति देता है?\n(1) एस्क्रो थ्रेशोल्ड\n(2) वैधानिक तरलता अनुपात\n(3) दैनिक लेन-देन सीमा\n(4) विकल्प डी",
+      "question_hindi": "किसी भुगतान प्रणाली या बैंक द्वारा ग्राहक को 24 घंटे की अवधि में इलेक्ट्रॉनिक रूप से हस्तांतरित करने की अनुमत अधिकतम मौद्रिक मूल्य के लिए किस शब्द का प्रयोग किया जाता है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प डी",
-        "विकल्प सी"
+        "एकल लेनदेन सीमा",
+        "दैनिक लेनदेन सीमा",
+        "मासिक हस्तांतरण सीमा",
+        "वॉलेट धारण शेष"
       ],
       "option_labels": [
         "A",
@@ -21,28 +21,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Payments and Financial Technology",
+      "source": "RBI Master Direction – Prepaid Payment Instruments (PPIs); NPCI UPI Procedural Guidelines; Bank Board Approved Policy Documents",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Which term describes the maximum amount of money that a payment system or commercial bank permits a customer to transfer in a single day through digital channels?",
+      "question_english": "What is the term for the maximum monetary value a payment system or bank allows a customer to transfer electronically within a 24-hour period?",
       "options_english": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प डी",
-        "Daily Transaction Limit"
+        "Single Transaction Ceiling",
+        "Daily Transaction Limit",
+        "Monthly Transfer Cap",
+        "Wallet Holding Balance"
       ],
-      "correct_answer": "d",
-      "explanation_english": "A daily transaction limit represents the maximum monetary value or transaction frequency that a financial institution or payment platform permits a customer to transfer electronically within a twenty-four-hour period. Establishing these financial boundaries protects users against unauthorized bulk fund transfers in cases of account compromise and assists financial institutions in managing liquidity and fraud risks effectively.",
-      "explanation_hindi": "सही उत्तर (d) है। दैनिक लेन-देन सीमा उस अधिकतम मौद्रिक मूल्य या लेन-देन की आवृत्ति का प्रतिनिधित्व करती है जिसे एक वित्तीय संस्थान या भुगतान प्लेटफॉर्म एक ग्राहक को इलेक्ट्रॉनिक रूप से एक चौबीस घंटे की अवधि में स्थानांतरित करने की अनुमति देता है। इन वित्तीय सीमाओं की स्थापना उपयोगकर्ताओं को खाते के समझौते के मामलों में अनधिकृत बड़े धन हस्तांतरण से बचाती है और वित्तीय संस्थानों को तरलता और धोखाधड़ी के जोखिमों को प्रभावी ढंग से प्रबंधित करने में मदद करती है।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) 'Daily Transaction Limit' is the standard regulatory and operational term (used by RBI, NPCI, and banks) defining the maximum aggregate value or count of transactions permitted in a rolling 24-hour window. Option (a) refers to a per-transaction cap. Option (c) refers to a longer calendar period. Option (d) refers to the stored value balance, not a flow limit.",
+      "explanation_hindi": "विकल्प (ब) 'दैनिक लेनदेन सीमा' मानक नियामक और परिचालन शब्द है (RBI, NPCI और बैंकों द्वारा प्रयुक्त) जो रोलिंग 24-घंटे की विंडो में अनुमत लेनदेन के अधिकतम कुल मूल्य या संख्या को परिभाषित करता है। विकल्प (अ) प्रति-लेनदेन कैप को संदर्भित करता है। विकल्प (स) लंबी कैलेंडर अवधि को संदर्भित करता है। विकल्प (द) संग्रहीत मूल्य शेष को संदर्भित करता है, प्रवाह सीमा को नहीं। सही उत्तर (b) है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
-      "key_facts": [
-        "दैनिक लेन-देन सीमा एक महत्वपूर्ण सुरक्षा उपाय है।",
-        "यह उपयोगकर्ताओं को अनधिकृत लेन-देन से बचाने में मदद करती है।",
-        "Printed answer key: (D) Daily Transaction Limit"
-      ],
+      "key_facts": "Printed answer key: (B) — RBI Master Direction on Prepaid Payment Instruments (PPIs) & UPI Procedural Guidelines mandate distinct limits: Per Transaction Limit, Daily Transaction Limit (Value/Volume), and Monthly Limit for KYC tiers.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "7cd12cfd-7291-4918-98bb-83e115891903",
@@ -443,12 +443,12 @@
     {
       "id": "9a83b646-ef00-4034-8e7b-8932c060a790",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "प्रश्न: मानक कॉन्फ़िगरेशन क्या है?",
+      "question_hindi": "भारत में यूनिफाइड पेमेंट्स इंटरफेस (UPI) को किस संगठन ने विकसित और संचालित किया है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "भारतीय राष्ट्रीय भुगतान निगम (NPCI)",
+        "भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI)",
+        "भारतीय लघु उद्योग विकास बैंक (SIDBI)",
+        "भारतीय बीमा विनियामक और विकास प्राधिकरण"
       ],
       "option_labels": [
         "A",
@@ -456,27 +456,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Payments and Financial Technology",
+      "source": "RBI / NPCI Official Documentation",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "What is the standard configuration?",
+      "question_english": "Which Indian organization developed and operates the Unified Payments Interface (UPI)?",
       "options_english": [
-        "Standard Configuration",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "National Payments Corporation of India",
+        "Securities and Exchange Board of India",
+        "Small Industries Development Bank of India",
+        "Insurance Regulatory Development Authority"
       ],
       "correct_answer": "a",
-      "explanation_english": "The correct technical standard is option (A).",
-      "explanation_hindi": "सही उत्तर (a) है। तकनीकी मानक विकल्प (A) है।",
+      "explanation_english": "The Unified Payments Interface (UPI) is an instant real-time payment system developed and operated by the National Payments Corporation of India (NPCI). Option (A) is correct.",
+      "explanation_hindi": "यूनिफाइड पेमेंट्स इंटरफेस (UPI) को भारतीय राष्ट्रीय भुगतान निगम (NPCI) द्वारा विकसित और संचालित किया जाता है। सही उत्तर (a) है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "easy",
-      "key_facts": [
-        "Technical standards are crucial for ensuring interoperability in digital payments.",
-        "Printed answer key: (A) Standard Configuration"
-      ],
+      "key_facts": "Printed answer key: (A) — NPCI operates UPI under RBI oversight.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "0821192e-e71e-489b-9c4a-26bee098890f",

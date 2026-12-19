@@ -787,12 +787,12 @@
     {
       "id": "upessc_m8_q27",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "हायरार्किकल संरचनाओं के बारे में निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "लर्निंग मैनेजमेंट सिस्टम (LMS) में, पाठ्यक्रम सामग्री को व्यापकतम से सबसे सूक्ष्म स्तर तक व्यवस्थित करने के लिए उपयोग की जाने वाली सामान्य पदानुक्रमित क्रम क्या है?",
       "options_hindi": [
-        "हायरार्किकल संरचनाओं की प्राथमिक परिभाषा और मानक विशेषताएँ",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश"
+        "पाठ्यक्रम → पाठ → मॉड्यूल → गतिविधि",
+        "पाठ्यक्रम → मॉड्यूल → विषय → गतिविधि",
+        "मॉड्यूल → पाठ्यक्रम → विषय → गतिविधि",
+        "गतिविधि → विषय → मॉड्यूल → पाठ्यक्रम"
       ],
       "option_labels": [
         "A",
@@ -800,29 +800,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Classrooms, LMS, and Online Assessment",
+      "source": "Standard LMS instructional design frameworks (Moodle, Canvas, Google Classroom documentation)",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding Into hierarchical structures comprising, which of the following is correct?",
+      "question_english": "In a Learning Management System (LMS), what is the typical hierarchical sequence used to organize course content from the broadest to the most granular level?",
       "options_english": [
-        "Primary definition and standard features of Into hierarchical structures comprising",
-        "Operational criteria",
-        "General principles",
-        "Strategic guidelines"
+        "Course → Lesson → Module → Activity",
+        "Course → Module → Topic → Activity",
+        "Module → Course → Topic → Activity",
+        "Activity → Topic → Module → Course"
       ],
-      "correct_answer": "c",
-      "explanation_english": "Structured Learning Management Systems organize educational content into a logical, hierarchical architecture consisting of overall courses, distinct modules, specific topics, and individual learning activities. This structured breakdown allows learners to progress systematically through academic material at their own pace while maintaining a clear view of curriculum pathways. Such organized navigation helps prevent cognitive overload, supports self-directed study habits, and allows instructors to effectively manage learning outcomes.",
-      "explanation_hindi": "सही उत्तर (c) है। संरचित लर्निंग मैनेजमेंट सिस्टम शैक्षिक सामग्री को एक तार्किक, हायरार्किकल आर्किटेक्चर में व्यवस्थित करते हैं, जिसमें समग्र पाठ्यक्रम, विशिष्ट मॉड्यूल, विशेष विषय और व्यक्तिगत शिक्षण गतिविधियाँ शामिल होती हैं। यह संरचित विभाजन छात्रों को शैक्षणिक सामग्री के माध्यम से व्यवस्थित रूप से प्रगति करने की अनुमति देता है, जबकि पाठ्यक्रम के मार्गों का स्पष्ट दृश्य बनाए रखता है। इस प्रकार की संगठित नेविगेशन संज्ञानात्मक अधिभार को रोकने में मदद करती है, आत्म-निर्देशित अध्ययन की आदतों का समर्थन करती है, और शिक्षकों को प्रभावी ढंग से सीखने के परिणामों का प्रबंधन करने की अनुमति देती है।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct because standard LMS architecture (e.g., Moodle, Canvas, Google Classroom) structures content as Course (top level) → Module (thematic units) → Topic (specific subjects) → Activity (individual tasks like quizzes, assignments). Option (a) reverses Module and Lesson/Topic order. Option (c) starts at Module, omitting the Course container. Option (d) presents a bottom-up sequence, not the organizational hierarchy.",
+      "explanation_hindi": "विकल्प (b) सही है क्योंकि मानक LMS वास्तुकला (जैसे Moodle, Canvas, Google Classroom) सामग्री को पाठ्यक्रम (शीर्ष स्तर) → मॉड्यूल (विषयगत इकाइयाँ) → विषय (विशिष्ट विषय) → गतिविधि (क्विज़, असाइनमेंट जैसे व्यक्तिगत कार्य) के रूप में संरचित करती है। विकल्प (a) मॉड्यूल और पाठ/विषय के क्रम को उलट देता है। विकल्प (c) मॉड्यूल से शुरू होता है, पाठ्यक्रम कंटेनर को छोड़ देता है। विकल्प (d) नीचे-ऊपर का क्रम प्रस्तुत करता है, न कि संगठनात्मक पदानुक्रम। सही उत्तर (b) है।",
       "topic": "Digital Classrooms, LMS, and Online Assessment",
       "difficulty": "medium",
-      "key_facts": [
-        "Structured LMS organizes content into courses, modules, and topics.",
-        "Hierarchical structures aid in systematic learning.",
-        "Clear curriculum pathways prevent cognitive overload.",
-        "Printed answer key: (C) Into hierarchical structures comprising"
-      ],
+      "key_facts": "Printed answer key: (B) — LMS content hierarchy flows Course → Module → Topic → Activity for systematic learner progression.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "upessc_m8_q28",

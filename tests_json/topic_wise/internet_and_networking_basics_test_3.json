@@ -718,12 +718,12 @@
     {
       "id": "f2be1579-7473-48e4-9b0f-ae38a95867ea",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "URL का कौन सा घटक वेब संसाधन तक पहुँचने के लिए उपयोग किए जाने वाले संचार प्रोटोकॉल को निर्दिष्ट करता है?\n(1) पंजीकृत डोमेन नाम\n(2) नेटवर्क संसाधन पथ",
+      "question_hindi": "यूनिफॉर्म रिसोर्स लोकेटर (URL) का कौन सा घटक वेब संसाधन तक पहुँचने के लिए उपयोग किए जाने वाले संचार प्रोटोकॉल को स्पष्ट रूप से निर्दिष्ट करता है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प डी",
-        "स्कीम / प्रोटोकॉल"
+        "पंजीकृत डोमेन नाम",
+        "नेटवर्क संसाधन पथ",
+        "स्कीम या प्रोटोकॉल पहचानकर्ता",
+        "क्वेरी स्ट्रिंग पैरामीटर"
       ],
       "option_labels": [
         "A",
@@ -731,28 +731,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Internet and Networking Basics",
+      "source": "Digital Literacy / Internet Basics — Standard URL Syntax (RFC 3986)",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Which component of a URL specifies the communication protocol used to access a web resource?\nRegistered Domain Name\nNetwork Resource Path",
+      "question_english": "Which component of a Uniform Resource Locator (URL) explicitly specifies the communication protocol used to access a web resource?",
       "options_english": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प डी",
-        "Scheme / Protocol"
+        "Registered Domain Name",
+        "Network Resource Path",
+        "Scheme or Protocol Identifier",
+        "Query String Parameters"
       ],
-      "correct_answer": "d",
-      "explanation_english": "A Uniform Resource Locator consists of multiple structured components that guide network communication. The scheme or protocol component, positioned before the colon and double slashes, explicitly tells the web browser which protocol to use when establishing a connection and retrieving data from the server. Common examples include HTTP for standard web traffic, HTTPS for encrypted web access, and FTP for file transfers.",
-      "explanation_hindi": "सही उत्तर (d) है। URL एकीकृत संसाधन लोकेटर कई संरचित घटकों से बना होता है जो नेटवर्क संचार को मार्गदर्शित करते हैं। स्कीम या प्रोटोकॉल घटक, जो कोलन और डबल स्लैश से पहले स्थित होता है, स्पष्ट रूप से वेब ब्राउज़र को बताता है कि सर्वर से डेटा प्राप्त करने और कनेक्शन स्थापित करने के लिए कौन सा प्रोटोकॉल उपयोग करना है। सामान्य उदाहरणों में HTTP मानक वेब ट्रैफ़िक के लिए, HTTPS एन्क्रिप्टेड वेब एक्सेस के लिए, और FTP फ़ाइल ट्रांसफर के लिए शामिल हैं।",
+      "correct_answer": "c",
+      "explanation_english": "The scheme (or protocol identifier), such as 'http', 'https', or 'ftp', appears before the colon and double slashes (e.g., https://) and instructs the browser on which protocol to use for the connection. Option (c) correctly identifies this component. The domain name identifies the server, the path locates the specific resource on that server, and the query string passes data to the resource.",
+      "explanation_hindi": "स्कीम (या प्रोटोकॉल पहचानकर्ता), जैसे 'http', 'https', या 'ftp', कॉलन और डबल स्लैश से पहले प्रकट होता है (उदाहरण: https://) और ब्राउज़र को निर्देश देता है कि कनेक्शन के लिए किस प्रोटोकॉल का उपयोग करना है। विकल्प (c) इस घटक की सही पहचान करता है। डोमेन नाम सर्वर की पहचान करता है, पथ उस सर्वर पर विशिष्ट संसाधन का पता लगाता है, और क्वेरी स्ट्रिंग संसाधन को डेटा पास करती है। सही उत्तर (c) है।",
       "topic": "Internet and Networking Basics",
       "difficulty": "easy",
-      "key_facts": [
-        "URL में स्कीम या प्रोटोकॉल घटक संचार प्रोटोकॉल को निर्दिष्ट करता है।",
-        "HTTP, HTTPS, और FTP सामान्य प्रोटोकॉल हैं।",
-        "Printed answer key: (D) Scheme / Protocol"
-      ],
+      "key_facts": "Printed answer key: (C) — The scheme/protocol component (e.g., https://) defines the access protocol in a URL structure.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "3fd11b7a-6800-4949-b0df-60e2a463e41d",

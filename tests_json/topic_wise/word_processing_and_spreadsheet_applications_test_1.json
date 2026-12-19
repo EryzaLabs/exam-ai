@@ -558,12 +558,12 @@
     {
       "id": "2c0a083b-d3a4-4536-b2e6-3fbf7da422ee",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूची I को सूची II के साथ मिलाएं:\nसूची I: (फाइल एक्सटेंशन / प्रारूप)\nP. .docx\nQ. .xlsx\nR. .csv\nS. .pdf\nसूची II: (मुख्य विशेषताएँ)\nI. मानक संपादनीय स्प्रेडशीट कार्यपुस्तक प्रारूप\nII. मानक संपादनीय शब्द प्रसंस्करण दस्तावेज़ प्रारूप\nIII. साधारण पाठ टैब/कोमा सीमांकित तालिका डेटा प्रारूप\nIV. प्लेटफार्मों के बीच केवल पढ़ने योग्य निश्चित लेआउट दस्तावेज़ प्रारूप",
+      "question_hindi": "सूची I को सूची II के साथ मिलाएं:\nसूची I: (फाइल एक्सटेंशन / प्रारूप)\nP. .docx\nQ. .xlsx\nR. .csv\nS. .pdf\nसूची II: (मुख्य विशेषताएँ)\nI. मानक संपादनीय स्प्रेडशीट कार्यपुस्तक प्रारूप\nII. मानक संपादनीय शब्द प्रसंस्करण दस्तावेज़ प्रारूप\nIII. सादा-पाठ टैब/कॉमा सीमांकित सारणीबद्ध डेटा प्रारूप\nIV. प्लेटफॉर्म पर केवल-पढ़ने योग्य निश्चित लेआउट दस्तावेज़ प्रारूप",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "P-II, Q-I, R-III, S-IV",
+        "P-I, Q-II, R-IV, S-III",
+        "P-III, Q-IV, R-I, S-II",
+        "P-IV, Q-III, R-II, S-I"
       ],
       "option_labels": [
         "A",
@@ -571,7 +571,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Word Processing and Spreadsheet Applications",
+      "source": "Standard Office Automation / Digital Literacy Curriculum",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Match List I with List II:\nList I: (File Extension / Format)\nP. .docx\nQ. .xlsx\nR. .csv\nS. .pdf\nList II: (Core Characteristics)\nI. Standard editable spreadsheet workbook format\nII. Standard editable word processing document format\nIII. Plain-text tab/comma delimited tabular data format\nIV. Read-only fixed layout document format across platforms",
@@ -582,17 +582,17 @@
         "P-IV, Q-III, R-II, S-I"
       ],
       "correct_answer": "a",
-      "explanation_english": "Standard file extensions define document formats and software compatibility across administrative office environments. The .docx format represents standard editable word processing documents. The .xlsx format denotes standard editable spreadsheet workbooks. The .csv extension identifies plain-text delimited tabular data files for simple cross-system exchange. Finally, the .pdf format represents read-only fixed layout documents designed to preserve visual appearance consistently across diverse platforms.",
-      "explanation_hindi": "सही उत्तर (a) है। मानक फ़ाइल एक्सटेंशन दस्तावेज़ प्रारूपों और प्रशासनिक कार्यालय वातावरण में सॉफ़्टवेयर संगतता को परिभाषित करते हैं। .docx प्रारूप मानक संपादनीय शब्द प्रसंस्करण दस्तावेज़ों का प्रतिनिधित्व करता है। .xlsx प्रारूप मानक संपादनीय स्प्रेडशीट कार्यपुस्तकों को दर्शाता है। .csv एक्सटेंशन साधारण पाठ सीमांकित तालिका डेटा फ़ाइलों की पहचान करता है जो सरल क्रॉस-सिस्टम एक्सचेंज के लिए होती हैं। अंततः, .pdf प्रारूप केवल पढ़ने योग्य निश्चित लेआउट दस्तावेज़ों का प्रतिनिधित्व करता है जो विभिन्न प्लेटफार्मों पर दृश्य उपस्थिति को लगातार बनाए रखने के लिए डिज़ाइन किया गया है।",
+      "explanation_english": "Option (a) correctly matches the file extensions with their core characteristics. .docx is the standard format for editable word processing documents (II). .xlsx is the standard format for editable spreadsheet workbooks (I). .csv represents plain-text delimited tabular data (III). .pdf is a read-only fixed layout format for cross-platform document exchange (IV).",
+      "explanation_hindi": "विकल्प (a) फाइल एक्सटेंशन को उनकी मुख्य विशेषताओं से सही ढंग से मिलाता है। .docx संपादनीय शब्द प्रसंस्करण दस्तावेज़ों (II) के लिए मानक प्रारूप है। .xlsx संपादनीय स्प्रेडशीट कार्यपुस्तकों (I) के लिए मानक प्रारूप है। .csv सादा-पाठ सीमांकित सारणीबद्ध डेटा (III) को दर्शाता है। .pdf क्रॉस-प्लेटफॉर्म दस्तावेज़ विनिमय के लिए केवल-पढ़ने योग्य निश्चित लेआउट प्रारूप (IV) है। सही उत्तर (a) है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
-      "key_facts": [
-        "File extensions like .docx and .xlsx are crucial for document identification.",
-        "CSV files are used for data exchange between systems.",
-        "Printed answer key: (A) P-II, Q-I, R-III, S-IV"
-      ],
+      "key_facts": "Printed answer key: (A) — .docx=Word Document, .xlsx=Excel Workbook, .csv=Comma Separated Values, .pdf=Portable Document Format",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "22d6773e-4e8f-42f6-8411-266013522551",

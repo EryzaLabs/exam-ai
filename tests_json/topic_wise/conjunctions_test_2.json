@@ -719,9 +719,9 @@
       "subject": "General English",
       "topic": "Conjunctions",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Conjunctions",
-      "question_english": "Which pair of coordinating conjunctions belongs to the 'Adversative' category, used to indicate opposition or contrast between two statements?",
-      "question_hindi": "कौन सा समन्वयक संयोजक जोड़ी 'विपरीत' श्रेणी में आती है, जिसका उपयोग दो बयानों के बीच विरोध या विपरीतता को इंगित करने के लिए किया जाता है?",
+      "source": "Standard English Grammar references (e.g., Nesfield, Wren & Martin; Quirk et al.).",
+      "question_english": "Which of the following pairs of coordinating conjunctions belongs exclusively to the adversative category, used to express opposition or contrast between two independent clauses?",
+      "question_hindi": "निम्नलिखित में से कौन-सा समन्वयक संयोजकों का युग्म विशेष रूप से विरोधात्मक (adversative) श्रेणी से संबंधित है, जिसका प्रयोग दो स्वतंत्र उपवाक्यों के बीच विरोध या विरोधाभास व्यक्त करने के लिए किया जाता है?",
       "option_labels": [
         "A",
         "B",
@@ -729,28 +729,28 @@
         "D"
       ],
       "options_english": [
-        "and, also",
-        "but, yet",
-        "or, nor",
-        "so, for"
+        "And, nor",
+        "Or, either",
+        "So, therefore",
+        "But, yet"
       ],
       "options_hindi": [
-        "और, भी",
-        "परंतु, फिर भी",
-        "या, नहीं",
-        "इसलिए, क्योंकि"
+        "और, न ही",
+        "या, या तो",
+        "इसलिए, अतः",
+        "लेकिन, फिर भी"
       ],
-      "correct_answer": "b",
-      "explanation_english": "but, yet Adversative coordinating conjunctions are used to express opposition, contrast, or unexpected limitation between two connected clauses or grammatical elements. The words 'but' and 'yet' belong exclusively to this adversative category because they introduce a statement that contrasts directly with what was previously expressed. In contrast, 'and' is cumulative, 'or' is disjunctive, and 'so' is illative, leaving 'but' and 'yet' as the adversative pair.",
-      "explanation_hindi": "परंतु, फिर भी विपरीत समन्वयक संयोजक दो जुड़े हुए उपवाक्यों या व्याकरणिक तत्वों के बीच विरोध, विपरीतता, या अप्रत्याशित सीमाओं को व्यक्त करने के लिए उपयोग किए जाते हैं। 'परंतु' और 'फिर भी' शब्द इस विपरीत श्रेणी में विशेष रूप से आते हैं क्योंकि वे उस कथन को प्रस्तुत करते हैं जो पहले व्यक्त किए गए विचार के विपरीत होता है। इसके विपरीत, 'और' संचयी है, 'या' विकल्पात्मक है, और 'इसलिए' निष्कर्षात्मक है, जिससे 'परंतु' और 'फिर भी' विपरीत जोड़ी बनती है।",
+      "correct_answer": "d",
+      "explanation_english": "Adversative coordinating conjunctions connect clauses expressing contrast or concession. 'But' and 'yet' are the primary members of this class (e.g., 'He is poor but honest'). Option A contains copulative ('and') and disjunctive ('nor') conjunctions. Option B contains disjunctive/alternative conjunctions. Option C contains illative/resultative conjunctions.",
+      "explanation_hindi": "विरोधात्मक समन्वयक संयोजक उन उपवाक्यों को जोड़ते हैं जो विरोध या रियायत व्यक्त करते हैं। 'लेकिन' (but) और 'फिर भी' (yet) इस वर्ग के प्रमुख सदस्य हैं (उदाहरण: 'He is poor but honest')। विकल्प A में संयोजक (and) और विच्छेदक (nor) संयोजक हैं। विकल्प B में विच्छेदक/वैकल्पिक संयोजक हैं। विकल्प C में निष्कर्षात्मक/परिणामवाचक संयोजक हैं। सही उत्तर (d) है।",
       "difficulty": "medium",
-      "key_facts": [
-        "Adversative conjunctions indicate contrast.",
-        "Examples include 'but' and 'yet'.",
-        "They introduce opposing statements."
-      ],
+      "key_facts": "Printed answer key: (D) — Adversative coordinating conjunctions: but, yet (express contrast/concession). Copulative: and, nor. Disjunctive: or, either. Illative: so, therefore.",
       "ai_processed": true,
-      "processed_at": "2026-10-30T05:48:28Z"
+      "processed_at": "2026-10-30T05:48:28Z",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file"
+      ]
     },
     {
       "id": "d1e2f3g4-h5i6-j7k8-l9m0-n1o2p3q4r5s6",

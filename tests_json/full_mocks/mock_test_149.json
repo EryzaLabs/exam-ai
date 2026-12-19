@@ -1858,12 +1858,12 @@
     {
       "id": "b4c6a16f-cc1a-4055-8537-15d4a665963f",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "राष्ट्रीय बाल संरक्षण आयोग के संबंध में, इनमें से कौन सा सही है?",
+      "question_hindi": "राष्ट्रीय बाल अधिकार संरक्षण आयोग (NCPCR) को किस अधिनियम के तहत एक वैधानिक निकाय के रूप में स्थापित किया गया था?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश"
+        "किशोर न्याय (बच्चों की देखभाल और संरक्षण) अधिनियम, 2015",
+        "बाल अधिकारों के संरक्षण के लिए आयोग अधिनियम, 2005",
+        "बच्चों का मुफ्त और अनिवार्य शिक्षा का अधिकार अधिनियम, 2009",
+        "यौन अपराधों से बच्चों का संरक्षण अधिनियम, 2012"
       ],
       "option_labels": [
         "A",
@@ -1871,28 +1871,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; MoE NCPCR and NDMA Guidelines for School Safety and Security",
+      "source": "Commissions for Protection of Child Rights Act, 2005",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding the National Commission for Protection of Child Rights, which of the following is correct?",
+      "question_english": "Under which Act was the National Commission for Protection of Child Rights (NCPCR) established as a statutory body?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "Operational criteria",
-        "General principles",
-        "Strategic guidelines"
+        "The Juvenile Justice (Care and Protection of Children) Act, 2015",
+        "The Commissions for Protection of Child Rights Act, 2005",
+        "The Right of Children to Free and Compulsory Education Act, 2009",
+        "The Protection of Children from Sexual Offences Act, 2012"
       ],
       "correct_answer": "b",
-      "explanation_english": "The correct option is that the National Commission for Protection of Child Rights (NCPCR) is the statutory body established under the CPCR Act, 2005, to monitor child rights enforcement nationwide. It evaluates legal safeguards, inspects educational facilities, investigates child safety violations, and issues statutory recommendations. Statutory oversight ensures that child safety guidelines, legislative mandates, and welfare policies are systematically implemented across all schools.",
-      "explanation_hindi": "सही उत्तर (b) है। राष्ट्रीय बाल संरक्षण आयोग (NCPCR) एक वैधानिक निकाय है जिसे CPCR अधिनियम, 2005 के तहत स्थापित किया गया है, जो देश भर में बाल अधिकारों के प्रवर्तन की निगरानी करता है। यह कानूनी सुरक्षा का मूल्यांकन करता है, शैक्षणिक सुविधाओं का निरीक्षण करता है, बाल सुरक्षा उल्लंघनों की जांच करता है, और वैधानिक सिफारिशें जारी करता है। वैधानिक निगरानी यह सुनिश्चित करती है कि बाल सुरक्षा दिशानिर्देश, विधायी आदेश, और कल्याण नीतियों को सभी स्कूलों में व्यवस्थित रूप से लागू किया जाए।",
+      "explanation_english": "The NCPCR was established in March 2007 under the Commissions for Protection of Child Rights (CPCR) Act, 2005. The JJ Act, RTE Act, and POCSO Act are sectoral laws monitored by the Commission but are not its enabling statute. Option (b) is correct.",
+      "explanation_hindi": "एनसीपीसीआर की स्थापना मार्च 2007 में बाल अधिकारों के संरक्षण के लिए आयोग (CPCR) अधिनियम, 2005 के तहत की गई थी। जेजे अधिनियम, आरटीई अधिनियम और पॉक्सो अधिनियम क्षेत्रीय कानून हैं जिनकी निगरानी आयोग करता है, लेकिन ये इसके सक्षम करने वाले क़ानून नहीं हैं। सही उत्तर (b) है।",
       "topic": "MoE NCPCR and NDMA Guidelines for School Safety and Security",
       "difficulty": "medium",
-      "key_facts": [
-        "NCPCR monitors child rights enforcement.",
-        "Established under CPCR Act, 2005.",
-        "Printed answer key: (B) National Commission for Protection of Child"
-      ],
+      "key_facts": "Printed answer key: (B) — NCPCR established under CPCR Act, 2005.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "12",

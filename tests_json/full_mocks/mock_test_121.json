@@ -316,12 +316,12 @@
     {
       "id": "c23c4506-fb2c-4af7-ab0f-cbf38bd2b0fd",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "उन्हें 10 के बराबर एकमुश्त राशि का भुगतान करना होगा, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "सेवानिवृत्त हो रहे केंद्रीय सरकारी कर्मचारी को, कुल सेवा वर्षों की परवाह किए बिना, आजीवन सीजीएचएस पेंशनर कार्ड प्राप्त करने के लिए कितनी एकमुश्त अंशदान राशि का भुगतान करना पड़ता है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "लागू मासिक सदस्यता के 10 वर्ष के बराबर",
+        "लागू मासिक सदस्यता के 5 वर्ष के बराबर",
+        "लागू मासिक सदस्यता के 15 वर्ष के बराबर",
+        "लागू मासिक सदस्यता के 20 वर्ष के बराबर"
       ],
       "option_labels": [
         "A",
@@ -329,28 +329,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Medical Attendance Rules CGHS",
+      "source": "CGHS Rules / OM No. S.11011/11/2016-CGHS (P)/EHS dated 09.01.2017",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding They must pay a lump sum equivalent to 10, which of the following is correct?",
+      "question_english": "What is the lump sum contribution a retiring Central Government employee must pay to obtain a whole-life CGHS pensioner card, irrespective of the total years of service rendered?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Operational criteria",
-        "Strategic guidelines"
+        "Equivalent to 10 years of applicable monthly subscription",
+        "Equivalent to 5 years of applicable monthly subscription",
+        "Equivalent to 15 years of applicable monthly subscription",
+        "Equivalent to 20 years of applicable monthly subscription"
       ],
-      "correct_answer": "c",
-      "explanation_english": "The correct answer is 'Operational criteria' as it highlights the specific payment obligations for retiring employees under the CGHS. Regardless of the total years of active service, employees are required to pay a lumpsum equivalent to ten years of applicable monthly subscriptions to obtain a whole-life pensioner card. This requirement ensures that all retiring employees contribute equally towards their medical coverage, thereby maintaining the sustainability of the scheme.",
-      "explanation_hindi": "सही उत्तर (c) है। यह विकल्प 'संचालनात्मक मानदंड' को दर्शाता है जो CGHS के तहत सेवानिवृत्त कर्मचारियों के लिए विशेष भुगतान दायित्वों को उजागर करता है। सक्रिय सेवा के कुल वर्षों के बावजूद, कर्मचारियों को एक समग्र जीवन पेंशनर कार्ड प्राप्त करने के लिए लागू मासिक सदस्यता के दस वर्षों के बराबर एकमुश्त राशि का भुगतान करना आवश्यक है। यह आवश्यकता सुनिश्चित करती है कि सभी सेवानिवृत्त कर्मचारी अपनी चिकित्सा कवरेज के लिए समान रूप से योगदान करें, जिससे योजना की स्थिरता बनी रहे।",
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct. Under CGHS rules, a retiring employee is required to pay a one-time lump sum contribution equivalent to 10 years of the applicable monthly subscription (based on the pay level at the time of retirement) to obtain a whole-life pensioner card. This payment obligation is fixed at 10 years' worth of subscription regardless of the actual length of qualifying service rendered by the employee.",
+      "explanation_hindi": "विकल्प (a) सही है। सीजीएचएस नियमों के अनुसार, एक सेवानिवृत्त कर्मचारी को आजीवन पेंशनर कार्ड प्राप्त करने के लिए लागू मासिक सदस्यता (सेवानिवृत्ति के समय के वेतन स्तर के आधार पर) के 10 वर्ष के बराबर एकमुश्त अंशदान का भुगतान करना आवश्यक होता है। यह भुगतान दायित्व कर्मचारी द्वारा प्रदान की गई वास्तविक अर्हक सेवा की अवधि की परवाह किए बिना 10 वर्ष की सदस्यता पर तय होता है। सही उत्तर (a) है।",
       "topic": "Medical Attendance Rules CGHS",
       "difficulty": "medium",
-      "key_facts": [
-        "Employees must pay a lumpsum equivalent to ten years of applicable monthly subscriptions.",
-        "Total years of service do not exempt payment requirements.",
-        "Printed answer key: (C) Operational criteria"
-      ],
+      "key_facts": "Printed answer key: (A) — CGHS pensioner card: lump sum = 10 years subscription irrespective of service length.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "d5e6f7g8-...",

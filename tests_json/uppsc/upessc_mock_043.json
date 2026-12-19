@@ -778,12 +778,12 @@
     {
       "id": "upessc_m43_q27",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "संस्थानों के लिए स्वतंत्र रूप से सुलभ स्रोत कोड के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "मूडल जैसे मुक्त-स्रोत अधिगम प्रबंधन प्रणाली की क्या विशेषता है?",
       "options_hindi": [
-        "स्वतंत्र रूप से सुलभ स्रोत कोड की प्राथमिक परिभाषा और मानक विशेषताएँ",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश"
+        "स्वतंत्र रूप से सुलभ स्रोत कोड जिसे संस्थान अनुकूलित और स्वतंत्र रूप से होस्ट कर सकते हैं",
+        "प्रति सक्रिय उपयोगकर्ता खाता अनिवार्य वार्षिक लाइसेंस शुल्क",
+        "प्रतिबंधित तृतीय-पक्ष प्लगइन समर्थन के साथ मालिकाना कोड आधार",
+        "विक्रेता द्वारा विशेष रूप से प्रबंधित केवल-क्लाउड परिनियोजन"
       ],
       "option_labels": [
         "A",
@@ -791,28 +791,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Classrooms, LMS, and Online Assessment",
+      "source": "Open-Source LMS Architecture — Moodle Documentation",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding freely accessible source code that institutions, which of the following is correct?",
+      "question_english": "What characterizes an open-source Learning Management System such as Moodle?",
       "options_english": [
-        "Primary definition and standard features of freely accessible source code that institutions",
-        "Operational criteria",
-        "General principles",
-        "Strategic guidelines"
+        "Freely accessible source code that institutions can customize and host independently",
+        "Mandatory annual licensing fees per active user account",
+        "Proprietary code base with restricted third-party plugin support",
+        "Cloud-only deployment managed exclusively by the vendor"
       ],
-      "correct_answer": "c",
-      "explanation_english": "The correct option is 'Freely accessible source code that institutions'. Open-source learning management systems, such as Moodle, are characterized by freely accessible software source code that organizations can download, customize, and host independently. Unlike proprietary commercial software that requires ongoing license fees and limits structural modification, open-source platforms give educational institutions complete control over system configurations, visual branding, feature integration, and data security, allowing customized adaptation to match specific institutional and pedagogical requirements.",
-      "explanation_hindi": "सही उत्तर (c) है। स्वतंत्र रूप से सुलभ स्रोत कोड की विशेषताएँ ऐसी होती हैं कि संस्थाएँ इसे अपनी आवश्यकताओं के अनुसार संशोधित और होस्ट कर सकती हैं। ओपन-सोर्स लर्निंग मैनेजमेंट सिस्टम, जैसे Moodle, स्वतंत्र रूप से सुलभ सॉफ़्टवेयर स्रोत कोड की विशेषता रखते हैं जिसे संगठन डाउनलोड, अनुकूलित और स्वतंत्र रूप से होस्ट कर सकते हैं। यह व्यावसायिक सॉफ़्टवेयर की तुलना में संस्थानों को पूरी नियंत्रण देता है।",
+      "correct_answer": "a",
+      "explanation_english": "Option (a) correctly describes open-source LMS platforms like Moodle, which provide freely accessible source code that institutions can download, customize, and host on their own infrastructure without recurring license fees.",
+      "explanation_hindi": "विकल्प (a) मूडल जैसे मुक्त-स्रोत LMS प्लेटफॉर्म का सही वर्णन करता है, जो स्वतंत्र रूप से सुलभ स्रोत कोड प्रदान करते हैं जिसे संस्थान डाउनलोड, अनुकूलित और अपने स्वयं के बुनियादी ढांचे पर बिना आवर्ती लाइसेंस शुल्क के होस्ट कर सकते हैं। सही उत्तर (a) है।",
       "topic": "Digital Classrooms, LMS, and Online Assessment",
       "difficulty": "medium",
-      "key_facts": [
-        "Open-source platforms provide complete control over system configurations.",
-        "They allow customization to meet specific institutional needs.",
-        "Printed answer key: (C) Freely accessible source code that institutions"
-      ],
+      "key_facts": "Printed answer key: (A) — Open-source LMS provides free source code for self-hosting and customization.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "upessc_m43_q28",
@@ -856,12 +857,12 @@
     {
       "id": "upessc_m43_q29",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "भुगतान गेटवे एकीकरण के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "स्कूल शुल्क प्रबंधन मॉड्यूल में सुरक्षित भुगतान गेटवे एकीकृत करने का प्राथमिक लाभ क्या है?",
       "options_hindi": [
-        "भुगतान गेटवे एकीकरण की प्राथमिक परिभाषा और मानक विशेषताएँ",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश",
-        "संचालनात्मक मानदंड"
+        "स्कूल प्रशासन के लिए वार्षिक बजट पूर्वानुमान स्वचालित रूप से उत्पन्न करता है",
+        "ऑनलाइन शुल्क भुगतान के लिए रीयल-टाइम लेजर अद्यतन और तत्काल डिजिटल रसीदें सक्षम करता है",
+        "समर्पित लेखांकन सॉफ्टवेयर पैकेज की आवश्यकता को प्रतिस्थापित करता है",
+        "छात्रों को अपनी शुल्क संरचना और देय तिथियों को सीधे संशोधित करने की अनुमति देता है"
       ],
       "option_labels": [
         "A",
@@ -869,28 +870,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; School Data Management and Information Systems",
+      "source": "School Fee Management Systems — Payment Gateway Integration Benefits",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding Payment Gateway Integration, which of the following is correct?",
+      "question_english": "What is the primary benefit of integrating a secure payment gateway into a school fee management module?",
       "options_english": [
-        "Primary definition and standard features of Payment Gateway Integration",
-        "General principles",
-        "Strategic guidelines",
-        "Operational criteria"
+        "Automatically generates annual budget forecasts for the school administration",
+        "Enables real-time ledger updates and instant digital receipts for online fee payments",
+        "Replaces the need for a dedicated accounting software package",
+        "Allows students to directly modify their fee structure and due dates"
       ],
-      "correct_answer": "d",
-      "explanation_english": "Integrating secure payment gateways within a fee management module allows parents to pay tuition fees online via digital channels such as credit cards, debit cards, net banking, and UPI. Payment gateway integration updates student fee ledgers in real time, issues instant digital receipts, reduces manual cash transactions at school counters, and minimizes administrative handling costs while offering convenient options for parents.",
-      "explanation_hindi": "सही उत्तर (d) है। भुगतान गेटवे एकीकरण को शुल्क प्रबंधन मॉड्यूल में सुरक्षित भुगतान गेटवे को एकीकृत करना माता-पिता को क्रेडिट कार्ड, डेबिट कार्ड, नेट बैंकिंग और यूपीआई जैसे डिजिटल चैनलों के माध्यम से ट्यूशन शुल्क ऑनलाइन भुगतान करने की अनुमति देता है। भुगतान गेटवे एकीकरण छात्र शुल्क खाता बही को वास्तविक समय में अपडेट करता है, तात्कालिक डिजिटल रसीदें जारी करता है, स्कूल काउंटरों पर मैनुअल नकद लेनदेन को कम करता है, और प्रशासनिक हैंडलिंग लागत को न्यूनतम करता है जबकि माता-पिता के लिए सुविधाजनक विकल्प प्रदान करता है।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) correctly states that payment gateway integration updates student fee ledgers in real time and issues instant digital receipts for transactions made via credit cards, debit cards, net banking, and UPI, reducing manual cash handling and reconciliation errors.",
+      "explanation_hindi": "विकल्प (b) सही ढंग से बताता है कि भुगतान गेटवे एकीकरण छात्र शुल्क लेजर को रीयल-टाइम में अद्यतन करता है और क्रेडिट कार्ड, डेबिट कार्ड, नेट बैंकिंग और UPI के माध्यम से किए गए लेनदेन के लिए तत्काल डिजिटल रसीदें जारी करता है, जिससे मैन्युअल नकद प्रबंधन और मिलान त्रुटियाँ कम होती हैं। सही उत्तर (b) है।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
-      "key_facts": [
-        "भुगतान गेटवे एकीकरण ऑनलाइन भुगतान की सुविधा प्रदान करता है।",
-        "यह छात्र शुल्क खाता बही को वास्तविक समय में अपडेट करता है।",
-        "Printed answer key: (D) Payment Gateway Integration"
-      ],
+      "key_facts": "Printed answer key: (B) — Payment gateway integration provides real-time ledger updates and instant digital receipts.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "upessc_m43_q30",

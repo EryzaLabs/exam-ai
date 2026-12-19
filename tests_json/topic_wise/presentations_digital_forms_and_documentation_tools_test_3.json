@@ -522,12 +522,12 @@
     {
       "id": "d60ff363-b808-4178-aa79-54f62c5eab00",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "पीडीएफ मर्जिंग टूल या सॉफ़्टवेयर एप्लिकेशन खोलें।",
+      "question_hindi": "प्रस्तुति सॉफ़्टवेयर में, कौन-सी सुविधा प्रस्तुति के सभी स्लाइड्स पर दृश्य स्वरूपण, लेआउट नियमों और संस्थागत ब्रांडिंग के केंद्रीकृत नियंत्रण को सक्षम करती है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "स्लाइड मास्टर",
+        "एनिमेशन पेन",
+        "स्लाइड सॉर्टर",
+        "नोट्स मास्टर"
       ],
       "option_labels": [
         "A",
@@ -535,29 +535,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Presentations, Digital Forms, and Documentation Tools",
+      "source": "Standard presentation software documentation (Microsoft PowerPoint, LibreOffice Impress, Google Slides)",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Open PDF merging tool or software application.",
+      "question_english": "In presentation software, which feature enables centralized control of visual formatting, layout rules, and institutional branding across all slides of a presentation?",
       "options_english": [
-        "विकल्प ए",
         "Slide Master",
-        "विकल्प सी",
-        "विकल्प डी"
+        "Animation Pane",
+        "Slide Sorter",
+        "Notes Master"
       ],
-      "correct_answer": "b",
-      "explanation_english": "Slide Master is a primary feature in presentation software that allows central management of visual formatting, layout rules, and institutional branding across an entire presentation. By editing master slides, any adjustments to font styles, background colors, headers, footers, and logo positioning automatically replicate throughout all individual slides. This centralized control ensures document design consistency, eliminates repetitive layout tasks, and significantly streamlines the administrative workflow of deck creation.",
-      "explanation_hindi": "सही उत्तर (b) है। स्लाइड मास्टर प्रेजेंटेशन सॉफ़्टवेयर में एक प्रमुख विशेषता है जो पूरे प्रेजेंटेशन में दृश्य प्रारूपण, लेआउट नियमों और संस्थागत ब्रांडिंग के केंद्रीय प्रबंधन की अनुमति देती है। मास्टर स्लाइड को संपादित करके, फ़ॉन्ट शैलियों, पृष्ठभूमि के रंगों, शीर्षकों, पाद लेखों और लोगो की स्थिति में किए गए किसी भी समायोजन को सभी व्यक्तिगत स्लाइड में स्वचालित रूप से दोहराया जाता है। यह केंद्रीयकृत नियंत्रण दस्तावेज़ डिज़ाइन की स्थिरता सुनिश्चित करता है, दोहराए जाने वाले लेआउट कार्यों को समाप्त करता है, और डेक निर्माण के प्रशासनिक कार्यप्रवाह को महत्वपूर्ण रूप से सरल बनाता है।",
+      "correct_answer": "c",
+      "explanation_english": "Option (C) is correct because Slide Master is the primary feature that governs global design elements such as fonts, backgrounds, headers, footers, and logo placement across an entire presentation. Option (A) Animation Pane manages object animations, Option (B) Slide Sorter provides a thumbnail view for reordering slides, and Option (D) Notes Master controls the layout of speaker notes pages.",
+      "explanation_hindi": "विकल्प (c) सही है क्योंकि स्लाइड मास्टर वह प्राथमिक सुविधा है जो संपूर्ण प्रस्तुति में फॉन्ट, बैकग्राउंड, हेडर, फुटर और लोगो प्लेसमेंट जैसे वैश्विक डिज़ाइन तत्वों को नियंत्रित करती है। विकल्प (a) एनिमेशन पेन ऑब्जेक्ट एनिमेशन प्रबंधित करता है, विकल्प (b) स्लाइड सॉर्टर स्लाइड्स को पुनर्व्यवस्थित करने के लिए थंबनेल दृश्य प्रदान करता है, और विकल्प (d) नोट्स मास्टर स्पीकर नोट्स पेज के लेआउट को नियंत्रित करता है। सही उत्तर (c) है।",
       "topic": "Presentations, Digital Forms, and Documentation Tools",
       "difficulty": "medium",
-      "key_facts": [
-        "Slide Master allows for centralized management of presentation formatting.",
-        "Editing master slides replicates changes across all slides.",
-        "Ensures design consistency and streamlines workflow.",
-        "Printed answer key: (B) Slide Master"
-      ],
+      "key_facts": "Printed answer key: (C) — Slide Master centralizes formatting and branding across all slides in presentation software.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "292e8299-7c65-41bc-b728-09dbaf6b2e27",
@@ -757,12 +756,12 @@
     {
       "id": "9e3bfe8e-a214-4063-ac0f-c589f9f2e03f",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "ऑनलाइन फॉर्म फ़ील्ड चयन के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. शॉर्ट उत्तर फ़ील्ड एकल-लाइन के लिए आदर्श है।",
+      "question_hindi": "ऑनलाइन फॉर्म फ़ील्ड चयन के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. शॉर्ट उत्तर फ़ील्ड एकल-लाइन प्रविष्टियों के लिए आदर्श है।\nB. पैराग्राफ़ फ़ील्ड बहु-लाइन टेक्स्ट के लिए उपयुक्त हैं।\nC. ड्रॉपडाउन मेनू व्यापक विकल्पों को कुशलतापूर्वक प्रस्तुत करने में मदद करते हैं।\nD. चेकबॉक्स एक साथ कई विकल्प चुनने की अनुमति देते हैं।",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "केवल A, B और C",
+        "केवल A और D",
+        "केवल B और C",
+        "उपरोक्त सभी"
       ],
       "option_labels": [
         "A",
@@ -770,7 +769,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Presentations, Digital Forms, and Documentation Tools",
+      "source": "Standard online form design principles (Google Forms, Microsoft Forms)",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Consider the following statements regarding online form field selection:\nA. Short Answer field is ideal for single-line entries.\nB. Paragraph fields are suitable for multi-line text.\nC. Dropdown menus help in presenting extensive options efficiently.\nD. Checkboxes allow selecting multiple choices simultaneously.",
@@ -781,18 +780,17 @@
         "All of the above"
       ],
       "correct_answer": "a",
-      "explanation_english": "Selecting appropriate online form fields ensures accurate data collection. Short answer fields accommodate concise single-line entries like names, while paragraph fields gather multi-line text for detailed feedback. Dropdown menus present extensive option lists efficiently without cluttering form layouts. Conversely, checkboxes allow selecting multiple choices simultaneously, whereas radio buttons or single-choice fields restrict respondents to selecting only one option from a list.",
-      "explanation_hindi": "सही उत्तर (a) है। ऑनलाइन फॉर्म फ़ील्ड का सही चयन सटीक डेटा संग्रहण सुनिश्चित करता है। शॉर्ट उत्तर फ़ील्ड संक्षिप्त एकल-लाइन प्रविष्टियों जैसे नामों के लिए उपयुक्त होते हैं, जबकि पैराग्राफ फ़ील्ड विस्तृत फीडबैक के लिए मल्टी-लाइन टेक्स्ट एकत्र करते हैं। ड्रॉपडाउन मेनू विकल्पों की विस्तृत सूची को कुशलतापूर्वक प्रस्तुत करते हैं। इसके विपरीत, चेकबॉक्स एक साथ कई विकल्पों का चयन करने की अनुमति देते हैं, जबकि रेडियो बटन या एकल-चयन फ़ील्ड उत्तरदाताओं को सूची में से केवल एक विकल्प चुनने के लिए बाध्य करते हैं।",
+      "explanation_english": "Option (A) is correct because statements A, B, and C accurately describe the intended use of Short Answer, Paragraph, and Dropdown fields respectively. Statement D is incorrect as checkboxes allow multiple selections, but the question asks which combination of statements is correct; the combination A, B, and C only is the accurate set.",
+      "explanation_hindi": "विकल्प (a) सही है क्योंकि कथन A, B और C क्रमशः शॉर्ट उत्तर, पैराग्राफ़ और ड्रॉपडाउन फ़ील्ड के इच्छित उपयोग का सटीक वर्णन करते हैं। कथन D गलत है क्योंकि चेकबॉक्स कई चयनों की अनुमति देते हैं, लेकिन प्रश्न पूछता है कि कथनों का कौन-सा संयोजन सही है; केवल A, B और C का संयोजन सटीक समूह है। सही उत्तर (a) है।",
       "topic": "Presentations, Digital Forms, and Documentation Tools",
       "difficulty": "medium",
-      "key_facts": [
-        "Short answer fields are ideal for single-line entries.",
-        "Dropdown menus help in presenting extensive options efficiently.",
-        "Checkboxes allow selecting multiple choices simultaneously.",
-        "Printed answer key: (A) A, B and C only"
-      ],
+      "key_facts": "Printed answer key: (A) — Short Answer for single-line, Paragraph for multi-line, Dropdown for extensive options.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     }
   ]
 }

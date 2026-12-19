@@ -555,10 +555,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "स्कूल कार्यालयों में एसओपी के बारे में निम्नलिखित कथनों पर विचार करें:\nI. एसओपी नियमित कार्यों में अस्पष्टता को कम करते हैं और त्रुटियों को न्यूनतम करते हैं।",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प डी",
-        "विकल्प सी",
-        "विकल्प बी"
+        "केवल I और II",
+        "I, II और III",
+        "केवल II और III",
+        "केवल I और III"
       ],
       "option_labels": [
         "A",
@@ -566,7 +566,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Office Procedure and Office Management",
+      "source": "Office Procedure and Office Management",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
       "question_english": "Consider the following statements about SOPs in school offices:\nI. SOPs reduce ambiguity and minimize errors in routine tasks.",
@@ -577,17 +577,17 @@
         "I and III only"
       ],
       "correct_answer": "d",
-      "explanation_english": "Standard Operating Procedures provide precise operational instructions that reduce administrative ambiguity, minimize errors, and establish objective benchmarks for evaluating administrative employee performance. While SOPs significantly enhance compliance and operational accuracy, they cannot completely eliminate audit objections if staff fail to execute procedures correctly or misinterpret statutory rules.",
-      "explanation_hindi": "सही उत्तर (d) है। मानक संचालन प्रक्रियाएँ प्रशासनिक अस्पष्टता को कम करने, त्रुटियों को न्यूनतम करने और प्रशासनिक कर्मचारी प्रदर्शन का मूल्यांकन करने के लिए वस्तुनिष्ठ मानदंड स्थापित करने के लिए सटीक संचालन निर्देश प्रदान करती हैं। जबकि एसओपी अनुपालन और संचालन सटीकता को महत्वपूर्ण रूप से बढ़ाते हैं, वे पूरी तरह से ऑडिट आपत्तियों को समाप्त नहीं कर सकते यदि कर्मचारी प्रक्रियाओं को सही ढंग से निष्पादित करने में विफल रहते हैं या वैधानिक नियमों की गलत व्याख्या करते हैं।",
+      "explanation_english": "Standard Operating Procedures provide precise operational instructions that reduce administrative ambiguity, minimize errors, and establish objective benchmarks for evaluating administrative employee performance. While SOPs significantly enhance compliance and operational accuracy, they cannot completely eliminate all human error or unforeseen circumstances. Option (d) correctly identifies that statements I and III are accurate regarding the function of SOPs.",
+      "explanation_hindi": "मानक संचालन प्रक्रियाएं सटीक परिचालन निर्देश प्रदान करती हैं जो प्रशासनिक अस्पष्टता को कम करती हैं, त्रुटियों को न्यूनतम करती हैं, और प्रशासनिक कर्मचारियों के प्रदर्शन का मूल्यांकन करने के लिए वस्तुनिष्ठ मानक स्थापित करती हैं। हालांकि एसओपी अनुपालन और परिचालन सटीकता को महत्वपूर्ण रूप से बढ़ाती हैं, वे सभी मानवीय त्रुटियों या अप्रत्याशित परिस्थितियों को पूरी तरह से समाप्त नहीं कर सकती हैं। विकल्प (d) सही ढंग से पहचानता है कि कथन I और III एसओपी के कार्य के संबंध में सटीक हैं। सही उत्तर (d) है।",
       "topic": "Office Procedure and Office Management",
       "difficulty": "medium",
-      "key_facts": [
-        "एसओपी प्रशासनिक प्रक्रियाओं में स्पष्टता लाते हैं।",
-        "एसओपी त्रुटियों को कम करने में सहायक होते हैं।",
-        "Printed answer key: (D) I and III only"
-      ],
+      "key_facts": "Printed answer key: (D) — SOPs reduce ambiguity, minimize errors, and set performance benchmarks but cannot eliminate all errors.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "c2a79bfa-dbe8-4507-bcba-f12f8feb64ce",

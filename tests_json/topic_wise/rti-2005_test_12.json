@@ -474,12 +474,12 @@
     {
       "id": "59259482-077a-48dc-86ed-e2e6a5cda28a",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना का अधिकार अधिनियम के तहत, यदि एक आवेदन सहायक सार्वजनिक सूचना अधिकारी को प्रस्तुत किया जाता है,\nतो गणना में पांच दिन जोड़े जाएंगे।",
+      "question_hindi": "सूचना का अधिकार अधिनियम, 2005 के तहत, जब कोई आवेदन सहायक लोक सूचना अधिकारी को प्रस्तुत किया जाता है, तो वैधानिक प्रतिक्रिया समयावधि में कितनी अतिरिक्त समयावधि जोड़ी जाती है?",
       "options_hindi": [
-        "विकल्प बी",
-        "विकल्प ए",
-        "विकल्प सी",
-        "विकल्प डी"
+        "तीन दिन",
+        "पांच दिन",
+        "सात दिन",
+        "दस दिन"
       ],
       "option_labels": [
         "A",
@@ -487,27 +487,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Right to Information Act 2005",
+      "source": "Right to Information Act, 2005 (Section 5(2))",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Under the RTI Act, if an application is submitted to an Assistant Public Information Officer, five days shall be added in computing the period for response.",
+      "question_english": "Under the Right to Information Act, 2005, what is the additional time period added to the statutory response timeline when an application is submitted to an Assistant Public Information Officer?",
       "options_english": [
-        "Five days shall be added in computing the period for response.",
-        "विकल्प ए",
-        "विकल्प सी",
-        "विकल्प डी"
+        "Three days",
+        "Five days",
+        "Seven days",
+        "Ten days"
       ],
-      "correct_answer": "a",
-      "explanation_english": "Under Section 5(2) of the Right to Information Act, when an RTI application or appeal is submitted to an Assistant Public Information Officer, an additional period of five days is added to the statutory timeline. This extension accounts for the transmission time required for the Assistant Public Information Officer to forward the document to the designated Public Information Officer.",
-      "explanation_hindi": "सही उत्तर (a) है। सूचना का अधिकार अधिनियम की धारा 5(2) के तहत, जब एक आरटीआई आवेदन या अपील सहायक सार्वजनिक सूचना अधिकारी को प्रस्तुत की जाती है, तो वैधानिक समय सीमा में पांच दिन जोड़े जाते हैं। यह विस्तार सहायक सार्वजनिक सूचना अधिकारी द्वारा दस्तावेज़ को निर्दिष्ट सार्वजनिक सूचना अधिकारी को अग्रेषित करने के लिए आवश्यक संचार समय को ध्यान में रखता है।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct. Section 5(2) of the RTI Act, 2005 stipulates that where an application is made to an Assistant Public Information Officer (APIO), a period of five days shall be added to the statutory time limit of 30 days for providing information, making the total timeline 35 days. This accounts for the time required by the APIO to forward the application to the Public Information Officer. Options (a), (c), and (d) state incorrect additional periods.",
+      "explanation_hindi": "विकल्प (b) सही है। RTI अधिनियम, 2005 की धारा 5(2) यह निर्धारित करती है कि जहां कोई आवेदन सहायक लोक सूचना अधिकारी (APIO) को किया जाता है, वहां सूचना प्रदान करने की 30 दिनों की वैधानिक समय सीमा में पांच दिनों की अवधि जोड़ी जाएगी, जिससे कुल समयावधि 35 दिन हो जाती है। यह APIO द्वारा आवेदन को लोक सूचना अधिकारी को अग्रेषित करने के लिए आवश्यक समय को ध्यान में रखता है। विकल्प (a), (c), और (d) गलत अतिरिक्त अवधि बताते हैं। सही उत्तर (b) है।",
       "topic": "Right to Information Act 2005",
       "difficulty": "medium",
-      "key_facts": [
-        "Section 5(2) provides for an extension of five days for response.",
-        "Printed answer key: (A) Five days shall be added in computing the period for response."
-      ],
+      "key_facts": "Printed answer key: (B) — RTI Act 2005 Section 5(2) adds 5 days when application is submitted to APIO.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "dd8a2df4-23ef-46bb-bc5d-37045f3f648c",

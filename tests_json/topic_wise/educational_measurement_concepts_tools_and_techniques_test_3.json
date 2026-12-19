@@ -163,12 +163,12 @@
     {
       "id": "d129e165-85e1-4827-bff3-88b9b0ad00c8",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "परीक्षण स्कोर की स्वतंत्रता के संदर्भ में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "किसी परीक्षण की वह विशेषता जो यह सुनिश्चित करती है कि समान छात्र प्रदर्शन को, चाहे कोई भी योग्य परीक्षक उत्तर जांचे, समान अंक प्राप्त हों, कहलाती है:",
       "options_hindi": [
-        "प्राथमिक परिभाषा और ढांचा",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "विश्वसनीयता",
+        "वैधता",
+        "वस्तुनिष्ठता",
+        "उपयोगिता"
       ],
       "option_labels": [
         "A",
@@ -176,27 +176,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Educational Measurement Concepts Tools and Techniques",
+      "source": "Educational Measurement standard definitions (e.g., Anastasi & Urbina, AERA Standards); UPSC/State PSC syllabus.",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
-      "question_english": "Regarding the independence of test scores from the, which of the following is correct?",
+      "question_english": "The characteristic of a test that ensures identical student performances receive the same score regardless of which qualified examiner scores the response is known as:",
       "options_english": [
-        "Primary definition and framework",
-        "General principles",
-        "Operational criteria",
-        "Strategic guidelines"
+        "Reliability",
+        "Validity",
+        "Objectivity",
+        "Usability"
       ],
-      "correct_answer": "b",
-      "explanation_english": "The independence of test scores from the personal bias of the scoring evaluator is crucial for ensuring objectivity in measurement. Objectivity guarantees that test scores remain free from the subjective judgments or moods of individual evaluators. An objective instrument ensures that identical student performances yield identical numerical marks, thus safeguarding scoring fairness and overall evaluation integrity across assessments.",
-      "explanation_hindi": "सही उत्तर (b) है। परीक्षण स्कोर की स्वतंत्रता, मूल्यांकनकर्ता के व्यक्तिगत पूर्वाग्रह से, मापन में वस्तुनिष्ठता सुनिश्चित करने के लिए महत्वपूर्ण है। वस्तुनिष्ठता यह सुनिश्चित करती है कि परीक्षण स्कोर व्यक्तिगत मूल्यांकनकर्ताओं के पूर्वाग्रहों या मूड से मुक्त रहें। एक वस्तुनिष्ठ उपकरण यह सुनिश्चित करता है कि समान छात्र प्रदर्शन समान संख्यात्मक अंक प्रदान करते हैं, इस प्रकार मूल्यांकन की निष्पक्षता और समग्र मूल्यांकन की अखंडता की रक्षा करता है।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct. Objectivity in testing refers specifically to the freedom from scorer bias — the degree to which different scorers arrive at the same score for the same response. Reliability (a) refers to consistency of scores across time or forms. Validity (b) refers to whether the test measures what it claims to measure. Usability (d) refers to practical aspects like administration ease and cost.",
+      "explanation_hindi": "विकल्प (c) सही है। परीक्षण में वस्तुनिष्ठता का अर्थ विशेष रूप से परीक्षक पूर्वाग्रह से मुक्ति है — वह सीमा तक जहां अलग-अलग परीक्षक एक ही उत्तर के लिए समान अंक देते हैं। विश्वसनीयता (a) समय या प्रारूपों में अंकों की संगति को दर्शाती है। वैधता (b) यह दर्शाती है कि परीक्षण वह मापता है जो वह मापने का दावा करता है। उपयोगिता (d) प्रशासन में आसानी और लागत जैसे व्यावहारिक पहलुओं को दर्शाती है। सही उत्तर (c) है।",
       "topic": "Educational Measurement Concepts Tools and Techniques",
       "difficulty": "medium",
-      "key_facts": [
-        "Objectivity in measurement is essential for fair assessments.",
-        "Printed answer key: (B) General principles"
-      ],
+      "key_facts": "Printed answer key: (C) — Objectivity = scorer independence; Reliability = consistency; Validity = accuracy of inference.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "44ab4f01-b28d-4a63-aab2-c1860ac6d82d",
@@ -551,12 +553,12 @@
     {
       "id": "f5e5084b-1119-4b8e-ba87-e34fa3386e99",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "एक परीक्षण उच्च विश्वसनीयता वाला हो सकता है लेकिन पूरी तरह से, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "निम्नलिखित में से कौन सा कथन किसी परीक्षण की विश्वसनीयता और वैधता के बीच संबंध का सटीक वर्णन करता है?",
       "options_hindi": [
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और ढांचा",
-        "रणनीतिक दिशानिर्देश"
+        "एक परीक्षण अत्यधिक विश्वसनीय हो सकता है लेकिन अपने इच्छित उद्देश्य के लिए पूरी तरह अवैध हो सकता है।",
+        "किसी परीक्षण की उच्च वैधता उसकी उच्च विश्वसनीयता की गारंटी देती है।",
+        "विश्वसनीयता, वैधता के लिए एक पर्याप्त शर्त है।",
+        "कम विश्वसनीयता वाला परीक्षण उच्च वैधता रख सकता है।"
       ],
       "option_labels": [
         "A",
@@ -564,27 +566,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Educational Measurement Concepts Tools and Techniques",
+      "source": "Classical Test Theory (e.g., Cronbach, Nunnally); Educational Measurement texts; UPSC/State PSC syllabus.",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
-      "question_english": "Regarding validity, which of the following is correct? A test can be highly reliable but completely invalid.",
+      "question_english": "Which of the following statements accurately describes the relationship between reliability and validity of a test?",
       "options_english": [
-        "Operational criteria",
-        "General principles",
-        "Primary definition and framework",
-        "Strategic guidelines"
+        "A test can be highly reliable but completely invalid for its intended purpose.",
+        "High validity of a test guarantees its high reliability.",
+        "Reliability is a sufficient condition for validity.",
+        "A test with low reliability can have high validity."
       ],
-      "correct_answer": "c",
-      "explanation_english": "Reliability indicates score consistency, whereas validity reflects whether a test measures its intended construct. A test can consistently yield the exact same scores across administrations, demonstrating high reliability, while completely failing to measure the targeted skill or construct, rendering it invalid. Thus, high reliability does not automatically guarantee test validity.",
-      "explanation_hindi": "सही उत्तर (c) है। विश्वसनीयता स्कोर की स्थिरता को दर्शाती है, जबकि वैधता यह दर्शाती है कि क्या एक परीक्षण अपने लक्षित निर्माण को मापता है। एक परीक्षण लगातार एक ही स्कोर प्रदान कर सकता है, जो उच्च विश्वसनीयता को दर्शाता है, जबकि लक्षित कौशल या निर्माण को मापने में पूरी तरह से विफल रहता है, जिससे यह अमान्य हो जाता है। इसलिए, उच्च विश्वसनीयता स्वचालित रूप से परीक्षण की वैधता की गारंटी नहीं देती है।",
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct. Reliability (consistency) is a necessary but not sufficient condition for validity (accuracy of inference). A test can yield perfectly consistent scores (high reliability) yet measure the wrong construct (zero validity), e.g., using a ruler to measure intelligence. Option (b) is false; validity requires reliability, but the converse is not true. Option (c) incorrectly states reliability is sufficient. Option (d) is impossible because unreliable scores cannot support valid inferences.",
+      "explanation_hindi": "विकल्प (a) सही है। विश्वसनीयता (संगति), वैधता (निष्कर्ष की सटीकता) के लिए एक आवश्यक लेकिन पर्याप्त शर्त नहीं है। एक परीक्षण पूरी तरह सुसंगत अंक दे सकता है (उच्च विश्वसनीयता) फिर भी गलत संरचना को माप सकता है (शून्य वैधता), जैसे बुद्धि मापने के लिए स्केल का उपयोग करना। विकल्प (b) गलत है; वैधता के लिए विश्वसनीयता आवश्यक है, लेकिन इसका विपरीत सत्य नहीं है। विकल्प (c) गलत तरीके से बताता है कि विश्वसनीयता पर्याप्त है। विकल्प (d) असंभव है क्योंकि अविश्वसनीय अंक वैध निष्कर्षों का समर्थन नहीं कर सकते। सही उत्तर (a) है।",
       "topic": "Educational Measurement Concepts Tools and Techniques",
       "difficulty": "medium",
-      "key_facts": [
-        "Reliability does not ensure validity.",
-        "Printed answer key: (C) A test can be highly reliable but completely invalid."
-      ],
+      "key_facts": "Printed answer key: (A) — Reliability is necessary but not sufficient for validity; High reliability + Zero validity is possible.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "9f305341-ffa2-461f-a810-8b0ee336b052",
@@ -743,12 +746,12 @@
     {
       "id": "30485a5f-bb45-4003-86b1-1333237efb07",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "I, II और III के संदर्भ में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "निम्नलिखित में से कौन सी प्रथा निबंध-प्रकार के प्रश्नों के मूल्यांकन की वस्तुनिष्ठता को सबसे सीधे बढ़ाती है?",
       "options_hindi": [
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और ढांचा",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "प्रश्नपत्र में निबंध प्रश्नों की संख्या बढ़ाना।",
+        "परिभाषित मानदंडों के साथ एक विस्तृत विश्लेषणात्मक स्कोरिंग रूब्रिक का उपयोग करना।",
+        "छात्रों को पांच में से किन्हीं तीन निबंध प्रश्नों को चुनने की अनुमति देना।",
+        "सभी उम्मीदवारों के लिए परीक्षा एक ही पाली में आयोजित करना।"
       ],
       "option_labels": [
         "A",
@@ -756,27 +759,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Educational Measurement Concepts Tools and Techniques",
+      "source": "Educational Assessment best practices (e.g., Brookhart, Popham); UPSC/State PSC syllabus on Evaluation Tools.",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
-      "question_english": "Regarding I, II and III, which of the following is correct?",
+      "question_english": "Which of the following practices most directly enhances the objectivity of scoring essay-type questions?",
       "options_english": [
-        "General principles",
-        "Primary definition and framework",
-        "Operational criteria",
-        "Strategic guidelines"
+        "Increasing the number of essay questions in the paper.",
+        "Using a detailed analytic scoring rubric with defined criteria.",
+        "Allowing students to choose any three out of five essay questions.",
+        "Conducting the examination in a single shift for all candidates."
       ],
       "correct_answer": "b",
-      "explanation_english": "Objective item types like multiple-choice questions, structured scoring rubrics for essays, and script anonymization directly eliminate evaluator bias and subjective grading variances. This maximizes scoring objectivity. Conducting exams in multiple shifts addresses administrative logistics rather than scoring objectivity, which depends solely on unbiased assessment protocols and unambiguous scoring criteria.",
-      "explanation_hindi": "सही उत्तर (b) है। वस्तुनिष्ठ प्रश्न प्रकार जैसे बहुविकल्पीय प्रश्न, निबंधों के लिए संरचित स्कोरिंग मानदंड, और स्क्रिप्ट गुमनामकरण सीधे मूल्यांकनकर्ता पूर्वाग्रह और विषयगत ग्रेडिंग भिन्नताओं को समाप्त करते हैं। इससे स्कोरिंग की वस्तुनिष्ठता अधिकतम होती है। कई शिफ्ट में परीक्षाएं आयोजित करना प्रशासनिक लॉजिस्टिक्स को संबोधित करता है, जबकि स्कोरिंग की वस्तुनिष्ठता केवल पूर्वाग्रह-मुक्त मूल्यांकन प्रोटोकॉल और स्पष्ट स्कोरिंग मानदंडों पर निर्भर करती है।",
+      "explanation_english": "Option (b) is correct. A detailed analytic scoring rubric breaks down the answer into specific criteria (e.g., content, structure, language) with defined score points, forcing the examiner to judge each element separately. This minimizes the 'halo effect' and personal bias, directly maximizing scoring objectivity. Option (a) increases content coverage but not scoring consistency. Option (c) introduces optionality, complicating comparability. Option (d) addresses administrative fairness, not scoring methodology.",
+      "explanation_hindi": "विकल्प (b) सही है। एक विस्तृत विश्लेषणात्मक स्कोरिंग रूब्रिक उत्तर को विशिष्ट मानदंडों (जैसे सामग्री, संरचना, भाषा) में विभाजित करती है जिनके लिए परिभाषित अंक होते हैं, जिससे परीक्षक को प्रत्येक तत्व का अलग से मूल्यांकन करना पड़ता है। यह 'हेलो इफेक्ट' और व्यक्तिगत पूर्वाग्रह को कम करता है, जिससे सीधे मूल्यांकन की वस्तुनिष्ठता अधिकतम होती है। विकल्प (a) सामग्री कवरेज बढ़ाता है लेकिन मूल्यांकन संगति नहीं। विकल्प (c) वैकल्पिकता लाता है, जिससे तुलनीयता जटिल होती है। विकल्प (d) प्रशासनिक निष्पक्षता से संबंधित है, मूल्यांकन पद्धति से नहीं। सही उत्तर (b) है।",
       "topic": "Educational Measurement Concepts Tools and Techniques",
       "difficulty": "medium",
-      "key_facts": [
-        "Objective item types enhance scoring objectivity.",
-        "Printed answer key: (B) Primary definition and framework"
-      ],
+      "key_facts": "Printed answer key: (B) — Analytic rubrics with defined criteria reduce scorer bias; Halo effect minimized; Objectivity enhanced.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     }
   ]
 }

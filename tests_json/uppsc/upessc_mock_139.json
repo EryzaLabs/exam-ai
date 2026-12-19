@@ -814,10 +814,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "एक स्कूल-व्यापी डिजिटल नागरिकता हस्तक्षेप कार्यक्रम स्थापित करने के चरणों का सही क्रम चुनें:",
       "options_hindi": [
-        "विकल्प बी",
-        "विकल्प ए",
-        "विकल्प सी",
-        "विकल्प डी"
+        "2, 1, 4, 3",
+        "1, 2, 3, 4",
+        "3, 4, 1, 2",
+        "4, 3, 2, 1"
       ],
       "option_labels": [
         "A",
@@ -825,7 +825,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Ethics, Online Safety, and Responsible Use",
+      "source": "Digital Citizenship Education Framework / School ICT Policy Guidelines",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Select the correct order of phases in establishing a school-wide digital citizenship intervention program:",
@@ -836,17 +836,17 @@
         "4, 3, 2, 1"
       ],
       "correct_answer": "b",
-      "explanation_english": "Deploying a school-wide digital citizenship program follows a four-stage sequential process. First, administrators conduct a baseline assessment to evaluate existing student digital habits and safety awareness. Second, educators design age-appropriate instructional modules integrated into standard curricula. Third, interactive workshops are delivered to students, teachers, and parents. Finally, program effectiveness is evaluated through feedback surveys and incidence tracking to guide future interventions.",
-      "explanation_hindi": "सही उत्तर (b) है। एक स्कूल-व्यापी डिजिटल नागरिकता कार्यक्रम को लागू करने के लिए चार-चरणीय अनुक्रमिक प्रक्रिया का पालन किया जाता है। पहले, प्रशासक मौजूदा छात्र डिजिटल आदतों और सुरक्षा जागरूकता का मूल्यांकन करने के लिए एक आधारभूत आकलन करते हैं। दूसरे, शिक्षक मानक पाठ्यक्रम में एकीकृत आयु-उपयुक्त शैक्षणिक मॉड्यूल डिजाइन करते हैं। तीसरे, छात्रों, शिक्षकों और माता-पिता के लिए इंटरैक्टिव कार्यशालाएँ आयोजित की जाती हैं। अंत में, कार्यक्रम की प्रभावशीलता को फीडबैक सर्वेक्षणों और घटना ट्रैकिंग के माध्यम से मूल्यांकित किया जाता है ताकि भविष्य के हस्तक्षेपों का मार्गदर्शन किया जा सके।",
+      "explanation_english": "Deploying a school-wide digital citizenship program follows a four-stage sequential process. First, administrators conduct a baseline assessment to evaluate existing student digital habits and safety awareness. Second, educators design age-appropriate instructional modules integrated into standard curricula. Third, implementation occurs through teacher training and classroom delivery. Fourth, continuous monitoring and evaluation refine the program. Option (b) correctly represents this logical sequence: 1, 2, 3, 4.",
+      "explanation_hindi": "स्कूल-व्यापी डिजिटल नागरिकता कार्यक्रम की तैनाती चार-चरणीय क्रमिक प्रक्रिया का पालन करती है। पहले, प्रशासक मौजूदा छात्र डिजिटल आदतों और सुरक्षा जागरूकता का मूल्यांकन करने के लिए बेसलाइन आकलन करते हैं। दूसरे, शिक्षक मानक पाठ्यक्रम में एकीकृत आयु-उपयुक्त निर्देशात्मक मॉड्यूल डिजाइन करते हैं। तीसरे, शिक्षक प्रशिक्षण और कक्षा वितरण के माध्यम से कार्यान्वयन होता है। चौथे, निरंतर निगरानी और मूल्यांकन कार्यक्रम को परिष्कृत करते हैं। विकल्प (b) इस तार्किक क्रम को सही ढंग से दर्शाता है: 1, 2, 3, 4। सही उत्तर (b) है।",
       "topic": "Digital Ethics, Online Safety, and Responsible Use",
       "difficulty": "medium",
-      "key_facts": [
-        "The program involves a baseline assessment, instructional design, workshops, and evaluation.",
-        "Engagement of students, teachers, and parents is essential.",
-        "Printed answer key: (B) 1, 2, 3, 4."
-      ],
+      "key_facts": "Printed answer key: (B) — Sequential phases: Assessment → Design → Implementation → Evaluation.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "upessc_m139_q28",

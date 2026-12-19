@@ -477,12 +477,12 @@
     {
       "id": "f2276aaf-4581-422a-bf6c-8aca2d64bc20",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "2. ई-पाठशाला",
+      "question_hindi": "सामान्य वित्तीय नियम (GFR) 2017 के नियम 149 के तहत, गवर्नमेंट ई-मार्केटप्लेस (GeM) पर उपलब्ध सामान्य उपयोग की वस्तुओं और सेवाओं के संबंध में केंद्रीय सरकार के मंत्रालयों और विभागों के लिए अनिवार्य खरीद आवश्यकता क्या है?",
       "options_hindi": [
-        "विकल्प सी",
-        "विकल्प बी",
-        "विकल्प ए",
-        "विकल्प डी"
+        "उन्हें ऐसी वस्तुओं और सेवाओं को अनिवार्य रूप से GeM के माध्यम से खरीदना होगा।",
+        "वे केवल तभी GeM के माध्यम से खरीद सकते हैं यदि कीमत बाजार दरों से कम हो।",
+        "उन्हें अन्यत्र खरीदने से पहले GeM विक्रेताओं से कम से कम तीन कोटेशन प्राप्त करने की आवश्यकता होती है।",
+        "वे 25 लाख रुपये से कम की खरीद के लिए GeM के उपयोग से छूट प्राप्त हैं।"
       ],
       "option_labels": [
         "A",
@@ -490,28 +490,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Government E-Procurement, Grievance, and Administrative Portals",
+      "source": "General Financial Rules (GFR) 2017, Rule 149; Department of Expenditure OM No. 1/2017-PPD",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "e-Pathshala",
+      "question_english": "Under Rule 149 of the General Financial Rules (GFR) 2017, what is the mandatory procurement requirement for Central Government Ministries and Departments regarding common-use goods and services available on the Government e-Marketplace (GeM)?",
       "options_english": [
-        "विकल्प सी",
-        "विकल्प बी",
-        "Rule 149 of the General Financial Rules",
-        "विकल्प डी"
+        "They must procure such goods and services mandatorily through GeM.",
+        "They may procure through GeM only if the price is lower than market rates.",
+        "They are required to obtain at least three quotations from GeM sellers before purchasing elsewhere.",
+        "They are exempt from using GeM for procurements below Rs. 25 lakh."
       ],
-      "correct_answer": "c",
-      "explanation_english": "Rule 149 of the General Financial Rules, 2017 mandates that all Central Government Ministries and Departments must procure common-use goods and services available on the portal through the Government e-Marketplace. This statutory provision establishes clear financial guidelines for direct purchasing, L-1 selection, and online bidding or reverse auctions. Consequently, public authorities are required to utilize this digital portal to ensure financial propriety, competitive pricing, and procedural transparency.",
-      "explanation_hindi": "सही उत्तर (c) है। सामान्य वित्तीय नियम, 2017 का नियम 149 यह अनिवार्य करता है कि सभी केंद्रीय सरकारी मंत्रालयों और विभागों को सरकारी ई-मार्केटप्लेस के माध्यम से पोर्टल पर उपलब्ध सामान्य उपयोग की वस्तुओं और सेवाओं की खरीद करनी चाहिए। यह वैधानिक प्रावधान सीधे खरीद, L-1 चयन, और ऑनलाइन बोली या रिवर्स नीलामी के लिए स्पष्ट वित्तीय दिशानिर्देश स्थापित करता है। परिणामस्वरूप, सार्वजनिक प्राधिकरणों को वित्तीय उचितता, प्रतिस्पर्धात्मक मूल्य निर्धारण, और प्रक्रियागत पारदर्शिता सुनिश्चित करने के लिए इस डिजिटल पोर्टल का उपयोग करना आवश्यक है।",
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct. Rule 149 of GFR 2017 explicitly mandates that all Central Government Ministries and Departments shall procure common-use goods and services available on GeM mandatorily through the portal. This provision establishes GeM as the primary and compulsory channel for such procurements, removing discretion to purchase from other sources for listed items.",
+      "explanation_hindi": "विकल्प (a) सही है। GFR 2017 का नियम 149 स्पष्ट रूप से अनिवार्य करता है कि सभी केंद्रीय सरकार के मंत्रालय और विभाग GeM पर उपलब्ध सामान्य उपयोग की वस्तुओं और सेवाओं को अनिवार्य रूप से पोर्टल के माध्यम से खरीदेंगे। यह प्रावधान GeM को ऐसी खरीद के लिए प्राथमिक और अनिवार्य चैनल के रूप में स्थापित करता है, जिससे सूचीबद्ध वस्तुओं के लिए अन्य स्रोतों से खरीद का विवेकाधिकार समाप्त हो जाता है। सही उत्तर (a) है।",
       "topic": "Government E-Procurement, Grievance, and Administrative Portals",
       "difficulty": "medium",
-      "key_facts": [
-        "Rule 149 mandates procurement through the Government e-Marketplace.",
-        "It establishes guidelines for direct purchasing and online bidding.",
-        "Printed answer key: (C) Rule 149 of the General Financial Rules"
-      ],
+      "key_facts": "Printed answer key: (A) — GFR 2017 Rule 149 mandates compulsory procurement of common-use goods/services available on GeM through the portal for Central Ministries/Departments.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "afb770f4-0069-4b67-b73e-e97aad5154c7",

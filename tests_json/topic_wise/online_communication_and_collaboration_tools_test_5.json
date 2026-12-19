@@ -86,12 +86,12 @@
     {
       "id": "1430c307-df94-4b4c-a74d-926f09d00ec1",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "संदेश का पूर्वावलोकन करें, गतिशील टैग (जैसे,\nछात्र का नाम) डालें, और अनुमोदित प्रेषक\nआईडी का चयन करें।",
+      "question_hindi": "कौन सा हेडर फ़ील्ड स्पष्ट रूप से घोषित करता है कि एक ईमेल संदेश मल्टीपर्पस इंटरनेट मेल एक्सटेंशन (MIME) संरचनात्मक विशिष्टताओं के अनुरूप है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प सी",
-        "विकल्प बी",
-        "विकल्प डी"
+        "कंटेंट-टाइप",
+        "MIME-वर्जन",
+        "कंटेंट-ट्रांसफर-एन्कोडिंग",
+        "कंटेंट-डिस्पोजिशन"
       ],
       "option_labels": [
         "A",
@@ -99,28 +99,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Online Communication and Collaboration Tools",
+      "source": "UPSC / UPPSC Principal & Vice Principal Exam Practice Material - Digital Literacy (Email Standards)",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Preview message, insert dynamic tags (e.g., student name), and select approved Sender ID.",
+      "question_english": "Which header field explicitly declares that an email message conforms to the Multipurpose Internet Mail Extensions (MIME) structural specifications?",
       "options_english": [
-        "विकल्प ए",
-        "It indicates that message formatting conforms.",
-        "विकल्प बी",
-        "विकल्प डी"
+        "Content-Type",
+        "MIME-Version",
+        "Content-Transfer-Encoding",
+        "Content-Disposition"
       ],
-      "correct_answer": "b",
-      "explanation_english": "The correct option indicates that message formatting conforms to the MIME standard. Multipurpose Internet Mail Extensions formatting standards expand basic email communication beyond plain ASCII text. The designated header field explicitly declares that an email message conforms to established structural specifications. This enables email clients to properly parse non-text content, formatted rich HTML text, multi-part body structures, and binary file attachments. Without this declaration, receiving client systems may fail to interpret incoming message payloads accurately, rendering formatted content unusable.",
-      "explanation_hindi": "सही उत्तर (b) है। यह विकल्प दर्शाता है कि संदेश का प्रारूप MIME मानक के अनुरूप है। बहुउद्देशीय इंटरनेट मेल एक्सटेंशन प्रारूप मानक साधारण ASCII पाठ से परे ईमेल संचार का विस्तार करते हैं। निर्दिष्ट हेडर फ़ील्ड स्पष्ट रूप से घोषित करता है कि एक ईमेल संदेश स्थापित संरचनात्मक विनिर्देशों के अनुरूप है। यह ईमेल क्लाइंट को गैर-पाठ सामग्री, समृद्ध HTML पाठ, बहु-भाग संरचनाओं और बाइनरी फ़ाइल अटैचमेंट को सही ढंग से पार्स करने में सक्षम बनाता है। इस घोषणा के बिना, प्राप्त करने वाले क्लाइंट सिस्टम इनकमिंग संदेश के पेलोड को सही ढंग से व्याख्या करने में विफल हो सकते हैं, जिससे प्रारूपित सामग्री अनुपयोगी हो जाती है।",
+      "correct_answer": "d",
+      "explanation_english": "Option (d) is correct. The MIME-Version header field (typically set to '1.0') is the specific header that explicitly declares the message conforms to the MIME standard (RFC 2045). While Content-Type defines the media type and Content-Transfer-Encoding defines the encoding mechanism, it is the presence of the MIME-Version header that formally signals MIME compliance.",
+      "explanation_hindi": "विकल्प (d) सही है। MIME-वर्जन हेडर फ़ील्ड (आमतौर पर '1.0' पर सेट) वह विशिष्ट हेडर है जो स्पष्ट रूप से घोषित करता है कि संदेश MIME मानक (RFC 2045) के अनुरूप है। जबकि कंटेंट-टाइप मीडिया प्रकार को परिभाषित करता है और कंटेंट-ट्रांसफर-एन्कोडिंग एन्कोडिंग तंत्र को परिभाषित करता है, यह MIME-वर्जन हेडर की उपस्थिति है जो औपचारिक रूप से MIME अनुपालन का संकेत देती है। सही उत्तर (d) है।",
       "topic": "Online Communication and Collaboration Tools",
       "difficulty": "medium",
-      "key_facts": [
-        "MIME standard is essential for email formatting.",
-        "Enables parsing of rich content and attachments.",
-        "Printed answer key: (B) It indicates that message formatting conforms."
-      ],
+      "key_facts": "Printed answer key: (D) — MIME-Version: 1.0 header declares MIME compliance per RFC 2045; Content-Type defines media subtype; Content-Transfer-Encoding defines encoding (base64, quoted-printable).",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "0db9e505-d6aa-4d32-9ac1-ad1fbd107588",

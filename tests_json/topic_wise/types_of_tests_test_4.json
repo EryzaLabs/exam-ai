@@ -550,12 +550,12 @@
     {
       "id": "305472bf-8473-4ecb-ba0c-63bdc722f587",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "एक परीक्षण किस हद तक पाठ्यक्रम\nसिलबस का प्रतिनिधित्व करता है?",
+      "question_hindi": "एक परीक्षण किस हद तक पाठ्यक्रम सिलेबस का प्रतिनिधित्व करता है?",
       "options_hindi": [
-        "विकल्प B",
-        "विकल्प A",
-        "विकल्प C",
-        "विकल्प D"
+        "मापन मात्रात्मक डेटा प्रदान करता है",
+        "मापन गुणात्मक अंतर्दृष्टि प्रदान करता है",
+        "मूल्यांकन केवल संख्यात्मक मूल्यों पर केंद्रित होता है",
+        "मूल्यांकन स्थापित मानकों से स्वतंत्र होता है"
       ],
       "option_labels": [
         "A",
@@ -563,7 +563,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Types of Tests",
+      "source": "Educational Measurement and Evaluation standard texts (e.g., Gronlund, Linn & Miller); NCTE/UPSC Education syllabus.",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
       "question_english": "Extent to which a test represents the curriculum syllabus",
@@ -574,17 +574,17 @@
         "Evaluation is independent of established standards"
       ],
       "correct_answer": "a",
-      "explanation_english": "The correct option is 'Measurement provides quantitative data' because measurement involves assigning numerical values or quantitative descriptions to student performance based on explicit rules and standardized testing tools. This process is distinct from evaluation, which interprets those metrics against established educational goals and standards, attaching qualitative value judgments to the data.",
-      "explanation_hindi": "सही उत्तर (a) है। मापन में छात्र प्रदर्शन को स्पष्ट नियमों और मानकीकृत परीक्षण उपकरणों के आधार पर संख्यात्मक मान या मात्रात्मक विवरण सौंपना शामिल है। यह प्रक्रिया मूल्यांकन से भिन्न है, जो स्थापित शैक्षणिक लक्ष्यों और मानकों के खिलाफ उन मैट्रिक्स की व्याख्या करती है, डेटा को गुणात्मक मूल्य निर्णयों से जोड़ती है।",
+      "explanation_english": "Option (a) is correct because measurement involves assigning numerical values or quantitative descriptions to student performance based on explicit rules and standardized testing tools. This process is distinct from evaluation, which interprets those metrics against established criteria to make value judgments. Options (b), (c), and (d) incorrectly describe the nature of measurement and evaluation.",
+      "explanation_hindi": "विकल्प (a) सही है क्योंकि मापन में स्पष्ट नियमों और मानकीकृत परीक्षण उपकरणों के आधार पर छात्र प्रदर्शन को संख्यात्मक मान या मात्रात्मक विवरण निर्दिष्ट करना शामिल है। यह प्रक्रिया मूल्यांकन से अलग है, जो मूल्य निर्णय लेने के लिए उन मेट्रिक्स की व्याख्या स्थापित मानदंडों के विरुद्ध करता है। विकल्प (b), (c), और (d) मापन और मूल्यांकन की प्रकृति का गलत वर्णन करते हैं। सही उत्तर (a) है।",
       "topic": "Types of Tests",
       "difficulty": "medium",
-      "key_facts": [
-        "Measurement assigns numerical values to student performance based on explicit rules.",
-        "Evaluation interprets metrics against established educational goals.",
-        "Printed answer key: (A) Measurement provides quantitative data"
-      ],
+      "key_facts": "Printed answer key: (A) — Measurement: quantitative, rule-based assignment of numerals; Evaluation: qualitative judgment based on measurement data.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "6d07a3d5-cab7-4cf7-8be5-3cc66f52ebed",

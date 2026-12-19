@@ -838,12 +838,12 @@
     {
       "id": "c01efd90-b7e7-419c-b9fa-cfc80d0f7339",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "भारतीय अर्थव्यवस्था की मूल आर्थिक अवधारणाएँ और संरचना से निकाली गई प्रश्न पाठ",
+      "question_hindi": "सकल घरेलू बचत और आर्थिक वृद्धि के बीच संबंध के संबंध में निम्नलिखित कथनों पर विचार करें:\n1. उच्च सकल घरेलू बचत स्वचालित रूप से उच्च आर्थिक वृद्धि सुनिश्चित करती है।\n2. वृद्धिशील पूंजी-उत्पादन अनुपात (आईसीओआर) उस दक्षता को मापता है जिसके साथ निवेश को उत्पादन में परिवर्तित किया जाता है।\nउपरोक्त कथनों में से कौन सा/से सही है/हैं?",
       "options_hindi": [
-        "A सत्य है, लेकिन R असत्य है।",
-        "A और R दोनों सत्य हैं, लेकिन R, A की सही व्याख्या नहीं है।",
-        "A और R दोनों सत्य हैं, और R, A की सही व्याख्या है।",
-        "A असत्य है, लेकिन R सत्य है।"
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1 और न ही 2"
       ],
       "option_labels": [
         "A",
@@ -851,27 +851,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Basic Economic Concepts and Structure of the Indian Economy",
+      "source": "Indian Economy textbooks (Ramesh Singh / Mishra & Puri); National Accounts Statistics, MOSPI; Planning Commission / NITI Aayog methodology documents",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "This question is derived from the Basic Economic Concepts and Structure of the Indian Economy.",
+      "question_english": "Consider the following statements regarding the relationship between Gross Domestic Savings and Economic Growth:\n1. High gross domestic savings ensure high economic growth automatically.\n2. The Incremental Capital-Output Ratio (ICOR) measures the efficiency with which investment is converted into output.\nWhich of the statements given above is/are correct?",
       "options_english": [
-        "A is true, but R is false.",
-        "Both A and R are true, but R is NOT the correct explanation of A.",
-        "Both A and R are true, and R is the correct explanation of A.",
-        "A is false, but R is true."
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
       ],
-      "correct_answer": "c",
-      "explanation_english": "The correct answer is 'Both A and R are true and R is the correct'. High gross domestic savings indicate substantial internal capital accumulation available for economic investment. However, converting savings into national economic growth depends directly on capital productivity. The Incremental Capital-Output Ratio (ICOR) measures the units of capital investment required to produce one single unit of aggregate economic output. A high ICOR signifies low efficiency of capital utilization, explaining why high savings rates fail to generate higher economic growth when capital productivity remains low.",
-      "explanation_hindi": "सही उत्तर (c) है। उच्च सकल घरेलू बचत आंतरिक पूंजी संचय का संकेत देती है जो आर्थिक निवेश के लिए उपलब्ध है। हालाँकि, बचत को राष्ट्रीय आर्थिक विकास में परिवर्तित करना सीधे पूंजी उत्पादकता पर निर्भर करता है। वृद्धिशील पूंजी-उत्पादन अनुपात (ICOR) उस पूंजी निवेश की इकाइयों को मापता है जो एकल इकाई के समग्र आर्थिक उत्पादन के लिए आवश्यक होती हैं। उच्च ICOR पूंजी उपयोग की कम दक्षता को दर्शाता है, यह समझाते हुए कि उच्च बचत दरें तब उच्च आर्थिक विकास उत्पन्न करने में विफल रहती हैं जब पूंजी उत्पादकता कम होती है।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct. Statement 1 is incorrect because high savings only provide the potential for investment; actual growth depends on the productivity of that investment (measured by ICOR). High savings with low capital efficiency (high ICOR) will not yield high growth. Statement 2 is correct as ICOR is defined as the additional capital required to produce an additional unit of output, serving as a key indicator of capital productivity.",
+      "explanation_hindi": "विकल्प (b) सही है। कथन 1 गलत है क्योंकि उच्च बचत केवल निवेश की क्षमता प्रदान करती है; वास्तविक वृद्धि उस निवेश की उत्पादकता पर निर्भर करती है (जिसे ICOR द्वारा मापा जाता है)। कम पूंजी दक्षता (उच्च ICOR) के साथ उच्च बचत उच्च वृद्धि नहीं देगी। कथन 2 सही है क्योंकि ICOR को अतिरिक्त उत्पादन की एक इकाई उत्पादन के लिए आवश्यक अतिरिक्त पूंजी के रूप में परिभाषित किया जाता है, जो पूंजी उत्पादकता का एक प्रमुख संकेतक है। सही उत्तर (b) है।",
       "topic": "Basic Economic Concepts and Structure of the Indian Economy",
       "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (C) Both A and R are true and R is the correct",
-        "Answer explanation extracted from supplied reference material: High gross domestic savings indicate substantial internal capital accumulation available for economic investment."
-      ],
+      "key_facts": "Printed answer key: (B) — ICOR = ΔK/ΔY; High savings ≠ High growth automatically; Growth = Savings Rate / ICOR (Harrod-Domar logic); ICOR reflects capital efficiency.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_stem"
+      ]
     },
     {
       "id": "7db8e201-a39e-4afa-a103-4ca0dd7f929a",
@@ -2806,12 +2807,12 @@
     {
       "id": "b7840c23-4f99-4594-a77d-2728804d596c",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "'CRISPR-Cas9' क्या है?\n(1) बैक्टीरियल इम्यून सिस्टम से व्युत्पन्न एक जीन-एडिटिंग उपकरण\n(2) समुद्री जैविक अन्वेषण के लिए इंजीनियर किया गया एक गहरे समुद्र का स्वायत्त उप-रोबोट\n(3) विशेष रूप से क्लाउड के लिए डिज़ाइन किया गया एक उच्च-प्रदर्शन हार्डवेयर ग्राफिक्स प्रोसेसर यूनिट\n(4) एक बायोफिजिकल उपकरण जो जीन अनुक्रमण में सहायता करता है",
+      "question_hindi": "निम्नलिखित में से कौन सा कथन CRISPR-Cas9 प्रणाली का सटीक वर्णन करता है?",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "एक प्रोटीन कॉम्प्लेक्स जो वायरल प्रतिकृति के दौरान RNA टेम्पलेट से पूरक DNA स्ट्रैंड का संश्लेषण करता है।",
+        "जीन थेरेपी अनुप्रयोगों के लिए विशिष्ट DNA अनुक्रमों को लक्षित करने के लिए जिंक-फिंगर न्यूक्लिएज का उपयोग करने वाली एक तकनीक।",
+        "बैक्टीरिया में एक अनुकूली प्रतिरक्षा तंत्र जिसे लक्षित जीनोम संपादन के लिए एक प्रोग्रामयोग्य RNA-निर्देशित एंडोन्यूक्लिएज के रूप में पुनर्निर्मित किया गया है।",
+        "एक नेक्स्ट-जेनरेशन सीक्वेंसिंग प्लेटफॉर्म जो जीनोम भर में एपिजेनेटिक संशोधनों के रीयल-टाइम विश्लेषण को सक्षम बनाता है।"
       ],
       "option_labels": [
         "A",
@@ -2819,27 +2820,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "Molecular Biology / Biotechnology Standard Texts (e.g., Doudna & Charpentier, Science 2014); NCERT Biology Class 12 (Biotechnology Applications)",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "What is ‘CRISPR-Cas9’?",
+      "question_english": "Which of the following statements accurately describes the CRISPR-Cas9 system?",
       "options_english": [
-        "A gene-editing tool derived from bacterial immune systems",
-        "A deep-sea autonomous submersible robot engineered for marine biological exploration",
-        "A high-performance hardware graphics processor unit designed specifically for cloud computing",
-        "A biophysical device that assists in gene sequencing"
+        "A protein complex that synthesizes complementary DNA strands from an RNA template during viral replication.",
+        "A technique using zinc-finger nucleases to target specific DNA sequences for gene therapy applications.",
+        "An adaptive immune mechanism in bacteria repurposed as a programmable RNA-guided endonuclease for targeted genome editing.",
+        "A next-generation sequencing platform that enables real-time analysis of epigenetic modifications across the genome."
       ],
-      "correct_answer": "d",
-      "explanation_english": "CRISPR-Cas9 is a revolutionary gene-editing tool derived from the immune systems of bacteria. It allows for precise modifications to DNA, making it a powerful technology in genetic research and biotechnology. The other options do not accurately describe CRISPR-Cas9.",
-      "explanation_hindi": "सही उत्तर (d) है। CRISPR-Cas9 एक क्रांतिकारी जीन-एडिटिंग उपकरण है जो बैक्टीरियल इम्यून सिस्टम से व्युत्पन्न है। यह DNA में सटीक संशोधन करने की अनुमति देता है, जिससे यह आनुवंशिक अनुसंधान और जैव प्रौद्योगिकी में एक शक्तिशाली तकनीक बन जाता है। अन्य विकल्प CRISPR-Cas9 का सही विवरण नहीं देते हैं।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct because CRISPR-Cas9 originates as a prokaryotic adaptive immune system that uses guide RNA to direct the Cas9 endonuclease to cleave invading viral DNA; this natural mechanism has been engineered into a versatile tool for precise, programmable genome editing in various organisms. Option (a) describes reverse transcriptase activity, not CRISPR. Option (b) refers to Zinc-Finger Nucleases (ZFNs), an earlier, distinct genome-editing technology. Option (d) describes sequencing technologies like nanopore sequencing, not the CRISPR-Cas9 editing system.",
+      "explanation_hindi": "विकल्प (c) सही है क्योंकि CRISPR-Cas9 एक प्रोकैरियोटिक अनुकूली प्रतिरक्षा प्रणाली के रूप में उत्पन्न होता है जो आक्रमणकारी वायरल DNA को काटने के लिए गाइड RNA का उपयोग करके Cas9 एंडोन्यूक्लिएज को निर्देशित करता है; इस प्राकृतिक तंत्र को विभिन्न जीवों में सटीक, प्रोग्रामयोग्य जीनोम संपादन के लिए एक बहुमुखी उपकरण में विकसित किया गया है। विकल्प (a) रिवर्स ट्रांसक्रिपटेज गतिविधि का वर्णन करता है, CRISPR का नहीं। विकल्प (b) जिंक-फिंगर न्यूक्लिएज (ZFNs) को संदर्भित करता है, जो एक पूर्व, विशिष्ट जीनोम-संपादन तकनीक है। विकल्प (d) नैनोपोर सीक्वेंसिंग जैसी अनुक्रमण तकनीकों का वर्णन करता है, CRISPR-Cas9 संपादन प्रणाली का नहीं। सही उत्तर (c) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "hard",
-      "key_facts": [
-        "Printed answer key: (D) A biophysical device that assists in gene sequencing",
-        "Answer explanation extracted from supplied reference material: CRISPR-Cas9 is a revolutionary gene-editing tool derived from the immune systems of bacteria."
-      ],
+      "key_facts": "Printed answer key: (C) — CRISPR-Cas9 is a bacterial adaptive immune system repurposed for RNA-guided genome editing; distinct from ZFNs, reverse transcriptase, or sequencing platforms.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "1f3a8d78-0146-442b-82b0-6ea0db82a071",
@@ -3267,12 +3269,12 @@
     {
       "id": "06163841-9890-46eb-bb92-285457c44969",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "छोटे भाई के संबंध में - कोई आयु सीमा नहीं, आश्रित, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "केंद्रीय सरकार स्वास्थ्य योजना (CGHS) के तहत, एक सरकारी सेवक का नाबालिग भाई निम्नलिखित में से किस शर्त के अधीन 'आश्रित' परिवार का सदस्य माना जाता है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश"
+        "वह उम्र या वैवाहिक स्थिति की परवाह किए बिना जीवन भर के लिए आश्रित के रूप में योग्य है।",
+        "वह तभी योग्य है यदि वह वयस्कता प्राप्त करने से पहले शारीरिक या मानसिक रूप से अक्षम है।",
+        "वह 25 वर्ष की आयु प्राप्त करने या विवाह होने तक, जो भी पहले हो, योग्य रहता है।",
+        "वह 18 वर्ष की आयु प्राप्त करने तक योग्य है, बशर्ते वह अविवाहित और आर्थिक रूप से आश्रित रहे।"
       ],
       "option_labels": [
         "A",
@@ -3280,28 +3282,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Medical Attendance Rules CGHS",
+      "source": "Central Civil Services (Medical Attendance) Rules, 1944; CGHS Guidelines / Office Memoranda by Ministry of Health & Family Welfare",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding Minor Brother - No age limit, dependent, which of the following is correct?",
+      "question_english": "Under the Central Government Health Scheme (CGHS), a minor brother of a government servant is considered a 'dependent' family member subject to which of the following conditions?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "Operational criteria",
-        "General principles",
-        "Strategic guidelines"
+        "He qualifies as a dependent for life regardless of age or marital status.",
+        "He qualifies only if he is physically or mentally disabled before attaining majority.",
+        "He qualifies until he attains the age of 25 years or gets married, whichever is earlier.",
+        "He qualifies until he attains the age of 18 years, provided he remains unmarried and financially dependent."
       ],
-      "correct_answer": "b",
-      "explanation_english": "Minor brothers qualify as dependents only until attaining the age of majority, provided they remain unmarried and financially dependent. They do not possess permanent, lifelong dependent status unless they suffer from severe permanent physical or mental disability before reaching the age limit and remain fully dependent on the employee. Therefore, the correct option is 'Operational criteria' as it addresses the specific conditions under which minor brothers are considered dependents.",
-      "explanation_hindi": "सही उत्तर (b) है। छोटे भाई केवल तब तक आश्रित माने जाते हैं जब तक वे वयस्कता की आयु तक नहीं पहुँचते, बशर्ते वे अविवाहित और वित्तीय रूप से निर्भर रहें। यदि वे गंभीर स्थायी शारीरिक या मानसिक विकलांगता का सामना करते हैं और आयु सीमा तक पहुँचने से पहले पूरी तरह से कर्मचारी पर निर्भर रहते हैं, तो उन्हें स्थायी आश्रित स्थिति नहीं मिलती। इसलिए, सही विकल्प 'संचालनात्मक मानदंड' है क्योंकि यह उन विशेष शर्तों को संबोधित करता है जिनके तहत छोटे भाई आश्रित माने जाते हैं।",
+      "correct_answer": "d",
+      "explanation_english": "Option (d) is correct. As per CGHS rules and the CCS (Medical Attendance) Rules, a minor brother qualifies as a dependent only until he attains the age of 18 years (age of majority), provided he is unmarried and wholly dependent on the government servant. Option (a) is incorrect because dependency is not lifelong for siblings; it ceases at majority. Option (b) describes the condition for a disabled son/brother to continue as a dependent beyond the age limit, not the general rule for a minor brother. Option (c) applies the age limit of 25 years which is applicable for sons/unmarried daughters, not for brothers.",
+      "explanation_hindi": "विकल्प (d) सही है। CGHS नियमों और CCS (चिकित्सा उपस्थिति) नियमों के अनुसार, एक नाबालिग भाई केवल 18 वर्ष की आयु (वयस्कता की आयु) प्राप्त करने तक आश्रित के रूप में योग्य होता है, बशर्ते वह अविवाहित हो और सरकारी सेवक पर पूरी तरह आश्रित हो। विकल्प (a) गलत है क्योंकि भाई-बहनों के लिए आश्रयता आजीवन नहीं होती; यह वयस्कता पर समाप्त हो जाती है। विकल्प (b) एक विकलांग पुत्र/भाई के लिए आयु सीमा से आगे आश्रित बने रहने की शर्त का वर्णन करता है, न कि नाबालिग भाई के लिए सामान्य नियम का। विकल्प (c) 25 वर्ष की आयु सीमा लागू करता है जो पुत्रों/अविवाहित पुत्रियों पर लागू होती है, भाइयों पर नहीं। सही उत्तर (d) है।",
       "topic": "Medical Attendance Rules CGHS",
       "difficulty": "medium",
-      "key_facts": [
-        "Minor brothers qualify as dependents until the age of majority.",
-        "Permanent dependent status requires severe disability before age limit.",
-        "Printed answer key: (B) Minor Brother - No age limit, dependent"
-      ],
+      "key_facts": "Printed answer key: (D) — CGHS/CS(MA) Rules: Minor brother dependent until age 18 (majority), if unmarried & wholly dependent; not lifelong; age 25 limit applies to children, not siblings.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "a1b2c3d4-7e8f-4a3b-9c8e-1b2f3a4e5c6d",

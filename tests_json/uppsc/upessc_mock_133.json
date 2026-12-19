@@ -923,12 +923,12 @@
     {
       "id": "upessc_m133_q30",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "छात्र के साथ एक सहायक संवाद करें ताकि उनकी वास्तविक वैचारिक समझ का आकलन किया जा सके।",
+      "question_hindi": "यदि किसी शिक्षक को संदेह हो कि किसी छात्र ने मौलिक कार्य के बजाय AI-जनित पाठ प्रस्तुत किया है, तो सबसे उपयुक्त पहला कदम क्या है?",
       "options_hindi": [
-        "विकल्प डी",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प ए"
+        "छात्र को तुरंत विद्यालय से निष्कासित कर देना",
+        "सूचना पट्ट पर छात्र का नाम सार्वजनिक करना",
+        "अभिभावकों को बताए बिना असाइनमेंट हटा देना",
+        "समझ की जाँच हेतु छात्र से सकारात्मक संवाद करना"
       ],
       "option_labels": [
         "A",
@@ -936,28 +936,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Ethics, Online Safety, and Responsible Use",
+      "source": "UNESCO Guidance on Generative AI in Education",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Conduct a supportive dialogue with the student to assess their actual conceptual understanding.",
+      "question_english": "What is the best first step for a teacher who suspects a student submitted AI-generated text instead of original work?",
       "options_english": [
-        "विकल्प डी",
-        "विकल्प बी",
-        "विकल्प सी",
-        "Digital Etiquette"
+        "Expelling the student from the school immediately",
+        "Publishing the student name on a notice board",
+        "Deleting the assignment without informing parents",
+        "Holding a supportive talk to check understanding"
       ],
       "correct_answer": "d",
-      "explanation_english": "Digital etiquette, often referred to as netiquette, defines the electronic standards of conduct and procedural norms governing digital interactions. It focuses on encouraging polite, respectful, and appropriate communication across digital platforms while mitigating online harassment and disruptive behavior. Educational institutions emphasize digital etiquette to foster constructive online learning environments, teach students social awareness in virtual spaces, and prevent peer conflict during collaborative digital activities and electronic communications.",
-      "explanation_hindi": "सही उत्तर (d) है। डिजिटल शिष्टाचार, जिसे अक्सर नेटिकेट कहा जाता है, डिजिटल इंटरैक्शन को नियंत्रित करने वाले इलेक्ट्रॉनिक आचार के मानकों और प्रक्रियात्मक मानदंडों को परिभाषित करता है। यह डिजिटल प्लेटफार्मों पर विनम्र, सम्मानजनक और उचित संचार को प्रोत्साहित करने पर केंद्रित है, जबकि ऑनलाइन उत्पीड़न और विघटनकारी व्यवहार को कम करता है। शैक्षणिक संस्थान डिजिटल शिष्टाचार पर जोर देते हैं ताकि वे रचनात्मक ऑनलाइन शिक्षण वातावरण को बढ़ावा दें, छात्रों को आभासी स्थानों में सामाजिक जागरूकता सिखाएं, और सहयोगात्मक डिजिटल गतिविधियों और इलेक्ट्रॉनिक संचार के दौरान सहपाठी संघर्ष को रोकें।",
+      "explanation_english": "Constructive academic integrity practice starts with a supportive dialogue to verify the student's actual conceptual understanding before punitive action. Option (D) is correct.",
+      "explanation_hindi": "शैक्षणिक ईमानदारी के अंतर्गत दंडात्मक कार्रवाई से पहले छात्र की वास्तविक समझ जाँचने हेतु सहायक संवाद करना सर्वोत्तम पहला कदम है। सही उत्तर (d) है।",
       "topic": "Digital Ethics, Online Safety, and Responsible Use",
       "difficulty": "medium",
-      "key_facts": [
-        "Digital etiquette promotes respectful communication online.",
-        "Educational institutions teach social awareness in virtual spaces.",
-        "Printed answer key: (D) Digital Etiquette"
-      ],
+      "key_facts": "Printed answer key: (D) — Begin with supportive dialogue to verify understanding.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "upessc_m133_q31",

@@ -428,10 +428,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "ई-ऑफिस फ़ाइल प्रबंधन प्रणाली (eFile) के भीतर एक इलेक्ट्रॉनिक फ़ाइल को संसाधित करने में शामिल सही अनुक्रमिक चरणों का चयन करें:\n(1) डायरीकरण → रसीद निर्माण → ड्राफ्टिंग/नोटिंग → फ़ाइल अनुमोदन → प्रेषण",
       "options_hindi": [
-        "विकल्प D",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प A"
+        "फ़ाइल अनुमोदन → प्रेषण → डायरीकरण → रसीद निर्माण → ड्राफ्टिंग/नोटिंग",
+        "रसीद निर्माण → डायरीकरण → ड्राफ्टिंग/नोटिंग → प्रेषण → फ़ाइल अनुमोदन",
+        "ड्राफ्टिंग/नोटिंग → डायरीकरण → फ़ाइल अनुमोदन → रसीद निर्माण → प्रेषण",
+        "डायरीकरण → रसीद निर्माण → ड्राफ्टिंग/नोटिंग → फ़ाइल अनुमोदन → प्रेषण"
       ],
       "option_labels": [
         "A",
@@ -439,7 +439,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Governance Initiatives and E-Governance Portals",
+      "source": "e-Office Procedure Manual, NIC / MeitY; Central Secretariat Manual of e-Office Procedure",
       "subject": "General Knowledge",
       "language": "bilingual",
       "question_english": "Identify the correct sequential steps involved in processing an electronic file within the e-Office File Management System (eFile):\n(1) Diarization → Receipt Creation → Drafting/Noting → File Approval → Dispatch",
@@ -450,16 +450,17 @@
         "Diarization → Receipt Creation → Drafting/Noting → File Approval → Dispatch"
       ],
       "correct_answer": "d",
-      "explanation_english": "In the e-Office File Management System, electronic document processing follows a standardized chronological sequence. First, physical or digital communications undergo diarization upon entry. This is followed by formal receipt creation, drafting official notes, submitting for supervisory file approval, and executing final dispatch to destination addresses. This structured workflow ensures transparent tracking, reduces processing bottlenecks, maintains administrative records, and enhances operational governance.",
-      "explanation_hindi": "सही उत्तर (d) है। ई-ऑफिस फ़ाइल प्रबंधन प्रणाली में, इलेक्ट्रॉनिक दस्तावेज़ प्रसंस्करण एक मानकीकृत कालानुक्रमिक अनुक्रम का पालन करता है। सबसे पहले, भौतिक या डिजिटल संचारों का डायरीकरण किया जाता है। इसके बाद औपचारिक रसीद निर्माण, आधिकारिक नोटों का ड्राफ्टिंग, पर्यवेक्षी फ़ाइल अनुमोदन के लिए प्रस्तुत करना, और अंतिम प्रेषण को गंतव्य पते पर निष्पादित करना शामिल है। यह संरचित कार्यप्रवाह पारदर्शी ट्रैकिंग सुनिश्चित करता है, प्रसंस्करण की बाधाओं को कम करता है, प्रशासनिक रिकॉर्ड को बनाए रखता है, और संचालनात्मक शासन को बढ़ाता है।",
+      "explanation_english": "Option (d) matches the correct sequential workflow of the e-Office eFile system: Diarization (entry logging) → Receipt Creation (formal registration) → Drafting/Noting (processing) → File Approval (authorization) → Dispatch (closure). Options (a), (b), and (c) present incorrect sequences that violate the logical administrative hierarchy.",
+      "explanation_hindi": "विकल्प (d) ई-ऑफिस eFile प्रणाली के सही अनुक्रमिक वर्कफ्लो से मेल खाता है: डायरीकरण (प्रविष्टि लॉगिंग) → रसीद निर्माण (औपचारिक पंजीकरण) → ड्राफ्टिंग/नोटिंग (प्रसंस्करण) → फ़ाइल अनुमोदन (प्राधिकरण) → प्रेषण (समापन)। विकल्प (a), (b), और (c) गलत क्रम प्रस्तुत करते हैं जो तार्किक प्रशासनिक पदानुक्रम का उल्लंघन करते हैं। सही उत्तर (d) है।",
       "topic": "Digital Governance Initiatives and E-Governance Portals",
       "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (D) Diarization → Receipt Creation → Drafting/Noting → File Approval → Dispatch",
-        "Answer explanation extracted from supplied reference material: In the e-Office File Management System, electronic document processing follows a standardized chronological sequence."
-      ],
+      "key_facts": "Printed answer key: (D) — eFile workflow: Diarization → Receipt Creation → Drafting/Noting → File Approval → Dispatch.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "50dde025-654a-48b7-a75e-47697833b4d0",

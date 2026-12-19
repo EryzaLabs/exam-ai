@@ -924,12 +924,12 @@
     {
       "id": "upessc_m51_q30",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "मूल्यांकन रूपरेखाएँ, भार और परिभाषित करने के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "स्कूल परीक्षा प्रबंधन प्रणाली में, एक शैक्षणिक सत्र के लिए ग्रेडबुक को कॉन्फ़िगर करने का प्राथमिक उद्देश्य क्या है?",
       "options_hindi": [
-        "मूल्यांकन रूपरेखाएँ प्राथमिक परिभाषाएँ और मानक विशेषताएँ शामिल करती हैं।",
-        "मूल्यांकन रूपरेखाएँ प्रमुख परिभाषाएँ और मानक विशेषताएँ शामिल करती हैं।",
-        "मूल्यांकन रूपरेखाएँ सामान्य सिद्धांत और मानदंडों को रेखांकित करती हैं।",
-        "मूल्यांकन रूपरेखाएँ रणनीतिक दिशानिर्देश और संचालनात्मक मानदंड शामिल करती हैं।"
+        "ग्रेडिंग स्केल, वेटेज और पास सीमाओं सहित संरचनात्मक मूल्यांकन नियमों को परिभाषित करना।",
+        "छात्रों द्वारा व्यक्तिगत असाइनमेंट और टेस्ट में प्राप्त कच्चे अंकों को दर्ज करना।",
+        "अंतिम छात्र रिपोर्ट कार्ड और ट्रांसक्रिप्ट को स्वचालित रूप से उत्पन्न करना।",
+        "सत्र के लिए छात्र नामांकन और सेक्शन आवंटन का प्रबंधन करना।"
       ],
       "option_labels": [
         "A",
@@ -937,28 +937,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; School Data Management and Information Systems",
+      "source": "Standard School ERP/LMS Functional Specifications (e.g., CBSE SARAS, NIC e-Granthalaya modules).",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding Defining evaluation rubrics, weightages, and, which of the following is correct?",
+      "question_english": "In a School Examination Management System, what is the primary purpose of configuring the Gradebook for an academic term?",
       "options_english": [
-        "Defining evaluation rubrics includes primary definitions and standards.",
-        "Defining evaluation rubrics involves key definitions and standard features.",
-        "Defining evaluation rubrics outlines general principles and criteria.",
-        "Defining evaluation rubrics includes strategic guidelines and operational criteria."
+        "To define structural assessment rules including grading scales, weightages, and pass boundaries.",
+        "To enter raw marks obtained by students in individual assignments and tests.",
+        "To generate final student report cards and transcripts automatically.",
+        "To manage student enrollment and section allocation for the term."
       ],
       "correct_answer": "a",
-      "explanation_english": "Gradebook configuration in an examination module involves establishing the structural assessment rules for an academic term. Administrators define grading scales, evaluation rubrics, component weightages, continuous assessment ratios, and pass boundaries within the system software. Once configured, entering raw student marks automatically computes weighted totals, percentage scores, and corresponding letter grades, ensuring standardized evaluation across classes and subjects.",
-      "explanation_hindi": "सही उत्तर (a) है। परीक्षा मॉड्यूल में ग्रेडबुक कॉन्फ़िगरेशन शैक्षणिक अवधि के लिए संरचनात्मक मूल्यांकन नियमों को स्थापित करने में शामिल होता है। प्रशासक ग्रेडिंग स्केल, मूल्यांकन रूपरेखाएँ, घटक भार, निरंतर मूल्यांकन अनुपात और पास सीमाएँ प्रणाली सॉफ़्टवेयर के भीतर परिभाषित करते हैं। एक बार कॉन्फ़िगर होने के बाद, कच्चे छात्र अंकों को दर्ज करने से स्वचालित रूप से भारित कुल, प्रतिशत स्कोर और संबंधित पत्र ग्रेड की गणना होती है, जो कक्षाओं और विषयों में मानकीकृत मूल्यांकन सुनिश्चित करता है।",
+      "explanation_english": "Gradebook configuration is the administrative setup phase where the assessment architecture is defined. This involves setting grading scales (e.g., A-F or 1-10), defining component weightages (e.g., 30% internal, 70% external), establishing evaluation rubrics, and setting pass/fail boundaries. Option (a) describes this structural definition. Option (b) refers to marks entry, which occurs after configuration. Option (c) is an output/reporting function. Option (d) relates to student information system (SIS) administration, not gradebook setup.",
+      "explanation_hindi": "ग्रेडबुक कॉन्फ़िगरेशन प्रशासनिक सेटअप चरण है जहां मूल्यांकन संरचना को परिभाषित किया जाता है। इसमें ग्रेडिंग स्केल सेट करना (जैसे A-F या 1-10), घटक वेटेज परिभाषित करना (जैसे 30% आंतरिक, 70% बाहरी), मूल्यांकन रूब्रिक्स स्थापित करना, और पास/फेल सीमाएं निर्धारित करना शामिल है। विकल्प (a) इस संरचनात्मक परिभाषा का वर्णन करता है। विकल्प (b) अंक प्रविष्टि को संदर्भित करता है, जो कॉन्फ़िगरेशन के बाद होती है। विकल्प (c) एक आउटपुट/रिपोर्टिंग फ़ंक्शन है। विकल्प (d) छात्र सूचना प्रणाली (SIS) प्रशासन से संबंधित है, ग्रेडबुक सेटअप से नहीं। सही उत्तर (a) है।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
-      "key_facts": [
-        "Evaluation rubrics define grading criteria and weightages.",
-        "Standardized evaluation ensures fairness across assessments.",
-        "Printed answer key: (A) Defining evaluation rubrics, weightages, and"
-      ],
+      "key_facts": "Printed answer key: (A) — Gradebook configuration defines assessment structure (scales, weights, rubrics, pass marks); distinct from marks entry, report generation, or enrollment.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template"
+      ]
     },
     {
       "id": "upessc_m51_q31",

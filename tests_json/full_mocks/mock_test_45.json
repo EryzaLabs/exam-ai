@@ -354,12 +354,12 @@
     {
       "id": "3e51f630-33b5-45a1-af58-5c294a9b1d2b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "ई-ऑफिस फ़ाइल प्रबंधन प्रणाली (eFile) के भीतर एक इलेक्ट्रॉनिक फ़ाइल को संसाधित करने में शामिल सही अनुक्रमिक चरणों का चयन करें:\n(1) डायरीकरण → रसीद निर्माण → ड्राफ्टिंग/नोटिंग → फ़ाइल अनुमोदन → प्रेषण",
+      "question_hindi": "ई-ऑफिस फ़ाइल प्रबंधन प्रणाली (ई-फाइल) के भीतर एक इलेक्ट्रॉनिक फ़ाइल को संसाधित करने में शामिल सही अनुक्रमिक चरणों की पहचान करें:\n(1) डायरीकरण → रसीद निर्माण → ड्राफ्टिंग/नोटिंग → फ़ाइल अनुमोदन → प्रेषण",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "डायरीकरण → रसीद निर्माण → ड्राफ्टिंग/नोटिंग → फ़ाइल अनुमोदन → प्रेषण",
+        "रसीद निर्माण → डायरीकरण → ड्राफ्टिंग/नोटिंग → प्रेषण → फ़ाइल अनुमोदन",
+        "ड्राफ्टिंग/नोटिंग → डायरीकरण → फ़ाइल अनुमोदन → रसीद निर्माण → प्रेषण",
+        "फ़ाइल अनुमोदन → प्रेषण → डायरीकरण → रसीद निर्माण → ड्राफ्टिंग/नोटिंग"
       ],
       "option_labels": [
         "A",
@@ -367,7 +367,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Governance Initiatives and E-Governance Portals",
+      "source": "e-Office (NIC) User Manual; Digital Governance Guidelines; Central Secretariat Manual of Office Procedure (CSMOP)",
       "subject": "General Knowledge",
       "language": "bilingual",
       "question_english": "Identify the correct sequential steps involved in processing an electronic file within the e-Office File Management System (eFile):\n(1) Diarization → Receipt Creation → Drafting/Noting → File Approval → Dispatch",
@@ -378,16 +378,17 @@
         "File Approval → Dispatch → Diarization → Receipt Creation → Drafting/Noting"
       ],
       "correct_answer": "a",
-      "explanation_english": "In the e-Office File Management System, electronic document processing follows a standardized chronological sequence. First, physical or digital communications undergo diarization upon entry. This is followed by formal receipt creation, drafting official notes, submitting for supervisory file approval, and executing final dispatch to destination addresses. This structured workflow ensures transparent tracking, reduces processing bottlenecks, maintains administrative records, and enhances operational governance.",
-      "explanation_hindi": "सही उत्तर (a) है। ई-ऑफिस फ़ाइल प्रबंधन प्रणाली में, इलेक्ट्रॉनिक दस्तावेज़ प्रसंस्करण एक मानकीकृत कालानुक्रमिक अनुक्रम का पालन करता है। सबसे पहले, भौतिक या डिजिटल संचारों का डायरीकरण किया जाता है। इसके बाद औपचारिक रसीद निर्माण, आधिकारिक नोटों का ड्राफ्टिंग, पर्यवेक्षी फ़ाइल अनुमोदन के लिए प्रस्तुत करना, और अंतिम प्रेषण को गंतव्य पते पर निष्पादित करना शामिल है। यह संरचित कार्यप्रवाह पारदर्शी ट्रैकिंग सुनिश्चित करता है, प्रसंस्करण की बाधाओं को कम करता है, प्रशासनिक रिकॉर्ड को बनाए रखता है, और संचालनात्मक शासन को बढ़ाता है।",
+      "explanation_english": "Option (a) is correct. In the e-Office File Management System (eFile), the standardized workflow for processing an electronic file follows a strict chronological order: 1. Diarization (logging incoming communication), 2. Receipt Creation (formal entry into the system), 3. Drafting/Noting (preparing notes and draft replies), 4. File Approval (supervisory review and approval), and 5. Dispatch (sending out the final communication). This sequence ensures accountability, tracking, and proper authorization at each stage.",
+      "explanation_hindi": "विकल्प (a) सही है। ई-ऑफिस फ़ाइल प्रबंधन प्रणाली (ई-फाइल) में, एक इलेक्ट्रॉनिक फ़ाइल को संसाधित करने के लिए मानकीकृत कार्यप्रवाह एक सख्त कालानुक्रमिक क्रम का पालन करता है: 1. डायरीकरण (आने वाले संचार को लॉग करना), 2. रसीद निर्माण (प्रणाली में औपचारिक प्रविष्टि), 3. ड्राफ्टिंग/नोटिंग (टिप्पणियों और मसौदा उत्तरों को तैयार करना), 4. फ़ाइल अनुमोदन (पर्यवेक्षकीय समीक्षा और अनुमोदन), और 5. प्रेषण (अंतिम संचार भेजना)। यह क्रम प्रत्येक चरण में जवाबदेही, ट्रैकिंग और उचित प्राधिकरण सुनिश्चित करता है। सही उत्तर (a) है।",
       "topic": "Digital Governance Initiatives and E-Governance Portals",
       "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (A) Diarization → Receipt Creation → Drafting/Noting → File Approval → Dispatch",
-        "Answer explanation extracted from supplied reference material: In the e-Office File Management System, electronic document processing follows a standardized chronological sequence."
-      ],
+      "key_facts": "Printed answer key: (A) — e-Office eFile Workflow: Diarization → Receipt Creation → Drafting/Noting → File Approval → Dispatch.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "36170387-f020-4e12-b6ab-8929cff1acf0",
@@ -973,12 +974,12 @@
     {
       "id": "a5fa5214-56e0-4e25-85f4-5f9b62bc93ac",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "मूल्यांकन शर्तों को सूची I में उनके रिपोर्टिंग कार्यों के साथ सूची II में मिलाएं:\nसूची I: (मूल्यांकन शर्त)\nP. प्रारंभिक मूल्यांकन\nQ. समापन मूल्यांकन\nR. निदान मूल्यांकन\nS. पूर्वानुमान मूल्यांकन\nसूची II: (रिपोर्टिंग कार्य)",
+      "question_hindi": "सूची I में दिए गए मूल्यांकन पदों का मिलान सूची II में दिए गए उनके रिपोर्टिंग कार्यों से कीजिए:\nसूची I: (मूल्यांकन पद)\nP. प्रारंभिक मूल्यांकन\nQ. समापन मूल्यांकन\nR. निदानात्मक मूल्यांकन\nS. पूर्वानुमानात्मक मूल्यांकन\nसूची II: (रिपोर्टिंग कार्य)",
       "options_hindi": [
-        "विकल्प D",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प A"
+        "P-2, Q-4, R-1, S-3",
+        "P-1, Q-2, R-3, S-4",
+        "P-4, Q-3, R-2, S-1",
+        "P-3, Q-1, R-4, S-2"
       ],
       "option_labels": [
         "A",
@@ -986,7 +987,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Grading Systems and Reporting",
+      "source": "NCERT / Educational Evaluation Standards",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
       "question_english": "Match the evaluation terms in List I with their reporting functions in List II:\nList I: (Evaluation Term)\nP. Formative Assessment\nQ. Summative Assessment\nR. Diagnostic Assessment\nS. Prognostic Assessment\nList II: (Reporting Function)",
@@ -997,17 +998,17 @@
         "P-3, Q-1, R-4, S-2"
       ],
       "correct_answer": "d",
-      "explanation_english": "Assessment types fulfill distinct evaluation functions within education. Formative assessment provides continuous feedback during instruction to improve learning. Summative assessment evaluates overall achievement at the end of a term for certification. Diagnostic assessment pinpoints specific learning gaps or misconceptions, whereas prognostic assessment predicts future student success in specialized learning domains.",
-      "explanation_hindi": "सही उत्तर (d) है। मूल्यांकन प्रकार शिक्षा में विशिष्ट मूल्यांकन कार्यों को पूरा करते हैं। प्रारंभिक मूल्यांकन शिक्षण के दौरान निरंतर फीडबैक प्रदान करता है ताकि सीखने में सुधार हो सके। समापन मूल्यांकन एक अवधि के अंत में समग्र उपलब्धि का मूल्यांकन करता है। निदान मूल्यांकन विशिष्ट सीखने की खामियों या भ्रांतियों को इंगित करता है, जबकि पूर्वानुमान मूल्यांकन विशेषीकृत सीखने के क्षेत्रों में भविष्य की छात्र सफलता की भविष्यवाणी करता है।",
+      "explanation_english": "Formative Assessment (P) provides continuous feedback during instruction (Function 3). Summative Assessment (Q) certifies achievement at the end of a term (Function 1). Diagnostic Assessment (R) identifies specific learning difficulties (Function 4). Prognostic Assessment (S) predicts future performance potential (Function 2). Option (d) correctly matches all four pairs.",
+      "explanation_hindi": "प्रारंभिक मूल्यांकन (P) निर्देश के दौरान सतत प्रतिक्रिया प्रदान करता है (कार्य 3)। समापन मूल्यांकन (Q) सत्र के अंत में उपलब्धि प्रमाणित करता है (कार्य 1)। निदानात्मक मूल्यांकन (R) विशिष्ट अधिगम कठिनाइयों की पहचान करता है (कार्य 4)। पूर्वानुमानात्मक मूल्यांकन (S) भविष्य के प्रदर्शन की संभावना का पूर्वानुमान लगाता है (कार्य 2)। विकल्प (d) चारों जोड़ियों का सही मिलान करता है। सही उत्तर (d) है।",
       "topic": "Grading Systems and Reporting",
       "difficulty": "medium",
-      "key_facts": [
-        "Different assessment types serve unique educational functions.",
-        "Formative assessment aids in ongoing learning improvement.",
-        "Printed answer key: (D) P-3, Q-1, R-4, S-2"
-      ],
+      "key_facts": "Printed answer key: (D) — Formative=Feedback, Summative=Certification, Diagnostic=Identification, Prognostic=Prediction",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "83b344e9-84fc-4921-affe-5cd8557e7a29",

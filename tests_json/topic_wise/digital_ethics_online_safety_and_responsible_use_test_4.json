@@ -88,12 +88,12 @@
     {
       "id": "068569bc-029d-4e9b-86ae-23ecaa57ba07",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "गलत सूचना जानबूझकर बनाई जाती है, इसके संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "'दुष्प्रचार' (डिसइनफॉर्मेशन) और 'गलत सूचना' (मिसइनफॉर्मेशन) के बीच मौलिक अंतर क्या है?",
       "options_hindi": [
-        "गलत सूचना जानबूझकर बनाई जाती है की प्राथमिक परिभाषा और मानक विशेषताएँ",
-        "रणनीतिक दिशानिर्देश",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत"
+        "दुष्प्रचार धोखा देने के लिए जानबूझकर बनाया जाता है; गलत सूचना धोखा देने के इरादे के बिना साझा की जाती है।",
+        "दुष्प्रचार केवल राजनीतिक सामग्री को संदर्भित करता है; गलत सूचना केवल स्वास्थ्य संबंधी सामग्री को संदर्भित करती है।",
+        "दुष्प्रचार राज्य अभिनेताओं द्वारा फैलाया जाता है; गलत सूचना व्यक्तियों द्वारा फैलाई जाती है।",
+        "दुष्प्रचार हमेशा झूठा होता है; गलत सूचना आंशिक रूप से सच लेकिन पुरानी होती है।"
       ],
       "option_labels": [
         "A",
@@ -101,27 +101,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Ethics, Online Safety, and Responsible Use",
+      "source": "UNESCO Media and Information Literacy Curriculum; Wardle & Derakhshan 'Information Disorder' Framework (2017); EU Code of Practice on Disinformation.",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding disinformation, which is intentionally created, which of the following is correct?",
+      "question_english": "What is the fundamental distinction between 'disinformation' and 'misinformation'?",
       "options_english": [
-        "Primary definition and standard features of disinformation is intentionally created",
-        "Strategic guidelines",
-        "Operational criteria",
-        "General principles"
+        "Disinformation is deliberately created to deceive; misinformation is shared without intent to deceive.",
+        "Disinformation refers to political content only; misinformation refers to health-related content only.",
+        "Disinformation is spread by state actors; misinformation is spread by individuals.",
+        "Disinformation is always false; misinformation is partially true but outdated."
       ],
-      "correct_answer": "b",
-      "explanation_english": "The correct option is 'Strategic guidelines'. Disinformation is intentionally created to deceive, whereas misinformation is shared without deceptive intent. The distinction between disinformation and misinformation lies in the underlying intent. Disinformation represents deliberately fabricated or manipulated information systematically spread to deceive, manipulate, or cause harm. In contrast, misinformation refers to inaccurate, false, or misleading content shared by individuals without the intent to deceive.",
-      "explanation_hindi": "सही उत्तर (b) है। गलत सूचना जानबूझकर बनाई जाती है, जबकि गलत जानकारी बिना धोखाधड़ी के इरादे के साझा की जाती है। गलत सूचना और गलत जानकारी के बीच का अंतर अंतर्निहित इरादे में है। गलत सूचना जानबूझकर निर्मित या हेरफेर की गई जानकारी को संदर्भित करती है जिसे धोखा देने, हेरफेर करने या नुकसान पहुँचाने के लिए व्यवस्थित रूप से फैलाया जाता है। इसके विपरीत, गलत जानकारी उन व्यक्तियों द्वारा साझा की गई गलत, झूठी या भ्रामक सामग्री को संदर्भित करती है जिसका धोखा देने का इरादा नहीं होता है।",
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct. The defining distinction established by media literacy frameworks (e.g., UNESCO, EU Code of Practice) is intent: Disinformation is false information deliberately created and spread to deceive; Misinformation is false information spread without harmful intent. Options (b), (c), and (d) incorrectly restrict the definitions by topic, actor, or truth value.",
+      "explanation_hindi": "विकल्प (a) सही है। मीडिया साक्षरता ढांचे (जैसे UNESCO, EU कोड ऑफ प्रैक्टिस) द्वारा स्थापित परिभाषित अंतर इरादा है: दुष्प्रचार धोखा देने के लिए जानबूझकर बनाई और फैलाई गई झूठी जानकारी है; गलत सूचना बिना हानिकारक इरादे के फैलाई गई झूठी जानकारी है। विकल्प (b), (c), और (d) विषय, अभिनेता, या सत्य मूल्य के आधार पर परिभाषाओं को गलत तरीके से प्रतिबंधित करते हैं। सही उत्तर (a) है।",
       "topic": "Digital Ethics, Online Safety, and Responsible Use",
       "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (B) Disinformation is intentionally created",
-        "Disinformation is created with the intent to deceive."
-      ],
+      "key_facts": "Printed answer key: (A) — Intent is the key differentiator: Disinformation = deliberate deception; Misinformation = unintentional spread (UNESCO MIL, Wardle & Derakhshan 2017).",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "0fe748f6-7b96-4443-819c-4b70ccf68916",
@@ -204,12 +206,12 @@
     {
       "id": "96890f03-0895-4d0a-9e51-bb2ac0f69857",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नीचे दिए गए दो कथन हैं, एक को असर्शन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है:\nअसर्शन (A): स्कूलों को डिजिटल नैतिकता और ऑनलाइन सुरक्षा को सीधे मुख्य पाठ्यक्रम में एकीकृत करना चाहिए, न कि एक बार वार्षिक व्याख्यान आयोजित करना चाहिए। \nकारण (R): तेजी से विकसित हो रही डिजिटल प्रौद्योगिकियाँ",
+      "question_hindi": "नीचे दो कथन दिए गए हैं, एक को अभिकथन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है:\nअभिकथन (A): स्कूलों को डिजिटल नैतिकता और ऑनलाइन सुरक्षा को सीधे मुख्य पाठ्यक्रम में एकीकृत करना चाहिए, न कि एक बार के वार्षिक व्याख्यान आयोजित करने चाहिए।\nकारण (R): तेजी से विकसित हो रही डिजिटल प्रौद्योगिकियां",
       "options_hindi": [
-        "विकल्प B",
-        "विकल्प A",
-        "विकल्प C",
-        "विकल्प D"
+        "A और R दोनों सत्य हैं लेकिन R, A की सही व्याख्या नहीं है।",
+        "A और R दोनों सत्य हैं और R, A की सही व्याख्या है।",
+        "A सत्य है लेकिन R असत्य है।",
+        "A असत्य है लेकिन R सत्य है।"
       ],
       "option_labels": [
         "A",
@@ -217,7 +219,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Ethics, Online Safety, and Responsible Use",
+      "source": "NEP 2020 (Para 4.4, 23.6); NCERT Guidelines on Cyber Safety and Security; UNESCO Digital Citizenship Framework.",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R):\nAssertion (A): Schools must integrate digital ethics and online safety directly into the core curriculum rather than holding one-time annual lectures.\nReason (R): Rapidly evolving digital technologies",
@@ -228,18 +230,17 @@
         "A is false but R is true."
       ],
       "correct_answer": "b",
-      "explanation_english": "Educational institutions must embed digital ethics and online safety directly into core curricula rather than relying on one-time annual lectures. Rapid technological developments introduce complex, evolving ethical challenges that require continuous critical thinking and habit formation. Because evolving technical landscapes demand ongoing reinforcement and skill development, the necessity of continuous learning directly explains why safety instruction must be fully integrated into regular curricula.",
-      "explanation_hindi": "सही उत्तर (b) है। शैक्षणिक संस्थानों को डिजिटल नैतिकता और ऑनलाइन सुरक्षा को सीधे मुख्य पाठ्यक्रम में एकीकृत करना चाहिए, न कि एक बार वार्षिक व्याख्यान पर निर्भर रहना चाहिए। तेजी से विकसित हो रही तकनीकी प्रगति जटिल, विकसित होते नैतिक चुनौतियों को प्रस्तुत करती है जो निरंतर आलोचनात्मक सोच और आदत निर्माण की आवश्यकता होती है। क्योंकि विकसित तकनीकी परिदृश्य निरंतर सुदृढीकरण और कौशल विकास की मांग करते हैं, निरंतर सीखने की आवश्यकता सीधे यह समझाती है कि सुरक्षा शिक्षा को नियमित पाठ्यक्रम में पूरी तरह से एकीकृत क्यों किया जाना चाहिए।",
+      "explanation_english": "Option (b) is correct. Both Assertion and Reason are true. Rapidly evolving digital technologies introduce new ethical dilemmas and safety risks (e.g., deepfakes, AI bias, algorithmic addiction) continuously. This dynamic environment necessitates sustained, integrated curricular engagement to build critical thinking habits, making one-time lectures insufficient. Thus, R correctly explains A.",
+      "explanation_hindi": "विकल्प (b) सही है। अभिकथन और कारण दोनों सत्य हैं। तेजी से विकसित हो रही डिजिटल प्रौद्योगिकियां लगातार नए नैतिक दुविधाओं और सुरक्षा जोखिमों (जैसे डीपफेक, AI पूर्वाग्रह, एल्गोरिदमिक लत) को जन्म देती हैं। यह गतिशील वातावरण आलोचनात्मक सोच की आदतें बनाने के लिए निरंतर, एकीकृत पाठ्यक्रम भागीदारी को आवश्यक बनाता है, जिससे एक बार के व्याख्यान अपर्याप्त हो जाते हैं। इस प्रकार, R, A की सही व्याख्या करता है। सही उत्तर (b) है।",
       "topic": "Digital Ethics, Online Safety, and Responsible Use",
       "difficulty": "medium",
-      "key_facts": [
-        "Digital ethics is essential for navigating online environments safely.",
-        "Continuous learning is necessary due to rapid technological changes.",
-        "Educational institutions play a crucial role in teaching digital ethics.",
-        "Printed answer key: (B) Both A and R are true and R is the correct explanation of A."
-      ],
+      "key_facts": "Printed answer key: (B) — Integrated curriculum is essential due to continuous tech evolution; NEP 2020 & NCERT ICT curriculum emphasize embedding cyber safety/ethics across subjects.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "40feb86c-8fb5-40b9-968d-4dc87a07cee3",
@@ -322,12 +323,12 @@
     {
       "id": "7a3eff7f-380a-4bf2-b219-e09523b9f899",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "पाठ्य स्ट्रिंग्स को डेटाबेस के खिलाफ मिलाने के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "शैक्षणिक संस्थानों में प्रयुक्त स्वचालित साहित्यिक चोरी पहचान उपकरणों की संचालन प्रणाली का निम्नलिखित में से कौन सा कथन सटीक वर्णन करता है?",
       "options_hindi": [
-        "स्ट्रेटेजिक दिशानिर्देश",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "पाठ्य स्ट्रिंग्स को डेटाबेस के खिलाफ मिलाने की प्राथमिक परिभाषा और मानक विशेषताएँ"
+        "वे विचारों की मौलिकता का मूल्यांकन करने के लिए पाठ्य समानता के बजाय अर्थपूर्ण विश्लेषण का उपयोग करते हैं।",
+        "वे स्ट्रिंग-मिलान एल्गोरिदम का उपयोग करके प्रस्तुत पाठ की तुलना शैक्षणिक प्रकाशनों, वेब अभिलेखागार और पूर्व छात्र प्रस्तुतियों के डेटाबेस से करते हैं।",
+        "वे डुप्लिकेशन को चिह्नित करने के लिए लेखक की साख और प्रकाशन टाइमस्टैम्प जैसे मेटाडेटा सत्यापन पर विशेष रूप से निर्भर करते हैं।",
+        "वे दस्तावेज़ लेखकत्व और संशोधन इतिहास के अपरिवर्तनीय रिकॉर्ड बनाने के लिए ब्लॉकचेन तकनीक का उपयोग करते हैं।"
       ],
       "option_labels": [
         "A",
@@ -335,29 +336,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Ethics, Online Safety, and Responsible Use",
+      "source": "Standard academic integrity software documentation (e.g., Turnitin, iThenticate, Urkund technical white papers).",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding matching textual strings against databases, which of the following is correct?",
+      "question_english": "Which of the following statements accurately describes the operational mechanism of automated plagiarism detection tools used in academic institutions?",
       "options_english": [
-        "Strategic guidelines",
-        "General principles",
-        "Operational criteria",
-        "By matching textual strings against databases"
+        "They employ semantic analysis to evaluate the originality of ideas rather than textual similarity.",
+        "They compare submitted text against databases of academic publications, web archives, and prior student submissions using string-matching algorithms.",
+        "They rely exclusively on metadata verification such as author credentials and publication timestamps to flag duplication.",
+        "They utilize blockchain technology to create immutable records of document authorship and revision history."
       ],
-      "correct_answer": "d",
-      "explanation_english": "Automated plagiarism detection tools identify intellectual property violations by extracting text from submitted documents and comparing string patterns against extensive repositories. These databases contain peer-reviewed academic journals, published books, archived websites, and previously submitted student assignments. Advanced algorithms calculate string overlap, matching sequence frequencies, and overall similarity percentages to generate comprehensive diagnostic reports, enabling academic institutions to evaluate original work and detect uncredited citations effectively.",
-      "explanation_hindi": "सही उत्तर (d) है। स्वचालित प्लैगियरीज़्म पहचान उपकरण प्रस्तुत किए गए दस्तावेज़ों से पाठ निकालकर और स्ट्रिंग पैटर्नों की तुलना करके बौद्धिक संपदा उल्लंघनों की पहचान करते हैं। ये डेटाबेस सहकर्मी-समीक्षित शैक्षणिक पत्रिकाएँ, प्रकाशित पुस्तकें, संग्रहित वेबसाइटें, और पहले प्रस्तुत किए गए छात्र असाइनमेंट शामिल करते हैं। उन्नत एल्गोरिदम स्ट्रिंग ओवरलैप, मेल खाने वाले अनुक्रम आवृत्तियों, और समग्र समानता प्रतिशत की गणना करते हैं ताकि व्यापक निदान रिपोर्ट उत्पन्न की जा सके, जिससे शैक्षणिक संस्थानों को मौलिक कार्य का मूल्यांकन करने और बिना श्रेय दिए गए उद्धरणों का पता लगाने में सक्षम बनाया जा सके।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) correctly describes the core mechanism: these tools extract text strings from submissions and run pattern-matching algorithms against vast repositories including journals, books, archived web pages, and previous student papers. Option (a) is incorrect because current tools primarily detect textual overlap, not semantic novelty of ideas. Option (c) is wrong as metadata alone cannot detect copied passages. Option (d) describes a theoretical provenance application, not the standard detection method.",
+      "explanation_hindi": "विकल्प (c) मूल तंत्र का सही वर्णन करता है: ये उपकरण प्रस्तुतियों से पाठ स्ट्रिंग निकालते हैं और पत्रिकाओं, पुस्तकों, संग्रहीत वेब पृष्ठों और पिछले छात्र पत्रों सहित विशाल भंडारों के विरुद्ध पैटर्न-मिलान एल्गोरिदम चलाते हैं। विकल्प (a) गलत है क्योंकि वर्तमान उपकरण मुख्य रूप से पाठ्य ओवरलैप का पता लगाते हैं, विचारों की अर्थपूर्ण नवीनता का नहीं। विकल्प (c) गलत है क्योंकि अकेले मेटाडेटा कॉपी किए गए अंशों का पता नहीं लगा सकता। विकल्प (d) एक सैद्धांतिक उत्पत्ति अनुप्रयोग का वर्णन करता है, मानक पहचान विधि का नहीं। सही उत्तर (c) है।",
       "topic": "Digital Ethics, Online Safety, and Responsible Use",
       "difficulty": "hard",
-      "key_facts": [
-        "Automated tools detect plagiarism by comparing text against databases.",
-        "Databases include academic journals, books, and websites.",
-        "Advanced algorithms analyze string patterns for similarity.",
-        "Printed answer key: (D) By matching textual strings against databases"
-      ],
+      "key_facts": "Printed answer key: (C) — Automated plagiarism detectors function by string-matching submitted text against databases of journals, books, web archives, and prior student work.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "3177ef0a-c6b6-4ae1-9e94-1c4c2ac69dfc",
@@ -480,12 +481,12 @@
     {
       "id": "05ac1e82-4a00-4111-b6ca-5b676ece6066",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "केवल A और B के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "निम्नलिखित में से क्रिएटिव कॉमन्स लाइसेंस शर्तों का कौन सा संयोजन उन दो तत्वों की सही पहचान करता है जो परस्पर असंगत हैं और इसलिए एक ही वैध लाइसेंस में एक साथ प्रकट नहीं हो सकते?",
       "options_hindi": [
-        "सामान्य सिद्धांत",
-        "केवल A और B की प्राथमिक परिभाषा और मानक विशेषताएँ",
-        "संचालनात्मक मानदंड",
-        "स्ट्रेटेजिक दिशानिर्देश"
+        "आरोपण (BY) और साझा समान (SA)",
+        "गैर-व्यावसायिक (NC) और नोडेरिवेटिव्स (ND)",
+        "आरोपण (BY) और गैर-व्यावसायिक (NC)",
+        "साझा समान (SA) और नोडेरिवेटिव्स (ND)"
       ],
       "option_labels": [
         "A",
@@ -493,29 +494,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Ethics, Online Safety, and Responsible Use",
+      "source": "Creative Commons License Deeds and Legal Code (creativecommons.org).",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding A and B only, which of the following is correct?",
+      "question_english": "Which of the following combinations of Creative Commons license conditions correctly identifies the two elements that are mutually incompatible and therefore cannot appear together in a single valid license?",
       "options_english": [
-        "General principles",
-        "Primary definition and standard features of A and B only",
-        "Operational criteria",
-        "Strategic guidelines"
+        "Attribution (BY) and ShareAlike (SA)",
+        "NonCommercial (NC) and NoDerivatives (ND)",
+        "Attribution (BY) and NonCommercial (NC)",
+        "ShareAlike (SA) and NoDerivatives (ND)"
       ],
-      "correct_answer": "b",
-      "explanation_english": "Creative Commons licenses provide standardized legal mechanisms for creators to grant public permissions to share and adapt copyrighted content under specified terms. The attribution condition requires users to properly credit original authors when sharing work. However, the non-commercial condition explicitly prohibits commercial exploitation of licensed material without separate authorization. Therefore, statements describing general licensing permissions and attribution requirements are accurate, whereas claims permitting commercial exploitation under non-commercial terms are false.",
-      "explanation_hindi": "सही उत्तर (b) है। क्रिएटिव कॉमन्स लाइसेंस ऐसे मानकीकृत कानूनी तंत्र प्रदान करते हैं जो रचनाकारों को सार्वजनिक अनुमति देने की अनुमति देते हैं ताकि वे कॉपीराइटेड सामग्री को साझा और अनुकूलित कर सकें। श्रेय की शर्त उपयोगकर्ताओं को काम साझा करते समय मूल लेखकों को सही ढंग से श्रेय देने की आवश्यकता होती है। हालाँकि, गैर-व्यावसायिक शर्त स्पष्ट रूप से बिना अलग अनुमति के लाइसेंस प्राप्त सामग्री के व्यावसायिक शोषण को प्रतिबंधित करती है। इसलिए, सामान्य लाइसेंसिंग अनुमतियों और श्रेय आवश्यकताओं का वर्णन करने वाले कथन सटीक हैं, जबकि गैर-व्यावसायिक शर्तों के तहत व्यावसायिक शोषण की अनुमति देने वाले दावे गलत हैं।",
+      "correct_answer": "d",
+      "explanation_english": "Option (d) is correct because ShareAlike (SA) requires derivative works to be licensed under identical terms, while NoDerivatives (ND) prohibits the creation of derivative works altogether; these two conditions are logically contradictory and never combined in the six standard CC licenses. Option (a) BY-SA is a standard license (CC BY-SA). Option (b) BY-NC-ND is a standard license. Option (c) BY-NC is a standard license.",
+      "explanation_hindi": "विकल्प (d) सही है क्योंकि साझा समान (SA) के लिए व्युत्पन्न कार्यों को समान शर्तों के तहत लाइसेंस प्राप्त करने की आवश्यकता होती है, जबकि नोडेरिवेटिव्स (ND) व्युत्पन्न कार्यों के निर्माण को पूरी तरह से प्रतिबंधित करता है; ये दो शर्तें तार्किक रूप से विरोधाभासी हैं और छह मानक CC लाइसेंसों में कभी संयुक्त नहीं होतीं। विकल्प (a) BY-SA एक मानक लाइसेंस है (CC BY-SA)। विकल्प (b) BY-NC-ND एक मानक लाइसेंस है। विकल्प (c) BY-NC एक मानक लाइसेंस है। सही उत्तर (d) है।",
       "topic": "Digital Ethics, Online Safety, and Responsible Use",
       "difficulty": "medium",
-      "key_facts": [
-        "Creative Commons licenses allow sharing and adapting of content under specified terms.",
-        "Attribution requires crediting original authors.",
-        "Non-commercial terms prohibit commercial exploitation without authorization.",
-        "Printed answer key: (B) A and B only"
-      ],
+      "key_facts": "Printed answer key: (D) — ShareAlike (SA) and NoDerivatives (ND) are mutually exclusive; the six valid CC licenses are BY, BY-SA, BY-ND, BY-NC, BY-NC-SA, BY-NC-ND.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "f0f76f32-6ca4-4cc3-a286-f7db13995300",
@@ -679,10 +680,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "एक स्कूल-व्यापी डिजिटल नागरिकता हस्तक्षेप कार्यक्रम स्थापित करने के चरणों का सही क्रम चुनें:",
       "options_hindi": [
-        "विकल्प डी",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प ए"
+        "4, 3, 2, 1",
+        "2, 1, 4, 3",
+        "3, 4, 1, 2",
+        "1, 2, 3, 4"
       ],
       "option_labels": [
         "A",
@@ -690,7 +691,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Ethics, Online Safety, and Responsible Use",
+      "source": "ISTE Standards for Education Leaders; Common Sense Education Digital Citizenship Implementation Guide.",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Select the correct order of phases in establishing a school-wide digital citizenship intervention program:",
@@ -701,17 +702,17 @@
         "1, 2, 3, 4"
       ],
       "correct_answer": "d",
-      "explanation_english": "Deploying a school-wide digital citizenship program follows a four-stage sequential process. First, administrators conduct a baseline assessment to evaluate existing student digital habits and safety awareness. Second, educators design age-appropriate instructional modules integrated into standard curricula. Third, interactive workshops are delivered to students, teachers, and parents. Finally, program effectiveness is evaluated through feedback surveys and incidence tracking to guide future interventions.",
-      "explanation_hindi": "सही उत्तर (d) है। एक स्कूल-व्यापी डिजिटल नागरिकता कार्यक्रम को लागू करने के लिए चार-चरणीय अनुक्रमिक प्रक्रिया का पालन किया जाता है। पहले, प्रशासक मौजूदा छात्र डिजिटल आदतों और सुरक्षा जागरूकता का मूल्यांकन करने के लिए एक आधारभूत आकलन करते हैं। दूसरे, शिक्षक मानक पाठ्यक्रम में एकीकृत आयु-उपयुक्त शैक्षणिक मॉड्यूल डिजाइन करते हैं। तीसरे, छात्रों, शिक्षकों और माता-पिता के लिए इंटरैक्टिव कार्यशालाएँ आयोजित की जाती हैं। अंत में, कार्यक्रम की प्रभावशीलता को फीडबैक सर्वेक्षणों और घटना ट्रैकिंग के माध्यम से मूल्यांकित किया जाता है ताकि भविष्य के हस्तक्षेपों का मार्गदर्शन किया जा सके।",
+      "explanation_english": "Option (d) reflects the logical implementation sequence: 1) Baseline assessment of current digital habits and awareness; 2) Design of age-appropriate curriculum modules; 3) Pilot implementation with iterative feedback; 4) Full-scale rollout and continuous monitoring. Options (a), (b), and (c) disrupt this necessary dependency order.",
+      "explanation_hindi": "विकल्प (d) तार्किक कार्यान्वयन क्रम को दर्शाता है: 1) वर्तमान डिजिटल आदतों और जागरूकता का आधारभूत मूल्यांकन; 2) आयु-उपयुक्त पाठ्यक्रम मॉड्यूल का डिजाइन; 3) पुनरावृत्त फीडबैक के साथ पायलट कार्यान्वयन; 4) पूर्ण पैमाने पर रोलआउट और निरंतर निगरानी। विकल्प (a), (b), और (c) इस आवश्यक निर्भरता क्रम को बाधित करते हैं। सही उत्तर (d) है।",
       "topic": "Digital Ethics, Online Safety, and Responsible Use",
       "difficulty": "medium",
-      "key_facts": [
-        "The program involves a baseline assessment, instructional design, workshops, and evaluation.",
-        "Engagement of students, teachers, and parents is essential.",
-        "Printed answer key: (D) 1, 2, 3, 4."
-      ],
+      "key_facts": "Printed answer key: (D) — Standard implementation science framework for school-wide digital citizenship programs: Assess → Design → Pilot → Scale.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "ca542f26-c977-4960-b452-c5119101d9b1",

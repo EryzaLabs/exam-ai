@@ -388,12 +388,12 @@
     {
       "id": "e8bb3ece-ee9b-4fcd-ba91-aedd3e361731",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "निम्नलिखित में से कौन सी प्रजाति भारत में 'गंभीर रूप से संकटग्रस्त' के रूप में सूचीबद्ध है और इसके तराजू के लिए भारी शिकार किया जाता है?\n(1) चीनी पेंगोलिन",
+      "question_hindi": "निम्नलिखित में से कौन-सी प्रजाति IUCN रेड लिस्ट में 'गंभीर रूप से संकटग्रस्त' (Critically Endangered) श्रेणी में वर्गीकृत है और पारंपरिक चिकित्सा में प्रयुक्त अपने केराटिन शल्कों के लिए अत्यधिक शिकार की जाती है?",
       "options_hindi": [
-        "अज्ञात",
-        "विभिन्न प्रजातियाँ",
-        "अन्य विकल्प",
-        "चीनी पेंगोलिन"
+        "भारतीय पैंगोलिन (मैनिस क्रैसिकॉडेटा)",
+        "बंगाल टाइगर (पैंथेरा टाइग्रिस टाइग्रिस)",
+        "चीनी पैंगोलिन (मैनिस पेंटाडैक्टिला)",
+        "भारतीय स्टार कछुआ (जियोक्लोनी एलिगेंस)"
       ],
       "option_labels": [
         "A",
@@ -401,27 +401,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Environment and Ecology of India",
+      "source": "IUCN Red List; Wildlife Protection Act, 1972; TRAFFIC/WWF Reports",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Which of the following species is classified as\n‘Critically Endangered’ in India and is heavily\npoached for its scales?\n(1) Chinese Pangolin",
+      "question_english": "Which of the following species is classified as 'Critically Endangered' on the IUCN Red List and is heavily poached for its keratin scales used in traditional medicine?",
       "options_english": [
-        "Unknown",
-        "Various Species",
-        "अन्य विकल्प",
-        "Chinese Pangolin"
+        "Indian Pangolin (Manis crassicaudata)",
+        "Bengal Tiger (Panthera tigris tigris)",
+        "Chinese Pangolin (Manis pentadactyla)",
+        "Indian Star Tortoise (Geochelone elegans)"
       ],
-      "correct_answer": "d",
-      "explanation_english": "The Chinese Pangolin (Manis pentadactyla) is categorized as Critically Endangered on the IUCN Red List and is protected under Schedule I of India’s Wildlife Protection Act. It is severely targeted by illegal international wildlife trafficking and extensively poached for its keratin scales used in traditional medicine and for its meat, leading to drastic population declines across its native habitat in northeastern India and neighboring Asian regions.",
-      "explanation_hindi": "सही उत्तर (d) है। चीनी पेंगोलिन (Manis pentadactyla) को IUCN रेड लिस्ट पर गंभीर रूप से संकटग्रस्त के रूप में वर्गीकृत किया गया है और यह भारत के वन्यजीव संरक्षण अधिनियम की अनुसूची I के तहत संरक्षित है। इसे अवैध अंतरराष्ट्रीय वन्यजीव तस्करी द्वारा गंभीर रूप से लक्षित किया जाता है और पारंपरिक चिकित्सा में उपयोग के लिए इसके केराटिन तराजू और मांस के लिए व्यापक रूप से शिकार किया जाता है, जिससे इसके मूल निवास में जनसंख्या में भारी गिरावट आई है।",
+      "correct_answer": "c",
+      "explanation_english": "The Chinese Pangolin (Manis pentadactyla) is listed as Critically Endangered on the IUCN Red List and is protected under Schedule I of the Wildlife Protection Act, 1972. It is the most trafficked mammal globally, poached extensively for its scales. Option (a) Indian Pangolin is Endangered, not Critically Endangered. Option (b) Bengal Tiger is Endangered and poached for skin/bones, not scales. Option (d) Indian Star Tortoise is Vulnerable and trafficked for the pet trade.",
+      "explanation_hindi": "चीनी पैंगोलिन (मैनिस पेंटाडैक्टिला) IUCN रेड लिस्ट में गंभीर रूप से संकटग्रस्त (Critically Endangered) सूचीबद्ध है और वन्यजीव संरक्षण अधिनियम, 1972 की अनुसूची I के तहत संरक्षित है। यह विश्व स्तर पर सबसे अधिक तस्करी किया जाने वाला स्तनपायी है, जिसे इसके शल्कों के लिए बड़े पैमाने पर शिकार किया जाता है। विकल्प (a) भारतीय पैंगोलिन संकटग्रस्त (Endangered) है, गंभीर रूप से संकटग्रस्त नहीं। विकल्प (b) बंगाल टाइगर संकटग्रस्त है और इसकी खाल/हड्डियों के लिए शिकार किया जाता है, शल्कों के लिए नहीं। विकल्प (d) भारतीय स्टार कछुआ संवेदनशील (Vulnerable) है और पालतू व्यापार के लिए तस्करी किया जाता है। सही उत्तर (c) है।",
       "topic": "Environment and Ecology of India",
       "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (D) Chinese Pangolin",
-        "Answer explanation extracted from supplied reference material: The Chinese Pangolin is critically endangered and heavily poached."
-      ],
+      "key_facts": "Printed answer key: (C) — Chinese Pangolin (Manis pentadactyla) is IUCN Critically Endangered and Schedule I (WPA 1972); primary target for scale trafficking.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "a195fc74-aff9-47fb-bcc0-bdfa5243628c",

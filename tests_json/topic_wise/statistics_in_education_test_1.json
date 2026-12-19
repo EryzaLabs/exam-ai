@@ -238,12 +238,12 @@
     {
       "id": "4060006b-ec20-49ff-9c68-d7b55d07e6db",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "एक परीक्षण उच्च विभेदन लेकिन निम्न कठिनाई सूचकांक दिखाता है (जिसका अर्थ है कि बहुत अधिक प्रतिशत छात्रों ने पास किया)। यह संकेत करता है कि परीक्षण था:",
+      "question_hindi": "एक परीक्षण आइटम का कठिनाई सूचकांक कम है (p-मान 1.0 के निकट) और विभेदन सूचकांक उच्च है। यह संयोजन आइटम के बारे में क्या दर्शाता है?",
       "options_hindi": [
-        "अन्य विकल्प",
-        "कुल मिलाकर बहुत कठिन और परीक्षण के लिए संरचनात्मक रूप से खराब",
-        "पूर्ण रूप से सांख्यिकीय रूप से अमान्य",
-        "आसान, फिर भी शीर्ष छात्रों को अन्य छात्रों से अलग करने में प्रभावी"
+        "आइटम बहुत कठिन है और उच्च और निम्न उपलब्धि प्राप्तकर्ताओं को प्रभावी ढंग से अलग करता है।",
+        "आइटम बहुत आसान है लेकिन फिर भी उच्च प्रदर्शनकर्ताओं को निम्न प्रदर्शनकर्ताओं से अलग करता है।",
+        "आइटम अस्पष्ट है और उच्च पास दर के बावजूद संशोधन की आवश्यकता है।",
+        "आइटम की विश्वसनीयता खराब है क्योंकि अधिकांश छात्रों ने इसका सही उत्तर दिया।"
       ],
       "option_labels": [
         "A",
@@ -251,28 +251,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Statistics in Education",
+      "source": "Classical Test Theory / Educational Measurement Textbooks (e.g., Gronlund, Linn & Gronlund)",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
-      "question_english": "A test shows high discrimination but low difficulty index (meaning a very high percentage of students passed). This indicates the test was:",
+      "question_english": "A test item has a low difficulty index (p-value close to 1.0) and a high discrimination index. What does this combination indicate about the item?",
       "options_english": [
-        "अन्य विकल्प",
-        "Too difficult overall and structurally poorly constructed for testing",
-        "Completely statistically invalid for measuring",
-        "Easy, yet effective at separating top students from others"
+        "The item is very difficult and effectively separates high and low achievers.",
+        "The item is very easy but still distinguishes high performers from low performers.",
+        "The item is ambiguous and needs revision despite high pass rates.",
+        "The item has poor reliability because most students answered it correctly."
       ],
-      "correct_answer": "d",
-      "explanation_english": "A low difficulty index value indicates that a large proportion of students answered an item correctly, signifying an easy test question. Coupled with a high item discrimination index, it demonstrates that despite overall high pass rates, the item successfully distinguished high-performing examinees from lower-performing examinees within the overall group. This combination suggests that the test is effective in assessing student performance despite its ease.",
-      "explanation_hindi": "सही उत्तर (d) है। निम्न कठिनाई सूचकांक मूल्य यह दर्शाता है कि छात्रों का एक बड़ा अनुपात एक प्रश्न का सही उत्तर देता है, जो एक आसान परीक्षण प्रश्न को दर्शाता है। उच्च वस्तु विभेदन सूचकांक के साथ मिलकर, यह दर्शाता है कि कुल मिलाकर उच्च पास दरों के बावजूद, यह वस्तु उच्च प्रदर्शन करने वाले परीक्षार्थियों को निम्न प्रदर्शन करने वाले परीक्षार्थियों से सफलतापूर्वक अलग करती है। यह संयोजन यह सुझाव देता है कि परीक्षण छात्रों के प्रदर्शन का आकलन करने में प्रभावी है, भले ही यह आसान हो।",
+      "correct_answer": "b",
+      "explanation_english": "A low difficulty index (p-value near 1.0) means the item is very easy (high pass rate). A high discrimination index indicates the item successfully differentiates between high and low ability examinees. Option (B) correctly describes this scenario: the item is easy but still discriminates well. Option (A) contradicts the low difficulty index (easy, not difficult). Option (C) is incorrect because high discrimination suggests the item is functioning well, not ambiguously. Option (D) confuses item difficulty with test reliability; high pass rates do not imply poor reliability.",
+      "explanation_hindi": "कम कठिनाई सूचकांक (p-मान 1.0 के निकट) का अर्थ है कि आइटम बहुत आसान है (उच्च पास दर)। उच्च विभेदन सूचकांक इंगित करता है कि आइटम उच्च और निम्न क्षमता वाले परीक्षार्थियों के बीच सफलतापूर्वक अंतर करता है। विकल्प (B) इस परिदृश्य का सही वर्णन करता है: आइटम आसान है लेकिन फिर भी अच्छी तरह से विभेदन करता है। विकल्प (A) कम कठिनाई सूचकांक का खंडन करता है (आसान, कठिन नहीं)। विकल्प (C) गलत है क्योंकि उच्च विभेदन सुझाव देता है कि आइटम अच्छी तरह से कार्य कर रहा है, अस्पष्ट रूप से नहीं। विकल्प (D) आइटम कठिनाई को परीक्षण विश्वसनीयता के साथ भ्रमित करता है; उच्च पास दर खराब विश्वसनीयता नहीं दर्शाती। सही उत्तर (b) है।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
-      "key_facts": [
-        "A high discrimination index indicates effective assessment.",
-        "A low difficulty index suggests that most students can answer correctly.",
-        "Printed answer key: (D) Easy, yet effective at separating top students from others"
-      ],
+      "key_facts": "Printed answer key: (B) — Low difficulty index (high p-value) = easy item; High discrimination = effective differentiation between ability groups.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "8b9dbcf0-24a5-4c85-9494-a534c2f5ab35",

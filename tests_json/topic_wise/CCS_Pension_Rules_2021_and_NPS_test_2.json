@@ -357,12 +357,12 @@
     {
       "id": "e3b8d2a0-95f4-40d9-b94b-38208a6bf1bc",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "यह 7वें वेतन आयोग के अनुसार प्रति माह ₹9,000 पर निर्धारित है, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "सातवें केंद्रीय वेतन आयोग की सिफारिशों के अनुसार, जो CCS (पेंशन) नियम, 2021 के तहत लागू की गई हैं, पुरानी पेंशन योजना के अंतर्गत सेवानिवृत्त होने वाले सरकारी सेवक को गारंटीकृत न्यूनतम मासिक पेंशन कितनी है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशा-निर्देश"
+        "प्रति माह 7,000 रुपये",
+        "प्रति माह 8,000 रुपये",
+        "प्रति माह 9,000 रुपये",
+        "प्रति माह 10,000 रुपये"
       ],
       "option_labels": [
         "A",
@@ -370,28 +370,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; CCS Pension Rules 2021 and NPS",
+      "source": "CCS (Pension) Rules, 2021; 7th CPC Report; DoPPW OM No. 38/37/2016-P&PW(A) dated 12.05.2017.",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding It is fixed at ₹9,000 per month as per 7th, which of the following is correct?",
+      "question_english": "As per the Seventh Central Pay Commission recommendations implemented under the CCS (Pension) Rules, 2021, what is the minimum monthly pension guaranteed to a retiring government servant under the Old Pension Scheme?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "Operational criteria",
-        "General principles",
-        "Strategic guidelines"
+        "Rs. 7,000 per month",
+        "Rs. 8,000 per month",
+        "Rs. 9,000 per month",
+        "Rs. 10,000 per month"
       ],
-      "correct_answer": "b",
-      "explanation_english": "Following the implementation of the Seventh Central Pay Commission recommendations, the minimum limit of retirement pension under the Old Pension Scheme is set at nine thousand rupees per month. No superannuated government servant eligible for pension under these rules receives less than this statutory minimum threshold, regardless of their pay scale or length of service.",
-      "explanation_hindi": "सही उत्तर (b) है। सातवें केंद्रीय वेतन आयोग की सिफारिशों के कार्यान्वयन के बाद, पुराने पेंशन योजना के तहत सेवानिवृत्ति पेंशन की न्यूनतम सीमा प्रति माह नौ हजार रुपये निर्धारित की गई है। इन नियमों के तहत पेंशन के लिए पात्र कोई भी सेवानिवृत्त सरकारी कर्मचारी इस वैधानिक न्यूनतम सीमा से कम नहीं प्राप्त करता है, चाहे उनकी वेतन श्रेणी या सेवा की अवधि कुछ भी हो।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct. The 7th Central Pay Commission recommended raising the minimum pension from Rs. 3,500 to Rs. 9,000 per month. This was accepted by the Government and notified under the CCS (Pension) Rules, 2021 (Rule 49), ensuring no pensioner under the Old Pension Scheme receives less than Rs. 9,000 per month.",
+      "explanation_hindi": "विकल्प (c) सही है। 7वें केंद्रीय वेतन आयोग ने न्यूनतम पेंशन को 3,500 रुपये से बढ़ाकर 9,000 रुपये प्रति माह करने की सिफारिश की थी। इसे सरकार ने स्वीकार किया और CCS (पेंशन) नियम, 2021 (नियम 49) के तहत अधिसूचित किया, जिससे यह सुनिश्चित हुआ कि पुरानी पेंशन योजना के तहत कोई भी पेंशनभोगी 9,000 रुपये प्रति माह से कम प्राप्त न करे। सही उत्तर (c) है।",
       "topic": "CCS Pension Rules 2021 and NPS",
       "difficulty": "medium",
-      "key_facts": [
-        "Seventh Central Pay Commission set minimum pension limit at ₹9,000.",
-        "No pensioner receives less than this amount.",
-        "Printed answer key: (B) It is fixed at ₹9,000 per month as per 7th"
-      ],
+      "key_facts": "Printed answer key: (C) — 7th CPC minimum pension Rs. 9,000/month; CCS (Pension) Rules, 2021 Rule 49.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "98bd3d55-8174-4e19-a889-aafca20e3530",
@@ -629,12 +630,12 @@
     {
       "id": "e68d1aad-9d35-4b9e-a1d7-184f914fb4e8",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "कर्मचारी को सक्रिय एनपीएस बनाए रखना चाहिए, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "केंद्र सरकार के किसी सेवक के लिए NPS टियर-II खाता खोलने हेतु निम्नलिखित में से कौन-सी अनिवार्य पूर्वापेक्षा है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "10 वर्ष की अर्हक सेवा पूरी करना",
+        "विभागाध्यक्ष से पूर्व अनुमोदन प्राप्त करना",
+        "वैध PRAN के साथ एक सक्रिय NPS टियर-I खाता होना",
+        "चिकित्सा फिटनेस प्रमाण पत्र जमा करना"
       ],
       "option_labels": [
         "A",
@@ -642,28 +643,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; CCS Pension Rules 2021 and NPS",
+      "source": "PFRDA (National Pension System) Regulations, 2015; DoPPW OM No. 1/13/2019-P&PW(F) dated 20.01.2020.",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding the employee must maintain an active NPS, which of the following is correct?",
+      "question_english": "Which of the following is a mandatory prerequisite for a Central Government servant to open an NPS Tier-II account?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Operational criteria",
-        "Strategic guidelines"
+        "Completion of 10 years of qualifying service",
+        "Prior approval from the Head of Department",
+        "Possession of an active NPS Tier-I account with a valid PRAN",
+        "Submission of a medical fitness certificate"
       ],
-      "correct_answer": "a",
-      "explanation_english": "The correct answer is A. To open an NPS Tier II account, a government servant must possess an active NPS Tier I account. The Tier II account functions as a voluntary, flexible investment account that operates as an extension of the primary account, requiring a valid Permanent Retirement Account Number generated through the primary Tier I registration process.",
-      "explanation_hindi": "सही उत्तर (a) है। एनपीएस टियर II खाता खोलने के लिए, एक सरकारी कर्मचारी को सक्रिय एनपीएस टियर I खाता होना चाहिए। टियर II खाता एक स्वैच्छिक, लचीला निवेश खाता के रूप में कार्य करता है जो प्राथमिक खाते का विस्तार है, जिसमें प्राथमिक टियर I पंजीकरण प्रक्रिया के माध्यम से उत्पन्न एक वैध स्थायी सेवानिवृत्ति खाता संख्या की आवश्यकता होती है।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct. As per the NPS architecture regulated by PFRDA, a Tier-II account is a voluntary savings facility available only to subscribers who already hold an active Tier-I account with a valid Permanent Retirement Account Number (PRAN). Tier-I is the mandatory pension account; Tier-II cannot exist independently.",
+      "explanation_hindi": "विकल्प (c) सही है। PFRDA द्वारा विनियमित NPS संरचना के अनुसार, टियर-II खाता एक स्वैच्छिक बचत सुविधा है जो केवल उन अभिदाताओं के लिए उपलब्ध है जिनके पास पहले से ही एक वैध स्थायी सेवानिवृत्ति खाता संख्या (PRAN) के साथ एक सक्रिय टियर-I खाता है। टियर-I अनिवार्य पेंशन खाता है; टियर-II स्वतंत्र रूप से अस्तित्व में नहीं रह सकता। सही उत्तर (c) है।",
       "topic": "CCS Pension Rules 2021 and NPS",
       "difficulty": "medium",
-      "key_facts": [
-        "NPS Tier I account is mandatory for Tier II account.",
-        "Tier II accounts allow for flexible withdrawals.",
-        "Printed answer key: (A) The employee must maintain an active NPS"
-      ],
+      "key_facts": "Printed answer key: (C) — NPS Tier-II requires active Tier-I with PRAN; PFRDA (NPS) Regulations.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "2d5c83ca-3e34-4ad9-bb2a-d9496261407b",

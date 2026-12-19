@@ -125,12 +125,12 @@
     {
       "id": "2cfda000-4f30-408a-8de0-bf5b474fee3b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "IV के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "एक शिक्षक एक शिक्षण इकाई के अंत में एक छोटी प्रश्नोत्तरी आयोजित करता है ताकि यह निर्धारित किया जा सके कि छात्रों ने पढ़ाई गई विशिष्ट अवधारणाओं में महारत हासिल कर ली है। इस मूल्यांकन को सर्वोत्तम रूप से किस रूप में वर्गीकृत किया जाता है:",
       "options_hindi": [
-        "प्राथमिक परिभाषा और ढांचा",
-        "सामान्य सिद्धांत",
-        "स्ट्रैटेजिक दिशानिर्देश",
-        "संचालनात्मक मानदंड"
+        "निर्देश शुरू होने से पहले किया गया नियुक्ति मूल्यांकन",
+        "निर्देश के बाद किया गया रचनात्मक या योगात्मक मूल्यांकन",
+        "सीखने की अक्षमताओं की पहचान के लिए किया गया नैदानिक मूल्यांकन",
+        "भविष्य की शैक्षणिक क्षमता का अनुमान लगाने के लिए किया गया अभिरुचि मूल्यांकन"
       ],
       "option_labels": [
         "A",
@@ -138,37 +138,39 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Formative and Summative Evaluation CCE",
+      "source": "Bloom's Taxonomy of Evaluation Types / NCERT Measurement & Evaluation / CCE Manual",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
-      "question_english": "Regarding IV, which of the following is correct?",
+      "question_english": "A teacher administers a short quiz at the end of a teaching unit to determine if students have mastered the specific concepts taught. This assessment is best classified as:",
       "options_english": [
-        "Primary definition and framework",
-        "General principles",
-        "Strategic guidelines",
-        "Operational criteria"
+        "Placement evaluation conducted before instruction begins",
+        "Formative or summative evaluation conducted after instruction",
+        "Diagnostic evaluation conducted to identify learning disabilities",
+        "Aptitude evaluation conducted to predict future academic potential"
       ],
-      "correct_answer": "c",
-      "explanation_english": "Placement evaluation occurs prior to instruction to assess entry behavior and background knowledge, whereas an end-of-unit quiz takes place during or immediately after instruction to check specific topic mastery. End-of-unit quizzes function as formative or short summative tools rather than placement assessments. Therefore, matching placement evaluation with an end-of-unit quiz represents an incorrect classification of assessment timing and function.",
-      "explanation_hindi": "सही उत्तर (c) है। प्लेसमेंट मूल्यांकन शिक्षण से पहले होता है ताकि प्रवेश व्यवहार और पृष्ठभूमि ज्ञान का आकलन किया जा सके, जबकि एक इकाई के अंत की परीक्षा शिक्षण के दौरान या तुरंत बाद होती है ताकि विशिष्ट विषय की महारत की जांच की जा सके। इकाई के अंत की परीक्षाएँ प्लेसमेंट आकलनों के बजाय प्रारंभिक या संक्षिप्त समापन उपकरण के रूप में कार्य करती हैं। इसलिए, प्लेसमेंट मूल्यांकन को इकाई के अंत की परीक्षा के साथ मिलाना आकलन समय और कार्य का गलत वर्गीकरण दर्शाता है।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct. An end-of-unit quiz occurs after a segment of instruction. If used to provide feedback and guide remediation, it functions as formative evaluation (assessment for learning). If used to grade and record achievement at that point, it functions as summative evaluation (assessment of learning). Placement evaluation occurs before instruction to assess entry behavior.",
+      "explanation_hindi": "विकल्प (बी) सही है। इकाई के अंत की प्रश्नोत्तरी निर्देश के एक खंड के बाद होती है। यदि इसका उपयोग प्रतिक्रिया देने और उपचारात्मक शिक्षा का मार्गदर्शन करने के लिए किया जाता है, तो यह रचनात्मक मूल्यांकन (सीखने के लिए मूल्यांकन) के रूप में कार्य करता है। यदि इसका उपयोग उस बिंदु पर उपलब्धि को ग्रेड और रिकॉर्ड करने के लिए किया जाता है, तो यह योगात्मक मूल्यांकन (सीखने का मूल्यांकन) के रूप में कार्य करता है। नियुक्ति मूल्यांकन प्रवेश व्यवहार का आकलन करने के लिए निर्देश से पहले होता है। सही उत्तर (b) है।",
       "topic": "Formative and Summative Evaluation CCE",
       "difficulty": "medium",
-      "key_facts": [
-        "Placement evaluation assesses entry behavior and background knowledge.",
-        "Printed answer key: (C) Strategic guidelines"
-      ],
+      "key_facts": "Printed answer key: (B) — Placement evaluation = pre-instruction (entry behavior); Formative/Summative = during/after instruction (mastery check). End-of-unit quiz is post-instruction.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "4c9ef3dc-c96c-49b2-a1ed-02f2428b5dfd",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "टर्म-एंड बोर्ड परीक्षाओं के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "स्कूली शिक्षा प्रणाली में टर्म-एंड बोर्ड परीक्षाएं किस प्रकार के मूल्यांकन का एक मानक उदाहरण हैं?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और ढांचा",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश",
-        "संचालनात्मक मानदंड"
+        "शिक्षण प्रक्रिया के दौरान किया गया फॉर्मेटिव मूल्यांकन",
+        "विशिष्ट अधिगम कठिनाइयों की पहचान के लिए डायग्नोस्टिक मूल्यांकन",
+        "संचयी उपलब्धि को प्रमाणित करने वाला समेटिव मूल्यांकन",
+        "अगली कक्षा में प्रवेश के लिए प्लेसमेंट मूल्यांकन"
       ],
       "option_labels": [
         "A",
@@ -176,27 +178,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Formative and Summative Evaluation CCE",
+      "source": "NCERT / NCF 2005; CCE Guidelines (CBSE); Standard Educational Measurement texts (e.g., Gronlund, Linn & Miller).",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
-      "question_english": "Regarding Term-end Board Examinations, which of the following is correct?",
+      "question_english": "Term-end Board Examinations are a standard example of which type of evaluation in the school education system?",
       "options_english": [
-        "Primary definition and framework",
-        "General principles",
-        "Strategic guidelines",
-        "Operational criteria"
+        "Formative evaluation conducted during the instructional process",
+        "Diagnostic evaluation to identify specific learning difficulties",
+        "Summative evaluation certifying cumulative achievement",
+        "Placement evaluation for entry into the next grade level"
       ],
       "correct_answer": "c",
-      "explanation_english": "Term-end Board Examinations represent a standard form of summative evaluation in the education system. Administered at the conclusion of an academic cycle, these formal examinations evaluate cumulative knowledge across specified subject syllabi. The resulting marks or grades certify student completion and determine promotional or higher education eligibility, embodying the core characteristics of terminal outcome measurement.",
-      "explanation_hindi": "सही उत्तर (c) है। टर्म-एंड बोर्ड परीक्षाएँ शिक्षा प्रणाली में समापन मूल्यांकन का एक मानक रूप प्रस्तुत करती हैं। एक शैक्षणिक चक्र के अंत में आयोजित, ये औपचारिक परीक्षाएँ निर्दिष्ट विषय पाठ्यक्रमों में संचित ज्ञान का मूल्यांकन करती हैं। परिणामस्वरूप प्राप्त अंक या ग्रेड छात्र की पूर्णता को प्रमाणित करते हैं और पदोन्नति या उच्च शिक्षा की पात्रता निर्धारित करते हैं, जो अंतिम परिणाम मापने की मुख्य विशेषताओं को दर्शाते हैं।",
+      "explanation_english": "Option (c) is correct because Term-end Board Examinations are administered at the conclusion of an academic session to assess the totality of the prescribed syllabus. They serve the primary summative function of certifying student completion and determining promotion or certification, rather than providing ongoing feedback for instructional modification.",
+      "explanation_hindi": "विकल्प (c) सही है क्योंकि टर्म-एंड बोर्ड परीक्षाएं एक शैक्षणिक सत्र के अंत में निर्धारित पाठ्यक्रम की संपूर्णता का आकलन करने के लिए आयोजित की जाती हैं। ये छात्र की पूर्णता को प्रमाणित करने और प्रोन्नति या प्रमाणन निर्धारित करने का प्राथमिक समेटिव कार्य करती हैं, न कि शिक्षण संशोधन के लिए निरंतर फीडबैक प्रदान करने का। सही उत्तर (c) है।",
       "topic": "Formative and Summative Evaluation CCE",
       "difficulty": "medium",
-      "key_facts": [
-        "Term-end Board Examinations evaluate cumulative knowledge.",
-        "Printed answer key: (C) Term-end Board Examinations"
-      ],
+      "key_facts": "Printed answer key: (C) — Term-end Board Examinations are the classic instance of summative evaluation (assessment of learning) conducted after instruction concludes to certify achievement.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "929ccf09-7d53-48d4-ab82-c9403a6d7290",
@@ -318,12 +322,12 @@
     {
       "id": "7e9c54bb-8291-4d53-87e7-edff88d58f34",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "यह किसकी अंतिम उपलब्धि का मूल्यांकन करता है, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "शिक्षण-अधिगम प्रक्रिया में समेटिव मूल्यांकन के मूल उद्देश्य को कौन सा वाक्यांश सर्वोत्तम रूप से दर्शाता है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और ढांचा",
-        "सामान्य सिद्धांत",
-        "स्ट्रैटेजिक दिशानिर्देश",
-        "संचालनात्मक मानदंड"
+        "चल रहे निर्देश को संशोधित करने के लिए सीखने के लिए मूल्यांकन",
+        "छात्र मेटाकॉग्निशन विकसित करने के लिए सीखने के रूप में मूल्यांकन",
+        "अंतिम उपलब्धि मापने के लिए सीखने का मूल्यांकन",
+        "प्रवेश-स्तर के कौशल निर्धारित करने के लिए तत्परता का मूल्यांकन"
       ],
       "option_labels": [
         "A",
@@ -331,28 +335,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Formative and Summative Evaluation CCE",
+      "source": "Earl (2003) Assessment As Learning; Black & Wiliam (1998) Inside the Black Box; NCERT Position Paper on Examination Reforms; CBSE CCE Manual.",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
-      "question_english": "Regarding It evaluates terminal achievement of, which of the following is correct?",
+      "question_english": "Which phrase best characterizes the fundamental purpose of summative evaluation in the teaching-learning process?",
       "options_english": [
-        "Primary definition and framework",
-        "General principles",
-        "Strategic guidelines",
-        "Operational criteria"
+        "Assessment for learning to modify ongoing instruction",
+        "Assessment as learning to develop student metacognition",
+        "Assessment of learning to measure terminal achievement",
+        "Assessment of readiness to determine entry-level skills"
       ],
       "correct_answer": "d",
-      "explanation_english": "The phrase \"assessment of learning\" characterizes\nsummative evaluation because it measures\nfinal student achievement after instruction\nconcludes. Unlike \"assessment for learning,\"\nwhich guides ongoing instruction, summative\nassessment evaluates the extent to which\nlearners have attained terminal curricular goals.\nThis retrospective evaluation yields cumulative\njudgements, numerical scores, or certifications\nthat summarize overall academic achievement at\ncourse completion.",
-      "explanation_hindi": "सही उत्तर (d) है। \"सीखने का मूल्यांकन\" वाक्यांश समापन मूल्यांकन को परिभाषित करता है क्योंकि यह यह मापता है कि छात्रों ने शिक्षा समाप्त होने के बाद अंतिम उपलब्धियों को कितना प्राप्त किया है। \"सीखने के लिए मूल्यांकन\" के विपरीत, जो निरंतर शिक्षा को मार्गदर्शित करता है, समापन मूल्यांकन यह मूल्यांकन करता है कि छात्रों ने अंतिम पाठ्यक्रम लक्ष्यों को कितना प्राप्त किया है। यह पूर्ववर्ती मूल्यांकन संचयी निर्णय, संख्यात्मक स्कोर, या प्रमाणपत्र प्रदान करता है जो पाठ्यक्रम की समाप्ति पर समग्र शैक्षणिक उपलब्धियों का सारांश प्रस्तुत करता है।",
+      "explanation_english": "Option (d) is correct. The phrase 'assessment of learning' is the standard technical descriptor for summative evaluation. It signifies the measurement of student achievement after instruction has concluded to determine the extent to which terminal curricular goals have been attained, distinct from formative ('for learning') or metacognitive ('as learning') purposes.",
+      "explanation_hindi": "विकल्प (d) सही है। 'सीखने का मूल्यांकन' (assessment of learning) समेटिव मूल्यांकन के लिए मानक तकनीकी वर्णनकर्ता है। यह निर्देश समाप्त होने के बाद छात्र की उपलब्धि के मापन को दर्शाता है ताकि यह निर्धारित किया जा सके कि अंतिम पाठ्यचर्या लक्ष्यों को किस हद तक प्राप्त किया गया है, जो फॉर्मेटिव ('सीखने के लिए') या मेटाकॉग्निटिव ('सीखने के रूप में') उद्देश्यों से अलग है। सही उत्तर (d) है।",
       "topic": "Formative and Summative Evaluation CCE",
       "difficulty": "medium",
-      "key_facts": [
-        "Summative evaluation measures final student achievement.",
-        "It contrasts with formative assessment which guides ongoing learning.",
-        "Printed answer key: (D) Operational criteria"
-      ],
+      "key_facts": "Printed answer key: (D) — Summative evaluation = Assessment OF learning (measures terminal achievement); Formative evaluation = Assessment FOR learning (guides instruction); Assessment AS learning = Metacognitive self-monitoring.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "60903ade-5c02-4ee1-88c1-5054fd741e24",

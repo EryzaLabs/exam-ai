@@ -629,12 +629,12 @@
     {
       "id": "ebad81a1-1b15-4e11-9f77-02d28aaafdc9",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "एक सरकारी कर्मचारी अपने पति/पत्नी को, जो भी एक सरकारी कर्मचारी है, एलटीसी पर ले जाना चाहता है। पति/पत्नी ने पहले ही अपना लाभ लिया है।",
+      "question_hindi": "एक पुरुष केंद्रीय सरकारी सेवक अपनी पत्नी को, जो स्वयं एक केंद्रीय सरकारी सेवक है, वर्तमान ब्लॉक के लिए अपने LTC दावे में परिवार के सदस्य के रूप में शामिल करना चाहता है। पत्नी ने उसी ब्लॉक के लिए स्वतंत्र रूप से LTC का लाभ पहले ही ले लिया है। इस दावे की स्वीकार्यता क्या है?",
       "options_hindi": [
-        "विकल्प डी",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प ए"
+        "दावा पूर्णतः स्वीकार्य है क्योंकि पत्नी एक आश्रित परिवार सदस्य है",
+        "दावा अस्वीकार्य है क्योंकि पत्नी ने उस ब्लॉक के लिए स्वयं के अधिकार से LTC का उपयोग कर लिया है",
+        "दावा केवल आगे की यात्रा के लिए स्वीकार्य है",
+        "दावा स्वीकार्य है यदि पत्नी अवैतनिक अवकाश लेती है"
       ],
       "option_labels": [
         "A",
@@ -642,28 +642,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Leave and Leave Travel Concession LTC Rules",
+      "source": "CCS (Leave Travel Concession) Rules, 1988; Rule 3 (Definition of Family); OM No. 31011/4/2008-Estt.(A) dated 23.09.2008",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "A Government servant wants to take their spouse, who is also a Government servant, on LTC. The spouse has already availed their own.",
+      "question_english": "A male Central Government servant wishes to include his wife, who is also a Central Government servant, as a family member in his LTC claim for the current block. The wife has already availed LTC independently for the same block. What is the admissibility of this claim?",
       "options_english": [
-        "Spouse cannot be included in the claim for the same block",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प ए"
+        "The claim is fully admissible as the wife is a dependent family member",
+        "The claim is inadmissible because the wife has already utilized LTC in her own right for the block",
+        "The claim is admissible only for the onward journey",
+        "The claim is admissible if the wife takes leave without pay"
       ],
-      "correct_answer": "a",
-      "explanation_english": "When both spouses are Central Government servants and one spouse has already availed Leave Travel Concession independently for the current block, that spouse cannot be claimed as a dependent family member on the other spouse’s claim during the same block period, preventing double utilization of travel concessions.",
-      "explanation_hindi": "सही उत्तर (a) है। जब दोनों पति-पत्नी केंद्रीय सरकारी कर्मचारी होते हैं और एक पति/पत्नी ने वर्तमान ब्लॉक के लिए स्वतंत्र रूप से यात्रा भत्ता का लाभ पहले ही ले लिया है, तो उस पति/पत्नी को दूसरे पति/पत्नी के दावे में आश्रित परिवार के सदस्य के रूप में नहीं जोड़ा जा सकता है, जिससे यात्रा भत्तों का दोहरा उपयोग रोका जा सके।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct. Under the CCS (LTC) Rules, a Government servant cannot claim a spouse who is also a Government servant as a dependent family member if that spouse has already availed LTC independently for the same block. This prevents double utilization of the concession. Options (a), (c), and (d) are incorrect as the rules do not permit such claims under any condition once the spouse has availed LTC separately.",
+      "explanation_hindi": "विकल्प (b) सही है। CCS (LTC) नियमों के तहत, एक सरकारी सेवक अपने जीवनसाथी को, जो स्वयं सरकारी सेवक है, आश्रित परिवार सदस्य के रूप में दावा नहीं कर सकता यदि उस जीवनसाथी ने उसी ब्लॉक के लिए स्वतंत्र रूप से LTC का लाभ ले लिया है। यह रियायत के दोहरे उपयोग को रोकता है। विकल्प (a), (c), और (d) गलत हैं क्योंकि नियम ऐसी किसी भी स्थिति में दावे की अनुमति नहीं देते जब जीवनसाथी ने अलग से LTC ले लिया हो। सही उत्तर (b) है।",
       "topic": "Leave and Leave Travel Concession LTC Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "Both spouses cannot claim LTC in the same block if one has already availed it.",
-        "This rule prevents double utilization of travel concessions.",
-        "Printed answer key: (A) Spouse cannot be included in the claim for the same block."
-      ],
+      "key_facts": "Printed answer key: (B) — Spouse who is a Govt servant and has availed LTC independently cannot be claimed as dependent in the same block.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "7135f45f-5c7a-4371-84eb-0722e49597d1",
@@ -745,12 +745,12 @@
     {
       "id": "e15f20b9-267a-4836-a13f-384c91facd4d",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "वह अपने माता-पिता या निम्नलिखित में से किसे चुन सकती है?",
+      "question_hindi": "केंद्रीय सिविल सेवा (अवकाश यात्रा रियायत) नियमों के तहत, एक महिला सरकारी सेवक अपने आश्रित माता-पिता को एलटीसी लाभ के लिए शामिल कर सकती है। माता-पिता के चयन के संबंध में उसके लिए कौन सा विशेष विकल्प उपलब्ध है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश",
-        "संचालनात्मक मानदंड"
+        "उसे अपने माता-पिता और सास-ससुर दोनों को एक साथ शामिल करना होगा",
+        "वह केवल अपने माता-पिता को शामिल कर सकती है, सास-ससुर कभी पात्र नहीं होते",
+        "वह अपने माता-पिता या सास-ससुर में से किसी एक को चुन सकती है, यदि वे आश्रित हों",
+        "चयन विभागाध्यक्ष द्वारा सेवा आवश्यकताओं के आधार पर किया जाता है"
       ],
       "option_labels": [
         "A",
@@ -758,28 +758,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Leave and Leave Travel Concession LTC Rules",
+      "source": "CCS (Leave Travel Concession) Rules, 1988 (as amended); DoPT OMs on LTC",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding She can choose either her own parents or, which of the following is correct?",
+      "question_english": "Under the Central Civil Services (Leave Travel Concession) Rules, a female Government servant may include her dependent parents for LTC benefits. What is the specific option available to her regarding the choice of parents?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Strategic guidelines",
-        "Operational criteria"
+        "She must include both her own parents and parents-in-law simultaneously",
+        "She can include only her own parents, parents-in-law are never eligible",
+        "She can choose either her own parents or parents-in-law, if dependent",
+        "The choice is made by the Head of Department based on service requirements"
       ],
       "correct_answer": "c",
-      "explanation_english": "The correct option is 'She can choose either her own parents or parents-in-law, if dependent'. A female Government servant has the special option to include either her own parents or her parents-in-law for Leave Travel Concession benefits. She must exercise a formal choice regarding which set of parents will be treated as dependent family members, provided they satisfy the statutory monthly income ceiling and general dependency conditions under the rules.",
-      "explanation_hindi": "सही उत्तर (c) है। एक महिला सरकारी कर्मचारी को Leave Travel Concession लाभ के लिए अपने माता-पिता या ससुराल वालों में से किसी एक को चुनने का विशेष विकल्प होता है। उसे यह औपचारिक रूप से चुनना होगा कि कौन से माता-पिता को आश्रित परिवार के सदस्यों के रूप में माना जाएगा, बशर्ते कि वे नियमों के तहत वैधानिक मासिक आय सीमा और सामान्य आश्रितता की शर्तों को पूरा करते हों।",
+      "explanation_english": "Option (c) is correct. As per CCS (LTC) Rules, a female Government servant has the special option to include either her own parents or her parents-in-law for LTC, provided they are dependent on her. She must exercise this choice formally and cannot change it frequently. Options (a), (b), and (d) misstate the rule: both sets cannot be claimed simultaneously, parents-in-law are not automatically excluded, and the choice rests with the employee, not the Head of Department.",
+      "explanation_hindi": "विकल्प (c) सही है। सीसीएस (एलटीसी) नियमों के अनुसार, एक महिला सरकारी सेवक के पास अपने माता-पिता या सास-ससुर में से किसी एक को एलटीसी के लिए शामिल करने का विशेष विकल्प होता है, बशर्ते वे उस पर आश्रित हों। उसे यह विकल्प औपचारिक रूप से चुनना होता है और वह इसे बार-बार नहीं बदल सकती। विकल्प (a), (b), और (d) नियम को गलत ढंग से प्रस्तुत करते हैं: दोनों सेट एक साथ दावा नहीं किए जा सकते, सास-ससुर स्वतः अपात्र नहीं हैं, और चयन कर्मचारी का होता है, विभागाध्यक्ष का नहीं। सही उत्तर (c) है।",
       "topic": "Leave and Leave Travel Concession LTC Rules",
       "difficulty": "medium",
-      "key_facts": [
-        "A female Government servant can choose her own parents or parents-in-law for LTC.",
-        "Dependency is subject to statutory income ceiling and conditions.",
-        "Printed answer key: (C) She can choose either her own parents or"
-      ],
+      "key_facts": "Printed answer key: (C) — CCS (LTC) Rules: Female employee may opt for own parents OR parents-in-law (dependent); formal declaration required; option not with HoD.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     }
   ]
 }

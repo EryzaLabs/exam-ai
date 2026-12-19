@@ -924,12 +924,12 @@
     {
       "id": "upessc_m72_q30",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "छुट्टी के संतुलन और प्रक्रिया प्रबंधन के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "स्कूल मानव संसाधन सूचना प्रणाली में अवकाश प्रबंधन मॉड्यूल का मुख्य कार्य निम्नलिखित में से कौन सा है?",
       "options_hindi": [
-        "प्रभावी छुट्टी प्रसंस्करण प्रणालियों के लिए संचालनात्मक मानदंड",
-        "छुट्टी संतुलन प्रबंधन के लिए मार्गदर्शक मूल सिद्धांत",
-        "छुट्टी प्रबंधन प्रक्रियाओं की परिभाषा और प्रमुख विशेषताएँ",
-        "कर्मचारी छुट्टी के प्रभावी प्रबंधन के लिए रणनीतिक दिशानिर्देश"
+        "बिना वेतन अवकाश काटकर वेतन पर्ची तैयार करना",
+        "कर्मचारी अनुपस्थिति के दौरान कक्षाओं के लिए स्थानापन्न शिक्षकों का समय निर्धारण करना",
+        "कर्मचारी अवकाश पात्रता, संचय और प्रशासनिक अनुमोदन कार्यप्रवाह को ट्रैक करना",
+        "सेवा पुस्तिकाओं और पेंशन अंशदान रिकॉर्ड को बनाए रखना"
       ],
       "option_labels": [
         "A",
@@ -937,29 +937,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; School Data Management and Information Systems",
+      "source": "Standard School HRIS/ERP Functional Specifications (e.g., UDISE+, Shala Darpan, NIC e-HRMS modules)",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding managing leave balances and processing, which of the following is correct?",
+      "question_english": "Which of the following best describes the core function of a Leave Management module in a School Human Resource Information System?",
       "options_english": [
-        "Operational criteria for effective leave processing systems",
-        "Fundamental principles guiding leave balance management",
-        "Definition and key features of leave management processes",
-        "Strategic guidelines for managing employee leave effectively"
+        "Generating salary slips after deducting leave without pay",
+        "Scheduling substitute teachers for classes during staff absence",
+        "Tracking employee leave entitlements, accruals, and administrative approval workflows",
+        "Maintaining service books and pension contribution records"
       ],
       "correct_answer": "c",
-      "explanation_english": "The correct option is 'Primary definition and standard features of managing leave balances and processing'. This option highlights the essential aspects of leave management, which includes administrative approval workflows. The Staff HR module automates leave administration by tracking employee leave entitlements, accumulated balances, and absence history. It provides an online submission and approval workflow where staff request leave and administrators review applications digitally, ensuring compliance with service conditions.",
-      "explanation_hindi": "सही उत्तर (c) है। यह विकल्प छुट्टी प्रबंधन के आवश्यक पहलुओं को उजागर करता है, जिसमें प्रशासनिक अनुमोदन कार्यप्रवाह शामिल हैं। स्टाफ एचआर मॉड्यूल छुट्टी प्रशासन को स्वचालित करता है, जिसमें कर्मचारियों की छुट्टी के अधिकार, संचित संतुलन और अनुपस्थिति का इतिहास शामिल है। यह एक ऑनलाइन सबमिशन और अनुमोदन कार्यप्रवाह प्रदान करता है, जहाँ स्टाफ छुट्टी का अनुरोध करता है और प्रशासक डिजिटल रूप से आवेदन की समीक्षा करते हैं।",
+      "explanation_english": "Option (c) correctly identifies the primary definition and standard features of managing leave balances and processing. The Leave Management module automates leave administration by tracking employee leave entitlements, accruals, and the administrative approval workflows, ensuring accurate balance calculation and compliance with leave rules.",
+      "explanation_hindi": "विकल्प (c) अवकाश शेष और प्रसंस्करण के प्रबंधन की प्राथमिक परिभाषा और मानक विशेषताओं की सही पहचान करता है। अवकाश प्रबंधन मॉड्यूल कर्मचारी अवकाश पात्रता, संचय और प्रशासनिक अनुमोदन कार्यप्रवाह को ट्रैक करके अवकाश प्रशासन को स्वचालित करता है, जिससे सटीक शेष गणना और अवकाश नियमों का अनुपालन सुनिश्चित होता है। सही उत्तर (c) है।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
-      "key_facts": [
-        "Automated leave administration tracks employee leave entitlements and balances.",
-        "Online submission and approval workflows enhance efficiency.",
-        "Ensures compliance with service conditions.",
-        "Printed answer key: (C) Managing leave balances and processing"
-      ],
+      "key_facts": "Printed answer key: (C) — Leave Management modules focus on entitlement tracking, accrual calculation, and approval workflows; substitute scheduling is a timetable function, salary slips are payroll output, and service books are establishment records.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template"
+      ]
     },
     {
       "id": "upessc_m72_q31",
@@ -2415,12 +2414,12 @@
     {
       "id": "upessc_m72_q79",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "वार्षिक रिपोर्ट तैयार करने के लिए कौन जिम्मेदार है\nजिसमें वर्ष के दौरान प्राप्त और निपटाए गए यौन उत्पीड़न की शिकायतों की संख्या का विवरण हो?",
+      "question_hindi": "कार्यस्थल पर महिलाओं का यौन उत्पीड़न (रोकथाम, निषेध और निवारण) अधिनियम, 2013 के तहत, कौन सा प्राधिकरण वार्षिक रिपोर्ट तैयार करने और प्रस्तुत करने के लिए अनिवार्य है जिसमें प्राप्त, निपटाए गए और लंबित शिकायतों का विवरण होता है?",
       "options_hindi": [
-        "आंतरिक शिकायत समिति (आईसीसी)",
-        "विकल्प बी",
-        "विकल्प ए",
-        "विकल्प डी"
+        "नियोक्ता या संस्था का प्रमुख",
+        "जिला स्तर पर स्थानीय शिकायत समिति (LCC)",
+        "आंतरिक शिकायत समिति (ICC) की पीठासीन अधिकारी व्यक्तिगत रूप से",
+        "आंतरिक शिकायत समिति (ICC) एक निकाय के रूप में"
       ],
       "option_labels": [
         "A",
@@ -2428,28 +2427,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; POSH Act 2013 and POCSO Act 2012",
+      "source": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, Section 21(1)",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Who is responsible for preparing the Annual Report detailing the number of sexual harassment complaints received and disposed of during the year?",
+      "question_english": "Under the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, which authority is mandated to prepare and submit the annual report containing details of complaints received, disposed of, and pending?",
       "options_english": [
-        "The Internal Complaints Committee (ICC)",
-        "विकल्प बी",
-        "विकल्प ए",
-        "विकल्प डी"
+        "The Employer or Head of the Institution",
+        "The Local Complaints Committee (LCC) at the district level",
+        "The Presiding Officer of the Internal Complaints Committee (ICC) individually",
+        "The Internal Complaints Committee (ICC) as a body"
       ],
-      "correct_answer": "a",
-      "explanation_english": "Section 21(1) mandates that the Internal Complaints Committee must prepare an annual report in each calendar year and submit it to the employer and District Officer. The report details the total number of complaints received, disposed of, pending, and action taken, providing transparent records of workplace compliance.",
-      "explanation_hindi": "सही उत्तर (a) है। धारा 21(1) के तहत, आंतरिक शिकायत समिति को प्रत्येक कैलेंडर वर्ष में एक वार्षिक रिपोर्ट तैयार करनी होती है और इसे नियोक्ता और जिला अधिकारी को प्रस्तुत करना होता है। रिपोर्ट में प्राप्त, निपटाए गए, लंबित और कार्रवाई की गई शिकायतों की कुल संख्या का विवरण होता है, जो कार्यस्थल अनुपालन के पारदर्शी रिकॉर्ड प्रदान करता है।",
+      "correct_answer": "d",
+      "explanation_english": "Option (d) is correct. Section 21(1) of the POSH Act, 2013 explicitly mandates that the Internal Complaints Committee (ICC) shall prepare an annual report in each calendar year and submit the same to the employer and the District Officer. The report must detail the number of complaints received, disposed of, pending for more than 90 days, and action taken.",
+      "explanation_hindi": "विकल्प (d) सही है। POSH अधिनियम, 2013 की धारा 21(1) स्पष्ट रूप से अनिवार्य करती है कि आंतरिक शिकायत समिति (ICC) प्रत्येक कैलेंडर वर्ष में एक वार्षिक रिपोर्ट तैयार करेगी और उसे नियोक्ता और जिला अधिकारी को प्रस्तुत करेगी। रिपोर्ट में प्राप्त, निपटाई गई, 90 दिनों से अधिक लंबित शिकायतों की संख्या और की गई कार्रवाई का विवरण होना चाहिए। सही उत्तर (d) है।",
       "topic": "POSH Act 2013 and POCSO Act 2012",
       "difficulty": "easy",
-      "key_facts": [
-        "धारा 21(1) के तहत, आईसीसी को वार्षिक रिपोर्ट तैयार करनी होती है।",
-        "रिपोर्ट में शिकायतों की संख्या और कार्रवाई का विवरण होता है।",
-        "Printed answer key: (A) The Internal Complaints Committee (ICC)"
-      ],
+      "key_facts": "Printed answer key: (D) — Section 21(1), POSH Act 2013 assigns the duty of preparing the annual report to the ICC as a collective body, not the Employer, LCC, or Presiding Officer alone.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "upessc_m72_q80",

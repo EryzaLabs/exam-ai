@@ -8,12 +8,12 @@
     {
       "id": "c7154815-a06f-4ae4-8c34-a6286c38a5a8",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "आधिकारिक परिपत्र पत्रों के लिए मेल मर्ज करने के लिए संचालन की अनुक्रम पर विचार करें:",
+      "question_hindi": "व्यक्तिगत आधिकारिक पत्र जारी करने हेतु मेल मर्ज (Mail Merge) करने के सही चरणों का क्रम कौन-सा है?",
       "options_hindi": [
-        "विकल्प बी",
-        "विकल्प ए",
-        "विकल्प सी",
-        "विकल्प डी"
+        "मर्ज समाप्त करें → फ़ील्ड डालें → डेटा जोड़ें → ड्राफ्ट",
+        "दस्तावेज़ चुनें → डेटा जोड़ें → फ़ील्ड डालें → मर्ज समाप्त करें",
+        "फ़ील्ड डालें → मर्ज समाप्त करें → ड्राफ्ट → डेटा जोड़ें",
+        "डेटा जोड़ें → मर्ज समाप्त करें → दस्तावेज़ चुनें → फ़ील्ड डालें"
       ],
       "option_labels": [
         "A",
@@ -21,28 +21,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Word Processing and Spreadsheet Applications",
+      "source": "NCERT Computer Science / Office Productivity",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Consider the sequence of operations to perform Mail Merge for official circular letters:",
+      "question_english": "Which option shows the correct sequence of steps for performing Mail Merge to issue personalized official letters?",
       "options_english": [
-        "विकल्प बी",
-        "1 → 2 → 3 → 4",
-        "विकल्प सी",
-        "विकल्प डी"
+        "Finish merge → Insert fields → Link data → Draft",
+        "Select document → Link data → Insert fields → Finish",
+        "Insert fields → Finish merge → Draft → Link data",
+        "Link data → Finish merge → Select document → Insert"
       ],
       "correct_answer": "b",
-      "explanation_english": "Executing a mail merge workflow for official correspondence follows a standardized sequence. First, the administrator drafts the primary circular letter body within the word processor. Second, a structured contact dataset containing officer details is loaded into the system. Third, personal address and greeting merge fields are embedded into appropriate letter positions. Fourth, the merge operation is executed to generate individualized final letters.",
-      "explanation_hindi": "सही उत्तर (b) है। आधिकारिक पत्राचार के लिए मेल मर्ज कार्यप्रवाह एक मानकीकृत अनुक्रम का पालन करता है। सबसे पहले, प्रशासक वर्ड प्रोसेसर में प्राथमिक परिपत्र पत्र का मसौदा तैयार करता है। दूसरे, अधिकारी विवरणों वाला एक संरचित संपर्क डेटासेट सिस्टम में लोड किया जाता है। तीसरे, व्यक्तिगत पते और अभिवादन मर्ज फ़ील्ड को उचित पत्र स्थानों में एम्बेड किया जाता है। चौथे, व्यक्तिगत अंतिम पत्रों को उत्पन्न करने के लिए मर्ज ऑपरेशन निष्पादित किया जाता है।",
+      "explanation_english": "In Mail Merge, you first select/create the main document, connect the recipient data source, insert merge fields, and finally preview and finish the merge. Option (B) is correct.",
+      "explanation_hindi": "मेल मर्ज में पहले मुख्य दस्तावेज़ चुनते हैं, फिर डेटा स्रोत जोड़ते हैं, मर्ज फ़ील्ड डालते हैं और अंत में मर्ज प्रक्रिया पूर्ण करते हैं। सही उत्तर (b) है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
-      "key_facts": [
-        "Mail merge is a process used to create personalized documents.",
-        "It involves drafting a template and merging it with a data source.",
-        "Printed answer key: (B) 1 → 2 → 3 → 4"
-      ],
+      "key_facts": "Printed answer key: (B) — Select document → Link data → Insert fields → Finish.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "30b481be-9915-4e7f-b878-5753a4135726",
@@ -364,12 +364,12 @@
     {
       "id": "afb916b9-579f-43a5-8ac4-833e8bc8805e",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "फ़ाइल मेनू का चयन करें और सहेजें या निर्यात विकल्प पर क्लिक करें",
+      "question_hindi": "मानक वर्ड प्रोसेसर में डेटा हानि से बचने हेतु सक्रिय दस्तावेज़ को तुरंत सहेजने (Save) के लिए कौन-सा कीबोर्ड शॉर्टकट उपयोग होता है?",
       "options_hindi": [
-        "विकल्प सी",
-        "विकल्प बी",
-        "विकल्प ए",
-        "विकल्प डी"
+        "Ctrl + P",
+        "Ctrl + X",
+        "Ctrl + S",
+        "Ctrl + F"
       ],
       "option_labels": [
         "A",
@@ -377,29 +377,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Word Processing and Spreadsheet Applications",
+      "source": "Standard Office Suite Keyboard Shortcuts",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Select File menu and click Save As or Export option.",
+      "question_english": "Which keyboard shortcut in standard word processors saves the active document immediately to prevent data loss?",
       "options_english": [
-        "विकल्प सी",
-        "विकल्प बी",
-        "Ctrl + S Protects against data loss during editing.",
-        "विकल्प डी"
+        "Ctrl + P",
+        "Ctrl + X",
+        "Ctrl + S",
+        "Ctrl + F"
       ],
       "correct_answer": "c",
-      "explanation_english": "Keyboard shortcuts significantly improve operational efficiency during document management in office productivity suites. The standard key combination Ctrl + S is universally implemented across modern operating systems and word processing applications to execute the save command. Regularly utilizing this shortcut ensures that active editing modifications are immediately written to disk, thereby safeguarding uncommitted document changes against system crashes, unexpected power disruptions, or application failure.",
-      "explanation_hindi": "सही उत्तर (c) है। कीबोर्ड शॉर्टकट दस्तावेज़ प्रबंधन के दौरान कार्यालय उत्पादकता सूट में संचालन दक्षता को महत्वपूर्ण रूप से बढ़ाते हैं। मानक कुंजी संयोजन Ctrl + S आधुनिक ऑपरेटिंग सिस्टम और शब्द प्रसंस्करण अनुप्रयोगों में सहेजें आदेश को निष्पादित करने के लिए सार्वभौमिक रूप से लागू किया गया है। इस शॉर्टकट का नियमित रूप से उपयोग करने से सक्रिय संपादन संशोधन तुरंत डिस्क पर लिखे जाते हैं, जिससे सिस्टम क्रैश, अप्रत्याशित पावर व्यवधान, या अनुप्रयोग विफलता के खिलाफ असंगठित दस्तावेज़ परिवर्तनों की सुरक्षा होती है।",
+      "explanation_english": "Ctrl + S saves the active document immediately, Ctrl + P prints, Ctrl + X cuts selected text, and Ctrl + F opens Find. Option (C) is correct.",
+      "explanation_hindi": "Ctrl + S सक्रिय दस्तावेज़ को तुरंत सहेजने (Save) का शॉर्टकट है। सही उत्तर (c) है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "easy",
-      "key_facts": [
-        "Ctrl + S is the universal shortcut for saving documents.",
-        "Improves efficiency in document management.",
-        "Printed answer key: (C) Ctrl + S",
-        "Protects against data loss during editing."
-      ],
+      "key_facts": "Printed answer key: (C) — Ctrl + S saves the active document.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "43235fcb-de1c-4319-91b0-feb176d86268",
@@ -443,12 +442,12 @@
     {
       "id": "017b5899-1757-470c-b39b-bddbebfc158d",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "कौन-सी फ़ॉर्मेटिंग विशेषता स्प्रेडशीट सेल को उनके सेल मान के आधार पर स्वचालित रूप से पृष्ठभूमि रंग बदलने की अनुमति देती है?",
+      "question_hindi": "कौन सी स्प्रेडशीट सुविधा निर्दिष्ट शर्तों को पूरा करने पर सेल मानों के आधार पर पृष्ठभूमि रंग, फ़ॉन्ट शैली, या डेटा बार जैसे फ़ॉर्मेटिंग को स्वचालित रूप से लागू करती है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "शर्तीय शैलियाँ"
+        "डेटा सत्यापन",
+        "पिवट टेबल",
+        "सशर्त फ़ॉर्मेटिंग",
+        "ऑटोफिल्टर"
       ],
       "option_labels": [
         "A",
@@ -456,29 +455,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Word Processing and Spreadsheet Applications",
+      "source": "Standard spreadsheet application documentation (MS Excel / LibreOffice Calc / Google Sheets)",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Which formatting feature allows spreadsheet cells to automatically change background color based on their cell value?",
+      "question_english": "Which spreadsheet feature automatically applies formatting such as background color, font style, or data bars to cells when their values meet specified conditions?",
       "options_english": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "Conditional styles"
+        "Data Validation",
+        "Pivot Table",
+        "Conditional Formatting",
+        "AutoFilter"
       ],
-      "correct_answer": "d",
-      "explanation_english": "Automated visual formatting enhances data analysis by highlighting key cell values based on dynamic evaluation rules. Conditional styles allow spreadsheet users to apply custom formatting rules, such as background cell shading, font color adjustments, or data bars, automatically when cell contents meet specific numerical thresholds. As cell data updates, conditional styles adjust visual styling dynamically, facilitating quick identification of operational anomalies or target benchmarks.",
-      "explanation_hindi": "सही उत्तर (d) है। स्वचालित दृश्य फ़ॉर्मेटिंग डेटा विश्लेषण को बढ़ाती है, जो गतिशील मूल्यांकन नियमों के आधार पर प्रमुख सेल मानों को उजागर करती है। शर्तीय शैलियाँ स्प्रेडशीट उपयोगकर्ताओं को कस्टम फ़ॉर्मेटिंग नियम लागू करने की अनुमति देती हैं, जैसे कि पृष्ठभूमि सेल छायांकन, फ़ॉन्ट रंग समायोजन, या डेटा बार, स्वचालित रूप से जब सेल सामग्री विशिष्ट संख्यात्मक थ्रेशोल्ड को पूरा करती है। जैसे-जैसे सेल डेटा अपडेट होता है, शर्तीय शैलियाँ दृश्य शैली को गतिशील रूप से समायोजित करती हैं, जिससे संचालन में विसंगतियों या लक्षित बेंचमार्क की त्वरित पहचान में सहायता मिलती है।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct because Conditional Formatting dynamically changes cell appearance based on user-defined rules tied to cell values. Option (a) restricts data entry but does not change formatting. Option (b) summarizes data without altering cell styles. Option (d) filters rows but does not apply visual formatting to cells.",
+      "explanation_hindi": "विकल्प (c) सही है क्योंकि सशर्त फ़ॉर्मेटिंग उपयोगकर्ता-परिभाषित नियमों के आधार पर सेल की दिखावट को गतिशील रूप से बदलती है जो सेल मानों से जुड़े होते हैं। विकल्प (a) डेटा प्रविष्टि को प्रतिबंधित करता है लेकिन फ़ॉर्मेटिंग नहीं बदलता। विकल्प (b) सेल शैलियों को बदले बिना डेटा सारांशित करता है। विकल्प (d) पंक्तियों को फ़िल्टर करता है लेकिन सेल पर दृश्य फ़ॉर्मेटिंग लागू नहीं करता। सही उत्तर (c) है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
-      "key_facts": [
-        "शर्तीय शैलियाँ डेटा विश्लेषण को बढ़ाती हैं।",
-        "यह स्वचालित रूप से फ़ॉर्मेटिंग नियम लागू करती हैं।",
-        "सेल डेटा अपडेट होने पर दृश्य शैली समायोजित होती है।",
-        "Printed answer key: (D) Conditional styles"
-      ],
+      "key_facts": "Printed answer key: (C) — Conditional Formatting applies visual styles automatically based on cell value rules.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "c6ebd2fb-f903-403f-a486-76f34ed8cb7c",

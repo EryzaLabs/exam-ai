@@ -2788,12 +2788,12 @@
     {
       "id": "upessc_m15_q90",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "\"प्रारंभ से तीन वर्ष के भीतर\" के संबंध में, निम्नलिखित में से कौन-सा सही है?",
+      "question_hindi": "बच्चों की मुफ्त और अनिवार्य शिक्षा का अधिकार (RTE) अधिनियम, 2009 की धारा 6 के अनुसार, जहां पड़ोस का स्कूल मौजूद नहीं है, वहां उपयुक्त सरकार और स्थानीय प्राधिकरण द्वारा ऐसा स्कूल स्थापित करने के लिए वैधानिक समय सीमा क्या है?",
       "options_hindi": [
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और रूपरेखा",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "अधिनियम के प्रारंभ की तारीख से एक वर्ष",
+        "अधिनियम के प्रारंभ की तारीख से दो वर्ष",
+        "अधिनियम के प्रारंभ की तारीख से पांच वर्ष",
+        "अधिनियम के प्रारंभ की तारीख से तीन वर्ष"
       ],
       "option_labels": [
         "A",
@@ -2801,28 +2801,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Right to Education RTE Act 2009",
+      "source": "Right of Children to Free and Compulsory Education Act, 2009, Section 6",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
-      "question_english": "Regarding 'Within three years from the commencement', which of the following is correct?",
+      "question_english": "According to Section 6 of the Right of Children to Free and Compulsory Education (RTE) Act, 2009, what is the statutory time limit for the appropriate government and local authority to establish a neighbourhood school where one does not exist?",
       "options_english": [
-        "General principles",
-        "Primary definition and framework",
-        "Operational criteria",
-        "Strategic guidelines"
+        "One year from the date of commencement of the Act",
+        "Two years from the date of commencement of the Act",
+        "Five years from the date of commencement of the Act",
+        "Three years from the date of commencement of the Act"
       ],
-      "correct_answer": "a",
-      "explanation_english": "Section 6 of the RTE Act, 2009 mandates that where a neighbourhood school is not already established, the appropriate government and local authority must take structural steps to establish such a school within three years from the date of commencement of the Act. This statutory timeline ensures planned and systematic expansion of public educational infrastructure to serve all habitations nationwide. The provision reflects the legislative intent to guarantee physical access to elementary education within a defined period.",
-      "explanation_hindi": "सही उत्तर (a) है। आरटीई अधिनियम, 2009 की धारा 6 के अनुसार, जहां पड़ोस का विद्यालय पहले से स्थापित नहीं है, वहां उपयुक्त सरकार और स्थानीय प्राधिकरण को अधिनियम के प्रारंभ की तारीख से तीन वर्ष के भीतर ऐसे विद्यालय की स्थापना के लिए संरचनात्मक कदम उठाने होंगे। यह वैधानिक समयसीमा सार्वजनिक शैक्षिक बुनियादी ढांचे के नियोजित और व्यवस्थित विस्तार को सुनिश्चित करती है ताकि देशभर की सभी बस्तियों को सेवा प्रदान की जा सके। यह प्रावधान प्रारंभिक शिक्षा तक भौतिक पहुंच को एक परिभाषित अवधि के भीतर गारंटी देने के विधायी इरादे को दर्शाता है।",
+      "correct_answer": "d",
+      "explanation_english": "Section 6 of the RTE Act, 2009 explicitly mandates that the appropriate government and local authority shall establish a neighbourhood school within three years from the commencement of the Act where it is not already established. Option (d) states the correct statutory period. Options (a), (b), and (c) quote incorrect timelines not supported by the Act.",
+      "explanation_hindi": "RTE अधिनियम, 2009 की धारा 6 स्पष्ट रूप से यह आदेश देती है कि उपयुक्त सरकार और स्थानीय प्राधिकरण अधिनियम के प्रारंभ से तीन वर्ष के भीतर एक पड़ोस का स्कूल स्थापित करेंगे जहां यह पहले से स्थापित नहीं है। विकल्प (d) सही वैधानिक अवधि बताता है। विकल्प (a), (b), और (c) गलत समयसीमा उद्धृत करते हैं जो अधिनियम द्वारा समर्थित नहीं हैं। सही उत्तर (d) है।",
       "topic": "Right to Education RTE Act 2009",
       "difficulty": "medium",
-      "key_facts": [
-        "Section 6 of RTE Act 2009 mandates establishment of neighbourhood schools within three years of commencement.",
-        "The provision ensures systematic expansion of public educational infrastructure.",
-        "Printed answer key: (A) General principles"
-      ],
+      "key_facts": "Printed answer key: (D) — RTE Act 2009, Section 6 mandates establishment of neighbourhood schools within 3 years from commencement.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "upessc_m15_q91",

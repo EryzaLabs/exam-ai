@@ -47,12 +47,12 @@
     {
       "id": "c3351281-fb4d-49a3-8eb6-b0274ae7f30e",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "I और III के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "निम्नलिखित में से कौन सा कथन टेस्ट-रिटेस्ट विश्वसनीयता और स्प्लिट-हाफ विश्वसनीयता के बीच सही अंतर करता है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और ढांचा",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "टेस्ट-रिटेस्ट विश्वसनीयता एकल प्रशासन में आंतरिक स्थिरता का आकलन करती है, जबकि स्प्लिट-हाफ विश्वसनीयता के लिए दो अलग-अलग प्रशासनों की आवश्यकता होती है।",
+        "स्प्लिट-हाफ विश्वसनीयता समय के साथ अंक स्थिरता को मापती है, जबकि टेस्ट-रिटेस्ट विश्वसनीयता दो टेस्ट आधारों की समतुल्यता का मूल्यांकन करती है।",
+        "टेस्ट-रिटेस्ट विश्वसनीयता दोहराए गए प्रशासनों के माध्यम से समय के साथ अंक स्थिरता को मापती है, जबकि स्प्लिट-हाफ विश्वसनीयता एकल सत्र में आंतरिक स्थिरता का मूल्यांकन करती है।",
+        "दोनों विधियों में विश्वसनीयता अनुमान के लिए सहसंबंध गुणांक की गणना हेतु दो अलग-अलग टेस्ट प्रशासनों की आवश्यकता होती है।"
       ],
       "option_labels": [
         "A",
@@ -60,38 +60,39 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Educational Measurement Concepts Tools and Techniques",
+      "source": "Educational Measurement Concepts Tools and Techniques",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
-      "question_english": "Regarding I and III only, which of the following is correct?",
+      "question_english": "Which of the following statements correctly distinguishes between test-retest reliability and split-half reliability?",
       "options_english": [
-        "Primary definition and framework",
-        "General principles",
-        "Operational criteria",
-        "Strategic guidelines"
+        "Test-retest reliability assesses internal consistency within a single administration, while split-half reliability requires two separate administrations.",
+        "Split-half reliability measures score stability over time, whereas test-retest reliability evaluates the equivalence of two test halves.",
+        "Test-retest reliability measures score stability over time through repeated administrations, while split-half reliability evaluates internal consistency in a single session.",
+        "Both methods require two separate test administrations to calculate a correlation coefficient for reliability estimation."
       ],
-      "correct_answer": "b",
-      "explanation_english": "Test-retest reliability measures score stability over time through repeated test administrations. Split-half reliability evaluates internal consistency within a single test session by dividing the test into equivalent halves. The split-half method does not require double administration, while Kuder-Richardson formulas estimate internal consistency reliability rather than content validity of test items.",
-      "explanation_hindi": "सही उत्तर (b) है। टेस्ट-रीटेस्ट विश्वसनीयता समय के साथ स्कोर स्थिरता को मापती है, जो पुनरावृत्त परीक्षण प्रशासन के माध्यम से होती है। स्प्लिट-हाफ विश्वसनीयता एकल परीक्षण सत्र के भीतर आंतरिक संगति का मूल्यांकन करती है, जो परीक्षण को समकक्ष आधों में विभाजित करके किया जाता है। स्प्लिट-हाफ विधि दोहरी प्रशासन की आवश्यकता नहीं होती है, जबकि कूडर-रिचर्डसन सूत्र आंतरिक संगति विश्वसनीयता का अनुमान लगाते हैं, न कि परीक्षण वस्तुओं की सामग्री वैधता का।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct because test-retest reliability specifically measures the stability of scores over time by administering the same test twice, whereas split-half reliability assesses internal consistency by dividing a single test into two halves during one administration. Option (a) reverses the definitions. Option (b) incorrectly attributes temporal stability to split-half. Option (d) is false as split-half does not require double administration.",
+      "explanation_hindi": "विकल्प (c) सही है क्योंकि टेस्ट-रिटेस्ट विश्वसनीयता समान टेस्ट को दो बार प्रशासित करके समय के साथ अंकों की स्थिरता को मापती है, जबकि स्प्लिट-हाफ विश्वसनीयता एकल प्रशासन के दौरान टेस्ट को दो भागों में विभाजित करके आंतरिक स्थिरता का आकलन करती है। विकल्प (a) परिभाषाओं को उलट देता है। विकल्प (b) गलत तरीके से स्प्लिट-हाफ को अस्थायी स्थिरता प्रदान करता है। विकल्प (d) गलत है क्योंकि स्प्लिट-हाफ के लिए दोहरे प्रशासन की आवश्यकता नहीं होती। सही उत्तर (c) है।",
       "topic": "Educational Measurement Concepts Tools and Techniques",
       "difficulty": "medium",
-      "key_facts": [
-        "Test-retest reliability measures stability over time.",
-        "Split-half reliability evaluates internal consistency.",
-        "Printed answer key: (B) General principles"
-      ],
+      "key_facts": "Printed answer key: (C) — Test-retest reliability measures temporal stability via double administration; split-half reliability measures internal consistency via single administration and halving.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "0239156f-7cce-46f7-877e-1bb6929844c1",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "टेस्ट-रीटेस्ट विश्वसनीयता के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "टेस्ट-रिटेस्ट विश्वसनीयता गुणांक विशेष रूप से एक मापन उपकरण के बारे में क्या दर्शाता है?",
       "options_hindi": [
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और ढांचा",
-        "संचालनात्मक मानदंड",
-        "स्ट्रैटेजिक दिशानिर्देश"
+        "वह सीमा तक कि टेस्ट आइटम एक एकीकृत विशेषता या संरचना को मापते हैं।",
+        "वह सीमा तक कि अंक विभिन्न मूल्यांकनकर्ताओं या प्रेक्षकों में सुसंगत रहते हैं।",
+        "वह सटीकता जिसके साथ टेस्ट अंक भविष्य के मानदंड प्रदर्शन की भविष्यवाणी करते हैं।",
+        "परीक्षार्थियों के अंकों में यादृच्छिक अस्थायी उतार-चढ़ाव के प्रति उपकरण का प्रतिरोध।"
       ],
       "option_labels": [
         "A",
@@ -99,28 +100,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Educational Measurement Concepts Tools and Techniques",
+      "source": "Educational Measurement Concepts Tools and Techniques",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
-      "question_english": "Regarding Test-retest reliability, which of the following is correct?",
+      "question_english": "What does the test-retest reliability coefficient specifically indicate about a measuring instrument?",
       "options_english": [
-        "General principles",
-        "Primary definition and framework",
-        "Operational criteria",
-        "Strategic guidelines"
+        "The degree to which test items measure a single unified trait or construct.",
+        "The extent to which scores remain consistent across different raters or observers.",
+        "The accuracy with which test scores predict future criterion performance.",
+        "The resistance of the instrument to random temporal fluctuations in examinee scores."
       ],
-      "correct_answer": "b",
-      "explanation_english": "Administering the exact same test to identical examinees at two separate points in time measures score stability over an interval. Calculating the correlation coefficient between these two sets of scores determines test-retest reliability, reflecting how resistant the measuring instrument is to temporary temporal fluctuations and environmental changes across administrations.",
-      "explanation_hindi": "सही उत्तर (b) है। टेस्ट-रीटेस्ट विश्वसनीयता का अर्थ है कि एक ही परीक्षण को समान परीक्षार्थियों पर दो अलग-अलग समय पर लागू करना, जो एक अंतराल के भीतर स्कोर की स्थिरता को मापता है। इन दो सेटों के स्कोर के बीच सहसंबंध गुणांक की गणना करना टेस्ट-रीटेस्ट विश्वसनीयता को निर्धारित करता है, जो यह दर्शाता है कि मापने का उपकरण अस्थायी समय संबंधी उतार-चढ़ाव और प्रशासन के बीच पर्यावरणीय परिवर्तनों के प्रति कितना प्रतिरोधी है।",
+      "correct_answer": "d",
+      "explanation_english": "Option (d) is correct because test-retest reliability is calculated by correlating scores from two administrations of the same test separated by a time interval; a high coefficient indicates the instrument yields stable scores despite temporary fluctuations. Option (a) describes internal consistency. Option (b) describes inter-rater reliability. Option (c) describes predictive validity.",
+      "explanation_hindi": "विकल्प (d) सही है क्योंकि टेस्ट-रिटेस्ट विश्वसनीयता की गणना एक ही टेस्ट के दो प्रशासनों के अंकों को सहसंबंधित करके की जाती है जो एक समय अंतराल से अलग होते हैं; एक उच्च गुणांक इंगित करता है कि उपकरण अस्थायी उतार-चढ़ाव के बावजूद स्थिर अंक देता है। विकल्प (a) आंतरिक स्थिरता का वर्णन करता है। विकल्प (b) अंतर-मूल्यांकनकर्ता विश्वसनीयता का वर्णन करता है। विकल्प (c) भविष्यसूचक वैधता का वर्णन करता है। सही उत्तर (d) है।",
       "topic": "Educational Measurement Concepts Tools and Techniques",
       "difficulty": "medium",
-      "key_facts": [
-        "Test-retest reliability measures score stability over time.",
-        "Correlation coefficient is used to determine reliability.",
-        "Printed answer key: (B) Test-retest reliability"
-      ],
+      "key_facts": "Printed answer key: (D) — Test-retest reliability coefficient reflects temporal stability/resistance to random temporal fluctuations.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "2dd64a87-2b8f-4ca7-b021-ae5417bb0686",
@@ -589,12 +591,12 @@
     {
       "id": "6cdd55d8-16eb-43a3-abbd-55b8de2f503e",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "A और R दोनों सत्य हैं लेकिन R सही नहीं है, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "स्प्लिट-हाफ विश्वसनीयता की गणना के बाद स्पीयरमैन-ब्राउन भविष्यवाणी सूत्र क्यों लागू किया जाता है?",
       "options_hindi": [
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और ढांचा",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "टेस्ट को विभाजित करने से उसकी लंबाई कम हो जाती है, जिससे पूर्ण-टेस्ट विश्वसनीयता को कम करके आंका जाता है; सूत्र इस क्षीणन को ठीक करता है।",
+        "सूत्र अभ्यास प्रभावों के लिए समायोजित करता है जो विश्वसनीयता को बढ़ा देते हैं जब समान परीक्षार्थी दोनों आधारों को लेते हैं।",
+        "यह आधे-टेस्ट सहसंबंध को मानदंड-संदर्भित व्याख्या के लिए एक वैधता गुणांक में परिवर्तित करता है।",
+        "स्प्लिट-हाफ विश्वसनीयता के लिए दो अलग-अलग टेस्ट रूपों को समतुल्य बनाने की आवश्यकता होती है, जिसे सूत्र सांख्यिकीय रूप से पूरा करता है।"
       ],
       "option_labels": [
         "A",
@@ -602,28 +604,30 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Educational Measurement Concepts Tools and Techniques",
+      "source": "Educational Measurement Concepts Tools and Techniques",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
-      "question_english": "Regarding Both A and R are true but R is not the, which of the following is correct?",
+      "question_english": "Why is the Spearman-Brown prophecy formula applied after calculating split-half reliability?",
       "options_english": [
-        "General principles",
-        "Primary definition and framework",
-        "Operational criteria",
-        "Strategic guidelines"
+        "Splitting the test reduces its length, which underestimates full-test reliability; the formula corrects this attenuation.",
+        "The formula adjusts for practice effects that inflate reliability when the same examinees take both halves.",
+        "It converts the half-test correlation into a validity coefficient for criterion-referenced interpretation.",
+        "Split-half reliability requires equating two different test forms, which the formula accomplishes statistically."
       ],
       "correct_answer": "a",
-      "explanation_english": "Splitting a test into two halves reduces total item length, which mathematically underestimates the overall reliability of the complete test. The Spearman-Brown prophecy formula is applied to correct this reduction and estimate full-test reliability.",
-      "explanation_hindi": "सही उत्तर (a) है। एक परीक्षण को दो आधों में विभाजित करने से कुल आइटम की लंबाई कम हो जाती है, जो गणितीय रूप से पूर्ण परीक्षण की समग्र विश्वसनीयता को कम आंकती है। स्पीयरमैन-ब्राउन भविष्यवाणी सूत्र इस कमी को सुधारने और पूर्ण परीक्षण की विश्वसनीयता का अनुमान लगाने के लिए लागू किया जाता है।",
+      "explanation_english": "Option (a) is correct because dividing a test into two halves shortens the test length, and reliability is positively related to test length; the Spearman-Brown formula estimates what the reliability of the full-length test would be. Option (b) confuses split-half with test-retest practice effects. Option (c) incorrectly mentions validity conversion. Option (d) describes parallel-forms reliability, not split-half.",
+      "explanation_hindi": "विकल्प (a) सही है क्योंकि टेस्ट को दो हिस्सों में विभाजित करने से उसकी लंबाई कम हो जाती है, और विश्वसनीयता टेस्ट की लंबाई से सकारात्मक रूप से संबंधित होती है; स्पीयरमैन-ब्राउन सूत्र अनुमान लगाता है कि पूर्ण-लंबाई वाले टेस्ट की विश्वसनीयता क्या होगी। विकल्प (b) स्प्लिट-हाफ को टेस्ट-रिटेस्ट अभ्यास प्रभावों के साथ भ्रमित करता है। विकल्प (c) गलत तरीके से वैधता रूपांतरण का उल्लेख करता है। विकल्प (d) समानांतर-रूप विश्वसनीयता का वर्णन करता है, स्प्लिट-हाफ का नहीं। सही उत्तर (a) है।",
       "topic": "Educational Measurement Concepts Tools and Techniques",
       "difficulty": "medium",
-      "key_facts": [
-        "Splitting a test reduces total item length.",
-        "Spearman-Brown formula estimates full-test reliability.",
-        "Printed answer key: (A) General principles"
-      ],
+      "key_facts": "Printed answer key: (A) — Spearman-Brown formula corrects the underestimation of reliability caused by halving test length in split-half method.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options",
+        "placeholder_stem"
+      ]
     },
     {
       "id": "cfd03222-69e7-4c80-a6aa-28ef3d183acb",

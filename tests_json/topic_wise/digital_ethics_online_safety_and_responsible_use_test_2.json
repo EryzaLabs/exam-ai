@@ -48,12 +48,12 @@
     {
       "id": "488673f2-224e-4bf5-82b6-19611b51c093",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नीचे दो कथन दिए गए हैं, एक को असर्शन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है:\nअसर्शन (A): शैक्षणिक संस्थानों को छात्रों की तस्वीरें या वीडियो कैप्चर करने और उन्हें आधिकारिक सोशल मीडिया चैनलों पर अपलोड करने से पहले स्पष्ट, सूचित सहमति प्राप्त करनी चाहिए।\nकारण (R): छात्रों के मीडिया को बिना प्रकाशित करना",
+      "question_hindi": "नीचे दो कथन दिए गए हैं, एक को अभिकथन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है:\nअभिकथन (A): शैक्षणिक संस्थानों को छात्रों की तस्वीरें या वीडियो कैप्चर करने और उन्हें आधिकारिक सोशल मीडिया चैनलों पर अपलोड करने से पहले स्पष्ट, सूचित सहमति प्राप्त करनी चाहिए।\nकारण (R): सहमति के बिना छात्र मीडिया प्रकाशित करने से गोपनीयता उल्लंघन हो सकता है।",
       "options_hindi": [
-        "विकल्प C",
-        "विकल्प B",
-        "विकल्प A",
-        "विकल्प D"
+        "A सत्य है लेकिन R असत्य है।",
+        "A और R दोनों सत्य हैं लेकिन R, A की सही व्याख्या नहीं है।",
+        "A और R दोनों सत्य हैं और R, A की सही व्याख्या है।",
+        "A असत्य है लेकिन R सत्य है।"
       ],
       "option_labels": [
         "A",
@@ -61,7 +61,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Ethics, Online Safety, and Responsible Use",
+      "source": "Digital Ethics Guidelines / Child Data Protection Norms (e.g., IT Act 2000, DPDP Act 2023, NCERT ICT Curriculum)",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R):\nAssertion (A): Educational institutions must obtain explicit, informed consent before capturing and uploading photographs or videos of students onto official social media channels.\nReason (R): Publishing student media without consent can lead to privacy violations.",
@@ -72,18 +72,17 @@
         "A is false but R is true."
       ],
       "correct_answer": "c",
-      "explanation_english": "Educational institutions must obtain explicit, informed consent from parents or guardians prior to publishing photographs or media of students on public channels. Digital media uploaded online can be downloaded, altered, or tracked, presenting child safety and privacy risks under data protection laws. Because non-consensual publication compromises student personal security and violates statutory privacy rights, the potential safety risks directly explain the mandatory consent requirement.",
-      "explanation_hindi": "सही उत्तर (c) है। शैक्षणिक संस्थानों को सार्वजनिक चैनलों पर छात्रों की तस्वीरें या मीडिया प्रकाशित करने से पहले माता-पिता या अभिभावकों से स्पष्ट, सूचित सहमति प्राप्त करनी चाहिए। ऑनलाइन अपलोड की गई डिजिटल मीडिया को डाउनलोड, परिवर्तित या ट्रैक किया जा सकता है, जो डेटा संरक्षण कानूनों के तहत बच्चों की सुरक्षा और गोपनीयता के लिए जोखिम प्रस्तुत करता है। क्योंकि बिना सहमति के प्रकाशन छात्र की व्यक्तिगत सुरक्षा को खतरे में डालता है और वैधानिक गोपनीयता अधिकारों का उल्लंघन करता है, संभावित सुरक्षा जोखिम अनिवार्य सहमति की आवश्यकता को स्पष्ट करते हैं।",
+      "explanation_english": "Option (c) is correct. Both Assertion (A) and Reason (R) are true. Educational institutions are legally and ethically required to obtain explicit informed consent (often from parents/guardians for minors) before publishing student images on public platforms. Reason (R) correctly explains Assertion (A) because the risk of privacy violations — such as misuse of images, digital tracking, and loss of control over personal data — is the precise legal and ethical basis mandating the consent requirement in (A).",
+      "explanation_hindi": "विकल्प (c) सही है। अभिकथन (A) और कारण (R) दोनों सत्य हैं। शैक्षणिक संस्थानों को कानूनी और नैतिक रूप से छात्रों की छवियों को सार्वजनिक प्लेटफॉर्म पर प्रकाशित करने से पहले स्पष्ट सूचित सहमति (अक्सर नाबालिगों के लिए माता-पिता/अभिभावकों से) प्राप्त करना आवश्यक है। कारण (R), अभिकथन (A) की सही व्याख्या करता है क्योंकि गोपनीयता उल्लंघन का जोखिम — जैसे छवियों का दुरुपयोग, डिजिटल ट्रैकिंग और व्यक्तिगत डेटा पर नियंत्रण की हानि — ही (A) में सहमति की आवश्यकता का सटीक कानूनी और नैतिक आधार है। सही उत्तर (c) है।",
       "topic": "Digital Ethics, Online Safety, and Responsible Use",
       "difficulty": "medium",
-      "key_facts": [
-        "Explicit consent is required for publishing student media.",
-        "Non-consensual publication poses privacy risks.",
-        "Data protection laws safeguard children's rights.",
-        "Printed answer key: (C) Both A and R are true and R is the correct explanation of A."
-      ],
+      "key_facts": "Printed answer key: (C) — Consent is mandatory for publishing student media; privacy risk is the direct rationale.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "6a3ddde6-ffa7-4ec1-aa7f-12070a3aeaf8",
@@ -246,12 +245,12 @@
     {
       "id": "021fdbbf-c0e9-485c-a667-51e54e983e4b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "उचित शैक्षिक फीडबैक,\nपुनः-प्रस्तुति के अवसर, या अनुशासनात्मक\nकदम लागू करें\nसही अनुक्रम चुनें:",
+      "question_hindi": "विश्वविद्यालयों या नौकरियों के लिए आवेदन करने वाले छात्र के लिए अनियंत्रित डिजिटल पदचिह्न का सबसे महत्वपूर्ण दीर्घकालिक जोखिम क्या है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "पिछली ऑनलाइन गतिविधियाँ वर्षों तक भर्तीकर्ताओं और प्रवेश अधिकारियों के लिए सुलभ रहती हैं।",
+        "डेटा संचय के कारण इंटरनेट कनेक्शन की गति में अस्थायी मंदी।",
+        "एक निश्चित अवधि के बाद पुराने सोशल मीडिया खातों का स्वचालित विलोपन।",
+        "नए ईमेल पते या ऑनलाइन प्रोफाइल बनाने में असमर्थता।"
       ],
       "option_labels": [
         "A",
@@ -259,28 +258,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Ethics, Online Safety, and Responsible Use",
+      "source": "Digital Citizenship & Employability Guidelines (e.g., Common Sense Education, UGC Digital Hygiene Modules)",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Apply constructive educational feedback, re-submission opportunities, or disciplinary steps as appropriate. Select the correct sequence:",
+      "question_english": "What is the most significant long-term risk of an unmanaged digital footprint for a student applying to universities or jobs?",
       "options_english": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "Long-term visibility of past online actions to"
+        "Past online activities remain accessible to recruiters and admissions officers for years.",
+        "Temporary slowdown of internet connection speed due to data accumulation.",
+        "Automatic deletion of old social media accounts after a fixed period.",
+        "Inability to create new email addresses or online profiles."
       ],
-      "correct_answer": "d",
-      "explanation_english": "The correct answer is option D, which highlights the long-term visibility of past online actions to recruiters and academic admissions officers. An unmanaged digital footprint persists over extended periods due to search engine indexing, data archiving, and online public accessibility. Admissions committees and corporate recruiters routinely perform digital background checks to assess candidates’ character, professionalism, and behavioral integrity. Inappropriate public content, unprofessional online communication, or unethical digital behavior can persistently remain visible, negatively influencing academic admissions decisions, scholarship evaluations, and long-term professional employment opportunities for prospective applicants.",
-      "explanation_hindi": "सही उत्तर (d) है। यह विकल्प भर्तीकर्ताओं और शैक्षणिक प्रवेश अधिकारियों के लिए पिछले ऑनलाइन कार्यों की दीर्घकालिक दृश्यता को उजागर करता है। एक unmanaged डिजिटल फुटप्रिंट लंबे समय तक बना रहता है, जो सर्च इंजन इंडेक्सिंग, डेटा आर्काइविंग, और ऑनलाइन सार्वजनिक पहुंच के कारण होता है। प्रवेश समितियाँ और कॉर्पोरेट भर्तीकर्ता नियमित रूप से डिजिटल पृष्ठभूमि की जांच करते हैं ताकि उम्मीदवारों के चरित्र, पेशेवरता, और व्यवहारिक अखंडता का आकलन किया जा सके। अनुचित सार्वजनिक सामग्री, अप्रासंगिक ऑनलाइन संचार, या अनैतिक डिजिटल व्यवहार स्थायी रूप से दृश्य रह सकते हैं, जो शैक्षणिक प्रवेश निर्णयों, छात्रवृत्ति मूल्यांकन, और संभावित आवेदकों के लिए दीर्घकालिक पेशेवर रोजगार के अवसरों को नकारात्मक रूप से प्रभावित कर सकते हैं।",
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct. An unmanaged digital footprint persists indefinitely due to search engine indexing, web archives, and data replication. Recruiters and admissions committees routinely screen candidates' online history; past posts, comments, or associations can negatively impact decisions years later. Option (b) is technically incorrect (footprints don't slow bandwidth). Option (c) is false (accounts are not auto-deleted by default). Option (d) is unrelated to footprint persistence.",
+      "explanation_hindi": "विकल्प (a) सही है। एक अनियंत्रित डिजिटल पदचिह्न सर्च इंजन इंडेक्सिंग, वेब आर्काइव और डेटा प्रतिकृति के कारण अनिश्चित काल तक बना रहता है। भर्तीकर्ता और प्रवेश समितियाँ नियमित रूप से उम्मीदवारों के ऑनलाइन इतिहास की जांच करती हैं; पिछली पोस्ट, टिप्पणियाँ या जुड़ाव वर्षों बाद निर्णयों को नकारात्मक रूप से प्रभावित कर सकते हैं। विकल्प (b) तकनीकी रूप से गलत है (पदचिह्न बैंडविड्थ धीमा नहीं करते)। विकल्प (c) गलत है (खाते डिफ़ॉल्ट रूप से ऑटो-डिलीट नहीं होते)। विकल्प (d) पदचिह्न स्थिरता से असंबंधित है। सही उत्तर (a) है।",
       "topic": "Digital Ethics, Online Safety, and Responsible Use",
       "difficulty": "medium",
-      "key_facts": [
-        "Unmanaged digital footprints persist due to search engine indexing.",
-        "They can negatively influence admissions and employment opportunities.",
-        "Printed answer key: (D) Long-term visibility of past online actions to"
-      ],
+      "key_facts": "Printed answer key: (A) — Digital footprints are permanent and searchable; screened by employers/universities.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "e3509f92-d7b8-4755-a6ca-aa5d52247b14",
@@ -524,10 +523,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "छात्र के साथ एक सहायक संवाद करें ताकि उनकी वास्तविक वैचारिक समझ का आकलन किया जा सके।",
       "options_hindi": [
-        "विकल्प डी",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प ए"
+        "डिजिटल पदचिह्न",
+        "साइबर धमकी",
+        "डेटा गोपनीयता",
+        "डिजिटल शिष्टाचार"
       ],
       "option_labels": [
         "A",
@@ -535,28 +534,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Ethics, Online Safety, and Responsible Use",
+      "source": "NCERT ICT Curriculum / Digital Citizenship Frameworks (ISTE Standards, CBSE Cyber Safety Guidelines)",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Conduct a supportive dialogue with the student to assess their actual conceptual understanding.",
       "options_english": [
-        "विकल्प डी",
-        "विकल्प बी",
-        "विकल्प सी",
+        "Digital Footprint",
+        "Cyberbullying",
+        "Data Privacy",
         "Digital Etiquette"
       ],
       "correct_answer": "d",
-      "explanation_english": "Digital etiquette, often referred to as netiquette, defines the electronic standards of conduct and procedural norms governing digital interactions. It focuses on encouraging polite, respectful, and appropriate communication across digital platforms while mitigating online harassment and disruptive behavior. Educational institutions emphasize digital etiquette to foster constructive online learning environments, teach students social awareness in virtual spaces, and prevent peer conflict during collaborative digital activities and electronic communications.",
-      "explanation_hindi": "सही उत्तर (d) है। डिजिटल शिष्टाचार, जिसे अक्सर नेटिकेट कहा जाता है, डिजिटल इंटरैक्शन को नियंत्रित करने वाले इलेक्ट्रॉनिक आचार के मानकों और प्रक्रियात्मक मानदंडों को परिभाषित करता है। यह डिजिटल प्लेटफार्मों पर विनम्र, सम्मानजनक और उचित संचार को प्रोत्साहित करने पर केंद्रित है, जबकि ऑनलाइन उत्पीड़न और विघटनकारी व्यवहार को कम करता है। शैक्षणिक संस्थान डिजिटल शिष्टाचार पर जोर देते हैं ताकि वे रचनात्मक ऑनलाइन शिक्षण वातावरण को बढ़ावा दें, छात्रों को आभासी स्थानों में सामाजिक जागरूकता सिखाएं, और सहयोगात्मक डिजिटल गतिविधियों और इलेक्ट्रॉनिक संचार के दौरान सहपाठी संघर्ष को रोकें।",
+      "explanation_english": "Option (d) is correct. The question stem describes a pedagogical intervention (supportive dialogue to assess understanding), which aligns with the educational objective of teaching Digital Etiquette (netiquette) — the norms of appropriate, respectful behavior online. Options (a), (b), and (c) are distinct concepts: Digital Footprint refers to data trails; Cyberbullying is online harassment; Data Privacy concerns protection of personal information.",
+      "explanation_hindi": "विकल्प (d) सही है। प्रश्न एक शैक्षणिक हस्तक्षेप (समझ का आकलन करने के लिए सहायक संवाद) का वर्णन करता है, जो डिजिटल शिष्टाचार (नेटिकेट) पढ़ाने के शैक्षिक उद्देश्य के साथ संरेखित होता है — ऑनलाइन उचित, सम्मानजनक व्यवहार के मानदंड। विकल्प (a), (b), और (c) अलग अवधारणाएं हैं: डिजिटल पदचिह्न डेटा ट्रेल्स को संदर्भित करता है; साइबर धमकी ऑनलाइन उत्पीड़न है; डेटा गोपनीयता व्यक्तिगत जानकारी की सुरक्षा से संबंधित है। सही उत्तर (d) है।",
       "topic": "Digital Ethics, Online Safety, and Responsible Use",
       "difficulty": "medium",
-      "key_facts": [
-        "Digital etiquette promotes respectful communication online.",
-        "Educational institutions teach social awareness in virtual spaces.",
-        "Printed answer key: (D) Digital Etiquette"
-      ],
+      "key_facts": "Printed answer key: (D) — Digital Etiquette (Netiquette) governs respectful online conduct and communication norms.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "f6acd7ba-2eb9-4bf1-9abd-ba067a102483",

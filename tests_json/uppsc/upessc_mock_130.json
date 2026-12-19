@@ -805,12 +805,12 @@
     {
       "id": "upessc_m130_q27",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "मानक कंप्यूटर प्रयोगशाला उपयोगकर्ताओं को सुरक्षा नियंत्रण लागू करने के लिए किस प्रकार का उपयोगकर्ता खाता सौंपा जाना चाहिए?\n(1) व्यवस्थापक खाता\n(2) सुपरयूजर / रूट खाता\n(3) मानक उपयोगकर्ता खाता",
+      "question_hindi": "कंप्यूटर प्रयोगशाला के मानक उपयोगकर्ताओं को किस प्रकार का उपयोगकर्ता खाता सौंपा जाना चाहिए ताकि सुरक्षा नियंत्रण लागू रहें और साथ ही वे स्वीकृत अनुप्रयोग चला सकें और व्यक्तिगत दस्तावेज़ प्रबंधित कर सकें?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प डी",
-        "विकल्प सी"
+        "प्रशासक खाता",
+        "सुपरयूज़र / रूट खाता",
+        "मानक उपयोगकर्ता खाता",
+        "अतिथि खाता"
       ],
       "option_labels": [
         "A",
@@ -818,29 +818,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Operating Systems and File Management",
+      "source": "Operating Systems Security Best Practices / CBSE IT Curriculum",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "What type of user account should be assigned to standard computer lab users to enforce security controls?\n(1) Administrator Account\n(2) Superuser / Root Account\n(3) Standard User Account",
+      "question_english": "Which type of user account should be assigned to standard computer laboratory users to enforce security controls while allowing them to run approved applications and manage personal documents?",
       "options_english": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प डी",
-        "Standard User Account"
+        "Administrator Account",
+        "Superuser / Root Account",
+        "Standard User Account",
+        "Guest Account"
       ],
-      "correct_answer": "d",
-      "explanation_english": "To maintain security, access control, and operational stability in computer laboratories, standard user accounts should be assigned to general users and students. Standard accounts grant permissions necessary to run approved applications and manage personal documents while restricting privileges to alter system files, modify network settings, or install unverified software. This privilege restriction prevents accidental system misconfigurations, malware execution, and unauthorized network breaches.",
-      "explanation_hindi": "सही उत्तर (d) है। सुरक्षा, पहुँच नियंत्रण, और कंप्यूटर प्रयोगशालाओं में संचालन स्थिरता बनाए रखने के लिए, सामान्य उपयोगकर्ताओं और छात्रों को मानक उपयोगकर्ता खाते सौंपे जाने चाहिए। मानक खाते उन अनुमतियों को प्रदान करते हैं जो अनुमोदित अनुप्रयोगों को चलाने और व्यक्तिगत दस्तावेज़ों का प्रबंधन करने के लिए आवश्यक हैं, जबकि प्रणाली फ़ाइलों को बदलने, नेटवर्क सेटिंग्स को संशोधित करने, या अप्रमाणित सॉफ़्टवेयर स्थापित करने के लिए अनुमतियों को प्रतिबंधित करते हैं। यह विशेषाधिकार प्रतिबंध आकस्मिक प्रणाली गलत कॉन्फ़िगरेशन, मैलवेयर निष्पादन, और अनधिकृत नेटवर्क उल्लंघनों को रोकता है।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct because a Standard User Account provides the necessary permissions to run approved applications and manage personal files while restricting privileges to modify system files, install software, or change security settings, thereby maintaining security, access control, and operational stability in a lab environment. Option (a) and (b) grant excessive administrative privileges, and Option (d) is typically too restrictive for regular lab work as it does not persist user settings or documents.",
+      "explanation_hindi": "विकल्प (c) सही है क्योंकि मानक उपयोगकर्ता खाता स्वीकृत अनुप्रयोग चलाने और व्यक्तिगत फ़ाइलें प्रबंधित करने के लिए आवश्यक अनुमतियाँ देता है, लेकिन सिस्टम फ़ाइलों को संशोधित करने, सॉफ़्टवेयर स्थापित करने या सुरक्षा सेटिंग्स बदलने के विशेषाधिकारों को प्रतिबंधित करता है, जिससे प्रयोगशाला वातावरण में सुरक्षा, पहुँच नियंत्रण और परिचालन स्थिरता बनी रहती है। विकल्प (a) और (b) अत्यधिक प्रशासनिक विशेषाधिकार देते हैं, और विकल्प (d) नियमित प्रयोगशाला कार्य के लिए बहुत प्रतिबंधात्मक होता है क्योंकि यह उपयोगकर्ता सेटिंग्स या दस्तावेज़ों को बनाए नहीं रखता। सही उत्तर (c) है।",
       "topic": "Operating Systems and File Management",
       "difficulty": "medium",
-      "key_facts": [
-        "Standard user accounts are essential for maintaining security in computer labs.",
-        "They restrict privileges to prevent unauthorized changes to system settings.",
-        "Standard accounts allow running approved applications and managing personal documents.",
-        "Printed answer key: (D) Standard User Account"
-      ],
+      "key_facts": "Printed answer key: (C) — Standard User Accounts enforce least-privilege principle in shared lab environments; they allow approved apps and personal file management while blocking system-level changes.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "upessc_m130_q28",

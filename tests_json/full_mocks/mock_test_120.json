@@ -970,12 +970,12 @@
     {
       "id": "ccae60c3-8551-4e67-8fd3-b7214258dee7",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "किसी भी पति-पत्नी द्वारा सदस्यता का भुगतान करने के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "जब पति और पत्नी दोनों केंद्रीय सरकारी कर्मचारी हों और सीजीएचएस के अंतर्गत आते हों, तो परिवार कवरेज के लिए मासिक सदस्यता शुल्क के भुगतान के संबंध में क्या नियम है?",
       "options_hindi": [
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "रणनीतिक दिशानिर्देश"
+        "दोनों को केवल व्यक्तिगत कवरेज के लिए अलग-अलग सदस्यता शुल्क देना होगा।",
+        "पति को पूरे परिवार के लिए अनिवार्य रूप से सदस्यता शुल्क देना होगा।",
+        "पत्नी को पूरे परिवार के लिए अनिवार्य रूप से सदस्यता शुल्क देना होगा।",
+        "कोई भी एक जीवनसाथी दोनों कर्मचारियों और पात्र आश्रितों को कवर करने के लिए सदस्यता शुल्क का भुगतान कर सकता है।"
       ],
       "option_labels": [
         "A",
@@ -983,28 +983,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Medical Attendance Rules CGHS",
+      "source": "CGHS Rules / OM No. S.11011/11/2016-CGHS (P)/EHS dated 09.01.2017",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding Either spouse may pay the subscription to, which of the following is correct?",
+      "question_english": "When both husband and wife are Central Government employees covered under CGHS, what is the rule regarding the payment of the monthly subscription for family coverage?",
       "options_english": [
-        "Operational criteria",
-        "General principles",
-        "Primary definition and statutory framework",
-        "Strategic guidelines"
+        "Both must pay the subscription separately for individual coverage only.",
+        "The husband is mandatorily required to pay the subscription for the entire family.",
+        "The wife is mandatorily required to pay the subscription for the entire family.",
+        "Either spouse may pay the subscription to cover both employees and eligible dependents."
       ],
-      "correct_answer": "a",
-      "explanation_english": "When both husband and wife are Central Government employees eligible for scheme benefits, the rules allow them flexibility. Either spouse may contribute the mandatory monthly subscription to obtain coverage for both employees and their eligible dependent family members, avoiding mandatory double subscription payments for the same household. This operational criterion ensures that families can manage their subscriptions efficiently without unnecessary financial burden.",
-      "explanation_hindi": "सही उत्तर (a) है। जब पति और पत्नी दोनों केंद्रीय सरकार के कर्मचारी होते हैं और योजना के लाभों के लिए पात्र होते हैं, तो नियम उन्हें लचीलापन प्रदान करते हैं। कोई भी पति-पत्नी अनिवार्य मासिक सदस्यता का योगदान कर सकता है ताकि दोनों कर्मचारियों और उनके पात्र आश्रित परिवार के सदस्यों के लिए कवरेज प्राप्त किया जा सके, जिससे एक ही घर के लिए अनिवार्य डबल सदस्यता भुगतान से बचा जा सके। यह संचालनात्मक मानदंड सुनिश्चित करता है कि परिवार अपनी सदस्यताओं का प्रबंधन कुशलता से कर सकें बिना अनावश्यक वित्तीय बोझ के।",
+      "correct_answer": "d",
+      "explanation_english": "Option (d) is correct. CGHS rules provide flexibility for dual-employee couples. Either the husband or the wife can opt to pay the prescribed monthly subscription (based on the pay level of the contributing employee) to secure CGHS coverage for both serving employees and their eligible dependent family members. This avoids the requirement for double subscription payments from the same household.",
+      "explanation_hindi": "विकल्प (d) सही है। सीजीएचएस नियम दोहरे कर्मचारी वाले दंपत्तियों को लचीलापन प्रदान करते हैं। पति या पत्नी में से कोई भी निर्धारित मासिक सदस्यता शुल्क (योगदानकर्ता कर्मचारी के वेतन स्तर के आधार पर) का भुगतान करके दोनों सेवारत कर्मचारियों और उनके पात्र आश्रित परिवार सदस्यों के लिए सीजीएचएस कवरेज प्राप्त कर सकता है। यह एक ही परिवार से दोहरे सदस्यता भुगतान की आवश्यकता को समाप्त करता है। सही उत्तर (d) है।",
       "topic": "Medical Attendance Rules CGHS",
       "difficulty": "medium",
-      "key_facts": [
-        "Either spouse can pay the subscription for family coverage.",
-        "Flexibility in contributions avoids double payments.",
-        "Printed answer key: (A) Either spouse may pay the subscription to"
-      ],
+      "key_facts": "Printed answer key: (D) — CGHS dual employee couple: either spouse pays single subscription for family coverage.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "f5c6e7d8-9a3b-4f7b-9d1a-1c2e3f4a5b6",

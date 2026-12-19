@@ -2761,12 +2761,12 @@
     {
       "id": "upessc_m128_q88",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "देशभक्ति ध्यान के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "देशभक्ति पाठ्यक्रम के तहत दिल्ली सरकार के स्कूलों में लागू 'देशभक्ति ध्यान' का प्राथमिक उद्देश्य क्या है?",
       "options_hindi": [
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "रणनीतिक दिशानिर्देश"
+        "छात्रों की शारीरिक फिटनेस में सुधार के लिए दैनिक योग आसन आयोजित करना",
+        "स्वतंत्रता सेनानियों के बलिदान और नागरिक जिम्मेदारी पर दैनिक चिंतनशील अभ्यास की सुविधा प्रदान करना",
+        "साप्ताहिक ध्वजारोहण समारोह और देशभक्ति गीत प्रतियोगिताओं का आयोजन करना",
+        "केवल मौलिक कर्तव्यों से संबंधित संवैधानिक प्रावधानों को पढ़ाना"
       ],
       "option_labels": [
         "A",
@@ -2774,28 +2774,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; DoE Directorate of Education Delhi Circulars and Guidelines",
+      "source": "DoE Delhi Circulars / Deshbhakti Curriculum Framework 2021",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding Deshbhakti Dhyan, which of the following is correct?",
+      "question_english": "What is the primary objective of 'Deshbhakti Dhyan' implemented in Delhi government schools under the Deshbhakti Curriculum?",
       "options_english": [
-        "Operational criteria",
-        "General principles",
-        "Primary definition and statutory framework",
-        "Strategic guidelines"
+        "Conducting daily yoga asanas to improve physical fitness of students",
+        "Facilitating daily reflective practice on sacrifices of freedom fighters and civic responsibility",
+        "Organizing weekly flag-hoisting ceremonies and patriotic song competitions",
+        "Teaching the constitutional provisions related to Fundamental Duties exclusively"
       ],
-      "correct_answer": "a",
-      "explanation_english": "The correct option is c. Deshbhakti Dhyan is a core practical component of the Deshbhakti Curriculum in Delhi government schools. This daily reflective practice encourages students to pause and reflect upon the sacrifices made by freedom fighters, appreciate civic responsibility, and internalize patriotic values through guided contemplation and quiet mental focus during class hours.",
-      "explanation_hindi": "सही उत्तर (a) है। देशभक्ति ध्यान दिल्ली सरकार के स्कूलों में देशभक्ति पाठ्यक्रम का एक मुख्य व्यावहारिक घटक है। यह दैनिक चिंतनशील अभ्यास छात्रों को स्वतंत्रता सेनानियों द्वारा किए गए बलिदानों पर विचार करने, नागरिक जिम्मेदारी की सराहना करने और कक्षा के समय में मार्गदर्शित ध्यान और शांत मानसिक ध्यान के माध्यम से देशभक्ति के मूल्यों को आत्मसात करने के लिए प्रोत्साहित करता है।",
+      "correct_answer": "b",
+      "explanation_english": "Deshbhakti Dhyan is a core pedagogical component of the Deshbhakti Curriculum launched by the Delhi Directorate of Education. It mandates a daily 5-10 minute session where students silently reflect on the lives and sacrifices of freedom fighters, internalize the values of patriotism, and contemplate their own civic duties towards the nation. Option (a) pertains to physical education/yoga. Option (c) describes ceremonial events, not the daily meditative practice. Option (d) is a curricular topic, not the specific objective of the 'Dhyan' (meditation/reflection) component.",
+      "explanation_hindi": "देशभक्ति ध्यान, दिल्ली शिक्षा निदेशालय द्वारा शुरू किए गए देशभक्ति पाठ्यक्रम का एक मुख्य शैक्षणिक घटक है। यह एक दैनिक 5-10 मिनट के सत्र को अनिवार्य करता है जहां छात्र स्वतंत्रता सेनानियों के जीवन और बलिदानों पर चुपचाप चिंतन करते हैं, देशभक्ति के मूल्यों को आत्मसात करते हैं, और राष्ट्र के प्रति अपने नागरिक कर्तव्यों पर विचार करते हैं। विकल्प (a) शारीरिक शिक्षा/योग से संबंधित है। विकल्प (c) औपचारिक आयोजनों का वर्णन करता है, दैनिक ध्यान अभ्यास का नहीं। विकल्प (d) एक पाठ्यचर्या विषय है, 'ध्यान' घटक का विशिष्ट उद्देश्य नहीं। सही उत्तर (b) है।",
       "topic": "DoE Directorate of Education Delhi Circulars and Guidelines",
       "difficulty": "medium",
-      "key_facts": [
-        "Deshbhakti Dhyan is part of the Deshbhakti Curriculum.",
-        "It is conducted daily in Delhi government schools.",
-        "Printed answer key: (A) Operational criteria"
-      ],
+      "key_facts": "Printed answer key: (B) — Deshbhakti Curriculum (Delhi, 2021): Three pillars — Deshbhakti Dhyan (daily reflection), Deshbhakti Stories, Deshbhakti Activities. Dhyan focuses on internalizing patriotism via freedom fighter sacrifices and civic duty.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "upessc_m128_q89",

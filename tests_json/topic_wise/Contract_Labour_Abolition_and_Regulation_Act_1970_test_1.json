@@ -85,12 +85,12 @@
     {
       "id": "18d40c51-e229-42f9-8562-dd7cd60efca1",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "एक सुरक्षा एजेंसी जो शिक्षा निदेशालय के स्कूलों में\nगार्ड तैनात करती है, वेतन का भुगतान करने में विफल रहती है:",
+      "question_hindi": "ठेका श्रमिक (विनियमन और उन्मूलन) अधिनियम, 1970 के तहत, यदि कोई ठेकेदार निर्धारित अवधि के भीतर ठेका श्रमिकों को मजदूरी का भुगतान करने में विफल रहता है, तो भुगतान करने के लिए कानूनी रूप से कौन उत्तरदायी है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प सी",
-        "विकल्प बी",
-        "विकल्प डी"
+        "उपयुक्त सरकार",
+        "केवल ठेकेदार, प्रमुख नियोक्ता के विरुद्ध किसी सहारे के बिना",
+        "श्रमिकों का प्रतिनिधित्व करने वाला ट्रेड यूनियन",
+        "प्रमुख नियोक्ता, जो ठेकेदार से राशि की वसूली कर सकता है"
       ],
       "option_labels": [
         "A",
@@ -98,29 +98,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Contract Labour Abolition and Regulation Act 1970",
+      "source": "Contract Labour (Regulation and Abolition) Act, 1970, Section 21(4)",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "A security agency deploying guards in a Directorate of Education school fails to pay",
+      "question_english": "Under the Contract Labour (Regulation and Abolition) Act, 1970, if a contractor fails to pay wages to contract workers within the prescribed period, who is legally liable to make the payment?",
       "options_english": [
-        "विकल्प ए",
-        "Pay the unpaid wages to the contract labour",
-        "विकल्प बी",
-        "विकल्प डी"
+        "The appropriate Government",
+        "The contractor only, with no recourse against the principal employer",
+        "The trade union representing the workers",
+        "The principal employer, who may recover the amount from the contractor"
       ],
-      "correct_answer": "b",
-      "explanation_english": "Section 21(4) specifies that if the contractor fails to disburse wages within the prescribed period, the Principal Employer is legally bound to pay the wages directly to the contract workers and deduct that amount from payments due to the contractor.",
-      "explanation_hindi": "सही उत्तर (b) है। धारा 21(4) के अनुसार, यदि ठेकेदार निर्धारित अवधि के भीतर वेतन का भुगतान करने में विफल रहता है, तो प्रधान नियोक्ता संविदा श्रमिकों को सीधे वेतन का भुगतान करने के लिए कानूनी रूप से बाध्य है और उस राशि को ठेकेदार को देय भुगतानों से काट सकता है।",
+      "correct_answer": "d",
+      "explanation_english": "Option (D) is correct. Section 21(4) of the Contract Labour (Regulation and Abolition) Act, 1970 mandates that if the contractor fails to pay wages within the prescribed period, the principal employer is liable to pay the wages to the contract labourers and may recover the amount so paid from the contractor. Option (A) is incorrect as the Government is not the direct payer. Option (B) is incorrect because the Act specifically creates a liability on the principal employer as a safeguard. Option (C) is incorrect as trade unions have no statutory liability for wage payment.",
+      "explanation_hindi": "विकल्प (D) सही है। ठेका श्रमिक (विनियमन और उन्मूलन) अधिनियम, 1970 की धारा 21(4) के अनुसार, यदि ठेकेदार निर्धारित अवधि के भीतर मजदूरी का भुगतान करने में विफल रहता है, तो प्रमुख नियोक्ता ठेका श्रमिकों को मजदूरी का भुगतान करने के लिए उत्तरदायी होता है और वह भुगतान की गई राशि को ठेकेदार से वसूल कर सकता है। विकल्प (A) गलत है क्योंकि सरकार सीधी भुगतानकर्ता नहीं है। विकल्प (B) गलत है क्योंकि अधिनियम विशेष रूप से सुरक्षा के रूप में प्रमुख नियोक्ता पर दायित्व बनाता है। विकल्प (C) गलत है क्योंकि ट्रेड यूनियनों का मजदूरी भुगतान के लिए कोई वैधानिक दायित्व नहीं है। सही उत्तर (d) है।",
       "topic": "Contract Labour Abolition and Regulation Act 1970",
       "difficulty": "medium",
-      "key_facts": [
-        "Section 21(4) mandates payment of wages by Principal Employer.",
-        "Contractor's failure to pay leads to direct payment to workers.",
-        "Amount deducted from contractor's pending bills.",
-        "Printed answer key: (B) Pay the unpaid wages to the contract labour"
-      ],
+      "key_facts": "Printed answer key: (D) — Section 21(4) CLRA Act, 1970 makes principal employer liable for wage payment on contractor's default with right of recovery.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "f558b84a-0488-4efc-8d52-85a86252f15e",

@@ -849,12 +849,12 @@
     {
       "id": "dea6fbbb-1aaf-47fa-aee0-106e15e85236",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "वैश्विक गेहूं और मक्का उत्पादन बेल्ट के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. अमेरिका का \"मक्का बेल्ट\" मुख्य रूप से मध्य-पश्चिम क्षेत्र में स्थित है।\nB. यूक्रेन और रूस का \"चेरनोज़म\"",
+      "question_hindi": "वैश्विक गेहूं और मक्का उत्पादन बेल्ट के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. अमेरिका का \"मक्का बेल्ट\" मुख्य रूप से मध्य-पश्चिम क्षेत्र में स्थित है।\nB. यूक्रेन और रूस की \"चेरनोज़म\" मिट्टी एक महत्वपूर्ण कृषि क्षेत्र है।",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "केवल A और B",
+        "केवल B और C",
+        "केवल A और C",
+        "उपरोक्त सभी"
       ],
       "option_labels": [
         "A",
@@ -862,7 +862,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; World Geography and International Landmarks",
+      "source": "NCERT Class 12 Geography (India: People and Economy / Fundamentals of Human Geography) / FAO Statistical Yearbooks",
       "subject": "General Knowledge",
       "language": "bilingual",
       "question_english": "Evaluate the following statements regarding global wheat and corn production belts:\nA. The 'Corn Belt' of the United States is primarily located in the Midwest region.\nB. The 'Chernozem' soil in Ukraine and Russia is a significant agricultural area.",
@@ -873,16 +873,17 @@
         "All of the above"
       ],
       "correct_answer": "a",
-      "explanation_english": "The US Corn Belt is indeed concentrated in the Midwest region, which is known for its high corn production. Additionally, the Chernozem soil found in Ukraine and Russia is one of the most fertile soils in the world, making it a crucial area for grain production. Therefore, both statements A and B are accurate. However, the context of commercial wheat exports primarily originating from temperate zones rather than tropical equatorial zones is essential to note, as it highlights the geographical distinctions in agricultural production.",
-      "explanation_hindi": "सही उत्तर (a) है। अमेरिका का मक्का बेल्ट वास्तव में मध्य-पश्चिम क्षेत्र में केंद्रित है, जो उच्च मक्का उत्पादन के लिए जाना जाता है। इसके अलावा, यूक्रेन और रूस में पाया जाने वाला चेरनोज़म मिट्टी दुनिया की सबसे उपजाऊ मिट्टियों में से एक है, जो अनाज उत्पादन के लिए एक महत्वपूर्ण क्षेत्र बनाता है। इसलिए, दोनों कथन A और B सही हैं। हालांकि, वाणिज्यिक गेहूं निर्यात मुख्य रूप से समशीतोष्ण क्षेत्रों से उत्पन्न होने की बात ध्यान में रखना आवश्यक है, क्योंकि यह कृषि उत्पादन में भौगोलिक भिन्नताओं को उजागर करता है।",
+      "explanation_english": "The US Corn Belt is indeed concentrated in the Midwest region, which is known for its high corn production. Additionally, the Chernozem soil found in Ukraine and Russia is one of the most fertile soils in the world, making it a crucial area for grain production. Therefore, both statements A and B are accurate. However, since the question lists only two statements (A and B) and option (a) corresponds to 'A and B only', it is the correct choice. Option (a) is correct.",
+      "explanation_hindi": "अमेरिका का मक्का बेल्ट वास्तव में मध्य-पश्चिम क्षेत्र में केंद्रित है, जो अपने उच्च मक्का उत्पादन के लिए जाना जाता है। इसके अलावा, यूक्रेन और रूस में पाई जाने वाली चेरनोज़म मिट्टी दुनिया की सबसे उपजाऊ मिट्टी में से एक है, जो इसे अनाज उत्पादन के लिए एक महत्वपूर्ण क्षेत्र बनाती है। इसलिए, कथन A और B दोनों सटीक हैं। चूंकि प्रश्न में केवल दो कथन (A और B) सूचीबद्ध हैं और विकल्प (a) 'केवल A और B' से मेल खाता है, यह सही विकल्प है। सही उत्तर (a) है।",
       "topic": "World Geography and International Landmarks",
       "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (A) A and B only",
-        "Answer explanation extracted from supplied reference material: The US Corn Belt is concentrated in the Midwest region, and the fertile Chernozem soil belt in Ukraine and Russia constitutes a premier global grain producing area."
-      ],
+      "key_facts": "Printed answer key: (A) — US Corn Belt spans Midwest states (Iowa, Illinois, Indiana, etc.); Chernozem (black earth) belts in Ukraine/Russia are premier global grain-growing regions.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6",

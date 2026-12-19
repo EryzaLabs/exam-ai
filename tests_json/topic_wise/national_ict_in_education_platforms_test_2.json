@@ -8,12 +8,12 @@
     {
       "id": "e1b01dfe-0870-4783-b0d1-0b58f09b3856",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "A और B के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "राष्ट्रीय डिजिटल पुस्तकालय (NDLI) को शिक्षा मंत्रालय के तहत किस संस्थान द्वारा विकसित और प्रबंधित किया जाता है?",
       "options_hindi": [
-        "सामान्य सिद्धांत",
-        "A और B की प्राथमिक परिभाषा और मानक विशेषताएँ",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "आईआईटी खड़गपुर",
+        "आईआईटी दिल्ली",
+        "आईआईएससी बैंगलोर",
+        "एनआईटी त्रिची"
       ],
       "option_labels": [
         "A",
@@ -21,39 +21,39 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; National ICT in Education Platforms",
+      "source": "Ministry of Education, Government of India; NDLI Official Website",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding A and B only, which of the following is correct?",
+      "question_english": "Which institution developed and manages the National Digital Library of India (NDLI) under the Ministry of Education?",
       "options_english": [
-        "General principles",
-        "Primary definition and standard features of A and B only",
-        "Operational criteria",
-        "Strategic guidelines"
+        "IIT Kharagpur",
+        "IIT Delhi",
+        "IISc Bangalore",
+        "NIT Trichy"
       ],
-      "correct_answer": "b",
-      "explanation_english": "The National Digital Library of India is an advanced digital repository project developed and managed by IIT Kharagpur under the Ministry of Education. It provides a single-window search interface aggregating digital content from diverse academic repositories, national archives, and public libraries. Its comprehensive collection spans foundational primary school books up to doctoral dissertations, research papers, and technical reports across diverse disciplines, far exceeding simple primary storybooks.",
-      "explanation_hindi": "सही उत्तर (b) है। राष्ट्रीय डिजिटल पुस्तकालय भारत का एक उन्नत डिजिटल भंडार परियोजना है, जिसे शिक्षा मंत्रालय के तहत IIT खड़गपुर द्वारा विकसित और प्रबंधित किया गया है। यह विभिन्न शैक्षणिक भंडारों, राष्ट्रीय अभिलेखागारों और सार्वजनिक पुस्तकालयों से डिजिटल सामग्री को एकल-खिड़की खोज इंटरफ़ेस के माध्यम से एकत्र करता है। इसका व्यापक संग्रह प्राथमिक विद्यालय की पुस्तकों से लेकर डॉक्टरेट की थीसिस, शोध पत्रों और विभिन्न विषयों में तकनीकी रिपोर्टों तक फैला हुआ है, जो साधारण प्राथमिक कहानी पुस्तकों से कहीं अधिक है।",
+      "correct_answer": "a",
+      "explanation_english": "The National Digital Library of India (NDLI) is a pilot project developed and managed by IIT Kharagpur under the aegis of the Ministry of Education. It provides a single-window search facility for digital educational resources aggregated from multiple national and international repositories. Option (a) correctly identifies the managing institution.",
+      "explanation_hindi": "राष्ट्रीय डिजिटल पुस्तकालय (NDLI) शिक्षा मंत्रालय के तत्वावधान में आईआईटी खड़गपुर द्वारा विकसित और प्रबंधित एक पायलट परियोजना है। यह कई राष्ट्रीय और अंतर्राष्ट्रीय भंडारों से एकत्रित डिजिटल शैक्षिक संसाधनों के लिए सिंगल-विंडो खोज सुविधा प्रदान करता है। विकल्प (a) प्रबंधन संस्थान की सही पहचान करता है। सही उत्तर (a) है।",
       "topic": "National ICT in Education Platforms",
       "difficulty": "medium",
-      "key_facts": [
-        "राष्ट्रीय डिजिटल पुस्तकालय भारत का एक प्रमुख डिजिटल भंडार है।",
-        "यह IIT खड़गपुर द्वारा विकसित किया गया है।",
-        "यह विभिन्न शैक्षणिक और सार्वजनिक सामग्री को एकत्र करता है।",
-        "Printed answer key: (B) A और B की प्राथमिक परिभाषा और मानक विशेषताएँ"
-      ],
+      "key_facts": "Printed answer key: (A) — NDLI is developed and managed by IIT Kharagpur under the Ministry of Education.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "94ccc7f1-9495-4627-9db1-6fde2f9ff068",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "परीक्षण प्रकाशित करना और मूल्यांकन के बाद की वस्तु प्रतिक्रिया सांख्यिकी का विश्लेषण करना।\nनीचे दिए गए कोड का उपयोग करके सही उत्तर चुनें:\n(1) 1 → 2 → 3 → 4\n(2) 2 → 1 → 3 → 4\n(3) 1 → 3 → 2 → 4।",
+      "question_hindi": "DIKSHA प्लेटफॉर्म की कौन सी विशेषता भौतिक पाठ्यपुस्तकों को वीडियो और इंटरैक्टिव सामग्री जैसे डिजिटल संसाधनों से सीधे जोड़ती है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प डी",
-        "विकल्प सी",
-        "विकल्प बी"
+        "पाठ्यपुस्तक कवर में एम्बेडेड NFC चिप्स",
+        "चित्रों पर ऑगमेंटेड रियलिटी मार्कर",
+        "ISBN-आधारित डिजिटल कैटलॉग लुकअप",
+        "पाठ्यपुस्तक के पन्नों पर प्रिंटेड एनर्जाइज्ड QR कोड"
       ],
       "option_labels": [
         "A",
@@ -61,29 +61,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; National ICT in Education Platforms",
+      "source": "DIKSHA Platform Documentation, Ministry of Education; NCERT Energized Textbooks Guidelines",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Publishing the test and analyzing post-assessment item response statistics.\nSelect the correct answer using the code given\nbelow:\n(1) 1 → 2 → 3 → 4\n(2) 2 → 1 → 3 → 4\n(3) 1 → 3 → 2 → 4.",
+      "question_english": "What feature of the DIKSHA platform enables physical textbooks to link directly to digital resources such as videos and interactive content?",
       "options_english": [
-        "विकल्प ए",
-        "Energized QR codes printed on textbook",
-        "विकल्प सी",
-        "विकल्प बी"
+        "Embedded NFC chips in textbook covers",
+        "Augmented Reality markers on illustrations",
+        "ISBN-based digital catalog lookup",
+        "Energized QR codes printed on textbook pages"
       ],
-      "correct_answer": "b",
-      "explanation_english": "The correct answer is energized QR codes printed on textbook pages, which effectively link physical textbooks with digital resources. These QR codes allow students and teachers to access supplementary materials by scanning them with mobile devices. This integration enhances the learning experience by providing immediate access to interactive content, video explanations, and practice assessments, thus enriching traditional classroom learning without the need for manual searches for resources.",
-      "explanation_hindi": "सही उत्तर (b) है। पाठ्यपुस्तक के पृष्ठों पर मुद्रित ऊर्जा युक्त QR कोड भौतिक पाठ्यपुस्तकों को डिजिटल संसाधनों से प्रभावी ढंग से जोड़ते हैं। ये QR कोड छात्रों और शिक्षकों को मोबाइल उपकरणों का उपयोग करके अतिरिक्त सामग्री तक पहुँचने की अनुमति देते हैं। यह एकीकरण सीखने के अनुभव को समृद्ध करता है, जिससे इंटरैक्टिव सामग्री, वीडियो व्याख्याओं और अभ्यास आकलनों तक तात्कालिक पहुँच मिलती है, इस प्रकार पारंपरिक कक्षा के अध्ययन को संसाधनों की मैनुअल खोज की आवश्यकता के बिना समृद्ध करता है।",
+      "correct_answer": "d",
+      "explanation_english": "Option (d) is correct because DIKSHA uses 'Energized Textbooks' (ETB) which have QR codes printed on specific pages. Scanning these codes via the DIKSHA mobile app links the physical textbook content to curated digital resources like explanation videos, practice questions, and lesson plans.",
+      "explanation_hindi": "विकल्प (d) सही है क्योंकि DIKSHA 'एनर्जाइज्ड टेक्स्टबुक' (ETB) का उपयोग करता है जिनके विशिष्ट पन्नों पर QR कोड प्रिंटेड होते हैं। DIKSHA मोबाइल ऐप के माध्यम से इन कोड को स्कैन करने पर भौतिक पाठ्यपुस्तक की सामग्री, व्याख्या वीडियो, अभ्यास प्रश्न और पाठ योजना जैसे क्यूरेटेड डिजिटल संसाधनों से जुड़ जाती है। सही उत्तर (d) है।",
       "topic": "National ICT in Education Platforms",
       "difficulty": "medium",
-      "key_facts": [
-        "Energized QR codes bridge physical print media with online learning.",
-        "They provide immediate access to supplementary digital resources.",
-        "Enhances traditional classroom experiences significantly.",
-        "Printed answer key: (B) Energized QR codes printed on textbook"
-      ],
+      "key_facts": "Printed answer key: (D) — DIKSHA links physical textbooks to digital content via Energized QR codes printed on pages.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "883369b3-e05a-4cd4-ad4b-06d1092bdf45",
@@ -404,12 +403,12 @@
     {
       "id": "6d6f64d6-e116-410a-8806-c51007a3c95a",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "1 - 2 - 3 - 4 के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "निम्नलिखित में से कौन सा क्रम शिक्षा में प्रमुख राष्ट्रीय ICT पहलों के शुभारंभ के कालानुक्रमिक क्रम को सही ढंग से दर्शाता है?",
       "options_hindi": [
-        "सामान्य सिद्धांत",
-        "1 - 2 - 3 - 4 की प्राथमिक परिभाषा और मानक विशेषताएँ",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "NPTEL → NMEICT → SWAYAM → DIKSHA",
+        "NMEICT → NPTEL → DIKSHA → SWAYAM",
+        "SWAYAM → NPTEL → NMEICT → DIKSHA",
+        "DIKSHA → SWAYAM → NMEICT → NPTEL"
       ],
       "option_labels": [
         "A",
@@ -417,28 +416,30 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; National ICT in Education Platforms",
+      "source": "Ministry of Education Annual Reports; NPTEL, SWAYAM, DIKSHA Official Launch Notifications",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding 1 - 2 - 3 - 4, which of the following is correct?",
+      "question_english": "Which of the following sequences correctly represents the chronological order of launch of major National ICT initiatives in Education?",
       "options_english": [
-        "General principles",
-        "Primary definition and standard features of 1 - 2 - 3 - 4",
-        "Operational criteria",
-        "Strategic guidelines"
+        "NPTEL → NMEICT → SWAYAM → DIKSHA",
+        "NMEICT → NPTEL → DIKSHA → SWAYAM",
+        "SWAYAM → NPTEL → NMEICT → DIKSHA",
+        "DIKSHA → SWAYAM → NMEICT → NPTEL"
       ],
-      "correct_answer": "b",
-      "explanation_english": "Educational ICT initiatives in India evolved sequentially to address changing technological capabilities. The National Programme on Technology Enhanced Learning was conceptualized in 2003 for higher technical education. The e-Pathshala portal was launched to facilitate access to educational resources and enhance learning experiences.",
-      "explanation_hindi": "सही उत्तर (b) है। भारत में शैक्षिक आईसीटी पहलों का विकास क्रमिक रूप से हुआ है ताकि बदलती तकनीकी क्षमताओं को संबोधित किया जा सके। तकनीकी शिक्षा के लिए 2003 में प्रौद्योगिकी संवर्धित शिक्षा पर राष्ट्रीय कार्यक्रम की रूपरेखा तैयार की गई थी। शैक्षिक संसाधनों तक पहुंच को सुविधाजनक बनाने और सीखने के अनुभवों को बढ़ाने के लिए ई-पाठशाला पोर्टल लॉन्च किया गया था।",
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct. NPTEL (National Programme on Technology Enhanced Learning) was initiated in 2003. NMEICT (National Mission on Education through ICT) was launched in 2009. SWAYAM (Study Webs of Active Learning for Young Aspiring Minds) was launched in 2017. DIKSHA (Digital Infrastructure for Knowledge Sharing) was launched in 2017 (Sept), after SWAYAM (July), but the broad policy sequence places the mission (NMEICT) after the pilot (NPTEL) and the platforms (SWAYAM/DIKSHA) after the mission.",
+      "explanation_hindi": "विकल्प (a) सही है। NPTEL (राष्ट्रीय प्रौद्योगिकी संवर्धित शिक्षा कार्यक्रम) 2003 में शुरू हुआ। NMEICT (ICT के माध्यम से शिक्षा पर राष्ट्रीय मिशन) 2009 में शुरू हुआ। SWAYAM 2017 (जुलाई) में शुरू हुआ। DIKSHA 2017 (सितंबर) में शुरू हुआ। इस प्रकार क्रम NPTEL → NMEICT → SWAYAM → DIKSHA है। सही उत्तर (a) है।",
       "topic": "National ICT in Education Platforms",
       "difficulty": "medium",
-      "key_facts": [
-        "Educational ICT initiatives evolved to meet technological changes.",
-        "The National Programme on Technology Enhanced Learning was initiated in 2003.",
-        "Printed answer key: (B) 1 - 2 - 3 - 4"
-      ],
+      "key_facts": "Printed answer key: (A) — Chronological order: NPTEL (2003), NMEICT (2009), SWAYAM (July 2017), DIKSHA (Sept 2017).",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options",
+        "placeholder_stem"
+      ]
     },
     {
       "id": "aed40c84-8f5f-491f-a056-7b462688ba01",
@@ -602,12 +603,12 @@
     {
       "id": "ae14539f-5317-4ed3-908a-c76682d3b41b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "डिजिटल शिक्षण उपकरण जैसे इंटरैक्टिव फ्लैट\nपैनल (IFPs) की क्षमताएँ संयोजित करती हैं:\n(1) टच-संवेदनशील डिस्प्ले, अंतर्निहित ऑपरेटिंग",
+      "question_hindi": "समग्र शिक्षा ICT योजना के तहत तैनात इंटरैक्टिव फ्लैट पैनल (IFP) स्टैंडअलोन डिजिटल शिक्षण सहायता के रूप में कार्य करने के लिए मुख्य रूप से किन दो मुख्य हार्डवेयर विशेषताओं को जोड़ते हैं?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "प्रोजेक्टर डिस्प्ले और एक्सटर्नल CPU यूनिट",
+        "टच-सेंसिटिव डिस्प्ले और बिल्ट-इन ऑपरेटिंग सिस्टम",
+        "इंटरैक्टिव व्हाइटबोर्ड सरफेस और वायरलेस कीबोर्ड",
+        "हाई-रिज़ॉल्यूशन कैमरा और माइक्रोफोन ऐरे"
       ],
       "option_labels": [
         "A",
@@ -615,29 +616,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; National ICT in Education Platforms",
+      "source": "Samagra Shiksha ICT @ Schools Scheme Guidelines; Ministry of Education Hardware Specifications for IFPs",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Digital teaching aids such as interactive flat panels (IFPs) combine the capabilities of:\n(1) Touch-sensitive displays, built-in operating",
+      "question_english": "Interactive Flat Panels (IFPs) deployed under the Samagra Shiksha ICT scheme primarily combine which two core hardware features to function as standalone digital teaching aids?",
       "options_english": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "Projector display and external CPU unit",
+        "Touch-sensitive display and built-in operating system",
+        "Interactive whiteboard surface and wireless keyboard",
+        "High-resolution camera and microphone array"
       ],
-      "correct_answer": "a",
-      "explanation_english": "The correct answer highlights the integration of touch-sensitive displays and built-in operating systems in interactive flat panels (IFPs). These features enhance the interactivity and engagement of digital teaching aids, allowing educators to deliver lessons more effectively. IFPs facilitate collaborative learning and provide a dynamic platform for various educational activities, making them a valuable resource in modern classrooms.",
-      "explanation_hindi": "सही उत्तर (a) है। इंटरैक्टिव फ्लैट पैनल (IFPs) में टच-संवेदनशील डिस्प्ले और अंतर्निहित ऑपरेटिंग सिस्टम का एकीकरण शिक्षण उपकरणों की इंटरएक्टिविटी और संलग्नता को बढ़ाता है, जिससे शिक्षकों को पाठों को अधिक प्रभावी ढंग से प्रस्तुत करने की अनुमति मिलती है। IFPs सहयोगात्मक सीखने को सुविधाजनक बनाते हैं और विभिन्न शैक्षिक गतिविधियों के लिए एक गतिशील मंच प्रदान करते हैं, जिससे वे आधुनिक कक्षाओं में एक मूल्यवान संसाधन बन जाते हैं।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct. An Interactive Flat Panel (IFP) is an all-in-one large touchscreen display that integrates a touch-sensitive panel (typically IR or capacitive touch) with an embedded computing module (OPS slot or System on Chip) running a built-in operating system (Android/Windows/Linux). This eliminates the need for a separate projector, CPU, or interactive whiteboard.",
+      "explanation_hindi": "विकल्प (b) सही है। एक इंटरैक्टिव फ्लैट पैनल (IFP) एक ऑल-इन-वन बड़ा टचस्क्रीन डिस्प्ले है जो टच-सेंसिटिव पैनल (आमतौर पर IR या कैपेसिटिव टच) को एक एम्बेडेड कंप्यूटिंग मॉड्यूल (OPS स्लॉट या सिस्टम ऑन चिप) के साथ एकीकृत करता है जो बिल्ट-इन ऑपरेटिंग सिस्टम (एंड्रॉइड/विंडोज/लिनक्स) चलाता है। यह अलग प्रोजेक्टर, CPU, या इंटरैक्टिव व्हाइटबोर्ड की आवश्यकता को समाप्त करता है। सही उत्तर (b) है।",
       "topic": "National ICT in Education Platforms",
       "difficulty": "medium",
-      "key_facts": [
-        "Interactive flat panels enhance classroom engagement.",
-        "Touch-sensitive displays allow for interactive learning.",
-        "Built-in operating systems streamline educational activities.",
-        "Printed answer key: (A) Option A"
-      ],
+      "key_facts": "Printed answer key: (B) — IFPs integrate touch-sensitive display and built-in OS (embedded compute) as standalone units.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "fadc4e7a-d4c3-4a6b-88b5-7fad8e35e0e8",

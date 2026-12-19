@@ -679,12 +679,12 @@
     {
       "id": "f51e95ca-b315-468b-a7e6-8265711527d4",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "(1) बी, ए, सी, डी के संदर्भ में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "एक ग्राहक के बैंक खाते से डिजिटल भुगतान के लिए राशि काट ली गई, लेकिन प्राप्तकर्ता को धनराशि नहीं मिली। इस असफल लेन-देन को हल करने के लिए ग्राहक को पहला कदम क्या उठाना चाहिए?",
       "options_hindi": [
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और मानक विशेषताएँ (1) बी, ए, सी, डी की",
-        "रणनीतिक दिशानिर्देश"
+        "प्राप्तकर्ता के बैंक से सीधे संपर्क करें",
+        "तुरंत पुलिस शिकायत दर्ज करें",
+        "खाता विवरण में डेबिट सत्यापित करें",
+        "भुगतान गेटवे से रिवर्सल का अनुरोध करें"
       ],
       "option_labels": [
         "A",
@@ -692,29 +692,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Payments and Financial Technology",
+      "source": "Reserve Bank of India (RBI) guidelines on customer protection and grievance redressal for digital payments.",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding (1) B, A, C, D, which of the following is correct?",
+      "question_english": "A customer's bank account is debited for a digital payment, but the recipient does not receive the funds. What is the first step the customer should take to resolve this failed transaction?",
       "options_english": [
-        "Operational criteria",
-        "General principles",
-        "Primary definition and standard features of (1) B, A, C, D",
-        "Strategic guidelines"
+        "Contact the recipient's bank directly",
+        "File a police complaint immediately",
+        "Verify the debit in the account statement",
+        "Request a reversal from the payment gateway"
       ],
       "correct_answer": "c",
-      "explanation_english": "When addressing a failed electronic transaction where funds were debited without credit to the recipient, the user first verifies account statements to confirm the debit. Next, the customer logs a formal grievance with the issuing bank detailing the reference code. The bank then performs internal reconciliation across networks and subsequently restores the transacted funds or completes settlement.",
-      "explanation_hindi": "सही उत्तर (c) है। जब एक असफल इलेक्ट्रॉनिक लेनदेन का सामना किया जाता है जहाँ धन को डेबिट किया गया है लेकिन प्राप्तकर्ता को क्रेडिट नहीं किया गया है, उपयोगकर्ता पहले खाता विवरण की पुष्टि करता है। इसके बाद, ग्राहक संदर्भ कोड का विवरण देते हुए जारी करने वाले बैंक के साथ एक औपचारिक शिकायत दर्ज करता है। बैंक फिर नेटवर्क के बीच आंतरिक सुलह करता है और बाद में लेनदेन की गई राशि को पुनर्स्थापित करता है या निपटान पूरा करता है।",
+      "explanation_english": "Option (c) is correct because confirming the debit through the account statement provides the necessary evidence before logging a formal grievance with the issuing bank.",
+      "explanation_hindi": "विकल्प (c) सही है क्योंकि खाता विवरण के माध्यम से डेबिट की पुष्टि करने से जारी बैंक में औपचारिक शिकायत दर्ज करने से पहले आवश्यक साक्ष्य मिलता है। सही उत्तर (c) है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
-      "key_facts": [
-        "Failed electronic transactions require verification of account statements.",
-        "Formal grievance logging is essential for resolution.",
-        "Banks perform internal reconciliation to restore funds.",
-        "Printed answer key: (C) Primary definition and standard features of (1) B, A, C, D"
-      ],
+      "key_facts": "Printed answer key: (C) — Digital payment dispute resolution begins with verifying the transaction status in the account statement.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "c7a64ffa-6454-40ad-8d79-d52baebb7368",

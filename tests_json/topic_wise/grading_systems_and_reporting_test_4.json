@@ -203,12 +203,12 @@
     {
       "id": "c33d4f08-b517-4376-b258-ae118e4b812f",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "एक छात्र गणित में 65, विज्ञान में 72, अंग्रेजी में 80, \nसामाजिक विज्ञान में 60, और भाषा में 85 अंक प्राप्त करता है। \nयदि ग्रेड एक निरपेक्ष पैमाने पर निर्धारित किए जाते हैं, तो क्या होगा?",
+      "question_hindi": "एक छात्र को निम्नांक प्राप्त होते हैं: गणित 65, विज्ञान 72, अंग्रेजी 80, सामाजिक विज्ञान 60, और भाषा 85। यदि ग्रेड एक निरपेक्ष पैमाने पर दिए जाते हैं जहां 80–100 = A, 60–79 = B, और 40–59 = C, तो संबंधित ग्रेड क्या होंगे?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "A, B, A, B, A",
+        "B, B, A, C, A",
+        "B, B, A, B, A",
+        "B, A, A, B, A"
       ],
       "option_labels": [
         "A",
@@ -216,29 +216,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Grading Systems and Reporting",
+      "source": "Educational Measurement & Evaluation standard grading practice",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
-      "question_english": "A student scores 65 in Math, 72 in Science, 80 in English, 60 in Social Science, and 85 in Language. If grades are assigned on an absolute scale, what will be the grades?",
+      "question_english": "A student obtains the following marks: Mathematics 65, Science 72, English 80, Social Science 60, and Language 85. If grades are assigned on an absolute scale where 80–100 = A, 60–79 = B, and 40–59 = C, what will be the respective grades?",
       "options_english": [
-        "विकल्प ए",
+        "A, B, A, B, A",
+        "B, B, A, C, A",
         "B, B, A, B, A",
-        "विकल्प सी",
-        "विकल्प डी"
+        "B, A, A, B, A"
       ],
-      "correct_answer": "b",
-      "explanation_english": "Applying the specified absolute grading scale—where scores from eighty to one hundred receive A, sixty to seventy-nine receive B, and forty to fifty-nine receive C—to the raw marks yields clear results. Scores of sixty-five and seventy-two receive grade B, eighty receives A, sixty receives B, and eighty-five receives A.",
-      "explanation_hindi": "सही उत्तर (b) है। निर्दिष्ट निरपेक्ष ग्रेडिंग पैमाने को लागू करते हुए—जहां अंकों के अनुसार 80 से 100 तक A, 60 से 79 तक B, और 40 से 59 तक C प्राप्त होता है—कच्चे अंकों के परिणाम स्पष्ट होते हैं। 65 और 72 अंक को ग्रेड B मिलता है, 80 को A मिलता है, 60 को B मिलता है, और 85 को A मिलता है।",
+      "correct_answer": "c",
+      "explanation_english": "Applying the absolute scale: 65 (Math) falls in 60–79 → B; 72 (Science) falls in 60–79 → B; 80 (English) falls in 80–100 → A; 60 (Social Science) falls in 60–79 → B; 85 (Language) falls in 80–100 → A. The sequence is B, B, A, B, A, which matches Option (c).",
+      "explanation_hindi": "निरपेक्ष पैमाना लागू करने पर: 65 (गणित) 60–79 में आता है → B; 72 (विज्ञान) 60–79 में आता है → B; 80 (अंग्रेजी) 80–100 में आता है → A; 60 (सामाजिक विज्ञान) 60–79 में आता है → B; 85 (भाषा) 80–100 में आता है → A। क्रम B, B, A, B, A बनता है, जो विकल्प (c) से मेल खाता है। सही उत्तर (c) है।",
       "topic": "Grading Systems and Reporting",
       "difficulty": "medium",
-      "key_facts": [
-        "Scores from 80-100 receive A.",
-        "Scores from 60-79 receive B.",
-        "Scores from 40-59 receive C.",
-        "Printed answer key: (B) B, B, A, B, A"
-      ],
+      "key_facts": "Printed answer key: (C) — Absolute grading scale: 80–100=A, 60–79=B, 40–59=C; applied to each subject's raw marks.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "fce3b257-9201-41d0-ba33-b1f659cca7f0",

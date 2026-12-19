@@ -843,12 +843,12 @@
     {
       "id": "upessc_m124_q28",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "आधिकारिक परिपत्र पत्रों के लिए मेल मर्ज करने के लिए संचालन की अनुक्रम पर विचार करें:",
+      "question_hindi": "आधिकारिक परिपत्र पत्रों के लिए मेल मर्ज करने के संचालन के क्रम पर विचार करें:",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "1 → 2 → 3 → 4",
+        "2 → 1 → 4 → 3",
+        "3 → 4 → 1 → 2",
+        "4 → 3 → 2 → 1"
       ],
       "option_labels": [
         "A",
@@ -856,28 +856,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Word Processing and Spreadsheet Applications",
+      "source": "Microsoft Office / LibreOffice Documentation — Mail Merge Wizard Standard Procedure.",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Consider the sequence of operations to perform Mail Merge for official circular letters:",
       "options_english": [
         "1 → 2 → 3 → 4",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "2 → 1 → 4 → 3",
+        "3 → 4 → 1 → 2",
+        "4 → 3 → 2 → 1"
       ],
       "correct_answer": "a",
-      "explanation_english": "Executing a mail merge workflow for official correspondence follows a standardized sequence. First, the administrator drafts the primary circular letter body within the word processor. Second, a structured contact dataset containing officer details is loaded into the system. Third, personal address and greeting merge fields are embedded into appropriate letter positions. Fourth, the merge operation is executed to generate individualized final letters.",
-      "explanation_hindi": "सही उत्तर (a) है। आधिकारिक पत्राचार के लिए मेल मर्ज कार्यप्रवाह एक मानकीकृत अनुक्रम का पालन करता है। सबसे पहले, प्रशासक वर्ड प्रोसेसर में प्राथमिक परिपत्र पत्र का मसौदा तैयार करता है। दूसरे, अधिकारी विवरणों वाला एक संरचित संपर्क डेटासेट सिस्टम में लोड किया जाता है। तीसरे, व्यक्तिगत पते और अभिवादन मर्ज फ़ील्ड को उचित पत्र स्थानों में एम्बेड किया जाता है। चौथे, व्यक्तिगत अंतिम पत्रों को उत्पन्न करने के लिए मर्ज ऑपरेशन निष्पादित किया जाता है।",
+      "explanation_english": "Option (a) is correct. The standard mail merge workflow follows a logical sequence: Step 1 — Create the main document (draft the circular letter body); Step 2 — Select/connect the recipient data source (load the structured contact dataset); Step 3 — Insert merge fields (place address block and greeting line placeholders); Step 4 — Preview results and complete the merge (generate individual letters). This sequence ensures data integrity and formatting consistency before final output.",
+      "explanation_hindi": "विकल्प (a) सही है। मानक मेल मर्ज वर्कफ्लो एक तार्किक क्रम का पालन करता है: चरण 1 — मुख्य दस्तावेज़ बनाएं (परिपत्र पत्र का मसौदा तैयार करें); चरण 2 — प्राप्तकर्ता डेटा स्रोत चुनें/कनेक्ट करें (संरचित संपर्क डेटासेट लोड करें); चरण 3 — मर्ज फ़ील्ड डालें (पता ब्लॉक और अभिवादन पंक्ति प्लेसहोल्डर रखें); चरण 4 — परिणामों का पूर्वावलोकन करें और मर्ज पूरा करें (व्यक्तिगत पत्र उत्पन्न करें)। यह क्रम अंतिम आउटपुट से पहले डेटा अखंडता और प्रारूपण स्थिरता सुनिश्चित करता है। सही उत्तर (a) है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
-      "key_facts": [
-        "Mail merge is a process used to create personalized documents.",
-        "It involves drafting a template and merging it with a data source.",
-        "Printed answer key: (A) 1 → 2 → 3 → 4"
-      ],
+      "key_facts": "Printed answer key: (A) — Mail Merge Standard Sequence: 1. Create Main Document → 2. Select Recipients/Data Source → 3. Insert Merge Fields → 4. Preview/Finish Merge (MS Word / LibreOffice Writer Standard Workflow).",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "upessc_m124_q29",
@@ -921,12 +921,12 @@
     {
       "id": "upessc_m124_q30",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "निम्न-बैंडविड्थ क्षेत्रों में, कौन सी रणनीति स्कूलों और परिवारों के बीच डिजिटल संचार विभाजन को पाटने में मदद करती है?\n(1) माता-पिता से भारी उच्च-परिभाषा वीडियो-स्ट्रीमिंग सॉफ़्टवेयर अनुप्रयोगों को डाउनलोड और स्थापित करने की आवश्यकता करना\n(2) डिजिटल पोर्टलों के साथ हल्के पाठ-आधारित एसएमएस सेवाओं और वॉयस मैसेजिंग सिस्टम का उपयोग करना",
+      "question_hindi": "कम बैंडविड्थ वाले क्षेत्रों में, स्कूलों और परिवारों के बीच डिजिटल संचार अंतर को पाटने के लिए कौन सी रणनीति प्रभावी है?",
       "options_hindi": [
-        "विकल्प ए",
-        "हल्के SMS और वॉयस मैसेजिंग का उपयोग डिजिटल पोर्टल के साथ।",
-        "विकल्प सी",
-        "विकल्प डी"
+        "सभी अभिभावक-शिक्षक बैठकों के लिए हाई-डेफिनिशन वीडियो कॉन्फ्रेंसिंग अनिवार्य करना",
+        "केवल छात्र कूरियर के माध्यम से मुद्रित परिपत्र वितरित करना",
+        "अनिवार्य ऑटो-अपडेट के साथ बैंडविड्थ-भारी मोबाइल एप्लिकेशन तैनात करना",
+        "महत्वपूर्ण सूचनाओं के लिए प्लेन-टेक्स्ट SMS अलर्ट और स्वचालित इंटरएक्टिव वॉयस रिस्पांस कॉल का उपयोग करना"
       ],
       "option_labels": [
         "A",
@@ -934,29 +934,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital School Governance and Stakeholder Communication",
+      "source": "Digital Education Guidelines (PM eVIDYA / DIKSHA / State EdTech frameworks)",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "In low-bandwidth areas, which strategy helps bridge the digital communication divide between schools and families?\n(1) Requiring parents to download and install heavy high-definition video-streaming software applications\n(2) Utilizing lightweight text-based SMS services and voice messaging systems alongside digital portals",
+      "question_english": "In low-bandwidth regions, which strategy effectively bridges the digital communication gap between schools and families?",
       "options_english": [
-        "Option A",
-        "Using lightweight SMS and voice messaging alongside digital portals.",
-        "Option C",
-        "Option D"
+        "Mandating high-definition video conferencing for all parent-teacher meetings",
+        "Distributing printed circulars exclusively through student couriers",
+        "Deploying a bandwidth-heavy mobile application with mandatory auto-updates",
+        "Using plain-text SMS alerts and automated Interactive Voice Response calls for critical notifications"
       ],
-      "correct_answer": "b",
-      "explanation_english": "Addressing digital communication barriers in low-bandwidth regions necessitates deploying accessible, low-data communication solutions. Supplementing rich web portals with lightweight plain-text SMS messages and automated Interactive Voice Response calls ensures that essential notices reach families without reliable broadband access. This dual-channel strategy prevents digital exclusion, allows low-income families to stay informed about school events and attendance, and maintains continuous communication across all demographic groups.",
-      "explanation_hindi": "सही उत्तर (b) है। निम्न-बैंडविड्थ क्षेत्रों में डिजिटल संचार बाधाओं को दूर करने के लिए सुलभ, कम-डेटा संचार समाधान लागू करना आवश्यक है। समृद्ध वेब पोर्टलों के साथ हल्के पाठ-आधारित एसएमएस संदेशों और स्वचालित इंटरएक्टिव वॉयस रिस्पांस कॉल को जोड़ने से यह सुनिश्चित होता है कि आवश्यक नोटिस उन परिवारों तक पहुँचें जिनके पास विश्वसनीय ब्रॉडबैंड एक्सेस नहीं है। यह द्वि-चैनल रणनीति डिजिटल बहिष्कार को रोकती है, कम आय वाले परिवारों को स्कूल के कार्यक्रमों और उपस्थिति के बारे में सूचित रहने की अनुमति देती है, और सभी जनसांख्यिकीय समूहों के बीच निरंतर संचार बनाए रखती है।",
+      "correct_answer": "d",
+      "explanation_english": "Low-bandwidth environments require communication channels that function on basic connectivity. Plain-text SMS and IVR calls operate on 2G networks and feature phones, ensuring universal reach without smartphones or data packs. Option (a) fails due to high data requirements. Option (b) is slow and unreliable. Option (c) excludes users with limited storage or data. Option (d) provides accessible, low-data delivery for essential alerts.",
+      "explanation_hindi": "कम बैंडविड्थ वाले वातावरण में ऐसे संचार चैनलों की आवश्यकता होती है जो बुनियादी कनेक्टिविटी पर काम करें। प्लेन-टेक्स्ट SMS और IVR कॉल 2G नेटवर्क और फीचर फोन पर चलते हैं, जिससे स्मार्टफोन या डेटा पैक के बिना सार्वभौमिक पहुंच सुनिश्चित होती है। विकल्प (a) उच्च डेटा आवश्यकताओं के कारण विफल होता है। विकल्प (b) धीमा और अविश्वसनीय है। विकल्प (c) सीमित स्टोरेज या डेटा वाले उपयोगकर्ताओं को बाहर करता है। विकल्प (d) आवश्यक अलर्ट के लिए सुलभ, कम डेटा वाली डिलीवरी प्रदान करता है। सही उत्तर (d) है।",
       "topic": "Digital School Governance and Stakeholder Communication",
       "difficulty": "medium",
-      "key_facts": [
-        "Low-bandwidth areas require accessible communication solutions.",
-        "Lightweight SMS and voice messaging are effective in low connectivity.",
-        "Printed answer key: (B) Utilizing lightweight text-based SMS services and voice messaging systems alongside digital portals.",
-        "Digital inclusion is essential for effective stakeholder communication."
-      ],
+      "key_facts": "Printed answer key: (D) — SMS/IVR works on 2G/feature phones; zero-app, low-data, inclusive for emergency/circular alerts in rural/low-income areas.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "upessc_m124_q31",

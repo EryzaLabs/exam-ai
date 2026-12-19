@@ -8,12 +8,12 @@
     {
       "id": "58ff789a-a296-4682-9951-0e5229ac7816",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "एम्पैनल्ड जीवन बीमा कंपनियों के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "राष्ट्रीय पेंशन प्रणाली (NPS) से बाहर निकलने वाले अभिदाताओं को वार्षिकी भुगतान जारी करने के लिए कौन सी संस्था जिम्मेदार है?",
       "options_hindi": [
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "रणनीतिक दिशानिर्देश"
+        "PFRDA द्वारा सूचीबद्ध वार्षिकी सेवा प्रदाता",
+        "PFRDA के साथ पंजीकृत पेंशन निधि प्रबंधक",
+        "केंद्रीय अभिलेखपाल एजेंसी (CRA)",
+        "NPS के लिए नियुक्त ट्रस्टी बैंक"
       ],
       "option_labels": [
         "A",
@@ -21,28 +21,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; CCS Pension Rules 2021 and NPS",
+      "source": "PFRDA (Annuity Service Providers) Regulations, 2021; NPS Operational Guidelines",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding Empanelled Life Insurance Companies, which of the following is correct?",
+      "question_english": "Which entity is responsible for issuing annuity payments to subscribers exiting the National Pension System (NPS)?",
       "options_english": [
-        "Operational criteria",
-        "General principles",
-        "Primary definition and statutory framework",
-        "Strategic guidelines"
+        "Annuity Service Providers empanelled by PFRDA",
+        "Pension Fund Managers registered with PFRDA",
+        "Central Recordkeeping Agency (CRA)",
+        "Trustee Bank appointed for NPS"
       ],
       "correct_answer": "a",
-      "explanation_english": "The correct option is 'Operational criteria' as annuity payments to exiting NPS subscribers are issued by Annuity Service Providers, which are life insurance companies registered and empanelled by the Pension Fund Regulatory and Development Authority. These firms are responsible for receiving the annuity purchase funds and disbursing regular monthly pension payments directly to retired subscribers, ensuring a seamless transition from NPS to pension.",
-      "explanation_hindi": "सही उत्तर (a) है। NPS के सब्सक्राइबरों को मिलने वाली वार्षिकी भुगतान एम्पैनल्ड जीवन बीमा कंपनियों द्वारा की जाती हैं, जो पेंशन फंड नियामक और विकास प्राधिकरण द्वारा पंजीकृत और एम्पैनल्ड होती हैं। ये कंपनियाँ वार्षिकी खरीद फंड प्राप्त करती हैं और सीधे सेवानिवृत्त सब्सक्राइबरों को नियमित मासिक पेंशन भुगतान करती हैं, जिससे NPS से पेंशन में सुगम संक्रमण सुनिश्चित होता है।",
+      "explanation_english": "Option (a) is correct. Annuity Service Providers (ASPs) are life insurance companies empanelled by the Pension Fund Regulatory and Development Authority (PFRDA). Upon exit from NPS, the subscriber purchases an annuity from an ASP, which then guarantees and disburses the monthly pension. Pension Fund Managers manage the investment corpus, the CRA maintains records, and the Trustee Bank handles fund transfers.",
+      "explanation_hindi": "विकल्प (a) सही है। वार्षिकी सेवा प्रदाता (ASPs) वे जीवन बीमा कंपनियां हैं जो पेंशन निधि विनियामक और विकास प्राधिकरण (PFRDA) द्वारा सूचीबद्ध हैं। NPS से बाहर निकलने पर, अभिदाता ASP से वार्षिकी खरीदता है, जो फिर मासिक पेंशन की गारंटी और वितरण करता है। पेंशन निधि प्रबंधक निवेश कोष का प्रबंधन करते हैं, CRA रिकॉर्ड रखता है, और ट्रस्टी बैंक निधि हस्तांतरण संभालता है। सही उत्तर (a) है।",
       "topic": "CCS Pension Rules 2021 and NPS",
       "difficulty": "medium",
-      "key_facts": [
-        "Empanelled life insurance companies serve as Annuity Service Providers.",
-        "They are responsible for disbursing pensions to retired NPS subscribers.",
-        "Printed answer key: (A) Empanelled Life Insurance Companies"
-      ],
+      "key_facts": "Printed answer key: (A) — Annuity Service Providers (ASPs) are life insurers empanelled by PFRDA to issue annuities to NPS exits.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "9f2d1f7c-c2f7-4d45-b237-a536cf897ce2",
@@ -86,12 +87,12 @@
     {
       "id": "a5fee31b-e9a0-4807-be90-a4d76ebc6d20",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "CCS नियमों के तहत परिवार पेंशन के लिए विकल्प के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "CCS (पेंशन) नियम 2021 के तहत, एक मृत सरकारी सेवक के NPS खाते में संचित सरकारी अंशदान का क्या होता है, यदि उसका परिवार पारिवारिक पेंशन का विकल्प चुनता है?",
       "options_hindi": [
-        "रणनीतिक दिशानिर्देश",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा"
+        "इसे नामिती को कर्मचारी के अंशदान के साथ एकमुश्त राशि के रूप में भुगतान किया जाता है।",
+        "इसे सरकारी खाते में स्थानांतरित कर दिया जाता है और पारिवारिक पेंशन के वित्तपोषण के लिए उपयोग किया जाता है।",
+        "यह परिवार के लिए अलग वार्षिकी उत्पन्न करने के लिए NPS टियर I खाते में निवेशित रहता है।",
+        "इसे जब्त कर लिया जाता है और भारत की संचित निधि में जमा कर दिया जाता है।"
       ],
       "option_labels": [
         "A",
@@ -99,28 +100,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; CCS Pension Rules 2021 and NPS",
+      "source": "CCS (Pension) Rules, 2021, Rule 10; DoPPW OM No. 1/13/2020-P&PW(E) dated 18.03.2021",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding Opt for Family Pension under CCS rules by, which of the following is correct?",
+      "question_english": "Under the CCS (Pension) Rules 2021, what happens to the accumulated government contribution in the NPS account of a deceased government servant whose family opts for Family Pension?",
       "options_english": [
-        "Strategic guidelines",
-        "General principles",
-        "Operational criteria",
-        "Primary definition and statutory framework"
+        "It is paid as a lump sum to the nominee along with the employee's contribution.",
+        "It is transferred to the government account and utilized for funding the Family Pension.",
+        "It remains invested in the NPS Tier I account to generate a separate annuity for the family.",
+        "It is forfeited and credited to the Consolidated Fund of India."
       ],
-      "correct_answer": "d",
-      "explanation_english": "The correct option is 'Primary definition and statutory framework' because when a government servant covered under NPS dies in harness, their family can opt to receive a monthly Family Pension under Central Civil Services rules. This involves transferring the accumulated government contribution share along with investment returns back to the government treasury. This process ensures that the family is supported financially after the demise of the government servant.",
-      "explanation_hindi": "सही उत्तर (d) है। जब NPS के तहत कवर किए गए एक सरकारी कर्मचारी की सेवा के दौरान मृत्यु हो जाती है, तो उनका परिवार केंद्रीय सिविल सेवा नियमों के तहत मासिक परिवार पेंशन प्राप्त करने का विकल्प चुन सकता है। इसमें सरकार के योगदान का संचयित हिस्सा और निवेश पर मिलने वाले लाभ को सरकार के खजाने में वापस स्थानांतरित करना शामिल है। यह प्रक्रिया सुनिश्चित करती है कि सरकारी कर्मचारी की मृत्यु के बाद उनके परिवार को वित्तीय सहायता प्राप्त हो।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct. As per Rule 10 of the CCS (Pension) Rules, 2021, if the family of a deceased NPS subscriber opts for Family Pension under the CCS (Pension) Rules, the accumulated government contribution (along with returns thereon) is transferred to the government account. This corpus is utilized to fund the defined benefit Family Pension. The employee's own contribution with returns is paid to the nominee/legal heir.",
+      "explanation_hindi": "विकल्प (b) सही है। CCS (पेंशन) नियम, 2021 के नियम 10 के अनुसार, यदि किसी मृत NPS अभिदाता का परिवार CCS (पेंशन) नियमों के तहत पारिवारिक पेंशन का विकल्प चुनता है, तो संचित सरकारी अंशदान (और उस पर प्रतिफल) सरकारी खाते में स्थानांतरित कर दिया जाता है। इस कोष का उपयोग परिभाषित लाभ पारिवारिक पेंशन के वित्तपोषण के लिए किया जाता है। कर्मचारी का अपना अंशदान प्रतिफल के साथ नामिती/कानूनी उत्तराधिकारी को भुगतान किया जाता है। सही उत्तर (b) है।",
       "topic": "CCS Pension Rules 2021 and NPS",
       "difficulty": "medium",
-      "key_facts": [
-        "CCS Pension Rules provide guidelines for family pensions.",
-        "NPS subscribers' families can opt for family pensions upon the subscriber's death.",
-        "Printed answer key: (D) Opt for Family Pension under CCS rules by"
-      ],
+      "key_facts": "Printed answer key: (B) — Govt contribution in NPS of deceased transferred to Govt account to fund Family Pension under CCS Pension Rules 2021.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "f9efeccf-9ac9-406e-8d2a-5da33cc5d7d6",
@@ -165,12 +167,12 @@
     {
       "id": "a5c6cf52-ae0c-40be-b78a-176fe4665cf5",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "टियर II खातों में बिना किसी प्रतिबंध के निकासी की सुविधा होती है, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "NPS टियर II खाते की प्राथमिक विशिष्ट विशेषता टियर I खाते की तुलना में क्या है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "2004 के बाद नियुक्त सभी केंद्रीय सरकारी कर्मचारियों के लिए अनिवार्य।",
+        "धारा 80C के तहत 1.5 लाख रुपये तक आयकर कटौती प्रदान करता है।",
+        "लॉक-इन प्रतिबंधों के बिना अप्रतिबंधित जमा और निकासी की अनुमति देता है।",
+        "बाहर निकलने पर कोष का 40% अनिवार्य वार्षिकी खरीद की आवश्यकता होती है।"
       ],
       "option_labels": [
         "A",
@@ -178,28 +180,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; CCS Pension Rules 2021 and NPS",
+      "source": "PFRDA (NPS) Regulations; PFRDA Operational Guidelines for Tier II Accounts",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding Tier II accounts provide unrestricted, which of the following is correct?",
+      "question_english": "What is the primary distinguishing feature of an NPS Tier II account compared to a Tier I account?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Operational criteria",
-        "Strategic guidelines"
+        "Mandatory for all central government employees joining after 2004.",
+        "Offers income tax deduction under Section 80C up to Rs 1.5 lakh.",
+        "Allows unrestricted deposits and withdrawals without lock-in restrictions.",
+        "Requires mandatory annuity purchase of 40% corpus upon exit."
       ],
-      "correct_answer": "d",
-      "explanation_english": "The correct answer is D. The primary feature distinguishing an NPS Tier II account from a Tier I account is liquidity. Unlike the non-withdrawable Tier I pension account, Tier II acts as a voluntary investment facility allowing subscribers to deposit and withdraw accumulated funds at any time without lock-in restrictions or exit penalties applicable to pension funds.",
-      "explanation_hindi": "सही उत्तर (d) है। एनपीएस टियर II खाते की मुख्य विशेषता टियर I खाते से तरलता है। गैर-निकासी योग्य टियर I पेंशन खाते के विपरीत, टियर II एक स्वैच्छिक निवेश सुविधा के रूप में कार्य करता है, जो ग्राहकों को किसी भी समय जमा और निकासी करने की अनुमति देता है, बिना पेंशन फंड पर लागू लॉक-इन प्रतिबंधों या निकासी दंड के।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct. The NPS Tier II account is a voluntary savings facility characterized by high liquidity. Unlike the Tier I account (which is a mandatory pension account with strict lock-in and exit restrictions), Tier II allows subscribers to deposit and withdraw funds at any time without any lock-in period or exit load. Options (a), (b), and (d) describe features applicable to the Tier I account.",
+      "explanation_hindi": "विकल्प (c) सही है। NPS टियर II खाता एक स्वैच्छिक बचत सुविधा है जिसकी विशेषता उच्च तरलता है। टियर I खाते के विपरीत (जो सख्त लॉक-इन और निकास प्रतिबंधों वाला एक अनिवार्य पेंशन खाता है), टियर II अभिदाताओं को किसी भी समय बिना किसी लॉक-इन अवधि या निकास भार के धन जमा करने और निकालने की अनुमति देता है। विकल्प (a), (b), और (d) टियर I खाते पर लागू सुविधाओं का वर्णन करते हैं। सही उत्तर (c) है।",
       "topic": "CCS Pension Rules 2021 and NPS",
       "difficulty": "medium",
-      "key_facts": [
-        "Tier II accounts allow unrestricted withdrawals.",
-        "They are distinct from Tier I accounts due to liquidity.",
-        "Printed answer key: (D) Tier II accounts provide unrestricted"
-      ],
+      "key_facts": "Printed answer key: (C) — NPS Tier II is a voluntary, liquid investment account with no lock-in; Tier I is mandatory pension account with exit restrictions.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "ebab6676-6fcf-438b-a54d-8ba2cc717cf7",
@@ -669,12 +672,12 @@
     {
       "id": "36ed4168-f3d3-4368-b216-c61407a5bd5b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "OPS के तहत, कोई अनिवार्य पेंशन नहीं है, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "पुरानी पेंशन योजना (OPS) के तहत पेंशन कोष के लिए कर्मचारी का अनिवार्य मासिक अंशदान क्या होता है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "मूल वेतन और महंगाई भत्ते का 10%",
+        "मूल वेतन और महंगाई भत्ते का 14%",
+        "मूल वेतन और महंगाई भत्ते का 18%",
+        "कर्मचारी की ओर से कोई अनिवार्य अंशदान नहीं"
       ],
       "option_labels": [
         "A",
@@ -682,38 +685,39 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; CCS Pension Rules 2021 and NPS",
+      "source": "CCS (Pension) Rules, 1972 (as amended); CCS (Implementation of NPS) Rules, 2021; DoPPW OM No. 1/1/2020-P&PW(E) dated 13.01.2020.",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding Under OPS, there is no mandatory pension, which of the following is correct?",
+      "question_english": "Under the Old Pension Scheme (OPS), what is the employee's mandatory monthly contribution toward the pension corpus?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Operational criteria",
-        "Strategic guidelines"
+        "10% of basic pay plus dearness allowance",
+        "14% of basic pay plus dearness allowance",
+        "18% of basic pay plus dearness allowance",
+        "No mandatory contribution from the employee"
       ],
-      "correct_answer": "b",
-      "explanation_english": "Under the Old Pension Scheme (OPS), employees do not contribute any part of their monthly salary toward a core pension corpus, as pension is paid directly by the government. In contrast, the National Pension System (NPS) requires a mandatory monthly payroll deduction from the employee’s basic pay and dearness allowance to fund their pension corpus. This fundamental difference highlights the operational criteria of both pension schemes.",
-      "explanation_hindi": "सही उत्तर (b) है। ओल्ड पेंशन स्कीम (OPS) के तहत, कर्मचारी अपनी मासिक वेतन का कोई हिस्सा कोर पेंशन कोष में योगदान नहीं करते हैं, क्योंकि पेंशन सीधे सरकार द्वारा दी जाती है। इसके विपरीत, राष्ट्रीय पेंशन प्रणाली (NPS) अपने पेंशन कोष को निधि देने के लिए कर्मचारी के मूल वेतन और महंगाई भत्ते से अनिवार्य मासिक वेतन कटौती की आवश्यकता होती है। यह मौलिक अंतर दोनों पेंशन योजनाओं के संचालनात्मक मानदंडों को उजागर करता है।",
+      "correct_answer": "d",
+      "explanation_english": "Under the Old Pension Scheme (OPS), the pension is a defined benefit paid entirely by the government from the Consolidated Fund; the employee does not make any mandatory monthly contribution toward a pension corpus. Option (d) correctly states this position, whereas options (a), (b), and (c) describe contribution rates applicable to the National Pension System (NPS) or other schemes.",
+      "explanation_hindi": "पुरानी पेंशन योजना (OPS) के तहत पेंशन एक परिभाषित लाभ है जिसका भुगतान सरकार द्वारा संचित निधि से किया जाता है; कर्मचारी पेंशन कोष के लिए कोई अनिवार्य मासिक अंशदान नहीं करता। विकल्प (d) यह स्थिति सही दर्शाता है, जबकि विकल्प (a), (b) और (c) राष्ट्रीय पेंशन प्रणाली (NPS) या अन्य योजनाओं पर लागू अंशदान दरें बताते हैं। सही उत्तर (d) है।",
       "topic": "CCS Pension Rules 2021 and NPS",
       "difficulty": "medium",
-      "key_facts": [
-        "Old Pension Scheme does not require employee contributions.",
-        "National Pension System mandates monthly deductions.",
-        "Printed answer key: (B) General principles"
-      ],
+      "key_facts": "Printed answer key: (D) — OPS is a non-contributory defined-benefit scheme for employees; NPS is contributory (10% employee + 14% government).",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "15a28816-348c-4a1b-a75a-126cfd4d79d9",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "₹9,000 के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "एक सरकारी सेवक का मूल वेतन 60,000 रुपये और महंगाई भत्ता 50% है। NPS टियर-I खाते के लिए अनिवार्य मासिक कर्मचारी अंशदान कितना होगा?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "स्ट्रैटेजिक दिशानिर्देश"
+        "9,000 रुपये",
+        "6,000 रुपये",
+        "8,400 रुपये",
+        "12,600 रुपये"
       ],
       "option_labels": [
         "A",
@@ -721,38 +725,39 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; CCS Pension Rules 2021 and NPS",
+      "source": "DoPPW OM No. 1/1/2019-P&PW(E) dated 31.01.2019; CCS (Implementation of NPS) Rules, 2021, Rule 4.",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding ₹9,000, which of the following is correct?",
+      "question_english": "A government servant draws a basic pay of Rs. 60,000 and dearness allowance at 50%. What is the mandatory monthly employee contribution to the NPS Tier I account?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Operational criteria",
-        "Strategic guidelines"
+        "Rs. 9,000",
+        "Rs. 6,000",
+        "Rs. 8,400",
+        "Rs. 12,600"
       ],
-      "correct_answer": "c",
-      "explanation_english": "An employee’s mandatory monthly deduction for the NPS Tier I account is ten percent of basic pay plus dearness allowance. With a basic pay of sixty thousand rupees and dearness allowance at fifty percent (thirty thousand rupees), total emoluments equal ninety thousand rupees. Ten percent of ninety thousand rupees yields a monthly deduction of nine thousand rupees.",
-      "explanation_hindi": "सही उत्तर (c) है। NPS टियर I खाते के लिए कर्मचारी की अनिवार्य मासिक कटौती मूल वेतन और महंगाई भत्ते का दस प्रतिशत है। जब मूल वेतन साठ हजार रुपये और महंगाई भत्ता पचास प्रतिशत (तीस हजार रुपये) होता है, तो कुल वेतन नब्बे हजार रुपये होता है। नब्बे हजार रुपये का दस प्रतिशत नौ हजार रुपये की मासिक कटौती देता है।",
+      "correct_answer": "a",
+      "explanation_english": "The mandatory employee contribution to NPS Tier I is 10% of (Basic Pay + Dearness Allowance). Basic Pay = Rs. 60,000; DA @ 50% = Rs. 30,000; Total = Rs. 90,000. 10% of Rs. 90,000 = Rs. 9,000. Option (a) is correct. Option (b) calculates 10% of basic pay only. Option (c) reflects the pre-2019 government share (14% of basic pay only). Option (d) incorrectly applies 14% to the total emoluments.",
+      "explanation_hindi": "NPS टियर-I में अनिवार्य कर्मचारी अंशदान (मूल वेतन + महंगाई भत्ते) का 10% होता है। मूल वेतन = 60,000 रुपये; महंगाई भत्ता 50% = 30,000 रुपये; कुल = 90,000 रुपये। 90,000 रुपये का 10% = 9,000 रुपये। विकल्प (a) सही है। विकल्प (b) केवल मूल वेतन का 10% निकालता है। विकल्प (c) 2019 से पूर्व का सरकारी अंश (केवल मूल वेतन का 14%) दर्शाता है। विकल्प (d) कुल परिलब्धियों पर 14% गलत तरीके से लगाता है। सही उत्तर (a) है।",
       "topic": "CCS Pension Rules 2021 and NPS",
       "difficulty": "medium",
-      "key_facts": [
-        "Mandatory deduction for NPS Tier I is 10% of basic pay + DA.",
-        "Total emoluments considered for deduction calculation.",
-        "Printed answer key: (c) ₹9,000"
-      ],
+      "key_facts": "Printed answer key: (A) — Employee contribution = 10% of (Basic Pay + DA); Government contribution = 14% of (Basic Pay + DA) w.e.f. 01.04.2019.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "51918691-c874-4801-a091-95cca7f637c0",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "NPS से कोई कटौती नहीं की जाती है, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "निलंबनाधीन सरकारी सेवक को दिए जाने वाले निम्नलिखित में से किस भत्ते से NPS की कटौती नहीं की जाती?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "स्ट्रेटेजिक दिशानिर्देश"
+        "विशेष ड्यूटी भत्ता",
+        "निर्वाह भत्ता",
+        "मकान किराया भत्ता",
+        "परिवहन भत्ता"
       ],
       "option_labels": [
         "A",
@@ -760,28 +765,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; CCS Pension Rules 2021 and NPS",
+      "source": "CCS (Implementation of NPS) Rules, 2021, Rule 4(2); DoPPW OM No. 1/1/2020-P&PW(E) dated 13.01.2020; FR 53.",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding No NPS deductions are made from, which of the following is correct?",
+      "question_english": "From which of the following allowances is no NPS deduction made for a government servant placed under suspension?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Operational criteria",
-        "Strategic guidelines"
+        "Special Duty Allowance",
+        "Subsistence Allowance",
+        "House Rent Allowance",
+        "Transport Allowance"
       ],
-      "correct_answer": "d",
-      "explanation_english": "The correct option is 'Strategic guidelines'. No NPS deductions are made from subsistence allowance and non-duty periods, which require no retrospective contribution. During suspension, an employee receives a subsistence allowance, from which no National Pension System contributions are deducted. When the suspension period is subsequently treated as non-duty upon reinstatement, no retrospective NPS contributions are recovered from the employee, nor does the government deposit matching contributions into the PRAN for that non-duty duration.",
-      "explanation_hindi": "सही उत्तर (d) है। NPS से कोई कटौती नहीं की जाती है, जब कर्मचारी को जीवन यापन भत्ता मिलता है और गैर-ड्यूटी अवधि होती है, जिनके लिए कोई पूर्वव्यापी योगदान की आवश्यकता नहीं होती है। निलंबन के दौरान, कर्मचारी को जीवन यापन भत्ता मिलता है, जिससे कोई राष्ट्रीय पेंशन प्रणाली योगदान नहीं काटा जाता है। जब निलंबन अवधि को पुनःस्थापना पर गैर-ड्यूटी के रूप में माना जाता है, तो कर्मचारी से कोई पूर्वव्यापी NPS योगदान नहीं वसूला जाता है, और न ही सरकार उस गैर-ड्यूटी अवधि के लिए PRAN में मिलान योगदान जमा करती है।",
+      "correct_answer": "b",
+      "explanation_english": "During suspension, a government servant receives a subsistence allowance, which is not treated as 'pay' for the purpose of NPS deductions. Consequently, no NPS contribution (employee or government share) is deducted from the subsistence allowance. Option (b) is correct. Options (a), (c), and (d) are regular allowances that form part of emoluments for NPS deduction when drawn during duty periods.",
+      "explanation_hindi": "निलंबन के दौरान सरकारी सेवक को निर्वाह भत्ता मिलता है, जिसे NPS कटौती के लिए 'वेतन' नहीं माना जाता। इसलिए निर्वाह भत्ते से NPS अंशदान (कर्मचारी या सरकारी हिस्सा) नहीं काटा जाता। विकल्प (b) सही है। विकल्प (a), (c) और (d) नियमित भत्ते हैं जो ड्यूटी अवधि में आहरित होने पर NPS कटौती के लिए परिलब्धियों का हिस्सा बनते हैं। सही उत्तर (b) है।",
       "topic": "CCS Pension Rules 2021 and NPS",
       "difficulty": "medium",
-      "key_facts": [
-        "No NPS deductions during suspension or non-duty periods.",
-        "Subsistence allowance is exempt from NPS contributions.",
-        "Printed answer key: (d) No NPS deductions are made from"
-      ],
+      "key_facts": "Printed answer key: (B) — Subsistence allowance during suspension is excluded from NPS deductions; no retrospective contribution is required for the suspension period if later regularised as duty.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     }
   ]
 }

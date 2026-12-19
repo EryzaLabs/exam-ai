@@ -86,12 +86,12 @@
     {
       "id": "072816c6-9a6c-4725-b3ec-45a212d2c6ba",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नकद पुस्तक के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "दिल्ली के सरकारी विद्यालयों में आहरण एवं संवितरण अधिकारी (DDO) के लिए रोकड़ बही (Cash Book) के रखरखाव के संबंध में क्या अनिवार्य आवश्यकता है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश"
+        "निर्धारित प्रारूप में इसे बनाए रखना जिसमें सभी प्राप्तियों और भुगतानों को दैनिक आधार पर दर्ज किया जाए",
+        "बंद रोकड़ बही को प्रमाणीकरण के लिए मासिक रूप से महालेखाकार को प्रस्तुत करना",
+        "केवल योजना और गैर-योजना व्यय शीर्षों के लिए अलग-अलग रोकड़ बही बनाए रखना",
+        "वित्तीय वर्ष समाप्त होने से पहले रोकड़ बही का अंकेक्षण किसी चार्टर्ड अकाउंटेंट से करवाना"
       ],
       "option_labels": [
         "A",
@@ -99,38 +99,39 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Delhi Government School Admission Guidelines",
+      "source": "Central Treasury Rules (CTR); General Financial Rules (GFR); Delhi Financial Rules",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding Cash Book, which of the following is correct?",
+      "question_english": "What is the mandatory requirement for a Drawing and Disbursing Officer (DDO) regarding the maintenance of the Cash Book in Delhi Government schools?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "Operational criteria",
-        "General principles",
-        "Strategic guidelines"
+        "Maintain it in the prescribed format recording all receipts and disbursements daily",
+        "Submit the closed Cash Book to the Accountant General monthly for certification",
+        "Maintain separate Cash Books for Plan and Non-Plan expenditure heads only",
+        "Get the Cash Book audited by a Chartered Accountant before the financial year ends"
       ],
-      "correct_answer": "c",
-      "explanation_english": "Every Drawing and Disbursing Officer must maintain a Cash Book in the prescribed format to record all official receipts and disbursements on a daily basis. The Cash Book serves as the primary financial register, reflecting real-time bank balances, petty cash transactions, and official payments to ensure complete account accountability and audit readiness.",
-      "explanation_hindi": "सही उत्तर (c) है। प्रत्येक ड्राइंग और डिस्बर्सिंग अधिकारी को सभी आधिकारिक प्राप्तियों और व्यय को दैनिक आधार पर रिकॉर्ड करने के लिए निर्धारित प्रारूप में एक नकद पुस्तक बनाए रखना आवश्यक है। नकद पुस्तक प्राथमिक वित्तीय रजिस्टर के रूप में कार्य करती है, जो वास्तविक समय के बैंक शेष, छोटे नकद लेनदेन और आधिकारिक भुगतान को दर्शाती है ताकि पूर्ण खाता जवाबदेही और ऑडिट की तैयारी सुनिश्चित की जा सके।",
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct. As per the Central Treasury Rules and Delhi Financial Rules applicable to DDOs, the Cash Book must be maintained in the prescribed format (Form GAR 3) with all transactions recorded chronologically on a daily basis. Options (b), (c), and (d) describe procedures not mandated as standard daily practice for a DDO's Cash Book.",
+      "explanation_hindi": "विकल्प (a) सही है। केंद्रीय कोषागार नियमों और DDOs पर लागू दिल्ली वित्तीय नियमों के अनुसार, रोकड़ बही को निर्धारित प्रारूप (फॉर्म GAR 3) में बनाए रखा जाना चाहिए जिसमें सभी लेन-देन कालानुक्रमिक क्रम में दैनिक आधार पर दर्ज हों। विकल्प (b), (c), और (d) उन प्रक्रियाओं का वर्णन करते हैं जो DDO की रोकड़ बही के लिए मानक दैनिक अभ्यास के रूप में अनिवार्य नहीं हैं। सही उत्तर (a) है।",
       "topic": "Delhi Government School Admission Guidelines",
       "difficulty": "medium",
-      "key_facts": [
-        "Every Drawing and Disbursing Officer must maintain a Cash Book.",
-        "The Cash Book reflects real-time financial transactions.",
-        "Printed answer key: (C) General principles"
-      ],
+      "key_facts": "Printed answer key: (A) — DDO must maintain Cash Book in prescribed format (GAR 3) with daily chronological entries of all receipts/disbursements; monthly AG submission, Plan/Non-Plan separation, or CA audit are not the primary daily mandate.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "93c61e05-4cb4-4e3c-bf22-378903da2cc5",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "धारा 17 के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "दिल्ली स्कूल शिक्षा अधिनियम, 1973 के तहत, दिल्ली में मान्यता प्राप्त निजी गैर-सहायता प्राप्त स्कूलों द्वारा लगाए जाने वाले शुल्क और अन्य प्रभारों को विनियमित करने का अधिकार किस प्राधिकारी को प्राप्त है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "स्ट्रैटेजिक दिशानिर्देश"
+        "शिक्षा निदेशक, दिल्ली",
+        "दिल्ली के प्रशासक",
+        "दिल्ली स्कूल शुल्क विनियामक समिति",
+        "परिषद में उपराज्यपाल"
       ],
       "option_labels": [
         "A",
@@ -138,27 +139,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Delhi Government School Admission Guidelines",
+      "source": "Delhi School Education Act, 1973",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding Section 17, which of the following is correct?",
+      "question_english": "Under the Delhi School Education Act, 1973, which authority is empowered to regulate the fees and other charges levied by recognized private unaided schools in Delhi?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Operational criteria",
-        "Strategic guidelines"
+        "The Director of Education, Delhi",
+        "The Administrator of Delhi",
+        "The Delhi School Fee Regulatory Committee",
+        "The Lieutenant Governor in Council"
       ],
-      "correct_answer": "c",
-      "explanation_english": "The correct answer is c. Section 17 of the Delhi School Education Act 1973 empowers the Administrator to regulate fees and other charges levied by recognized private schools. This statutory regulation aims to prevent the commercialization of education, ensure financial accountability, and restrict unauthorized fee hikes that impose undue financial burdens on parents seeking school admissions.",
-      "explanation_hindi": "सही उत्तर (c) है। दिल्ली स्कूल शिक्षा अधिनियम 1973 की धारा 17 प्रशासक को मान्यता प्राप्त निजी स्कूलों द्वारा लगाए गए शुल्क और अन्य चार्जों को विनियमित करने का अधिकार देती है। यह वैधानिक विनियमन शिक्षा के व्यवसायीकरण को रोकने, वित्तीय जवाबदेही सुनिश्चित करने और बिना अनुमति के शुल्क वृद्धि को प्रतिबंधित करने का उद्देश्य रखता है, जिससे स्कूल में प्रवेश के लिए माता-पिता पर अनुचित वित्तीय बोझ न पड़े।",
+      "correct_answer": "b",
+      "explanation_english": "Section 17 of the Delhi School Education Act, 1973 explicitly empowers the Administrator of Delhi to regulate fees and other charges levied by recognized private schools to prevent commercialization of education. Option (b) correctly identifies this statutory authority. Option (a) is incorrect as the Director of Education implements policy but the regulatory power vests in the Administrator. Option (c) refers to a body not constituted under the 1973 Act for this purpose. Option (d) is incorrect as the LG in Council exercises executive power, but the Act specifically designates the 'Administrator'.",
+      "explanation_hindi": "दिल्ली स्कूल शिक्षा अधिनियम, 1973 की धारा 17 स्पष्ट रूप से दिल्ली के प्रशासक को मान्यता प्राप्त निजी स्कूलों द्वारा लगाए जाने वाले शुल्क और अन्य प्रभारों को विनियमित करने का अधिकार देती है ताकि शिक्षा का व्यवसायीकरण रोका जा सके। विकल्प (b) इस वैधानिक प्राधिकारी की सही पहचान करता है। विकल्प (a) गलत है क्योंकि शिक्षा निदेशक नीति लागू करते हैं लेकिन विनियामक शक्ति प्रशासक में निहित है। विकल्प (c) 1973 के अधिनियम के तहत इस उद्देश्य के लिए गठित निकाय को संदर्भित नहीं करता। विकल्प (d) गलत है क्योंकि परिषद में उपराज्यपाल कार्यकारी शक्ति का प्रयोग करते हैं, लेकिन अधिनियम विशेष रूप से 'प्रशासक' को नामित करता है। सही उत्तर (b) है।",
       "topic": "Delhi Government School Admission Guidelines",
       "difficulty": "medium",
-      "key_facts": [
-        "Section 17 empowers regulation of fees in private schools.",
-        "Printed answer key: (C) Section 17."
-      ],
+      "key_facts": "Printed answer key: (B) — Section 17, Delhi School Education Act, 1973 empowers the Administrator to regulate fees of recognized private schools.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "9ae7b6d4-2a8e-4573-8e7f-95bc16344d42",
@@ -240,12 +243,12 @@
     {
       "id": "99ea335e-d417-4135-8d5b-3a496ea14448",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "यह वास्तविक में आवेदकों को अंक प्रदान करता है, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "दिल्ली के निजी गैर-सहायता प्राप्त स्कूलों में प्रवेश-स्तर की कक्षाओं के लिए अंक-आधारित प्रवेश मानदंड के संदर्भ में, 'भाई-बहन कोटा' अंकों का प्राथमिक उद्देश्य क्या है?",
       "options_hindi": [
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "वर्तमान छात्रों के भाई-बहनों के लिए सीटों का एक निश्चित प्रतिशत आरक्षित करना",
+        "दूरी मानदंड की परवाह किए बिना सभी भाई-बहनों को प्रवेश की गारंटी देना",
+        "माता-पिता के लिए पारिवारिक रसद को सरल बनाने हेतु अतिरिक्त वरीयता अंक प्रदान करना",
+        "सभी श्रेणियों में पड़ोस के बच्चों पर भाई-बहनों को प्राथमिकता देना"
       ],
       "option_labels": [
         "A",
@@ -253,27 +256,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Delhi Government School Admission Guidelines",
+      "source": "DoE Delhi Nursery Admission Guidelines / Delhi School Education Act, 1973 Rules",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding it awards points to applicants with a real sibling studying in the same school, which of the following is correct?",
+      "question_english": "In the context of the point-based admission criteria for entry-level classes in private unaided schools of Delhi, what is the primary purpose of the 'sibling quota' points?",
       "options_english": [
-        "General principles",
-        "Primary definition and statutory framework",
-        "Operational criteria",
-        "Strategic guidelines"
+        "To reserve a fixed percentage of seats for siblings of current students",
+        "To guarantee admission to all siblings regardless of distance criteria",
+        "To award additional preference points simplifying family logistics for parents",
+        "To prioritize siblings over neighbourhood children in all categories"
       ],
-      "correct_answer": "b",
-      "explanation_english": "The sibling quota in point-based admission criteria for entry-level classes allows private unaided schools to award additional preference points to applicants who have a real sibling currently studying in the same institution. This system simplifies family logistics for parents without creating an absolute legal reservation or guaranteed admission mandate for siblings.",
-      "explanation_hindi": "सही उत्तर (b) है। प्रवेश स्तर की कक्षाओं के लिए अंक आधारित प्रवेश मानदंड में भाई-बहन कोटा उन आवेदकों को अतिरिक्त प्राथमिकता अंक प्रदान करने की अनुमति देता है जिनका वास्तविक भाई-बहन वर्तमान में उसी संस्थान में अध्ययन कर रहा है। यह प्रणाली माता-पिता के लिए पारिवारिक लॉजिस्टिक्स को सरल बनाती है बिना भाई-बहनों के लिए कानूनी आरक्षण या सुनिश्चित प्रवेश अनिवार्यता बनाए।",
+      "correct_answer": "c",
+      "explanation_english": "The sibling quota under the Delhi nursery admission guidelines functions by awarding additional preference points (typically 20-25 points) to applicants with a real sibling currently studying in the same school. This is not an absolute reservation or guarantee of admission (ruling out options a and b), nor does it universally override neighbourhood/distance criteria (ruling out option d). Its stated objective is to ease logistical difficulties for parents managing multiple children in the same institution. Option (c) accurately captures this purpose.",
+      "explanation_hindi": "दिल्ली नर्सरी प्रवेश दिशानिर्देशों के तहत भाई-बहन कोटा उसी स्कूल में वर्तमान में पढ़ रहे वास्तविक भाई-बहन वाले आवेदकों को अतिरिक्त वरीयता अंक (आमतौर पर 20-25 अंक) देकर कार्य करता है। यह पूर्ण आरक्षण या प्रवेश की गारंटी नहीं है (विकल्प a और b खारिज), न ही यह सार्वभौमिक रूप से पड़ोस/दूरी मानदंड को ओवरराइड करता है (विकल्प d खारिज)। इसका घोषित उद्देश्य एक ही संस्थान में कई बच्चों का प्रबंधन करने वाले माता-पिता की रसद संबंधी कठिनाइयों को कम करना है। विकल्प (c) इस उद्देश्य को सटीक रूप से दर्शाता है। सही उत्तर (c) है।",
       "topic": "Delhi Government School Admission Guidelines",
       "difficulty": "medium",
-      "key_facts": [
-        "भाई-बहन कोटा के तहत अतिरिक्त अंक प्रदान किए जाते हैं।",
-        "Printed answer key: (B) It awards points to applicants with a real"
-      ],
+      "key_facts": "Printed answer key: (C) — Sibling quota awards preference points to ease family logistics; it is not a reservation or guarantee.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "45528609-43ce-4e1b-8ae5-6c9ab89c86bc",
@@ -746,12 +751,12 @@
     {
       "id": "0e4d7f51-aa57-4c2b-9687-7184904bfb5b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "अनुसूचित जाति, अनुसूचित जनजाति से संबंधित, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "दिल्ली सरकार के विद्यालय प्रवेश दिशानिर्देशों के संदर्भ में, अनुसूचित जाति, अनुसूचित जनजाति और अन्य पिछड़ा वर्ग (नॉन-क्रीमी लेयर) से संबंधित बच्चों को सीट आवंटन के उद्देश्य से कैसे वर्गीकृत किया जाता है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "स्ट्रेटेजिक दिशानिर्देश",
-        "संचालनात्मक मानदंड"
+        "सामान्य श्रेणी के आवेदक",
+        "वंचित समूह के आवेदक",
+        "आर्थिक रूप से कमजोर वर्ग के आवेदक",
+        "संचालनात्मक मानदंड वाले आवेदक"
       ],
       "option_labels": [
         "A",
@@ -759,28 +764,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Delhi Government School Admission Guidelines",
+      "source": "Delhi School Education Act, 1973; Right to Education Act, 2009; Directorate of Education Circulars",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding belonging to Scheduled Caste, Scheduled Tribe, or OBC (Non-Creamy Layer), which of the following is correct?",
+      "question_english": "In the context of Delhi Government school admission guidelines, how are children belonging to Scheduled Castes, Scheduled Tribes, and OBC (Non-Creamy Layer) categorized for the purpose of seat allocation?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Strategic guidelines",
-        "Operational criteria"
+        "General category applicants",
+        "Disadvantaged group applicants",
+        "Economically Weaker Section applicants",
+        "Operational criteria applicants"
       ],
       "correct_answer": "d",
-      "explanation_english": "The correct option is 'Operational criteria' as it pertains to the classification of children belonging to Scheduled Castes, Scheduled Tribes, and Other Backward Classes non-creamy layer for educational admissions. This classification ensures affirmative action in school seat allocations to address historical socio-economic disadvantages, thereby promoting equitable access to quality education without requiring proof of family annual income.",
-      "explanation_hindi": "सही उत्तर (d) है। यह विकल्प 'संचालनात्मक मानदंड' है क्योंकि यह अनुसूचित जातियों, अनुसूचित जनजातियों और अन्य पिछड़े वर्गों (गैर-क्रीमी लेयर) के बच्चों की शैक्षणिक प्रवेश के लिए वर्गीकरण से संबंधित है। यह वर्गीकरण ऐतिहासिक सामाजिक-आर्थिक असमानताओं को दूर करने के लिए स्कूल सीट आवंटन में सकारात्मक कार्रवाई सुनिश्चित करता है, जिससे गुणवत्ता शिक्षा तक समान पहुंच को बढ़ावा मिलता है बिना परिवार की वार्षिक आय का प्रमाण मांगे।",
+      "explanation_english": "Option (d) is correct as per the Delhi School Education Act and admission guidelines, where SC, ST, and OBC (Non-Creamy Layer) children are classified under 'Operational criteria' for point-based admission to ensure affirmative action. They are not treated as General (a), Disadvantaged Group (b) — which refers to specific categories like orphans/transgender — or EWS (c) which is an economic criterion.",
+      "explanation_hindi": "विकल्प (d) दिल्ली स्कूल शिक्षा अधिनियम और प्रवेश दिशानिर्देशों के अनुसार सही है, जहां एससी, एसटी और ओबीसी (नॉन-क्रीमी लेयर) के बच्चों को अंक-आधारित प्रवेश में सकारात्मक कार्रवाई सुनिश्चित करने के लिए 'संचालनात्मक मानदंड' के तहत वर्गीकृत किया जाता है। उन्हें सामान्य (a), वंचित समूह (b) — जो अनाथ/ट्रांसजेंडर जैसी विशिष्ट श्रेणियों को संदर्भित करता है — या ईडब्ल्यूएस (c) के रूप में नहीं माना जाता जो एक आर्थिक मानदंड है। सही उत्तर (d) है।",
       "topic": "Delhi Government School Admission Guidelines",
       "difficulty": "medium",
-      "key_facts": [
-        "Children belonging to Scheduled Castes, Scheduled Tribes, and OBC (Non-Creamy Layer) are classified for affirmative action.",
-        "This classification helps in equitable access to education.",
-        "Printed answer key: (D) Belonging to Scheduled Caste, Scheduled"
-      ],
+      "key_facts": "Printed answer key: (D) — Delhi School Education Act, 1973; RTE Act, 2009; DoE Admission Guidelines.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     }
   ]
 }

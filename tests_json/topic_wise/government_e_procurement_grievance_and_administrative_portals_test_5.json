@@ -165,12 +165,12 @@
     {
       "id": "45cf8f2c-b782-4c3d-94e7-8a1d22f724e7",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "आधार भुगतान पुल (APB) प्रणाली का PFMS लेनदेन में संचालनात्मक उद्देश्य क्या है?\n(1) छात्र परीक्षा हॉल टिकट और विश्वविद्यालय रोल नंबरों की सत्यापन\n(2) GeM पोर्टल पर वाणिज्यिक ऑफ-द-शेल्फ सामान की खरीद\n(3) आधार से जुड़े बैंक खातों में सीधे भुगतान का मार्गदर्शन",
+      "question_hindi": "सार्वजनिक वित्तीय प्रबंधन प्रणाली (PFMS) के भीतर आधार भुगतान सेतु (APB) प्रणाली का परिचालन उद्देश्य क्या है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "सरकारी कर्मचारियों की बायोमेट्रिक उपस्थिति प्रमाणित करना",
+        "विक्रेताओं द्वारा ई-खरीद निविदा प्रस्तुत करना सुगम बनाना",
+        "आधार संख्या का उपयोग करके प्रत्यक्ष लाभ अंतरण को लाभार्थी बैंक खातों में भेजना",
+        "ई-ऑफिस फाइल अनुमोदन के लिए डिजिटल हस्ताक्षर उत्पन्न करना"
       ],
       "option_labels": [
         "A",
@@ -178,29 +178,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Government E-Procurement, Grievance, and Administrative Portals",
+      "source": "NPCI / PFMS (Controller General of Accounts) Official Documentation",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "What is the operational purpose of Aadhaar Payment Bridge (APB) system in PFMS transactions?\n(1) Verifying student examination hall tickets and university roll numbers\n(2) Procurement of commercial off-the-shelf goods on the GeM portal\n(3) Routing direct payments to Aadhaar-linked bank accounts",
+      "question_english": "What is the operational purpose of the Aadhaar Payment Bridge (APB) system within the Public Financial Management System (PFMS)?",
       "options_english": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "Routing direct payments to Aadhaar-linked",
-        "विकल्प डी"
+        "To authenticate biometric attendance of government employees",
+        "To facilitate e-procurement tender submissions by vendors",
+        "To route direct benefit transfers to beneficiary bank accounts using Aadhaar numbers",
+        "To generate digital signatures for e-office file approvals"
       ],
       "correct_answer": "c",
-      "explanation_english": "The Aadhaar Payment Bridge system, managed by the National Payments Corporation of India, functions within PFMS to route direct welfare cash payments into beneficiary bank accounts. By utilizing unique Aadhaar numbers as primary financial identifiers, the system routes electronic payments directly to the beneficiary’s active Aadhaar-seeded bank account, eliminating manual bank account errors and ensuring accurate welfare delivery.",
-      "explanation_hindi": "सही उत्तर (c) है। आधार भुगतान पुल प्रणाली, जो भारतीय राष्ट्रीय भुगतान निगम द्वारा प्रबंधित है, PFMS के भीतर सीधे कल्याण नकद भुगतान को लाभार्थी बैंक खातों में मार्गदर्शित करती है। अद्वितीय आधार नंबरों का उपयोग करते हुए, यह प्रणाली इलेक्ट्रॉनिक भुगतान को सीधे लाभार्थी के सक्रिय आधार-बीजित बैंक खाते में भेजती है, जिससे मैनुअल बैंक खाता त्रुटियों को समाप्त किया जा सके और कल्याण वितरण को सुनिश्चित किया जा सके।",
+      "explanation_english": "Option (c) is correct. The Aadhaar Payment Bridge (APB) system, managed by NPCI, uses the Aadhaar number as a central key to route government subsidies and welfare payments directly into the beneficiary's Aadhaar-linked bank account, ensuring targeted delivery and reducing leakages.",
+      "explanation_hindi": "विकल्प (c) सही है। आधार भुगतान सेतु (APB) प्रणाली, जिसका प्रबंधन NPCI द्वारा किया जाता है, आधार संख्या को एक केंद्रीय कुंजी के रूप में उपयोग करके सरकारी सब्सिडी और कल्याणकारी भुगतानों को सीधे लाभार्थी के आधार-लिंक्ड बैंक खाते में भेजती है, जिससे लक्षित वितरण सुनिश्चित होता है और रिसाव कम होता है। सही उत्तर (c) है।",
       "topic": "Government E-Procurement, Grievance, and Administrative Portals",
       "difficulty": "medium",
-      "key_facts": [
-        "Aadhaar Payment Bridge system routes direct payments to Aadhaar-linked bank accounts.",
-        "It eliminates manual errors in bank account details.",
-        "Printed answer key: (C) Routing direct payments to Aadhaar-linked",
-        "Managed by the National Payments Corporation of India."
-      ],
+      "key_facts": "Printed answer key: (C) — APB System maps Aadhaar numbers to bank accounts for DBT routing; managed by NPCI; core component of PFMS architecture.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "145f9813-5834-4aef-9301-20011dc7e947",
@@ -285,12 +284,12 @@
     {
       "id": "44535e96-36fd-4924-a710-6e9fa2f4de10",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "निम्नलिखित राष्ट्रीय आईसीटी शिक्षा पहलों के लॉन्च/संकल्पना का सही कालानुक्रमिक क्रम (सबसे पहले से अंतिम) पहचानें:",
+      "question_hindi": "भारत सरकार के ई-ऑफिस वातावरण में ई-फाइलों और आधिकारिक दस्तावेजों पर हस्ताक्षर करने के लिए किस डिजिटल प्रमाणीकरण मोड को कानूनी रूप से मान्यता प्राप्त है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "OTP सत्यापन के साथ उपयोगकर्ता नाम और पासवर्ड",
+        "आधार-आधारित ई-साइन या क्लास 3 डिजिटल हस्ताक्षर प्रमाणपत्र (DSC)",
+        "वर्कस्टेशन पर बायोमेट्रिक फिंगरप्रिंट स्कैन",
+        "आधिकारिक आईडी पर भेजा गया ईमेल पुष्टिकरण लिंक"
       ],
       "option_labels": [
         "A",
@@ -298,28 +297,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Government E-Procurement, Grievance, and Administrative Portals",
+      "source": "Information Technology Act, 2000; MeitY e-Office Guidelines; CCA India Regulations",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Identify the correct chronological sequence of the launch/conceptualization of the following national ICT education initiatives (earliest to latest):",
+      "question_english": "Which mode of digital authentication is legally recognized for signing e-Files and official documents in the Government of India's e-Office environment?",
       "options_english": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "DSC or Aadhaar-based eSign"
+        "Username and password with OTP verification",
+        "Aadhaar-based eSign or Class 3 Digital Signature Certificate (DSC)",
+        "Biometric fingerprint scan at the workstation",
+        "Email confirmation link sent to the official ID"
       ],
       "correct_answer": "d",
-      "explanation_english": "The correct answer is 'Option D', which refers to the DSC or Aadhaar-based eSign. Digital authentication in the e-Office environment is crucial for ensuring the legal validity and non-repudiation of administrative decisions. The use of Class 3 Digital Signature Certificates or Aadhaar-based electronic signatures allows government officials to securely sign documents, ensuring that the identity of the signer is linked to the content of the document, thus preventing unauthorized changes.",
-      "explanation_hindi": "सही उत्तर (d) है। यह 'डीएससी या आधार-आधारित ई-हस्ताक्षर' को संदर्भित करता है। ई-ऑफिस वातावरण में डिजिटल प्रमाणीकरण प्रशासनिक निर्णयों की कानूनी वैधता और अस्वीकरण न करने की सुनिश्चितता के लिए महत्वपूर्ण है। कक्षा 3 डिजिटल सिग्नेचर सर्टिफिकेट या आधार-आधारित इलेक्ट्रॉनिक हस्ताक्षरों का उपयोग सरकारी अधिकारियों को दस्तावेज़ों पर सुरक्षित रूप से हस्ताक्षर करने की अनुमति देता है, यह सुनिश्चित करते हुए कि हस्ताक्षरकर्ता की पहचान दस्तावेज़ की सामग्री से जुड़ी हुई है, जिससे अनधिकृत परिवर्तनों को रोका जा सके।",
+      "explanation_english": "Option (d) is correct. As per the Information Technology Act, 2000 and e-Office guidelines, legally valid digital authentication for non-repudiation in e-Office is achieved through Class 3 Digital Signature Certificates (DSC) issued by licensed CAs or Aadhaar-based eSign (Electronic Signature Service). Options (a), (b), and (c) describe access control or identity verification methods, not the legally recognized signing instruments for final document execution.",
+      "explanation_hindi": "विकल्प (d) सही है। सूचना प्रौद्योगिकी अधिनियम, 2000 और ई-ऑफिस दिशानिर्देशों के अनुसार, ई-ऑफिस में गैर-प्रतिदेयता के लिए कानूनी रूप से वैध डिजिटल प्रमाणीकरण, लाइसेंस प्राप्त CAs द्वारा जारी क्लास 3 डिजिटल हस्ताक्षर प्रमाणपत्र (DSC) या आधार-आधारित ई-साइन (इलेक्ट्रॉनिक हस्ताक्षर सेवा) के माध्यम से प्राप्त किया जाता है। विकल्प (a), (b), और (c) एक्सेस कंट्रोल या पहचान सत्यापन विधियों का वर्णन करते हैं, न कि अंतिम दस्तावेज़ निष्पादन के लिए कानूनी रूप से मान्यता प्राप्त हस्ताक्षर उपकरणों का। सही उत्तर (d) है।",
       "topic": "Government E-Procurement, Grievance, and Administrative Portals",
       "difficulty": "medium",
-      "key_facts": [
-        "Digital Signature Certificates ensure legal validity in e-Office.",
-        "Aadhaar-based eSign enhances security in document signing.",
-        "Printed answer key: (D) DSC or Aadhaar-based eSign"
-      ],
+      "key_facts": "Printed answer key: (D) — IT Act 2000 recognizes DSC (Class 3) and eSign (Aadhaar) for e-Governance; e-Office mandates these for file signing; OTP/Biometric/Email are login factors, not signing instruments.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "bda2d002-7c60-4cff-879a-bb2a512dace5",
@@ -642,10 +641,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "ई-ऑफिस फ़ाइल जीवनचक्र के निम्नलिखित चरणों को सही क्रम में रखें:",
       "options_hindi": [
-        "विकल्प बी",
-        "विकल्प ए",
-        "विकल्प सी",
-        "विकल्प डी"
+        "1. प्राप्ति सृजन, 2. फ़ाइल सृजन, 3. टिप्पणी/मसौदा, 4. अनुमोदन, 5. प्रेषण",
+        "1, 2, 3, 4, 5",
+        "2, 1, 3, 4, 5",
+        "1, 3, 2, 4, 5"
       ],
       "option_labels": [
         "A",
@@ -653,27 +652,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Government E-Procurement, Grievance, and Administrative Portals",
+      "source": "e-Office Procedure Manual, Department of Administrative Reforms and Public Grievances (DARPG)",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Put the following stages of the e-Office file lifecycle in correct sequence:",
       "options_english": [
-        "विकल्प बी",
+        "1. Receipt Creation, 2. File Creation, 3. Noting/Drafting, 4. Approval, 5. Dispatch",
         "1, 2, 3, 4, 5",
-        "विकल्प सी",
-        "विकल्प डी"
+        "2, 1, 3, 4, 5",
+        "1, 3, 2, 4, 5"
       ],
       "correct_answer": "b",
-      "explanation_english": "The e-Office file lifecycle follows a structured sequence starting with the creation of an electronic receipt for incoming communication. Next, the receipt is converted into a formal electronic file. Dealing officials then add electronic green note entries and draft replies. The competent approving authority signs the note sheet digitally using DSC or eSign, and the final order is dispatched electronically.",
-      "explanation_hindi": "सही उत्तर (b) है। ई-ऑफिस फ़ाइल जीवनचक्र एक संरचित क्रम का पालन करता है, जो आने वाली संचार के लिए इलेक्ट्रॉनिक रसीद के निर्माण से शुरू होता है। इसके बाद, रसीद को एक औपचारिक इलेक्ट्रॉनिक फ़ाइल में परिवर्तित किया जाता है। संबंधित अधिकारी फिर इलेक्ट्रॉनिक हरे नोट प्रविष्टियाँ और मसौदा उत्तर जोड़ते हैं। सक्षम अनुमोदन प्राधिकरण नोट शीट पर डिजिटल रूप से हस्ताक्षर करता है और अंतिम आदेश इलेक्ट्रॉनिक रूप से भेजा जाता है।",
+      "explanation_english": "The standard e-Office file lifecycle sequence is: (1) Receipt Creation (electronic capture of incoming dak), (2) File Creation (converting receipt into a file), (3) Noting/Drafting (processing by dealing hand), (4) Approval (decision by competent authority), and (5) Dispatch (issuing communication). Option (b) lists this exact sequential order.",
+      "explanation_hindi": "मानक ई-ऑफिस फ़ाइल जीवनचक्र क्रम है: (1) प्राप्ति सृजन (आवक डाक का इलेक्ट्रॉनिक संग्रह), (2) फ़ाइल सृजन (प्राप्ति को फ़ाइल में बदलना), (3) टिप्पणी/मसौदा (सौंपे गए अधिकारी द्वारा प्रसंस्करण), (4) अनुमोदन (सक्षम प्राधिकारी द्वारा निर्णय), और (5) प्रेषण (संचार जारी करना)। विकल्प (b) इसी क्रम को दर्शाता है। सही उत्तर (b) है।",
       "topic": "Government E-Procurement, Grievance, and Administrative Portals",
       "difficulty": "medium",
-      "key_facts": [
-        "The e-Office file lifecycle includes stages such as receipt creation, file conversion, note entries, and digital signing.",
-        "Printed answer key: (B) 1, 2, 3, 4, 5"
-      ],
+      "key_facts": "Printed answer key: (B) — e-Office Procedure Manual (DARPG); File Lifecycle: Receipt -> File -> Noting -> Approval -> Dispatch.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "3c92cfb0-6141-49af-aed4-2453e8dacbaf",

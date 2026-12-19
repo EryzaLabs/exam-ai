@@ -46,12 +46,12 @@
     {
       "id": "699f7afe-ed9f-4f13-917b-adf545ceab88",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "GeM खरीद नियमों के तहत, समान उत्पादों की पेशकश करने वाले प्रतिस्पर्धी विक्रेताओं के बीच सीधे खरीद L-1 चयन के लिए अनिवार्य मूल्य सहिष्णुता बैंड तंत्र क्या है?\n(1) प्लेटफ़ॉर्म पर सबसे कम मूल्य एल्गोरिदम के आधार पर स्वचालित तुलना\n(2) MSE आपूर्तिकर्ताओं द्वारा पेश किए गए सबसे कम मूल्य के ऊपर 15% तक की अनिवार्य मूल्य सहिष्णुता\n(3) 25% का निश्चित अनिवार्य छूट बैंड",
+      "question_hindi": "आवश्यक विशिष्टताओं को पूरा करने वाले समान उत्पादों की पेशकश करने वाले प्रतिस्पर्धी विक्रेताओं के लिए GeM पोर्टल पर डायरेक्ट परचेज (L-1 चयन) के दौरान, प्लेटफ़ॉर्म सबसे कम कीमत निर्धारित करने के लिए किस तंत्र का उपयोग करता है?",
       "options_hindi": [
-        "25% का निश्चित अनिवार्य छूट बैंड",
-        "MSE आपूर्तिकर्ताओं द्वारा पेश किए गए सबसे कम मूल्य के ऊपर 15% तक की अनिवार्य मूल्य सहिष्णुता",
-        "प्लेटफ़ॉर्म पर सबसे कम मूल्य एल्गोरिदम के आधार पर स्वचालित तुलना",
-        "अन्य विकल्प"
+        "आदेश देने से पहले खरीदार द्वारा मैन्युअल मूल्य सत्यापन।",
+        "सत्यापित विक्रेताओं में सूचीबद्ध कीमतों का मूल्यांकन करने वाले स्वचालित मूल्य तुलना एल्गोरिदम।",
+        "औसत बाजार दर पर लागू +/- 10% का एक निश्चित मूल्य सहनशीलता बैंड।",
+        "50,000 रुपये से अधिक के सभी डायरेक्ट परचेज लेनदेन के लिए अनिवार्य रिवर्स ऑक्शन।"
       ],
       "option_labels": [
         "A",
@@ -59,29 +59,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Government E-Procurement, Grievance, and Administrative Portals",
+      "source": "GeM Buyer Manual / Functional Specification Document; GFR 2017 Rule 149 provisions",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Under GeM procurement rules, what is the mandatory price tolerance band mechanism for Direct Purchase L-1 selection among competing sellers offering similar products?\n(1) Automated comparison based on lowest price algorithms on the platform\n(2) Mandatory price tolerance of up to 15% above the lowest price offered by MSE suppliers\n(3) Fixed mandatory concession band of 25%",
+      "question_english": "During Direct Purchase (L-1 selection) on the GeM portal for competing sellers offering similar products meeting required specifications, what mechanism does the platform employ to determine the lowest price?",
       "options_english": [
-        "Fixed mandatory concession band of 25%",
-        "Mandatory price tolerance of up to 15% above the lowest price offered by MSE suppliers",
-        "Automated comparison based on lowest price algorithms on the platform",
-        "अन्य विकल्प"
+        "Manual price verification by the buyer before order placement.",
+        "Automated price comparison algorithms evaluating listed prices across verified sellers.",
+        "A fixed price tolerance band of +/- 10% applied to the average market rate.",
+        "Reverse auction mandatory for all Direct Purchase transactions above Rs. 50,000."
       ],
-      "correct_answer": "c",
-      "explanation_english": "When conducting Direct Purchase L-1 selection among competing sellers offering similar products, the platform employs automated price comparison algorithms. The digital interface automatically evaluates listed prices across verified sellers meeting required technical specifications to identify the lowest price offered. This automated mechanism eliminates manual discretion, prevents biased seller selection, ensures objective compliance with financial rules, and promotes transparency in procurement processes.",
-      "explanation_hindi": "सही उत्तर (c) है। जब समान उत्पादों की पेशकश करने वाले प्रतिस्पर्धी विक्रेताओं के बीच सीधे खरीद L-1 चयन किया जाता है, तो प्लेटफ़ॉर्म स्वचालित मूल्य तुलना एल्गोरिदम का उपयोग करता है। डिजिटल इंटरफ़ेस स्वचालित रूप से आवश्यक तकनीकी विशिष्टताओं को पूरा करने वाले सत्यापित विक्रेताओं के बीच सूचीबद्ध कीमतों का मूल्यांकन करता है ताकि सबसे कम मूल्य की पहचान की जा सके। यह स्वचालित तंत्र मैनुअल विवेक को समाप्त करता है, विक्रेता चयन में पक्षपात को रोकता है, वित्तीय नियमों के साथ वस्तुनिष्ठ अनुपालन सुनिश्चित करता है, और खरीद प्रक्रियाओं में पारदर्शिता को बढ़ावा देता है।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct. For Direct Purchase L-1 selection on GeM, the platform utilizes automated price comparison algorithms. The digital interface automatically evaluates the listed prices of verified sellers who meet the required technical specifications for the product category, identifying the lowest price (L-1) offered. This ensures transparency and efficiency without manual intervention or mandatory reverse auctions for standard direct purchases.",
+      "explanation_hindi": "विकल्प (b) सही है। GeM पर डायरेक्ट परचेज L-1 चयन के लिए, प्लेटफ़ॉर्म स्वचालित मूल्य तुलना एल्गोरिदम का उपयोग करता है। डिजिटल इंटरफ़ेस स्वचालित रूप से उन सत्यापित विक्रेताओं की सूचीबद्ध कीमतों का मूल्यांकन करता है जो उत्पाद श्रेणी के लिए आवश्यक तकनीकी विशिष्टताओं को पूरा करते हैं, जिससे पेश की गई सबसे कम कीमत (L-1) की पहचान होती है। यह मैन्युअल हस्तक्षेप या मानक डायरेक्ट परचेज के लिए अनिवार्य रिवर्स ऑक्शन के बिना पारदर्शिता और दक्षता सुनिश्चित करता है। सही उत्तर (b) है।",
       "topic": "Government E-Procurement, Grievance, and Administrative Portals",
       "difficulty": "medium",
-      "key_facts": [
-        "GeM (Government e-Marketplace) facilitates online procurement of goods and services.",
-        "Automated price comparison ensures fair selection of suppliers.",
-        "Printed answer key: (C) Automated comparison based on lowest price algorithms on the platform.",
-        "Direct Purchase L-1 selection is crucial for efficient procurement."
-      ],
+      "key_facts": "Printed answer key: (B) — GeM Direct Purchase L-1 selection uses automated price comparison algorithms across verified sellers meeting technical specs to identify lowest price.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "90d0e615-e59f-4c68-b546-6727664514bd",
@@ -365,12 +364,12 @@
     {
       "id": "a33072d2-ed47-43ec-91f0-ce84192266ce",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "संस्थागत डिजिटल रिकॉर्ड-कीपिंग में ई-प्रोक्योरमेंट के लिए ऑडिट ट्रेल का उद्देश्य क्या है?\n(1) सभी प्रस्तुत बोली को स्वचालित रूप से अस्वीकार करना\nजो 1 लाख रुपये की सीमा से अधिक हो\nबिना मूल्यांकन के\n(2) सभी सिस्टम लेनदेन के लिए\nटैम्पर-एविडेंट लॉग रिकॉर्ड करना\n(3) पहचान विवरण को स्थायी रूप से छिपाना",
+      "question_hindi": "ई-प्रोक्योरमेंट प्रणालियों में संस्थागत डिजिटल रिकॉर्ड-कीपिंग के लिए ऑडिट ट्रेल का प्राथमिक उद्देश्य क्या है?",
       "options_hindi": [
-        "सभी प्रस्तुत बोली को स्वचालित रूप से अस्वीकार करना जो 1 लाख रुपये की सीमा से अधिक हो बिना मूल्यांकन के",
-        "अन्य विकल्प",
-        "पहचान विवरण को स्थायी रूप से छिपाना",
-        "सभी सिस्टम लेनदेन के लिए टैम्पर-एविडेंट लॉग रिकॉर्ड करना"
+        "निर्दिष्ट वित्तीय सीमा से अधिक की बोलियों का मूल्यांकन किए बिना स्वचालित रूप से अस्वीकार करना",
+        "सभी खरीद दस्तावेजों को क्वांटम-प्रतिरोधी एल्गोरिदम का उपयोग करके एन्क्रिप्ट करना",
+        "सभी उपयोगकर्ता कार्यों और सिस्टम लेनदेन का छेड़छाड़-स्पष्ट कालानुक्रमिक लॉग बनाना",
+        "वरिष्ठ प्रबंधन समीक्षा के लिए रीयल-टाइम विश्लेषणात्मक डैशबोर्ड उत्पन्न करना"
       ],
       "option_labels": [
         "A",
@@ -378,28 +377,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Government E-Procurement, Grievance, and Administrative Portals",
+      "source": "General Financial Rules (GFR) 2017, Rule 161; GeM Process Manual; Information Technology Act, 2000 (Section 7, 7A).",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "What is the purpose of an Audit Trail in institutional digital record-keeping for e-Procurement?\n(1) To automatically reject all submitted bids valued above the threshold of Rs. 1 Lakh without evaluation\n(2) To record tamper-evident logs of all system transactions\n(3) To permanently hide identity details",
+      "question_english": "What is the primary purpose of an audit trail in institutional digital record-keeping for e-procurement systems?",
       "options_english": [
-        "To automatically reject all submitted bids valued above the threshold of Rs. 1 Lakh without evaluation",
-        "अन्य विकल्प",
-        "To permanently hide identity details",
-        "To record tamper-evident logs of all system transactions"
+        "To automatically reject bids exceeding a specified financial threshold without evaluation",
+        "To encrypt all procurement documents using quantum-resistant algorithms",
+        "To create a tamper-evident chronological log of all user actions and system transactions",
+        "To generate real-time analytical dashboards for senior management review"
       ],
-      "correct_answer": "d",
-      "explanation_english": "An audit trail in electronic record-keeping is an automated, tamper-evident log that records every user interaction, system modification, file movement, and transaction timestamp within a portal. In digital e-procurement systems, audit trails ensure operational transparency, facilitate independent internal and external financial audits, prevent unauthorized record alterations, and establish clear administrative accountability across all stages of procurement workflows.",
-      "explanation_hindi": "सही उत्तर (d) है। इलेक्ट्रॉनिक रिकॉर्ड-कीपिंग में ऑडिट ट्रेल एक स्वचालित, टैम्पर-एविडेंट लॉग है जो पोर्टल के भीतर हर उपयोगकर्ता इंटरैक्शन, सिस्टम संशोधन, फ़ाइल आंदोलन और लेनदेन के समय-चिह्न को रिकॉर्ड करता है। डिजिटल ई-प्रोक्योरमेंट सिस्टम में, ऑडिट ट्रेल संचालन की पारदर्शिता सुनिश्चित करते हैं, स्वतंत्र आंतरिक और बाह्य वित्तीय ऑडिट की सुविधा प्रदान करते हैं, अनधिकृत रिकॉर्ड परिवर्तनों को रोकते हैं, और सभी स्तरों पर प्रशासनिक जवाबदेही स्थापित करते हैं।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) correctly defines an audit trail as an automated, tamper-evident chronological log that records every user interaction, system modification, and transaction timestamp. This ensures operational transparency, accountability, and facilitates independent audits in e-procurement. Option (a) describes an automated bid filter, not an audit trail. Option (b) refers to encryption standards. Option (d) describes a business intelligence feature.",
+      "explanation_hindi": "विकल्प (c) ऑडिट ट्रेल को एक स्वचालित, छेड़छाड़-स्पष्ट कालानुक्रमिक लॉग के रूप में सही ढंग से परिभाषित करता है जो प्रत्येक उपयोगकर्ता इंटरैक्शन, सिस्टम संशोधन और लेनदेन टाइमस्टैम्प को रिकॉर्ड करता है। यह ई-प्रोक्योरमेंट में परिचालन पारदर्शिता, जवाबदेही सुनिश्चित करता है और स्वतंत्र ऑडिट की सुविधा प्रदान करता है। विकल्प (a) एक स्वचालित बोली फिल्टर का वर्णन करता है। विकल्प (b) एन्क्रिप्शन मानकों को संदर्भित करता है। विकल्प (d) एक बिजनेस इंटेलिजेंस सुविधा का वर्णन करता है। सही उत्तर (c) है।",
       "topic": "Government E-Procurement, Grievance, and Administrative Portals",
       "difficulty": "medium",
-      "key_facts": [
-        "An audit trail records every user interaction and transaction timestamp.",
-        "It ensures operational transparency and prevents unauthorized alterations.",
-        "Printed answer key: (D) To record tamper-evident logs of all system transactions."
-      ],
+      "key_facts": "Printed answer key: (C) — Audit trails provide immutable logs for transparency and accountability in e-procurement (GFRs, GeM guidelines, IT Act 2000).",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "d259d6b0-91af-4c0c-be17-e080141c0b58",

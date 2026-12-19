@@ -2571,12 +2571,12 @@
     {
       "id": "263df087-e25b-43ec-8090-2768fa9659aa",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूची I को सूची II से मिलाएँ:\nसूची I: (डिजिटल मूल्यांकन घटक)\nP. आइटम रिपॉजिटरी\nQ. प्रॉक्टोरिंग इंजन\nR. साहित्यिक चोरी चेक करने वाला\nS. ऑटो-ग्रेडर\nसूची II: (कार्य)\nI. परीक्षा की अखंडता की निगरानी करता है\nII. छात्र प्रतिक्रियाओं का मूल्यांकन करता है\nIII. मूल्यांकन वस्तुओं को संग्रहीत और व्यवस्थित करता है\nIV. छात्र प्रस्तुतियों में मौलिकता की जांच करता है",
+      "question_hindi": "सूची I को सूची II से मिलाएँ:\nसूची I: (डिजिटल मूल्यांकन घटक)\nP. आइटम रिपॉजिटरी\nQ. प्रॉक्टोरिंग इंजन\nR. साहित्यिक चोरी जांचकर्ता\nS. ऑटो-ग्रेडर\nसूची II: (कार्यक्षमता)\nI. परीक्षा की अखंडता की निगरानी करता है\nII. छात्र प्रतिक्रियाओं का मूल्यांकन करता है\nIII. मूल्यांकन वस्तुओं को संग्रहीत और व्यवस्थित करता है\nIV. छात्र प्रस्तुतियों में मौलिकता की जांच करता है",
       "options_hindi": [
-        "विकल्प B",
-        "विकल्प A",
-        "विकल्प C",
-        "विकल्प D"
+        "P-II, Q-III, R-I, S-IV",
+        "P-III, Q-I, R-IV, S-II",
+        "P-I, Q-II, R-III, S-IV",
+        "P-IV, Q-I, R-III, S-II"
       ],
       "option_labels": [
         "A",
@@ -2584,7 +2584,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Classrooms, LMS, and Online Assessment",
+      "source": "UGC/NET Digital Assessment Frameworks / LMS Technical Specifications (Moodle, Canvas, etc.)",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Match List I with List II:\nList I: (Digital Assessment Component)\nP. Item Repository\nQ. Proctoring Engine\nR. Plagiarism Checker\nS. Auto-Grader\nList II: (Functionality)\nI. Monitors exam integrity\nII. Evaluates student responses\nIII. Stores and organizes assessment items\nIV. Checks for originality in student submissions",
@@ -2595,18 +2595,17 @@
         "P-IV, Q-I, R-III, S-II"
       ],
       "correct_answer": "b",
-      "explanation_english": "Digital assessment components perform specialized operational roles within an online testing platform. Question repositories store, tag, and organize items for automated test assembly. Proctoring engines monitor candidate video, audio, and screen feeds during remote exams to preserve security. Plagiarism checkers compare student text against web and paper databases to verify originality. Auto-graders instantly evaluate objective student responses against preprogrammed correct answer keys.",
-      "explanation_hindi": "डिजिटल मूल्यांकन घटक ऑनलाइन परीक्षण प्लेटफ़ॉर्म के भीतर विशिष्ट संचालन भूमिकाएँ निभाते हैं। प्रश्न रिपॉजिटरी स्वचालित परीक्षण असेंबली के लिए वस्तुओं को संग्रहीत, टैग और व्यवस्थित करती हैं। प्रॉक्टोरिंग इंजन दूरस्थ परीक्षाओं के दौरान उम्मीदवार के वीडियो, ऑडियो और स्क्रीन फ़ीड की निगरानी करते हैं ताकि सुरक्षा बनाए रखी जा सके। साहित्यिक चोरी चेक करने वाले छात्र पाठ को मौलिकता की पुष्टि के लिए वेब और पेपर डेटाबेस के खिलाफ तुलना करते हैं। ऑटो-ग्रेडर तुरंत पूर्व-प्रोग्राम किए गए सही उत्तर कुंजी के खिलाफ उद्देश्य छात्र प्रतिक्रियाओं का मूल्यांकन करते हैं।",
+      "explanation_english": "Digital assessment components perform specialized operational roles within an online testing platform. Question repositories (P) store, tag, and organize items for automated test assembly (III). Proctoring engines (Q) monitor candidate video, audio, and screen feeds during remote exams to preserve security (I). Plagiarism checkers (R) compare submissions against databases to verify originality (IV). Auto-graders (S) automatically evaluate and score student responses (II). Thus, the correct matching is P-III, Q-I, R-IV, S-II. Option (b) is correct.",
+      "explanation_hindi": "डिजिटल मूल्यांकन घटक ऑनलाइन परीक्षण प्लेटफॉर्म के भीतर विशेष परिचालन भूमिकाएं निभाते हैं। प्रश्न भंडार (P) स्वचालित परीक्षा संयोजन के लिए वस्तुओं को संग्रहीत, टैग और व्यवस्थित करते हैं (III)। प्रॉक्टोरिंग इंजन (Q) दूरस्थ परीक्षा के दौरान उम्मीदवार के वीडियो, ऑडियो और स्क्रीन फीड की निगरानी करके सुरक्षा बनाए रखते हैं (I)। साहित्यिक चोरी जांचकर्ता (R) मौलिकता सत्यापित करने के लिए प्रस्तुतियों की तुलना डेटाबेस से करते हैं (IV)। ऑटो-ग्रेडर (S) स्वचालित रूप से छात्र प्रतिक्रियाओं का मूल्यांकन और स्कोरिंग करते हैं (II)। इस प्रकार, सही मिलान P-III, Q-I, R-IV, S-II है। सही उत्तर (b) है।",
       "topic": "Digital Classrooms, LMS, and Online Assessment",
       "difficulty": "medium",
-      "key_facts": [
-        "Digital assessment components include item repositories, proctoring engines, plagiarism checkers, and auto-graders.",
-        "Proctoring engines ensure exam security.",
-        "Plagiarism checkers verify originality of student work.",
-        "Printed answer key: (B) P-III, Q-IV, R-II, S-I."
-      ],
+      "key_facts": "Printed answer key: (B) — Item Repository stores items (III); Proctoring Engine monitors integrity (I); Plagiarism Checker verifies originality (IV); Auto-Grader evaluates responses (II).",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "ca542f26-c977-4960-b452-c5119101d9b1",

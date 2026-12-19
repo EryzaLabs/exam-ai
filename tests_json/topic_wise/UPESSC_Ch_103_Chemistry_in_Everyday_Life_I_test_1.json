@@ -132,23 +132,29 @@
         "C",
         "D"
       ],
-      "question_english": "Which of the following are present in higher amount in hard water?",
-      "question_hindi": "निम्नलिखित में से कौन कठोर जल में अधिक मात्रा में मौजूद होते हैं?",
+      "question_english": "Which of the following pairs of minerals are primarily responsible for the hardness of water?",
+      "question_hindi": "निम्नलिखित में से खनिजों का कौन-सा युग्म जल की कठोरता के लिए मुख्य रूप से उत्तरदायी है?",
       "options_english": [
-        "Calcium and magnesium",
-        "Sodium and manganese",
-        "Calcium and sodium",
-        "Sodium and magnesium"
+        "Sodium and Potassium",
+        "Iron and Manganese",
+        "Calcium and Magnesium",
+        "Chloride and Sulphate"
       ],
       "options_hindi": [
+        "सोडियम और पोटैशियम",
+        "लोहा और मैंगनीज",
         "कैल्शियम और मैग्नीशियम",
-        "सोडियम और मैंगनीज",
-        "कैल्शियम और सोडियम",
-        "सोडियम और मैग्नीशियम"
+        "क्लोराइड और सल्फेट"
       ],
-      "correct_answer": "a",
-      "explanation_english": "Calcium and magnesium are the primary minerals found in higher amounts in hard water, making it hard.",
-      "explanation_hindi": "कठोर पानी में कैल्शियम और मैग्नीशियम मुख्य खनिज होते हैं, जो इसे कठोर बनाते हैं।"
+      "correct_answer": "c",
+      "explanation_english": "Hard water contains high concentrations of dissolved calcium and magnesium ions, typically acquired as water percolates through limestone and chalk deposits. Option (c) correctly identifies this pair. Sodium and potassium salts do not cause hardness; iron and manganese cause discoloration but not standard hardness; chloride and sulphate are anions, not the primary hardness-causing cations.",
+      "explanation_hindi": "कठोर जल में घुले हुए कैल्शियम और मैग्नीशियम आयनों की उच्च सांद्रता होती है, जो आमतौर पर जल के चूना पत्थर और चाक निक्षेपों से गुजरने पर प्राप्त होती है। विकल्प (c) इस युग्म की सही पहचान करता है। सोडियम और पोटैशियम लवण कठोरता उत्पन्न नहीं करते; लोहा और मैंगनीज मलिनकिरण पैदा करते हैं लेकिन मानक कठोरता नहीं; क्लोराइड और सल्फेट ऋणायन हैं, प्राथमिक कठोरता-कारक धनायन नहीं। सही उत्तर (c) है।",
+      "key_facts": "Printed answer key: (C) — Hardness is caused by Ca²⁺ and Mg²⁺ ions; temporary hardness (carbonates) and permanent hardness (sulphates/chlorides).",
+      "source": "NCERT Chemistry Class 11/12; Environmental Science standard texts",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file"
+      ]
     },
     {
       "id": 6,

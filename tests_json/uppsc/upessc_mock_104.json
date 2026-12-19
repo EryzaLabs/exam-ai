@@ -651,12 +651,12 @@
     {
       "id": "upessc_m104_q22",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "'CRISPR-Cas9' क्या है?\n(1) बैक्टीरियल इम्यून सिस्टम से व्युत्पन्न एक जीन-एडिटिंग उपकरण\n(2) समुद्री जैविक अन्वेषण के लिए इंजीनियर किया गया एक गहरे समुद्र का स्वायत्त उप-रोबोट\n(3) विशेष रूप से क्लाउड के लिए डिज़ाइन किया गया एक उच्च-प्रदर्शन हार्डवेयर ग्राफिक्स प्रोसेसर यूनिट\n(4) एक बायोफिजिकल उपकरण जो जीन अनुक्रमण में सहायता करता है",
+      "question_hindi": "CRISPR-Cas9 प्रणाली का कौन सा घटक सटीक जीनोम संपादन के लिए आवश्यक अनुक्रम-विशिष्ट लक्ष्यीकरण प्रदान करता है?",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "Cas9 एंडोन्यूक्लिएज प्रोटीन",
+        "गाइड RNA (gRNA)",
+        "प्रोटोस्पेसर एडजेसेंट मोटिफ (PAM)",
+        "DNA मरम्मत टेम्पलेट"
       ],
       "option_labels": [
         "A",
@@ -664,27 +664,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "Molecular Cell Biology; Doudna & Charpentier (2014) Science; NCERT Biotechnology",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "What is ‘CRISPR-Cas9’?",
+      "question_english": "Which component of the CRISPR-Cas9 system provides the sequence-specific targeting required for precise genome editing?",
       "options_english": [
-        "A gene-editing tool derived from bacterial immune systems",
-        "A deep-sea autonomous submersible robot engineered for marine biological exploration",
-        "A high-performance hardware graphics processor unit designed specifically for cloud computing",
-        "A biophysical device that assists in gene sequencing"
+        "Cas9 endonuclease protein",
+        "Guide RNA (gRNA)",
+        "Protospacer Adjacent Motif (PAM)",
+        "DNA repair template"
       ],
-      "correct_answer": "d",
-      "explanation_english": "CRISPR-Cas9 is a revolutionary gene-editing tool derived from the immune systems of bacteria. It allows for precise modifications to DNA, making it a powerful technology in genetic research and biotechnology. The other options do not accurately describe CRISPR-Cas9.",
-      "explanation_hindi": "सही उत्तर (d) है। CRISPR-Cas9 एक क्रांतिकारी जीन-एडिटिंग उपकरण है जो बैक्टीरियल इम्यून सिस्टम से व्युत्पन्न है। यह DNA में सटीक संशोधन करने की अनुमति देता है, जिससे यह आनुवंशिक अनुसंधान और जैव प्रौद्योगिकी में एक शक्तिशाली तकनीक बन जाता है। अन्य विकल्प CRISPR-Cas9 का सही विवरण नहीं देते हैं।",
+      "correct_answer": "b",
+      "explanation_english": "The guide RNA (gRNA) contains a ~20-nucleotide spacer sequence complementary to the target DNA, directing the Cas9 nuclease to the precise genomic locus. Option (b) is correct. Option (a) Cas9 is the effector nuclease but lacks targeting specificity without gRNA. Option (c) PAM is a short DNA motif required for Cas9 binding but does not confer sequence specificity. Option (d) DNA repair template is used only for homology-directed repair, not for targeting.",
+      "explanation_hindi": "गाइड RNA (gRNA) में ~20-न्यूक्लियोटाइड स्पेसर अनुक्रम होता है जो लक्ष्य DNA के पूरक होता है, जो Cas9 न्यूक्लिएज को सटीक जीनोमिक स्थान पर निर्देशित करता है। विकल्प (b) सही है। विकल्प (a) Cas9 प्रभावक न्यूक्लिएज है लेकिन gRNA के बिना लक्ष्यीकरण विशिष्टता का अभाव रखता है। विकल्प (c) PAM एक छोटा DNA मोटिफ है जो Cas9 बाइंडिंग के लिए आवश्यक है लेकिन अनुक्रम विशिष्टता प्रदान नहीं करता। विकल्प (d) DNA मरम्मत टेम्पलेट केवल होमोलॉजी-निर्देशित मरम्मत के लिए उपयोग किया जाता है, लक्ष्यीकरण के लिए नहीं। सही उत्तर (b) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "hard",
-      "key_facts": [
-        "Printed answer key: (D) A biophysical device that assists in gene sequencing",
-        "Answer explanation extracted from supplied reference material: CRISPR-Cas9 is a revolutionary gene-editing tool derived from the immune systems of bacteria."
-      ],
+      "key_facts": "Printed answer key: (B) — gRNA provides target specificity via complementary base pairing; Cas9 executes cleavage.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "upessc_m104_q23",

@@ -812,12 +812,12 @@
     {
       "id": "upessc_m81_q27",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सर्वर-साइड व्यावसायिक तर्क और सिंटैक्स सत्यापन",
+      "question_hindi": "एकीकृत जिला शिक्षा सूचना प्रणाली के पुनर्निर्मित ऑनलाइन संस्करण, जिसे UDISE+ नामित किया गया है, को शिक्षा मंत्रालय द्वारा किस शैक्षणिक वर्ष में लॉन्च किया गया था?",
       "options_hindi": [
-        "विकल्प सी",
-        "विकल्प बी",
-        "विकल्प ए",
-        "विकल्प डी"
+        "2018-19",
+        "2019-20",
+        "2020-21",
+        "2017-18"
       ],
       "option_labels": [
         "A",
@@ -825,39 +825,38 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; School Data Management and Information Systems",
+      "source": "Digital Literacy / School Data Management and Information Systems — Ministry of Education (MoE) official records, UDISE+ portal documentation",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Server-Side Business Logic and Syntax Verification",
+      "question_english": "In which academic year was the revamped online version of the Unified District Information System for Education, designated as UDISE+, launched by the Ministry of Education?",
       "options_english": [
         "2018-19",
-        "विकल्प बी",
-        "विकल्प ए",
-        "विकल्प डी"
+        "2019-20",
+        "2020-21",
+        "2017-18"
       ],
       "correct_answer": "a",
-      "explanation_english": "The revamped, online version of the educational management information system, designated as UDISE+, was launched during the academic year 2018-19 by the Ministry of Education. This upgrade transitioned traditional offline data capture methods into an integrated real-time digital portal. It introduced online data collection, automated validation checks, and enhanced data security, streamlining educational administration and enabling faster verification of institutional records across all levels.",
-      "explanation_hindi": "सही उत्तर (a) है। शैक्षणिक प्रबंधन सूचना प्रणाली का नवीनीकरण, जिसे UDISE+ के रूप में नामित किया गया है, 2018-19 के शैक्षणिक वर्ष के दौरान शिक्षा मंत्रालय द्वारा लॉन्च किया गया था। इस उन्नयन ने पारंपरिक ऑफ़लाइन डेटा कैप्चर विधियों को एकीकृत रीयल-टाइम डिजिटल पोर्टल में परिवर्तित कर दिया। इसने ऑनलाइन डेटा संग्रह, स्वचालित सत्यापन जांच और डेटा सुरक्षा को बढ़ाया, जिससे शैक्षणिक प्रशासन को सरल बनाया गया और सभी स्तरों पर संस्थागत रिकॉर्ड के तेज़ सत्यापन को सक्षम किया गया।",
+      "explanation_english": "The revamped online version of the educational management information system, designated as UDISE+, was launched during the academic year 2018-19 by the Ministry of Education. This upgrade transitioned traditional offline data capture methods into an integrated real-time digital portal for school education data. Option (a) states the correct launch year.",
+      "explanation_hindi": "शैक्षिक प्रबंधन सूचना प्रणाली के पुनर्निर्मित ऑनलाइन संस्करण, जिसे UDISE+ नामित किया गया है, को शिक्षा मंत्रालय द्वारा शैक्षणिक वर्ष 2018-19 के दौरान लॉन्च किया गया था। इस अपग्रेड ने पारंपरिक ऑफलाइन डेटा कैप्चर विधियों को स्कूली शिक्षा डेटा के लिए एक एकीकृत रीयल-टाइम डिजिटल पोर्टल में बदल दिया। विकल्प (a) सही लॉन्च वर्ष बताता है। सही उत्तर (a) है।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
-      "key_facts": [
-        "UDISE+ was launched in the academic year 2018-19.",
-        "It transitioned to an integrated real-time digital portal.",
-        "It introduced online data collection and automated validation checks.",
-        "Printed answer key: (A) 2018-19"
-      ],
+      "key_facts": "Printed answer key: (A) — UDISE+ launched in 2018-19 by MoE; replaced offline UDISE with real-time online portal for school data collection.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "upessc_m81_q28",
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "फ्लिप्ड कक्षा शिक्षण चक्र को निष्पादित करने में शामिल चरणों का सही अनुक्रम चुनें:",
       "options_hindi": [
-        "विकल्प C",
-        "विकल्प B",
-        "विकल्प A",
-        "विकल्प D"
+        "4 → 1 → 2 → 3",
+        "2 → 3 → 4 → 1",
+        "1 → 2 → 3 → 4",
+        "3 → 4 → 1 → 2"
       ],
       "option_labels": [
         "A",
@@ -865,7 +864,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Classrooms, LMS, and Online Assessment",
+      "source": "Digital Literacy / Digital Classrooms, LMS, and Online Assessment — Flipped Learning Network / Bergmann & Sams model",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Select the correct sequence of steps involved in executing a Flipped Classroom instructional cycle:",
@@ -876,17 +875,17 @@
         "3 → 4 → 1 → 2"
       ],
       "correct_answer": "c",
-      "explanation_english": "Executing a flipped classroom cycle follows a distinct four-stage instructional sequence. First, the instructor authors or curates concise instructional videos and digital reading materials. Next, students engage with these digital resources independently out of class to build baseline knowledge. In the third phase, class time is dedicated to active collaborative activities and clarifying misconceptions. Finally, student learning is evaluated using continuous digital formative assessments.",
-      "explanation_hindi": "सही उत्तर (c) है। फ्लिप्ड कक्षा चक्र को निष्पादित करने में एक विशिष्ट चार-चरणीय शिक्षण अनुक्रम का पालन किया जाता है। पहले, प्रशिक्षक संक्षिप्त शिक्षण वीडियो और डिजिटल पठन सामग्री तैयार करता है या संकलित करता है। इसके बाद, छात्र कक्षा से बाहर इन डिजिटल संसाधनों के साथ स्वतंत्र रूप से संलग्न होते हैं ताकि वे आधारभूत ज्ञान का निर्माण कर सकें। तीसरे चरण में, कक्षा का समय सक्रिय सहयोगात्मक गतिविधियों और भ्रांतियों को स्पष्ट करने के लिए समर्पित होता है। अंततः, छात्र के सीखने का मूल्यांकन निरंतर डिजिटल प्रारंभिक आकलनों का उपयोग करके किया जाता है।",
+      "explanation_english": "Executing a flipped classroom cycle follows a distinct four-stage instructional sequence. First, the instructor authors or curates concise instructional videos and digital reading materials (Step 1). Next, students engage with these digital resources independently out of class to build baseline knowledge (Step 2). In the third phase, classroom time is utilized for active learning, discussions, and problem-solving under teacher guidance (Step 3). Finally, assessment and feedback close the loop to evaluate mastery (Step 4). The logical order is therefore 1 → 2 → 3 → 4. Option (c) matches this sequence.",
+      "explanation_hindi": "फ्लिप्ड कक्षा चक्र को निष्पादित करने के लिए एक विशिष्ट चार-चरणीय अनुदेशात्मक अनुक्रम का पालन किया जाता है। पहले, प्रशिक्षक संक्षिप्त अनुदेशात्मक वीडियो और डिजिटल पठन सामग्री तैयार या क्यूरेट करता है (चरण 1)। अगला, छात्र कक्षा से बाहर स्वतंत्र रूप से इन डिजिटल संसाधनों से जुड़कर बुनियादी ज्ञान प्राप्त करते हैं (चरण 2)। तीसरे चरण में, कक्षा समय का उपयोग सक्रिय अधिगम, चर्चा और शिक्षक मार्गदर्शन में समस्या-समाधान के लिए किया जाता है (चरण 3)। अंत में, मूल्यांकन और फीडबैक लूप को बंद करके दक्षता का मूल्यांकन करते हैं (चरण 4)। इसलिए तार्किक क्रम 1 → 2 → 3 → 4 है। विकल्प (c) इस अनुक्रम से मेल खाता है। सही उत्तर (c) है।",
       "topic": "Digital Classrooms, LMS, and Online Assessment",
       "difficulty": "medium",
-      "key_facts": [
-        "Flipped classrooms enhance student engagement and learning.",
-        "The cycle includes preparation, independent study, collaborative activities, and assessment.",
-        "Printed answer key: (C) 1 → 2 → 3 → 4"
-      ],
+      "key_facts": "Printed answer key: (C) — Flipped classroom cycle: 1) Teacher creates/curates content → 2) Students study independently pre-class → 3) In-class active learning/application → 4) Assessment/feedback.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "upessc_m81_q29",

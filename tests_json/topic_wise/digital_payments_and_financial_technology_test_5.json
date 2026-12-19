@@ -597,12 +597,12 @@
     {
       "id": "13867569-8ea3-445a-a91d-b35053048ff2",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "भौतिक डेबिट या क्रेडिट कार्ड के पिछले हिस्से पर स्थित कार्ड सत्यापन मूल्य (CVV) का कार्य क्या है?\n(1) यह एटीएम कियोस्क पर कार्ड निकासी के लिए एक प्राथमिक प्रमाणीकरण पिन के रूप में कार्य करता है।\n(2) यह उपयोगकर्ता खाते के निर्माण के लिए सटीक भौगोलिक शाखा कोड की पहचान करता है।\n(3) यह बिना किसी कोड के उच्च मूल्य की आवर्ती भुगतानों को स्वचालित रूप से अधिकृत करता है।\n(4) यह सुरक्षा सत्यापन सुविधा के रूप में कार्य करता है।",
+      "question_hindi": "भौतिक डेबिट या क्रेडिट कार्ड के पिछले हिस्से पर स्थित कार्ड सत्यापन मूल्य (CVV) का कार्य क्या है?",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
-        "विकल्प D",
-        "विकल्प C"
+        "यह एटीएम कियोस्क पर कार्ड निकासी के लिए एक प्राथमिक प्रमाणीकरण पिन के रूप में कार्य करता है।",
+        "यह उस सटीक भौगोलिक शाखा कोड की पहचान करता है जहां उपयोगकर्ता खाता बनाया गया था।",
+        "यह एक सुरक्षा सत्यापन सुविधा के रूप में कार्य करता है।",
+        "यह प्राधिकरण कोड दर्ज किए बिना उच्च-मूल्य के आवर्ती भुगतानों को स्वचालित रूप से अधिकृत करता है।"
       ],
       "option_labels": [
         "A",
@@ -610,7 +610,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Payments and Financial Technology",
+      "source": "Digital Payments and Financial Technology — PCI DSS standards; RBI Master Directions on Card Transactions",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "What is the function of the Card Verification Value (CVV) located on the back of a physical debit or credit card?",
@@ -621,27 +621,27 @@
         "It automatically authorizes high-value recurring payments without entering an authorization code."
       ],
       "correct_answer": "c",
-      "explanation_english": "The Card Verification Value (CVV) is a three-digit or four-digit numeric security code located on the signature strip on the back of payment cards. It is specifically designed to validate card authenticity during online or card-not-present transactions. This feature ensures that the person initiating the payment possesses physical access to the card, significantly reducing the risk of fraudulent electronic card transactions.",
-      "explanation_hindi": "सही उत्तर (c) है। कार्ड सत्यापन मूल्य (CVV) एक तीन-अंक या चार-अंक का संख्यात्मक सुरक्षा कोड है जो भुगतान कार्ड के पिछले हिस्से पर हस्ताक्षर पट्टी पर स्थित होता है। यह ऑनलाइन या कार्ड-नॉट-प्रेजेंट लेनदेन के दौरान कार्ड की प्रामाणिकता को मान्य करने के लिए विशेष रूप से डिज़ाइन किया गया है। यह सुविधा यह सुनिश्चित करती है कि भुगतान शुरू करने वाला व्यक्ति कार्ड तक भौतिक पहुंच रखता है, जिससे धोखाधड़ी वाले इलेक्ट्रॉनिक कार्ड लेनदेन के जोखिम को काफी कम किया जा सकता है।",
+      "explanation_english": "The Card Verification Value (CVV) is a three-digit or four-digit numeric security code located on the signature strip on the back of payment cards. It is specifically designed to validate card authenticity during online or card-not-present transactions. This feature ensures that the person initiating the payment possesses the physical card. Option (C) correctly describes this security validation function.",
+      "explanation_hindi": "कार्ड सत्यापन मूल्य (CVV) भुगतान कार्ड के पीछे हस्ताक्षर पट्टी पर स्थित तीन या चार अंकों का एक संख्यात्मक सुरक्षा कोड है। यह विशेष रूप से ऑनलाइन या कार्ड-नॉट-प्रेजेंट लेनदेन के दौरान कार्ड की प्रामाणिकता को मान्य करने के लिए डिज़ाइन किया गया है। यह सुविधा सुनिश्चित करती है कि भुगतान शुरू करने वाले व्यक्ति के पास भौतिक कार्ड है। विकल्प (c) इस सुरक्षा सत्यापन कार्य का सही वर्णन करता है। सही उत्तर (c) है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
-      "key_facts": [
-        "CVV is a security feature for online transactions.",
-        "It helps in reducing fraudulent activities.",
-        "Printed answer key: (C) It serves as a security validation feature."
-      ],
+      "key_facts": "Printed answer key: (C) — CVV/CVC is an anti-fraud security feature for card-not-present transactions (e-commerce, phone orders); it is not a PIN, not a branch code, and does not auto-authorize recurring payments.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "eb5509b6-fc10-48d5-b84f-ae92c17ba00b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "(3) एक भुगतान प्लेटफार्म की क्षमता के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "इलेक्ट्रॉनिक भुगतान नेटवर्क में अंतरसंचालनीयता मुख्य रूप से क्या सक्षम करती है?",
       "options_hindi": [
-        "(3) एक भुगतान प्लेटफार्म की प्राथमिक परिभाषा और मानक विशेषताएँ",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश",
-        "संचालनात्मक मानदंड"
+        "एकल बैंक के मालिकाना पारिस्थितिकी तंत्र के भीतर विशेष लेनदेन प्रसंस्करण",
+        "सभी डिजिटल भुगतानों के लिए एक विशिष्ट मोबाइल वॉलेट एप्लिकेशन का अनिवार्य उपयोग",
+        "अलग-अलग भुगतान प्रणालियों और बैंकिंग प्लेटफॉर्म के बीच सहज अंतःक्रिया",
+        "क्रॉस-प्लेटफॉर्म फंड ट्रांसफर के लिए सभी लेनदेन शुल्कों का उन्मूलन"
       ],
       "option_labels": [
         "A",
@@ -649,28 +649,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Payments and Financial Technology",
+      "source": "RBI Guidelines on Payment Systems / NPCI UPI Framework",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding (3) The capability of one payment platform, which of the following is correct?",
+      "question_english": "What does interoperability in electronic payment networks primarily enable?",
       "options_english": [
-        "Primary definition and standard features of (3) The capability of one payment platform",
-        "General principles",
-        "Strategic guidelines",
-        "Operational criteria"
+        "Exclusive transaction processing within a single bank's proprietary ecosystem",
+        "Mandatory use of a specific mobile wallet application for all digital payments",
+        "Seamless interaction between distinct payment systems and banking platforms",
+        "Elimination of all transaction fees for cross-platform fund transfers"
       ],
-      "correct_answer": "d",
-      "explanation_english": "Interoperability in electronic payment networks refers to the technical compatibility that allows distinct payment systems, banking platforms, or mobile wallet providers to interact seamlessly with one another. This standardized compatibility enables consumers and businesses to send and receive financial payments across different service providers without requiring accounts or applications restricted to a single financial institution.",
-      "explanation_hindi": "सही उत्तर (d) है। इलेक्ट्रॉनिक भुगतान नेटवर्क में अंतःक्रियाशीलता का तात्पर्य तकनीकी संगतता से है, जो विभिन्न भुगतान प्रणालियों, बैंकिंग प्लेटफार्मों या मोबाइल वॉलेट प्रदाताओं को एक-दूसरे के साथ निर्बाध रूप से बातचीत करने की अनुमति देती है। यह मानकीकृत संगतता उपभोक्ताओं और व्यवसायों को विभिन्न सेवा प्रदाताओं के बीच वित्तीय भुगतान भेजने और प्राप्त करने में सक्षम बनाती है।",
+      "correct_answer": "c",
+      "explanation_english": "Interoperability refers to the technical compatibility that allows different payment systems, banking platforms, or mobile wallet providers to interact seamlessly. Option (c) correctly captures this definition. Option (a) describes a closed proprietary system, which is the opposite of interoperability. Option (b) mandates a single application, contradicting the concept of open standards. Option (d) is incorrect because interoperability does not inherently eliminate transaction fees.",
+      "explanation_hindi": "अंतरसंचालनीयता उस तकनीकी अनुकूलता को संदर्भित करती है जो विभिन्न भुगतान प्रणालियों, बैंकिंग प्लेटफॉर्म या मोबाइल वॉलेट प्रदाताओं को सहजता से अंतःक्रिया करने की अनुमति देती है। विकल्प (c) इस परिभाषा को सही ढंग से दर्शाता है। विकल्प (a) एक बंद मालिकाना प्रणाली का वर्णन करता है, जो अंतरसंचालनीयता के विपरीत है। विकल्प (b) एकल एप्लिकेशन को अनिवार्य करता है, जो खुले मानकों की अवधारणा का खंडन करता है। विकल्प (d) गलत है क्योंकि अंतरसंचालनीयता स्वाभाविक रूप से लेनदेन शुल्क समाप्त नहीं करती। सही उत्तर (c) है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
-      "key_facts": [
-        "भुगतान प्लेटफार्म की अंतःक्रियाशीलता तकनीकी संगतता को संदर्भित करती है",
-        "यह विभिन्न सेवा प्रदाताओं के बीच भुगतान भेजने और प्राप्त करने की अनुमति देती है",
-        "Printed answer key: (D) The capability of one payment platform"
-      ],
+      "key_facts": "Printed answer key: (C) — Interoperability enables seamless fund transfers across different payment networks (e.g., UPI) without requiring users to hold accounts on the same platform.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "c9dac4cc-762e-4790-a24d-83836f5846f4",

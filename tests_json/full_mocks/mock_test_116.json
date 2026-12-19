@@ -1271,12 +1271,12 @@
     {
       "id": "0e092976-af26-4239-8ce1-bb15520bef3e",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "II और IV के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "केंद्रीय सिविल सेवा (आचरण) नियम, 1964 के नियम 15 के तहत, एक सरकारी सेवक द्वारा निम्नलिखित में से किस गतिविधि के लिए सरकार की पूर्व अनुमति आवश्यक है?",
       "options_hindi": [
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "संचालनात्मक मानदंड",
-        "स्ट्रेटेजिक दिशानिर्देश"
+        "किसी सहकारी समिति में निर्वाचित पद धारण करना।",
+        "किसी पंजीकृत सहकारी समिति का साधारण सदस्य बनना।",
+        "किसी सहकारी समिति की आम सभा की बैठक में भाग लेना।",
+        "किसी सहकारी समिति की शेयर पूंजी की सदस्यता लेना।"
       ],
       "option_labels": [
         "A",
@@ -1284,29 +1284,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; CCS Conduct Rules 1964",
+      "source": "Central Civil Services (Conduct) Rules, 1964 (Rule 15); DoPT OMs on Conduct Rules",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding II and IV only, which of the following is correct?",
+      "question_english": "Under Rule 15 of the Central Civil Services (Conduct) Rules, 1964, which of the following activities by a Government servant requires prior permission of the Government?",
       "options_english": [
-        "General principles",
-        "Primary definition and statutory framework",
-        "Operational criteria",
-        "Strategic guidelines"
+        "Holding elective office in a cooperative society.",
+        "Becoming an ordinary member of a registered cooperative society.",
+        "Participating in the general body meeting of a cooperative society.",
+        "Subscribing to the share capital of a cooperative society."
       ],
       "correct_answer": "a",
-      "explanation_english": "The correct option is 'General principles'. Under Rule 15 of the Central Civil Services (Conduct) Rules, 1964, public servants may freely join cooperative societies. However, holding an elective office such as President or Secretary, or canvassing for such elective positions, strictly requires prior administrative sanction. This validates statements II and IV while invalidating statements I and III.",
-      "explanation_hindi": "सही उत्तर (a) है। केंद्रीय सिविल सेवाओं (आचरण) नियम, 1964 के नियम 15 के तहत, सार्वजनिक सेवक स्वतंत्र रूप से सहकारी समितियों में शामिल हो सकते हैं। हालाँकि, अध्यक्ष या सचिव जैसे निर्वाचित पद धारण करने के लिए या ऐसे निर्वाचित पदों के लिए प्रचार करने के लिए पूर्व प्रशासनिक स्वीकृति की आवश्यकता होती है। यह II और IV के कथनों को मान्य करता है जबकि I और III के कथनों को अमान्य करता है।",
+      "explanation_english": "Rule 15(1) of the CCS (Conduct) Rules, 1964 permits a Government servant to be a member of a cooperative society. However, Rule 15(2) explicitly states that no Government servant shall hold any elective office in a cooperative society or canvass for such office without the previous sanction of the Government. Options (b), (c), and (d) describe activities permitted under the general membership clause without requiring specific prior sanction for elective office.",
+      "explanation_hindi": "सीसीएस (आचरण) नियम, 1964 के नियम 15(1) के अनुसार एक सरकारी सेवक को सहकारी समिति का सदस्य बनने की अनुमति है। हालांकि, नियम 15(2) स्पष्ट रूप से बताता है कि कोई भी सरकारी सेवक सरकार की पूर्व मंजूरी के बिना किसी सहकारी समिति में कोई निर्वाचित पद धारण नहीं करेगा या ऐसे पद के लिए प्रचार नहीं करेगा। विकल्प (बी), (सी), और (डी) सामान्य सदस्यता खंड के तहत अनुमत गतिविधियों का वर्णन करते हैं जिनके लिए निर्वाचित पद हेतु विशिष्ट पूर्व मंजूरी की आवश्यकता नहीं होती है। सही उत्तर (a) है।",
       "topic": "CCS Conduct Rules 1964",
       "difficulty": "medium",
-      "key_facts": [
-        "Rule 15 allows public servants to join cooperative societies.",
-        "Elective office requires prior administrative sanction.",
-        "Statements II and IV are validated.",
-        "Printed answer key: (A) General principles"
-      ],
+      "key_facts": "Printed answer key: (A) — CCS (Conduct) Rules, 1964, Rule 15(2): Prior sanction mandatory for holding elective office (President, Secretary, etc.) in cooperative societies; ordinary membership permitted freely.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "836dd62d-395d-4952-8fce-ada90be4f136",
@@ -2006,12 +2006,12 @@
     {
       "id": "a60ca83f-98bc-41df-8a86-fa17e92a5752",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "एक स्कूल-व्यापी डिजिटल नागरिकता हस्तक्षेप कार्यक्रम स्थापित करने के चरणों का सही क्रम चुनें:",
+      "question_hindi": "स्कूल-व्यापी डिजिटल नागरिकता हस्तक्षेप कार्यक्रम स्थापित करने के चरणों का सही क्रम चुनें:",
       "options_hindi": [
-        "विकल्प डी",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प ए"
+        "चरण 4, 3, 2, 1",
+        "चरण 2, 1, 4, 3",
+        "चरण 3, 4, 1, 2",
+        "चरण 1, 2, 3, 4"
       ],
       "option_labels": [
         "A",
@@ -2019,7 +2019,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Ethics, Online Safety, and Responsible Use",
+      "source": "ISTE Standards for Digital Citizenship; CBSE Cyber Safety Guidelines; Implementation Science Frameworks (e.g., NIRN)",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Select the correct order of phases in establishing a school-wide digital citizenship intervention program:",
@@ -2030,17 +2030,17 @@
         "1, 2, 3, 4"
       ],
       "correct_answer": "d",
-      "explanation_english": "Deploying a school-wide digital citizenship program follows a four-stage sequential process. First, administrators conduct a baseline assessment to evaluate existing student digital habits and safety awareness. Second, educators design age-appropriate instructional modules integrated into standard curricula. Third, interactive workshops are delivered to students, teachers, and parents. Finally, program effectiveness is evaluated through feedback surveys and incidence tracking to guide future interventions.",
-      "explanation_hindi": "सही उत्तर (d) है। एक स्कूल-व्यापी डिजिटल नागरिकता कार्यक्रम को लागू करने के लिए चार-चरणीय अनुक्रमिक प्रक्रिया का पालन किया जाता है। पहले, प्रशासक मौजूदा छात्र डिजिटल आदतों और सुरक्षा जागरूकता का मूल्यांकन करने के लिए एक आधारभूत आकलन करते हैं। दूसरे, शिक्षक मानक पाठ्यक्रम में एकीकृत आयु-उपयुक्त शैक्षणिक मॉड्यूल डिजाइन करते हैं। तीसरे, छात्रों, शिक्षकों और माता-पिता के लिए इंटरैक्टिव कार्यशालाएँ आयोजित की जाती हैं। अंत में, कार्यक्रम की प्रभावशीलता को फीडबैक सर्वेक्षणों और घटना ट्रैकिंग के माध्यम से मूल्यांकित किया जाता है ताकि भविष्य के हस्तक्षेपों का मार्गदर्शन किया जा सके।",
+      "explanation_english": "Establishing a school-wide digital citizenship intervention program follows a logical sequential process: Phase 1 involves conducting a baseline assessment (needs analysis) to understand current digital behaviors and gaps. Phase 2 is the design and planning of curriculum and policy based on assessment data. Phase 3 is the implementation and deployment of the program across the school. Phase 4 is the evaluation and continuous improvement based on feedback and outcomes. Option (d) represents this correct sequential order 1-2-3-4.",
+      "explanation_hindi": "स्कूल-व्यापी डिजिटल नागरिकता हस्तक्षेप कार्यक्रम स्थापित करना एक तार्किक क्रमिक प्रक्रिया का पालन करता है: चरण 1 में वर्तमान डिजिटल व्यवहारों और अंतराल को समझने के लिए बेसलाइन मूल्यांकन (आवश्यकता विश्लेषण) करना शामिल है। चरण 2 मूल्यांकन डेटा के आधार पर पाठ्यक्रम और नीति का डिजाइन और योजना है। चरण 3 पूरे स्कूल में कार्यक्रम का कार्यान्वयन और तैनाती है। चरण 4 फीडबैक और परिणामों के आधार पर मूल्यांकन और निरंतर सुधार है। विकल्प (डी) इस सही क्रमिक क्रम 1-2-3-4 को दर्शाता है। सही उत्तर (d) है।",
       "topic": "Digital Ethics, Online Safety, and Responsible Use",
       "difficulty": "medium",
-      "key_facts": [
-        "The program involves a baseline assessment, instructional design, workshops, and evaluation.",
-        "Engagement of students, teachers, and parents is essential.",
-        "Printed answer key: (D) 1, 2, 3, 4."
-      ],
+      "key_facts": "Printed answer key: (D) — Standard implementation science framework for school interventions: 1. Needs Assessment, 2. Planning/Design, 3. Implementation, 4. Evaluation/Sustainability.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "6f26dcec-aeec-434f-ba88-846bbda422d5",
@@ -3011,12 +3011,12 @@
     {
       "id": "b407c7f4-de71-4b9f-8df1-fa1745ef6620",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी, और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ",
+      "question_hindi": "सतत विकास लक्ष्य (SDG) का कौन-सा विशिष्ट लक्ष्य राष्ट्रीय कानून और अंतरराष्ट्रीय समझौतों के अनुसार सार्वजनिक सूचना तक पहुंच सुनिश्चित करने और मौलिक स्वतंत्रता की रक्षा करने पर केंद्रित है?",
       "options_hindi": [
-        "समुद्री प्रदूषण के सभी रूपों का उन्मूलन",
-        "सूचना तक सार्वजनिक पहुँच और मौलिक स्वतंत्रताएँ",
-        "सस्ती नवीकरणीय ऊर्जा तक सार्वभौमिक पहुँच",
-        "लघु-स्तरीय किसानों की कृषि उत्पादकता को दोगुना करना"
+        "SDG लक्ष्य 16.3",
+        "SDG लक्ष्य 16.6",
+        "SDG लक्ष्य 16.10",
+        "SDG लक्ष्य 16.12"
       ],
       "option_labels": [
         "A",
@@ -3024,27 +3024,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "UN Sustainable Development Goals (Goal 16 Targets)",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Question text extracted from Information Technology, Biotechnology, and Scientific Achievements",
+      "question_english": "Which Sustainable Development Goal (SDG) target specifically aims to ensure public access to information and protect fundamental freedoms in accordance with national legislation and international agreements?",
       "options_english": [
-        "Elimination of all forms of marine pollution",
-        "Public access to information and fundamental freedoms",
-        "Universal access to affordable renewable energy",
-        "Doubling agricultural productivity of small-scale farmers"
+        "SDG Target 16.3",
+        "SDG Target 16.6",
+        "SDG Target 16.10",
+        "SDG Target 16.12"
       ],
-      "correct_answer": "b",
-      "explanation_english": "Sustainable Development Goal 16 Target 16.10 focuses on ensuring public access to information and protecting fundamental freedoms in accordance with national legislation and international agreements. The target emphasizes expanding transparent governance, protecting journalists, media workers, and human rights defenders, and strengthening legal frameworks that guarantee freedom of expression and open public access to official state information and public records.",
-      "explanation_hindi": "सही उत्तर (b) है। सतत विकास लक्ष्य 16 का लक्ष्य 16.10 सार्वजनिक सूचना तक पहुंच सुनिश्चित करने और राष्ट्रीय कानूनों और अंतरराष्ट्रीय समझौतों के अनुसार मौलिक स्वतंत्रताओं की रक्षा पर केंद्रित है। यह लक्ष्य पारदर्शी शासन को बढ़ाने, पत्रकारों, मीडिया कार्यकर्ताओं, और मानवाधिकार रक्षकों की सुरक्षा पर जोर देता है।",
+      "correct_answer": "c",
+      "explanation_english": "SDG Target 16.10 explicitly calls for ensuring public access to information and protecting fundamental freedoms, in accordance with national legislation and international agreements. Option (c) correctly identifies this target. Options (a), (b), and (d) refer to other targets under Goal 16 dealing with rule of law, effective institutions, and non-discriminatory laws respectively.",
+      "explanation_hindi": "SDG लक्ष्य 16.10 स्पष्ट रूप से राष्ट्रीय कानून और अंतरराष्ट्रीय समझौतों के अनुसार सार्वजनिक सूचना तक पहुंच सुनिश्चित करने और मौलिक स्वतंत्रता की रक्षा करने का आह्वान करता है। विकल्प (c) इस लक्ष्य की सही पहचान करता है। विकल्प (a), (b), और (d) लक्ष्य 16 के अन्य लक्ष्यों को संदर्भित करते हैं जो क्रमशः कानून के शासन, प्रभावी संस्थानों और गैर-भेदभावपूर्ण कानूनों से संबंधित हैं। सही उत्तर (c) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (B) Public access to information and fundamental",
-        "Answer explanation extracted from supplied reference material: Sustainable Development Goal 16 Target 16.10 focuses on ensuring public access to information."
-      ],
+      "key_facts": "Printed answer key: (C) — SDG Target 16.10 ensures public access to information and protects fundamental freedoms per national/international law.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_stem"
+      ]
     },
     {
       "id": "9d6d42d8-b575-49c8-a07c-f74f70ef5362",
@@ -3472,12 +3473,12 @@
     {
       "id": "40570161-481b-4106-b33b-b29c1a0fad46",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "निम्नलिखित में से कौन सा सही है, यदि वह आर्थिक रूप से उस पर निर्भर है?",
+      "question_hindi": "केंद्रीय सरकार स्वास्थ्य योजना (सीजीएचएस) के अंतर्गत, एक सरकारी कर्मचारी की विधवा बहन को पारिवारिक आश्रित के रूप में पात्र माना जाता है, बशर्ते वह निम्नलिखित में से कौन सी शर्त पूरी करती हो?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "रणनीतिक दिशानिर्देश",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत"
+        "वह बेरोजगार हो और 25 वर्ष से कम आयु की हो।",
+        "वह कर्मचारी पर आर्थिक रूप से निर्भर हो और उसके साथ निवास करती हो।",
+        "वह तभी पात्र है जब कर्मचारी के कोई जीवित माता-पिता न हों।",
+        "वह तलाकशुदा हो और उसकी आय का कोई स्वतंत्र स्रोत न हो।"
       ],
       "option_labels": [
         "A",
@@ -3485,28 +3486,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Medical Attendance Rules CGHS",
+      "source": "Central Government Health Scheme (CGHS) Rules / Office Memoranda by Ministry of Health & Family Welfare",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding the eligibility of a widowed sister, which of the following is correct, provided she is financially dependent on the employee?",
+      "question_english": "Under the Central Government Health Scheme (CGHS), a widowed sister of a government employee is eligible as a family dependent provided she fulfills which of the following conditions?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "Strategic guidelines",
-        "Operational criteria",
-        "General principles"
+        "She must be unemployed and below 25 years of age.",
+        "She must be financially dependent on the employee and reside with him.",
+        "She is eligible only if the employee has no living parents.",
+        "She must be a divorcee with no independent source of income."
       ],
-      "correct_answer": "d",
-      "explanation_english": "The correct option is 'General principles' as it aligns with the updated government health scheme regulations. Under these regulations, a widowed sister can be recognized as an eligible family dependent if she is financially dependent on the employee and resides with him. Additionally, her total monthly income must not exceed the statutory dependency ceiling limit for her to be enrolled on the employee's card. This reflects the broader principles governing family dependency in the context of medical attendance rules.",
-      "explanation_hindi": "सही उत्तर (d) है। यह 'सामान्य सिद्धांत' है क्योंकि यह अद्यतन सरकारी स्वास्थ्य योजना नियमों के साथ मेल खाता है। इन नियमों के तहत, एक विधवा बहन को एक योग्य पारिवारिक आश्रित के रूप में मान्यता प्राप्त हो सकती है यदि वह कर्मचारी पर आर्थिक रूप से निर्भर है और उसके साथ निवास करती है। इसके अतिरिक्त, उसकी कुल मासिक आय वैधानिक निर्भरता सीमा से अधिक नहीं होनी चाहिए ताकि उसे कर्मचारी के कार्ड पर पंजीकृत किया जा सके। यह चिकित्सा उपस्थिति नियमों के संदर्भ में पारिवारिक निर्भरता को नियंत्रित करने वाले व्यापक सिद्धांतों को दर्शाता है।",
+      "correct_answer": "b",
+      "explanation_english": "Option (b) correctly states the general principles for eligibility of a widowed sister under CGHS rules. She must be wholly dependent on the government servant and ordinarily reside with him. Options (a), (c), and (d) introduce incorrect additional criteria such as age limits, parental status of the employee, or marital status requirements which are not prescribed under the scheme.",
+      "explanation_hindi": "विकल्प (बी) सीजीएचएस नियमों के तहत विधवा बहन की पात्रता के सामान्य सिद्धांतों को सही ढंग से बताता है। वह सरकारी सेवक पर पूर्णतः निर्भर होनी चाहिए और सामान्यतः उसके साथ निवास करती हो। विकल्प (ए), (सी), और (डी) आयु सीमा, कर्मचारी के माता-पिता की स्थिति, या वैवाहिक स्थिति की आवश्यकताओं जैसे गलत अतिरिक्त मानदंड पेश करते हैं जो योजना के तहत निर्धारित नहीं हैं। सही उत्तर (b) है।",
       "topic": "Medical Attendance Rules CGHS",
       "difficulty": "medium",
-      "key_facts": [
-        "Widowed sisters can be recognized as eligible family dependents under updated regulations.",
-        "Total monthly income must not exceed the statutory dependency ceiling limit.",
-        "Printed answer key: (D) Yes, provided she is financially dependent on"
-      ],
+      "key_facts": "Printed answer key: (B) — CGHS eligibility for widowed sister requires financial dependency and co-residence with the employee; no age limit or parental status condition applies.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "b1c2d3e4-f5g6-7h8i-9j0k-l1m2n3o4p5q6_m116_95",

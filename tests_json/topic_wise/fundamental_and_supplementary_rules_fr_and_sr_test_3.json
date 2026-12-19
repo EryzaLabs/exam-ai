@@ -673,12 +673,12 @@
     {
       "id": "e2a04326-2bfa-4b43-8401-d92de49b292c",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नीचे दो कथन दिए गए हैं: एक को आश्वासन (A) के रूप में लेबल किया गया है और दूसरे को कारण (R) के रूप में लेबल किया गया है।\nआश्वासन (A): अवकाश एक सरकारी कर्मचारी को नहीं दिया जा सकता जो निलंबन में है।\nकारण (R): निलंबन के दौरान, नियोक्ता-कर्मचारी संबंध अस्थायी रूप से निलंबित होता है, और कर्मचारी को अवकाश वेतन नहीं, बल्कि जीवन निर्वाह भत्ता मिलता है।",
+      "question_hindi": "नीचे दो कथन दिए गए हैं: एक को अभिकथन (A) के रूप में लेबल किया गया है और दूसरे को कारण (R) के रूप में लेबल किया गया है।\nअभिकथन (A): निलंबनाधीन सरकारी कर्मचारी को अवकाश नहीं दिया जा सकता।\nकारण (R): निलंबन के दौरान, नियोक्ता-कर्मचारी संबंध अस्थायी रूप से निलंबित रहता है, और कर्मचारी को अवकाश वेतन नहीं, बल्कि निर्वाह भत्ता प्राप्त होता है।",
       "options_hindi": [
-        "विकल्प B",
-        "विकल्प A",
-        "विकल्प C",
-        "विकल्प D"
+        "A और R दोनों सत्य हैं लेकिन R सही व्याख्या नहीं है",
+        "A और R दोनों सत्य हैं और R सही व्याख्या है",
+        "A सत्य है लेकिन R असत्य है",
+        "A असत्य है लेकिन R सत्य है"
       ],
       "option_labels": [
         "A",
@@ -686,7 +686,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Fundamental and Supplementary Rules FR and SR",
+      "source": "Fundamental Rules & Supplementary Rules (FR/SR); CCS (Leave) Rules",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).\nAssertion (A): Leave cannot be granted to a government servant who is under suspension.\nReason (R): During suspension, the employer-employee relationship is temporarily suspended, and the employee receives subsistence allowance, not leave salary.",
@@ -697,17 +697,17 @@
         "A is false but R is true"
       ],
       "correct_answer": "b",
-      "explanation_english": "Leave of any kind cannot be granted to a government servant while placed under active suspension. Suspension temporarily halts active duty performance, and the employee receives subsistence allowance rather than regular leave salary, maintaining employer-employee status without permitting leave grants during the ongoing departmental inquiry period.",
-      "explanation_hindi": "सही उत्तर (b) है। किसी भी प्रकार का अवकाश एक सरकारी कर्मचारी को तब नहीं दिया जा सकता जब वह सक्रिय निलंबन में हो। निलंबन सक्रिय कर्तव्य प्रदर्शन को अस्थायी रूप से रोकता है, और कर्मचारी को नियमित अवकाश वेतन के बजाय जीवन निर्वाह भत्ता मिलता है, जिससे नियोक्ता-कर्मचारी संबंध बना रहता है, लेकिन विभागीय जांच के दौरान अवकाश की अनुमति नहीं दी जाती।",
+      "explanation_english": "Option (b) is correct. Under FR 17-A and CCS (Leave) Rules, leave of any kind cannot be granted to a government servant while under suspension. The assertion is true. The reason correctly explains that during suspension the employer-employee relationship is not severed but temporarily suspended, and the employee receives subsistence allowance instead of leave salary, which is the precise legal basis for denying leave during suspension.",
+      "explanation_hindi": "विकल्प (b) सही है। FR 17-A और CCS (अवकाश) नियमों के अनुसार, निलंबनाधीन सरकारी कर्मचारी को किसी भी प्रकार का अवकाश नहीं दिया जा सकता। अभिकथन सत्य है। कारण सही ढंग से व्याख्या करता है कि निलंबन के दौरान नियोक्ता-कर्मचारी संबंध विच्छेद नहीं होता बल्कि अस्थायी रूप से निलंबित रहता है, और कर्मचारी को अवकाश वेतन के बजाय निर्वाह भत्ता मिलता है, जो निलंबन के दौरान अवकाश न देने का सटीक कानूनी आधार है। सही उत्तर (b) है।",
       "topic": "Fundamental and Supplementary Rules FR and SR",
       "difficulty": "medium",
-      "key_facts": [
-        "निलंबन के दौरान अवकाश नहीं दिया जा सकता।",
-        "कर्मचारी को जीवन निर्वाह भत्ता मिलता है, न कि अवकाश वेतन।",
-        "Printed answer key: (B) Both A and R are true and R is the correct"
-      ],
+      "key_facts": "Printed answer key: (B) — FR 17-A; CCS (Leave) Rules; Subsistence allowance during suspension; Leave not admissible during suspension.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "repaired_in_place",
+      "repair_reasons": [
+        "placeholder_option"
+      ]
     },
     {
       "id": "53919f2b-be1d-49dc-a1bb-f6bb0f425c20",

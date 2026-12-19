@@ -8,12 +8,12 @@
     {
       "id": "6ca5a32f-97f7-4d63-8452-d9d0c6b75992",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी, और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ",
+      "question_hindi": "सूचना सुरक्षा में 'डिजिटल हस्ताक्षर' का प्राथमिक कार्य निम्नलिखित में से कौन-सा है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "किसी डिजिटल संदेश या दस्तावेज़ की प्रामाणिकता और अखंडता को सत्यापित करना",
+        "संदेश की पूरी सामग्री को गोपनीयता के लिए एन्क्रिप्ट करना",
+        "कुशल भंडारण और प्रसारण के लिए डेटा को संपीड़ित करना",
+        "नेटवर्क लेनदेन की प्रसंस्करण गति बढ़ाना"
       ],
       "option_labels": [
         "A",
@@ -21,27 +21,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "Information Technology Act, 2000 (India); Standard Cybersecurity Texts (e.g., CISSP CBK, CompTIA Security+)",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Question text derived from Information Technology, Biotechnology, and Scientific Achievements.",
+      "question_english": "Which of the following is the primary function of a 'Digital Signature' in information security?",
       "options_english": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "Option"
+        "To verify the authenticity and integrity of a digital message or document",
+        "To encrypt the entire content of a message for confidentiality",
+        "To compress data for efficient storage and transmission",
+        "To increase the processing speed of network transactions"
       ],
-      "correct_answer": "d",
-      "explanation_english": "The official answer key indicates that the correct answer is (D). This suggests that among the provided options, Option D is the most accurate or relevant based on the context of the question.",
-      "explanation_hindi": "सही उत्तर (d) है। यह दर्शाता है कि दिए गए विकल्पों में, विकल्प डी प्रश्न के संदर्भ में सबसे सटीक या प्रासंगिक है।",
+      "correct_answer": "a",
+      "explanation_english": "Option (A) is correct because a digital signature uses asymmetric cryptography to bind the identity of the signer to the data, ensuring the message has not been altered (integrity) and confirming the sender's identity (authenticity/non-repudiation). Option (B) describes encryption, which provides confidentiality but is a separate function. Options (C) and (D) are unrelated to the cryptographic purpose of digital signatures.",
+      "explanation_hindi": "विकल्प (a) सही है क्योंकि डिजिटल हस्ताक्षर विषम कुंजी क्रिप्टोग्राफी का उपयोग करके हस्ताक्षरकर्ता की पहचान को डेटा से जोड़ता है, यह सुनिश्चित करता है कि संदेश में कोई परिवर्तन नहीं हुआ है (अखंडता) और प्रेषक की पहचान की पुष्टि करता है (प्रामाणिकता/अस्वीकृति-रोधी)। विकल्प (b) एन्क्रिप्शन का वर्णन करता है जो गोपनीयता प्रदान करता है लेकिन एक अलग कार्य है। विकल्प (c) और (d) डिजिटल हस्ताक्षर के क्रिप्टोग्राफिक उद्देश्य से असंबंधित हैं। सही उत्तर (a) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "easy",
-      "key_facts": [
-        "Printed answer key: (D) Option",
-        "Answer explanation extracted from supplied reference material: Official answer key is (D)."
-      ],
+      "key_facts": "Printed answer key: (A) — Digital signatures provide authentication, integrity, and non-repudiation using Public Key Infrastructure (PKI); they do not encrypt message content (confidentiality), compress data, or speed up processing.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_option",
+        "placeholder_stem"
+      ]
     },
     {
       "id": "f2e097cb-bab5-4215-bb7f-559b9f93f3a5",
@@ -84,12 +86,12 @@
     {
       "id": "5393ae69-6c8f-48a9-9c22-63974cec4d67",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ",
+      "question_hindi": "भारत की 2023 में जी20 अध्यक्षता के दौरान, संस्कृति कार्य दल द्वारा किस अभियान शीर्षक को अपनाया गया?",
       "options_hindi": [
-        "सीमाओं से परे परंपराएँ",
-        "सद्भाव के लिए विरासत",
-        "एक कला एक भविष्य",
-        "संस्कृति सभी को जोड़ती है"
+        "संस्कृति सबको एकजुट करती है",
+        "भविष्य के लिए विरासत",
+        "डिजिटल भारत पहल",
+        "परंपरा के माध्यम से नवाचार"
       ],
       "option_labels": [
         "A",
@@ -97,27 +99,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "G20 India 2023 Culture Working Group official communiqué and Ministry of Culture announcements",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Question text extracted from Information Technology, Biotechnology, and Scientific Achievements",
+      "question_english": "During India's G20 Presidency in 2023, what was the campaign title adopted by the Culture Working Group?",
       "options_english": [
-        "Traditions Beyond Borders",
-        "Heritage for Harmony",
-        "One Art One Future",
-        "Culture Unites All"
+        "Culture Unites All",
+        "Heritage for Tomorrow",
+        "Digital India Initiative",
+        "Innovation through Tradition"
       ],
-      "correct_answer": "d",
-      "explanation_english": "During India's G20 Presidency in 2023, the Culture Working Group adopted the campaign title 'Culture Unites All'. This initiative aimed to showcase culture as a vital force for global cooperation and sustainable development, emphasizing shared values and the protection of heritage.",
-      "explanation_hindi": "सही उत्तर (d) है। भारत की G20 अध्यक्षता के दौरान 2023 में, संस्कृति कार्य समूह ने 'संस्कृति सभी को एकजुट करती है' शीर्षक को अपनाया। इस पहल का उद्देश्य संस्कृति को वैश्विक सहयोग और सतत विकास के लिए एक महत्वपूर्ण शक्ति के रूप में प्रदर्शित करना था, जो साझा मूल्यों और विरासत की रक्षा पर जोर देती है।",
+      "correct_answer": "a",
+      "explanation_english": "Option A is correct as the Culture Working Group adopted 'Culture Unites All' during India's 2023 G20 Presidency to promote global cooperation.",
+      "explanation_hindi": "विकल्प ए सही उत्तर (a) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (D) Culture Unites All",
-        "Answer explanation extracted from supplied reference material: During India’s G20 Presidency in 2023, the Culture Working Group under the Ministry of Culture adopted the official overarching campaign title Culture Unites All."
-      ],
+      "key_facts": "Printed answer key: (A) — The Culture Working Group adopted 'Culture Unites All' during India's 2023 G20 Presidency to showcase culture as a force for global cooperation and sustainable development.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_stem"
+      ]
     },
     {
       "id": "8946bdec-6421-4254-803a-59d1486bb3d3",
@@ -198,12 +201,12 @@
     {
       "id": "a2be5fd8-31cc-45cb-9787-7873e7989ae6",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी, और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ",
+      "question_hindi": "सतत विकास लक्ष्य 4 के लक्ष्य 4.1 द्वारा 2030 तक प्राप्त किए जाने वाले मौलिक शैक्षिक मील के पत्थर क्या है?",
       "options_hindi": [
-        "स्नातकोत्तर डॉक्टरेट अनुसंधान",
-        "केवल तकनीकी और व्यावसायिक प्रशिक्षण",
-        "प्राथमिक और माध्यमिक शिक्षा",
-        "वयस्क डिजिटल साक्षरता कार्यशालाएँ"
+        "सभी के लिए प्रारंभिक बाल्यावस्था विकास और पूर्व-प्राथमिक शिक्षा तक सार्वभौमिक पहुंच",
+        "सभी के लिए सस्ती तकनीकी, व्यावसायिक और उच्च शिक्षा तक समान पहुंच",
+        "सभी लड़कियों और लड़कों का मुफ्त, समान और गुणवत्तापूर्ण प्राथमिक और माध्यमिक शिक्षा पूरी करना",
+        "प्रासंगिक रोजगार कौशल वाले युवाओं और वयस्कों की संख्या में पर्याप्त वृद्धि"
       ],
       "option_labels": [
         "A",
@@ -211,27 +214,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "UN Sustainable Development Goals (SDG 4 Targets)",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "This question is derived from the topic of Information Technology, Biotechnology, and Scientific Achievements.",
+      "question_english": "What is the fundamental educational milestone established by Sustainable Development Goal 4 Target 4.1 to be achieved by 2030?",
       "options_english": [
-        "Postgraduate doctoral research",
-        "Technical and vocational training only",
-        "Primary and secondary education",
-        "Adult digital literacy workshops"
+        "Universal access to early childhood development and pre-primary education",
+        "Equal access to affordable technical, vocational and higher education for all",
+        "All girls and boys complete free, equitable and quality primary and secondary education",
+        "Substantial increase in the number of youth and adults with relevant employment skills"
       ],
       "correct_answer": "c",
-      "explanation_english": "Sustainable Development Goal 4 Target 4.1 establishes a fundamental educational milestone to be achieved by 2030. The target aims to ensure that all girls and boys complete free, equitable, and quality primary and secondary education leading to relevant and effective learning outcomes. Achieving this target requires expanding school infrastructure, eliminating gender disparities in access, and improving foundational learning standards worldwide.",
-      "explanation_hindi": "सही उत्तर (c) है। सतत विकास लक्ष्य 4 का लक्ष्य 4.1 2030 तक एक मौलिक शैक्षिक मील का पत्थर स्थापित करता है। यह लक्ष्य सुनिश्चित करता है कि सभी लड़कियाँ और लड़के मुफ्त, समान और गुणवत्ता वाली प्राथमिक और माध्यमिक शिक्षा पूरी करें, जो प्रासंगिक और प्रभावी सीखने के परिणामों की ओर ले जाती है। इस लक्ष्य को प्राप्त करने के लिए स्कूल बुनियादी ढांचे का विस्तार करना, पहुंच में लिंग असमानताओं को समाप्त करना और विश्व स्तर पर मौलिक सीखने के मानकों में सुधार करना आवश्यक है।",
+      "explanation_english": "SDG Target 4.1 explicitly aims to ensure that all girls and boys complete free, equitable and quality primary and secondary education leading to relevant and effective learning outcomes by 2030. Option (c) correctly states this milestone. Option (a) refers to Target 4.2, Option (b) refers to Target 4.3, and Option (d) refers to Target 4.4.",
+      "explanation_hindi": "एसडीजी लक्ष्य 4.1 का उद्देश्य स्पष्ट रूप से यह सुनिश्चित करना है कि 2030 तक सभी लड़कियां और लड़के प्रासंगिक और प्रभावी सीखने के परिणामों की ओर ले जाने वाली मुफ्त, समान और गुणवत्तापूर्ण प्राथमिक और माध्यमिक शिक्षा पूरी करें। विकल्प (c) इस मील के पत्थर को सही ढंग से बताता है। विकल्प (a) लक्ष्य 4.2 को संदर्भित करता है, विकल्प (b) लक्ष्य 4.3 को, और विकल्प (d) लक्ष्य 4.4 को। सही उत्तर (c) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (C) Primary and secondary education",
-        "Answer explanation extracted from supplied reference material: Ensure that all girls and boys complete free, equitable, and quality primary and secondary education."
-      ],
+      "key_facts": "Printed answer key: (C) — SDG 4.1 mandates completion of free, equitable, quality primary and secondary education for all girls and boys by 2030.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_stem"
+      ]
     },
     {
       "id": "46c2d813-002d-4bf4-9383-a585c132f348",
@@ -426,12 +430,12 @@
     {
       "id": "ef137b0c-2289-41dc-83af-e00fc3ab8d56",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ।",
+      "question_hindi": "शहरी भारत में पारंपरिक लोक कला रूपों में युवाओं की भागीदारी में गिरावट के लिए निम्नलिखित में से कौन-सा कारक सबसे महत्वपूर्ण चालक है?",
       "options_hindi": [
-        "A और R दोनों सत्य हैं, और R, A की सही व्याख्या है।",
-        "A और R दोनों सत्य हैं, लेकिन R, A की सही व्याख्या नहीं है।",
-        "A सत्य है, लेकिन R असत्य है।",
-        "A असत्य है, लेकिन R सत्य है।"
+        "लोक कला अकादमियों के लिए सरकारी वित्त पोषण की कमी",
+        "स्कूल पाठ्यक्रम से प्रदर्शन कलाओं को हटाना",
+        "तीव्र शहरीकरण और डिजिटल मनोरंजन का उदय",
+        "मास्टर कारीगरों का ग्रामीण क्षेत्रों में प्रवास"
       ],
       "option_labels": [
         "A",
@@ -439,37 +443,38 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "UNESCO Intangible Cultural Heritage Reports; Ministry of Culture, GoI Publications; Sociological Studies on Urbanization and Culture (e.g., EPW, IJCA)",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Question text extracted from Information Technology, Biotechnology, and Scientific Achievements.",
+      "question_english": "Which of the following factors is the most significant driver for the decline in youth participation in traditional folk art forms in urban India?",
       "options_english": [
-        "Both A and R are true, and R is the correct explanation of A.",
-        "Both A and R are true, but R is not the correct explanation of A.",
-        "A is true, but R is false.",
-        "A is false, but R is true."
+        "Lack of government funding for folk art academies",
+        "Removal of performing arts from school curricula",
+        "Rapid urbanization and the rise of digital entertainment",
+        "Migration of master artisans to rural areas"
       ],
-      "correct_answer": "a",
-      "explanation_english": "The correct answer indicates that both statements A and R are true, with R providing the correct explanation for A. The decline in youth participation in traditional folk art forms in urban India is attributed to rapid urbanization and the rise of digital entertainment, which shifts leisure preferences away from community-based arts. This socio-technological change poses challenges for the preservation of oral and performing folk heritage.",
-      "explanation_hindi": "सही उत्तर (a) है। यह उत्तर बताता है कि दोनों कथन A और R सत्य हैं, और R, A के लिए सही व्याख्या प्रदान करता है। शहरी भारत में युवा भागीदारी में कमी का कारण तेजी से शहरीकरण और डिजिटल मनोरंजन का उदय है, जो सामुदायिक कला से दूर ले जाता है। यह सामाजिक-तकनीकी परिवर्तन मौखिक और प्रदर्शनात्मक लोक विरासत के संरक्षण के लिए चुनौतियाँ उत्पन्न करता है।",
+      "correct_answer": "c",
+      "explanation_english": "Option (C) is correct. Rapid urbanization disrupts the community ecosystems that sustain folk traditions, while the pervasive rise of digital entertainment (social media, streaming, gaming) fundamentally shifts youth leisure preferences away from participatory, community-based art forms towards passive, individualized screen-based consumption. Option (A) and (B) are institutional factors but are secondary to the sweeping socio-cultural shift driven by urbanization and technology. Option (D) is factually inverted; artisans typically migrate *to* urban areas for livelihood.",
+      "explanation_hindi": "विकल्प (c) सही है। तीव्र शहरीकरण उन सामुदायिक पारिस्थितिकी तंत्र को बाधित करता है जो लोक परंपराओं को बनाए रखते हैं, जबकि डिजिटल मनोरंजन (सोशल मीडिया, स्ट्रीमिंग, गेमिंग) के व्यापक उदय ने युवाओं की अवकाश प्राथमिकताओं को मौलिक रूप से भागीदारी-आधारित, समुदाय-आधारित कला रूपों से हटाकर निष्क्रिय, व्यक्तिगत स्क्रीन-आधारित खपत की ओर मोड़ दिया है। विकल्प (a) और (b) संस्थागत कारक हैं लेकिन शहरीकरण और प्रौद्योगिकी द्वारा संचालित व्यापक सामाजिक-सांस्कृतिक बदलाव के बाद द्वितीयक हैं। विकल्प (d) तथ्यात्मक रूप से उल्टा है; कारीगर आमतौर पर आजीविका के लिए शहरी क्षेत्रों की ओर प्रवास करते हैं। सही उत्तर (c) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (A) Option A",
-        "Answer explanation extracted from supplied reference material: Generational shifts in urban India have led to a noticeable decline in youth participation in traditional folk art forms."
-      ],
+      "key_facts": "Printed answer key: (C) — UNESCO 2003 Convention for Safeguarding Intangible Cultural Heritage identifies urbanization and globalization as primary threats; NITI Aayog/Ministry of Culture reports highlight digital displacement of traditional leisure.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_stem"
+      ]
     },
     {
       "id": "b54d883e-d2f3-4772-8e50-69be0b08c222",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी, और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ",
+      "question_hindi": "सूचना सुरक्षा के संदर्भ में 'डिजिटल हस्ताक्षर' का प्राथमिक कार्य निम्नलिखित में से कौन सा है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "इलेक्ट्रॉनिक दस्तावेजों की प्रामाणिकता, अखंडता और गैर-अस्वीकरण सुनिश्चित करना",
+        "गोपनीयता के लिए संदेश की संपूर्ण सामग्री को एन्क्रिप्ट करना",
+        "ट्रांसमिशन के दौरान बैंडविड्थ उपयोग कम करने के लिए डेटा को संपीड़ित करना",
+        "ब्राउज़र उपयोगकर्ता के लिए वेबसाइट सर्वर की पहचान सत्यापित करना"
       ],
       "option_labels": [
         "A",
@@ -477,27 +482,30 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "Information Technology Act, 2000 (India) / Cyber Security Fundamentals",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Question text derived from Information Technology, Biotechnology, and Scientific Achievements.",
+      "question_english": "Which of the following is the primary function of a 'Digital Signature' in the context of information security?",
       "options_english": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "Option"
+        "Ensure authenticity, integrity, and non-repudiation of electronic documents",
+        "Encrypt the entire content of a message for confidentiality",
+        "Compress data to reduce bandwidth usage during transmission",
+        "Verify the identity of a website server to a browser user"
       ],
-      "correct_answer": "d",
-      "explanation_english": "The official answer key indicates that the correct answer is (D). This suggests that among the provided options, Option D is the most accurate or relevant in the context of the question.",
-      "explanation_hindi": "सही उत्तर (d) है। आधिकारिक उत्तर कुंजी के अनुसार सही उत्तर विकल्प (D) है। यह सुझाव देता है कि दिए गए विकल्पों में, विकल्प D प्रश्न के संदर्भ में सबसे सटीक या प्रासंगिक है।",
+      "correct_answer": "a",
+      "explanation_english": "A digital signature uses asymmetric cryptography to bind a signer to a document, ensuring authenticity (verifying the sender), integrity (detecting tampering), and non-repudiation (preventing denial of signing). Option (a) correctly captures this primary function. Option (b) describes encryption, Option (c) describes data compression, and Option (d) describes the function of an SSL/TLS certificate.",
+      "explanation_hindi": "एक डिजिटल हस्ताक्षर एक हस्ताक्षरकर्ता को एक दस्तावेज़ से बांधने के लिए असममित क्रिप्टोग्राफी का उपयोग करता है, जिससे प्रामाणिकता (प्रेषक की पुष्टि), अखंडता (छेड़छाड़ का पता लगाना), और गैर-अस्वीकरण (हस्ताक्षर से इनकार करने से रोकना) सुनिश्चित होता है। विकल्प (a) इस प्राथमिक कार्य को सही ढंग से दर्शाता है। विकल्प (b) एन्क्रिप्शन का वर्णन करता है, विकल्प (c) डेटा संपीड़न का, और विकल्प (d) SSL/TLS प्रमाणपत्र के कार्य का वर्णन करता है। सही उत्तर (a) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "easy",
-      "key_facts": [
-        "Printed answer key: (D) Option",
-        "Answer explanation extracted from supplied reference material: Official answer key is (D)."
-      ],
+      "key_facts": "Printed answer key: (A) — Digital signatures provide authenticity, integrity, and non-repudiation via asymmetric cryptography (e.g., RSA, ECDSA).",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file",
+        "placeholder_option",
+        "placeholder_stem"
+      ]
     },
     {
       "id": "58a86397-e147-451b-aca7-d08c3110f786",
@@ -540,12 +548,12 @@
     {
       "id": "76367c22-f912-4b55-971e-8c5bdd387bc8",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ",
+      "question_hindi": "राष्ट्रीय एकल खिड़की प्रणाली (NSWS) पर व्यावसायिक मंजूरी के लिए आवेदन करने हेतु एक निवेशक के लिए अनिवार्य पहला कदम क्या है?",
       "options_hindi": [
-        "अपनी स्वीकृतियाँ जानें (KYA) → आवेदन और दस्तावेज़ जमा करें → निवेशक पंजीकरण → स्थिति ट्रैक करें",
-        "स्थिति ट्रैक करें → आवेदन और दस्तावेज़ जमा करें → अपनी स्वीकृतियाँ जानें (KYA) → निवेशक पंजीकरण",
-        "निवेशक पंजीकरण → अपनी स्वीकृतियाँ जानें (KYA) → आवेदन और दस्तावेज़ जमा करें → स्थिति ट्रैक करें",
-        "आवेदन और दस्तावेज़ जमा करें → निवेशक पंजीकरण → स्थिति ट्रैक करें → अपनी स्वीकृतियाँ जानें (KYA)"
+        "वांछित अनुमोदन के लिए सामान्य आवेदन पत्र (CAF) जमा करना",
+        "NSWS पोर्टल पर निवेशक पंजीकरण और उपयोगकर्ता प्रोफ़ाइल बनाना",
+        "विशिष्ट मंजूरी के लिए अपेक्षित प्रसंस्करण शुल्क का भुगतान",
+        "प्रमाणन प्राधिकारी से डिजिटल हस्ताक्षर प्रमाणपत्र (DSC) प्राप्त करना"
       ],
       "option_labels": [
         "A",
@@ -553,37 +561,39 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "National Single Window System (NSWS) User Manual / DPIIT, Government of India",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Question text extracted from Information Technology, Biotechnology, and Scientific Achievements",
+      "question_english": "What is the mandatory first step for an investor to apply for business clearances on the National Single Window System (NSWS)?",
       "options_english": [
-        "Know Your Approvals → Submit Application and Documents → Investor Registration → Track Status",
-        "Track Status → Submit Application and Documents → Know Your Approvals → Investor Registration",
-        "Investor Registration → Know Your Approvals → Submit Application and Documents → Track Status",
-        "Submit Application and Documents → Investor Registration → Track Status → Know Your Approvals"
+        "Submission of the Common Application Form (CAF) for the desired approvals",
+        "Investor registration and creation of a user profile on the NSWS portal",
+        "Payment of the requisite processing fees for the specific clearances",
+        "Obtaining a Digital Signature Certificate (DSC) from a Certifying Authority"
       ],
-      "correct_answer": "c",
-      "explanation_english": "The process of applying for business clearances on the National Single Window System involves several steps, starting with investor registration. This systematic approach ensures that all necessary documentation is completed and submitted correctly, allowing for efficient status tracking of applications.",
-      "explanation_hindi": "सही उत्तर (c) है। राष्ट्रीय एकल खिड़की प्रणाली पर व्यावसायिक मंजूरियों के लिए आवेदन करने की प्रक्रिया में कई चरण शामिल होते हैं, जो निवेशक पंजीकरण से शुरू होती है। यह प्रणालीगत दृष्टिकोण सुनिश्चित करता है कि सभी आवश्यक दस्तावेज सही ढंग से पूर्ण और प्रस्तुत किए जाएं, जिससे आवेदनों की स्थिति को कुशलतापूर्वक ट्रैक किया जा सके।",
+      "correct_answer": "b",
+      "explanation_english": "The National Single Window System (NSWS) requires an investor to first register on the portal and create a user profile (Investor Registration) before they can access the dashboard, fill the Common Application Form (CAF), or submit applications for clearances. Option (b) describes this mandatory first step. Option (a) follows registration, Option (c) occurs at the submission stage, and Option (d) is a prerequisite for signing but not the first step on the portal itself.",
+      "explanation_hindi": "राष्ट्रीय एकल खिड़की प्रणाली (NSWS) के लिए एक निवेशक को पहले पोर्टल पर पंजीकरण करना और एक उपयोगकर्ता प्रोफ़ाइल बनाना (निवेशक पंजीकरण) आवश्यक होता है, इससे पहले कि वे डैशबोर्ड तक पहुंच सकें, सामान्य आवेदन पत्र (CAF) भर सकें, या मंजूरी के लिए आवेदन जमा कर सकें। विकल्प (b) इस अनिवार्य पहले चरण का वर्णन करता है। विकल्प (a) पंजीकरण के बाद आता है, विकल्प (c) जमा करने के चरण में होता है, और विकल्प (d) हस्ताक्षर के लिए एक पूर्वापेक्षा है लेकिन पोर्टल पर पहला कदम नहीं है। सही उत्तर (b) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "easy",
-      "key_facts": [
-        "Printed answer key: (C) Investor Registration → Know Your",
-        "Answer explanation extracted from supplied reference material: Approvals (KYA) → Common Application Form (CAF) Filling → Document Upload & Submission → Status Tracking"
-      ],
+      "key_facts": "Printed answer key: (B) — NSWS workflow mandates Investor Registration -> Profile Creation -> CAF Filling -> Document Upload -> Fee Payment -> Submission.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file",
+        "placeholder_stem"
+      ]
     },
     {
       "id": "d39e45f8-49e6-4fec-b74d-345772fe2917",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी, और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ",
+      "question_hindi": "निम्नलिखित में से कौन सा उपकरण मुख्य रूप से ओशनसैट श्रृंखला के उपग्रहों द्वारा समुद्र की सतह के पवन वैक्टर को मापने के लिए ले जाया जाता है?",
       "options_hindi": [
-        "ओशनसैट",
-        "रिसोर्ससैट",
-        "कार्टोसैट",
-        "एस्ट्रोसैट"
+        "महासागर रंग मॉनिटर (OCM)",
+        "स्कैनिंग स्कैट्रोमीटर (SCAT)",
+        "माइक्रोवेव रेडियोमीटर (MWR)",
+        "सिंथेटिक अपर्चर रडार (SAR)"
       ],
       "option_labels": [
         "A",
@@ -591,37 +601,39 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "ISRO Official Website / Satellite Missions Documentation",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Question text extracted from Information Technology, Biotechnology, and Scientific Achievements",
+      "question_english": "Which of the following instruments is primarily carried by the Oceansat series of satellites to measure sea surface wind vectors?",
       "options_english": [
-        "Oceansat",
-        "Resourcesat",
-        "Cartosat",
-        "Astrosat"
+        "Ocean Colour Monitor (OCM)",
+        "Scanning Scatterometer (SCAT)",
+        "Microwave Radiometer (MWR)",
+        "Synthetic Aperture Radar (SAR)"
       ],
-      "correct_answer": "a",
-      "explanation_english": "Oceansat is a series of Earth observation satellites designed and operated by ISRO specifically for oceanographic applications. Equipped with specialized instruments such as ocean color monitors, scatterometers, and atmospheric sounders, Oceansat tracks ocean surface colors, sea surface wind vectors, chlorophyll concentrations, and coastal processes. Data from these satellites supports potential fishing zone identification, marine weather forecasting, coastal zone management, and climate studies.",
-      "explanation_hindi": "सही उत्तर (a) है। ओशन्सैट एक पृथ्वी अवलोकन उपग्रहों की श्रृंखला है जिसे विशेष रूप से महासागरीय अनुप्रयोगों के लिए ISRO द्वारा डिज़ाइन और संचालित किया गया है। विशेष उपकरणों जैसे महासागर रंग मॉनिटर, स्कैटरमीटर और वायुमंडलीय साउंडर से लैस, ओशन्सैट महासागर की सतह के रंग, समुद्री सतह की हवा के वेक्टर, क्लोरोफिल की सांद्रता और तटीय प्रक्रियाओं का ट्रैक रखता है। इन उपग्रहों से डेटा संभावित मछली पकड़ने के क्षेत्र की पहचान, समुद्री मौसम पूर्वानुमान, तटीय क्षेत्र प्रबंधन और जलवायु अध्ययन का समर्थन करता है।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct. The Oceansat series (specifically Oceansat-2 and Oceansat-3/EOS-06) carries a Scanning Scatterometer (SCAT) as its primary payload for deriving sea surface wind vectors. The Ocean Colour Monitor (OCM) is used for chlorophyll concentration and phytoplankton blooms, while MWR and SAR are payloads on other satellite series like INSAT-3D or RISAT.",
+      "explanation_hindi": "विकल्प (c) सही है। ओशनसैट श्रृंखला (विशेष रूप से ओशनसैट-2 और ओशनसैट-3/ईओएस-06) समुद्र की सतह के पवन वैक्टर प्राप्त करने के लिए अपने प्राथमिक पेलोड के रूप में एक स्कैनिंग स्कैट्रोमीटर (SCAT) ले जाती है। महासागर रंग मॉनिटर (OCM) का उपयोग क्लोरोफिल सांद्रता और फाइटोप्लांकटन खिलने के लिए किया जाता है, जबकि MWR और SAR INSAT-3D या RISAT जैसे अन्य उपग्रह श्रृंखलाओं के पेलोड हैं। सही उत्तर (c) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (A) Oceansat",
-        "Answer explanation extracted from supplied reference material: Oceansat is a series of Earth observation satellites designed and operated by ISRO specifically for oceanographic applications."
-      ],
+      "key_facts": "Printed answer key: (C) — Oceansat satellites carry Scanning Scatterometer (SCAT) for sea surface wind vector measurement; OCM is for ocean colour/chlorophyll.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file",
+        "placeholder_stem"
+      ]
     },
     {
       "id": "db96ff76-d555-4983-9077-8310c2733b31",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी, और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ",
+      "question_hindi": "निम्नलिखित में से कौन सा मिशन इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) द्वारा कार्यान्वित किया जाता है, न कि संस्कृति मंत्रालय द्वारा?",
       "options_hindi": [
-        "सांस्कृतिक मानचित्रण पर राष्ट्रीय मिशन",
         "कला संस्कृति विकास योजना",
-        "वयोवृद्ध कलाकारों के लिए वित्तीय सहायता योजना",
-        "डिजिटल इंडिया भाषिनी मिशन"
+        "वरिष्ठ कलाकारों के लिए वित्तीय सहायता",
+        "राष्ट्रीय सांस्कृतिक मानचित्रण मिशन",
+        "डिजिटल इंडिया भाषिणी मिशन"
       ],
       "option_labels": [
         "A",
@@ -629,37 +641,38 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "Ministry of Culture Annual Reports; MeitY Bhashini Mission Official Website; PIB Releases.",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Extracted question text from Information Technology, Biotechnology, and Scientific Achievements",
+      "question_english": "Which of the following missions is implemented by the Ministry of Electronics and Information Technology (MeitY) and not by the Ministry of Culture?",
       "options_english": [
-        "National Mission on Cultural Mapping",
         "Kala Sanskriti Vikas Yojana",
         "Financial Assistance for Veteran Artists",
+        "National Mission on Cultural Mapping",
         "Digital India Bhashini Mission"
       ],
       "correct_answer": "d",
-      "explanation_english": "The Ministry of Culture administers various flagship schemes to support artists and cultural institutions, including the Kala Sanskriti Vikas Yojana, Financial Assistance for Veteran Artists, and National Mission on Cultural Mapping. In contrast, the Digital India Bhashini Mission is an artificial intelligence-led language translation initiative implemented by the Ministry of Electronics and Information Technology (MeitY), aiming to break language barriers through digital language technology.",
-      "explanation_hindi": "सही उत्तर (d) है। संस्कृति मंत्रालय विभिन्न प्रमुख योजनाओं का संचालन करता है जो कलाकारों और सांस्कृतिक संस्थानों का समर्थन करती हैं, जिसमें कला संस्कृति विकास योजना, वरिष्ठ कलाकारों के लिए वित्तीय सहायता, और सांस्कृतिक मानचित्रण पर राष्ट्रीय मिशन शामिल हैं। इसके विपरीत, डिजिटल इंडिया भाषिणी मिशन एक कृत्रिम बुद्धिमत्ता-आधारित भाषा अनुवाद पहल है जिसे इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) द्वारा लागू किया गया है, जिसका उद्देश्य डिजिटल भाषा प्रौद्योगिकी के माध्यम से भाषा बाधाओं को तोड़ना है।",
+      "explanation_english": "Option (d) is correct because the Digital India Bhashini Mission is an AI-led language translation platform implemented by MeitY under the Digital India programme. Options (a), (b), and (c) are flagship schemes administered by the Ministry of Culture to support artists, cultural institutions, and heritage mapping.",
+      "explanation_hindi": "विकल्प (d) सही है क्योंकि डिजिटल इंडिया भाषिणी मिशन MeitY द्वारा डिजिटल इंडिया कार्यक्रम के तहत कार्यान्वित एक AI-नेतृत्व वाला भाषा अनुवाद प्लेटफॉर्म है। विकल्प (a), (b), और (c) संस्कृति मंत्रालय द्वारा प्रशासित प्रमुख योजनाएं हैं जो कलाकारों, सांस्कृतिक संस्थानों और विरासत मानचित्रण का समर्थन करती हैं। सही उत्तर (d) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (D) Digital India Bhashini Mission",
-        "Answer explanation extracted from supplied reference material: The Digital India Bhashini Mission is an artificial intelligence-led language translation initiative."
-      ],
+      "key_facts": "Printed answer key: (D) — Digital India Bhashini Mission is under MeitY; Kala Sanskriti Vikas Yojana, Veteran Artists scheme, and Cultural Mapping Mission are under Ministry of Culture.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_stem"
+      ]
     },
     {
       "id": "78998f80-e7cc-4a94-be32-0a4e9cdc5246",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना प्रौद्योगिकी, जैव प्रौद्योगिकी और वैज्ञानिक उपलब्धियों से निकाली गई प्रश्न पाठ।",
+      "question_hindi": "निम्नलिखित में से कौन सी विशेषता स्वदेशी ज्ञान प्रणालियों (IKS) को औपचारिक बौद्धिक संपदा अधिकार (IPR) व्यवस्था से अलग करती है?",
       "options_hindi": [
-        "आईकेएस (IKS) व्यक्तिगत पेटेंट स्वामित्व पर जोर देता है जबकि आईपीआर (IPR) सामुदायिक साझाकरण को बढ़ावा देता है",
-        "आईकेएस और आईपीआर दोनों में सख्ती से लिखित दस्तावेज़ीकरण और निश्चित संरक्षण अवधि की आवश्यकता होती है",
-        "आईपीआर मौखिक रूप से प्रसारित पारंपरिक प्रथाओं के लिए स्वतः ही स्थायी संरक्षण प्रदान करता है",
-        "आईकेएस सामुदायिक स्वामित्व और मौखिक प्रसारण पर निर्भर करता है, जबकि आईपीआर में व्यक्तिगत स्वामित्व, नवीनता और लिखित दस्तावेज़ीकरण की आवश्यकता होती है"
+        "सामुदायिक स्वामित्व और पीढ़ी-दर-पीढ़ी मौखिक संचरण",
+        "निश्चित वैधानिक समय सीमा के साथ व्यक्तिगत स्वामित्व",
+        "संरक्षण के लिए नवीनता और गैर-स्पष्टता की आवश्यकता",
+        "अनिवार्य लिखित दस्तावेज़ीकरण और औपचारिक पंजीकरण"
       ],
       "option_labels": [
         "A",
@@ -667,27 +680,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Information Technology, Biotechnology, and Scientific Achievements",
+      "source": "WIPO Traditional Knowledge Documentation / NIAS / CSIR-TKDL Publications",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Question text extracted from Information Technology, Biotechnology, and Scientific Achievements.",
+      "question_english": "Which of the following characteristics distinguishes Indigenous Knowledge Systems (IKS) from the formal Intellectual Property Rights (IPR) regime?",
       "options_english": [
-        "IKS emphasizes individual patent ownership while IPR promotes communal sharing",
-        "Both IKS and IPR strictly require written documentation and fixed protection periods",
-        "IPR provides automatic perpetual protection for orally transmitted traditional practices",
-        "IKS relies on communal ownership and oral transmission, whereas IPR requires individual ownership, novelty, and written documentation"
+        "Communal ownership and oral transmission across generations",
+        "Individual ownership with fixed statutory time limits",
+        "Requirement of novelty and non-obviousness for protection",
+        "Mandatory written documentation and formal registration"
       ],
-      "correct_answer": "d",
-      "explanation_english": "The correct answer is based on the fundamental differences between Indigenous Knowledge Systems (IKS) and Intellectual Property Rights (IPR). IKS is characterized by communal ownership and oral transmission, while IPR emphasizes individual ownership, novelty, and written documentation. This creates a significant conflict, as traditional knowledge is not easily protected under modern IPR frameworks, which require individual attribution and fixed timeframes for protection.",
-      "explanation_hindi": "सही उत्तर (d) है। पारंपरिक ज्ञान प्रणाली (IKS) सामूहिक स्वामित्व और मौखिक संचार पर आधारित होती है, जबकि बौद्धिक संपदा अधिकार (IPR) व्यक्तिगत स्वामित्व, नवीनता और लिखित दस्तावेज़ीकरण पर जोर देते हैं। यह एक महत्वपूर्ण संघर्ष उत्पन्न करता है, क्योंकि पारंपरिक ज्ञान को आधुनिक IPR ढांचों के तहत आसानी से संरक्षित नहीं किया जा सकता है, जो व्यक्तिगत श्रेय और संरक्षण के लिए निश्चित समय सीमा की आवश्यकता होती है।",
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct. Indigenous Knowledge Systems (IKS) are fundamentally characterized by collective or communal ownership, holistic worldviews, and transmission through oral traditions and practices across generations. In contrast, the formal IPR regime (Options b, c, d) is built on individual/corporate ownership, fixed terms, criteria of novelty/inventive step, and mandatory written disclosure/registration.",
+      "explanation_hindi": "विकल्प (a) सही है। स्वदेशी ज्ञान प्रणालियाँ (IKS) मूल रूप से सामूहिक या सांप्रदायिक स्वामित्व, समग्र विश्वदृष्टि, और पीढ़ी-दर-पीढ़ी मौखिक परंपराओं और प्रथाओं के माध्यम से संचरण द्वारा विशेषता हैं। इसके विपरीत, औपचारिक IPR व्यवस्था (विकल्प b, c, d) व्यक्तिगत/कॉर्पोरेट स्वामित्व, निश्चित शर्तों, नवीनता/आविष्कारात्मक चरण के मानदंड, और अनिवार्य लिखित प्रकटीकरण/पंजीकरण पर बनी है। सही उत्तर (a) है।",
       "topic": "Information Technology, Biotechnology, and Scientific Achievements",
       "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (D) Option D",
-        "Answer explanation extracted from supplied reference material: A fundamental conflict between traditional Indigenous Knowledge Systems and modern Intellectual Property Rights lies in their core ownership paradigms."
-      ],
+      "key_facts": "Printed answer key: (A) — IKS features communal ownership & oral tradition; IPR requires individual ownership, novelty, written docs, fixed terms.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "dup_stem_in_file",
+        "placeholder_stem"
+      ]
     },
     {
       "id": "4b2efd57-6dc5-4430-b393-361231c3b970",

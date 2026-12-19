@@ -754,12 +754,12 @@
     {
       "id": "ebca9b70-fc81-437c-b107-c9be62f6de02",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सतत विकास लक्ष्यों और वैश्विक विकास एजेंडे से निकाली गई प्रश्न पाठ",
+      "question_hindi": "पेरिस समझौते के अनुच्छेद 2 के तहत निर्धारित दीर्घकालिक तापमान लक्ष्य क्या है?",
       "options_hindi": [
-        "पूर्व-औद्योगिक स्तरों से 1.0°C ऊपर",
-        "पूर्व-औद्योगिक स्तरों से 2.0°C ऊपर",
-        "पूर्व-औद्योगिक स्तरों से 2.5°C ऊपर",
-        "पूर्व-औद्योगिक स्तरों से 3.0°C ऊपर"
+        "पूर्व-औद्योगिक स्तर से 1.5°C ऊपर तापमान वृद्धि सीमित करना",
+        "पूर्व-औद्योगिक स्तर से 2.0°C ऊपर तापमान वृद्धि सीमित करना",
+        "पूर्व-औद्योगिक स्तर से 2.5°C ऊपर तापमान वृद्धि सीमित करना",
+        "तापमान वृद्धि को 2.0°C से काफी नीचे रखना और इसे 1.5°C तक सीमित करने के प्रयास करना"
       ],
       "option_labels": [
         "A",
@@ -767,27 +767,28 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Sustainable Development Goals and Global Development Agenda",
+      "source": "UNFCCC Paris Agreement Text (2015), Article 2",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "Extracted question text from the Sustainable Development Goals and Global Development Agenda.",
+      "question_english": "What is the long-term temperature goal set by the Paris Agreement under Article 2?",
       "options_english": [
-        "1.0°C above pre-industrial levels",
-        "2.0°C above pre-industrial levels",
-        "2.5°C above pre-industrial levels",
-        "3.0°C above pre-industrial levels"
+        "Limit warming to 1.5°C above pre-industrial levels",
+        "Limit warming to 2.0°C above pre-industrial levels",
+        "Limit warming to well below 2.5°C above pre-industrial levels",
+        "Hold warming well below 2.0°C and pursue efforts to limit it to 1.5°C"
       ],
-      "correct_answer": "b",
-      "explanation_english": "Under Article 2 of the Paris Agreement, participating nations committed to holding the increase in the global average temperature to well below 2.0°C above pre-industrial levels. Furthermore, the agreement calls for pursuing efforts to limit the temperature increase to 1.5°C above pre-industrial levels. Reaching these temperature thresholds requires rapid, deep reductions in global greenhouse gas emissions across all economic sectors.",
-      "explanation_hindi": "सही उत्तर (b) है। पेरिस समझौते के अनुच्छेद 2 के तहत, भाग लेने वाले देशों ने औद्योगिक स्तरों से 2.0°C से नीचे वैश्विक औसत तापमान में वृद्धि को बनाए रखने का संकल्प लिया। इसके अलावा, समझौता 1.5°C तक तापमान वृद्धि को सीमित करने के प्रयासों को आगे बढ़ाने का आह्वान करता है। इन तापमान सीमाओं तक पहुँचने के लिए सभी आर्थिक क्षेत्रों में वैश्विक ग्रीनहाउस गैस उत्सर्जन में तेजी से और गहरे कमी की आवश्यकता है।",
+      "correct_answer": "d",
+      "explanation_english": "Article 2.1(a) of the Paris Agreement explicitly aims to hold the increase in the global average temperature to well below 2°C above pre-industrial levels and to pursue efforts to limit the temperature increase to 1.5°C. Option (d) captures this dual-target formulation accurately, whereas options (a) and (b) state only one part of the goal, and option (c) cites an incorrect threshold.",
+      "explanation_hindi": "पेरिस समझौते का अनुच्छेद 2.1(क) स्पष्ट रूप से वैश्विक औसत तापमान वृद्धि को पूर्व-औद्योगिक स्तर से 2°C से काफी नीचे रखने और तापमान वृद्धि को 1.5°C तक सीमित करने के प्रयास करने का लक्ष्य रखता है। विकल्प (d) इस दोहरे लक्ष्य को सटीक रूप से दर्शाता है, जबकि विकल्प (a) और (b) लक्ष्य का केवल एक भाग बताते हैं, और विकल्प (c) गलत सीमा देता है। सही उत्तर (d) है।",
       "topic": "Sustainable Development Goals and Global Development Agenda",
       "difficulty": "medium",
-      "key_facts": [
-        "Printed answer key: (B) 2.0°C above pre-industrial levels",
-        "Answer explanation extracted from supplied reference material: Paris Agreement aims to limit temperature rise."
-      ],
+      "key_facts": "Printed answer key: (D) — Paris Agreement Art. 2.1(a): 'well below 2°C' and 'pursue efforts to limit to 1.5°C'.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "placeholder_stem"
+      ]
     },
     {
       "id": "f3b1c1b0-5a2e-4e2c-9c9c-7c4c5e4e9e4",

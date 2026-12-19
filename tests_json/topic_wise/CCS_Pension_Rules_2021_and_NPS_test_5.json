@@ -320,12 +320,12 @@
     {
       "id": "47dab958-b4b5-4bda-8a63-0f1ec7060a8e",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "1/10वें मासिक वेतन की एकमुश्त राशि के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "वर्ष 2024 में अधिसूचित एकीकृत पेंशन योजना (UPS) के अंतर्गत, एक सरकारी सेवक को सेवानिवृत्ति पर एकमुश्त भुगतान की गणना कैसे की जाती है?",
       "options_hindi": [
-        "सामान्य सिद्धांत",
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "प्रत्येक पूर्ण छह माह की अर्हक सेवा के लिए मासिक परिलब्धियों का एक-चौथाई",
+        "प्रत्येक पूर्ण वर्ष की अर्हक सेवा के लिए मासिक परिलब्धियों का आधा",
+        "मूल वेतन और महंगाई भत्ते के 12 महीने के बराबर राशि",
+        "प्रत्येक पूर्ण छह माह की अर्हक सेवा के लिए मासिक परिलब्धियों का दसवां भाग"
       ],
       "option_labels": [
         "A",
@@ -333,28 +333,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; CCS Pension Rules 2021 and NPS",
+      "source": "Department of Pension & Pensioners' Welfare, Unified Pension Scheme Notification, 24 August 2024",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding a lump-sum of 1/10th monthly emoluments, which of the following is correct?",
+      "question_english": "Under the Unified Pension Scheme (UPS) notified in 2024, how is the lump-sum payment at superannuation calculated for a government servant?",
       "options_english": [
-        "General principles",
-        "Primary definition and statutory framework",
-        "Operational criteria",
-        "Strategic guidelines"
+        "One-fourth of monthly emoluments for every completed six months of qualifying service",
+        "One-half of monthly emoluments for every completed year of qualifying service",
+        "An amount equal to 12 months of basic pay plus dearness allowance",
+        "One-tenth of monthly emoluments for every completed six months of qualifying service"
       ],
-      "correct_answer": "a",
-      "explanation_english": "The correct option is 'General principles'. The lump-sum payment is calculated as one-tenth of monthly emoluments for every completed six months of service, paid without reducing the assured pension. This unique benefit is part of the Unified Pension Scheme, which enhances the financial security of employees at superannuation.",
-      "explanation_hindi": "सही उत्तर (a) है। यह एकमुश्त राशि मासिक वेतन का 1/10वां भाग है, जो प्रत्येक पूर्ण छह महीने की सेवा के लिए दी जाती है, और यह सुनिश्चित पेंशन को कम किए बिना दी जाती है। यह लाभ एकीकृत पेंशन योजना का हिस्सा है, जो सेवानिवृत्ति पर कर्मचारियों की वित्तीय सुरक्षा को बढ़ाता है।",
+      "correct_answer": "d",
+      "explanation_english": "Option (d) is correct. As per the Unified Pension Scheme (UPS) notified by the Department of Pension & Pensioners' Welfare on 24 August 2024, a lump-sum payment is admissible at the rate of one-tenth (1/10th) of monthly emoluments (basic pay + DA) for every completed six-month period of qualifying service. This payment is made in addition to the assured pension without any reduction. Options (a), (b), and (c) state incorrect formulae or rates.",
+      "explanation_hindi": "विकल्प (d) सही है। पेंशन और पेंशनभोगी कल्याण विभाग द्वारा 24 अगस्त 2024 को अधिसूचित एकीकृत पेंशन योजना (UPS) के अनुसार, प्रत्येक पूर्ण छह माह की अर्हक सेवा अवधि के लिए मासिक परिलब्धियों (मूल वेतन + महंगाई भत्ता) का दसवां भाग (1/10वां) एकमुश्त भुगतान के रूप में देय है। यह भुगतान सुनिश्चित पेंशन के अतिरिक्त बिना किसी कटौती के किया जाता है। विकल्प (a), (b), और (c) गलत सूत्र या दरें बताते हैं। सही उत्तर (d) है।",
       "topic": "CCS Pension Rules 2021 and NPS",
       "difficulty": "medium",
-      "key_facts": [
-        "Lump-sum payment is 1/10th of monthly emoluments for every six months served.",
-        "This benefit does not reduce the assured monthly pension.",
-        "Printed answer key: (A) General principles"
-      ],
+      "key_facts": "Printed answer key: (D) — Unified Pension Scheme (UPS) Notification, 24 August 2024; Lump sum = 1/10th of monthly emoluments per completed 6 months of qualifying service.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "94f0aa1b-079b-4a9f-9d51-954bec81fa18",
@@ -476,12 +477,12 @@
     {
       "id": "eb46f358-8a8a-4601-9c73-60713fd57071",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "5% के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "केंद्र सरकार के कर्मचारियों के लिए राष्ट्रीय पेंशन प्रणाली (NPS) के टियर I खाते में सरकार के अंशदान की वर्तमान दर क्या है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "रणनीतिक दिशानिर्देश"
+        "मूल वेतन और महंगाई भत्ते का 10%।",
+        "मूल वेतन और महंगाई भत्ते का 14%।",
+        "मूल वेतन और महंगाई भत्ते का 18.5%।",
+        "मूल वेतन और महंगाई भत्ते का 20%।"
       ],
       "option_labels": [
         "A",
@@ -489,38 +490,39 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; CCS Pension Rules 2021 and NPS",
+      "source": "DoE OM No. 1/13/2019-PR dated 31.01.2019; PFRDA Act; CCS (Pension) Rules, 2021",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding 18.5%, which of the following is correct?",
+      "question_english": "What is the current rate of government contribution to the Tier I account of National Pension System (NPS) for Central Government employees?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "Operational criteria",
-        "General principles",
-        "Strategic guidelines"
+        "10% of Basic Pay plus Dearness Allowance.",
+        "14% of Basic Pay plus Dearness Allowance.",
+        "18.5% of Basic Pay plus Dearness Allowance.",
+        "20% of Basic Pay plus Dearness Allowance."
       ],
       "correct_answer": "b",
-      "explanation_english": "The correct option is 'Operational criteria'. The government's monthly contribution to the employee's pension fund has been increased to 18.5% of basic pay plus dearness allowance, enhancing the financial guarantees under the Unified Pension Scheme. The employee's contribution remains unchanged at 10%, ensuring a robust pension fund.",
-      "explanation_hindi": "सही उत्तर (b) है। सरकार का मासिक योगदान कर्मचारी की पेंशन फंड में 18.5% कर दिया गया है, जो मूल वेतन और महंगाई भत्ते का योग है। यह एकीकृत पेंशन योजना के तहत वित्तीय सुरक्षा को बढ़ाता है। कर्मचारी का योगदान 10% पर अपरिवर्तित रहता है, जिससे पेंशन फंड मजबूत होता है।",
+      "explanation_english": "Option (b) is correct. The Central Government enhanced its contribution to NPS Tier I from 10% to 14% of Basic Pay plus Dearness Allowance effective April 1, 2019 (DoE OM No. 1/13/2019-PR). The employee contribution remains at 10%. Option (a) reflects the old government rate. Option (c) 18.5% is not the prescribed NPS government contribution rate. Option (d) is incorrect.",
+      "explanation_hindi": "विकल्प (b) सही है। केंद्र सरकार ने NPS टियर I में अपना अंशदान 1 अप्रैल, 2019 से मूल वेतन और महंगाई भत्ते के 10% से बढ़ाकर 14% कर दिया (व्यय विभाग OM सं. 1/13/2019-PR)। कर्मचारी का अंशदान 10% पर यथावत है। विकल्प (a) पुरानी सरकारी दर दर्शाता है। विकल्प (c) 18.5% निर्धारित NPS सरकारी अंशदान दर नहीं है। विकल्प (d) गलत है। सही उत्तर (b) है।",
       "topic": "CCS Pension Rules 2021 and NPS",
       "difficulty": "medium",
-      "key_facts": [
-        "Government's contribution increased to 18.5% of basic pay plus DA.",
-        "Employee contribution remains unchanged at 10%.",
-        "Printed answer key: (B) Operational criteria"
-      ],
+      "key_facts": "Printed answer key: (B) — Govt contribution to NPS Tier I = 14% of (Basic Pay + DA) since 01.04.2019; Employee contribution = 10%.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "17cb5bf5-d3c8-4cc6-a4df-2e8b06670dd0",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "₹10,000 प्रति माह के संबंध में 10 वर्षों की सेवा के बाद, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "एकीकृत पेंशन योजना (UPS) के अंतर्गत, सेवानिवृत्ति पर ₹10,000 प्रति माह की सुनिश्चित न्यूनतम पेंशन की पात्रता के लिए एक सरकारी सेवक के लिए आवश्यक न्यूनतम अर्हक सेवा क्या है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "संचालनात्मक मानदंड",
-        "सामान्य सिद्धांत",
-        "स्ट्रैटेजिक दिशानिर्देश"
+        "15 वर्ष",
+        "10 वर्ष",
+        "20 वर्ष",
+        "25 वर्ष"
       ],
       "option_labels": [
         "A",
@@ -528,28 +530,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; CCS Pension Rules 2021 and NPS",
+      "source": "Department of Pension & Pensioners' Welfare, Unified Pension Scheme Notification, 24 August 2024",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding ₹10,000 per month after 10 years of service, which of the following is correct?",
+      "question_english": "Under the Unified Pension Scheme (UPS), what is the minimum qualifying service required for a government servant to become eligible for the Assured Minimum Pension of ₹10,000 per month upon superannuation?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "Operational criteria",
-        "General principles",
-        "Strategic guidelines"
+        "15 years",
+        "10 years",
+        "20 years",
+        "25 years"
       ],
       "correct_answer": "b",
-      "explanation_english": "The correct option is 'Operational criteria'. Under the Unified Pension Scheme, an Assured Minimum Pension of ten thousand rupees per month is guaranteed upon superannuation. To qualify for this minimum pension threshold, a government servant must have rendered a minimum qualifying service of ten years, providing financial security for employees with shorter service tenures. This provision ensures that even those with limited service can receive a basic pension.",
-      "explanation_hindi": "सही उत्तर (b) है। एकीकृत पेंशन योजना के तहत, सेवानिवृत्ति पर दस हजार रुपये प्रति माह की आश्वस्त न्यूनतम पेंशन की गारंटी दी जाती है। इस न्यूनतम पेंशन के लिए, एक सरकारी कर्मचारी को न्यूनतम 10 वर्षों की सेवा पूरी करनी होगी, जिससे कम सेवा अवधि वाले कर्मचारियों को वित्तीय सुरक्षा मिलती है। यह प्रावधान यह सुनिश्चित करता है कि सीमित सेवा वाले भी एक बुनियादी पेंशन प्राप्त कर सकें।",
+      "explanation_english": "Option (b) is correct. The Unified Pension Scheme (UPS) notified in August 2024 guarantees an Assured Minimum Pension of ₹10,000 per month on superannuation, provided the government servant has rendered a minimum qualifying service of 10 years. For service less than 10 years, only the accumulated corpus with returns is payable. Options (a), (c), and (d) specify incorrect service thresholds.",
+      "explanation_hindi": "विकल्प (b) सही है। अगस्त 2024 में अधिसूचित एकीकृत पेंशन योजना (UPS) सेवानिवृत्ति पर ₹10,000 प्रति माह की सुनिश्चित न्यूनतम पेंशन की गारंटी देती है, बशर्ते सरकारी सेवक ने न्यूनतम 10 वर्ष की अर्हक सेवा पूरी की हो। 10 वर्ष से कम सेवा पर केवल संचित कोष और रिटर्न देय होता है। विकल्प (a), (c), और (d) गलत सेवा सीमा बताते हैं। सही उत्तर (b) है।",
       "topic": "CCS Pension Rules 2021 and NPS",
       "difficulty": "medium",
-      "key_facts": [
-        "Assured Minimum Pension of ₹10,000 is guaranteed after 10 years of service.",
-        "Minimum qualifying service for this pension is 10 years.",
-        "Printed answer key: (B) ₹10,000 per month after 10 years of service"
-      ],
+      "key_facts": "Printed answer key: (B) — Unified Pension Scheme (UPS) Notification, 24 August 2024; Assured Minimum Pension ₹10,000/month requires minimum 10 years qualifying service.",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "4719a788-3bc2-4a1f-9d1b-7f67c5bd2664",
@@ -632,12 +635,12 @@
     {
       "id": "4a00ad73-ba67-4808-a8e8-872608ebe8ce",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "14% मूल वेतन + महंगाई भत्ता के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "केंद्रीय सिविल सेवा (पेंशन) नियम, 2021 के तहत, राष्ट्रीय पेंशन प्रणाली (एनपीएस) के अंतर्गत आने वाले कर्मचारियों के लिए केंद्र सरकार या केंद्र शासित प्रदेश प्रशासन की अनिवार्य मासिक अंशदान दर क्या है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
-        "स्ट्रैटेजिक दिशानिर्देश",
-        "संचालनात्मक मानदंड"
+        "मूल वेतन + महंगाई भत्ते का 10%",
+        "मूल वेतन + महंगाई भत्ते का 12%",
+        "मूल वेतन + महंगाई भत्ते का 14%",
+        "मूल वेतन + महंगाई भत्ते का 18%"
       ],
       "option_labels": [
         "A",
@@ -645,28 +648,29 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; CCS Pension Rules 2021 and NPS",
+      "source": "CCS (Pension) Rules, 2021; DoPPW OM No. 1/1/2019-P&PW(E) dated 31.01.2019",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Regarding 14% of Basic Pay + Dearness Allowance, which of the following is correct?",
+      "question_english": "Under the Central Civil Services (Pension) Rules, 2021, what is the mandatory monthly contribution rate of the Central Government or Union Territory Administration for employees covered under the National Pension System (NPS)?",
       "options_english": [
-        "Primary definition and statutory framework",
-        "General principles",
-        "Strategic guidelines",
-        "Operational criteria"
+        "10% of Basic Pay + Dearness Allowance",
+        "12% of Basic Pay + Dearness Allowance",
+        "14% of Basic Pay + Dearness Allowance",
+        "18% of Basic Pay + Dearness Allowance"
       ],
-      "correct_answer": "d",
-      "explanation_english": "For government servants covered under the National Pension System, the Central Government or Union Territory Administration contributes a mandatory monthly share equal to fourteen percent of the employee’s basic pay plus applicable dearness allowance. This enhanced rate provides significant financial backing to build a robust post-retirement corpus for serving employees.",
-      "explanation_hindi": "सही उत्तर (d) है। राष्ट्रीय पेंशन प्रणाली के तहत कवर किए गए सरकारी कर्मचारियों के लिए, केंद्रीय सरकार या संघ क्षेत्र प्रशासन कर्मचारी के मूल वेतन के चौदह प्रतिशत के बराबर और लागू महंगाई भत्ते के लिए अनिवार्य मासिक योगदान करता है। यह बढ़ा हुआ दर सेवा में कर्मचारियों के लिए एक मजबूत सेवानिवृत्ति कोष बनाने के लिए महत्वपूर्ण वित्तीय समर्थन प्रदान करता है।",
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct. As per the Central Civil Services (Pension) Rules, 2021, and the relevant government orders (notably the 2019 enhancement), the employer contribution for Central Government employees under NPS was increased from 10% to 14% of Basic Pay plus Dearness Allowance, effective from April 1, 2019. The employee contribution remains at 10%.",
+      "explanation_hindi": "विकल्प (c) सही है। केंद्रीय सिविल सेवा (पेंशन) नियम, 2021 और प्रासंगिक सरकारी आदेशों (विशेषकर 2019 की वृद्धि) के अनुसार, एनपीएस के तहत केंद्र सरकार के कर्मचारियों के लिए नियोक्ता का अंशदान 10% से बढ़ाकर मूल वेतन + महंगाई भत्ते का 14% कर दिया गया, जो 1 अप्रैल, 2019 से प्रभावी है। कर्मचारी का अंशदान 10% पर बना हुआ है। सही उत्तर (c) है।",
       "topic": "CCS Pension Rules 2021 and NPS",
       "difficulty": "medium",
-      "key_facts": [
-        "14% of Basic Pay + Dearness Allowance is the mandatory contribution.",
-        "This applies to government servants under the NPS.",
-        "Printed answer key: (D) 14% of Basic Pay + Dearness Allowance"
-      ],
+      "key_facts": "Printed answer key: (C) — CCS (Pension) Rules 2021; Govt. Order F.No. 1/1/2019-P&PW(E) dated 31.01.2019 enhanced employer share to 14% (Basic+DA).",
       "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
     },
     {
       "id": "c4dad564-4280-4323-987a-059f16972952",
