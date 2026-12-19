@@ -8,12 +8,12 @@
     {
       "id": "1fd49299-7efa-4071-a5f5-c912150506b7",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "31. कौन सी स्वचालित कार्यप्रणाली एक विशिष्ट विभाग के पते से आने वाले संदेशों को बिना मैनुअल हस्तक्षेप के सीधे एक निर्दिष्ट उप-फ़ोल्डर में ले जाती है?",
+      "question_hindi": "कौन सी स्वचालित कार्यप्रणाली एक विशिष्ट विभाग के पते से आने वाले संदेशों को बिना मैनुअल हस्तक्षेप के सीधे एक निर्दिष्ट उप-फ़ोल्डर में ले जाती है?",
       "options_hindi": [
-        "इनबॉक्स नियम",
+        "डोमेन व्हाइटलिस्ट नियम",
         "स्वचालित उत्तरदाता नियम",
         "SMTP रिले नियम",
-        "डोमेन व्हाइटलिस्ट नियम"
+        "इनबॉक्स नियम"
       ],
       "option_labels": [
         "A",
@@ -26,21 +26,21 @@
       "language": "bilingual",
       "question_english": "What automated function moves incoming messages from a specific department address directly into a designated sub-folder without manual intervention?",
       "options_english": [
-        "Inbox rule",
+        "Domain Whitelist rule",
         "Auto-responder rule",
         "SMTP Relay rule",
-        "Domain Whitelist rule"
+        "Inbox rule"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Automated inbox rules enable users to manage email organization dynamically based on predefined processing logic. Configuring parameters such as sender domain, subject keywords, or header metadata allows the email client to perform automated actions, including routing messages directly into designated sub-folders. This automated workflow eliminates the need for manual sorting and enhances productivity.",
-      "explanation_hindi": "सही उत्तर (a) है। स्वचालित इनबॉक्स नियम उपयोगकर्ताओं को पूर्व-परिभाषित प्रसंस्करण तर्क के आधार पर ईमेल संगठन को गतिशील रूप से प्रबंधित करने में सक्षम बनाते हैं। प्रेषक डोमेन, विषय कीवर्ड, या हेडर मेटाडेटा जैसे पैरामीटर को कॉन्फ़िगर करना ईमेल क्लाइंट को स्वचालित क्रियाएँ करने की अनुमति देता है, जिसमें संदेशों को सीधे निर्दिष्ट उप-फ़ोल्डरों में रूट करना शामिल है। यह स्वचालित कार्यप्रवाह मैनुअल छंटाई की आवश्यकता को समाप्त करता है और उत्पादकता को बढ़ाता है।",
+      "explanation_hindi": "सही उत्तर (d) है। स्वचालित इनबॉक्स नियम उपयोगकर्ताओं को पूर्व-परिभाषित प्रसंस्करण तर्क के आधार पर ईमेल संगठन को गतिशील रूप से प्रबंधित करने में सक्षम बनाते हैं। प्रेषक डोमेन, विषय कीवर्ड, या हेडर मेटाडेटा जैसे पैरामीटर को कॉन्फ़िगर करना ईमेल क्लाइंट को स्वचालित क्रियाएँ करने की अनुमति देता है, जिसमें संदेशों को सीधे निर्दिष्ट उप-फ़ोल्डरों में रूट करना शामिल है। यह स्वचालित कार्यप्रवाह मैनुअल छंटाई की आवश्यकता को समाप्त करता है और उत्पादकता को बढ़ाता है।",
       "topic": "Online Communication and Collaboration Tools",
       "difficulty": "easy",
       "key_facts": [
         "Automated inbox rules enhance email organization.",
         "Routing messages can be based on sender domain or keywords.",
         "This process improves productivity by reducing manual tasks.",
-        "Printed answer key: (A) Inbox rule"
+        "Printed answer key: (D) Inbox rule"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -50,8 +50,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "आधिकारिक ईमेल पत्राचार शिष्टाचार के लिए निम्नलिखित दिशानिर्देशों पर विचार करें:",
       "options_hindi": [
-        "स्पष्ट, संक्षिप्त, और पेशेवर विषय रेखा का उपयोग करें जो मुख्य विषय को इंगित करती है।",
         "औपचारिक अभिवादन और उपयुक्त पेशेवर पदनामों का उपयोग करें।",
+        "स्पष्ट, संक्षिप्त, और पेशेवर विषय रेखा का उपयोग करें जो मुख्य विषय को इंगित करती है।",
         "उच्च संस्थागत प्राथमिकता को इंगित करने के लिए पूरे संदेश को बड़े अक्षरों में लिखें।",
         "पेशेवर स्वर बनाए रखें और भावनात्मक या अस्पष्ट भाषा से बचें। उपरोक्त में से कौन से कथन सही संस्थागत प्रथाएँ हैं?"
       ],
@@ -66,21 +66,21 @@
       "language": "bilingual",
       "question_english": "Consider the following guidelines for official email correspondence etiquette:",
       "options_english": [
-        "Use a clear, concise, and professional subject line indicating the core topic.",
         "Use formal salutations and appropriate professional designations.",
+        "Use a clear, concise, and professional subject line indicating the core topic.",
         "Write entire message bodies in capital letters to indicate high institutional priority.",
         "Maintain a professional tone and avoid emotive or ambiguous language. Which of the statements given above are correct institutional practices?"
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "Professional institutional correspondence relies on structured communication practices that ensure clarity, authority, and mutual respect. Utilizing concise subject lines, formal salutations, appropriate designations, and neutral language maintains professional standards across administrative channels. Conversely, typing entire messages in block capital letters is considered poor communication etiquette, as it visually represents shouting, impairs readability, and compromises the formal tone required for official communications.",
-      "explanation_hindi": "सही उत्तर (b) है। पेशेवर संस्थागत पत्राचार संरचित संचार प्रथाओं पर निर्भर करता है जो स्पष्टता, प्राधिकरण, और आपसी सम्मान सुनिश्चित करते हैं। संक्षिप्त विषय रेखाओं, औपचारिक अभिवादन, उपयुक्त पदनामों, और तटस्थ भाषा का उपयोग करने से प्रशासनिक चैनलों में पेशेवर मानकों को बनाए रखा जाता है। इसके विपरीत, पूरे संदेशों को बड़े अक्षरों में टाइप करना खराब संचार शिष्टाचार माना जाता है, क्योंकि यह शोर मचाने का दृश्य प्रतिनिधित्व करता है, पठनीयता को प्रभावित करता है, और आधिकारिक संचार के लिए आवश्यक औपचारिक स्वर को कमजोर करता है।",
+      "explanation_hindi": "सही उत्तर (a) है। पेशेवर संस्थागत पत्राचार संरचित संचार प्रथाओं पर निर्भर करता है जो स्पष्टता, प्राधिकरण, और आपसी सम्मान सुनिश्चित करते हैं। संक्षिप्त विषय रेखाओं, औपचारिक अभिवादन, उपयुक्त पदनामों, और तटस्थ भाषा का उपयोग करने से प्रशासनिक चैनलों में पेशेवर मानकों को बनाए रखा जाता है। इसके विपरीत, पूरे संदेशों को बड़े अक्षरों में टाइप करना खराब संचार शिष्टाचार माना जाता है, क्योंकि यह शोर मचाने का दृश्य प्रतिनिधित्व करता है, पठनीयता को प्रभावित करता है, और आधिकारिक संचार के लिए आवश्यक औपचारिक स्वर को कमजोर करता है।",
       "topic": "Online Communication and Collaboration Tools",
       "difficulty": "medium",
       "key_facts": [
         "Clear subject lines and formal salutations are essential for professional emails.",
         "Avoid using all capital letters as it is considered shouting.",
         "Maintaining a professional tone is crucial for effective communication.",
-        "Printed answer key: (B) A, B and D only"
+        "Printed answer key: (A) A, B and D only"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -88,12 +88,12 @@
     {
       "id": "be7f7da0-1254-46ca-94dd-a5437880372e",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "59. आधिकारिक वर्चुअल मीटिंग करते समय, सत्र वीडियो/ऑडियो रिकॉर्डिंग सक्रिय करने से पहले कौन-सी आवश्यकता पूरी करनी चाहिए?",
+      "question_hindi": "आधिकारिक वर्चुअल मीटिंग करते समय, सत्र वीडियो/ऑडियो रिकॉर्डिंग सक्रिय करने से पहले कौन-सी आवश्यकता पूरी करनी चाहिए?",
       "options_hindi": [
         "स्थानीय इंटरनेट सेवा प्रदाता होस्ट से स्पष्ट तकनीकी अनुमति मांगना।",
         "सभी जुड़े क्लाइंट उपकरणों को मानक स्थानीय व्यवस्थापक खातों में अपग्रेड करना।",
-        "सभी सक्रिय स्क्रीन साझा करने वाले चैनलों और जुड़े उपकरणों पर वीडियो फ़ीड को रोकना।",
-        "प्रतिभागियों को सूचित करना और आवश्यक प्रशासनिक सहमति प्राप्त करना।"
+        "प्रतिभागियों को सूचित करना और आवश्यक प्रशासनिक सहमति प्राप्त करना।",
+        "सभी सक्रिय स्क्रीन साझा करने वाले चैनलों और जुड़े उपकरणों पर वीडियो फ़ीड को रोकना।"
       ],
       "option_labels": [
         "A",
@@ -108,19 +108,19 @@
       "options_english": [
         "Requesting explicit technical permission from the local internet service provider host.",
         "Upgrading all connected client devices to standard local administrator accounts.",
-        "Pausing all active screen sharing channels and video feeds across connected devices.",
-        "Informing participants and obtaining requisite administrative consent."
+        "Informing participants and obtaining requisite administrative consent.",
+        "Pausing all active screen sharing channels and video feeds across connected devices."
       ],
-      "correct_answer": "d",
+      "correct_answer": "c",
       "explanation_english": "Capturing audio, video, or chat content during official virtual meetings involves data privacy regulations and legal compliance obligations. Before initiating meeting recordings, session organizers must inform all attendees that recording will take place and secure mandatory administrative or participant consent. Compliance features in conferencing platforms display visible audio and visual recording indicators, ensuring transparency regarding data capture and archive retention.",
-      "explanation_hindi": "सही उत्तर (d) है। आधिकारिक वर्चुअल मीटिंग के दौरान ऑडियो, वीडियो या चैट सामग्री को कैप्चर करना डेटा गोपनीयता नियमों और कानूनी अनुपालन बाध्यताओं को शामिल करता है। मीटिंग रिकॉर्डिंग शुरू करने से पहले, सत्र आयोजकों को सभी उपस्थित लोगों को सूचित करना चाहिए कि रिकॉर्डिंग की जाएगी और अनिवार्य प्रशासनिक या प्रतिभागी सहमति प्राप्त करनी चाहिए। कॉन्फ्रेंसिंग प्लेटफार्मों में अनुपालन सुविधाएँ स्पष्ट ऑडियो और दृश्य रिकॉर्डिंग संकेतक प्रदर्शित करती हैं, जो डेटा कैप्चर और संग्रहण की पारदर्शिता सुनिश्चित करती हैं।",
+      "explanation_hindi": "सही उत्तर (c) है। आधिकारिक वर्चुअल मीटिंग के दौरान ऑडियो, वीडियो या चैट सामग्री को कैप्चर करना डेटा गोपनीयता नियमों और कानूनी अनुपालन बाध्यताओं को शामिल करता है। मीटिंग रिकॉर्डिंग शुरू करने से पहले, सत्र आयोजकों को सभी उपस्थित लोगों को सूचित करना चाहिए कि रिकॉर्डिंग की जाएगी और अनिवार्य प्रशासनिक या प्रतिभागी सहमति प्राप्त करनी चाहिए। कॉन्फ्रेंसिंग प्लेटफार्मों में अनुपालन सुविधाएँ स्पष्ट ऑडियो और दृश्य रिकॉर्डिंग संकेतक प्रदर्शित करती हैं, जो डेटा कैप्चर और संग्रहण की पारदर्शिता सुनिश्चित करती हैं।",
       "topic": "Online Communication and Collaboration Tools",
       "difficulty": "medium",
       "key_facts": [
         "Recording requires informing participants and obtaining consent.",
         "Compliance with data privacy regulations is mandatory.",
         "Visible indicators in platforms ensure transparency.",
-        "Printed answer key: (D) Informing participants and obtaining"
+        "Printed answer key: (C) Informing participants and obtaining"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -128,7 +128,7 @@
     {
       "id": "e4f0e47e-9958-476c-91c1-2cf3677993f4",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "13. पेशेवर संस्थागत संचार में कौन सा कार्य अस्वीकार्य ईमेल शिष्टाचार माना जाता है?",
+      "question_hindi": "पेशेवर संस्थागत संचार में कौन सा कार्य अस्वीकार्य ईमेल शिष्टाचार माना जाता है?",
       "options_hindi": [
         "आधिकारिक संपर्क विवरण शामिल करते हुए एक मानकीकृत संस्थागत ईमेल हस्ताक्षर जोड़ना।",
         "भेजने से पहले संदेश के पाठ की प्रूफरीडिंग करना।",
@@ -167,12 +167,12 @@
     {
       "id": "fbe78ee8-385e-4b77-bac2-1bd71949d899",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "82. कौन सा स्थानीयकृत सॉफ़्टवेयर क्लाइंट घटक सुनिश्चित करता है कि उपयोगकर्ता के ऑफ़लाइन डेस्कटॉप फ़ोल्डर में फ़ाइल में किए गए परिवर्तन इंटरनेट से फिर से कनेक्ट होने पर स्वचालित रूप से क्लाउड स्टोरेज ड्राइव पर अपलोड हो जाते हैं?",
+      "question_hindi": "कौन सा स्थानीयकृत सॉफ़्टवेयर क्लाइंट घटक सुनिश्चित करता है कि उपयोगकर्ता के ऑफ़लाइन डेस्कटॉप फ़ोल्डर में फ़ाइल में किए गए परिवर्तन इंटरनेट से फिर से कनेक्ट होने पर स्वचालित रूप से क्लाउड स्टोरेज ड्राइव पर अपलोड हो जाते हैं?",
       "options_hindi": [
-        "डेस्कटॉप सिंक क्लाइंट",
+        "बैच फ़ाइल स्क्रिप्ट पार्सर",
         "स्थानीय होस्ट सिस्टम फ़ायरवॉल",
         "डोमेन नाम प्रणाली कैश",
-        "बैच फ़ाइल स्क्रिप्ट पार्सर"
+        "डेस्कटॉप सिंक क्लाइंट"
       ],
       "option_labels": [
         "A",
@@ -185,21 +185,21 @@
       "language": "bilingual",
       "question_english": "Which localized software client component ensures that changes made to a file in a user’s offline desktop folder are automatically uploaded to the cloud storage drive upon reconnecting to the internet?",
       "options_english": [
-        "Desktop Sync Client",
+        "Batch File Script Parser",
         "Local Host System Firewall",
         "Domain Name System Cache",
-        "Batch File Script Parser"
+        "Desktop Sync Client"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "A desktop synchronization client is a local software background service that links physical desktop storage directories directly with cloud storage servers. The sync client monitors local folder changes, automatically uploading modified or newly added files to cloud servers whenever an internet connection is established. This ensures persistent two-way file synchronization, preserving updated document versions across local endpoints and centralized cloud repositories.",
-      "explanation_hindi": "सही उत्तर (a) है। एक डेस्कटॉप सिंक्रनाइज़ेशन क्लाइंट एक स्थानीय सॉफ़्टवेयर बैकग्राउंड सेवा है जो भौतिक डेस्कटॉप स्टोरेज निर्देशिकाओं को सीधे क्लाउड स्टोरेज सर्वरों से जोड़ती है। सिंक क्लाइंट स्थानीय फ़ोल्डर परिवर्तनों की निगरानी करता है, और जब भी इंटरनेट कनेक्शन स्थापित होता है, संशोधित या नए जोड़े गए फ़ाइलों को स्वचालित रूप से क्लाउड सर्वरों पर अपलोड करता है। यह निरंतर द्विदिश फ़ाइल सिंक्रनाइज़ेशन सुनिश्चित करता है, स्थानीय अंत बिंदुओं और केंद्रीकृत क्लाउड भंडारों के बीच अद्यतन दस्तावेज़ संस्करणों को संरक्षित करता है।",
+      "explanation_hindi": "सही उत्तर (d) है। एक डेस्कटॉप सिंक्रनाइज़ेशन क्लाइंट एक स्थानीय सॉफ़्टवेयर बैकग्राउंड सेवा है जो भौतिक डेस्कटॉप स्टोरेज निर्देशिकाओं को सीधे क्लाउड स्टोरेज सर्वरों से जोड़ती है। सिंक क्लाइंट स्थानीय फ़ोल्डर परिवर्तनों की निगरानी करता है, और जब भी इंटरनेट कनेक्शन स्थापित होता है, संशोधित या नए जोड़े गए फ़ाइलों को स्वचालित रूप से क्लाउड सर्वरों पर अपलोड करता है। यह निरंतर द्विदिश फ़ाइल सिंक्रनाइज़ेशन सुनिश्चित करता है, स्थानीय अंत बिंदुओं और केंद्रीकृत क्लाउड भंडारों के बीच अद्यतन दस्तावेज़ संस्करणों को संरक्षित करता है।",
       "topic": "Online Communication and Collaboration Tools",
       "difficulty": "medium",
       "key_facts": [
         "डेस्कटॉप सिंक क्लाइंट स्थानीय फ़ोल्डर परिवर्तनों की निगरानी करता है।",
         "यह स्वचालित रूप से फ़ाइलों को क्लाउड पर अपलोड करता है।",
         "Persistent two-way synchronization ensures data consistency.",
-        "Printed answer key: (A) Desktop Sync Client"
+        "Printed answer key: (D) Desktop Sync Client"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -207,12 +207,12 @@
     {
       "id": "e961e57c-068a-4b03-a4c9-ce350769937b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "14. आधिकारिक ईमेल प्रेषण के फूटर में संस्थागत कानूनी अस्वीकरण शामिल करने का प्राथमिक उद्देश्य क्या है?",
+      "question_hindi": "आधिकारिक ईमेल प्रेषण के फूटर में संस्थागत कानूनी अस्वीकरण शामिल करने का प्राथमिक उद्देश्य क्या है?",
       "options_hindi": [
         "सभी संभावित कॉपीराइट उल्लंघन दावों के खिलाफ पूर्ण कानूनी इम्यूनिटी की गारंटी देना।",
-        "भेजने वाले होस्ट के क्रिप्टोग्राफिक डिजिटल हस्ताक्षर को स्वचालित रूप से मान्य करना।",
+        "अनपेक्षित प्राप्तकर्ताओं को गोपनीयता नियमों की जानकारी देना और देयता को सीमित करना।",
         "बाहरी प्राप्तकर्ता मेल गेटवे को वैध ईमेल को स्पैम के रूप में चिह्नित करने से रोकना।",
-        "अनपेक्षित प्राप्तकर्ताओं को गोपनीयता नियमों की जानकारी देना और देयता को सीमित करना।"
+        "भेजने वाले होस्ट के क्रिप्टोग्राफिक डिजिटल हस्ताक्षर को स्वचालित रूप से मान्य करना।"
       ],
       "option_labels": [
         "A",
@@ -226,19 +226,19 @@
       "question_english": "What is the primary purpose of including an institutional legal disclaimer in the footer of official email dispatches?",
       "options_english": [
         "To guarantee full legal immunity against all potential copyright infringement claims.",
-        "To automatically validate the cryptographic digital signature of the sending host.",
+        "To inform unintended recipients of confidentiality rules and limit liability.",
         "To prevent external recipient mail gateways from marking legitimate email as spam.",
-        "To inform unintended recipients of confidentiality rules and limit liability."
+        "To automatically validate the cryptographic digital signature of the sending host."
       ],
-      "correct_answer": "d",
+      "correct_answer": "b",
       "explanation_english": "To inform unintended recipients of confidentiality rules and limit liability, institutional email disclaimers positioned in message footers serve key risk mitigation functions in professional correspondence. These legal notices inform unintended recipients that the transmitted content is confidential and legally privileged, while providing explicit instructions for immediate deletion and reporting upon misdelivery. Additionally, disclaimers assist organizations in limiting corporate liability, reinforcing compliance requirements, and protecting proprietary or protected institutional data from unauthorized dissemination.",
-      "explanation_hindi": "सही उत्तर (d) है। अनपेक्षित प्राप्तकर्ताओं को गोपनीयता नियमों की जानकारी देना और देयता को सीमित करना, संस्थागत ईमेल अस्वीकरण जो संदेश के फूटर में स्थित होते हैं, पेशेवर पत्राचार में प्रमुख जोखिम न्यूनीकरण कार्य करते हैं। ये कानूनी नोटिस अनपेक्षित प्राप्तकर्ताओं को सूचित करते हैं कि प्रेषित सामग्री गोपनीय और कानूनी रूप से विशेषाधिकार प्राप्त है, जबकि गलत डिलीवरी पर तात्कालिक हटाने और रिपोर्टिंग के लिए स्पष्ट निर्देश प्रदान करते हैं। इसके अतिरिक्त, अस्वीकरण संगठनों को कॉर्पोरेट देयता को सीमित करने, अनुपालन आवश्यकताओं को मजबूत करने, और अनधिकृत प्रसार से स्वामित्व या संरक्षित संस्थागत डेटा की रक्षा करने में सहायता करते हैं।",
+      "explanation_hindi": "सही उत्तर (b) है। अनपेक्षित प्राप्तकर्ताओं को गोपनीयता नियमों की जानकारी देना और देयता को सीमित करना, संस्थागत ईमेल अस्वीकरण जो संदेश के फूटर में स्थित होते हैं, पेशेवर पत्राचार में प्रमुख जोखिम न्यूनीकरण कार्य करते हैं। ये कानूनी नोटिस अनपेक्षित प्राप्तकर्ताओं को सूचित करते हैं कि प्रेषित सामग्री गोपनीय और कानूनी रूप से विशेषाधिकार प्राप्त है, जबकि गलत डिलीवरी पर तात्कालिक हटाने और रिपोर्टिंग के लिए स्पष्ट निर्देश प्रदान करते हैं। इसके अतिरिक्त, अस्वीकरण संगठनों को कॉर्पोरेट देयता को सीमित करने, अनुपालन आवश्यकताओं को मजबूत करने, और अनधिकृत प्रसार से स्वामित्व या संरक्षित संस्थागत डेटा की रक्षा करने में सहायता करते हैं।",
       "topic": "Online Communication and Collaboration Tools",
       "difficulty": "medium",
       "key_facts": [
         "Email disclaimers inform unintended recipients about confidentiality.",
         "They help limit corporate liability and protect sensitive data.",
-        "Printed answer key: (D) To inform unintended recipients of confidentiality rules and limit liability."
+        "Printed answer key: (B) To inform unintended recipients of confidentiality rules and limit liability."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -246,11 +246,11 @@
     {
       "id": "ef0ee8ad-d921-4c04-8305-5ae5df6fdd8e",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "97. कौन सी विशेषता तात्कालिक संदेश अनुप्रयोगों में सुनिश्चित करती है कि संदेश सामग्री को प्रेषक और प्राप्तकर्ता के बीच मध्यवर्ती नेटवर्क नोड्स द्वारा इंटरसेप्ट या पढ़ा नहीं जा सकता?",
+      "question_hindi": "कौन सी विशेषता तात्कालिक संदेश अनुप्रयोगों में सुनिश्चित करती है कि संदेश सामग्री को प्रेषक और प्राप्तकर्ता के बीच मध्यवर्ती नेटवर्क नोड्स द्वारा इंटरसेप्ट या पढ़ा नहीं जा सकता?",
       "options_hindi": [
         "डायनामिक होस्ट रूटिंग",
-        "एंड-टू-एंड एन्क्रिप्शन (E2EE)",
         "ओपन रिले पोर्टिंग",
+        "एंड-टू-एंड एन्क्रिप्शन (E2EE)",
         "प्लेनटेक्स्ट ट्रांसमिशन प्रोटोकॉल"
       ],
       "option_labels": [
@@ -265,19 +265,19 @@
       "question_english": "Which feature in instant messaging applications helps ensure that message content cannot be intercepted or read by intermediary network nodes between sender and recipient?",
       "options_english": [
         "Dynamic Host Routing",
-        "End-to-End Encryption (E2EE)",
         "Open Relay Porting",
+        "End-to-End Encryption (E2EE)",
         "Plaintext Transmission Protocol"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "End-to-End Encryption is a cryptographic security mechanism designed to protect data privacy across communication networks. By encrypting messages on the sender’s local device and decrypting them exclusively on the intended recipient’s device, intermediate network routers, service providers, and malicious eavesdroppers cannot inspect or intercept readable message payloads. This ensures end-to-end confidentiality for communication traffic traversing public or untrusted network infrastructure.",
-      "explanation_hindi": "सही उत्तर (b) है। एंड-टू-एंड एन्क्रिप्शन एक क्रिप्टोग्राफिक सुरक्षा तंत्र है जिसे संचार नेटवर्क में डेटा गोपनीयता की रक्षा के लिए डिज़ाइन किया गया है। संदेशों को प्रेषक के स्थानीय उपकरण पर एन्क्रिप्ट करके और उन्हें विशेष रूप से इच्छित प्राप्तकर्ता के उपकरण पर डिक्रिप्ट करके, मध्यवर्ती नेटवर्क राउटर, सेवा प्रदाता और दुर्भावनापूर्ण ईव्सड्रॉपर्स पठनीय संदेश सामग्री का निरीक्षण या इंटरसेप्ट नहीं कर सकते। यह सार्वजनिक या अविश्वसनीय नेटवर्क अवसंरचना के माध्यम से संचार ट्रैफ़िक के लिए अंत-से-अंत गोपनीयता सुनिश्चित करता है।",
+      "explanation_hindi": "सही उत्तर (c) है। एंड-टू-एंड एन्क्रिप्शन एक क्रिप्टोग्राफिक सुरक्षा तंत्र है जिसे संचार नेटवर्क में डेटा गोपनीयता की रक्षा के लिए डिज़ाइन किया गया है। संदेशों को प्रेषक के स्थानीय उपकरण पर एन्क्रिप्ट करके और उन्हें विशेष रूप से इच्छित प्राप्तकर्ता के उपकरण पर डिक्रिप्ट करके, मध्यवर्ती नेटवर्क राउटर, सेवा प्रदाता और दुर्भावनापूर्ण ईव्सड्रॉपर्स पठनीय संदेश सामग्री का निरीक्षण या इंटरसेप्ट नहीं कर सकते। यह सार्वजनिक या अविश्वसनीय नेटवर्क अवसंरचना के माध्यम से संचार ट्रैफ़िक के लिए अंत-से-अंत गोपनीयता सुनिश्चित करता है।",
       "topic": "Online Communication and Collaboration Tools",
       "difficulty": "medium",
       "key_facts": [
         "End-to-End Encryption protects data privacy.",
         "Messages are encrypted on the sender's device.",
-        "Printed answer key: (B) End-to-End Encryption (E2EE)"
+        "Printed answer key: (C) End-to-End Encryption (E2EE)"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -325,10 +325,10 @@
     {
       "id": "38a50998-e9b8-47a4-89b7-d1c7e300da47",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "24. अधिकांश सार्वजनिक और उद्यम ईमेल प्रणालियों द्वारा प्रत्यक्ष फ़ाइल अटैचमेंट के संबंध में लागू मानक तकनीकी सीमा क्या है?\n(1) फ़ाइल आकार की सीमा (जैसे, 20 MB से 25 MB प्रति ईमेल)।",
+      "question_hindi": "अधिकांश सार्वजनिक और उद्यम ईमेल प्रणालियों द्वारा प्रत्यक्ष फ़ाइल अटैचमेंट के संबंध में लागू मानक तकनीकी सीमा क्या है?\n(1) फ़ाइल आकार की सीमा (जैसे, 20 MB से 25 MB प्रति ईमेल)।",
       "options_hindi": [
-        "फ़ाइल आकार की सीमा (जैसे, 20 MB से 25 MB प्रति ईमेल)।",
         "फ़ाइल एक्सटेंशन जो गैर-ASCII को प्रतिबंधित करता है।",
+        "फ़ाइल आकार की सीमा (जैसे, 20 MB से 25 MB प्रति ईमेल)।",
         "सभी फ़ाइल प्रकारों के लिए कोई सीमा नहीं।",
         "सिर्फ़ टेक्स्ट फ़ाइलों की अनुमति।"
       ],
@@ -343,20 +343,20 @@
       "language": "bilingual",
       "question_english": "What is the standard technical limitation enforced by most public and enterprise email systems regarding direct file attachments? (1) File size cap (e.g., 20 MB to 25 MB per email).",
       "options_english": [
-        "File size cap (e.g., 20 MB to 25 MB per email).",
         "File extension restricting non-ASCII.",
+        "File size cap (e.g., 20 MB to 25 MB per email).",
         "No limit for all file types.",
         "Only text files allowed."
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Enterprise and public mail systems enforce strict maximum size limitations on incoming and outgoing message packages to preserve network bandwidth and server storage capacity. Standard message boundaries typically restrict total payload size, including encoded binary file attachments, to approximately twenty to twenty-five megabytes. Exceeding these configured system limits triggers automatic delivery failures, returning non-delivery bounce reports to the originating sender.",
-      "explanation_hindi": "सही उत्तर (a) है। अधिकांश सार्वजनिक और उद्यम ईमेल प्रणालियाँ नेटवर्क बैंडविड्थ और सर्वर भंडारण क्षमता को बनाए रखने के लिए आने वाले और जाने वाले संदेश पैकेज पर सख्त अधिकतम आकार सीमाएँ लागू करती हैं। मानक संदेश सीमाएँ आमतौर पर कुल पेलोड आकार को लगभग बीस से पच्चीस मेगाबाइट तक सीमित करती हैं। इन निर्धारित प्रणाली सीमाओं को पार करने पर स्वचालित वितरण विफलताएँ होती हैं, जो मूल प्रेषक को गैर-डिलीवरी बाउंस रिपोर्ट लौटाती हैं।",
+      "explanation_hindi": "सही उत्तर (b) है। अधिकांश सार्वजनिक और उद्यम ईमेल प्रणालियाँ नेटवर्क बैंडविड्थ और सर्वर भंडारण क्षमता को बनाए रखने के लिए आने वाले और जाने वाले संदेश पैकेज पर सख्त अधिकतम आकार सीमाएँ लागू करती हैं। मानक संदेश सीमाएँ आमतौर पर कुल पेलोड आकार को लगभग बीस से पच्चीस मेगाबाइट तक सीमित करती हैं। इन निर्धारित प्रणाली सीमाओं को पार करने पर स्वचालित वितरण विफलताएँ होती हैं, जो मूल प्रेषक को गैर-डिलीवरी बाउंस रिपोर्ट लौटाती हैं।",
       "topic": "Online Communication and Collaboration Tools",
       "difficulty": "medium",
       "key_facts": [
         "Email systems enforce size limits to preserve bandwidth.",
         "Attachments typically limited to 20-25 MB.",
-        "Printed answer key: (A) File size cap (e.g., 20 MB to 25 MB per email)."
+        "Printed answer key: (B) File size cap (e.g., 20 MB to 25 MB per email)."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -364,10 +364,10 @@
     {
       "id": "84185a80-2828-4533-aa53-2f53623c537b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "72. कौन सा क्लाउड तैनाती मॉडल एकल संगठन के उपयोग के लिए बुनियादी ढांचे को पूरी तरह से अलग करता है जिसमें कड़े सुरक्षा प्रतिबंध होते हैं?",
+      "question_hindi": "कौन सा क्लाउड तैनाती मॉडल एकल संगठन के उपयोग के लिए बुनियादी ढांचे को पूरी तरह से अलग करता है जिसमें कड़े सुरक्षा प्रतिबंध होते हैं?",
       "options_hindi": [
-        "निजी क्लाउड",
         "सार्वजनिक क्लाउड",
+        "निजी क्लाउड",
         "समुदाय क्लाउड",
         "ओपन क्लाउड"
       ],
@@ -382,20 +382,20 @@
       "language": "bilingual",
       "question_english": "Which cloud deployment model isolates infrastructure exclusively for use by a single organization with strict security constraints?",
       "options_english": [
-        "Private Cloud",
         "Public Cloud",
+        "Private Cloud",
         "Community Cloud",
         "Open Cloud"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Private cloud architecture represents a cloud deployment model where computing infrastructure is provisioned exclusively for use by a single organization. Hosted either on-premises or in a dedicated external datacenter, this model offers enhanced configuration control, stringent privacy parameters, and dedicated hardware isolation. Organizations handling sensitive administrative records, legal data, or critical national infrastructure deploy private clouds to meet strict regulatory security requirements.",
-      "explanation_hindi": "सही उत्तर (a) है। निजी क्लाउड आर्किटेक्चर एक क्लाउड तैनाती मॉडल का प्रतिनिधित्व करता है जहाँ कंप्यूटिंग बुनियादी ढांचा एकल संगठन के उपयोग के लिए पूरी तरह से प्रावधानित होता है। यह या तो ऑन-प्रिमाइसेस पर या एक समर्पित बाहरी डेटा केंद्र में होस्ट किया जाता है, यह मॉडल बेहतर कॉन्फ़िगरेशन नियंत्रण, कड़े गोपनीयता मानकों और समर्पित हार्डवेयर पृथक्करण प्रदान करता है। संवेदनशील प्रशासनिक रिकॉर्ड, कानूनी डेटा या महत्वपूर्ण राष्ट्रीय बुनियादी ढांचे को संभालने वाले संगठन कड़े नियामक सुरक्षा आवश्यकताओं को पूरा करने के लिए निजी क्लाउड का उपयोग करते हैं।",
+      "explanation_hindi": "सही उत्तर (b) है। निजी क्लाउड आर्किटेक्चर एक क्लाउड तैनाती मॉडल का प्रतिनिधित्व करता है जहाँ कंप्यूटिंग बुनियादी ढांचा एकल संगठन के उपयोग के लिए पूरी तरह से प्रावधानित होता है। यह या तो ऑन-प्रिमाइसेस पर या एक समर्पित बाहरी डेटा केंद्र में होस्ट किया जाता है, यह मॉडल बेहतर कॉन्फ़िगरेशन नियंत्रण, कड़े गोपनीयता मानकों और समर्पित हार्डवेयर पृथक्करण प्रदान करता है। संवेदनशील प्रशासनिक रिकॉर्ड, कानूनी डेटा या महत्वपूर्ण राष्ट्रीय बुनियादी ढांचे को संभालने वाले संगठन कड़े नियामक सुरक्षा आवश्यकताओं को पूरा करने के लिए निजी क्लाउड का उपयोग करते हैं।",
       "topic": "Online Communication and Collaboration Tools",
       "difficulty": "medium",
       "key_facts": [
         "Private cloud is dedicated to a single organization.",
         "It offers enhanced control and privacy.",
-        "Printed answer key: (A) Private Cloud"
+        "Printed answer key: (B) Private Cloud"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -403,10 +403,10 @@
     {
       "id": "5846d28b-2293-429e-b723-dd7fe8f12cfc",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "63. कौन सा विकल्प प्रस्तुतकर्ता को एक आभासी प्रस्तुति के दौरान सिस्टम ध्वनि आउटपुट (जैसे, वीडियो क्लिप के अंदर ऑडियो) साझा करने की अनुमति देता है?\nस्क्रीन साझा करने की सेटिंग में 'कंप्यूटर ऑडियो साझा करें' सक्षम करना।",
+      "question_hindi": "कौन सा विकल्प प्रस्तुतकर्ता को एक आभासी प्रस्तुति के दौरान सिस्टम ध्वनि आउटपुट (जैसे, वीडियो क्लिप के अंदर ऑडियो) साझा करने की अनुमति देता है?\nस्क्रीन साझा करने की सेटिंग में 'कंप्यूटर ऑडियो साझा करें' सक्षम करना।",
       "options_hindi": [
-        "ऑप्शन ए",
         "ऑप्शन बी",
+        "ऑप्शन ए",
         "ऑप्शन सी",
         "ऑप्शन डी"
       ],
@@ -421,20 +421,20 @@
       "language": "bilingual",
       "question_english": "Which option allows a presenter to share system sound output (e.g., audio inside a video clip) during a virtual presentation?\nEnabling ‘Share Computer Audio’ in screen share settings.",
       "options_english": [
-        "Enabling ‘Share Computer Audio’ in screen share settings.",
         "ऑप्शन बी",
+        "Enabling ‘Share Computer Audio’ in screen share settings.",
         "ऑप्शन सी",
         "ऑप्शन डी"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Transmitting video clip audio or multimedia content during virtual presentations requires enabling system audio pass-through within screen sharing configurations. Activating this option routes digital audio directly from the computer sound card into the meeting stream, ensuring clear high-fidelity sound playback for remote attendees. Relying on external room microphones to capture speaker playback results in muffled, distorted audio output.",
-      "explanation_hindi": "सही उत्तर (a) है। वीडियो क्लिप ऑडियो या मल्टीमीडिया सामग्री को आभासी प्रस्तुतियों के दौरान प्रसारित करने के लिए स्क्रीन साझा करने की कॉन्फ़िगरेशन में सिस्टम ऑडियो पास-थ्रू को सक्षम करना आवश्यक है। इस विकल्प को सक्रिय करने से डिजिटल ऑडियो सीधे कंप्यूटर साउंड कार्ड से बैठक स्ट्रीम में भेजा जाता है, जिससे दूरस्थ उपस्थित लोगों के लिए स्पष्ट उच्च-फिडेलिटी ध्वनि प्लेबैक सुनिश्चित होता है। बाहरी कमरे के माइक्रोफोनों पर निर्भर रहना ध्वनि प्लेबैक को कैप्चर करने के लिए धुंधला और विकृत ऑडियो आउटपुट का परिणाम देता है।",
+      "explanation_hindi": "सही उत्तर (b) है। वीडियो क्लिप ऑडियो या मल्टीमीडिया सामग्री को आभासी प्रस्तुतियों के दौरान प्रसारित करने के लिए स्क्रीन साझा करने की कॉन्फ़िगरेशन में सिस्टम ऑडियो पास-थ्रू को सक्षम करना आवश्यक है। इस विकल्प को सक्रिय करने से डिजिटल ऑडियो सीधे कंप्यूटर साउंड कार्ड से बैठक स्ट्रीम में भेजा जाता है, जिससे दूरस्थ उपस्थित लोगों के लिए स्पष्ट उच्च-फिडेलिटी ध्वनि प्लेबैक सुनिश्चित होता है। बाहरी कमरे के माइक्रोफोनों पर निर्भर रहना ध्वनि प्लेबैक को कैप्चर करने के लिए धुंधला और विकृत ऑडियो आउटपुट का परिणाम देता है।",
       "topic": "Online Communication and Collaboration Tools",
       "difficulty": "medium",
       "key_facts": [
         "System audio pass-through is essential for sharing audio during presentations.",
         "Enabling 'Share Computer Audio' allows for high-fidelity sound.",
-        "Printed answer key: (A) Enabling ‘Share Computer Audio’ in screen share settings."
+        "Printed answer key: (B) Enabling ‘Share Computer Audio’ in screen share settings."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -482,11 +482,11 @@
     {
       "id": "c22c2f2f-dcd0-4e1c-b9b6-adc64ebee947",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "6.\n\nआधुनिक ईमेल सर्वर अवसंरचना की कौन सी विशेषता ईमेल स्पूफिंग को रोकती है, जो यह निर्दिष्ट करती है कि कौन से आईपी पते एक डोमेन की ओर से मेल भेजने के लिए अधिकृत हैं?",
+      "question_hindi": "आधुनिक ईमेल सर्वर अवसंरचना की कौन सी विशेषता ईमेल स्पूफिंग को रोकती है, जो यह निर्दिष्ट करती है कि कौन से आईपी पते एक डोमेन की ओर से मेल भेजने के लिए अधिकृत हैं?",
       "options_hindi": [
         "डोमेन नाम प्रणाली सुरक्षा विस्तार (DNSSEC)",
-        "प्रेषक नीति ढांचा (SPF)",
         "पता समाधान प्रोटोकॉल (ARP)",
+        "प्रेषक नीति ढांचा (SPF)",
         "परिवहन परत सुरक्षा (TLS)"
       ],
       "option_labels": [
@@ -498,22 +498,22 @@
       "source": "AI-generated from supplied reference material; Online Communication and Collaboration Tools",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "6.\n\nWhich feature of modern email server infrastructure prevents email spoofing by specifying which IP addresses are authorized to send mail on behalf of a domain?",
+      "question_english": "Which feature of modern email server infrastructure prevents email spoofing by specifying which IP addresses are authorized to send mail on behalf of a domain?",
       "options_english": [
         "Domain Name System Security Extensions (DNSSEC)",
-        "Sender Policy Framework (SPF)",
         "Address Resolution Protocol (ARP)",
+        "Sender Policy Framework (SPF)",
         "Transport Layer Security (TLS)"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "Sender Policy Framework is an email authentication protocol that enables domain owners to specify which IP addresses or hostnames are authorized to transmit outbound mail on their behalf. Domain administrators publish these authorized sending locations within public DNS TXT records. Receiving mail servers evaluate these records during incoming SMTP sessions to verify authenticity, effectively preventing spoofing, unauthorized domain impersonation, and fraudulent email dispatches.",
-      "explanation_hindi": "सही उत्तर (b) है। प्रेषक नीति ढांचा एक ईमेल प्रमाणीकरण प्रोटोकॉल है जो डोमेन मालिकों को यह निर्दिष्ट करने की अनुमति देता है कि कौन से आईपी पते या होस्टनाम उनके पक्ष में आउटबाउंड मेल भेजने के लिए अधिकृत हैं। डोमेन प्रशासक इन अधिकृत भेजने वाले स्थानों को सार्वजनिक DNS TXT रिकॉर्ड में प्रकाशित करते हैं। प्राप्त करने वाले मेल सर्वर इन रिकॉर्डों का मूल्यांकन करते हैं ताकि सत्यापन किया जा सके, जिससे स्पूफिंग, अनधिकृत डोमेन अनुकरण और धोखाधड़ी ईमेल भेजने से प्रभावी रूप से रोका जा सके।",
+      "explanation_hindi": "सही उत्तर (c) है। प्रेषक नीति ढांचा एक ईमेल प्रमाणीकरण प्रोटोकॉल है जो डोमेन मालिकों को यह निर्दिष्ट करने की अनुमति देता है कि कौन से आईपी पते या होस्टनाम उनके पक्ष में आउटबाउंड मेल भेजने के लिए अधिकृत हैं। डोमेन प्रशासक इन अधिकृत भेजने वाले स्थानों को सार्वजनिक DNS TXT रिकॉर्ड में प्रकाशित करते हैं। प्राप्त करने वाले मेल सर्वर इन रिकॉर्डों का मूल्यांकन करते हैं ताकि सत्यापन किया जा सके, जिससे स्पूफिंग, अनधिकृत डोमेन अनुकरण और धोखाधड़ी ईमेल भेजने से प्रभावी रूप से रोका जा सके।",
       "topic": "Online Communication and Collaboration Tools",
       "difficulty": "medium",
       "key_facts": [
         "प्रेषक नीति ढांचा (SPF) ईमेल प्रमाणीकरण के लिए एक प्रोटोकॉल है।",
         "डोमेन प्रशासक सार्वजनिक DNS TXT रिकॉर्ड में अधिकृत स्थान प्रकाशित करते हैं।",
-        "Printed answer key: (B) Sender Policy Framework (SPF)"
+        "Printed answer key: (C) Sender Policy Framework (SPF)"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -560,10 +560,10 @@
     {
       "id": "d00180c1-9566-4985-bc9b-64ceff697952",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "28. कौन सा फ़ाइल प्रारूप आधिकारिक केवल-पढ़ने वाले दस्तावेज़ अटैचमेंट साझा करने के लिए सार्वभौमिक रूप से अनुशंसित है ताकि विभिन्न ऑपरेटिंग सिस्टम के बीच दृश्य प्रस्तुति सुसंगत बनी रहे?",
+      "question_hindi": "कौन सा फ़ाइल प्रारूप आधिकारिक केवल-पढ़ने वाले दस्तावेज़ अटैचमेंट साझा करने के लिए सार्वभौमिक रूप से अनुशंसित है ताकि विभिन्न ऑपरेटिंग सिस्टम के बीच दृश्य प्रस्तुति सुसंगत बनी रहे?",
       "options_hindi": [
-        ".docx",
         ".pdf",
+        ".docx",
         ".rtf",
         ".txt"
       ],
@@ -578,21 +578,21 @@
       "language": "bilingual",
       "question_english": "Which file format is universally recommended for sharing official read-only document attachments to ensure consistent visual presentation across different operating systems?",
       "options_english": [
-        ".docx",
         ".pdf",
+        ".docx",
         ".rtf",
         ".txt"
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "Portable Document Format is the standard file format for distributing official read-only document attachments across diverse computing platforms. Preserving document layout, formatting, vector graphics, and typography across operating systems ensures identical visual presentation regardless of client software. Furthermore, this format supports digital signatures, access permissions, and structural locking, preventing unintended content modifications during official administrative distribution.",
-      "explanation_hindi": "सही उत्तर (b) है। पोर्टेबल डॉक्यूमेंट फ़ॉर्मेट आधिकारिक केवल-पढ़ने वाले दस्तावेज़ अटैचमेंट वितरित करने के लिए मानक फ़ाइल प्रारूप है। यह विभिन्न ऑपरेटिंग सिस्टम के बीच दस्तावेज़ के लेआउट, फ़ॉर्मेटिंग, वेक्टर ग्राफ़िक्स और टाइपोग्राफी को संरक्षित करता है, जिससे दृश्य प्रस्तुति समान रहती है। इसके अलावा, यह प्रारूप डिजिटल हस्ताक्षरों, पहुँच अनुमतियों और संरचनात्मक लॉकिंग का समर्थन करता है, जिससे आधिकारिक प्रशासनिक वितरण के दौरान अनपेक्षित सामग्री संशोधनों को रोका जा सकता है।",
+      "explanation_hindi": "सही उत्तर (a) है। पोर्टेबल डॉक्यूमेंट फ़ॉर्मेट आधिकारिक केवल-पढ़ने वाले दस्तावेज़ अटैचमेंट वितरित करने के लिए मानक फ़ाइल प्रारूप है। यह विभिन्न ऑपरेटिंग सिस्टम के बीच दस्तावेज़ के लेआउट, फ़ॉर्मेटिंग, वेक्टर ग्राफ़िक्स और टाइपोग्राफी को संरक्षित करता है, जिससे दृश्य प्रस्तुति समान रहती है। इसके अलावा, यह प्रारूप डिजिटल हस्ताक्षरों, पहुँच अनुमतियों और संरचनात्मक लॉकिंग का समर्थन करता है, जिससे आधिकारिक प्रशासनिक वितरण के दौरान अनपेक्षित सामग्री संशोधनों को रोका जा सकता है।",
       "topic": "Online Communication and Collaboration Tools",
       "difficulty": "medium",
       "key_facts": [
         "Portable Document Format (PDF) is widely used for official documents.",
         "PDF preserves formatting across different platforms.",
         "Supports digital signatures and access permissions.",
-        "Printed answer key: (B) .pdf"
+        "Printed answer key: (A) .pdf"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -600,7 +600,7 @@
     {
       "id": "74ba2e1d-721e-4dc1-90ed-9d044e71c963",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "50. एक आभासी बैठक स्थापित करने के लिए निम्नलिखित सुरक्षा उपायों पर विचार करें:\nA. अनिवार्य बैठक पासकोड या प्रवेश प्रतीक्षा कक्ष लागू करें।\nB. खुले सोशल मीडिया पृष्ठों पर असुरक्षित सीधे बैठक लिंक को सार्वजनिक रूप से पोस्ट करें।\nC. स्क्रीन साझा करने की अनुमतियों को 'केवल होस्ट' तक सीमित करें जब तक कि प्रस्तुतकर्ताओं को स्पष्ट रूप से अनुमति न दी जाए।\nउपरोक्त में से कौन-से कथन अनधिकृत प्रवेश (\"ज़ूमबॉम्बिंग\") को रोकने के लिए सही प्रथाएँ हैं?",
+      "question_hindi": "एक आभासी बैठक स्थापित करने के लिए निम्नलिखित सुरक्षा उपायों पर विचार करें:\nA. अनिवार्य बैठक पासकोड या प्रवेश प्रतीक्षा कक्ष लागू करें।\nB. खुले सोशल मीडिया पृष्ठों पर असुरक्षित सीधे बैठक लिंक को सार्वजनिक रूप से पोस्ट करें।\nC. स्क्रीन साझा करने की अनुमतियों को 'केवल होस्ट' तक सीमित करें जब तक कि प्रस्तुतकर्ताओं को स्पष्ट रूप से अनुमति न दी जाए।\nउपरोक्त में से कौन-से कथन अनधिकृत प्रवेश (\"ज़ूमबॉम्बिंग\") को रोकने के लिए सही प्रथाएँ हैं?",
       "options_hindi": [
         "केवल A और B",
         "केवल A और C",
@@ -640,12 +640,12 @@
     {
       "id": "d6a4477a-cfa7-43f5-b446-a67cbf8d20b4",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "96. आधिकारिक संस्थागत रिकॉर्ड प्रबंधन के लिए व्यक्तिगत तात्कालिक संदेश चैनलों का उपयोग करने का एक प्रमुख जोखिम क्या है?",
+      "question_hindi": "आधिकारिक संस्थागत रिकॉर्ड प्रबंधन के लिए व्यक्तिगत तात्कालिक संदेश चैनलों का उपयोग करने का एक प्रमुख जोखिम क्या है?",
       "options_hindi": [
         "संदेश ऑप्टिकल फाइबर लाइनों के माध्यम से बहुत तेजी से प्रसारित होते हैं, जिससे पैकेट पुनर्व्यवस्था त्रुटियाँ होती हैं।",
-        "केंद्रीकृत लॉगिंग, रिटेंशन नियंत्रण, अनुपालन आर्काइविंग और ऑडिट करने की कमी।",
+        "विशेषीकृत उच्च-प्रदर्शन सुपरकंप्यूटर बैकएंड सर्वरों की अनिवार्य हार्डवेयर आवश्यकता।",
         "संदेश शरीर के पाठ को बोल्ड, इटैलिक या अंडरलाइन किए गए टाइपोग्राफी फ़ॉन्ट में स्वरूपित करने में असमर्थता।",
-        "विशेषीकृत उच्च-प्रदर्शन सुपरकंप्यूटर बैकएंड सर्वरों की अनिवार्य हार्डवेयर आवश्यकता।"
+        "केंद्रीकृत लॉगिंग, रिटेंशन नियंत्रण, अनुपालन आर्काइविंग और ऑडिट करने की कमी।"
       ],
       "option_labels": [
         "A",
@@ -659,19 +659,19 @@
       "question_english": "What is a primary risk of using personal instant messaging channels for official institutional record management?",
       "options_english": [
         "Messages are transmitted too fast across optical fiber lines causing packet reordering errors.",
-        "Lack of centralized logging, retention control, compliance archiving, and auditability.",
+        "Mandatory hardware requiring specialized high-performance supercomputer backend servers.",
         "Inability to format message body text into bold, italic, or underlined typography fonts.",
-        "Mandatory hardware requiring specialized high-performance supercomputer backend servers."
+        "Lack of centralized logging, retention control, compliance archiving, and auditability."
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Utilizing consumer instant messaging tools for official institutional recordkeeping creates significant regulatory compliance and operational risks. Unmanaged personal channels lack centralized administrative governance, enterprise record retention controls, legal discovery capabilities, and system audit logging. These limitations prevent organizations from archiving communications, tracking data dissemination, fulfilling public information requests, and ensuring data privacy compliance across official institutional communications.",
-      "explanation_hindi": "सही उत्तर (b) है। आधिकारिक संस्थागत रिकॉर्ड प्रबंधन के लिए व्यक्तिगत तात्कालिक संदेश चैनलों का उपयोग करने से महत्वपूर्ण नियामक अनुपालन और संचालन जोखिम उत्पन्न होते हैं। प्रबंधित व्यक्तिगत चैनलों में केंद्रीकृत प्रशासनिक शासन, उद्यम रिकॉर्ड रिटेंशन नियंत्रण, कानूनी खोज क्षमताएँ और प्रणाली ऑडिट लॉगिंग की कमी होती है। ये सीमाएँ संगठनों को संचारों को आर्काइव करने, डेटा प्रसार को ट्रैक करने, सार्वजनिक सूचना अनुरोधों को पूरा करने और आधिकारिक संस्थागत संचारों में डेटा गोपनीयता अनुपालन सुनिश्चित करने से रोकती हैं।",
+      "explanation_hindi": "सही उत्तर (d) है। आधिकारिक संस्थागत रिकॉर्ड प्रबंधन के लिए व्यक्तिगत तात्कालिक संदेश चैनलों का उपयोग करने से महत्वपूर्ण नियामक अनुपालन और संचालन जोखिम उत्पन्न होते हैं। प्रबंधित व्यक्तिगत चैनलों में केंद्रीकृत प्रशासनिक शासन, उद्यम रिकॉर्ड रिटेंशन नियंत्रण, कानूनी खोज क्षमताएँ और प्रणाली ऑडिट लॉगिंग की कमी होती है। ये सीमाएँ संगठनों को संचारों को आर्काइव करने, डेटा प्रसार को ट्रैक करने, सार्वजनिक सूचना अनुरोधों को पूरा करने और आधिकारिक संस्थागत संचारों में डेटा गोपनीयता अनुपालन सुनिश्चित करने से रोकती हैं।",
       "topic": "Online Communication and Collaboration Tools",
       "difficulty": "medium",
       "key_facts": [
         "Unmanaged personal channels lack centralized governance.",
         "Organizations cannot archive communications effectively.",
-        "Printed answer key: (B) Lack of centralized logging, retention control, compliance archiving, and auditability."
+        "Printed answer key: (D) Lack of centralized logging, retention control, compliance archiving, and auditability."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -679,7 +679,7 @@
     {
       "id": "c48b45ad-9563-4ede-bf71-186b8ed837fa",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "58. एक आधिकारिक वेब मीटिंग सत्र में शामिल होने पर उचित प्रतिभागी क्रियाओं को क्रमबद्ध करें:",
+      "question_hindi": "एक आधिकारिक वेब मीटिंग सत्र में शामिल होने पर उचित प्रतिभागी क्रियाओं को क्रमबद्ध करें:",
       "options_hindi": [
         "1, 2, 3, 4",
         "1 and 2 only",
@@ -719,12 +719,12 @@
     {
       "id": "216a863d-c2c1-431b-ac3a-f96917d00120",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "2. वर्णनात्मक, स्पष्ट संदेश तैयार करें जो\nअक्षर सीमा प्रतिबंध (जैसे, 160\nअक्षर) के भीतर हो।",
+      "question_hindi": "वर्णनात्मक, स्पष्ट संदेश तैयार करें जो\nअक्षर सीमा प्रतिबंध (जैसे, 160\nअक्षर) के भीतर हो।",
       "options_hindi": [
-        "IMAP4",
+        "FTP",
         "POP3",
         "SMTP",
-        "FTP"
+        "IMAP4"
       ],
       "option_labels": [
         "A",
@@ -737,20 +737,20 @@
       "language": "bilingual",
       "question_english": "Draft a concise, clear message within the character limit constraint (e.g., 160 characters).",
       "options_english": [
-        "IMAP4",
+        "FTP",
         "POP3",
         "SMTP",
-        "FTP"
+        "IMAP4"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Internet Message Access Protocol version 4 maintains continuous state synchronization between remote email servers and client software across multiple devices. Unlike older protocols that download and remove emails from the server, this protocol leaves the primary data on the central host. Any action performed on one client, such as marking a message as read or moving it to a subfolder, updates immediately across all connected client endpoints in real time.",
-      "explanation_hindi": "सही उत्तर (a) है। इंटरनेट संदेश पहुंच प्रोटोकॉल संस्करण 4 दूरस्थ ईमेल सर्वरों और कई उपकरणों पर क्लाइंट सॉफ़्टवेयर के बीच निरंतर स्थिति समन्वय बनाए रखता है। पुराने प्रोटोकॉल के विपरीत जो सर्वर से ईमेल डाउनलोड और हटा देते हैं, यह प्रोटोकॉल केंद्रीय होस्ट पर प्राथमिक डेटा को छोड़ देता है। एक क्लाइंट पर किए गए किसी भी क्रिया, जैसे संदेश को पढ़ा हुआ चिह्नित करना या इसे एक उपफ़ोल्डर में स्थानांतरित करना, तुरंत सभी जुड़े क्लाइंट अंत बिंदुओं पर अपडेट होता है।",
+      "explanation_hindi": "सही उत्तर (d) है। इंटरनेट संदेश पहुंच प्रोटोकॉल संस्करण 4 दूरस्थ ईमेल सर्वरों और कई उपकरणों पर क्लाइंट सॉफ़्टवेयर के बीच निरंतर स्थिति समन्वय बनाए रखता है। पुराने प्रोटोकॉल के विपरीत जो सर्वर से ईमेल डाउनलोड और हटा देते हैं, यह प्रोटोकॉल केंद्रीय होस्ट पर प्राथमिक डेटा को छोड़ देता है। एक क्लाइंट पर किए गए किसी भी क्रिया, जैसे संदेश को पढ़ा हुआ चिह्नित करना या इसे एक उपफ़ोल्डर में स्थानांतरित करना, तुरंत सभी जुड़े क्लाइंट अंत बिंदुओं पर अपडेट होता है।",
       "topic": "Online Communication and Collaboration Tools",
       "difficulty": "medium",
       "key_facts": [
         "IMAP4 allows real-time synchronization across devices.",
         "It keeps emails on the server instead of downloading them.",
-        "Printed answer key: (A) IMAP4"
+        "Printed answer key: (D) IMAP4"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -760,9 +760,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दिए गए दो कथन हैं: एक को\nअसर्शन (A) के रूप में लेबल किया गया है\nऔर दूसरे को कारण (R) के रूप में लेबल किया गया है।\nअसर्शन (A): संस्थागत ईमेल खातों का\nव्यक्तिगत ऑनलाइन सेवाओं या व्यक्तिगत वित्तीय खातों के लिए\nपंजीकरण करने के लिए उपयोग नहीं किया जाना चाहिए।\nकारण (R): व्यक्तिगत सेवाओं को\nआधिकारिक खातों के साथ मिलाना सुरक्षा जोखिमों को बढ़ाता है,\nअनुपालन जटिलताओं को उत्पन्न करता है, और समझौता करता है।",
       "options_hindi": [
-        "दोनों A और R सत्य हैं और R सही है।",
-        "दोनों A और R सत्य हैं लेकिन R सही नहीं है।",
         "A सत्य है लेकिन R असत्य है।",
+        "दोनों A और R सत्य हैं लेकिन R सही नहीं है।",
+        "दोनों A और R सत्य हैं और R सही है।",
         "A असत्य है लेकिन R सत्य है।"
       ],
       "option_labels": [
@@ -776,20 +776,20 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): Institutional email accounts must NOT be used to register for non-official personal online services or personal financial accounts. Reason (R): Blending personal services with official accounts increases security risks, creates compliance complications, and compromises.",
       "options_english": [
-        "Both A and R are true and R is the correct.",
-        "Both A and R are true but R is not correct.",
         "A is true but R is false.",
+        "Both A and R are true but R is not correct.",
+        "Both A and R are true and R is the correct.",
         "A is false but R is true."
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "The correct answer is that both A and R are true and R is the correct explanation of A. Separating personal online activity from official institutional accounts is a foundational security and governance principle. Utilizing professional email addresses for personal services exposes institutional domain accounts to external data breaches, credential stuffing attacks, and unwanted commercial spam. Furthermore, mixing personal registration with official accounts complicates legal compliance, record retention, and organizational data auditing, while violating institutional acceptable use policies.",
-      "explanation_hindi": "सही उत्तर (a) है। दोनों A और R सत्य हैं और R A का सही स्पष्टीकरण है। व्यक्तिगत ऑनलाइन गतिविधियों को आधिकारिक संस्थागत खातों से अलग रखना एक बुनियादी सुरक्षा और शासन सिद्धांत है। व्यक्तिगत सेवाओं के लिए पेशेवर ईमेल पते का उपयोग करने से संस्थागत डोमेन खातों को बाहरी डेटा उल्लंघनों, क्रेडेंशियल स्टफिंग हमलों और अवांछित व्यावसायिक स्पैम के लिए उजागर करता है। इसके अलावा, आधिकारिक खातों के साथ व्यक्तिगत पंजीकरण को मिलाना कानूनी अनुपालन, रिकॉर्ड बनाए रखने और संगठनात्मक डेटा ऑडिटिंग को जटिल बनाता है, जबकि संस्थागत स्वीकार्य उपयोग नीतियों का उल्लंघन करता है।",
+      "explanation_hindi": "सही उत्तर (c) है। दोनों A और R सत्य हैं और R A का सही स्पष्टीकरण है। व्यक्तिगत ऑनलाइन गतिविधियों को आधिकारिक संस्थागत खातों से अलग रखना एक बुनियादी सुरक्षा और शासन सिद्धांत है। व्यक्तिगत सेवाओं के लिए पेशेवर ईमेल पते का उपयोग करने से संस्थागत डोमेन खातों को बाहरी डेटा उल्लंघनों, क्रेडेंशियल स्टफिंग हमलों और अवांछित व्यावसायिक स्पैम के लिए उजागर करता है। इसके अलावा, आधिकारिक खातों के साथ व्यक्तिगत पंजीकरण को मिलाना कानूनी अनुपालन, रिकॉर्ड बनाए रखने और संगठनात्मक डेटा ऑडिटिंग को जटिल बनाता है, जबकि संस्थागत स्वीकार्य उपयोग नीतियों का उल्लंघन करता है।",
       "topic": "Online Communication and Collaboration Tools",
       "difficulty": "medium",
       "key_facts": [
         "Separating personal and official accounts is crucial for security.",
         "Mixing personal and official accounts can lead to compliance issues.",
-        "Printed answer key: (A) Both A and R are true and R is the correct."
+        "Printed answer key: (C) Both A and R are true and R is the correct."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

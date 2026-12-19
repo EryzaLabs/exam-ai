@@ -8,11 +8,11 @@
     {
       "id": "dca56b58-46ec-4ef7-941f-1c2c5bd52d2d",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "56. नीचे दो कथन दिए गए हैं: एक को आश्वासन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है। \nआश्वासन (A): मानक-संदर्भित परीक्षण के लिए, जो भेदभाव को अधिकतम करने के लिए डिज़ाइन किया गया है, 0.50 के आसपास कठिनाई सूचकांक वाली वस्तुएं सबसे पसंदीदा होती हैं। \nकारण (R): 0.50 के कठिनाई स्तर वाली वस्तुएं उच्च-प्राप्त करने वाले और निम्न-प्राप्त करने वाले छात्रों के बीच भेद करने की उच्चतम गणितीय क्षमता रखती हैं।",
+      "question_hindi": "नीचे दो कथन दिए गए हैं: एक को आश्वासन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है। \nआश्वासन (A): मानक-संदर्भित परीक्षण के लिए, जो भेदभाव को अधिकतम करने के लिए डिज़ाइन किया गया है, 0.50 के आसपास कठिनाई सूचकांक वाली वस्तुएं सबसे पसंदीदा होती हैं। \nकारण (R): 0.50 के कठिनाई स्तर वाली वस्तुएं उच्च-प्राप्त करने वाले और निम्न-प्राप्त करने वाले छात्रों के बीच भेद करने की उच्चतम गणितीय क्षमता रखती हैं।",
       "options_hindi": [
-        "दोनों A और R सत्य हैं और R, A का सही स्पष्टीकरण है",
-        "दोनों A और R सत्य हैं लेकिन R, A का सही स्पष्टीकरण नहीं है",
         "A सत्य है लेकिन R गलत है",
+        "दोनों A और R सत्य हैं लेकिन R, A का सही स्पष्टीकरण नहीं है",
+        "दोनों A और R सत्य हैं और R, A का सही स्पष्टीकरण है",
         "A गलत है लेकिन R सत्य है"
       ],
       "option_labels": [
@@ -26,19 +26,19 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). \nAssertion (A): For a norm-referenced test designed to maximize discrimination, items with a difficulty index around 0.50 are most preferred. \nReason (R): Items with a difficulty level of 0.50 have the highest mathematical potential to differentiate between high-achieving and low-achieving students.",
       "options_english": [
-        "Both A and R are true and R is the correct explanation of A",
-        "Both A and R are true but R is not the correct explanation of A",
         "A is true but R is false",
+        "Both A and R are true but R is not the correct explanation of A",
+        "Both A and R are true and R is the correct explanation of A",
         "A is false but R is true"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "On norm-referenced tests, items with a difficulty index around 0.50 are preferred because they maximize score variance. When half the examinees pass and half fail an item, the item reaches its maximum mathematical capacity to differentiate between high-performing and low-performing students.",
-      "explanation_hindi": "सही उत्तर (a) है। मानक-संदर्भित परीक्षणों में, 0.50 के आसपास कठिनाई सूचकांक वाली वस्तुएं पसंद की जाती हैं क्योंकि ये स्कोर भिन्नता को अधिकतम करती हैं। जब आधे परीक्षार्थी एक वस्तु में पास होते हैं और आधे फेल होते हैं, तो वह वस्तु उच्च-प्राप्त करने वाले और निम्न-प्राप्त करने वाले छात्रों के बीच भेद करने की अपनी अधिकतम गणितीय क्षमता तक पहुँच जाती है।",
+      "explanation_hindi": "सही उत्तर (c) है। मानक-संदर्भित परीक्षणों में, 0.50 के आसपास कठिनाई सूचकांक वाली वस्तुएं पसंद की जाती हैं क्योंकि ये स्कोर भिन्नता को अधिकतम करती हैं। जब आधे परीक्षार्थी एक वस्तु में पास होते हैं और आधे फेल होते हैं, तो वह वस्तु उच्च-प्राप्त करने वाले और निम्न-प्राप्त करने वाले छात्रों के बीच भेद करने की अपनी अधिकतम गणितीय क्षमता तक पहुँच जाती है।",
       "topic": "Educational Measurement Concepts Tools and Techniques",
       "difficulty": "medium",
       "key_facts": [
         "Items with a difficulty index around 0.50 maximize score variance.",
-        "Printed answer key: (A) Both A and R are true and R is the correct explanation of A."
+        "Printed answer key: (C) Both A and R are true and R is the correct explanation of A."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -46,10 +46,10 @@
     {
       "id": "456e8bb0-7b74-4821-99e8-bc59ed152f4b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "58. भेदभाव सूचकांक (D) की गणना के लिए निम्नलिखित सूत्र पर विचार करें:\nD = (Ru - Rl) / N\nजहाँ Ru उच्च समूह में सही उत्तरों की संख्या है, Rl निम्न समूह में सही उत्तरों की संख्या है, और N एक समूह में छात्रों की संख्या है।\nयदि एक आइटम को उच्च समूह में 25 छात्रों द्वारा (N=30) और निम्न समूह में 15 छात्रों द्वारा (N=30) सही उत्तर दिया गया है, तो भेदभाव सूचकांक क्या होगा:",
+      "question_hindi": "भेदभाव सूचकांक (D) की गणना के लिए निम्नलिखित सूत्र पर विचार करें:\nD = (Ru - Rl) / N\nजहाँ Ru उच्च समूह में सही उत्तरों की संख्या है, Rl निम्न समूह में सही उत्तरों की संख्या है, और N एक समूह में छात्रों की संख्या है।\nयदि एक आइटम को उच्च समूह में 25 छात्रों द्वारा (N=30) और निम्न समूह में 15 छात्रों द्वारा (N=30) सही उत्तर दिया गया है, तो भेदभाव सूचकांक क्या होगा:",
       "options_hindi": [
-        "0.50",
         "0.33",
+        "0.50",
         "0.66",
         "0.25"
       ],
@@ -62,21 +62,21 @@
       "source": "AI-generated from supplied reference material; Educational Measurement Concepts Tools and Techniques",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
-      "question_english": "58. Consider the following formula for calculating the discrimination index (D):\nD = (Ru - Rl) / N\nWhere Ru is the number of correct responses in the upper group, Rl is the number of correct responses in the lower group, and N is the number of students in one group.\nIf an item is answered correctly by 25 students in the upper group (N=30) and by 15 students in the lower group (N=30), what is the discrimination index?",
+      "question_english": "Consider the following formula for calculating the discrimination index (D):\nD = (Ru - Rl) / N\nWhere Ru is the number of correct responses in the upper group, Rl is the number of correct responses in the lower group, and N is the number of students in one group.\nIf an item is answered correctly by 25 students in the upper group (N=30) and by 15 students in the lower group (N=30), what is the discrimination index?",
       "options_english": [
-        "0.50",
         "0.33",
+        "0.50",
         "0.66",
         "0.25"
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "The discrimination index is calculated by subtracting the number of correct responses in the lower group from the number of correct responses in the upper group and then dividing by the total number of students in one group. In this case, D = (25 - 15) / 30 = 0.33. This indicates that the item effectively differentiates between the two groups.",
-      "explanation_hindi": "सही उत्तर (b) है। भेदभाव सूचकांक को निम्न समूह में सही उत्तरों की संख्या को उच्च समूह में सही उत्तरों की संख्या से घटाकर और फिर एक समूह में छात्रों की कुल संख्या से विभाजित करके गणना की जाती है। इस मामले में, D = (25 - 15) / 30 = 0.33। यह दर्शाता है कि आइटम दोनों समूहों के बीच प्रभावी रूप से भेद करता है।",
+      "explanation_hindi": "सही उत्तर (a) है। भेदभाव सूचकांक को निम्न समूह में सही उत्तरों की संख्या को उच्च समूह में सही उत्तरों की संख्या से घटाकर और फिर एक समूह में छात्रों की कुल संख्या से विभाजित करके गणना की जाती है। इस मामले में, D = (25 - 15) / 30 = 0.33। यह दर्शाता है कि आइटम दोनों समूहों के बीच प्रभावी रूप से भेद करता है।",
       "topic": "Educational Measurement Concepts Tools and Techniques",
       "difficulty": "medium",
       "key_facts": [
         "The formula for discrimination index helps in understanding item effectiveness.",
-        "Printed answer key: (B) 0.33"
+        "Printed answer key: (A) 0.33"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -84,11 +84,11 @@
     {
       "id": "d1041cc3-7906-47f4-bf7d-8c6dbf91a2b8",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "60. एक प्रधान के रूप में, जब आप एक मध्य-कालीन परीक्षा के लिए एक वस्तु विश्लेषण रिपोर्ट की समीक्षा कर रहे हैं, तो आपको उस वस्तु के लिए कौन सा कार्य सिफारिश करना चाहिए जिसका कठिनाई सूचकांक 0.15 और विभेदन सूचकांक -0.20 है?",
+      "question_hindi": "एक प्रधान के रूप में, जब आप एक मध्य-कालीन परीक्षा के लिए एक वस्तु विश्लेषण रिपोर्ट की समीक्षा कर रहे हैं, तो आपको उस वस्तु के लिए कौन सा कार्य सिफारिश करना चाहिए जिसका कठिनाई सूचकांक 0.15 और विभेदन सूचकांक -0.20 है?",
       "options_hindi": [
-        "उक्त वस्तु को परीक्षा में बनाए रखें क्योंकि यह सबसे उज्ज्वल उच्च-प्रदर्शन करने वाले छात्रों को प्रभावी रूप से चुनौती देती है",
-        "छात्रों के आत्मविश्वास को जल्दी बढ़ाने में मदद करने के लिए वस्तु को परीक्षा पत्र के बहुत शुरुआत में ले जाएं",
         "वस्तु को अस्वीकार करें या पूरी तरह से फिर से लिखें क्योंकि यह मनोमिति से दोषपूर्ण और भ्रमित करने वाली है",
+        "छात्रों के आत्मविश्वास को जल्दी बढ़ाने में मदद करने के लिए वस्तु को परीक्षा पत्र के बहुत शुरुआत में ले जाएं",
+        "उक्त वस्तु को परीक्षा में बनाए रखें क्योंकि यह सबसे उज्ज्वल उच्च-प्रदर्शन करने वाले छात्रों को प्रभावी रूप से चुनौती देती है",
         "परीक्षा पत्र में वस्तु को अपरिवर्तित रखें लेकिन इसके व्यक्तिगत स्कोरिंग वजन मूल्य को समायोजित करें"
       ],
       "option_labels": [
@@ -102,19 +102,19 @@
       "language": "bilingual",
       "question_english": "As a Principal reviewing an item analysis report for a mid-term examination, what action should you recommend for an item that has a difficulty index of 0.15 and a discrimination index of -0.20?",
       "options_english": [
-        "Retain the item in the exam as it effectively challenges the brightest high-achieving students",
-        "Move the item to the very beginning of the exam paper to help build student confidence early",
         "Reject or completely rewrite the item because it is psychometrically flawed and confusing",
+        "Move the item to the very beginning of the exam paper to help build student confidence early",
+        "Retain the item in the exam as it effectively challenges the brightest high-achieving students",
         "Retain the item unchanged in the paper but adjust its individual scoring weightage value"
       ],
-      "correct_answer": "c",
+      "correct_answer": "a",
       "explanation_english": "An item with a low difficulty index of 0.15 and a negative discrimination index of -0.20 is both extremely difficult and psychometrically inverse. It penalizes high-achieving students while favoring lower performers, indicating flawed construction or incorrect keying, and should be rejected or completely rewritten.",
-      "explanation_hindi": "सही उत्तर (c) है। एक वस्तु जिसका कठिनाई सूचकांक 0.15 और नकारात्मक विभेदन सूचकांक -0.20 है, वह अत्यधिक कठिन और मनोमिति से विपरीत है। यह उच्च प्रदर्शन करने वाले छात्रों को दंडित करता है जबकि निम्न प्रदर्शन करने वालों को लाभ पहुंचाता है, जो दोषपूर्ण निर्माण या गलत कुंजीकरण को इंगित करता है, और इसे अस्वीकार या पूरी तरह से फिर से लिखा जाना चाहिए।",
+      "explanation_hindi": "सही उत्तर (a) है। एक वस्तु जिसका कठिनाई सूचकांक 0.15 और नकारात्मक विभेदन सूचकांक -0.20 है, वह अत्यधिक कठिन और मनोमिति से विपरीत है। यह उच्च प्रदर्शन करने वाले छात्रों को दंडित करता है जबकि निम्न प्रदर्शन करने वालों को लाभ पहुंचाता है, जो दोषपूर्ण निर्माण या गलत कुंजीकरण को इंगित करता है, और इसे अस्वीकार या पूरी तरह से फिर से लिखा जाना चाहिए।",
       "topic": "Educational Measurement Concepts Tools and Techniques",
       "difficulty": "hard",
       "key_facts": [
         "A low difficulty index with a negative discrimination index indicates flawed items.",
-        "Printed answer key: (C) Reject or completely rewrite the item because it is psychometrically flawed and confusing."
+        "Printed answer key: (A) Reject or completely rewrite the item because it is psychometrically flawed and confusing."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -122,11 +122,11 @@
     {
       "id": "7fcc850b-f454-4f4f-95b8-61f8d811950f",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "34. प्रश्नावली शैक्षिक अनुसंधान और प्रशासन में मापन का एक सामान्य उपकरण है। निम्नलिखित में से कौन-सी एक प्रमुख सीमा है बंद-समाप्त प्रश्नावली का उपयोग करने की?",
+      "question_hindi": "प्रश्नावली शैक्षिक अनुसंधान और प्रशासन में मापन का एक सामान्य उपकरण है। निम्नलिखित में से कौन-सी एक प्रमुख सीमा है बंद-समाप्त प्रश्नावली का उपयोग करने की?",
       "options_hindi": [
-        "प्रतिक्रियाओं को मात्रात्मक रूप से कोड करने और सारणीबद्ध करने में अत्यधिक समय और प्रयास लगता है",
-        "इसे उत्तरदाताओं के बड़े समूहों पर एक साथ लागू नहीं किया जा सकता है",
         "यह उत्तरदाताओं को पूर्वनिर्धारित विकल्पों तक सीमित कर देती है, जिससे विस्तृत एवं सूक्ष्म स्पष्टीकरण संभव नहीं हो पाता",
+        "इसे उत्तरदाताओं के बड़े समूहों पर एक साथ लागू नहीं किया जा सकता है",
+        "प्रतिक्रियाओं को मात्रात्मक रूप से कोड करने और सारणीबद्ध करने में अत्यधिक समय और प्रयास लगता है",
         "यह अत्यधिक व्यक्तिपरक डेटा उत्पन्न करती है जिसमें नमूनों में एकरूपता का अभाव होता है"
       ],
       "option_labels": [
@@ -140,19 +140,19 @@
       "language": "bilingual",
       "question_english": "Questionnaires are a common tool of measurement in educational research and administration. Which of the following is a primary limitation of using a closed-ended questionnaire?",
       "options_english": [
-        "It requires excessive time and effort to code and tabulate responses quantitatively",
-        "It cannot be administered simultaneously to large groups of respondents",
         "It restricts respondents to predefined options, preventing nuanced elaboration",
+        "It cannot be administered simultaneously to large groups of respondents",
+        "It requires excessive time and effort to code and tabulate responses quantitatively",
         "It produces highly subjective data that lacks uniformity across samples"
       ],
-      "correct_answer": "c",
+      "correct_answer": "a",
       "explanation_english": "Closed-ended questionnaires limit respondents to fixed, predetermined response options, preventing individuals from elaborating on their answers or expressing complex, nuanced viewpoints. While this structure facilitates rapid, objective scoring across large samples, it inherently restricts qualitative depth, potentially overlooking subtle contextual insights regarding student attitudes and perceptions.",
-      "explanation_hindi": "सही उत्तर (c) है। बंद-समाप्त प्रश्नावली उत्तरदाताओं को निश्चित, पूर्वनिर्धारित उत्तर विकल्पों तक सीमित करती है, जिससे व्यक्तियों को अपने उत्तरों को विस्तृत करने या जटिल, सूक्ष्म दृष्टिकोण व्यक्त करने से रोका जाता है। जबकि यह संरचना बड़े नमूनों में त्वरित, वस्तुनिष्ठ स्कोरिंग की सुविधा प्रदान करती है, यह स्वाभाविक रूप से गुणात्मक गहराई को सीमित करती है, जो छात्र दृष्टिकोण और धारणाओं के संबंध में सूक्ष्म संदर्भात्मक अंतर्दृष्टियों को नजरअंदाज कर सकती है।",
+      "explanation_hindi": "सही उत्तर (a) है। बंद-समाप्त प्रश्नावली उत्तरदाताओं को निश्चित, पूर्वनिर्धारित उत्तर विकल्पों तक सीमित करती है, जिससे व्यक्तियों को अपने उत्तरों को विस्तृत करने या जटिल, सूक्ष्म दृष्टिकोण व्यक्त करने से रोका जाता है। जबकि यह संरचना बड़े नमूनों में त्वरित, वस्तुनिष्ठ स्कोरिंग की सुविधा प्रदान करती है, यह स्वाभाविक रूप से गुणात्मक गहराई को सीमित करती है, जो छात्र दृष्टिकोण और धारणाओं के संबंध में सूक्ष्म संदर्भात्मक अंतर्दृष्टियों को नजरअंदाज कर सकती है।",
       "topic": "Educational Measurement Concepts Tools and Techniques",
       "difficulty": "medium",
       "key_facts": [
         "Closed-ended questionnaires limit qualitative depth.",
-        "Printed answer key: (C) It restricts respondents to predefined options."
+        "Printed answer key: (A) It restricts respondents to predefined options."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -162,9 +162,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दिए गए दो कथन हैं: एक को असर्शन के रूप में लेबल किया गया है और दूसरे को कारण (R) के रूप में लेबल किया गया है। \nअसर्शन: एक परीक्षण वैध नहीं हो सकता जब तक कि यह विश्वसनीय न हो। \nकारण (R): विश्वसनीयता यह सुनिश्चित करती है कि एक परीक्षण वास्तव में वही मापता है जो इसे मापने का इरादा है।",
       "options_hindi": [
-        "दोनों A और R सत्य हैं और R A का सही स्पष्टीकरण है",
-        "दोनों A और R सत्य हैं लेकिन R A का सही स्पष्टीकरण नहीं है",
         "A सत्य है लेकिन R गलत है",
+        "दोनों A और R सत्य हैं लेकिन R A का सही स्पष्टीकरण नहीं है",
+        "दोनों A और R सत्य हैं और R A का सही स्पष्टीकरण है",
         "A गलत है लेकिन R सत्य है"
       ],
       "option_labels": [
@@ -178,20 +178,20 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion and the other is labelled as Reason (R). Assertion: A test cannot be valid unless it is reliable. Reason (R): Reliability guarantees that a test measures exactly what it intends to measure.",
       "options_english": [
-        "Both A and R are true and R is the correct explanation of A",
-        "Both A and R are true but R is not the correct explanation of A",
         "A is true but R is false",
+        "Both A and R are true but R is not the correct explanation of A",
+        "Both A and R are true and R is the correct explanation of A",
         "A is false but R is true"
       ],
-      "correct_answer": "c",
+      "correct_answer": "a",
       "explanation_english": "Reliability is a necessary precondition for validity, meaning a test cannot be valid unless it produces consistent scores across administrations. However, high reliability alone does not guarantee validity, because a test can consistently measure the wrong attribute. Validity specifically measures whether an instrument accurately assesses its intended theoretical construct.",
-      "explanation_hindi": "सही उत्तर (c) है। विश्वसनीयता वैधता के लिए एक आवश्यक पूर्वापेक्षा है, जिसका अर्थ है कि एक परीक्षण तब तक वैध नहीं हो सकता जब तक कि यह प्रशासन के दौरान सुसंगत स्कोर उत्पन्न न करे। हालाँकि, उच्च विश्वसनीयता अकेले वैधता की गारंटी नहीं देती है, क्योंकि एक परीक्षण लगातार गलत विशेषता को माप सकता है। वैधता विशेष रूप से यह मापती है कि क्या एक उपकरण अपने इच्छित सैद्धांतिक निर्माण का सही मूल्यांकन करता है।",
+      "explanation_hindi": "सही उत्तर (a) है। विश्वसनीयता वैधता के लिए एक आवश्यक पूर्वापेक्षा है, जिसका अर्थ है कि एक परीक्षण तब तक वैध नहीं हो सकता जब तक कि यह प्रशासन के दौरान सुसंगत स्कोर उत्पन्न न करे। हालाँकि, उच्च विश्वसनीयता अकेले वैधता की गारंटी नहीं देती है, क्योंकि एक परीक्षण लगातार गलत विशेषता को माप सकता है। वैधता विशेष रूप से यह मापती है कि क्या एक उपकरण अपने इच्छित सैद्धांतिक निर्माण का सही मूल्यांकन करता है।",
       "topic": "Educational Measurement Concepts Tools and Techniques",
       "difficulty": "medium",
       "key_facts": [
         "Reliability is necessary for validity.",
         "High reliability does not guarantee validity.",
-        "Printed answer key: (C) A is true but R is false"
+        "Printed answer key: (A) A is true but R is false"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -203,8 +203,8 @@
       "options_hindi": [
         "आकलन केवल समापनात्मक और उत्पाद-उन्मुख है, जबकि मूल्यांकन निरंतर और प्रक्रिया-उन्मुख है।",
         "आकलन और मूल्यांकन को आधुनिक शैक्षिक नीति में पूरी तरह से परस्पर विनिमेय शब्दों के रूप में परिभाषित किया गया है।",
-        "आकलन प्रक्रिया-उन्मुख और निरंतर है, जबकि मूल्यांकन समापनात्मक और उत्पाद-उन्मुख है।",
-        "आकलन वर्णात्मक मूल्य निर्णय प्रदान करता है, जबकि मूल्यांकन केवल वस्तुनिष्ठ डेटा एकत्र करता है।"
+        "आकलन वर्णात्मक मूल्य निर्णय प्रदान करता है, जबकि मूल्यांकन केवल वस्तुनिष्ठ डेटा एकत्र करता है।",
+        "आकलन प्रक्रिया-उन्मुख और निरंतर है, जबकि मूल्यांकन समापनात्मक और उत्पाद-उन्मुख है।"
       ],
       "option_labels": [
         "A",
@@ -219,18 +219,18 @@
       "options_english": [
         "Assessment is strictly summative and product-oriented, whereas evaluation is formative and ongoing",
         "Assessment and evaluation are defined as fully interchangeable terms in modern educational policy",
-        "Assessment is formative and process-oriented, whereas evaluation is summative and product-oriented",
-        "Assessment provides descriptive value judgments, whereas evaluation merely collects objective data"
+        "Assessment provides descriptive value judgments, whereas evaluation merely collects objective data",
+        "Assessment is formative and process-oriented, whereas evaluation is summative and product-oriented"
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "Assessment is an ongoing, formative process focused on gathering descriptive feedback during the learning cycle to diagnose weaknesses and enhance student understanding. Conversely, evaluation is typically summative and product-oriented, occurring at the conclusion of instruction to make definitive value judgments, award final grades, and certify overall educational outcomes against standards.",
-      "explanation_hindi": "सही उत्तर (c) है। आकलन एक निरंतर, प्रक्रिया-उन्मुख प्रक्रिया है जो सीखने के चक्र के दौरान वर्णात्मक फीडबैक एकत्रित करने पर केंद्रित होती है ताकि कमजोरियों का निदान किया जा सके और छात्र की समझ को बढ़ाया जा सके। इसके विपरीत, मूल्यांकन आमतौर पर समापनात्मक और उत्पाद-उन्मुख होता है, जो निर्देश के अंत में होता है ताकि निश्चित मूल्य निर्णय किए जा सकें, अंतिम ग्रेड दिए जा सकें और मानकों के खिलाफ समग्र शैक्षिक परिणामों को प्रमाणित किया जा सके।",
+      "explanation_hindi": "सही उत्तर (d) है। आकलन एक निरंतर, प्रक्रिया-उन्मुख प्रक्रिया है जो सीखने के चक्र के दौरान वर्णात्मक फीडबैक एकत्रित करने पर केंद्रित होती है ताकि कमजोरियों का निदान किया जा सके और छात्र की समझ को बढ़ाया जा सके। इसके विपरीत, मूल्यांकन आमतौर पर समापनात्मक और उत्पाद-उन्मुख होता है, जो निर्देश के अंत में होता है ताकि निश्चित मूल्य निर्णय किए जा सकें, अंतिम ग्रेड दिए जा सकें और मानकों के खिलाफ समग्र शैक्षिक परिणामों को प्रमाणित किया जा सके।",
       "topic": "Educational Measurement Concepts Tools and Techniques",
       "difficulty": "medium",
       "key_facts": [
         "आकलन निरंतर और प्रक्रिया-उन्मुख होता है।",
         "मूल्यांकन समापनात्मक और उत्पाद-उन्मुख होता है।",
-        "Printed answer key: (C) Assessment is formative and process-oriented, whereas evaluation is summative and product-oriented"
+        "Printed answer key: (D) Assessment is formative and process-oriented, whereas evaluation is summative and product-oriented"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -240,10 +240,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "एक स्कूल में संचयी रिकॉर्ड कार्ड (CRC) को सबसे अच्छे तरीके से कैसे वर्णित किया जा सकता है:",
       "options_hindi": [
-        "एक आधिकारिक प्रशासनिक रिकॉर्ड जो एक छात्र के सभी वित्तीय बकाया, शुल्क भुगतान और बकाया शेष को दस्तावेज करता है",
+        "एक स्थायी, निरंतर रिकॉर्ड जो एक छात्र की शैक्षणिक और व्यक्तिगत विकास के व्यापक डेटा को दस्तावेज करता है",
         "एक गोपनीय स्वास्थ्य ट्रैकिंग फ़ाइल जो केवल प्रमाणित चिकित्सा कर्मचारियों और स्कूल नर्स द्वारा रखी जाती है",
         "एक आवधिक मासिक प्रदर्शन रिपोर्ट कार्ड जो सीधे माता-पिता को भेजा जाता है ताकि शैक्षणिक उपलब्धियों का सारांश दिया जा सके",
-        "एक स्थायी, निरंतर रिकॉर्ड जो एक छात्र की शैक्षणिक और व्यक्तिगत विकास के व्यापक डेटा को दस्तावेज करता है"
+        "एक आधिकारिक प्रशासनिक रिकॉर्ड जो एक छात्र के सभी वित्तीय बकाया, शुल्क भुगतान और बकाया शेष को दस्तावेज करता है"
       ],
       "option_labels": [
         "A",
@@ -256,20 +256,20 @@
       "language": "bilingual",
       "question_english": "A Cumulative Record Card (CRC) in a school is best described as:",
       "options_english": [
-        "An official administrative record documenting all financial dues, fee payments, and outstanding balances of a student",
+        "A permanent, continuous record documenting comprehensive data on a student's academic and personal growth",
         "A confidential health tracking file maintained exclusively by certified medical staff and the school nurse",
         "A periodic monthly performance report card sent directly to parents to summarize academic achievements",
-        "A permanent, continuous record documenting comprehensive data on a student's academic and personal growth"
+        "An official administrative record documenting all financial dues, fee payments, and outstanding balances of a student"
       ],
-      "correct_answer": "d",
+      "correct_answer": "a",
       "explanation_english": "A Cumulative Record Card is a comprehensive, continuous file maintained by a school to document a student's complete academic, physical, mental, social, and emotional development throughout their schooling. It provides a longitudinal overview of growth, facilitating personalized guidance, academic tracking, and effective educational planning.",
-      "explanation_hindi": "सही उत्तर (d) है। संचयी रिकॉर्ड कार्ड एक व्यापक, निरंतर फ़ाइल है जो एक स्कूल द्वारा एक छात्र के शैक्षणिक, शारीरिक, मानसिक, सामाजिक और भावनात्मक विकास को दस्तावेज करने के लिए रखी जाती है। यह विकास का एक दीर्घकालिक अवलोकन प्रदान करता है, जो व्यक्तिगत मार्गदर्शन, शैक्षणिक ट्रैकिंग और प्रभावी शैक्षणिक योजना को सुविधाजनक बनाता है।",
+      "explanation_hindi": "सही उत्तर (a) है। संचयी रिकॉर्ड कार्ड एक व्यापक, निरंतर फ़ाइल है जो एक स्कूल द्वारा एक छात्र के शैक्षणिक, शारीरिक, मानसिक, सामाजिक और भावनात्मक विकास को दस्तावेज करने के लिए रखी जाती है। यह विकास का एक दीर्घकालिक अवलोकन प्रदान करता है, जो व्यक्तिगत मार्गदर्शन, शैक्षणिक ट्रैकिंग और प्रभावी शैक्षणिक योजना को सुविधाजनक बनाता है।",
       "topic": "Educational Measurement Concepts Tools and Techniques",
       "difficulty": "medium",
       "key_facts": [
         "संचयी रिकॉर्ड कार्ड छात्र के विकास का एक दीर्घकालिक अवलोकन प्रदान करता है।",
         "यह शैक्षणिक, शारीरिक, मानसिक, सामाजिक और भावनात्मक विकास को दस्तावेज करता है।",
-        "Printed answer key: (D) A permanent, continuous record documenting"
+        "Printed answer key: (A) A permanent, continuous record documenting"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -315,10 +315,10 @@
     {
       "id": "debca239-0abc-447a-8b24-c03a8e8afd72",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "51. एक परीक्षण के प्रारंभिक प्रयास (पायलट अध्ययन) के बारे में निम्नलिखित कथनों पर विचार करें:\nI. यह अस्पष्ट या खराब शब्दबद्ध वस्तुओं की पहचान करने में मदद करता है।\nII. इसका उपयोग अंतिम परीक्षण के लिए उपयुक्त समय सीमा निर्धारित करने के लिए किया जाता है।\nIII. यह वस्तु विश्लेषण से पहले उपकरण की अंतिम भविष्यवाणी वैधता स्थापित करता है।\nउपरोक्त में से कौन से कथन सही हैं?",
+      "question_hindi": "एक परीक्षण के प्रारंभिक प्रयास (पायलट अध्ययन) के बारे में निम्नलिखित कथनों पर विचार करें:\nI. यह अस्पष्ट या खराब शब्दबद्ध वस्तुओं की पहचान करने में मदद करता है।\nII. इसका उपयोग अंतिम परीक्षण के लिए उपयुक्त समय सीमा निर्धारित करने के लिए किया जाता है।\nIII. यह वस्तु विश्लेषण से पहले उपकरण की अंतिम भविष्यवाणी वैधता स्थापित करता है।\nउपरोक्त में से कौन से कथन सही हैं?",
       "options_hindi": [
-        "केवल I और II",
         "केवल II और III",
+        "केवल I और II",
         "केवल I और III",
         "I, II और III"
       ],
@@ -331,21 +331,21 @@
       "source": "AI-generated from supplied reference material; Educational Measurement Concepts Tools and Techniques",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
-      "question_english": "51. Consider the following statements about the preliminary try-out (pilot study) of a test:\nI. It helps in identifying ambiguous or poorly worded items.\nII. It is used to determine the appropriate time limit for the final test.\nIII. It establishes the final predictive validity of the instrument before item analysis.\nWhich of the statements given above are correct?",
+      "question_english": "Consider the following statements about the preliminary try-out (pilot study) of a test:\nI. It helps in identifying ambiguous or poorly worded items.\nII. It is used to determine the appropriate time limit for the final test.\nIII. It establishes the final predictive validity of the instrument before item analysis.\nWhich of the statements given above are correct?",
       "options_english": [
-        "I and II only",
         "II and III only",
+        "I and II only",
         "I and III only",
         "I, II and III"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Conducting a preliminary try-out helps identify ambiguous wording, assess item clarity, and determine optimal time limits for test administration. However, evaluating predictive validity requires correlating test scores with future performance criteria over time, which cannot be accomplished solely through initial pilot testing.",
-      "explanation_hindi": "सही उत्तर (a) है। प्रारंभिक प्रयास करने से अस्पष्ट शब्दों की पहचान करने, वस्तु की स्पष्टता का आकलन करने और परीक्षण प्रशासन के लिए अनुकूलतम समय सीमाएँ निर्धारित करने में मदद मिलती है। हालाँकि, भविष्यवाणी वैधता का मूल्यांकन करने के लिए परीक्षण स्कोर को भविष्य के प्रदर्शन मानदंडों के साथ समय के साथ सहसंबंधित करना आवश्यक है, जिसे केवल प्रारंभिक पायलट परीक्षण के माध्यम से पूरा नहीं किया जा सकता।",
+      "explanation_hindi": "सही उत्तर (b) है। प्रारंभिक प्रयास करने से अस्पष्ट शब्दों की पहचान करने, वस्तु की स्पष्टता का आकलन करने और परीक्षण प्रशासन के लिए अनुकूलतम समय सीमाएँ निर्धारित करने में मदद मिलती है। हालाँकि, भविष्यवाणी वैधता का मूल्यांकन करने के लिए परीक्षण स्कोर को भविष्य के प्रदर्शन मानदंडों के साथ समय के साथ सहसंबंधित करना आवश्यक है, जिसे केवल प्रारंभिक पायलट परीक्षण के माध्यम से पूरा नहीं किया जा सकता।",
       "topic": "Educational Measurement Concepts Tools and Techniques",
       "difficulty": "medium",
       "key_facts": [
         "Preliminary try-out identifies ambiguous items and determines time limits.",
-        "Printed answer key: (A) I and II only"
+        "Printed answer key: (B) I and II only"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -353,12 +353,12 @@
     {
       "id": "849d0430-da5e-4325-a223-c1cec5ae5809",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "13. किस प्रकार की वैधता सबसे महत्वपूर्ण है जब एक\nशिक्षक अंतिम टर्म की उपलब्धि परीक्षा की समीक्षा कर रहा है\nयह सुनिश्चित करने के लिए कि यह निर्धारित पाठ्यक्रम\nसिलेबस को उचित रूप से कवर करता है?",
+      "question_hindi": "किस प्रकार की वैधता सबसे महत्वपूर्ण है जब एक\nशिक्षक अंतिम टर्म की उपलब्धि परीक्षा की समीक्षा कर रहा है\nयह सुनिश्चित करने के लिए कि यह निर्धारित पाठ्यक्रम\nसिलेबस को उचित रूप से कवर करता है?",
       "options_hindi": [
         "संरचनात्मक वैधता",
-        "पूर्वानुमान वैधता",
+        "सामग्री वैधता",
         "सामयिक वैधता",
-        "सामग्री वैधता"
+        "पूर्वानुमान वैधता"
       ],
       "option_labels": [
         "A",
@@ -372,18 +372,18 @@
       "question_english": "Which type of validity is most crucial when an educator is reviewing a final term achievement test to ensure it adequately covers the prescribed course syllabus?",
       "options_english": [
         "Construct validity",
-        "Predictive validity",
+        "Content validity",
         "Concurrent validity",
-        "Content validity"
+        "Predictive validity"
       ],
-      "correct_answer": "d",
+      "correct_answer": "b",
       "explanation_english": "Content validity evaluates how comprehensively and accurately a test's items represent the prescribed course domain, learning objectives, and subject syllabus. When reviewing a final achievement test, establishing content validity ensures that all major topics receive proportional representation, preventing item bias and ensuring that the instrument fairly measures total student academic mastery.",
-      "explanation_hindi": "सही उत्तर (d) है। सामग्री वैधता यह मूल्यांकन करती है कि एक परीक्षा के प्रश्न कितने व्यापक और सटीक रूप से निर्धारित पाठ्यक्रम क्षेत्र, सीखने के उद्देश्यों और विषय सिलेबस का प्रतिनिधित्व करते हैं। अंतिम उपलब्धि परीक्षा की समीक्षा करते समय, सामग्री वैधता स्थापित करना यह सुनिश्चित करता है कि सभी प्रमुख विषयों का समान प्रतिनिधित्व हो, जिससे प्रश्नों में पूर्वाग्रह को रोका जा सके और यह सुनिश्चित किया जा सके कि उपकरण कुल छात्र शैक्षणिक महारत को उचित रूप से मापता है।",
+      "explanation_hindi": "सही उत्तर (b) है। सामग्री वैधता यह मूल्यांकन करती है कि एक परीक्षा के प्रश्न कितने व्यापक और सटीक रूप से निर्धारित पाठ्यक्रम क्षेत्र, सीखने के उद्देश्यों और विषय सिलेबस का प्रतिनिधित्व करते हैं। अंतिम उपलब्धि परीक्षा की समीक्षा करते समय, सामग्री वैधता स्थापित करना यह सुनिश्चित करता है कि सभी प्रमुख विषयों का समान प्रतिनिधित्व हो, जिससे प्रश्नों में पूर्वाग्रह को रोका जा सके और यह सुनिश्चित किया जा सके कि उपकरण कुल छात्र शैक्षणिक महारत को उचित रूप से मापता है।",
       "topic": "Educational Measurement Concepts Tools and Techniques",
       "difficulty": "medium",
       "key_facts": [
         "Content validity ensures comprehensive representation of the syllabus.",
-        "Printed answer key: (D) Content validity"
+        "Printed answer key: (B) Content validity"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -391,12 +391,12 @@
     {
       "id": "3d784c85-c071-4741-8fce-072f6bb63218",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "53. एक परीक्षण वस्तु का \"कठिनाई सूचकांक\" (या सुविधा मूल्य) निम्नलिखित के रूप में परिभाषित किया गया है:\n(A) उन छात्रों का अनुपात जिन्होंने वस्तु का उत्तर गलत दिया\n(B) उन छात्रों का अनुपात जिन्होंने वस्तु का उत्तर सही दिया",
+      "question_hindi": "एक परीक्षण वस्तु का \"कठिनाई सूचकांक\" (या सुविधा मूल्य) निम्नलिखित के रूप में परिभाषित किया गया है:\n(A) उन छात्रों का अनुपात जिन्होंने वस्तु का उत्तर गलत दिया\n(B) उन छात्रों का अनुपात जिन्होंने वस्तु का उत्तर सही दिया",
       "options_hindi": [
         "उन छात्रों का अनुपात जिन्होंने वस्तु का उत्तर गलत दिया",
-        "उन छात्रों का अनुपात जिन्होंने वस्तु का उत्तर सही दिया",
+        "वस्तु को हल करने में छात्रों द्वारा लिया गया औसत समय",
         "वस्तु के स्कोर और कुल परीक्षण स्कोर के बीच का सहसंबंध",
-        "वस्तु को हल करने में छात्रों द्वारा लिया गया औसत समय"
+        "उन छात्रों का अनुपात जिन्होंने वस्तु का उत्तर सही दिया"
       ],
       "option_labels": [
         "A",
@@ -410,19 +410,19 @@
       "question_english": "The \"Difficulty Index\" (or Facility Value) of a test item is defined as:\n(A) The proportion of students who answered the item incorrectly\n(B) The proportion of students who answered the item correctly",
       "options_english": [
         "The proportion of students who answered the item incorrectly",
-        "The proportion of students who answered the item correctly",
+        "The average time taken by students to attempt the item",
         "The correlation between the item score and the total test score",
-        "The average time taken by students to attempt the item"
+        "The proportion of students who answered the item correctly"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "The difficulty index, or facility value, of a test item is defined as the proportion or percentage of total examinees who answered that specific item correctly. Higher numerical values indicate that a larger proportion of students solved the item, meaning the item is relatively easy for the target group.",
-      "explanation_hindi": "सही उत्तर (b) है। कठिनाई सूचकांक, या सुविधा मूल्य, एक परीक्षण वस्तु का वह अनुपात या प्रतिशत है जो कुल परीक्षार्थियों ने उस विशेष वस्तु का सही उत्तर दिया। उच्च संख्यात्मक मान यह दर्शाते हैं कि छात्रों का एक बड़ा अनुपात वस्तु को हल करता है, जिसका अर्थ है कि वस्तु लक्षित समूह के लिए अपेक्षाकृत आसान है।",
+      "explanation_hindi": "सही उत्तर (d) है। कठिनाई सूचकांक, या सुविधा मूल्य, एक परीक्षण वस्तु का वह अनुपात या प्रतिशत है जो कुल परीक्षार्थियों ने उस विशेष वस्तु का सही उत्तर दिया। उच्च संख्यात्मक मान यह दर्शाते हैं कि छात्रों का एक बड़ा अनुपात वस्तु को हल करता है, जिसका अर्थ है कि वस्तु लक्षित समूह के लिए अपेक्षाकृत आसान है।",
       "topic": "Educational Measurement Concepts Tools and Techniques",
       "difficulty": "medium",
       "key_facts": [
         "Difficulty index indicates how many students answered correctly.",
         "Higher values suggest easier items for the target group.",
-        "Printed answer key: (B) The proportion of students who answered the item correctly"
+        "Printed answer key: (D) The proportion of students who answered the item correctly"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -430,11 +430,11 @@
     {
       "id": "05fa5c5f-be60-4a30-8ed3-04b9f65bc804",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "94. निम्नलिखित प्रकार के प्रश्नावली पर विचार करें:\nI. संरचित प्रश्नावली\nII. असंरचित प्रश्नावली\nIII. बंद-समाप्त प्रश्नावली\nIV. खुला-समाप्त प्रश्नावली",
+      "question_hindi": "निम्नलिखित प्रकार के प्रश्नावली पर विचार करें:\nI. संरचित प्रश्नावली\nII. असंरचित प्रश्नावली\nIII. बंद-समाप्त प्रश्नावली\nIV. खुला-समाप्त प्रश्नावली",
       "options_hindi": [
         "I and II only",
-        "II and IV",
         "I and III only",
+        "II and IV",
         "II and III only"
       ],
       "option_labels": [
@@ -446,22 +446,22 @@
       "source": "AI-generated from supplied reference material; Educational Measurement Concepts Tools and Techniques",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
-      "question_english": "94. Consider the following types of questionnaires:\nI. Structured Questionnaire\nII. Unstructured Questionnaire\nIII. Closed-ended Questionnaire\nIV. Open-ended Questionnaire",
+      "question_english": "Consider the following types of questionnaires:\nI. Structured Questionnaire\nII. Unstructured Questionnaire\nIII. Closed-ended Questionnaire\nIV. Open-ended Questionnaire",
       "options_english": [
         "I and II only",
-        "II and IV",
         "I and III only",
+        "II and IV",
         "II and III only"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "Unstructured and open-ended questionnaires serve as qualitative evaluation tools well-suited for exploratory research. They allow participants to express nuanced perspectives in their own words without being constrained by predetermined response categories.",
-      "explanation_hindi": "सही उत्तर (b) है। असंरचित और खुला-समाप्त प्रश्नावली गुणात्मक मूल्यांकन उपकरण के रूप में कार्य करती हैं, जो अन्वेषणात्मक अनुसंधान के लिए उपयुक्त होती हैं। ये प्रतिभागियों को पूर्व निर्धारित उत्तर श्रेणियों द्वारा सीमित किए बिना अपने शब्दों में सूक्ष्म दृष्टिकोण व्यक्त करने की अनुमति देती हैं।",
+      "explanation_hindi": "सही उत्तर (c) है। असंरचित और खुला-समाप्त प्रश्नावली गुणात्मक मूल्यांकन उपकरण के रूप में कार्य करती हैं, जो अन्वेषणात्मक अनुसंधान के लिए उपयुक्त होती हैं। ये प्रतिभागियों को पूर्व निर्धारित उत्तर श्रेणियों द्वारा सीमित किए बिना अपने शब्दों में सूक्ष्म दृष्टिकोण व्यक्त करने की अनुमति देती हैं।",
       "topic": "Educational Measurement Concepts Tools and Techniques",
       "difficulty": "medium",
       "key_facts": [
         "Unstructured questionnaires allow for open responses.",
         "Open-ended questionnaires facilitate qualitative insights.",
-        "Printed answer key: (B) II and IV"
+        "Printed answer key: (C) II and IV"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -469,7 +469,7 @@
     {
       "id": "d2c86e0f-add0-4e58-8faf-6c11f5ba5f18",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "98. एक विद्यालय निरीक्षण के दौरान, एक अधिकारी\nसतत और समग्र मूल्यांकन के प्रभावी कार्यान्वयन\nका प्रमाण मांगता है। निम्नलिखित में से कौन सा\nमापन रिकॉर्ड सबसे मजबूत प्रमाण के रूप में\nकाम करेगा?",
+      "question_hindi": "एक विद्यालय निरीक्षण के दौरान, एक अधिकारी\nसतत और समग्र मूल्यांकन के प्रभावी कार्यान्वयन\nका प्रमाण मांगता है। निम्नलिखित में से कौन सा\nमापन रिकॉर्ड सबसे मजबूत प्रमाण के रूप में\nकाम करेगा?",
       "options_hindi": [
         "छात्र पोर्टफोलियो, नियमित\nफॉर्मेटिव चेकलिस्ट और विस्तृत\nअनुक्रमिक लॉग का संकलन",
         "एकल टर्मिनल परीक्षा के अंक",
@@ -507,12 +507,12 @@
     {
       "id": "fea3c468-3b79-4921-a71e-463285aeed3e",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "96. निम्नलिखित में से कौन-सा Cumulative Record Card (CRC) का उपयोग एक स्कूल प्रधान के लिए अनुपयुक्त है?",
+      "question_hindi": "निम्नलिखित में से कौन-सा Cumulative Record Card (CRC) का उपयोग एक स्कूल प्रधान के लिए अनुपयुक्त है?",
       "options_hindi": [
         "स्कूल मार्गदर्शन परामर्शदाताओं को व्यापक पृष्ठभूमि जानकारी प्रदान करना",
         "एक व्यक्तिगत छात्र के दीर्घकालिक शैक्षणिक विकास को समय के साथ व्यवस्थित रूप से ट्रैक करना",
-        "मध्य और उच्च विद्यालय के बीच छात्र शैक्षणिक संक्रमण के दौरान स्कूल स्टाफ की सहायता करना",
-        "अभिभावक-शिक्षक समूहों के साथ व्यक्तिगत पारिवारिक रिकॉर्ड सार्वजनिक रूप से साझा करना ताकि स्कूल के लिए धन जुटाया जा सके"
+        "अभिभावक-शिक्षक समूहों के साथ व्यक्तिगत पारिवारिक रिकॉर्ड सार्वजनिक रूप से साझा करना ताकि स्कूल के लिए धन जुटाया जा सके",
+        "मध्य और उच्च विद्यालय के बीच छात्र शैक्षणिक संक्रमण के दौरान स्कूल स्टाफ की सहायता करना"
       ],
       "option_labels": [
         "A",
@@ -527,17 +527,17 @@
       "options_english": [
         "Providing comprehensive background information to school guidance counselors",
         "Methodically tracking an individual student's longitudinal academic development over time",
-        "Assisting school staff during student academic transitions between middle and high school",
-        "Publicly sharing personal family records with parent-teacher groups to solicit school funds"
+        "Publicly sharing personal family records with parent-teacher groups to solicit school funds",
+        "Assisting school staff during student academic transitions between middle and high school"
       ],
-      "correct_answer": "d",
+      "correct_answer": "c",
       "explanation_english": "Cumulative Record Cards contain sensitive personal background information that must remain confidential. Using student growth records publicly to solicit school funds violates privacy guidelines and inappropriate administrative usage standards.",
-      "explanation_hindi": "सही उत्तर (d) है। Cumulative Record Cards में संवेदनशील व्यक्तिगत पृष्ठभूमि जानकारी होती है जिसे गोपनीय रखना आवश्यक है। छात्र विकास रिकॉर्ड का सार्वजनिक रूप से उपयोग करना स्कूल के लिए धन जुटाने के लिए गोपनीयता दिशानिर्देशों का उल्लंघन करता है और अनुपयुक्त प्रशासनिक उपयोग मानकों का उल्लंघन करता है।",
+      "explanation_hindi": "सही उत्तर (c) है। Cumulative Record Cards में संवेदनशील व्यक्तिगत पृष्ठभूमि जानकारी होती है जिसे गोपनीय रखना आवश्यक है। छात्र विकास रिकॉर्ड का सार्वजनिक रूप से उपयोग करना स्कूल के लिए धन जुटाने के लिए गोपनीयता दिशानिर्देशों का उल्लंघन करता है और अनुपयुक्त प्रशासनिक उपयोग मानकों का उल्लंघन करता है।",
       "topic": "Educational Measurement Concepts Tools and Techniques",
       "difficulty": "medium",
       "key_facts": [
         "Cumulative Record Cards contain sensitive information.",
-        "Printed answer key: (D) Publicly sharing personal family records",
+        "Printed answer key: (C) Publicly sharing personal family records",
         "Privacy guidelines must be adhered to in educational settings."
       ],
       "ai_processed": true,
@@ -588,9 +588,9 @@
       "question_hindi": "शैक्षणिक मूल्यांकन प्रक्रिया में, निम्नलिखित में से कौन सा अनुक्रम सही तार्किक प्रगति का प्रतिनिधित्व करता है?",
       "options_hindi": [
         "मूल्यांकन → आकलन → मापन",
-        "मापन → आकलन → मूल्यांकन",
+        "मापन → मूल्यांकन → आकलन",
         "आकलन → मापन → मूल्यांकन",
-        "मापन → मूल्यांकन → आकलन"
+        "मापन → आकलन → मूल्यांकन"
       ],
       "option_labels": [
         "A",
@@ -604,19 +604,19 @@
       "question_english": "In the educational evaluation process, which of the following sequences represents the correct logical progression?",
       "options_english": [
         "Evaluation → Assessment → Measurement",
-        "Measurement → Assessment → Evaluation",
+        "Measurement → Evaluation → Assessment",
         "Assessment → Measurement → Evaluation",
-        "Measurement → Evaluation → Assessment"
+        "Measurement → Assessment → Evaluation"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "The logical evaluation process begins with measurement, which collects basic quantitative data by assigning numerical values. Next, assessment interprets this empirical data alongside qualitative evidence to track learning progress and provide feedback. Finally, evaluation synthesizes all collected evidence to make formal value judgments, determine overall educational achievement, and award grades.",
-      "explanation_hindi": "सही उत्तर (b) है। शैक्षणिक मूल्यांकन प्रक्रिया में मापन से शुरू होता है, जो मात्रात्मक डेटा एकत्र करता है। इसके बाद, मूल्यांकन इस डेटा का विश्लेषण करता है और गुणात्मक साक्ष्यों के साथ मिलाकर सीखने की प्रगति को ट्रैक करता है। अंत में, मूल्यांकन सभी एकत्रित साक्ष्यों का संश्लेषण करता है और औपचारिक मूल्य निर्णय करता है।",
+      "explanation_hindi": "सही उत्तर (d) है। शैक्षणिक मूल्यांकन प्रक्रिया में मापन से शुरू होता है, जो मात्रात्मक डेटा एकत्र करता है। इसके बाद, मूल्यांकन इस डेटा का विश्लेषण करता है और गुणात्मक साक्ष्यों के साथ मिलाकर सीखने की प्रगति को ट्रैक करता है। अंत में, मूल्यांकन सभी एकत्रित साक्ष्यों का संश्लेषण करता है और औपचारिक मूल्य निर्णय करता है।",
       "topic": "Educational Measurement Concepts Tools and Techniques",
       "difficulty": "medium",
       "key_facts": [
         "मापन मात्रात्मक डेटा एकत्र करता है।",
         "मूल्यांकन सभी एकत्रित साक्ष्यों का संश्लेषण करता है।",
-        "Printed answer key: (B) Measurement → Assessment → Evaluation"
+        "Printed answer key: (D) Measurement → Assessment → Evaluation"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -624,12 +624,12 @@
     {
       "id": "39710d11-c577-4adc-9049-17d7b4a18d78",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "85. जब एक परीक्षण को मानकीकृत किया जाता है, तो मान स्थापित करने के लिए एक प्रतिनिधि नमूने का चयन करना महत्वपूर्ण होता है। यदि एक नमूना उच्च-आय वाले शहरी स्कूलों की ओर झुका हुआ है, तो परिणामस्वरूप मान likely:",
+      "question_hindi": "जब एक परीक्षण को मानकीकृत किया जाता है, तो मान स्थापित करने के लिए एक प्रतिनिधि नमूने का चयन करना महत्वपूर्ण होता है। यदि एक नमूना उच्च-आय वाले शहरी स्कूलों की ओर झुका हुआ है, तो परिणामस्वरूप मान likely:",
       "options_hindi": [
         "ग्रामीण स्कूलों के लिए पूरी तरह से लागू होंगे",
-        "सामान्य जनसंख्या की औसत क्षमता का अधिक अनुमान लगाएंगे",
+        "ग्रामीण छात्रों के स्कोर की व्याख्या पर कोई प्रभाव नहीं पड़ेगा",
         "सामान्य जनसंख्या की औसत क्षमता का कम अनुमान लगाएंगे",
-        "ग्रामीण छात्रों के स्कोर की व्याख्या पर कोई प्रभाव नहीं पड़ेगा"
+        "सामान्य जनसंख्या की औसत क्षमता का अधिक अनुमान लगाएंगे"
       ],
       "option_labels": [
         "A",
@@ -640,22 +640,22 @@
       "source": "AI-generated from supplied reference material; Educational Measurement Concepts Tools and Techniques",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
-      "question_english": "85. When standardizing a test, selecting a representative sample for establishing norms is critical. If a sample is skewed towards high-income urban schools, the resulting norms will likely:",
+      "question_english": "When standardizing a test, selecting a representative sample for establishing norms is critical. If a sample is skewed towards high-income urban schools, the resulting norms will likely:",
       "options_english": [
         "Be perfectly applicable to rural schools",
-        "Overestimate the average ability of the general population",
+        "Have no impact on the interpretation of rural students' scores",
         "Underestimate the average ability of the general population",
-        "Have no impact on the interpretation of rural students' scores"
+        "Overestimate the average ability of the general population"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Establishing norms using a sample skewed toward high-income urban schools overestimates average performance baselines. Applying these elevated norms across diverse student groups creates normative bias, systematically misrepresenting broader student achievement levels.",
-      "explanation_hindi": "सही उत्तर (b) है। उच्च-आय वाले शहरी स्कूलों की ओर झुके हुए नमूने का उपयोग करके मान स्थापित करने से औसत प्रदर्शन के मानक अधिक हो जाते हैं। इन ऊंचे मानों को विभिन्न छात्र समूहों पर लागू करने से मानक पूर्वाग्रह उत्पन्न होता है, जो व्यापक छात्र उपलब्धि स्तरों को व्यवस्थित रूप से गलत तरीके से प्रस्तुत करता है।",
+      "explanation_hindi": "सही उत्तर (d) है। उच्च-आय वाले शहरी स्कूलों की ओर झुके हुए नमूने का उपयोग करके मान स्थापित करने से औसत प्रदर्शन के मानक अधिक हो जाते हैं। इन ऊंचे मानों को विभिन्न छात्र समूहों पर लागू करने से मानक पूर्वाग्रह उत्पन्न होता है, जो व्यापक छात्र उपलब्धि स्तरों को व्यवस्थित रूप से गलत तरीके से प्रस्तुत करता है।",
       "topic": "Educational Measurement Concepts Tools and Techniques",
       "difficulty": "medium",
       "key_facts": [
         "Skewed samples can lead to biased norms in testing.",
         "High-income urban norms may not reflect rural student abilities.",
-        "Printed answer key: (B) Overestimate the average ability of the"
+        "Printed answer key: (D) Overestimate the average ability of the"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -663,7 +663,7 @@
     {
       "id": "2762154e-0adf-45f4-a237-e322226f9294",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "62. निम्नलिखित प्रकार की मापन त्रुटियों पर विचार करें:\nI. यादृच्छिक त्रुटियाँ\nII. प्रणालीगत त्रुटियाँ\nIII. नमूना त्रुटियाँ\nकौन-सी त्रुटि लगातार स्कोर को एक ही दिशा में प्रभावित करती है (जैसे, सभी स्कोर 5 अंक बढ़ जाते हैं) और मुख्य रूप से परीक्षण की वैधता को प्रभावित करती है न कि विश्वसनीयता को?",
+      "question_hindi": "निम्नलिखित प्रकार की मापन त्रुटियों पर विचार करें:\nI. यादृच्छिक त्रुटियाँ\nII. प्रणालीगत त्रुटियाँ\nIII. नमूना त्रुटियाँ\nकौन-सी त्रुटि लगातार स्कोर को एक ही दिशा में प्रभावित करती है (जैसे, सभी स्कोर 5 अंक बढ़ जाते हैं) और मुख्य रूप से परीक्षण की वैधता को प्रभावित करती है न कि विश्वसनीयता को?",
       "options_hindi": [
         "केवल यादृच्छिक त्रुटियाँ",
         "केवल प्रणालीगत त्रुटियाँ",
@@ -701,12 +701,12 @@
     {
       "id": "f14172b7-aa9e-405d-a65b-1810fe7e8bf9",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "97. नीचे दो कथन दिए गए हैं: एक को Assertion (A) और दूसरे को Reason (R) के रूप में लेबल किया गया है।\nAssertion (A): Difficulty index और discrimination index item analysis में आपस में निर्भर हैं। \nReason (R): ऐसे आइटम जो बहुत आसान हैं (P 1.0 के करीब) या बहुत कठिन हैं (P के करीब)",
+      "question_hindi": "नीचे दो कथन दिए गए हैं: एक को Assertion (A) और दूसरे को Reason (R) के रूप में लेबल किया गया है।\nAssertion (A): Difficulty index और discrimination index item analysis में आपस में निर्भर हैं। \nReason (R): ऐसे आइटम जो बहुत आसान हैं (P 1.0 के करीब) या बहुत कठिन हैं (P के करीब)",
       "options_hindi": [
-        "A और R दोनों सत्य हैं, और R, A की सही व्याख्या है।",
+        "A असत्य है, लेकिन R सत्य है।",
         "A और R दोनों सत्य हैं, लेकिन R, A की सही व्याख्या नहीं है।",
         "A सत्य है, लेकिन R असत्य है।",
-        "A असत्य है, लेकिन R सत्य है।"
+        "A और R दोनों सत्य हैं, और R, A की सही व्याख्या है।"
       ],
       "option_labels": [
         "A",
@@ -719,19 +719,19 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).\nAssertion (A): Difficulty index and discrimination index are interdependent in item analysis.\nReason (R): Items that are either too easy (P approaching 1.0) or too difficult (P approaching",
       "options_english": [
-        "Both A and R are true, and R is the correct explanation of A.",
+        "A is false, but R is true.",
         "Both A and R are true, but R is NOT the correct explanation of A.",
         "A is true, but R is false.",
-        "A is false, but R is true."
+        "Both A and R are true, and R is the correct explanation of A."
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Difficulty and discrimination indices are psychometrically interdependent. Items that are extremely easy or extremely difficult yield minimal response variance, restricting their mathematical capacity to differentiate between high and low achievers.",
-      "explanation_hindi": "सही उत्तर (a) है। Difficulty और discrimination indices मनोमापी रूप से आपस में निर्भर होते हैं। जो आइटम अत्यधिक आसान या अत्यधिक कठिन होते हैं, वे न्यूनतम प्रतिक्रिया भिन्नता उत्पन्न करते हैं, जिससे उनके गणितीय क्षमता को उच्च और निम्न प्रदर्शन करने वालों के बीच भेद करने में बाधा आती है।",
+      "explanation_hindi": "सही उत्तर (d) है। Difficulty और discrimination indices मनोमापी रूप से आपस में निर्भर होते हैं। जो आइटम अत्यधिक आसान या अत्यधिक कठिन होते हैं, वे न्यूनतम प्रतिक्रिया भिन्नता उत्पन्न करते हैं, जिससे उनके गणितीय क्षमता को उच्च और निम्न प्रदर्शन करने वालों के बीच भेद करने में बाधा आती है।",
       "topic": "Educational Measurement Concepts Tools and Techniques",
       "difficulty": "medium",
       "key_facts": [
         "Difficulty and discrimination indices are interdependent.",
-        "Printed answer key: (A) Both A and R are true and R is the correct explanation of A",
+        "Printed answer key: (D) Both A and R are true and R is the correct explanation of A",
         "Items that are too easy or too difficult yield minimal response variance."
       ],
       "ai_processed": true,

@@ -124,9 +124,9 @@
       "created_at": "2026-10-20T16:50:00.000+00:00",
       "question_hindi": "एक नवनियुक्त स्नातकोत्तर शिक्षक (PGT) उसी वित्तीय वर्ष के सितंबर माह में एक सरकारी स्कूल में कार्यभार ग्रहण करता है। शिक्षक ने इससे पूर्व अप्रैल से अगस्त तक एक सहायता प्राप्त/निजी स्कूल में कार्य किया था। धारा 192 के तहत टीडीएस काटने के प्रयोजन के लिए, वर्तमान DDO का वैधानिक कर्तव्य क्या है?",
       "options_hindi": [
-        "केवल सरकारी स्कूल द्वारा दिए गए वेतन पर विचार करें और पूर्व रोजगार को पूरी तरह से अनदेखा कर दें।",
-        "कर्मचारी को दोनों रोजगारों के लिए दो अलग-अलग वार्षिक आयकर रिटर्न तैयार करने और दाखिल करने का औपचारिक निर्देश दें।",
         "फॉर्म 12B में पिछले नियोक्ता द्वारा भुगतान किए गए वेतन और काटे गए टीडीएस का विवरण प्राप्त करें और कुल संयुक्त वेतन पर टीडीएस की गणना करें",
+        "कर्मचारी को दोनों रोजगारों के लिए दो अलग-अलग वार्षिक आयकर रिटर्न तैयार करने और दाखिल करने का औपचारिक निर्देश दें।",
+        "केवल सरकारी स्कूल द्वारा दिए गए वेतन पर विचार करें और पूर्व रोजगार को पूरी तरह से अनदेखा कर दें।",
         "टीडीएस काटने से बचें क्योंकि वर्ष के मध्य में हुई नियुक्तियों पर DDO का कोई अधिकार क्षेत्र नहीं होता है।"
       ],
       "option_labels": [
@@ -140,18 +140,18 @@
       "language": "bilingual",
       "question_english": "A newly recruited Post Graduate Teacher (PGT) joins a government school in September. The teacher had previously worked in an aided/private school from April to August of the same financial year. For the purpose of deducting TDS under Section 192, what is the statutory duty of the current DDO?",
       "options_english": [
-        "Consider exclusively the salary paid by the government school and disregard the previous employment completely.",
-        "Formally instruct the employee to prepare and file two separate annual income tax returns for the two employments.",
         "Obtain details of salary paid and TDS deducted by the previous employer in Form 12B and compute TDS on aggregate salary.",
+        "Formally instruct the employee to prepare and file two separate annual income tax returns for the two employments.",
+        "Consider exclusively the salary paid by the government school and disregard the previous employment completely.",
         "Refrain from deducting TDS as the DDO has no jurisdiction over mid-year appointments."
       ],
-      "correct_answer": "c",
+      "correct_answer": "a",
       "explanation_english": "Under Section 192(2) of the Income Tax Act, 1961 read with Rule 26A of the Income Tax Rules, where an assessee is employed simultaneously under more than one employer, or where he has held successive employments under more than one employer during the financial year, he may furnish to the current employer/DDO details of salary and TDS from the other/previous employer in Form 12B.\n\nUpon receiving Form 12B verified by the employee, the current DDO must:\n1. Aggregate the previous salary and current salary for the entire financial year.\n2. Deduct allowable deductions across the full year.\n3. Compute the overall annual tax liability.\n4. Give credit for TDS already deducted by the previous employer, and deduct the balance tax in equal monthly installments over the remaining months (September to March).\n\nIf the previous salary is ignored, the employee would end up receiving standard deduction and basic exemption twice, leading to significant under-deduction of tax.",
       "explanation_hindi": "आयकर अधिनियम, 1961 की धारा 192(2) और आयकर नियम के नियम 26A के अनुसार, जब कोई कर्मचारी वित्तीय वर्ष के दौरान एक से अधिक नियोक्ताओं के अधीन कार्य करता है या वर्ष के मध्य में नौकरी बदलता है, तो वह फॉर्म 12B में पिछले नियोक्ता से प्राप्त वेतन और काटे गए टीडीएस का विवरण वर्तमान नियोक्ता/DDO को प्रस्तुत कर सकता है।\n\nकर्मचारी द्वारा सत्यापित फॉर्म 12B प्राप्त करने पर वर्तमान DDO का यह दायित्व है कि:\n1. पूरे वित्तीय वर्ष के लिए पिछले और वर्तमान वेतन को संयोजित (Aggregate) करे।\n2. पूरे वर्ष के लिए अनुमेय कटौतियों की गणना करे।\n3. कुल वार्षिक कर देयता का निर्धारण करे।\n4. पिछले नियोक्ता द्वारा पहले ही काटे गए टीडीएस का क्रेडिट देते हुए, शेष कर को बचे हुए महीनों (सितंबर से मार्च) के दौरान समान मासिक किस्तों में काटे।\n\nयदि पिछले वेतन को छोड़ दिया जाए, तो कर्मचारी को दोहरी मूल छूट और मानक कटौती का अनुचित लाभ मिल जाएगा, जिससे कर की गंभीर अल्प-कटौती होगी।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (C) Obtain previous salary and TDS details in Form 12B to include in current TDS calculations.",
+        "Printed answer key: (A) Obtain previous salary and TDS details in Form 12B to include in current TDS calculations.",
         "Answer explanation extracted from supplied reference material: Form 12B to include in current TDS calculations. When an employee joins mid-year after serving in another organization, the current Drawing and Disbursing Officer must obtain details of previous salary and tax deducted in Form 12B. This enables the current employer to aggregate total income, compute accurate overall tax liability, and deduct appropriate tax at source for the year."
       ],
       "ai_processed": true,
@@ -390,9 +390,9 @@
       "created_at": "2026-10-20T16:50:00.000+00:00",
       "question_hindi": "स्रोत पर कर कटौती (TDS) के संबंध में आयकर अधिनियम की धारा और उससे संबंधित भुगतान की प्रकृति का सही सुमेलित युग्म पहचानिए:",
       "options_hindi": [
-        "धारा 194C - ठेकेदारों और उप-ठेकेदारों को भुगतान",
-        "धारा 192 - किराए का भुगतान",
         "धारा 194J - वेतन का भुगतान",
+        "धारा 192 - किराए का भुगतान",
+        "धारा 194C - ठेकेदारों और उप-ठेकेदारों को भुगतान",
         "धारा 194I - व्यावसायिक या तकनीकी सेवाओं के लिए शुल्क"
       ],
       "option_labels": [
@@ -406,18 +406,18 @@
       "language": "bilingual",
       "question_english": "Identify the correctly matched pair of the Income Tax Act Section with its corresponding Nature of Payment for Tax Deducted at Source (TDS):",
       "options_english": [
-        "Section 194C - Payment to Contractors and Sub-contractors",
-        "Section 192 - Payment of Rent",
         "Section 194J - Payment of Salary",
+        "Section 192 - Payment of Rent",
+        "Section 194C - Payment to Contractors and Sub-contractors",
         "Section 194I - Fees for Professional or Technical Services"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "The correct match is Section 194C - Payment to Contractors and Sub-contractors.\n\nThe correct mappings under Chapter XVII-B of the Income Tax Act, 1961 are:\n- Section 192: Deduction of tax at source from Salary.\n- Section 194C: Deduction of tax at source on payments made to Contractors and Sub-contractors for carrying out any work.\n- Section 194I: Deduction of tax at source on payments of Rent (for land, building, furniture, or machinery).\n- Section 194J: Deduction of tax at source on Fees for Professional or Technical Services, royalty, or director's remuneration.",
       "explanation_hindi": "सही सुमेलित युग्म है: धारा 194C - ठेकेदारों और उप-ठेकेदारों को भुगतान।\n\nआयकर अधिनियम, 1961 के अध्याय XVII-B के तहत सही मिलान इस प्रकार हैं:\n- धारा 192: वेतन (Salary) से स्रोत पर कर कटौती।\n- धारा 194C: किसी भी कार्य के लिए ठेकेदारों और उप-ठेकेदारों (Contractors) को किए गए भुगतान पर टीडीएस।\n- धारा 194I: किराए (Rent - भूमि, भवन, फर्नीचर, मशीनरी आदि) के भुगतान पर टीडीएस।\n- धारा 194J: व्यावसायिक या तकनीकी सेवाओं (Professional/Technical Services) के शुल्क पर टीडीएस।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (A) Section 194C - Payment to Contractors",
+        "Printed answer key: (C) Section 194C - Payment to Contractors",
         "Answer explanation extracted from supplied reference material: Section 194C specifically deals with deduction of tax at source on payments made to contractors and sub-contractors for work contracts. Meanwhile, Section 192 applies to salary payments, Section 194I applies to rent payments, and Section 194J applies to fees for professional or technical services under the Income Tax Act statutory provisions."
       ],
       "ai_processed": true,
@@ -505,16 +505,16 @@
       "question_english": "A Vice-Principal residing with their parents in a residential house owned exclusively by the parents wishes to claim HRA exemption under Section 10(13A) by paying monthly rent to them. Under the provisions of the Income Tax Act and Rules, is this legally permissible?",
       "question_hindi": "एक उप-प्रधानाचार्य (Vice-Principal) जो अपने माता-पिता के पूर्ण स्वामित्व वाले मकान में उनके साथ रहते हैं, उन्हें मासिक किराया देकर धारा 10(13A) के तहत HRA छूट का दावा करना चाहते हैं। आयकर अधिनियम और नियमों के अंतर्गत क्या यह कानूनी रूप से अनुमेय है?",
       "options_english": [
-        "Yes, provided actual rent is paid, valid rent receipts and agreement exist, and the parents declare this rental income in their tax returns.",
+        "No, because blood relatives cannot enter into a valid landlord-tenant contract under tax laws.",
         "No, rent paid to immediate blood relatives is strictly prohibited under HRA exemption rules.",
         "Yes, but only if the recipient parents do not have any other taxable source of income.",
-        "No, because blood relatives cannot enter into a valid landlord-tenant contract under tax laws."
+        "Yes, provided actual rent is paid, valid rent receipts and agreement exist, and the parents declare this rental income in their tax returns."
       ],
       "options_hindi": [
-        "हाँ, बशर्ते वास्तविक किराया दिया जाए, वैध किराया रसीदें व अनुबंध मौजूद हों, और माता-पिता इस किराए की आय को अपने आयकर रिटर्न में घोषित करें",
+        "नहीं, क्योंकि कर कानूनों के तहत रक्त संबंधी आपस में वैध मकान मालिक-किरायेदार अनुबंध नहीं कर सकते।",
         "नहीं, HRA छूट नियमों के तहत सगे संबंधियों को दिया गया किराया सख्त वर्जित है।",
         "हाँ, लेकिन केवल तभी जब प्राप्तकर्ता माता-पिता के पास आय का कोई अन्य कर-योग्य स्रोत न हो।",
-        "नहीं, क्योंकि कर कानूनों के तहत रक्त संबंधी आपस में वैध मकान मालिक-किरायेदार अनुबंध नहीं कर सकते।"
+        "हाँ, बशर्ते वास्तविक किराया दिया जाए, वैध किराया रसीदें व अनुबंध मौजूद हों, और माता-पिता इस किराए की आय को अपने आयकर रिटर्न में घोषित करें"
       ],
       "option_labels": [
         "A",
@@ -522,7 +522,7 @@
         "C",
         "D"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Under Section 10(13A) of the Income Tax Act, 1961, paying rent to parents to claim HRA exemption is legally permissible, provided the transaction is genuine and not a colorable device. The essential legal conditions are:\n1. The parents must be the legal and beneficial owners of the property (the employee cannot be a co-owner);\n2. Actual rent must be remitted (preferably via banking channels like NEFT/UPI/Cheque);\n3. Proper documentary evidence (rent agreement, rent receipts, and landlord's PAN if annual rent exceeds ₹1,00,000) must be furnished to the DDO;\n4. The parents must disclose this rental income under the head 'Income from House Property' in their own annual Income Tax Returns and pay tax accordingly.\nNote that paying rent to a spouse is not recognized by tax tribunals due to the relationship of cohabitation, but paying rent to parents with full documentation is well-settled and legally valid.",
       "explanation_hindi": "आयकर अधिनियम, 1961 की धारा 10(13A) के तहत माता-पिता को किराया देकर HRA छूट प्राप्त करना कानूनी रूप से पूरी तरह वैध है, बशर्ते यह लेनदेन वास्तविक हो। इसके लिए आवश्यक शर्तें निम्नलिखित हैं:\n1. वह संपत्ति कानूनी रूप से केवल माता-पिता के नाम पर पंजीकृत होनी चाहिए (कर्मचारी उसमें सह-मालिक न हो);\n2. किराए का वास्तविक भुगतान किया जाना चाहिए (अधिमानतः बैंक खाते या चेक/UPI के माध्यम से);\n3. वैध किराया अनुबंध (Rent Agreement), मासिक किराया रसीदें और ₹1,00,000 वार्षिक से अधिक होने पर माता-पिता का PAN DDO को जमा किया जाना चाहिए;\n4. माता-पिता द्वारा इस किराए को अपने आयकर रिटर्न में 'मकान संपत्ति से आय' (Income from House Property) शीर्षक के तहत घोषित किया जाना चाहिए।\n(कर कानूनों में पति-पत्नी के बीच किराए को अमान्य माना जाता है, परंतु माता-पिता को वास्तविक किराया भुगतान पूरी तरह मान्य है)।",
       "source": "AI-generated from supplied reference material; Income Tax and GST Basics for School Administration",
@@ -531,7 +531,7 @@
       "language": "bilingual",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (A) Yes, if actual rent is paid, receipts exist, and parents declare the income.",
+        "Printed answer key: (D) Yes, if actual rent is paid, receipts exist, and parents declare the income.",
         "Answer explanation extracted from supplied reference material: parents declare the income. Salaried individuals residing in a house owned by their parents can legally claim House Rent Allowance exemption by paying actual rent to them. To satisfy tax authorities, genuine financial transactions, rent receipts, and lease agreements must exist, and the receiving parents must declare this rental income in their personal income tax returns."
       ],
       "ai_processed": true,
@@ -619,8 +619,8 @@
       "question_hindi": "वित्तीय नियमों और कराधान अनुपालन के संबंध में एक विद्यालय प्राचार्य द्वारा की गई निम्नलिखित प्रशासनिक कार्यवाहियों पर विचार कीजिए:\nI. नवस्थापित विद्यालय के लिए आहरण एवं संवितरण अधिकारी (DDO) के रूप में पदभार ग्रहण करते ही तुरंत कर कटौती एवं संग्रह खाता संख्या (TAN) के लिए आवेदन करना।\nII. किसी शिक्षक को फॉर्म 16 जारी करने से यह कहते हुए मना कर देना कि उसका त्रैमासिक टीडीएस रिटर्न TRACES पोर्टल द्वारा पहले ही सफलतापूर्वक स्वीकार और संसाधित किया जा चुका है।\nIII. GeM पोर्टल पर ₹5,00,000 के इंटरैक्टिव स्मार्ट पैनल खरीदने से पहले विक्रेता के सक्रिय GSTIN और विवरणी दाखिल करने की स्थिति का सत्यापन करना।\nIV. छात्र शुल्क परिपत्र में यह स्पष्ट रूप से उल्लेख करना कि अधिसूचना संख्या 12/2017-सेंट्रल टैक्स (रेट) के तहत विद्यालय द्वारा प्रदान की जाने वाली मूल शैक्षणिक सेवाएं जीएसटी से मुक्त हैं।\nउपर्युक्त में से कौन-सी प्रशासनिक कार्यवाहियां सही एवं विधिसम्मत प्रशासनिक आचरण को दर्शाती हैं?",
       "options_hindi": [
         "केवल I और III",
-        "केवल I, III और IV",
         "केवल II और IV",
+        "केवल I, III और IV",
         "I, II, III और IV"
       ],
       "option_labels": [
@@ -635,17 +635,17 @@
       "question_english": "Consider the following administrative actions undertaken by a school Principal regarding financial compliance and tax rules:\nI. Applying for a Tax Deduction and Collection Account Number (TAN) immediately upon being designated as a Drawing and Disbursing Officer (DDO) for a newly opened school.\nII. Refusing to issue Form 16 to a teaching staff member on the grounds that their quarterly TDS return had already been successfully accepted and processed by TRACES.\nIII. Verifying the active GSTIN and statutory filing status of a supplier prior to procuring interactive smart panels worth ₹5,00,000 on the GeM portal.\nIV. Stating clearly in the student fee circular that core educational curriculum services provided by the school are exempt from GST under Notification No. 12/2017-Central Tax (Rate).\nWhich of the actions listed above reflect correct and statutory compliant administrative behavior?",
       "options_english": [
         "I and III only",
-        "I, III, and IV only",
         "II and IV only",
+        "I, III, and IV only",
         "I, II, III, and IV"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "Actions I, III, and IV represent correct, legally compliant administrative behavior, whereas Action II is a serious statutory violation. Under Section 203A of the Income Tax Act, 1961, every person deducting tax must obtain a TAN. Under Section 203 read with Rule 31, an employer is legally obligated to furnish Form 16 (Part A downloaded from TRACES and Part B) to every salaried employee from whom tax has been deducted by 15th June; merely filing the quarterly return does not absolve the DDO of this obligation, and failure to issue Form 16 attracts a statutory penalty of ₹500 per day under Section 272A(2)(g). Checking vendor GST credentials on GeM (Action III) complies with General Financial Rules (GFR) to avoid fraudulent billing. Notifying GST exemption on core education under Entry 66 of Notification No. 12/2017-Central Tax (Rate) (Action IV) ensures administrative transparency. Therefore, I, III, and IV are correct.",
       "explanation_hindi": "कार्यवाही I, III और IV विधिसम्मत और सही प्रशासनिक आचरण को दर्शाती हैं, जबकि कार्यवाही II कानून का गंभीर उल्लंघन है। आयकर अधिनियम, 1961 की धारा 203A के तहत कर कटौती करने वाले प्रत्येक DDO के लिए TAN प्राप्त करना अनिवार्य है। धारा 203 एवं नियम 31 के अनुसार, जिस कर्मचारी का टीडीएस काटा गया है, उसे 15 जून तक फॉर्म 16 (TRACES से डाउनलोड किया गया भाग A तथा नियोक्ता द्वारा तैयार भाग B) जारी करना नियोक्ता का सांविधिक दायित्व है; केवल रिटर्न दाखिल कर देने से DDO इस दायित्व से मुक्त नहीं हो जाता (फॉर्म 16 जारी न करने पर धारा 272A(2)(g) के तहत ₹500 प्रतिदिन का जुर्माना लग सकता है)। GeM पोर्टल पर ₹5 लाख के सामान की खरीद से पहले विक्रेता के GST पंजीकरण का सत्यापन (III) और शुल्क परिपत्र में शिक्षा पर जीएसटी छूट (अधिसूचना 12/2017 के तहत) का पारदर्शी उल्लेख (IV) वित्तीय शुचिता के अनुकूल हैं। अतः केवल I, III और IV सही हैं।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (B) I, III, and IV only",
+        "Printed answer key: (C) I, III, and IV only",
         "Answer explanation extracted from supplied reference material: Obtaining a TAN upon appointment as DDO, verifying supplier GST credentials on GeM, and displaying GST exemption notices on student fee circulars represent compliant administrative actions. Conversely, refusing to issue Form 16 to an employee whose tax was deducted violates statutory obligations under Section 203 of the Income Tax Act."
       ],
       "ai_processed": true,
@@ -656,8 +656,8 @@
       "created_at": "2026-10-20T16:50:00.000+00:00",
       "question_hindi": "यदि कोई विद्यालय स्थानीय ठेकेदारों (Contractors) को मरम्मत, रखरखाव या निर्माण कार्य हेतु नियुक्त करता है और आयकर अधिनियम की धारा 194C के तहत टीडीएस काटता है, तो डीडीओ (DDO) को इन गैर-वेतन कटौतियों की त्रैमासिक विवरणी दाखिल करने हेतु किस फॉर्म का उपयोग करना चाहिए?",
       "options_hindi": [
-        "फॉर्म 26Q (Form 26Q)",
         "फॉर्म 24Q (Form 24Q)",
+        "फॉर्म 26Q (Form 26Q)",
         "फॉर्म 27Q (Form 27Q)",
         "फॉर्म 16A (Form 16A)"
       ],
@@ -672,18 +672,18 @@
       "language": "bilingual",
       "question_english": "When a school engages local contractors for civil works or maintenance and deducts TDS under Section 194C, which statutory quarterly return must the DDO use to report these non-salary tax deductions?",
       "options_english": [
-        "Form 26Q",
         "Form 24Q",
+        "Form 26Q",
         "Form 27Q",
         "Form 16A"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Under Rule 31A of the Income Tax Rules, Form 26Q is the prescribed statutory quarterly return for reporting Tax Deducted at Source (TDS) on all resident payments other than salaries. When a school Principal/DDO pays resident vendors or contractors (e.g., for repairs, security, cleaning, transport, civil maintenance) and deducts tax under Section 194C (or Section 194J for professional services), the quarterly filing must be done via Form 26Q. In contrast, Form 24Q is strictly for salaries (Section 192), Form 27Q is for non-resident deductees, and Form 16A is the quarterly TDS certificate issued to the vendor (not the return itself).",
       "explanation_hindi": "आयकर नियम 31A के अनुसार, 'फॉर्म 26Q' (Form 26Q) भारत में निवासी व्यक्तियों/फर्मों को किए गए सभी गैर-वेतन भुगतानों (जैसे धारा 194C के तहत ठेकेदारों, धारा 194J के तहत व्यावसायिक सेवाओं आदि) पर काटे गए टीडीएस की त्रैमासिक विवरणी दाखिल करने के लिए निर्धारित फॉर्म है। विद्यालय में मरम्मत, रखरखाव या अन्य सेवाओं के बिलों से काटे गए टीडीएस का विवरण फॉर्म 26Q में दाखिल किया जाता है। इसके विपरीत, फॉर्म 24Q कर्मचारियों के वेतन (धारा 192) के लिए है, फॉर्म 27Q अनिवासी व्यक्तियों के लिए है, और फॉर्म 16A ठेकेदार को जारी किया जाने वाला प्रमाण-पत्र है।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (A) Form 26Q",
+        "Printed answer key: (B) Form 26Q",
         "Answer explanation extracted from supplied reference material: Form 26Q is the statutory quarterly return used for reporting Tax Deducted at Source on all payments other than salaries made to resident payees. When a Drawing and Disbursing Officer deducts tax under Section 194C for contract services like maintenance or repairs, the details must be submitted via Form 26Q."
       ],
       "ai_processed": true,

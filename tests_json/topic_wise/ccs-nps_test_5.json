@@ -48,9 +48,9 @@
       "created_at": "2026-10-20T19:00:00.000+00:00",
       "question_hindi": "केंद्रीय सिविल सेवा (पेंशन) नियम, 2021 के अंतर्गत सेवानिवृत्ति उपदान (Retirement Gratuity) और मृत्यु उपदान (Death Gratuity) की गणना हेतु \"परिलब्धियां\" (Emoluments) की परिभाषा में निम्नलिखित में से कौन-से घटक शामिल हैं?",
       "options_hindi": [
-        "केवल मूल वेतन (Basic Pay)",
-        "मूल वेतन तथा मकान किराया भत्ता (HRA)",
         "मूल वेतन तथा महंगाई भत्ता (DA)",
+        "मूल वेतन तथा मकान किराया भत्ता (HRA)",
+        "केवल मूल वेतन (Basic Pay)",
         "मूल वेतन, महंगाई भत्ता और परिवहन भत्ता (Transport Allowance)"
       ],
       "option_labels": [
@@ -64,18 +64,18 @@
       "language": "bilingual",
       "question_english": "Which of the following components are included in the definition of \"Emoluments\" specifically for the purpose of calculating Retirement Gratuity and Death Gratuity under the CCS (Pension) Rules, 2021?",
       "options_english": [
-        "Basic Pay only",
-        "Basic Pay plus House Rent Allowance (HRA)",
         "Basic Pay plus Dearness Allowance (DA)",
+        "Basic Pay plus House Rent Allowance (HRA)",
+        "Basic Pay only",
         "Basic Pay, Dearness Allowance, and Transport Allowance"
       ],
-      "correct_answer": "c",
+      "correct_answer": "a",
       "explanation_english": "Under Rule 31 and Rule 45 of the Central Civil Services (Pension) Rules, 2021, the term 'Emoluments' carries distinct meanings for pension versus gratuity. For the calculation of monthly Superannuation/Retirement Pension under Rule 31, 'emoluments' comprises solely the Basic Pay in the applicable level of the Pay Matrix (and Non-Practicing Allowance for medical officers), excluding all other allowances. However, specifically for the computation of Retirement Gratuity and Death Gratuity under Rule 45, 'Emoluments' is defined as Basic Pay plus Dearness Allowance (DA) admissible on the date of retirement or death. Other compensatory allowances such as House Rent Allowance (HRA), Transport Allowance (TA), Children Education Allowance (CEA), or Special Duty Allowance are strictly excluded from the computation of gratuity. The inclusion of DA in gratuity emoluments protects the terminal lump-sum benefit against inflation. The DDO and Head of Office must apply the exact DA percentage prevalent on the date of superannuation or death when preparing Form 7.",
       "explanation_hindi": "केंद्रीय सिविल सेवा (पेंशन) नियम, 2021 के नियम 31 और नियम 45 के अनुसार, पेंशन और उपदान की गणना के लिए 'परिलब्धियों' (Emoluments) की परिभाषा भिन्न-भिन्न है। मासिक पेंशन की गणना (नियम 31) के लिए परिलब्धियों का अर्थ केवल वेतन मैट्रिक्स में आहरित मूल वेतन (Basic Pay) और डॉक्टरों के मामले में एनपीए (NPA) होता है। किंतु सेवानिवृत्ति उपदान (Retirement Gratuity) और मृत्यु उपदान (Death Gratuity) की गणना (नियम 45) के विशिष्ट प्रयोजन हेतु 'परिलब्धियों' में मूल वेतन (Basic Pay) के साथ सेवानिवृत्ति अथवा मृत्यु की तिथि को देय महंगाई भत्ता (Dearness Allowance - DA) शामिल किया जाता है। अन्य भत्ते जैसे मकान किराया भत्ता (HRA), परिवहन भत्ता (TA) आदि इसमें पूरी तरह वर्जित होते हैं। उपदान में डीए शामिल करने से सेवानिवृत्त कर्मचारी को मुद्रास्फीति के विरुद्ध वित्तीय सुरक्षा मिलती है। आहरण एवं संवितरण अधिकारी (DDO) को बिल बनाते समय सेवानिवृत्ति तिथि पर प्रभावी सटीक डीए दर का उपयोग करना होता है।",
       "topic": "CCS Pension Rules, 2021 and NPS",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (C) Basic Pay plus Dearness Allowance",
+        "Printed answer key: (A) Basic Pay plus Dearness Allowance",
         "Answer explanation extracted from supplied reference material: For the specific purpose of calculating Retirement Gratuity and Death Gratuity under the Central Civil Services (Pension) Rules, the term emoluments includes basic pay along with applicable dearness allowance drawn on the date of retirement or death. Other allowances, such as house rent allowance or transport allowance, are strictly excluded from emoluments."
       ],
       "ai_processed": true,
@@ -87,9 +87,9 @@
       "question_hindi": "CCS (पेंशन) नियम, 2021 के अंतर्गत, जब सेवारत केंद्र सरकार का कोई कर्मचारी अचानक लापता (missing) हो जाता है और उसका कोई अता-पता नहीं चलता, तो पुलिस में प्राथमिकी दर्ज कराने के बाद किस वैधानिक न्यूनतम प्रतीक्षा अवधि के पश्चात पात्र परिवार को पारिवारिक पेंशन और अन्य सेवानिवृत्ति लाभ स्वीकृत किए जा सकते हैं?",
       "options_hindi": [
         "स्थानीय पुलिस थाने में औपचारिक प्रथम सूचना रिपोर्ट (FIR) दर्ज होने के तुरंत बाद।",
-        "पुलिस FIR दर्ज होने की तिथि से छह (6) महीने बाद, बशर्ते कि पुलिस द्वारा 'पता न चलने' (non-traceable) की रिपोर्ट दी गई हो तथा क्षतिपूर्ति बंधपत्र निष्पादित किया गया हो",
+        "केवल सात (7) वर्ष की अवधि पूरी होने के बाद, जब भारतीय साक्ष्य अधिनियम की धारा 108 के तहत विधिक रूप से नागरिक मृत्यु मान ली जाती है।",
         "लापता होने की सूचित तिथि से ठीक दो (2) वर्ष की अनिवार्य प्रतीक्षा अवधि पूर्ण होने के पश्चात।",
-        "केवल सात (7) वर्ष की अवधि पूरी होने के बाद, जब भारतीय साक्ष्य अधिनियम की धारा 108 के तहत विधिक रूप से नागरिक मृत्यु मान ली जाती है।"
+        "पुलिस FIR दर्ज होने की तिथि से छह (6) महीने बाद, बशर्ते कि पुलिस द्वारा 'पता न चलने' (non-traceable) की रिपोर्ट दी गई हो तथा क्षतिपूर्ति बंधपत्र निष्पादित किया गया हो"
       ],
       "option_labels": [
         "A",
@@ -103,17 +103,17 @@
       "question_english": "Under the CCS (Pension) Rules, 2021, when an in-service Central Government employee suddenly goes missing and their whereabouts remain unknown, after what statutory minimum waiting period can Family Pension and other terminal retirement benefits be sanctioned to the eligible family?",
       "options_english": [
         "Immediately upon the registration of a formal First Information Report (FIR) at the local police station",
-        "Six (6) months after the date of lodging the police FIR, subject to a police non-traceable report and execution of an indemnity bond",
+        "Only after the completion of seven (7) years, when civil death is legally presumed under Section 108 of the Indian Evidence Act",
         "After a mandatory waiting period of exactly two (2) years from the reported date of disappearance",
-        "Only after the completion of seven (7) years, when civil death is legally presumed under Section 108 of the Indian Evidence Act"
+        "Six (6) months after the date of lodging the police FIR, subject to a police non-traceable report and execution of an indemnity bond"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Under Rule 50(26) and Rule 51 of the Central Civil Services (Pension) Rules, 2021 (codifying longstanding DoP&PW guidelines), when a government servant or pensioner disappears and their whereabouts are unknown, the family does not have to wait for seven years (for legal presumption of death under Section 108 of the Evidence Act). Family pension, retirement/death gratuity, leave encashment, and GPF balances can be sanctioned and disbursed to the family six (6) months after the date of lodging a First Information Report (FIR) with the police, provided:\n1. The police authorities certify through a formal report that the employee could not be traced despite all reasonable efforts;\n2. The claimants execute an Indemnity Bond with sureties undertaking to refund payments if the missing employee subsequently reappears.",
       "explanation_hindi": "केंद्रीय सिविल सेवा (पेंशन) नियम, 2021 के नियम 50(26) तथा नियम 51 के अनुसार, यदि कोई सेवारत सरकारी कर्मचारी या पेंशनभोगी लापता हो जाता है, तो परिवार को भारतीय साक्ष्य अधिनियम की धारा 108 के तहत विधिक मृत्यु की 7 वर्ष की सामान्य प्रतीक्षा नहीं करनी पड़ती। पुलिस में प्रथम सूचना रिपोर्ट (FIR) दर्ज कराने के छह (6) माह बाद परिवार को पारिवारिक पेंशन, उपदान, अवकाश नकदीकरण और GPF का भुगतान स्वीकृत किया जा सकता है, बशर्ते कि:\n1. पुलिस द्वारा यह औपचारिक रिपोर्ट दी जाए कि तमाम प्रयासों के बावजूद कर्मचारी का कोई सुराग नहीं मिल सका है (Non-traceable report);\n2. परिवार के सदस्य इस आशय का एक क्षतिपूर्ति बंधपत्र (Indemnity Bond) निष्पादित करें कि यदि कर्मचारी भविष्य में जीवित पुनः उपस्थित होता है, तो प्राप्त की गई राशि सरकार को वापस कर दी जाएगी।",
       "topic": "CCS Pension Rules, 2021 and NPS",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (B) 6 months after filing FIR and police non-traceable report.",
+        "Printed answer key: (D) 6 months after filing FIR and police non-traceable report.",
         "Answer explanation extracted from supplied reference material: traceable report. When a government servant disappears and their whereabouts remain unknown, the family can be granted family pension and gratuity six months after filing a Police First Information Report, provided the police issue a non-traceable report and the family executes an indemnity bond with required sureties."
       ],
       "ai_processed": true,
@@ -125,8 +125,8 @@
       "question_hindi": "यदि प्रशासनिक त्रुटियों के कारण और सरकारी कर्मचारी की बिना किसी गलती के उपदान (Gratuity) का भुगतान इसकी देय तिथि से तीन माह से अधिक विलंबित होता है, तो सीसीएस (पेंशन) नियम, 2021 का नियम 65 क्या अनिवार्य करता है?",
       "options_hindi": [
         "प्रशासनिक क्षतिपूर्ति के रूप में सरकारी कर्मचारी को एक अतिरिक्त माह की मूल पेंशन प्रदान की जाती है।",
-        "विलंबित उपदान राशि का भुगतान करने के लिए कार्यालयाध्यक्ष को अपने व्यक्तिगत वेतन से भुगतान करने हेतु उत्तरदायी बनाया जाता है।",
         "विलंब की अवधि के लिए प्रचलित सामान्य भविष्य निधि (GPF) दर पर ब्याज का भुगतान अनिवार्य है।",
+        "विलंबित उपदान राशि का भुगतान करने के लिए कार्यालयाध्यक्ष को अपने व्यक्तिगत वेतन से भुगतान करने हेतु उत्तरदायी बनाया जाता है।",
         "नियमों के तहत उपदान के विलंबित प्रशासनिक संवितरण पर ब्याज का भुगतान करना पूरी तरह से प्रतिबंधित है।"
       ],
       "option_labels": [
@@ -141,17 +141,17 @@
       "question_english": "If the payment of gratuity is delayed beyond three months from its due date solely due to administrative lapses and not the employee's fault, what does Rule 65 of the CCS (Pension) Rules, 2021 mandate?",
       "options_english": [
         "The government servant is granted one additional month’s basic pension as administrative compensation.",
-        "The Head of Office is held personally liable to pay the delayed gratuity amount from their personal salary.",
         "Payment of interest at the prevailing General Provident Fund (GPF) rate is mandated for the period of delay.",
+        "The Head of Office is held personally liable to pay the delayed gratuity amount from their personal salary.",
         "Payment of interest on delayed administrative disbursement of gratuity is strictly prohibited under the rules."
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "Under Rule 65 of the Central Civil Services (Pension) Rules, 2021 (corresponding to Rule 68 of the erstwhile 1972 Rules), whenever payment of retirement or death gratuity is delayed beyond three months from the date it becomes due, and the delay is attributable to administrative lapse rather than any failure on the part of the government servant, interest must be paid on the delayed amount for the period of delay at the rate applicable to General Provident Fund (GPF) deposits. The administrative Ministry or Department is also required to fix responsibility for the delay and may recover the interest paid from the officials found responsible.",
-      "explanation_hindi": "सही उत्तर (c) है। केंद्रीय सिविल सेवा (पेंशन) नियम, 2021 के नियम 65 (पूर्ववर्ती 1972 नियमों के नियम 68 के समतुल्य) के अनुसार, यदि सेवानिवृत्ति या मृत्यु उपदान का भुगतान देय होने की तिथि से तीन माह से अधिक विलंबित होता है और यह विलंब कर्मचारी की किसी गलती के बजाय प्रशासनिक शिथिलता से हुआ है, तो विलंब की अवधि के लिए प्रचलित सामान्य भविष्य निधि (GPF) दर पर ब्याज का भुगतान अनिवार्य है। संबंधित मंत्रालय/विभाग को विलंब के लिए उत्तरदायित्व तय करना होता है और वह दोषी अधिकारियों से ब्याज की राशि वसूल कर सकता है।",
+      "explanation_hindi": "सही उत्तर (b) है। केंद्रीय सिविल सेवा (पेंशन) नियम, 2021 के नियम 65 (पूर्ववर्ती 1972 नियमों के नियम 68 के समतुल्य) के अनुसार, यदि सेवानिवृत्ति या मृत्यु उपदान का भुगतान देय होने की तिथि से तीन माह से अधिक विलंबित होता है और यह विलंब कर्मचारी की किसी गलती के बजाय प्रशासनिक शिथिलता से हुआ है, तो विलंब की अवधि के लिए प्रचलित सामान्य भविष्य निधि (GPF) दर पर ब्याज का भुगतान अनिवार्य है। संबंधित मंत्रालय/विभाग को विलंब के लिए उत्तरदायित्व तय करना होता है और वह दोषी अधिकारियों से ब्याज की राशि वसूल कर सकता है।",
       "topic": "CCS Pension Rules, 2021 and NPS",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (C) Payment of interest at the prevailing General Provident Fund (GPF) rate is mandated for the period of delay.",
+        "Printed answer key: (B) Payment of interest at the prevailing General Provident Fund (GPF) rate is mandated for the period of delay.",
         "Rule 65 of CCS (Pension) Rules, 2021 (formerly Rule 68 of 1972 Rules) sets the 3-month threshold and GPF interest rate."
       ],
       "ai_processed": true,
@@ -240,9 +240,9 @@
       "question_hindi": "केंद्रीय सिविल सेवा (पेंशन) नियम, 2021 के अंतर्गत सामान्य पारिवारिक पेंशन (Normal Family Pension) की गणना किस मानक वैधानिक दर पर की जाती है?",
       "options_hindi": [
         "अंतिम आहरित मूल वेतन का 20%",
-        "अंतिम आहरित मूल वेतन का 30%",
+        "अंतिम आहरित मूल वेतन का 50%",
         "अंतिम आहरित मूल वेतन का 40%",
-        "अंतिम आहरित मूल वेतन का 50%"
+        "अंतिम आहरित मूल वेतन का 30%"
       ],
       "option_labels": [
         "A",
@@ -256,17 +256,17 @@
       "question_english": "At what standard statutory rate is the normal Family Pension calculated under the Central Civil Services (Pension) Rules, 2021?",
       "options_english": [
         "20% of the last basic pay drawn",
-        "30% of the last basic pay drawn",
+        "50% of the last basic pay drawn",
         "40% of the last basic pay drawn",
-        "50% of the last basic pay drawn"
+        "30% of the last basic pay drawn"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Under Rule 50(2) of the Central Civil Services (Pension) Rules, 2021 (corresponding to Rule 54(2) of the CCS Pension Rules, 1972), normal family pension is calculated at a uniform rate of thirty percent (30%) of the basic pay last drawn by the deceased government servant or deceased pensioner. The family pension is subject to a statutory minimum floor limit of ₹9,000 per month and a maximum ceiling limit of 30% of the highest pay in the Government of India (Level 18, apex scale of ₹2,50,000, which sets the maximum normal family pension at ₹75,000 per month). In addition to the basic family pension, Dearness Relief (DR) is payable at applicable government rates notified bi-annually. The Head of Office (HOO) computes the normal family pension in Form 10 / Bhavishya when processing family pension claims.",
       "explanation_hindi": "केंद्रीय सिविल सेवा (पेंशन) नियम, 2021 के नियम 50(2) (पूर्ववर्ती 1972 नियमों के नियम 54(2)) के अनुसार, सामान्य पारिवारिक पेंशन (Normal Family Pension) मृतक सरकारी सेवक अथवा मृतक पेंशनभोगी द्वारा अंतिम आहरित मूल वेतन (Last Basic Pay) के 30 प्रतिशत (30%) की एकसमान दर से निर्धारित की जाती है। यह पारिवारिक पेंशन न्यूनतम ₹9,000 प्रतिमाह के वैधानिक तल (Floor limit) और भारत सरकार में उच्चतम वेतन (स्तर 18, ₹2,50,000 का 30% यानी ₹75,000 प्रतिमाह) की अधिकतम सीमा के अधीन होती है। इस मूल पारिवारिक पेंशन के साथ-साथ समय-समय पर घोषित महंगाई राहत (Dearness Relief) भी देय होती है। कार्यालय प्रमुख (HOO) द्वारा 'भविष्य' पोर्टल और प्रपत्र 10 के माध्यम से इसका निर्धारण कर वेतन एवं लेखा कार्यालय (PAO) को भेजा जाता है।",
       "topic": "CCS Pension Rules, 2021 and NPS",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (B) 30% of the last pay drawn",
+        "Printed answer key: (D) 30% of the last pay drawn",
         "Answer explanation extracted from supplied reference material: Under the Central Civil Services (Pension) Rules, 2021, normal family pension is calculated at a flat rate of thirty percent of the basic pay last drawn by the deceased government servant or pensioner, subject to prescribed statutory minimum and maximum limits, along with applicable dearness relief updated periodically."
       ],
       "ai_processed": true,
@@ -468,9 +468,9 @@
       "created_at": "2026-10-20T19:00:00.000+00:00",
       "question_hindi": "NPS टियर I खाते से आंशिक निकासी (Partial Withdrawal) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\nI. कोई अंशदाता योजना की सदस्यता के न्यूनतम तीन वर्ष पूर्ण करने के बाद ही आंशिक निकासी कर सकता है।\nII. निकासी की राशि अंशदाता के स्वयं के कुल अंशदान के 25% से अधिक नहीं हो सकती (नियोक्ता के अंशदान और अर्जित प्रतिफल को छोड़कर)।\nIII. संपूर्ण सेवाकाल के दौरान अधिकतम तीन बार ही आंशिक निकासी की अनुमति दी जा सकती है।\nIV. आंशिक निकासी की राशि अंशदाता के हाथों में पूर्णतः कर-योग्य (Taxable) होती है।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
       "options_hindi": [
-        "केवल I, II और III",
-        "केवल II, III और IV",
         "केवल I, III और IV",
+        "केवल II, III और IV",
+        "केवल I, II और III",
         "I, II, III और IV"
       ],
       "option_labels": [
@@ -484,18 +484,18 @@
       "language": "bilingual",
       "question_english": "Consider the following statements regarding partial withdrawals from the NPS Tier I account:\nI. A subscriber is eligible for a partial withdrawal only after completing three years of membership in the system.\nII. The withdrawal amount cannot exceed 25% of the subscriber's own contributions (excluding employer contribution and accrued returns).\nIII. Partial withdrawals can be availed for a maximum of three times during the entire subscription tenure.\nIV. The partial withdrawal amount is fully taxable in the hands of the subscriber upon disbursement.\nWhich of the statements given above are correct?",
       "options_english": [
-        "I, II, and III only",
-        "II, III, and IV only",
         "I, III, and IV only",
+        "II, III, and IV only",
+        "I, II, and III only",
         "I, II, III, and IV"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Under Regulation 8 of the PFRDA (Exits and Withdrawals under the National Pension System) Regulations, 2015 (as amended) and PFRDA Master Circulars, partial withdrawals from the NPS Tier I account are strictly regulated:\n\nDetailed Evaluation of Statements:\n1. Statement I is CORRECT: A subscriber must have completed a minimum of three years of active membership in the NPS from the date of joining to become eligible for a partial withdrawal.\n2. Statement II is CORRECT: The permissible partial withdrawal amount cannot exceed 25% of the contributions made by the subscriber themselves as on the date of application. Crucially, the employer's matching contributions and any accrued investment returns / gains are completely excluded from the calculation.\n3. Statement III is CORRECT: A subscriber is permitted to make partial withdrawals a maximum of three times across their entire tenure under the National Pension System. A minimum cooling-off period between consecutive withdrawals is also mandated, except for medical emergencies.\n4. Statement IV is INCORRECT: Under Section 10(12B) of the Income Tax Act, 1961, any payment from the NPS Tier I account to an employee by way of partial withdrawal made in accordance with the specified terms and conditions under PFRDA is entirely tax-exempt (100% tax-free) up to the statutory limit of 25% of own contributions.\n\nPermissible Grounds: Specified reasons include higher education of children, marriage of children, purchase/construction of a residential house/flat (subject to conditions), and treatment of specified critical illnesses.",
       "explanation_hindi": "PFRDA (राष्ट्रीय पेंशन प्रणाली के तहत निकास और निकासी) विनियम, 2015 और संबंधित परिपत्रों के अनुसार NPS टियर I से आंशिक निकासी के नियम संहिताबद्ध हैं:\n\nकथनों का विस्तृत विश्लेषण:\n1. कथन I सही है: किसी अंशदाता को आंशिक निकासी के लिए पात्र होने हेतु NPS में शामिल होने की तिथि से न्यूनतम 3 वर्ष की सक्रिय सदस्यता पूर्ण करना अनिवार्य है।\n2. कथन II सही है: अनुमत निकासी राशि आवेदन की तिथि पर अंशदाता द्वारा किए गए स्वयं के अंशदान के 25% से अधिक नहीं हो सकती। इसमें सरकार (नियोक्ता) का अंशदान और उस पर अर्जित ब्याज/निवेश प्रतिफल शामिल नहीं होता।\n3. कथन III सही है: एक अंशदाता को अपने पूरे सेवाकाल के दौरान अधिकतम 3 बार आंशिक निकासी करने की अनुमति होती है। आपातकालीन चिकित्सा स्थिति को छोड़कर क्रमिक निकाशियों के बीच एक निर्धारित समयावधि का अंतर होना चाहिए।\n4. कथन IV गलत है: आयकर अधिनियम, 1961 की धारा 10(12B) के तहत, PFRDA नियमों के अनुरूप NPS टियर I खाते से की गई आंशिक निकासी (स्वयं के अंशदान के 25% तक) पूरी तरह से कर-मुक्त (Tax-exempt) होती है। इसलिए यह कर-योग्य नहीं है।\n\nअनुमत उद्देश्य: बच्चों की उच्च शिक्षा, बच्चों का विवाह, आवासीय मकान/फ्लैट का क्रय अथवा निर्माण, तथा स्वयं या आश्रितों की गंभीर बीमारियों के उपचार हेतु।",
       "topic": "CCS Pension Rules, 2021 and NPS",
       "difficulty": "hard",
       "key_facts": [
-        "Printed answer key: (A) I, II, and III",
+        "Printed answer key: (C) I, II, and III",
         "Answer explanation extracted from supplied reference material: Partial withdrawals from an NPS Tier I account require at least three years of scheme membership. The total withdrawal cannot exceed twenty-five percent of the subscriber’s own contributions, excluding employer contributions and investment growth. A subscriber may make a maximum of three partial withdrawals during their service. Furthermore, such permitted partial withdrawals are tax-exempt."
       ],
       "ai_processed": true,
@@ -506,9 +506,9 @@
       "created_at": "2026-10-20T19:00:00.000+00:00",
       "question_hindi": "किसी सरकारी कर्मचारी द्वारा NPS 'टियर II' (Tier II) खाता खोलने और संचालित करने के लिए निम्नलिखित में से कौन-सी पूर्व-शर्त पूरी होनी चाहिए?",
       "options_hindi": [
-        "कर्मचारी के पास एक वैध प्रान (PRAN) के साथ सक्रिय NPS टियर I खाता होना अनिवार्य है।",
-        "कर्मचारी ने न्यूनतम 10 वर्ष की नियमित अर्हक सेवा पूर्ण कर ली हो।",
         "कर्मचारी समूह 'क' (Group A) या समूह 'ख' (Group B) सेवा में स्थायी पद पर कार्यरत हो।",
+        "कर्मचारी ने न्यूनतम 10 वर्ष की नियमित अर्हक सेवा पूर्ण कर ली हो।",
+        "कर्मचारी के पास एक वैध प्रान (PRAN) के साथ सक्रिय NPS टियर I खाता होना अनिवार्य है।",
         "कर्मचारी को कार्यालयाध्यक्ष (HoO) से पूर्व औपचारिक लिखित अनुमति प्राप्त करनी होगी।"
       ],
       "option_labels": [
@@ -522,18 +522,18 @@
       "language": "bilingual",
       "question_english": "Which prerequisite condition must be fulfilled by a government servant to open and operate an NPS Tier II account?",
       "options_english": [
-        "The employee must maintain an active NPS Tier I account with a valid PRAN.",
-        "The employee must have rendered a minimum of 10 years of regular qualifying service.",
         "The employee must hold a substantive gazetted post in Group 'A' or Group 'B' service.",
+        "The employee must have rendered a minimum of 10 years of regular qualifying service.",
+        "The employee must maintain an active NPS Tier I account with a valid PRAN.",
         "The employee must obtain formal prior written sanction from the Head of Office (HoO)."
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "An NPS Tier II account is an add-on, voluntary investment facility created under the PFRDA regulatory framework.\n\nStatutory Operating Requirements:\n1. Active Tier I Prerequisite: A Tier II account cannot exist independently. Under PFRDA rules, to open an NPS Tier II account, an individual must possess an active Tier I account with a valid Permanent Retirement Account Number (PRAN). The Tier II account operates directly as an extension of the primary PRAN.\n2. No Service Length Restrictions: There is no requirement of 10 years of qualifying service or any minimum service duration; an employee can activate Tier II on the very day their PRAN is generated.\n3. Universal Eligibility: Classification of post (Group A, B, C, or D) is completely irrelevant; all subscribers possessing a valid PRAN are eligible.\n4. Administrative Permissions: Opening a Tier II account does not require prior written sanction or NOC from the Head of Office (HoO) or Drawing and Disbursing Officer (DDO). It can be activated independently by the subscriber online through the Central Recordkeeping Agency (CRA) portals (Protean / KFintech / eNPS) or through an authorized Point of Presence (POP).",
       "explanation_hindi": "NPS टियर II खाता PFRDA नियामक ढांचे के तहत बनाई गई एक अतिरिक्त, स्वैच्छिक निवेश सुविधा है।\n\nसांविधिक परिचालन आवश्यकताएं:\n1. सक्रिय टियर I की पूर्व-शर्त: टियर II खाता स्वतंत्र रूप से अस्तित्व में नहीं रह सकता। PFRDA के नियमों के अनुसार, टियर II खाता खोलने के लिए अंशदाता के पास एक सक्रिय टियर I खाता और वैध स्थायी सेवानिवृत्ति खाता संख्या (PRAN) होना अनिवार्य है। टियर II खाता प्राथमिक प्रान (PRAN) के विस्तार के रूप में कार्य करता है।\n2. सेवा अवधि की कोई बाध्यता नहीं: इसके लिए 10 वर्ष या किसी न्यूनतम सेवा अवधि की कोई आवश्यकता नहीं है; कर्मचारी अपना प्रान सक्रिय होते ही किसी भी समय टियर II खाता खोल सकता है।\n3. सार्वभौमिक पात्रता: पद का वर्गीकरण (समूह 'क', 'ख', 'ग' या 'घ') पूरी तरह अप्रासंगिक है; वैध प्रान रखने वाले सभी कर्मचारी पात्र हैं।\n4. प्रशासनिक अनुमति की आवश्यकता नहीं: टियर II खाता खोलने के लिए कार्यालयाध्यक्ष (HoO) या DDO से किसी पूर्व लिखित अनुमति या अनापत्ति प्रमाण पत्र (NOC) की आवश्यकता नहीं होती। इसे कर्मचारी स्वयं केंद्रीय रिकॉर्डकीपिंग एजेंसी (CRA - Protean / KFintech) या eNPS पोर्टल के माध्यम से ऑनलाइन सक्रिय कर सकता है।",
       "topic": "CCS Pension Rules, 2021 and NPS",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (A) The employee must maintain an active NPS Tier I account.",
+        "Printed answer key: (C) The employee must maintain an active NPS Tier I account.",
         "Answer explanation extracted from supplied reference material: To open an NPS Tier II account, a government servant must possess an active NPS Tier I account. The Tier II account functions as a voluntary, flexible investment account that operates as an extension of the primary account, requiring a valid Permanent Retirement Account Number generated through the primary Tier I registration process."
       ],
       "ai_processed": true,
@@ -583,9 +583,9 @@
       "question_hindi": "सामान्य भविष्य निधि (केंद्रीय सेवाएं) नियम, 1960 [GPF Rules] के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\nI. जीपीएफ पर ब्याज की गणना प्रत्येक कैलेंडर माह के 10वें दिन और अंतिम दिन के बीच न्यूनतम शेष राशि पर की जाती है।\nII. कोई अभिदाता 15 वर्ष की सेवा पूर्ण करने के उपरांत अथवा अधिवर्षिता से 10 वर्ष पूर्व (जो भी पहले हो), अप्रतिदेय निकासी (non-refundable withdrawal) का पात्र होता है।\nIII. जीपीएफ से स्वीकृत किए गए अस्थायी अग्रिमों (advances) की वसूली अधिकतम 60 समान मासिक किस्तों में की जा सकती है।\nIV. सेवानिवृत्ति पर अंतिम जीपीएफ भुगतान के समय, चेक जारी करने के लिए वेतन एवं लेखा अधिकारी के समक्ष अभिदाता की भौतिक उपस्थिति अनिवार्य है।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
       "options_hindi": [
         "केवल I और III",
-        "केवल II और III",
+        "केवल II, III और IV",
         "केवल I, II और IV",
-        "केवल II, III और IV"
+        "केवल II और III"
       ],
       "option_labels": [
         "A",
@@ -599,17 +599,17 @@
       "question_english": "Consider the following statements regarding the provisions governing the General Provident Fund (Central Services) Rules, 1960:\nI. Interest on GPF is calculated on the lowest balance standing at credit between the 10th day and the end of each calendar month.\nII. A subscriber is eligible for a non-refundable withdrawal after completing 15 years of service or within 10 years before superannuation, whichever is earlier.\nIII. GPF temporary advances are recoverable in a maximum of up to 60 equal monthly instalments.\nIV. At the time of final withdrawal upon retirement, the subscriber’s physical presence before the Pay and Accounts Officer is mandatory for the issuance of the cheque.\nWhich of the statements given above are correct?",
       "options_english": [
         "I and III only",
-        "II and III only",
+        "II, III, and IV only",
         "I, II, and IV only",
-        "II, III, and IV only"
+        "II and III only"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "A detailed legal and procedural analysis of the General Provident Fund (Central Services) Rules, 1960 and DoP&PW notifications reveals:\n- Statement I is INCORRECT: In GPF, interest is calculated on monthly balances standing at credit at the end of each month and credited annually (Rule 11). The rule of calculating interest on the lowest balance between the 10th and the last day of the month is applicable to Post Office Savings Bank / commercial savings accounts, not the GPF monthly ledger balance methodology.\n- Statement II is CORRECT: Under Rule 15 of GPF (CS) Rules, non-refundable withdrawals for purposes like housing, marriage, illness, or higher education are permitted after completion of 15 years of service or within 10 years before the date of superannuation, whichever is earlier (further liberalized under 2017 orders to 12 years).\n- Statement III is CORRECT: As per the liberalized GPF provisions notified vide DoP&PW OM dated 07.03.2017, the recovery of a temporary GPF advance can be fixed in up to a maximum of 60 equal monthly instalments at the discretion of the subscriber.\n- Statement IV is INCORRECT: Physical presence of the subscriber is completely unnecessary. Under the Bhavishya / PFMS digital payment ecosystem, final payment of GPF balances is credited directly into the subscriber's verified bank account via electronic transfer (NEFT/RTGS/ECS) without requiring personal appearance or physical cheque delivery.\nThus, Statements II and III are correct.",
       "explanation_hindi": "सामान्य भविष्य निधि (केंद्रीय सेवाएं) नियम, 1960 तथा पेंशन एवं पेंशनभोगी कल्याण विभाग (DoP&PW) के दिशा-निर्देशों के अनुसार:\n- कथन I गलत है: जीपीएफ में ब्याज की गणना प्रत्येक माह के अंत में शेष राशि (monthly running balance) के आधार पर की जाती है और वित्तीय वर्ष के अंत में खाते में जमा की जाती है। 10वीं और अंतिम तारीख के बीच न्यूनतम शेष पर ब्याज की गणना डाकघर/बैंक बचत खातों का नियम है, जीपीएफ का नहीं।\n- कथन II सही है: नियम 15 के अनुसार, 15 वर्ष की सेवा पूर्ण होने पर अथवा अधिवर्षिता की तिथि से 10 वर्ष पूर्व (जो भी पहले हो), मकान निर्माण, बच्चों की उच्च शिक्षा या बीमारी आदि के लिए अप्रतिदेय (non-refundable) निकासी की अनुमति दी जाती है।\n- कथन III सही है: DoP&PW के दिनांक 07.03.2017 के उदारीकृत आदेशों के तहत जीपीएफ अग्रिम (advance) की वसूली अधिकतम 60 समान मासिक किश्तों में की जा सकती है।\n- कथन IV गलत है: सेवानिवृत्ति पर जीपीएफ के अंतिम भुगतान हेतु अभिदाता की व्यक्तिगत/भौतिक उपस्थिति अनिवार्य नहीं है। वर्तमान में 'भविष्य' (Bhavishya) पोर्टल और PFMS के माध्यम से इलेक्ट्रॉनिक रूप से सीधा बैंक खाते में डीबीटी (DBT/ECS) द्वारा भुगतान अंतरित किया जाता है।\nअतः केवल कथन II और III सही हैं।",
       "topic": "CCS Pension Rules, 2021 and NPS",
       "difficulty": "hard",
       "key_facts": [
-        "Printed answer key: (B) II and III",
+        "Printed answer key: (D) II and III",
         "Answer explanation extracted from supplied reference material: Under GPF rules, non-refundable withdrawals are allowed after fifteen years of service or within ten years of superannuation. Advances are recoverable in maximum sixty monthly installments. Interest is calculated on the lowest balance between the 10th and last day, while physical presence is not required for final withdrawal payouts."
       ],
       "ai_processed": true,
@@ -660,8 +660,8 @@
       "options_hindi": [
         "यदि शिक्षा निदेशालय द्वारा अनुमोदित किया जाता है, तो इसे अर्हक सेवा माना जाएगा।",
         "ईओएल (EOL) अवधि का आधा हिस्सा स्वतः ही अर्हक सेवा के रूप में गिना जाएगा।",
-        "जब तक कि राष्ट्रपति द्वारा विशेष रूप से निर्देश न दिया जाए, इसे अर्हक सेवा के रूप में नहीं गिना जाएगा",
-        "यदि कर्मचारी उस अवधि का जीपीएफ अंशदान जमा कर देता है, तो इसे पूर्णतः अर्हक सेवा माना जाएगा।"
+        "यदि कर्मचारी उस अवधि का जीपीएफ अंशदान जमा कर देता है, तो इसे पूर्णतः अर्हक सेवा माना जाएगा।",
+        "जब तक कि राष्ट्रपति द्वारा विशेष रूप से निर्देश न दिया जाए, इसे अर्हक सेवा के रूप में नहीं गिना जाएगा"
       ],
       "option_labels": [
         "A",
@@ -676,16 +676,16 @@
       "options_english": [
         "It will count as qualifying service if subsequently regularized and approved by the Directorate of Education.",
         "Half of the EOL period will automatically count towards qualifying service.",
-        "It will not count as qualifying service unless specifically directed by the President.",
-        "It will fully count as qualifying service provided the employee deposits the GPF contribution for that duration."
+        "It will fully count as qualifying service provided the employee deposits the GPF contribution for that duration.",
+        "It will not count as qualifying service unless specifically directed by the President."
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "Under Rule 21 of the CCS (Pension) Rules, 2021 (which governs the counting of periods of leave towards qualifying service), all periods of leave with leave salary count as qualifying service. However, Extraordinary Leave (EOL) granted on medical grounds automatically counts as qualifying service. In contrast, EOL granted on private affairs without a medical certificate does NOT count as qualifying service, unless the appointing authority / competent authority (under powers delegated by or under the direction of the President) specifically issues an order at the time of sanction or regularization directing that such EOL taken on private affairs or for prosecuting scientific or technical studies shall count as qualifying service. Without such specific presidential / competent authority direction, it constitutes non-qualifying service.",
       "explanation_hindi": "सीसीएस (पेंशन) नियम, 2021 के नियम 21 के अनुसार, अवकाश वेतन वाले सभी अवकाश अर्हक सेवा (Qualifying Service) के रूप में गिने जाते हैं। चिकित्सा प्रमाण पत्र के आधार पर लिया गया असाधारण अवकाश (EOL) भी अर्हक सेवा में गिना जाता है। किंतु निजी मामलों (private affairs) के आधार पर बिना चिकित्सा प्रमाण पत्र के लिया गया असाधारण अवकाश अर्हक सेवा के रूप में नहीं गिना जाता, जब तक कि सक्षम प्राधिकारी (राष्ट्रपति द्वारा प्रत्यायोजित शक्तियों के तहत) विशिष्ट रूप से यह आदेश न दे कि इस अवधि को अर्हक सेवा माना जाएगा। अतः राष्ट्रपति/सक्षम प्राधिकारी के विशिष्ट निर्देश के बिना यह अवधि अर्हक सेवा में नहीं जोड़ी जा सकती।",
       "topic": "CCS Pension Rules, 2021 and NPS",
       "difficulty": "hard",
       "key_facts": [
-        "Printed answer key: (C) It will not count as qualifying service unless specifically directed by the President.",
+        "Printed answer key: (D) It will not count as qualifying service unless specifically directed by the President.",
         "Answer explanation extracted from supplied reference material: Under the Central Civil Services (Pension) Rules, 2021, extraordinary leave taken on private affairs without a medical certificate does not count as qualifying service for pensionary benefits. Such periods are excluded from service calculations unless the competent authority, under specific authorization or direction of the President, explicitly orders that the period shall count as qualifying service."
       ],
       "ai_processed": true,

@@ -8,7 +8,7 @@
     {
       "id": "69a92663-7c7a-4cbf-8580-e84b94e8bf86",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "70. स्कूल कंप्यूटर लैब में उपयोग किए जाने वाले बायोमेट्रिक उपकरणों के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. ऑप्टिकल फिंगरप्रिंट स्कैनर उंगली की रेखाओं की एक दृश्य छवि कैप्चर करते हैं। \nB. फिंगरप्रिंट स्कैनिंग के लिए सटीकता बनाए रखने के लिए ग्लास प्लेटन की उचित सफाई की आवश्यकता होती है। \nC. बायोमेट्रिक उपकरण केवल कच्ची छवि फ़ाइलें भेजते हैं और एन्क्रिप्टेड फ़ीचर टेम्पलेट्स को स्टोर नहीं कर सकते। \nD. सेंसर पर सीधी धूप या अत्यधिक गंदगी प्रमाणीकरण पुनः प्रयास कर सकती है। \nउपरोक्त में से कौन से कथन सही हैं?",
+      "question_hindi": "स्कूल कंप्यूटर लैब में उपयोग किए जाने वाले बायोमेट्रिक उपकरणों के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. ऑप्टिकल फिंगरप्रिंट स्कैनर उंगली की रेखाओं की एक दृश्य छवि कैप्चर करते हैं। \nB. फिंगरप्रिंट स्कैनिंग के लिए सटीकता बनाए रखने के लिए ग्लास प्लेटन की उचित सफाई की आवश्यकता होती है। \nC. बायोमेट्रिक उपकरण केवल कच्ची छवि फ़ाइलें भेजते हैं और एन्क्रिप्टेड फ़ीचर टेम्पलेट्स को स्टोर नहीं कर सकते। \nD. सेंसर पर सीधी धूप या अत्यधिक गंदगी प्रमाणीकरण पुनः प्रयास कर सकती है। \nउपरोक्त में से कौन से कथन सही हैं?",
       "options_hindi": [
         "केवल A, B और D",
         "केवल A, C और D",
@@ -89,8 +89,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दो कथन दिए गए हैं: एक को असर्शन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है।\nअसर्शन (A): स्कूल कंप्यूटर लैब UPS लाइन में उच्च-शक्ति वाले उपकरणों जैसे कि इलेक्ट्रिक हीटर या आयरन बॉक्स को जोड़ना सख्त मना है।\nकारण (R): उच्च विद्युत लोड UPS वाट क्षमता को पार कर जाते हैं, जिससे तुरंत ओवरलोड ट्रिपिंग या इन्वर्टर विफलता होती है।",
       "options_hindi": [
-        "दोनों A और R सत्य हैं और R A का सही स्पष्टीकरण है।",
         "दोनों A और R सत्य हैं लेकिन R A का सही स्पष्टीकरण नहीं है।",
+        "दोनों A और R सत्य हैं और R A का सही स्पष्टीकरण है।",
         "A सत्य है लेकिन R असत्य है।",
         "A असत्य है लेकिन R सत्य है।"
       ],
@@ -105,20 +105,20 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: One is labelled as Assertion (A) and the other is labelled as Reason (R).\nAssertion (A): Connecting high-power equipment like electric heaters or iron boxes to a school computer lab UPS line is strictly prohibited.\nReason (R): High electrical loads exceed the UPS wattage rating, causing immediate overload tripping or inverter failure.",
       "options_english": [
-        "Both A and R are true and R is the correct explanation of A.",
         "Both A and R are true but R is not the correct explanation of A.",
+        "Both A and R are true and R is the correct explanation of A.",
         "A is true but R is false.",
         "A is false but R is true."
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Connecting high-wattage heating appliances like electric space heaters or iron boxes to dedicated school computer lab UPS lines is strictly prohibited. Computer lab UPS units are rated for specific electronic power loads. High inductive or thermal heating appliances draw large electrical currents that exceed UPS inverter capacity, causing immediate overload circuit tripping, internal fuse failure, or power supply damage.",
-      "explanation_hindi": "सही उत्तर (a) है। स्कूल कंप्यूटर लैब UPS लाइनों में उच्च-वाटेज हीटिंग उपकरणों जैसे कि इलेक्ट्रिक स्पेस हीटर या आयरन बॉक्स को जोड़ना सख्त मना है। कंप्यूटर लैब UPS यूनिट्स को विशिष्ट इलेक्ट्रॉनिक पावर लोड के लिए रेट किया गया है। उच्च प्रेरणात्मक या थर्मल हीटिंग उपकरण बड़े विद्युत धाराओं को खींचते हैं जो UPS इन्वर्टर क्षमता को पार कर जाते हैं, जिससे तुरंत ओवरलोड सर्किट ट्रिपिंग, आंतरिक फ्यूज विफलता, या पावर सप्लाई क्षति होती है।",
+      "explanation_hindi": "सही उत्तर (b) है। स्कूल कंप्यूटर लैब UPS लाइनों में उच्च-वाटेज हीटिंग उपकरणों जैसे कि इलेक्ट्रिक स्पेस हीटर या आयरन बॉक्स को जोड़ना सख्त मना है। कंप्यूटर लैब UPS यूनिट्स को विशिष्ट इलेक्ट्रॉनिक पावर लोड के लिए रेट किया गया है। उच्च प्रेरणात्मक या थर्मल हीटिंग उपकरण बड़े विद्युत धाराओं को खींचते हैं जो UPS इन्वर्टर क्षमता को पार कर जाते हैं, जिससे तुरंत ओवरलोड सर्किट ट्रिपिंग, आंतरिक फ्यूज विफलता, या पावर सप्लाई क्षति होती है।",
       "topic": "Computer Fundamentals and Hardware",
       "difficulty": "medium",
       "key_facts": [
         "High-power devices can cause UPS overload.",
         "UPS units have specific wattage ratings.",
-        "Printed answer key: (A) Both A and R are true and R is the correct explanation of A."
+        "Printed answer key: (B) Both A and R are true and R is the correct explanation of A."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -128,8 +128,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दो कथन दिए गए हैं: एक को\nअसर्शन (A) के रूप में लेबल किया गया है\nऔर दूसरे को कारण (R) के रूप में लेबल किया गया है।\nअसर्शन (A): पुराने कंप्यूटरों से उत्पन्न ई-कचरा\nमानक कचरे के डिब्बों में नहीं फेंका जाना चाहिए।\nकारण (R): कंप्यूटर हार्डवेयर में ऐसे विषैले\nभारी धातुएँ होती हैं जैसे कि सीसा, पारा, और कैडमियम\nजो यदि गलत तरीके से लैंडफिल किया जाए तो\nमिट्टी और भूजल को प्रदूषित करती हैं।",
       "options_hindi": [
-        "दोनों A और R सत्य हैं और R A का सही स्पष्टीकरण है।",
         "दोनों A और R सत्य हैं लेकिन R A का सही स्पष्टीकरण नहीं है।",
+        "दोनों A और R सत्य हैं और R A का सही स्पष्टीकरण है।",
         "A सत्य है लेकिन R असत्य है।",
         "A असत्य है लेकिन R सत्य है।"
       ],
@@ -144,20 +144,20 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: One is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): E-waste generated from old computers must not be disposed of in standard garbage bins. Reason (R): Computer hardware contains toxic heavy metals like lead, mercury, and cadmium that contaminate soil and groundwater if landfilled improperly.",
       "options_english": [
-        "Both A and R are true and R is the correct explanation of A.",
         "Both A and R are true but R is not the correct explanation of A.",
+        "Both A and R are true and R is the correct explanation of A.",
         "A is true but R is false.",
         "A is false but R is true."
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Electronic waste from decommissioned computer hardware must never be discarded in standard municipal garbage bins. Computer components contain hazardous heavy metals and toxic substances, including lead, mercury, cadmium, and flame retardants. Disposing of e-waste in municipal landfills causes these toxic materials to leach into soil and groundwater, posing severe environmental contamination risks and directly requiring specialized e-waste recycling.",
-      "explanation_hindi": "सही उत्तर (a) है। पुराने कंप्यूटरों से उत्पन्न ई-कचरा मानक कचरे के डिब्बों में नहीं फेंका जाना चाहिए। कंप्यूटर के घटकों में विषैले भारी धातुएँ और अन्य हानिकारक पदार्थ होते हैं, जैसे कि सीसा, पारा, और कैडमियम। ई-कचरे को लैंडफिल में फेंकने से ये विषैले पदार्थ मिट्टी और भूजल में मिल जाते हैं, जिससे गंभीर पर्यावरणीय प्रदूषण का खतरा बढ़ जाता है और इसके लिए विशेष ई-कचरा पुनर्चक्रण की आवश्यकता होती है।",
+      "explanation_hindi": "सही उत्तर (b) है। पुराने कंप्यूटरों से उत्पन्न ई-कचरा मानक कचरे के डिब्बों में नहीं फेंका जाना चाहिए। कंप्यूटर के घटकों में विषैले भारी धातुएँ और अन्य हानिकारक पदार्थ होते हैं, जैसे कि सीसा, पारा, और कैडमियम। ई-कचरे को लैंडफिल में फेंकने से ये विषैले पदार्थ मिट्टी और भूजल में मिल जाते हैं, जिससे गंभीर पर्यावरणीय प्रदूषण का खतरा बढ़ जाता है और इसके लिए विशेष ई-कचरा पुनर्चक्रण की आवश्यकता होती है।",
       "topic": "Computer Fundamentals and Hardware",
       "difficulty": "medium",
       "key_facts": [
         "E-waste contains hazardous materials that can contaminate the environment.",
         "Proper disposal and recycling of e-waste are crucial for environmental safety.",
-        "Printed answer key: (A) Both A and R are true and R is the correct explanation of A."
+        "Printed answer key: (B) Both A and R are true and R is the correct explanation of A."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -165,11 +165,11 @@
     {
       "id": "07efa3e4-cb33-4757-81ea-5f539fdd9890",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "74. कौन सा पेरिफेरल पोर्ट विशेष रूप से पुराने VGA और DVI इंटरफेस को बदलने के लिए एक ओपन स्टैंडर्ड के रूप में विकसित किया गया था, जो ऑडियो और वीडियो को पीसी मॉनिटर्स और मल्टी-डिस्प्ले सेटअप से जोड़ता है?",
+      "question_hindi": "कौन सा पेरिफेरल पोर्ट विशेष रूप से पुराने VGA और DVI इंटरफेस को बदलने के लिए एक ओपन स्टैंडर्ड के रूप में विकसित किया गया था, जो ऑडियो और वीडियो को पीसी मॉनिटर्स और मल्टी-डिस्प्ले सेटअप से जोड़ता है?",
       "options_hindi": [
-        "डिस्प्ले पोर्ट",
-        "सीरियल कॉम पोर्ट",
         "पैरालल LPT पोर्ट",
+        "सीरियल कॉम पोर्ट",
+        "डिस्प्ले पोर्ट",
         "PS/2 पोर्ट"
       ],
       "option_labels": [
@@ -183,20 +183,20 @@
       "language": "bilingual",
       "question_english": "Which peripheral port was specifically developed as an open standard to replace older VGA and DVI interfaces for connecting audio and video to PC monitors and multi-display setups?",
       "options_english": [
-        "DisplayPort",
-        "Serial COM Port",
         "Parallel LPT Port",
+        "Serial COM Port",
+        "DisplayPort",
         "PS/2 Port"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "DisplayPort was developed as a standardized digital display interface by a consortium of hardware manufacturers to replace legacy analog interfaces like VGA and older digital standards like DVI. DisplayPort transmits high-bandwidth digital video and multi-channel audio over a single cable, natively supporting high refresh rates, multi-monitor daisy-chaining, and high display resolutions for modern personal computer monitors.",
-      "explanation_hindi": "सही उत्तर (a) है। डिस्प्ले पोर्ट को हार्डवेयर निर्माताओं के एक संघ द्वारा एक मानकीकृत डिजिटल डिस्प्ले इंटरफेस के रूप में विकसित किया गया था ताकि VGA जैसे पुराने एनालॉग इंटरफेस और DVI जैसे पुराने डिजिटल मानकों को प्रतिस्थापित किया जा सके। डिस्प्ले पोर्ट एकल केबल के माध्यम से उच्च-बैंडविड्थ डिजिटल वीडियो और मल्टी-चैनल ऑडियो को संचारित करता है, जो आधुनिक व्यक्तिगत कंप्यूटर मॉनिटर्स के लिए उच्च रिफ्रेश दर, मल्टी-मॉनिटर डेज़ी-चेनिंग और उच्च डिस्प्ले रिज़ॉल्यूशंस का स्वदेशी समर्थन करता है।",
+      "explanation_hindi": "सही उत्तर (c) है। डिस्प्ले पोर्ट को हार्डवेयर निर्माताओं के एक संघ द्वारा एक मानकीकृत डिजिटल डिस्प्ले इंटरफेस के रूप में विकसित किया गया था ताकि VGA जैसे पुराने एनालॉग इंटरफेस और DVI जैसे पुराने डिजिटल मानकों को प्रतिस्थापित किया जा सके। डिस्प्ले पोर्ट एकल केबल के माध्यम से उच्च-बैंडविड्थ डिजिटल वीडियो और मल्टी-चैनल ऑडियो को संचारित करता है, जो आधुनिक व्यक्तिगत कंप्यूटर मॉनिटर्स के लिए उच्च रिफ्रेश दर, मल्टी-मॉनिटर डेज़ी-चेनिंग और उच्च डिस्प्ले रिज़ॉल्यूशंस का स्वदेशी समर्थन करता है।",
       "topic": "Computer Fundamentals and Hardware",
       "difficulty": "medium",
       "key_facts": [
         "DisplayPort replaces VGA and DVI interfaces.",
         "It supports high refresh rates and multi-monitor setups.",
-        "Printed answer key: (A) DisplayPort"
+        "Printed answer key: (C) DisplayPort"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -283,12 +283,12 @@
     {
       "id": "1ad9f8ed-2501-4a2e-8e76-747921c71e11",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "31. एक संस्थागत कंप्यूटर प्रयोगशाला प्रशासक द्वारा भौतिक उपकरणों की आगमन, अनुक्रमांक, आवंटन विवरण और संचालन स्थिति को लॉग करने के लिए बनाए रखा जाने वाला प्राथमिक आधिकारिक रिकॉर्ड क्या है?",
+      "question_hindi": "एक संस्थागत कंप्यूटर प्रयोगशाला प्रशासक द्वारा भौतिक उपकरणों की आगमन, अनुक्रमांक, आवंटन विवरण और संचालन स्थिति को लॉग करने के लिए बनाए रखा जाने वाला प्राथमिक आधिकारिक रिकॉर्ड क्या है?",
       "options_hindi": [
-        "हार्डवेयर स्टॉक रजिस्टर",
+        "विक्रेता उपकरण रखरखाव सेवा कूपन रजिस्टर",
         "संस्थागत उपयोगकर्ता पहुंच और उपस्थिति रजिस्टर",
         "अवधिक वित्तीय ऑडिट बैलेंस शीट लॉगबुक",
-        "विक्रेता उपकरण रखरखाव सेवा कूपन रजिस्टर"
+        "हार्डवेयर स्टॉक रजिस्टर"
       ],
       "option_labels": [
         "A",
@@ -301,20 +301,20 @@
       "language": "bilingual",
       "question_english": "What is the primary official record maintained by an institutional computer lab administrator to log physical equipment arrivals, serial numbers, allocation details, and operational status?",
       "options_english": [
-        "Hardware Stock Register",
+        "Vendor Equipment Maintenance Service Coupon Register",
         "Institutional User Access and Attendance Register",
         "Periodic Financial Audit Balance Sheet Logbook",
-        "Vendor Equipment Maintenance Service Coupon Register"
+        "Hardware Stock Register"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "A Hardware Stock Register is the primary official record maintained by an institutional computer lab administrator to log physical equipment assets. It documents comprehensive asset details, including equipment acquisition dates, manufacturer serial numbers, physical allocation locations, operational status, and warranty terms. Maintaining an updated stock register ensures transparent inventory accountability, supports periodic audit verifications, and facilitates effective asset tracking.",
-      "explanation_hindi": "सही उत्तर (a) है। हार्डवेयर स्टॉक रजिस्टर एक संस्थागत कंप्यूटर प्रयोगशाला प्रशासक द्वारा भौतिक उपकरण संपत्तियों को लॉग करने के लिए बनाए रखा जाने वाला प्राथमिक आधिकारिक रिकॉर्ड है। यह उपकरण अधिग्रहण तिथियों, निर्माता अनुक्रमांक, भौतिक आवंटन स्थानों, संचालन स्थिति और वारंटी शर्तों सहित व्यापक संपत्ति विवरणों का दस्तावेजीकरण करता है। एक अद्यतन स्टॉक रजिस्टर बनाए रखना पारदर्शी इन्वेंटरी जवाबदेही सुनिश्चित करता है, अवधिक ऑडिट सत्यापन का समर्थन करता है, और प्रभावी संपत्ति ट्रैकिंग की सुविधा प्रदान करता है।",
+      "explanation_hindi": "सही उत्तर (d) है। हार्डवेयर स्टॉक रजिस्टर एक संस्थागत कंप्यूटर प्रयोगशाला प्रशासक द्वारा भौतिक उपकरण संपत्तियों को लॉग करने के लिए बनाए रखा जाने वाला प्राथमिक आधिकारिक रिकॉर्ड है। यह उपकरण अधिग्रहण तिथियों, निर्माता अनुक्रमांक, भौतिक आवंटन स्थानों, संचालन स्थिति और वारंटी शर्तों सहित व्यापक संपत्ति विवरणों का दस्तावेजीकरण करता है। एक अद्यतन स्टॉक रजिस्टर बनाए रखना पारदर्शी इन्वेंटरी जवाबदेही सुनिश्चित करता है, अवधिक ऑडिट सत्यापन का समर्थन करता है, और प्रभावी संपत्ति ट्रैकिंग की सुविधा प्रदान करता है।",
       "topic": "Computer Fundamentals and Hardware",
       "difficulty": "easy",
       "key_facts": [
         "A Hardware Stock Register logs physical equipment details.",
         "It supports inventory accountability and audit verifications.",
-        "Printed answer key: (A) Hardware Stock Register"
+        "Printed answer key: (D) Hardware Stock Register"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -322,11 +322,11 @@
     {
       "id": "44b2b5e8-5312-4174-b9ef-25f81eb564ec",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "95. एक मानक एकल-परत एकल-पक्षीय डिजिटल वर्सेटाइल डिस्क (DVD) की भंडारण क्षमता क्या है?",
+      "question_hindi": "एक मानक एकल-परत एकल-पक्षीय डिजिटल वर्सेटाइल डिस्क (DVD) की भंडारण क्षमता क्या है?",
       "options_hindi": [
         "700 एमबी",
-        "4.7 जीबी",
         "25 जीबी",
+        "4.7 जीबी",
         "100 जीबी"
       ],
       "option_labels": [
@@ -341,18 +341,18 @@
       "question_english": "What is the storage capacity of a standard single-layer single-sided Digital Versatile Disc (DVD)?",
       "options_english": [
         "700 MB",
-        "4.7 GB",
         "25 GB",
+        "4.7 GB",
         "100 GB"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "A standard single-sided, single-layer Digital Versatile Disc provides a storage capacity of approximately 4.7 Gigabytes. DVD technology utilizes a 650-nanometer red laser beam with a narrower focus spot than CD technology, allowing tighter track pitch and smaller physical data pits. This higher data density enables single-layer DVDs to store over six times the capacity of standard compact discs.",
-      "explanation_hindi": "सही उत्तर (b) है। एक मानक एकल-पक्षीय, एकल-परत डिजिटल वर्सेटाइल डिस्क की भंडारण क्षमता लगभग 4.7 गीगाबाइट्स है। DVD प्रौद्योगिकी 650-नैनोमीटर लाल लेजर बीम का उपयोग करती है, जिसमें CD प्रौद्योगिकी की तुलना में एक संकीर्ण फोकस स्पॉट होता है, जो अधिक तंग ट्रैक पिच और छोटे भौतिक डेटा पिट्स की अनुमति देता है। यह उच्च डेटा घनत्व एकल-परत DVDs को मानक कॉम्पैक्ट डिस्क की क्षमता से छह गुना अधिक भंडारण करने में सक्षम बनाता है।",
+      "explanation_hindi": "सही उत्तर (c) है। एक मानक एकल-पक्षीय, एकल-परत डिजिटल वर्सेटाइल डिस्क की भंडारण क्षमता लगभग 4.7 गीगाबाइट्स है। DVD प्रौद्योगिकी 650-नैनोमीटर लाल लेजर बीम का उपयोग करती है, जिसमें CD प्रौद्योगिकी की तुलना में एक संकीर्ण फोकस स्पॉट होता है, जो अधिक तंग ट्रैक पिच और छोटे भौतिक डेटा पिट्स की अनुमति देता है। यह उच्च डेटा घनत्व एकल-परत DVDs को मानक कॉम्पैक्ट डिस्क की क्षमता से छह गुना अधिक भंडारण करने में सक्षम बनाता है।",
       "topic": "Computer Fundamentals and Hardware",
       "difficulty": "easy",
       "key_facts": [
         "Standard storage capacity of a single-layer DVD is approximately 4.7 GB.",
-        "Printed answer key: (B) 4.7 GB"
+        "Printed answer key: (C) 4.7 GB"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -442,8 +442,8 @@
       "question_hindi": "एक ऐसा उपकरण जो प्रिंटिंग, स्कैनिंग,\nकॉपीिंग और फैक्सिंग कार्यक्षमता को एकल\nएकीकृत संस्थागत परिधीय इकाई में जोड़ता है,\nउसे कहा जाता है:",
       "options_hindi": [
         "उच्च-फॉर्मेट सटीक प्लॉटर",
-        "बहु-कार्यात्मक प्रिंटर प्रणाली",
         "इंटरएक्टिव डिजिटाइज़र कार्यस्थान",
+        "बहु-कार्यात्मक प्रिंटर प्रणाली",
         "डिजिटल उच्च-गति डुप्लिकेटर"
       ],
       "option_labels": [
@@ -458,19 +458,19 @@
       "question_english": "A device that combines printing, scanning,\ncopying, and faxing functionality into a single\nintegrated institutional peripheral unit is called\na:",
       "options_english": [
         "High-format precision plotter",
-        "Multifunction printer system",
         "Interactive digitizer workstation",
+        "Multifunction printer system",
         "Digital high-speed duplicator"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "A multifunction printer system combines\nmultiple document management capabilities\ninto a single integrated institutional peripheral\nunit. By consolidating digital printing, optical\nflatbed document scanning, paper photocopying,\nand electronic fax transmission functions into\none physical chassis, these all-in-one hardware\nunits save office space, lower overall procurement\ncosts, streamline operational power consumption,\nand simplify equipment maintenance within\nadministrative environments.",
-      "explanation_hindi": "सही उत्तर (b) है। एक बहु-कार्यात्मक प्रिंटर प्रणाली\nकई दस्तावेज़ प्रबंधन क्षमताओं को एकल\nएकीकृत संस्थागत परिधीय इकाई में जोड़ती है।\nडिजिटल प्रिंटिंग, ऑप्टिकल फ्लैटबेड दस्तावेज़ स्कैनिंग,\nकागज़ की फोटोकॉपी और इलेक्ट्रॉनिक फैक्स\nसंवहन कार्यों को एक भौतिक चेसिस में समेकित\nकरने से, ये सभी-एक में हार्डवेयर इकाइयाँ\nकार्यालय की जगह बचाती हैं, कुल अधिग्रहण लागत\nको कम करती हैं, संचालन की शक्ति की खपत\nको सरल बनाती हैं, और प्रशासनिक वातावरण में\nउपकरण रखरखाव को सरल बनाती हैं।",
+      "explanation_hindi": "सही उत्तर (c) है। एक बहु-कार्यात्मक प्रिंटर प्रणाली\nकई दस्तावेज़ प्रबंधन क्षमताओं को एकल\nएकीकृत संस्थागत परिधीय इकाई में जोड़ती है।\nडिजिटल प्रिंटिंग, ऑप्टिकल फ्लैटबेड दस्तावेज़ स्कैनिंग,\nकागज़ की फोटोकॉपी और इलेक्ट्रॉनिक फैक्स\nसंवहन कार्यों को एक भौतिक चेसिस में समेकित\nकरने से, ये सभी-एक में हार्डवेयर इकाइयाँ\nकार्यालय की जगह बचाती हैं, कुल अधिग्रहण लागत\nको कम करती हैं, संचालन की शक्ति की खपत\nको सरल बनाती हैं, और प्रशासनिक वातावरण में\nउपकरण रखरखाव को सरल बनाती हैं।",
       "topic": "Computer Fundamentals and Hardware",
       "difficulty": "medium",
       "key_facts": [
         "Multifunction printers combine multiple functions into one device.",
         "They save space and reduce costs in institutional settings.",
-        "Printed answer key: (B) Multifunction printer system"
+        "Printed answer key: (C) Multifunction printer system"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -480,8 +480,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "दिए गए इंटरफेस मानकों में डेटा ट्रांसफर गति (बैंडविड्थ) का सही क्रम निम्नलिखित में से सबसे कम से सबसे अधिक का चयन करें:",
       "options_hindi": [
-        "USB 2.0 → USB 3.0 → USB 3.2 जनरल 2x2 → थंडरबोल्ट 4",
         "थंडरबोल्ट 4 → USB 3.0 → USB 2.0 → USB 3.2",
+        "USB 2.0 → USB 3.0 → USB 3.2 जनरल 2x2 → थंडरबोल्ट 4",
         "USB 3.0 → USB 2.0 → थंडरबोल्ट 4 → USB 3.2",
         "USB 2.0 → थंडरबोल्ट 4 → USB 3.0 → USB 3.2"
       ],
@@ -496,14 +496,14 @@
       "language": "bilingual",
       "question_english": "Select the correct order of data transfer speed (bandwidth) from lowest to highest among the given interface standards:",
       "options_english": [
-        "USB 2.0 → USB 3.0 → USB 3.2 Gen 2x2 → Thunderbolt 4",
         "Thunderbolt 4 → USB 3.0 → USB 2.0 → USB 3.2",
+        "USB 2.0 → USB 3.0 → USB 3.2 Gen 2x2 → Thunderbolt 4",
         "USB 3.0 → USB 2.0 → Thunderbolt 4 → USB 3.2",
         "USB 2.0 → Thunderbolt 4 → USB 3.0 → USB 3.2"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Data transfer bandwidth across serial bus interface standards has increased dramatically over successive hardware releases. USB 2.0 provides legacy transfer rates up to 480 Megabits per second. USB 3.0 expanded bandwidth up to 5 Gigabits per second, while USB 3.2 Gen 2x2 achieves up to 20 Gigabits per second. Thunderbolt 4 represents the highest speed interface among these, delivering bandwidth up to 40 Gigabits per second.",
-      "explanation_hindi": "सही उत्तर (a) है। डेटा ट्रांसफर बैंडविड्थ सीरियल बस इंटरफेस मानकों में लगातार हार्डवेयर रिलीज के साथ तेजी से बढ़ी है। USB 2.0 480 मेगाबिट प्रति सेकंड तक की विरासत ट्रांसफर दर प्रदान करता है। USB 3.0 ने 5 गीगाबिट प्रति सेकंड तक बैंडविड्थ का विस्तार किया, जबकि USB 3.2 जनरल 2x2 20 गीगाबिट प्रति सेकंड तक पहुंचता है। थंडरबोल्ट 4 इन सभी में सबसे उच्च गति इंटरफेस का प्रतिनिधित्व करता है, जो 40 गीगाबिट प्रति सेकंड तक बैंडविड्थ प्रदान करता है।",
+      "explanation_hindi": "सही उत्तर (b) है। डेटा ट्रांसफर बैंडविड्थ सीरियल बस इंटरफेस मानकों में लगातार हार्डवेयर रिलीज के साथ तेजी से बढ़ी है। USB 2.0 480 मेगाबिट प्रति सेकंड तक की विरासत ट्रांसफर दर प्रदान करता है। USB 3.0 ने 5 गीगाबिट प्रति सेकंड तक बैंडविड्थ का विस्तार किया, जबकि USB 3.2 जनरल 2x2 20 गीगाबिट प्रति सेकंड तक पहुंचता है। थंडरबोल्ट 4 इन सभी में सबसे उच्च गति इंटरफेस का प्रतिनिधित्व करता है, जो 40 गीगाबिट प्रति सेकंड तक बैंडविड्थ प्रदान करता है।",
       "topic": "Computer Fundamentals and Hardware",
       "difficulty": "medium",
       "key_facts": [
@@ -511,7 +511,7 @@
         "USB 3.0 provides up to 5 Gigabits per second.",
         "USB 3.2 Gen 2x2 achieves up to 20 Gigabits per second.",
         "Thunderbolt 4 delivers up to 40 Gigabits per second.",
-        "Printed answer key: (A) USB 2.0 → USB 3.0 → USB 3.2 Gen 2x2 → Thunderbolt 4"
+        "Printed answer key: (B) USB 2.0 → USB 3.0 → USB 3.2 Gen 2x2 → Thunderbolt 4"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -519,7 +519,7 @@
     {
       "id": "9ded2dbe-6b61-4ea6-9192-2f1e5476a2f0",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "83. CPU का कौन सा घटक मध्यवर्ती अंकगणितीय संख्याओं या निर्देश मेमोरी पते को रखता है जो वर्तमान में सर्किट द्वारा संसाधित हो रहा है?",
+      "question_hindi": "CPU का कौन सा घटक मध्यवर्ती अंकगणितीय संख्याओं या निर्देश मेमोरी पते को रखता है जो वर्तमान में सर्किट द्वारा संसाधित हो रहा है?",
       "options_hindi": [
         "हार्ड ड्राइव सेक्टर",
         "एक्सपेंशन बस",
@@ -561,8 +561,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "[अभ्यास प्रश्न • मूल परीक्षा का प्रश्न नहीं]\n\nसूची I का सूची II से मिलान करें। A, B, C और D के लिए सही क्रम चुनें।\nसूची I\nA. बिट\nB. बाइट\nC. किलोबाइट (SI)\nD. टेराबाइट (SI)\nसूची II\n1. आठ बिट\n2. द्विआधारी अंक\n3. 10³ बाइट\n4. 10¹² बाइट",
       "options_hindi": [
-        "2 – 1 – 3 – 4",
         "4 – 1 – 3 – 2",
+        "2 – 1 – 3 – 4",
         "3 – 1 – 2 – 4",
         "2 – 3 – 1 – 4"
       ],
@@ -577,12 +577,12 @@
       "language": "bilingual",
       "question_english": "[Practice replacement • Not an original PYQ]\n\nMatch List I with List II. Select the sequence for A, B, C and D.\nList I\nA. Bit\nB. Byte\nC. Kilobyte (SI)\nD. Terabyte (SI)\nList II\n1. Eight bits\n2. Binary digit\n3. 10³ bytes\n4. 10¹² bytes",
       "options_english": [
-        "2 – 1 – 3 – 4",
         "4 – 1 – 3 – 2",
+        "2 – 1 – 3 – 4",
         "3 – 1 – 2 – 4",
         "2 – 3 – 1 – 4"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Standard computer memory measurement units map directly to specific binary values. A bit represents the smallest single binary digit, holding a value of 0 or 1. A byte consists of 8 consecutive bits. Scaling up exponentially by binary factors, one Kilobyte equals 1024 Bytes, while one Terabyte equals 1024 Gigabytes, providing structured standard metrics for measuring computer memory capacity.",
       "explanation_hindi": "कंप्यूटर मेमोरी मापन इकाइयाँ सीधे विशिष्ट बाइनरी मानों से मेल खाती हैं। एक बिट सबसे छोटा एकल बाइनरी अंक है, जिसका मान 0 या 1 होता है। एक बाइट 8 लगातार बिट्स का समूह होता है। बाइनरी कारकों द्वारा गुणा करते हुए, एक किलोग्रैम 1024 बाइट के बराबर होता है, जबकि एक टेराबाइट 1024 गीगाबाइट के बराबर होता है, जो कंप्यूटर मेमोरी क्षमता को मापने के लिए संरचित मानक मैट्रिक्स प्रदान करता है।",
       "topic": "Computer Fundamentals and Hardware",
@@ -591,7 +591,7 @@
         "A bit is the smallest unit of data in computing, representing a binary value.",
         "A byte is made up of 8 bits.",
         "A kilobyte is 1024 bytes, and a terabyte is 1024 gigabytes.",
-        "Printed answer key: (A) A-I, B-II, C-III, D-IV"
+        "Printed answer key: (B) A-I, B-II, C-III, D-IV"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -638,11 +638,11 @@
     {
       "id": "9ff7e4c2-7e61-486c-818b-ec99d1236da5",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "77. कौन सा इनपुट उपकरण एक स्पर्श-संवेदनशील पैड है जो उपयोगकर्ता की अंगुली के दबाव और गति को स्क्रीन पर कर्सर को स्थिति में अनुवादित करता है, जो लैपटॉप कंप्यूटरों पर मानक है?",
+      "question_hindi": "कौन सा इनपुट उपकरण एक स्पर्श-संवेदनशील पैड है जो उपयोगकर्ता की अंगुली के दबाव और गति को स्क्रीन पर कर्सर को स्थिति में अनुवादित करता है, जो लैपटॉप कंप्यूटरों पर मानक है?",
       "options_hindi": [
-        "जॉयस्टिक",
-        "लाइट पेन",
         "टचपैड",
+        "लाइट पेन",
+        "जॉयस्टिक",
         "ट्रैकबॉल"
       ],
       "option_labels": [
@@ -656,20 +656,20 @@
       "language": "bilingual",
       "question_english": "Which input device consists of a touch-sensitive pad that translates user finger pressure and motion to position the cursor on screen, standard on laptop computers?",
       "options_english": [
-        "Joystick",
-        "Light Pen",
         "Touchpad",
+        "Light Pen",
+        "Joystick",
         "Trackball"
       ],
-      "correct_answer": "c",
+      "correct_answer": "a",
       "explanation_english": "A touchpad is an integrated tactile input device standard on laptop computers, featuring a specialized surface that senses user finger movement and pressure. Using capacitive sensors beneath its glass surface, the touchpad tracks finger position and translates physical motion into precise cursor movements across the display screen, enabling smooth navigation, scrolling, and multi-touch gesture inputs without an external mouse.",
-      "explanation_hindi": "सही उत्तर (c) है। टचपैड एक एकीकृत स्पर्श-संवेदनशील इनपुट उपकरण है जो लैपटॉप कंप्यूटरों पर मानक है, जिसमें एक विशेष सतह होती है जो उपयोगकर्ता की अंगुली की गति और दबाव को महसूस करती है। इसके कांच की सतह के नीचे कैपेसिटिव सेंसर का उपयोग करते हुए, टचपैड अंगुली की स्थिति को ट्रैक करता है और भौतिक गति को स्क्रीन पर सटीक कर्सर आंदोलनों में अनुवादित करता है, जिससे बिना किसी बाहरी माउस के सुचारू नेविगेशन, स्क्रॉलिंग और मल्टी-टच इशारा इनपुट संभव होता है।",
+      "explanation_hindi": "सही उत्तर (a) है। टचपैड एक एकीकृत स्पर्श-संवेदनशील इनपुट उपकरण है जो लैपटॉप कंप्यूटरों पर मानक है, जिसमें एक विशेष सतह होती है जो उपयोगकर्ता की अंगुली की गति और दबाव को महसूस करती है। इसके कांच की सतह के नीचे कैपेसिटिव सेंसर का उपयोग करते हुए, टचपैड अंगुली की स्थिति को ट्रैक करता है और भौतिक गति को स्क्रीन पर सटीक कर्सर आंदोलनों में अनुवादित करता है, जिससे बिना किसी बाहरी माउस के सुचारू नेविगेशन, स्क्रॉलिंग और मल्टी-टच इशारा इनपुट संभव होता है।",
       "topic": "Computer Fundamentals and Hardware",
       "difficulty": "easy",
       "key_facts": [
         "टचपैड लैपटॉप कंप्यूटरों पर मानक इनपुट उपकरण है।",
         "यह उपयोगकर्ता की अंगुली की गति और दबाव को ट्रैक करता है।",
-        "Printed answer key: (C) Touchpad"
+        "Printed answer key: (A) Touchpad"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -716,12 +716,12 @@
     {
       "id": "fc100938-de52-4e6d-b968-d5f262b901b6",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "71. बुनियादी कंप्यूटर आर्किटेक्चर में \"ALU\" संक्षेपाक्षर का क्या अर्थ है?",
+      "question_hindi": "बुनियादी कंप्यूटर आर्किटेक्चर में \"ALU\" संक्षेपाक्षर का क्या अर्थ है?",
       "options_hindi": [
-        "अंकगणितीय तर्क इकाई",
+        "स्वचालित भाषा इकाई",
         "उन्नत तर्क इकाई",
         "एरे प्रोसेसिंग इकाई",
-        "स्वचालित भाषा इकाई"
+        "अंकगणितीय तर्क इकाई"
       ],
       "option_labels": [
         "A",
@@ -734,19 +734,19 @@
       "language": "bilingual",
       "question_english": "What does the acronym “ALU” stand for in basic computer architecture?",
       "options_english": [
-        "Arithmetic Logic Unit",
+        "Automated Language Unit",
         "Advanced Logic Unit",
         "Array Processing Unit",
-        "Automated Language Unit"
+        "Arithmetic Logic Unit"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "The acronym ALU stands for Arithmetic Logic Unit, a fundamental internal processing component of the Central Processing Unit. The ALU contains specialized digital logic circuits that execute fundamental mathematical operations, such as binary addition and subtraction, alongside logical operations like AND, OR, NOT, and numerical comparisons, performing core computational data transformations within digital computing architectures.",
-      "explanation_hindi": "सही उत्तर (a) है। ALU का संक्षेपाक्षर अंकगणितीय तर्क इकाई के लिए है, जो केंद्रीय प्रसंस्करण इकाई का एक मौलिक आंतरिक प्रसंस्करण घटक है। ALU में विशेष डिजिटल तर्क सर्किट होते हैं जो बुनियादी गणितीय संचालन, जैसे कि बाइनरी जोड़ और घटाव, के साथ-साथ AND, OR, NOT जैसे तार्किक संचालन और संख्यात्मक तुलना करते हैं, जो डिजिटल कंप्यूटिंग आर्किटेक्चर के भीतर मुख्य गणनात्मक डेटा रूपांतरण करते हैं।",
+      "explanation_hindi": "सही उत्तर (d) है। ALU का संक्षेपाक्षर अंकगणितीय तर्क इकाई के लिए है, जो केंद्रीय प्रसंस्करण इकाई का एक मौलिक आंतरिक प्रसंस्करण घटक है। ALU में विशेष डिजिटल तर्क सर्किट होते हैं जो बुनियादी गणितीय संचालन, जैसे कि बाइनरी जोड़ और घटाव, के साथ-साथ AND, OR, NOT जैसे तार्किक संचालन और संख्यात्मक तुलना करते हैं, जो डिजिटल कंप्यूटिंग आर्किटेक्चर के भीतर मुख्य गणनात्मक डेटा रूपांतरण करते हैं।",
       "topic": "Computer Fundamentals and Hardware",
       "difficulty": "easy",
       "key_facts": [
         "ALU is a critical component of the CPU responsible for arithmetic and logical operations.",
-        "Printed answer key: (A) Arithmetic Logic Unit"
+        "Printed answer key: (D) Arithmetic Logic Unit"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -756,8 +756,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दो कथन दिए गए हैं: एक को\nअसर्शन (A) के रूप में लेबल किया गया है\nऔर दूसरे को कारण (R) के रूप में लेबल किया गया है।\nअसर्शन (A): ऑप्टिकल स्टोरेज डिस्क जैसे DVD\nUSB फ्लैश ड्राइव की तुलना में दैनिक फ़ाइल संशोधनों के लिए\nकम उपयुक्त हैं।\nकारण (R): पारंपरिक ऑप्टिकल डिस्क लेज़र बर्न\nफेज़ चेंज का उपयोग करती हैं, जिससे\nपुनः लेखन धीमा हो जाता है और डिस्क फ़ॉर्मेटिंग\nप्रकार द्वारा सीमित होता है।",
       "options_hindi": [
-        "दोनों A और R सत्य हैं और R A का सही\nव्याख्या है।",
         "दोनों A और R सत्य हैं लेकिन R A का\nसही व्याख्या नहीं है।",
+        "दोनों A और R सत्य हैं और R A का सही\nव्याख्या है।",
         "A सत्य है लेकिन R असत्य है।",
         "A असत्य है लेकिन R सत्य है।"
       ],
@@ -772,20 +772,20 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: One is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): Optical storage discs like DVDs are less suitable for frequent, daily file modifications compared to USB flash drives. Reason (R): Traditional optical discs use laser burn phase changes on dye layers, making rewriting slower and limited by disc formatting type.",
       "options_english": [
-        "Both A and R are true and R is the correct explanation of A.",
         "Both A and R are true but R is not the correct explanation of A.",
+        "Both A and R are true and R is the correct explanation of A.",
         "A is true but R is false.",
         "A is false but R is true."
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Optical storage media such as DVDs are less suitable for daily, frequent file modifications than USB flash drives. Optical disc recording relies on focused laser beams that modify organic dye layers or cause physical phase changes on reflective surfaces. This optical writing process requires structured session formatting and operates significantly slower than rewritable solid-state flash memory chips used in flash drives.",
-      "explanation_hindi": "सही उत्तर (a) है। ऑप्टिकल स्टोरेज मीडिया जैसे DVD दैनिक, बार-बार फ़ाइल संशोधनों के लिए USB फ्लैश ड्राइव की तुलना में कम उपयुक्त होते हैं। ऑप्टिकल डिस्क रिकॉर्डिंग केंद्रित लेजर बीम पर निर्भर करती है जो जैविक डाई परतों को संशोधित करती है या परावर्तक सतहों पर भौतिक चरण परिवर्तन का कारण बनती है। यह ऑप्टिकल लेखन प्रक्रिया संरचित सत्र फ़ॉर्मेटिंग की आवश्यकता होती है और फ्लैश ड्राइव में उपयोग किए जाने वाले पुनः लेखनीय ठोस-राज्य फ्लैश मेमोरी चिप्स की तुलना में काफी धीमी होती है।",
+      "explanation_hindi": "सही उत्तर (b) है। ऑप्टिकल स्टोरेज मीडिया जैसे DVD दैनिक, बार-बार फ़ाइल संशोधनों के लिए USB फ्लैश ड्राइव की तुलना में कम उपयुक्त होते हैं। ऑप्टिकल डिस्क रिकॉर्डिंग केंद्रित लेजर बीम पर निर्भर करती है जो जैविक डाई परतों को संशोधित करती है या परावर्तक सतहों पर भौतिक चरण परिवर्तन का कारण बनती है। यह ऑप्टिकल लेखन प्रक्रिया संरचित सत्र फ़ॉर्मेटिंग की आवश्यकता होती है और फ्लैश ड्राइव में उपयोग किए जाने वाले पुनः लेखनीय ठोस-राज्य फ्लैश मेमोरी चिप्स की तुलना में काफी धीमी होती है।",
       "topic": "Computer Fundamentals and Hardware",
       "difficulty": "medium",
       "key_facts": [
         "Optical storage discs are slower for frequent modifications compared to flash drives.",
         "Optical discs use laser technology for writing data.",
-        "Printed answer key: (A) Both A and R are true and R is the correct explanation of A."
+        "Printed answer key: (B) Both A and R are true and R is the correct explanation of A."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

@@ -10,8 +10,8 @@
       "created_at": "2026-10-21T19:00:00.000+00:00",
       "question_hindi": "शैक्षिक मापन और पद-विश्लेषण में, किसी प्रश्न का 'विभेदन सूचकांक / विभेदीकरण क्षमता' (Discrimination Index - D) शिक्षक को क्या जानकारी प्रदान करता है?",
       "options_hindi": [
-        "यह प्रश्न उच्च उपलब्धि प्राप्त करने वाले और निम्न उपलब्धि प्राप्त करने वाले विद्यार्थियों के बीच कितनी सटीकता से अंतर करता है",
         "क्या यह प्रश्न किसी विशिष्ट सामाजिक, सांस्कृतिक या भाषाई समूह के प्रति अनुचित पूर्वाग्रह प्रदर्शित करता है",
+        "यह प्रश्न उच्च उपलब्धि प्राप्त करने वाले और निम्न उपलब्धि प्राप्त करने वाले विद्यार्थियों के बीच कितनी सटीकता से अंतर करता है",
         "विद्यार्थियों द्वारा प्रश्न को पढ़ने और उत्तर देने में लिया गया सटीक औसत समय",
         "प्रश्न की भाषाई जटिलता, वाक्य विन्यास और व्याकरण संबंधी शुद्धता"
       ],
@@ -26,18 +26,18 @@
       "language": "bilingual",
       "question_english": "In educational measurement and psychometric evaluation, what information does the 'Discrimination Index' (D-value) of an assessment item convey to the educator?",
       "options_english": [
-        "The efficacy of the item in distinguishing between high-achieving and low-achieving students",
         "The extent to which the item displays cultural, linguistic, or gender bias against specific student demographics",
+        "The efficacy of the item in distinguishing between high-achieving and low-achieving students",
         "The average duration in seconds required by an examinee to comprehend and solve the question",
         "The syntactic complexity, linguistic readability, and grammatical accuracy of the question stem"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "In item analysis, the Discrimination Index (often denoted as D) measures the capacity of an individual test item to discriminate effectively between examinees who possess high mastery of the subject matter and those who have low mastery. It is calculated by dividing test-takers into an upper scoring group (usually top 27%) and a lower scoring group (bottom 27%): D = (R_U - R_L) / N_G, where R_U and R_L are correct answers in the upper and lower groups respectively, and N_G is the number of students in one group. A high positive discrimination index (e.g., D >= 0.40) indicates that top performers answered the item correctly far more often than low performers, proving the item's technical quality. An item with zero or negative discrimination is defective because it either fails to differentiate or is answered correctly more often by guessing/low-scoring students.",
       "explanation_hindi": "पद विश्लेषण (Item Analysis) में 'विभेदन सूचकांक' (Discrimination Index - D) यह मापता है कि कोई प्रश्न उच्च उपलब्धि वाले (उच्च अंक प्राप्त करने वाले शीर्ष 27% छात्र) और निम्न उपलब्धि वाले (न्यूनतम अंक प्राप्त करने वाले 27% छात्र) विद्यार्थियों के बीच किस सीमा तक भेद करता है। इसका सूत्र D = (R_U - R_L) / N होता है, जहाँ R_U उच्च समूह में सही उत्तर देने वालों की संख्या और R_L निम्न समूह में सही उत्तर देने वालों की संख्या है। एक धनात्मक विभेदन मान (विशेष रूप से 0.40 या अधिक) यह दर्शाता है कि प्रतिभाशाली छात्रों ने इस प्रश्न को कमजोर छात्रों की तुलना में काफी बेहतर हल किया है, जिससे प्रश्न की गुणवत्ता प्रमाणित होती है। शून्य या ऋणात्मक विभेदन वाला प्रश्न त्रुटिपूर्ण माना जाता है जिसे संशोधित या हटा दिया जाना चाहिए।",
       "topic": "Meaning, Nature, and Scope of Pedagogy",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (A) How well the item differentiates between high-performing and low-performing students",
+        "Printed answer key: (B) How well the item differentiates between high-performing and low-performing students",
         "Answer explanation extracted from supplied reference material: The Discrimination Index of a test item measures its ability to differentiate effectively between high- achieving and low-achieving students. A positive discrimination index indicates that high-scoring students answered the item correctly more frequently than low-scoring students, confirming that the item effectively measures targeted academic competence across performance tiers."
       ],
       "ai_processed": true,
@@ -125,9 +125,9 @@
       "question_hindi": "हावर्ड गार्डनर के बहु-बुद्धि सिद्धांत के अनुसार, एक विद्यार्थी जो दूसरों के साथ सामाजिक अंतःक्रिया के माध्यम से सबसे प्रभावी ढंग से सीखता है तथा साथियों के मनोभावों, अभिप्रेरणाओं और सामाजिक संकेतों को समझने में असाधारण निपुणता प्रदर्शित करता है, उसमें किस प्रकार की बुद्धि की प्रधानता होती है?",
       "options_hindi": [
         "अंतरावैयक्तिक बुद्धि (Intrapersonal intelligence)",
-        "भाषाई बुद्धि (Linguistic intelligence)",
+        "अंतर्वैयक्तिक बुद्धि (Interpersonal intelligence)",
         "स्थानिक बुद्धि (Spatial intelligence)",
-        "अंतर्वैयक्तिक बुद्धि (Interpersonal intelligence)"
+        "भाषाई बुद्धि (Linguistic intelligence)"
       ],
       "option_labels": [
         "A",
@@ -141,17 +141,17 @@
       "question_english": "According to Howard Gardner's Theory of Multiple Intelligences, a student who learns most effectively through social interaction and exhibits exceptional sensitivity in interpreting peer motivations, moods, and social cues possesses high:",
       "options_english": [
         "Intrapersonal intelligence",
-        "Linguistic intelligence",
+        "Interpersonal intelligence",
         "Spatial intelligence",
-        "Interpersonal intelligence"
+        "Linguistic intelligence"
       ],
-      "correct_answer": "d",
+      "correct_answer": "b",
       "explanation_english": "According to Howard Gardner's Multiple Intelligences framework, 'Interpersonal Intelligence' (अंतर्वैयक्तिक बुद्धि) represents the cognitive capacity to understand, interact with, and relate effectively to others. Learners demonstrating high interpersonal intelligence excel at discerning subtleties in facial expressions, vocal inflections, and body postures; empathizing with peers; mediating conflicts; and collaborating productively in group settings. In classroom pedagogy, these students flourish when engaged in cooperative group work, reciprocal teaching, peer tutoring, mock trials, and student council activities. In contrast, 'Intrapersonal Intelligence' relates to internal self-awareness, metacognition, and emotional self-regulation; 'Linguistic Intelligence' involves sensitivity to verbal and written language; and 'Spatial Intelligence' involves mental visualization and spatial navigation.",
       "explanation_hindi": "हावर्ड गार्डनर के बहु-बुद्धि सिद्धांत के अनुसार, 'अंतर्वैयक्तिक बुद्धि' (Interpersonal Intelligence) से तात्पर्य अन्य व्यक्तियों की भावनाओं, मनोदशाओं, अभिप्रेरणाओं, इरादों और सामाजिक संकेतों को सूक्ष्मता से समझने तथा उनके साथ प्रभावी अंतःक्रिया करने की क्षमता से है। ऐसे शिक्षार्थी सामाजिक संपर्क, सहयोगात्मक अधिगम, समूह चर्चा, दलगत गतिविधियों और सहकर्मी शिक्षण (peer tutoring) में उत्कृष्ट प्रदर्शन करते हैं। वे संघर्ष समाधान और नेतृत्व में कुशल होते हैं। इसके विपरीत, 'अंतरावैयक्तिक बुद्धि' (Intrapersonal Intelligence) स्वयं की आंतरिक भावनाओं, आत्म-चिंतन और व्यक्तिगत शक्तियों व सीमाओं के बोध से संबंधित है; 'भाषाई बुद्धि' भाषा और शब्दों के प्रभावी उपयोग से जुड़ी है; जबकि 'स्थानिक बुद्धि' दृश्यात्मक व स्थानिक अवधारणाओं को मानसिक रूप से समझने की क्षमता है। अतः सामाजिक संकेतों को पढ़ने और दूसरों के साथ अंतःक्रिया में कुशल छात्र में उच्च अंतर्वैयक्तिक बुद्धि पाई जाती है।",
       "topic": "Meaning, Nature, and Scope of Pedagogy",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (D) Interpersonal intelligence",
+        "Printed answer key: (B) Interpersonal intelligence",
         "Answer explanation extracted from supplied reference material: According to Howard Gardner’s theory of Multiple Intelligences, interpersonal intelligence involves the capacity to understand, interact with, and relate effectively to other people. Students exhibiting high interpersonal intelligence excel at reading social cues, understanding others’ moods, motivations, and feelings, communicating effectively, resolving conflicts, and working collaboratively in group settings."
       ],
       "ai_processed": true,
@@ -163,9 +163,9 @@
       "question_hindi": "विशेष और समावेशी शिक्षा के संदर्भ में, संक्षिप्त नाम 'IEP' का पूर्ण रूप क्या है?",
       "options_hindi": [
         "इंटरनल इवैल्यूएशन प्रोसेस (आंतरिक मूल्यांकन प्रक्रिया)",
-        "इंडिविजुअलाइज्ड एजुकेशन प्रोग्राम (वैयक्तिकृत शिक्षा कार्यक्रम)",
+        "इंटीग्रेटेड एजुकेशनल प्लानिंग (एकीकृत शैक्षिक नियोजन)",
         "इन्क्लूसिव एजुकेशन पॉलिसी (समावेशी शिक्षा नीति)",
-        "इंटीग्रेटेड एजुकेशनल प्लानिंग (एकीकृत शैक्षिक नियोजन)"
+        "इंडिविजुअलाइज्ड एजुकेशन प्रोग्राम (वैयक्तिकृत शिक्षा कार्यक्रम)"
       ],
       "option_labels": [
         "A",
@@ -179,17 +179,17 @@
       "question_english": "In the pedagogical domain of Special and Inclusive Education, what is the full form of the acronym 'IEP'?",
       "options_english": [
         "Internal Evaluation Process",
-        "Individualized Education Program",
+        "Integrated Educational Planning",
         "Inclusive Education Policy",
-        "Integrated Educational Planning"
+        "Individualized Education Program"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "In special and inclusive education legislation and pedagogy (such as under the Individuals with Disabilities Education Act - IDEA internationally, and aligned with RPwD Act 2016 guidelines in India), 'IEP' stands for Individualized Education Program (or Individualized Education Plan). An IEP is a legally recognized, comprehensive pedagogical blueprint custom-designed to meet the unique learning needs of an exceptional student or a child with disabilities (CwSN). It is formulated collaboratively by a multidisciplinary team composed of the child's general education teachers, special educators, speech/occupational therapists, school psychologists, school leadership, and the parents. A robust IEP documents the student’s present levels of academic achievement and functional performance (PLAAFP), establishes measurable annual academic and behavioral goals, specifies individualized instructional accommodations and assistive technology devices, and defines appropriate assessment modifications.",
       "explanation_hindi": "विशेष और समावेशी शिक्षा के क्षेत्र में 'IEP' का पूर्ण रूप 'इंडिविजुअलाइज्ड एजुकेशन प्रोग्राम' (Individualized Education Program - वैयक्तिकृत शिक्षा कार्यक्रम या योजना) है। यह दिव्यांग अथवा विशेष आवश्यकता वाले बच्चों (Children with Special Needs - CwSN) की विशिष्ट अधिगम आवश्यकताओं को पूरा करने के लिए तैयार किया गया एक औपचारिक, विस्तृत और वैधानिक दस्तावेज़ होता है। IEP का निर्माण एक बहु-विषयक टीम द्वारा किया जाता है जिसमें सामान्य कक्षा शिक्षक, विशेष शिक्षक (Special Educator), विद्यालय मनोवैज्ञानिक, प्रधानाचार्य, संबंधित चिकित्सक (जैसे वाक् या व्यावसायिक चिकित्सक) और बच्चे के माता-पिता सम्मिलित होते हैं। इस योजना में बालक के वर्तमान शैक्षिक प्रदर्शन का स्तर, मापने योग्य वार्षिक लक्ष्य, कक्षा-कक्ष में आवश्यक समायोजन व अनुकूलन (Accommodations), सहायक तकनीकें तथा मूल्यांकन में दी जाने वाली छूटों का स्पष्ट उल्लेख होता है ताकि बालक सामान्य साथियों के साथ पूर्ण गरिमा के साथ समावेशित होकर सीख सके।",
       "topic": "Meaning, Nature, and Scope of Pedagogy",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (B) Individualized Education Program",
+        "Printed answer key: (D) Individualized Education Program",
         "Answer explanation extracted from supplied reference material: In special and inclusive education, IEP stands for Individualized Education Program. An IEP is a legally binding, written educational document developed collaboratively by a multidisciplinary team—including special educators, general teachers, specialists, and parents—that details specific learning goals, tailored instructional accommodations, and support services for a child with special needs."
       ],
       "ai_processed": true,
@@ -277,8 +277,8 @@
       "question_hindi": "शिक्षा मनोविज्ञान (Educational Psychology) शिक्षकों को निम्नलिखित में से क्या समझने में सहायता करके शिक्षाशास्त्र की आधारशिला प्रदान करता है?",
       "options_hindi": [
         "विद्यालय प्रशासन को नियंत्रित करने वाले वित्तीय नियम और बजटीय सीमाएँ",
-        "शिक्षार्थियों का संज्ञानात्मक, संवेगात्मक, सामाजिक और मनोवैज्ञानिक विकास",
         "आधुनिक विद्यालय भवनों का वास्तुशिल्प डिजाइन और स्थानिक योजना",
+        "शिक्षार्थियों का संज्ञानात्मक, संवेगात्मक, सामाजिक और मनोवैज्ञानिक विकास",
         "शिक्षक भर्ती के कानूनी पहलू, सेवा शर्तें और सेवा नियमावली"
       ],
       "option_labels": [
@@ -293,17 +293,17 @@
       "question_english": "Educational psychology establishes the scientific and empirical foundation for pedagogy primarily by enabling educators to understand which of the following?",
       "options_english": [
         "The statutory financial rules and budgetary allocations governing school administration",
-        "The cognitive, emotional, social, and psychological development of learners",
         "The architectural design, civil layout, and spatial planning of school facilities",
+        "The cognitive, emotional, social, and psychological development of learners",
         "The administrative jurisprudence, recruitment policies, and service conditions of teachers"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "Educational psychology provides the theoretical and empirical bedrock of pedagogy. It investigates how human beings learn, the developmental stages of childhood and adolescence, the role of motivation, individual differences, cognitive processes (memory, attention, problem-solving), and socio-emotional factors. Insights from foundational psychologists like Piaget (developmental stages), Vygotsky (social mediation and ZPD), Erik Erikson (psychosocial stages), and B.F. Skinner (reinforcement principles) equip educators with the knowledge necessary to design developmentally appropriate instruction, differentiated learning tasks, and effective behavior management systems.",
       "explanation_hindi": "शिक्षा मनोविज्ञान (Educational Psychology) शिक्षाशास्त्र का वैज्ञानिक और अनुभवजन्य आधार तैयार करता है। यह शिक्षकों को यह समझने में सक्षम बनाता है कि विद्यार्थी कैसे सीखते हैं, विभिन्न आयु-वर्गों में उनकी संज्ञानात्मक, संवेगात्मक, सामाजिक और शारीरिक विकासात्मक आवश्यकताएँ क्या हैं, तथा व्यक्तिगत विभिन्नताओं (Individual Differences) को कैसे संबोधित किया जाए। जीन पियाजे के संज्ञानात्मक विकास, लेव वाइगोत्स्की के सामाजिक-सांस्कृतिक सिद्धांत और एरिक्सन के मनोसामाजिक विकास के सिद्धांत शिक्षकों को विकासात्मक रूप से उपयुक्त शिक्षण रणनीतियाँ बनाने, अधिगम कठिनाइयों का निदान करने और सकारात्मक कक्षा वातावरण स्थापित करने में सक्षम बनाते हैं।",
       "topic": "Meaning, Nature, and Scope of Pedagogy",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (B) The cognitive, emotional, social, and psychological development of learners",
+        "Printed answer key: (C) The cognitive, emotional, social, and psychological development of learners",
         "Answer explanation extracted from supplied reference material: Educational psychology serves as a foundational pillar for pedagogy by offering scientific insights into how individuals learn, grow, and process information. It enables educators to understand cognitive growth, emotional needs, social interactions, and psychological development patterns across different age groups. This understanding allows teachers to design developmentally appropriate instruction, foster engagement, and address diverse learner needs effectively."
       ],
       "ai_processed": true,
@@ -316,8 +316,8 @@
       "options_hindi": [
         "सिगमंड फ्रायड का मनोविश्लेषणवाद (Freudian Psychoanalysis)",
         "कठोर व्यवहारवाद (जैसे जॉन बी. वॉटसन, बी.एफ. स्किनर)",
-        "शास्त्रीय अनुबंधन सिद्धांत (जैसे इवान पावलव)",
-        "मानवतावादी मनोविज्ञान (जैसे अब्राहम मैस्लो, कार्ल रोजर्स)"
+        "मानवतावादी मनोविज्ञान (जैसे अब्राहम मैस्लो, कार्ल रोजर्स)",
+        "शास्त्रीय अनुबंधन सिद्धांत (जैसे इवान पावलव)"
       ],
       "option_labels": [
         "A",
@@ -332,16 +332,16 @@
       "options_english": [
         "Freudian Psychoanalysis",
         "Strict / Radical Behaviorism (e.g., Watson, Skinner)",
-        "Classical Conditioning Theory (e.g., Pavlov)",
-        "Humanistic Psychology (e.g., Maslow, Rogers)"
+        "Humanistic Psychology (e.g., Maslow, Rogers)",
+        "Classical Conditioning Theory (e.g., Pavlov)"
       ],
-      "correct_answer": "d",
+      "correct_answer": "c",
       "explanation_english": "The concept of Andragogy (the art and science of helping adults learn), pioneered and popularized by Malcolm Knowles in the late 1960s and 1970s, is theoretically rooted in Humanistic Psychology, particularly the ideas of Carl Rogers and Abraham Maslow. Humanistic psychology emphasizes human agency, self-actualization, inherent drive toward personal growth, autonomy, and self-directed learning. Knowles derived the core assumptions of adult learners directly from humanistic tenets: 1. Self-concept: As a person matures, their self-concept moves from dependent personality toward self-direction; 2. Experience: Adults accumulate a vast reservoir of experiential learning that serves as a rich learning resource; 3. Readiness to learn: Adult readiness is closely related to developmental tasks of their social and occupational roles; 4. Orientation to learning: Adult perspective shifts from subject-centeredness to problem-centeredness; 5. Internal motivation: Adults are primarily motivated by internal drives (self-esteem, quality of life) rather than external rewards. Behaviorism and psychoanalysis treat individuals as conditioned responders or driven by unconscious impulses, whereas andragogy and humanism celebrate adult autonomy and conscious self-direction.",
       "explanation_hindi": "मैल्कम नोल्स (Malcolm Knowles) द्वारा विकसित 'एंड्रागॉजी' (Andragogy - प्रौढ़ शिक्षाशास्त्र/वयस्क अधिगम) की अवधारणा मुख्य रूप से 'मानवतावादी मनोविज्ञान' (Humanistic Psychology) पर आधारित है, जिसका नेतृत्व कार्ल रोजर्स और अब्राहम मैस्लो ने किया था। मानवतावादी दर्शन मानव की गरिमा, आंतरिक प्रेरणा, आत्म-सिद्धि (Self-actualization) और आत्म-निर्देशन (Self-directedness) पर बल देता है। नोल्स ने प्रौढ़ शिक्षार्थियों की विशेषताओं को मानवतावादी सिद्धांतों के आधार पर ही परिभाषित किया: 1. प्रौढ़ शिक्षार्थी स्वायत्त और स्व-निर्देशित (Self-directed) होते हैं; 2. उनके पास समृद्ध जीवन अनुभव होते हैं जो सीखने का सबसे बड़ा संसाधन बनते हैं; 3. वे किसी विषय को केवल सैद्धांतिक रूप से पढ़ने के बजाय वास्तविक जीवन की व्यावहारिक समस्याओं के समाधान के उद्देश्य से सीखते हैं (Problem-centered approach); 4. वे बाह्य पुरस्कारों की तुलना में आंतरिक कारकों (आत्म-सम्मान, संतुष्टि, व्यक्तिगत विकास) से अधिक प्रेरित होते हैं। चूंकि व्यवहारवाद व्यक्ति को उद्दीपक-अनुक्रिया द्वारा नियंत्रित मानता है और मनोविश्लेषणवाद अचेतन इच्छाओं से प्रेरित मानता है, इसलिए केवल मानवतावादी मनोविज्ञान ही प्रौढ़ शिक्षार्थी की स्वतंत्रता और आत्म-विकास के अनुकूल बैठता है।",
       "topic": "Meaning, Nature, and Scope of Pedagogy",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (D) Humanistic Psychology (e.g., Maslow, Rogers)",
+        "Printed answer key: (C) Humanistic Psychology (e.g., Maslow, Rogers)",
         "Answer explanation extracted from supplied reference material: The concept of Andragogy, popularized by Malcolm Knowles, is theoretically anchored in humanistic psychology pioneered by Carl Rogers and Abraham Maslow. Humanistic theory emphasizes self-directedness, personal growth, intrinsic motivation, self-actualization, and human potential, aligning directly with adult learning assumptions where adult learners act as autonomous, self-directed individuals driving their education."
       ],
       "ai_processed": true,
@@ -353,9 +353,9 @@
       "question_hindi": "‘अभिक्रमित अनुदेशन’ (Programmed Instruction)—जिसमें विषय-वस्तु को छोटे तार्किक पदों में प्रस्तुत करना, शिक्षार्थी की सक्रिय अनुक्रिया, और तत्काल प्रतिपुष्टि शामिल है—निम्नलिखित में से किस अधिगम सिद्धांत का प्रत्यक्ष अनुप्रयोग है?",
       "options_hindi": [
         "शास्त्रीय अनुबंधन सिद्धांत (Classical Conditioning)",
-        "क्रियाप्रसूत अनुबंधन सिद्धांत (Operant Conditioning)",
+        "रचनावाद (Constructivism)",
         "गेस्टाल्ट सिद्धांत (Gestalt Theory)",
-        "रचनावाद (Constructivism)"
+        "क्रियाप्रसूत अनुबंधन सिद्धांत (Operant Conditioning)"
       ],
       "option_labels": [
         "A",
@@ -369,17 +369,17 @@
       "question_english": "'Programmed Instruction', which involves small steps, active responding, and immediate feedback, is a direct pedagogical application of which learning theory?",
       "options_english": [
         "Classical Conditioning",
-        "Operant Conditioning",
+        "Constructivism",
         "Gestalt Theory",
-        "Constructivism"
+        "Operant Conditioning"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "'Programmed Instruction' (PI) is a systematic instructional technique and technological learning system developed in 1954 by behavioral psychologist B.F. Skinner (Burrhus Frederic Skinner), derived directly from his principles of Operant Conditioning.\n\n- Behavioral Mechanism: Operant conditioning posits that behavior is shaped and maintained by its consequences. Skinner argued that traditional classroom teaching suffered from infrequent, delayed reinforcement. Programmed Instruction translates operant principles into five pedagogical rules:\n  1. Principle of Small Steps: Content is atomized into short, manageable units called 'frames'.\n  2. Principle of Active Responding: The learner must actively interact (write or choose an answer) at every frame.\n  3. Principle of Immediate Confirmation/Reinforcement: Immediate feedback is provided, serving as a positive reinforcer for correct responses.\n  4. Principle of Self-Pacing: Each student progresses through the program at their own idiosyncratic learning speed.\n  5. Principle of Student Testing/Empirical Verification: The program is validated through continuous learner data.\n- Linear programming (Skinner) and Branching programming (Norman Crowder) both trace their behavioral lineage to operant conditioning.",
       "explanation_hindi": "‘अभिक्रमित अनुदेशन’ (Programmed Instruction - PI) शिक्षण की एक अत्यंत व्यवस्थित और व्यक्तिगत विधि है, जिसे 1954 में प्रसिद्ध अमेरिकी व्यवहारवादी मनोवैज्ञानिक बी. एफ. स्किनर (B.F. Skinner) द्वारा अपने 'क्रियाप्रसूत अनुबंधन सिद्धांत' (Operant Conditioning Theory) के आधार पर विकसित किया गया था।\n\n- क्रियाप्रसूत अनुबंधन का अनुप्रयोग: स्किनर का मानना था कि अधिगम तब सबसे मजबूत होता है जब वांछित अनुक्रिया को तत्काल सकारात्मक पुनर्बलन (Reinforcement) मिले। स्किनर ने इस सिद्धांत को शिक्षण में लागू करने के लिए पांच बुनियादी नियम दिए:\n  1. लघु पदों का सिद्धांत (Small Steps): शिक्षण सामग्री को छोटे-छोटे तार्किक पदों या 'फ्रेम्स' में बांटा जाता है;\n  2. सक्रिय अनुक्रिया का सिद्धांत (Active Responding): शिक्षार्थी को प्रत्येक पद पर सक्रिय होकर उत्तर देना होता है;\n  3. तत्काल पुष्टि/पुनर्बलन का सिद्धांत (Immediate Feedback): सही उत्तर की तुरंत जानकारी पुनर्बलन का कार्य करती है;\n  4. स्व-गति का सिद्धांत (Self-Pacing): प्रत्येक छात्र अपनी सीखने की गति के अनुसार आगे बढ़ता है;\n  5. छात्र परीक्षण का सिद्धांत: कार्यक्रम की प्रभावशीलता शिक्षार्थी के प्रदर्शन से जांची जाती है।\n\nअतः यह पूरी तरह से क्रियाप्रसूत अनुबंधन का प्रत्यक्ष शैक्षणिक अनुप्रयोग है।",
       "topic": "Meaning, Nature, and Scope of Pedagogy",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (B) Operant Conditioning",
+        "Printed answer key: (D) Operant Conditioning",
         "Answer explanation extracted from supplied reference material: Programmed Instruction is an instructional methodology developed directly from B.F. Skinner’s operant conditioning principles. It presents learning material in small, logically structured steps (frames), requires active learner responses, and provides immediate feedback or reinforcement. This self-paced approach reinforces correct responses immediately, gradually shaping desired learning behaviors and concept mastery."
       ],
       "ai_processed": true,
@@ -430,8 +430,8 @@
       "options_hindi": [
         "उन्नत एसटीईएम (STEM) शिक्षा कार्यक्रम",
         "विद्यालयी नियमों और अनुशासन संहिताओं का रटकर कंठस्थीकरण",
-        "सामाजिक और संवेगात्मक अधिगम",
-        "केवल अत्यधिक प्रतिस्पर्धी खेलकूद प्रतियोगिताओं का आयोजन"
+        "केवल अत्यधिक प्रतिस्पर्धी खेलकूद प्रतियोगिताओं का आयोजन",
+        "सामाजिक और संवेगात्मक अधिगम"
       ],
       "option_labels": [
         "A",
@@ -446,16 +446,16 @@
       "options_english": [
         "Advanced Science, Technology, Engineering, and Mathematics (STEM) acceleration",
         "Rote memorization and public recitation of codified disciplinary regulations",
-        "Social and Emotional Learning (SEL)",
-        "Exclusive expansion of elite competitive athletic tournaments"
+        "Exclusive expansion of elite competitive athletic tournaments",
+        "Social and Emotional Learning (SEL)"
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "Social and Emotional Learning (SEL) is an evidence-based educational process established by CASEL (Collaborative for Academic, Social, and Emotional Learning) through which children and adults acquire and apply five essential cognitive and emotional competencies: (1) Self-awareness, (2) Self-management (emotional regulation and impulse control), (3) Social awareness (empathy and appreciation for diversity), (4) Relationship skills (communication, active listening, conflict resolution, and resisting negative peer pressure), and (5) Responsible decision-making. In middle school leadership, when bullying or peer hostility emerges, punitive or purely cognitive approaches (such as rote memorization of discipline codes or competitive sports alone) often fail because they do not address the root socio-emotional deficiencies. Integrating systematic SEL across the formal and hidden curriculum builds school connectedness, cultivates perspective-taking and empathy, and directly reduces bullying while improving academic flourishing.",
       "explanation_hindi": "सामाजिक और संवेगात्मक अधिगम (Social and Emotional Learning - SEL) एक शोध-आधारित शैक्षिक ढांचा है, जिसे CASEL (Collaborative for Academic, Social, and Emotional Learning) द्वारा प्रतिपादित किया गया है। इसके अंतर्गत विद्यार्थियों में पाँच प्रमुख योग्यताओं का संवर्धन किया जाता है: (1) आत्म-जागरूकता, (2) आत्म-प्रबंधन (संवेगों पर नियंत्रण व तनाव प्रबंधन), (3) सामाजिक जागरूकता (समानुभूति और दूसरों के दृष्टिकोण का सम्मान), (4) अंतर्वैयक्तिक संबंध कौशल (सकारात्मक संवाद, सक्रिय श्रवण और शांतिपूर्ण विवाद समाधान), तथा (5) उत्तरदायी निर्णय-निर्माण। जब विद्यालय में बुलिंग (धौंसपट्टी/उत्पीड़न) या आक्रामकता की समस्या उत्पन्न होती है, तो नियमों को रटाना या दंडात्मक कार्रवाई करना स्थायी समाधान नहीं दे पाते क्योंकि वे बच्चों के अंतर्निहित संवेगात्मक संकट का समाधान नहीं करते। पाठ्यक्रम में SEL का व्यवस्थित एकीकरण बालकों में दूसरों के प्रति संवेदनशीलता, आवेगात्मक नियंत्रण और स्वस्थ संबंध बनाने की क्षमता विकसित करता है, जिससे विद्यालय का वातावरण सुरक्षित, समावेशी और सौहार्दपूर्ण बनता है।",
       "topic": "Meaning, Nature, and Scope of Pedagogy",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (C) Social and Emotional Learning (SEL)",
+        "Printed answer key: (D) Social and Emotional Learning (SEL)",
         "Answer explanation extracted from supplied reference material: Social and Emotional Learning is an educational framework that systematically integrates self- awareness, self-management, social awareness, relationship skills, and responsible decision- making into school curricula. Integrating SEL programs helps students develop emotional regulation, empathy, conflict resolution, and positive interpersonal communication, directly reducing classroom bullying and fostering a supportive school culture."
       ],
       "ai_processed": true,
@@ -504,10 +504,10 @@
       "created_at": "2026-10-21T19:00:00.000+00:00",
       "question_hindi": "विश्व स्वास्थ्य संगठन (WHO) के ढांचे के अनुसार, 'जीवन कौशल शिक्षा' (Life Skills Education) को तीन व्यापक और अंतर्संबंधित श्रेणियों में वर्गीकृत किया गया है। वे श्रेणियां कौन-सी हैं?",
       "options_hindi": [
-        "बुनियादी पठन, लेखन और अंकगणितीय कौशल (3 Rs - Reading, Writing, Arithmetic)",
+        "संज्ञानात्मक (चिंतन) कौशल, सामाजिक (अंतर्वैयक्तिक) कौशल और संवेगात्मक (भावनात्मक संतुलन) कौशल",
         "शारीरिक स्वास्थ्य, वित्तीय साक्षरता और डिजिटल तकनीकी कौशल",
         "व्यावसायिक शिल्प, तकनीकी दक्षता और औद्योगिक कौशल",
-        "संज्ञानात्मक (चिंतन) कौशल, सामाजिक (अंतर्वैयक्तिक) कौशल और संवेगात्मक (भावनात्मक संतुलन) कौशल"
+        "बुनियादी पठन, लेखन और अंकगणितीय कौशल (3 Rs - Reading, Writing, Arithmetic)"
       ],
       "option_labels": [
         "A",
@@ -520,18 +520,18 @@
       "language": "bilingual",
       "question_english": "According to the World Health Organization (WHO) framework, 'Life Skills Education' is systematically organized into three broad, interlinked categories of skills. These are:",
       "options_english": [
-        "Foundational Literacy, Numeracy, and Computational skills (Reading, Writing, and Arithmetic)",
+        "Cognitive (Thinking), Social (Interpersonal), and Emotional (Coping) skills",
         "Physical Fitness, Financial Literacy, and Digital Technology skills",
         "Vocational Craft, Technical Competence, and Industrial Trade skills",
-        "Cognitive (Thinking), Social (Interpersonal), and Emotional (Coping) skills"
+        "Foundational Literacy, Numeracy, and Computational skills (Reading, Writing, and Arithmetic)"
       ],
-      "correct_answer": "d",
+      "correct_answer": "a",
       "explanation_english": "The World Health Organization (WHO, 1997) defines life skills as 'abilities for adaptive and positive behavior that enable individuals to deal effectively with the demands and challenges of everyday life.' WHO delineates ten core life skills, which are functionally clustered into three overarching, interdependent pedagogical domains: 1. Cognitive (Thinking) Skills: Critical thinking, creative thinking, decision-making, and problem-solving; 2. Social (Interpersonal) Skills: Effective communication, interpersonal relationship skills, and empathy; and 3. Emotional (Coping) Skills: Self-awareness, coping with emotions, and coping with stress. In school pedagogy and holistic education (as underscored by CBSE and NEP 2020), integrating these three dimensions is essential for fostering psychosocial competence, mental health, ethical judgment, and emotional resilience among adolescent learners.",
       "explanation_hindi": "विश्व स्वास्थ्य संगठन (WHO) के अनुसार, 'जीवन कौशल' (Life Skills) वे अनुकूलनशील और सकारात्मक व्यवहारिक क्षमताएं हैं जो व्यक्तियों को दैनिक जीवन की मांगों और चुनौतियों से प्रभावी ढंग से निपटने में सक्षम बनाती हैं। WHO ने 10 प्रमुख जीवन कौशलों की पहचान की है, जिन्हें तीन मुख्य श्रेणियों में वर्गीकृत किया गया है: 1. संज्ञानात्मक / चिंतन कौशल (Cognitive Skills): आलोचनात्मक चिंतन, रचनात्मक चिंतन, निर्णय लेना और समस्या समाधान; 2. सामाजिक / अंतर्वैयक्तिक कौशल (Social Skills): प्रभावी संप्रेषण कौशल, अंतर्वैयक्तिक संबंध और समानुभूति (Empathy); तथा 3. संवेगात्मक कौशल (Emotional Skills): आत्म-जागरूकता (Self-awareness), तनाव से निपटना और संवेगों (भावनाओं) का प्रबंधन। सीबीएसई (CBSE) और राष्ट्रीय शिक्षा नीति 2020 के तहत विद्यालयी शिक्षा में इन तीनों श्रेणियों का विकास छात्रों के मानसिक स्वास्थ्य, सर्वांगीण विकास और सामाजिक समायोजन के लिए अनिवार्य माना गया है।",
       "topic": "Meaning, Nature, and Scope of Pedagogy",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (D) Cognitive, Social, and Emotional skills",
+        "Printed answer key: (A) Cognitive, Social, and Emotional skills",
         "Answer explanation extracted from supplied reference material: According to the World Health Organization, Life Skills Education encompasses ten core competencies categorized into three broad interlinked domains: Cognitive skills involving critical thinking and decision-making; Social skills encompassing communication, empathy, and interpersonal relationships; and Emotional skills focusing on coping with stress, self-awareness, and emotional regulation."
       ],
       "ai_processed": true,
@@ -543,9 +543,9 @@
       "question_hindi": "समकालीन शिक्षण विधा में, ‘मिश्रित अधिगम’ (Blended Learning / हाइब्रिड अधिगम) निम्नलिखित में से किन दो घटकों का रणनीतिक संयोजन करता है?",
       "options_hindi": [
         "पारंपरिक औपचारिक विद्यालयी शिक्षा और अभिभावक-आधारित घरेलू शिक्षा (homeschooling)",
-        "प्रत्यक्ष (आमने-सामने) कक्षा शिक्षण और ऑनलाइन/डिजिटल अधिगम अनुभव",
+        "नियमित छोटे विद्यालयी विद्यार्थियों और परिपक्व वयस्क शिक्षार्थियों का संयुक्त शिक्षण",
         "एक ही कक्षा में कला और विज्ञान विषयों का अंतर्विषयक समेकन",
-        "नियमित छोटे विद्यालयी विद्यार्थियों और परिपक्व वयस्क शिक्षार्थियों का संयुक्त शिक्षण"
+        "प्रत्यक्ष (आमने-सामने) कक्षा शिक्षण और ऑनलाइन/डिजिटल अधिगम अनुभव"
       ],
       "option_labels": [
         "A",
@@ -559,17 +559,17 @@
       "question_english": "In contemporary instructional design, 'Blended Learning' is a pedagogical approach that strategically combines:",
       "options_english": [
         "Traditional formal schooling combined directly with homeschooling",
-        "Face-to-face instruction and online/digital learning",
+        "Combining young regular school students and mature adult learners",
         "Integrating Arts and Sciences subjects within a single unified class",
-        "Combining young regular school students and mature adult learners"
+        "Face-to-face instruction and online/digital learning"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Blended Learning (often termed Hybrid Learning) is an instructional methodology that strategically fuses traditional face-to-face, instructor-led classroom teaching with online, digital, and computer-mediated learning activities. It provides students with an element of control over time, place, path, and pace of learning. The power of blended learning lies in combining the social, emotional, and collaborative immediacy of the physical classroom with the adaptive personalization, interactive simulations, and anytime-anywhere access of modern digital platforms. Prominent implementations include the Flipped Classroom, Station Rotation Model, and Flex Model.",
       "explanation_hindi": "मिश्रित अधिगम (Blended Learning) एक आधुनिक संकर (hybrid) शैक्षणिक उपागम है, जिसमें पारंपरिक प्रत्यक्ष कक्षा शिक्षण (Face-to-Face Instruction) और ऑनलाइन/डिजिटल शिक्षण (Digital/E-learning) का सार्थक समन्वय किया जाता है। इसमें छात्र प्रत्यक्ष रूप से शिक्षक व सहपाठियों के साथ संवाद और सामाजिक अंतःक्रिया करते हैं, साथ ही डिजिटल प्लेटफॉर्म्स, वीडियो व्याख्यानों और ऑनलाइन मॉड्यूल्स के माध्यम से अपनी गति से स्व-अधिगम भी करते हैं। 'फ्लिप्ड क्लासरूम' (Flipped Classroom) और 'रोटेशन मॉडल' मिश्रित अधिगम के प्रमुख उदाहरण हैं, जो शिक्षण को अधिक लचीला, शिक्षार्थी-केंद्रित और प्रभावी बनाते हैं।",
       "topic": "Meaning, Nature, and Scope of Pedagogy",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (B) Face-to-face instruction and online/digital learning",
+        "Printed answer key: (D) Face-to-face instruction and online/digital learning",
         "Answer explanation extracted from supplied reference material: Blended Learning is a hybrid pedagogical approach that strategically combines traditional face-to-face classroom instruction with online and digital learning activities. This combination leverages the valuable interpersonal benefits of classroom interactions alongside the enhanced flexibility, personalized pacing, digital resources, and interactive content accessible through modern digital learning platforms."
       ],
       "ai_processed": true,
@@ -657,8 +657,8 @@
       "question_hindi": "डिजिटल शिक्षाशास्त्र (Digital Pedagogy) केवल कक्षा में प्रौद्योगिकी का उपयोग करने तक सीमित नहीं है। यह प्राथमिक रूप से निम्नलिखित में से किस पर केंद्रित है?",
       "options_hindi": [
         "कक्षा के शिक्षकों को स्वचालित डिजिटल उपकरणों और कृत्रिम बुद्धिमत्ता (AI) से प्रतिस्थापित करना",
-        "शिक्षाशास्त्रीय प्रथाओं को समृद्ध एवं रूपांतरित करने के लिए डिजिटल उपकरणों का रणनीतिक एकीकरण",
         "विद्यालयों के लिए महंगे कंप्यूटर हार्डवेयर और तकनीकी अवसंरचना की खरीद करना",
+        "शिक्षाशास्त्रीय प्रथाओं को समृद्ध एवं रूपांतरित करने के लिए डिजिटल उपकरणों का रणनीतिक एकीकरण",
         "छात्रों को आधुनिक इलेक्ट्रॉनिक उपकरणों की मरम्मत के लिए आवश्यक तकनीकी कौशल सिखाना"
       ],
       "option_labels": [
@@ -673,17 +673,17 @@
       "question_english": "Digital pedagogy involves much more than the mere presence of technology in educational spaces. It primarily focuses on which of the following dimensions?",
       "options_english": [
         "Replacing classroom educators with automated artificial intelligence and software modules",
-        "Strategically integrating digital tools to enhance, transform, and deepen pedagogical practices",
         "Procuring high-end computer hardware and establishing physical IT infrastructure in schools",
+        "Strategically integrating digital tools to enhance, transform, and deepen pedagogical practices",
         "Training students in vocational hardware maintenance and electronic device repair"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "Digital pedagogy is the study and practice of strategically using digital technologies to innovate, transform, and elevate pedagogical design and learning experiences. It is not merely 'pedagogy with technology' or hardware procurement (e.g., smartboards or tablets); rather, it critically re-examines teaching-learning relationships, collaboration, student agency, and conceptual exploration in digitally mediated contexts. Frameworks such as the SAMR model (Substitution, Augmentation, Modification, Redefinition) and TPACK (Technological Pedagogical Content Knowledge by Mishra and Koehler) illustrate that technology is most potent when it redefines learning tasks rather than simply replacing paper-based drills. School leaders must promote digital pedagogy to empower critical thinking, creative collaboration, and adaptive personalized learning.",
       "explanation_hindi": "डिजिटल शिक्षाशास्त्र (Digital Pedagogy) का अभिप्राय कक्षा में केवल कंप्यूटर या स्मार्ट बोर्ड लगाने अथवा तकनीक का यांत्रिक उपयोग करने से नहीं है। यह शिक्षण-अधिगम की प्रक्रियाओं को अर्थपूर्ण, समावेशी और रूपांतरित करने के लिए डिजिटल उपकरणों के सोद्देश्य एवं रणनीतिक एकीकरण पर केंद्रित है। जैसा कि TPACK मॉडल (प्रौद्योगिकी, शिक्षाशास्त्र और विषय-वस्तु ज्ञान) तथा SAMR मॉडल दर्शाते हैं, डिजिटल पेडागॉजी का उद्देश्य शिक्षण को मात्र प्रतिस्थापित (substitute) करना नहीं, बल्कि अधिगम अनुभवों को पुनःपरिभाषित (redefine) करना है। इसमें शिक्षार्थियों की सक्रिय सहभागिता, आलोचनात्मक सोच, सहयोगात्मक अधिगम और व्यक्तिगत गति से सीखने को प्राथमिकता दी जाती है। विद्यालय प्रमुखों को तकनीकी अवसंरचना के साथ-साथ शिक्षकों के डिजिटल शिक्षण कौशल के विकास पर बल देना चाहिए।",
       "topic": "Meaning, Nature, and Scope of Pedagogy",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (B) Integrating digital tools strategically to enhance and transform pedagogical practices",
+        "Printed answer key: (C) Integrating digital tools strategically to enhance and transform pedagogical practices",
         "Answer explanation extracted from supplied reference material: Digital pedagogy moves beyond the simple acquisition of hardware or basic technical skill instruction. It centers on the thoughtful, strategic integration of technology to enhance, transform, and expand pedagogical practices. This approach reimagines instructional delivery, collaboration, and learning assessments through digital environments while maintaining focus on sound learning principles, student engagement, critical thinking, and cognitive growth."
       ],
       "ai_processed": true,
@@ -732,9 +732,9 @@
       "created_at": "2026-10-20T19:00:00.000+00:00",
       "question_hindi": "शिक्षाशास्त्रीय विषय-वस्तु ज्ञान (PCK) किन दो ज्ञान क्षेत्रों के अंतःविभाजन (प्रतिच्छेदन) का प्रतिनिधित्व करता है?",
       "options_hindi": [
-        "विद्यालय वित्तीय प्रबंधन का ज्ञान और सामुदायिक आवश्यकताओं का ज्ञान",
-        "शिक्षा मनोविज्ञान का ज्ञान और अधिगम समाजशास्त्र का ज्ञान",
         "विशिष्ट विषय-वस्तु का ज्ञान और शिक्षण रणनीतियों (शिक्षाशास्त्र) का ज्ञान",
+        "शिक्षा मनोविज्ञान का ज्ञान और अधिगम समाजशास्त्र का ज्ञान",
+        "विद्यालय वित्तीय प्रबंधन का ज्ञान और सामुदायिक आवश्यकताओं का ज्ञान",
         "डिजिटल हार्डवेयर प्रणालियों का ज्ञान और कंप्यूटर सॉफ्टवेयर का ज्ञान"
       ],
       "option_labels": [
@@ -748,18 +748,18 @@
       "language": "bilingual",
       "question_english": "Pedagogical Content Knowledge (PCK) essentially represents the dynamic intersection and synthesis of which two distinct domains of professional knowledge?",
       "options_english": [
-        "Knowledge of educational institutional finance and knowledge of community civic needs",
-        "Knowledge of cognitive developmental psychology and knowledge of educational sociology",
         "Knowledge of specific subject matter and knowledge of pedagogical strategies",
+        "Knowledge of cognitive developmental psychology and knowledge of educational sociology",
+        "Knowledge of educational institutional finance and knowledge of community civic needs",
         "Knowledge of computer operating systems and knowledge of electronic hardware architectures"
       ],
-      "correct_answer": "c",
+      "correct_answer": "a",
       "explanation_english": "According to Lee Shulman's framework, Pedagogical Content Knowledge (PCK) sits at the intersection of Content Knowledge (deep understanding of the academic subject matter, substantive structures, and syntactic rules of a discipline) and General Pedagogical Knowledge (broad principles of classroom organization, student motivation, instructional management, and lesson pacing). PCK answers the question: 'How can this specific disciplinary idea be transformed and represented so that it becomes comprehensible to novice learners?' It includes understanding common learner misconceptions, cognitive bottlenecks, potent analogies, and targeted illustrative models. Later extended to TPACK (by adding technology), PCK remains foundational for master teachers and instructional coaching by school principals.",
       "explanation_hindi": "ली शुलमैन के मॉडल के अनुसार, 'शिक्षाशास्त्रीय विषय-वस्तु ज्ञान' (PCK) दो मुख्य ज्ञान क्षेत्रों के प्रतिच्छेदन (Intersection) से उत्पन्न होता है: (1) विशिष्ट विषय-वस्तु का ज्ञान (Content Knowledge - जैसे गणित, विज्ञान या इतिहास के तथ्य और सिद्धांत) और (2) सामान्य शिक्षाशास्त्रीय ज्ञान (Pedagogical Knowledge - कक्षा प्रबंधन, शिक्षण विधियाँ और मूल्यांकन)। PCK यह दर्शाता है कि एक शिक्षक किसी अमूर्त या जटिल विषयगत अवधारणा को छात्रों की आयु, पूर्व-ज्ञान और अधिगम शैली के अनुकूल बनाने के लिए किन विशिष्ट शैक्षणिक रणनीतियों, उपमाओं और गतिविधियों का उपयोग करता है। यह शिक्षक को यह पहचानने में मदद करता है कि विद्यार्थी कहाँ त्रुटि कर सकते हैं और उस भ्रांति का निवारण कैसे किया जाए।",
       "topic": "Meaning, Nature, and Scope of Pedagogy",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (C) Knowledge of specific subject matter and knowledge of teaching strategies",
+        "Printed answer key: (A) Knowledge of specific subject matter and knowledge of teaching strategies",
         "Answer explanation extracted from supplied reference material: Pedagogical Content Knowledge represents the precise intersection of subject matter knowledge and general pedagogical knowledge. It describes a teacher’s ability to take complex disciplinary concepts and adapt them using effective teaching strategies, analogies, demonstrations, and explanations. This specialized understanding allows teachers to anticipate student misconceptions, adapt content for varying abilities, and make challenging topic material accessible to learners."
       ],
       "ai_processed": true,

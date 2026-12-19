@@ -19,18 +19,18 @@
       "question_english": "Which of the following is correct with respect to the size of the storage units?",
       "question_hindi": "भंडारण इकाइयों के आकार के संबंध में निम्नलिखित में से कौन सा सही है?",
       "options_english": [
-        "Terabyte < Petabyte < Exabyte < Zettabyte",
+        "Zettabyte < Exabyte < Petabyte < Terabyte",
         "Petabyte < Exabyte < Zettabyte < Terabyte",
         "Exabyte < Zettabyte < Terabyte < Petabyte",
-        "Zettabyte < Exabyte < Petabyte < Terabyte"
+        "Terabyte < Petabyte < Exabyte < Zettabyte"
       ],
       "options_hindi": [
-        "टेराबाइट <पेटाबाइट <एक्साबाइट <ज़ेटाबवटे",
+        "​ज़ेटाबाइट",
         "पेटाबाइट <एक्साबाइट <ज़ेटाबाइट <टेराबाइट",
         "एक्साबाइट<ज़ेटाबाइट <टेराबाइट <पेटाबाइट",
-        "​ज़ेटाबाइट"
+        "टेराबाइट <पेटाबाइट <एक्साबाइट <ज़ेटाबवटे"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "The correct order of storage units is Terabyte < Petabyte < Exabyte < Zettabyte, indicating increasing size.",
       "explanation_hindi": "संग्रहण इकाइयों का सही क्रम है टेराबाइट < पेटाबाइट < एक्साबाइट < ज़ेटाबाइट, जो आकार में वृद्धि को दर्शाता है।"
     },
@@ -48,18 +48,18 @@
       "question_english": "Abacus was the first:",
       "question_hindi": "अबेकस पहला था:",
       "options_english": [
-        "Electronic computer",
         "Mechanical computer",
+        "Electronic computer",
         "Electronic calculator",
         "Mechanical calculator"
       ],
       "options_hindi": [
-        "विद्युत कंप्यूटर",
         "यांत्रिक कंप्यूटर",
+        "विद्युत कंप्यूटर",
         "विद्युत कैलकुलेटर",
         "यांत्रिक कैलकुलेटर"
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "Abacus is considered the first mechanical computer, used for calculations.",
       "explanation_hindi": "अबेकस को पहले यांत्रिक कंप्यूटर के रूप में माना जाता है, जिसका उपयोग गणनाओं के लिए किया जाता था।"
     },
@@ -135,18 +135,18 @@
       "question_english": "A program that converts instructions into a machine-code or lower-level form is called",
       "question_hindi": "एक प्रोग्राम जो निर्देशों को मशीन-कोड या निचले-स्तर के रूप में परिवर्तित करता है, कहलाता है",
       "options_english": [
-        "Assembler",
         "Loader",
+        "Assembler",
         "Compiler",
         "Converter"
       ],
       "options_hindi": [
-        "असेम्बलर",
         "लोडर",
+        "असेम्बलर",
         "कम्पाइलर",
         "कनवर्टर"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "An assembler is a program that converts assembly language instructions into machine code.",
       "explanation_hindi": "एक असेंबलर एक प्रोग्राम है जो असेंबली भाषा के निर्देशों को मशीन कोड में परिवर्तित करता है।"
     },
@@ -166,16 +166,16 @@
       "options_english": [
         "Google Chrome",
         "Mozilla",
-        "Internet Explorer",
-        "Epic"
+        "Epic",
+        "Internet Explorer"
       ],
       "options_hindi": [
         "गूगल क्रोम",
         "मोजिल्ला (​Mozilla)",
-        "इन्टरनेट एक्स्प्लोरर",
-        "एपिक (Epic)"
+        "एपिक (Epic)",
+        "इन्टरनेट एक्स्प्लोरर"
       ],
-      "correct_answer": "d",
+      "correct_answer": "c",
       "explanation_english": "Epic is the first Indian web browser developed specifically for Indian users.",
       "explanation_hindi": "एपिक पहले भारतीय वेब ब्राउज़र है जिसे विशेष रूप से भारतीय उपयोगकर्ताओं के लिए विकसित किया गया था।"
     },
@@ -222,18 +222,18 @@
       "question_english": "Interpreter is used as a translator for -",
       "question_hindi": "किसके लिए इन्टरप्रेटर ट्रांसलेटर की तरह प्रयोग में लाया जाता है?",
       "options_english": [
-        "C",
         "High level language",
+        "C",
         "C++",
         "Low level language"
       ],
       "options_hindi": [
-        "C",
         "हाई लेवल लैंग्वेज",
+        "C",
         "C++",
         "लो लेवल लैंग्वेज"
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "An interpreter translates high-level programming languages into machine code line by line.",
       "explanation_hindi": "एक इंटरप्रेटर उच्च-स्तरीय प्रोग्रामिंग भाषाओं को मशीन कोड में लाइन दर लाइन अनुवाद करता है।"
     },
@@ -282,16 +282,16 @@
       "options_english": [
         "Magnetic drum",
         "Transistor",
-        "Vacuum tubes",
-        "IC"
+        "IC",
+        "Vacuum tubes"
       ],
       "options_hindi": [
         "चुम्बकीय ड्रम",
         "ट्रांजिस्टर",
-        "निर्वात टयूब",
-        "आई सी"
+        "आई सी",
+        "निर्वात टयूब"
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "First generation computers predominantly used vacuum tubes as electronic components.",
       "explanation_hindi": "पहली पीढ़ी के कंप्यूटरों में मुख्य रूप से इलेक्ट्रॉनिक घटकों के रूप में वैक्यूम ट्यूब का उपयोग किया गया।"
     }

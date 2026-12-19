@@ -10,9 +10,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "एक मानक सामान्य संभाव्यता वक्र (NPC) में,\nमीन और +1 मानक विचलन (SD) के बीच\nकितने प्रतिशत मामले होते हैं?",
       "options_hindi": [
-        "34.13%",
-        "68.26%",
         "47.72%",
+        "68.26%",
+        "34.13%",
         "95.44%"
       ],
       "option_labels": [
@@ -26,20 +26,20 @@
       "language": "bilingual",
       "question_english": "In a standard Normal Probability Curve (NPC), what percentage of cases lie between the mean and +1 Standard Deviation (SD)?",
       "options_english": [
-        "34.13%",
-        "68.26%",
         "47.72%",
+        "68.26%",
+        "34.13%",
         "95.44%"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "The Normal Probability Curve possesses well-defined mathematical properties regarding area distribution. The region bounded between the arithmetic mean and one standard deviation unit above the mean contains precisely 34.13 percent of the total area under the curve. Due to bilateral symmetry, an identical 34.13 percent lies between the mean and negative one standard deviation.",
-      "explanation_hindi": "सही उत्तर (a) है। सामान्य संभाव्यता वक्र क्षेत्र वितरण के संबंध में अच्छी तरह से परिभाषित गणितीय गुणों को रखता है। गणितीय औसत और औसत से एक मानक विचलन इकाई के बीच का क्षेत्र कुल वक्र के तहत 34.13 प्रतिशत क्षेत्र को सटीक रूप से समाहित करता है। द्विपक्षीय समरूपता के कारण, मीन और नकारात्मक एक मानक विचलन के बीच भी समान 34.13 प्रतिशत है।",
+      "explanation_hindi": "सही उत्तर (c) है। सामान्य संभाव्यता वक्र क्षेत्र वितरण के संबंध में अच्छी तरह से परिभाषित गणितीय गुणों को रखता है। गणितीय औसत और औसत से एक मानक विचलन इकाई के बीच का क्षेत्र कुल वक्र के तहत 34.13 प्रतिशत क्षेत्र को सटीक रूप से समाहित करता है। द्विपक्षीय समरूपता के कारण, मीन और नकारात्मक एक मानक विचलन के बीच भी समान 34.13 प्रतिशत है।",
       "topic": "Statistics in Education",
       "difficulty": "easy",
       "key_facts": [
         "34.13% of cases lie between the mean and +1 SD.",
         "Normal Probability Curve has defined area properties.",
-        "Printed answer key: (A) 34.13%."
+        "Printed answer key: (C) 34.13%."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -49,8 +49,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "मोड के संबंध में निम्नलिखित कथनों पर विचार करें:\nI. यह एक वितरण में सबसे अधिक बार आने वाला स्कोर है।\nII. एक वितरण में एक से अधिक मोड हो सकते हैं।\nIII. यह अनुमानात्मक सांख्यिकी के लिए केंद्रीय प्रवृत्ति का सबसे विश्वसनीय माप है।\nIV. इसे ग्राफ़िक रूप से एक हिस्टोग्राम का उपयोग करके निर्धारित किया जा सकता है।\nसही कथनों का संयोजन कौन सा है?",
       "options_hindi": [
-        "केवल I, II और III",
         "केवल I, II और IV",
+        "केवल I, II और III",
         "केवल II, III और IV",
         "केवल I, III और IV"
       ],
@@ -65,20 +65,20 @@
       "language": "bilingual",
       "question_english": "Consider the following statements regarding the Mode:\nI. It is the score that occurs most frequently in a distribution.\nII. A distribution can have more than one mode.\nIII. It is the most reliable measure of central tendency for inferential statistics.\nIV. It can be determined graphically using a histogram.\nWhich combination of statements is correct?",
       "options_english": [
-        "I, II, and III only",
         "I, II, and IV only",
+        "I, II, and III only",
         "II, III, and IV only",
         "I, III, and IV only"
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "The mode represents the most frequently occurring score in a distribution and can be determined graphically from the highest peak of a histogram. A dataset may contain multiple modes if several values share peak frequencies. However, the mode is unstable across samples and is unsuitable for advanced inferential statistical procedures due to its reliance on single-point frequency peaks.",
-      "explanation_hindi": "सही उत्तर (b) है। मोड एक वितरण में सबसे अधिक बार आने वाले स्कोर का प्रतिनिधित्व करता है और इसे हिस्टोग्राम के सबसे ऊँचे शिखर से ग्राफ़िक रूप से निर्धारित किया जा सकता है। यदि कई मानों में समान शिखर आवृत्तियाँ होती हैं, तो एक डेटा सेट में एक से अधिक मोड हो सकते हैं। हालाँकि, मोड नमूनों के बीच अस्थिर होता है और एकल-बिंदु आवृत्ति शिखरों पर निर्भरता के कारण उन्नत अनुमानात्मक सांख्यिकी प्रक्रियाओं के लिए अनुपयुक्त है।",
+      "explanation_hindi": "सही उत्तर (a) है। मोड एक वितरण में सबसे अधिक बार आने वाले स्कोर का प्रतिनिधित्व करता है और इसे हिस्टोग्राम के सबसे ऊँचे शिखर से ग्राफ़िक रूप से निर्धारित किया जा सकता है। यदि कई मानों में समान शिखर आवृत्तियाँ होती हैं, तो एक डेटा सेट में एक से अधिक मोड हो सकते हैं। हालाँकि, मोड नमूनों के बीच अस्थिर होता है और एकल-बिंदु आवृत्ति शिखरों पर निर्भरता के कारण उन्नत अनुमानात्मक सांख्यिकी प्रक्रियाओं के लिए अनुपयुक्त है।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "The mode is the most frequently occurring score in a distribution.",
         "A dataset may contain multiple modes.",
-        "Printed answer key: (B) I, II, and IV only"
+        "Printed answer key: (A) I, II, and IV only"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -88,9 +88,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "एक छात्र ने राष्ट्रीय मानकीकृत परीक्षा में 85वें प्रतिशत पर स्कोर किया। इसका अर्थ है कि:",
       "options_hindi": [
-        "छात्र ने सभी परीक्षा देने वालों में से 85% से अधिक स्कोर किया।",
-        "छात्र ने सभी परीक्षा प्रश्नों में से 85% को सही उत्तर दिया।",
         "कुल छात्र समूह में से ठीक 85% ने इस उम्मीदवार से अधिक स्कोर किया।",
+        "छात्र ने सभी परीक्षा प्रश्नों में से 85% को सही उत्तर दिया।",
+        "छात्र ने सभी परीक्षा देने वालों में से 85% से अधिक स्कोर किया।",
         "छात्र ने परीक्षा में 85 का एक निश्चित स्केल स्कोर प्राप्त किया।"
       ],
       "option_labels": [
@@ -104,20 +104,20 @@
       "language": "bilingual",
       "question_english": "A student scores in the 85th percentile on a national standardized test. This means that:",
       "options_english": [
-        "The student scored higher than 85% of all test takers.",
-        "The student successfully answered 85% of all test questions correctly.",
         "Exactly 85% of the total student group scored higher than this candidate.",
+        "The student successfully answered 85% of all test questions correctly.",
+        "The student scored higher than 85% of all test takers.",
         "The student achieved an absolute scaled score of 85 on the examination."
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Percentile scores indicate an individual's relative standing within a norm group rather than absolute percentage accuracy on a test. A score at the 85th percentile signifies that the candidate performed equal to or better than exactly 85 percent of the comparison group, leaving only 15 percent of test takers achieving higher marks.",
-      "explanation_hindi": "सही उत्तर (a) है। प्रतिशत स्कोर किसी व्यक्ति की मानक समूह में सापेक्ष स्थिति को दर्शाते हैं, न कि परीक्षा पर सटीक प्रतिशत सटीकता को। 85वें प्रतिशत पर स्कोर का अर्थ है कि उम्मीदवार ने तुलना समूह के ठीक 85 प्रतिशत से समान या बेहतर प्रदर्शन किया, जिससे केवल 15 प्रतिशत परीक्षा देने वालों ने उच्च अंक प्राप्त किए।",
+      "explanation_hindi": "सही उत्तर (c) है। प्रतिशत स्कोर किसी व्यक्ति की मानक समूह में सापेक्ष स्थिति को दर्शाते हैं, न कि परीक्षा पर सटीक प्रतिशत सटीकता को। 85वें प्रतिशत पर स्कोर का अर्थ है कि उम्मीदवार ने तुलना समूह के ठीक 85 प्रतिशत से समान या बेहतर प्रदर्शन किया, जिससे केवल 15 प्रतिशत परीक्षा देने वालों ने उच्च अंक प्राप्त किए।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Percentiles indicate relative standing among test takers.",
         "An 85th percentile score means better performance than 85% of peers.",
-        "Printed answer key: (A) The student scored higher than 85% of all test takers."
+        "Printed answer key: (C) The student scored higher than 85% of all test takers."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -166,9 +166,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "एक आवृत्ति वितरण वक्र जो सामान्य संभाव्यता वक्र से अधिक चोटी वाला है, उसे क्या कहा जाता है:",
       "options_hindi": [
-        "मेसोकुर्टिक",
-        "प्लेटीकुर्टिक",
         "लेप्टोकुर्टिक",
+        "प्लेटीकुर्टिक",
+        "मेसोकुर्टिक",
         "असंप्टोटिक"
       ],
       "option_labels": [
@@ -182,20 +182,20 @@
       "language": "bilingual",
       "question_english": "A frequency distribution curve that is more peaked than the normal probability curve is termed:",
       "options_english": [
-        "Mesokurtic",
-        "Platykurtic",
         "Leptokurtic",
+        "Platykurtic",
+        "Mesokurtic",
         "Asymptotic"
       ],
-      "correct_answer": "c",
+      "correct_answer": "a",
       "explanation_english": "A frequency distribution curve that exhibits a higher, more pointed central peak than a standard normal curve is described as leptokurtic. This structure indicates that individual scores concentrate heavily around the central mean with relatively thin tails, resulting in positive kurtosis values when evaluated using standard moment formulas.",
-      "explanation_hindi": "सही उत्तर (c) है। एक आवृत्ति वितरण वक्र जो एक मानक सामान्य वक्र की तुलना में अधिक ऊँची और तीव्र केंद्रीय चोटी प्रदर्शित करता है, उसे लेप्टोकुर्टिक कहा जाता है। यह संरचना यह संकेत करती है कि व्यक्तिगत स्कोर केंद्रीय माध्य के चारों ओर भारी रूप से संकेंद्रित होते हैं, जिनकी पूंछें अपेक्षाकृत पतली होती हैं, जिससे मानक क्षण सूत्रों का उपयोग करते समय सकारात्मक कर्टोसिस मान प्राप्त होते हैं।",
+      "explanation_hindi": "सही उत्तर (a) है। एक आवृत्ति वितरण वक्र जो एक मानक सामान्य वक्र की तुलना में अधिक ऊँची और तीव्र केंद्रीय चोटी प्रदर्शित करता है, उसे लेप्टोकुर्टिक कहा जाता है। यह संरचना यह संकेत करती है कि व्यक्तिगत स्कोर केंद्रीय माध्य के चारों ओर भारी रूप से संकेंद्रित होते हैं, जिनकी पूंछें अपेक्षाकृत पतली होती हैं, जिससे मानक क्षण सूत्रों का उपयोग करते समय सकारात्मक कर्टोसिस मान प्राप्त होते हैं।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Leptokurtic distributions have sharper peaks than normal distributions.",
         "They indicate higher concentration of scores around the mean.",
-        "Printed answer key: (C) Leptokurtic"
+        "Printed answer key: (A) Leptokurtic"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -206,9 +206,9 @@
       "question_hindi": "एक सममित वितरण में, 50वां पर्सेंटाइल\n(P50), 5वां डेसाइल (D5), और 2रा क्वारटाइल\n(Q2) सभी समान हैं:",
       "options_hindi": [
         "औसत",
-        "मोड",
+        "माध्य",
         "मानक विचलन",
-        "माध्य"
+        "मोड"
       ],
       "option_labels": [
         "A",
@@ -222,18 +222,18 @@
       "question_english": "In a symmetrical distribution, the 50th percentile\n(P50), the 5th decile (D5), and the 2nd quartile\n(Q2) are all identical to the:",
       "options_english": [
         "Mean",
-        "Mode",
+        "Median",
         "Standard Deviation",
-        "Median"
+        "Mode"
       ],
-      "correct_answer": "d",
+      "correct_answer": "b",
       "explanation_english": "In any symmetrical frequency distribution, positional partition measures align at the central midpoint of the dataset. The 50th percentile, the 5th decile, and the 2nd quartile all mark the exact threshold below which fifty percent of the total observations fall, making them mathematically identical to each other and to the distribution median.",
-      "explanation_hindi": "सही उत्तर (d) है। किसी भी सममित आवृत्ति वितरण में, स्थिति विभाजन माप डेटा सेट के केंद्रीय मध्य बिंदु पर संरेखित होते हैं। 50वां पर्सेंटाइल, 5वां डेसाइल, और 2रा क्वारटाइल सभी उस सटीक सीमा को चिह्नित करते हैं जिसके नीचे कुल अवलोकनों का पचास प्रतिशत आता है, जिससे वे एक-दूसरे और वितरण के माध्य के लिए गणितीय रूप से समान होते हैं।",
+      "explanation_hindi": "सही उत्तर (b) है। किसी भी सममित आवृत्ति वितरण में, स्थिति विभाजन माप डेटा सेट के केंद्रीय मध्य बिंदु पर संरेखित होते हैं। 50वां पर्सेंटाइल, 5वां डेसाइल, और 2रा क्वारटाइल सभी उस सटीक सीमा को चिह्नित करते हैं जिसके नीचे कुल अवलोकनों का पचास प्रतिशत आता है, जिससे वे एक-दूसरे और वितरण के माध्य के लिए गणितीय रूप से समान होते हैं।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Positional measures in symmetrical distributions are equal.",
-        "Printed answer key: (d) Median"
+        "Printed answer key: (B) Median"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -244,9 +244,9 @@
       "question_hindi": "विद्यालय के प्रदर्शन का विश्लेषण करते समय, पारिस्थितिकी त्रुटि तब होती है जब एक प्रधान:",
       "options_hindi": [
         "एक मजबूत नकारात्मक सहसंबंध को सकारात्मक के रूप में गलत व्याख्या करता है",
-        "रिपोर्टिंग में मानक विचलन की गणना और उपयोग करने में प्रणालीगत विफलता",
+        "समूह औसत से सीधे व्यक्तिगत छात्र विशेषताओं का अनुमान लगाता है",
         "माध्य की गणना से पहले डेटा सेट से चरम बाहरी मानों को जानबूझकर बाहर करता है",
-        "समूह औसत से सीधे व्यक्तिगत छात्र विशेषताओं का अनुमान लगाता है"
+        "रिपोर्टिंग में मानक विचलन की गणना और उपयोग करने में प्रणालीगत विफलता"
       ],
       "option_labels": [
         "A",
@@ -260,18 +260,18 @@
       "question_english": "In analyzing school performance, the ecological fallacy occurs when a Principal:",
       "options_english": [
         "Incorrectly misinterprets a strong negative correlation as a positive one",
-        "Systematic failure to calculate and utilize standard deviations in reporting",
+        "Infers individual student characteristics directly from group averages",
         "Deliberately excludes extreme outliers from datasets before computing means",
-        "Infers individual student characteristics directly from group averages"
+        "Systematic failure to calculate and utilize standard deviations in reporting"
       ],
-      "correct_answer": "d",
+      "correct_answer": "b",
       "explanation_english": "The ecological fallacy occurs when an evaluator draws improper inferences about individual students based exclusively on aggregated group summary metrics. Assuming every student in a high-performing school possesses high academic ability mistakes overall group averages for individual performance metrics, ignoring variations present within institutional student populations.",
-      "explanation_hindi": "सही उत्तर (d) है। पारिस्थितिकी त्रुटि तब होती है जब एक मूल्यांकनकर्ता केवल समुचित समूह सारांश मैट्रिक्स के आधार पर व्यक्तिगत छात्रों के बारे में गलत निष्कर्ष निकालता है। यह मान लेना कि एक उच्च प्रदर्शन वाले विद्यालय में हर छात्र उच्च शैक्षणिक क्षमता रखता है, व्यक्तिगत प्रदर्शन मैट्रिक्स के लिए समग्र समूह औसत को गलत समझता है, जो संस्थागत छात्र जनसंख्या में मौजूद भिन्नताओं की अनदेखी करता है।",
+      "explanation_hindi": "सही उत्तर (b) है। पारिस्थितिकी त्रुटि तब होती है जब एक मूल्यांकनकर्ता केवल समुचित समूह सारांश मैट्रिक्स के आधार पर व्यक्तिगत छात्रों के बारे में गलत निष्कर्ष निकालता है। यह मान लेना कि एक उच्च प्रदर्शन वाले विद्यालय में हर छात्र उच्च शैक्षणिक क्षमता रखता है, व्यक्तिगत प्रदर्शन मैट्रिक्स के लिए समग्र समूह औसत को गलत समझता है, जो संस्थागत छात्र जनसंख्या में मौजूद भिन्नताओं की अनदेखी करता है।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Ecological fallacy involves misinterpretation of group data for individuals.",
-        "Printed answer key: (D) Infers individual student characteristics"
+        "Printed answer key: (B) Infers individual student characteristics"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -282,9 +282,9 @@
       "question_hindi": "कच्चे परीक्षण स्कोर को समूहित आवृत्ति वितरण में व्यवस्थित करते समय, सामान्यतः कितनी वर्ग अंतरालों की सिफारिश की जाती है ताकि महत्वपूर्ण डेटा संक्षेपण सुनिश्चित किया जा सके बिना अत्यधिक विवरण खोए?",
       "options_hindi": [
         "3 से 5 के बीच",
-        "10 से 20 के बीच",
+        "40 से अधिक",
         "25 से 35 के बीच",
-        "40 से अधिक"
+        "10 से 20 के बीच"
       ],
       "option_labels": [
         "A",
@@ -298,20 +298,20 @@
       "question_english": "When organizing raw test scores into a grouped frequency distribution, what is the generally recommended number of class intervals to ensure meaningful data summarization without losing excessive detail?",
       "options_english": [
         "Between 3 and 5",
-        "Between 10 and 20",
+        "More than 40",
         "Between 25 and 35",
-        "More than 40"
+        "Between 10 and 20"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Organizing raw test scores into a grouped frequency distribution typically requires between 10 and 20 class intervals. This recommended range ensures effective data summarization while preserving critical pattern details. Having fewer than ten intervals oversimplifies data by losing important distribution nuances, whereas establishing more than twenty intervals creates excessive detail that hinders clear visual interpretation and synthesis.",
-      "explanation_hindi": "सही उत्तर (b) है। कच्चे परीक्षण स्कोर को समूहित आवृत्ति वितरण में व्यवस्थित करने के लिए सामान्यतः 10 से 20 वर्ग अंतरालों की आवश्यकता होती है। यह सिफारिश की गई सीमा प्रभावी डेटा संक्षेपण सुनिश्चित करती है जबकि महत्वपूर्ण पैटर्न विवरणों को बनाए रखती है। दस से कम अंतराल होने पर डेटा को सरल बना दिया जाता है, जिससे महत्वपूर्ण वितरण की बारीकियाँ खो जाती हैं, जबकि बीस से अधिक अंतराल स्थापित करने पर अत्यधिक विवरण उत्पन्न होता है जो स्पष्ट दृश्य व्याख्या और संश्लेषण में बाधा डालता है।",
+      "explanation_hindi": "सही उत्तर (d) है। कच्चे परीक्षण स्कोर को समूहित आवृत्ति वितरण में व्यवस्थित करने के लिए सामान्यतः 10 से 20 वर्ग अंतरालों की आवश्यकता होती है। यह सिफारिश की गई सीमा प्रभावी डेटा संक्षेपण सुनिश्चित करती है जबकि महत्वपूर्ण पैटर्न विवरणों को बनाए रखती है। दस से कम अंतराल होने पर डेटा को सरल बना दिया जाता है, जिससे महत्वपूर्ण वितरण की बारीकियाँ खो जाती हैं, जबकि बीस से अधिक अंतराल स्थापित करने पर अत्यधिक विवरण उत्पन्न होता है जो स्पष्ट दृश्य व्याख्या और संश्लेषण में बाधा डालता है।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Recommended range for class intervals is 10 to 20.",
         "Fewer than ten intervals oversimplify data.",
         "More than twenty intervals create excessive detail.",
-        "Printed answer key: (B) Between 10 and 20"
+        "Printed answer key: (D) Between 10 and 20"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -323,8 +323,8 @@
       "options_hindi": [
         "341",
         "500",
-        "683",
-        "954"
+        "954",
+        "683"
       ],
       "option_labels": [
         "A",
@@ -339,18 +339,18 @@
       "options_english": [
         "341",
         "500",
-        "683",
-        "954"
+        "954",
+        "683"
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "Given a mean of 50 and standard deviation of 10, the range from 40 to 60 spans from -1 SD to +1 SD around the mean. In a normal curve, approximately 68.26 percent of all cases fall within this interval. Multiplying 1000 total students by 0.6826 yields approximately 683 students scoring within this range.",
-      "explanation_hindi": "सही उत्तर (c) है। औसत 50 और मानक विचलन 10 होने पर, 40 से 60 तक का क्षेत्र औसत के चारों ओर -1 SD से +1 SD तक फैला होता है। एक सामान्य वक्र में, लगभग 68.26 प्रतिशत सभी मामलों का यह अंतराल में आना होता है। 1000 कुल छात्रों को 0.6826 से गुणा करने पर लगभग 683 छात्र इस क्षेत्र में स्कोर करते हैं।",
+      "explanation_hindi": "सही उत्तर (d) है। औसत 50 और मानक विचलन 10 होने पर, 40 से 60 तक का क्षेत्र औसत के चारों ओर -1 SD से +1 SD तक फैला होता है। एक सामान्य वक्र में, लगभग 68.26 प्रतिशत सभी मामलों का यह अंतराल में आना होता है। 1000 कुल छात्रों को 0.6826 से गुणा करने पर लगभग 683 छात्र इस क्षेत्र में स्कोर करते हैं।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Normal distribution is characterized by its mean and standard deviation.",
         "Approximately 68.26% of data falls within one standard deviation from the mean.",
-        "Printed answer key: (C) 683"
+        "Printed answer key: (D) 683"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -360,10 +360,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "असंगठित डेटा के लिए मानक विचलन की गणना करने के लिए निम्नलिखित चरणों पर विचार करें:\nI. प्रत्येक विचलन का वर्ग करें।\nII. स्कोर का औसत निकालें।\nIII. वर्ग विचलनों का योग करें और N से विभाजित करें।\nIV. प्रत्येक स्कोर का औसत से विचलन निकालें।\nV. परिणाम का वर्गमूल निकालें।\nसही तार्किक अनुक्रम क्या है?",
       "options_hindi": [
-        "II, IV, I, III, V",
+        "II, IV, III, I, V",
         "IV, II, I, III, V",
         "II, I, IV, III, V",
-        "II, IV, III, I, V"
+        "II, IV, I, III, V"
       ],
       "option_labels": [
         "A",
@@ -376,19 +376,19 @@
       "language": "bilingual",
       "question_english": "Consider the following steps in calculating Standard Deviation for ungrouped data:\nI. Square each deviation.\nII. Find the mean of the scores.\nIII. Sum the squared deviations and divide by N.\nIV. Calculate the deviation of each score from the mean.\nV. Find the square root of the result.\nWhat is the correct logical sequence?",
       "options_english": [
-        "II, IV, I, III, V",
+        "II, IV, III, I, V",
         "IV, II, I, III, V",
         "II, I, IV, III, V",
-        "II, IV, III, I, V"
+        "II, IV, I, III, V"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Calculating standard deviation for ungrouped data follows a logical step sequence: first, calculate the group mean; second, find the deviation of each score from that mean; third, square each individual deviation; fourth, sum the squared deviations and divide by N; and finally, take the square root of that variance value.",
-      "explanation_hindi": "सही उत्तर (a) है। असंगठित डेटा के लिए मानक विचलन की गणना करने के लिए तार्किक चरणों का अनुक्रम है: पहले, समूह का औसत निकालें; दूसरे, उस औसत से प्रत्येक स्कोर का विचलन निकालें; तीसरे, प्रत्येक व्यक्तिगत विचलन का वर्ग करें; चौथे, वर्ग विचलनों का योग करें और N से विभाजित करें; और अंत में, उस विविधता के मान का वर्गमूल निकालें।",
+      "explanation_hindi": "सही उत्तर (d) है। असंगठित डेटा के लिए मानक विचलन की गणना करने के लिए तार्किक चरणों का अनुक्रम है: पहले, समूह का औसत निकालें; दूसरे, उस औसत से प्रत्येक स्कोर का विचलन निकालें; तीसरे, प्रत्येक व्यक्तिगत विचलन का वर्ग करें; चौथे, वर्ग विचलनों का योग करें और N से विभाजित करें; और अंत में, उस विविधता के मान का वर्गमूल निकालें।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "The correct sequence for calculating standard deviation is crucial for accurate results.",
-        "Printed answer key: (A) II, IV, I, III, V."
+        "Printed answer key: (D) II, IV, I, III, V."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -436,10 +436,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "विविधता को गणितीय रूप से इस प्रकार परिभाषित किया गया है:",
       "options_hindi": [
-        "मानक विचलन का वर्गमूल",
+        "मानक विचलन का वर्ग",
         "औसत का मान से निरपेक्ष विचलनों का औसत",
         "उच्चतम स्कोर और मान के बीच का अंतर",
-        "मानक विचलन का वर्ग"
+        "मानक विचलन का वर्गमूल"
       ],
       "option_labels": [
         "A",
@@ -452,20 +452,20 @@
       "language": "bilingual",
       "question_english": "Variance is mathematically defined as:",
       "options_english": [
-        "The square root of the standard deviation",
+        "The square of the standard deviation",
         "The average of the absolute deviations from the mean",
         "The difference between the highest score and the mean",
-        "The square of the standard deviation"
+        "The square root of the standard deviation"
       ],
-      "correct_answer": "d",
+      "correct_answer": "a",
       "explanation_english": "Variance is a fundamental measure of statistical dispersion defined mathematically as the arithmetic mean of squared deviations from the population mean. Because variance represents squared units of the original measurement scale, taking its non-negative square root yields the standard deviation, establishing a direct mathematical relationship where variance equals standard deviation squared.",
-      "explanation_hindi": "सही उत्तर (d) है। विविधता एक मौलिक सांख्यिकीय फैलाव का माप है जिसे गणितीय रूप से जनसंख्या के मान से वर्गीकृत विचलनों के औसत के रूप में परिभाषित किया गया है। चूंकि विविधता मूल मापने के पैमाने के वर्गीय इकाइयों का प्रतिनिधित्व करती है, इसका गैर-नकारात्मक वर्गमूल लेना मानक विचलन देता है, जो यह स्थापित करता है कि विविधता मानक विचलन के वर्ग के बराबर है।",
+      "explanation_hindi": "सही उत्तर (a) है। विविधता एक मौलिक सांख्यिकीय फैलाव का माप है जिसे गणितीय रूप से जनसंख्या के मान से वर्गीकृत विचलनों के औसत के रूप में परिभाषित किया गया है। चूंकि विविधता मूल मापने के पैमाने के वर्गीय इकाइयों का प्रतिनिधित्व करती है, इसका गैर-नकारात्मक वर्गमूल लेना मानक विचलन देता है, जो यह स्थापित करता है कि विविधता मानक विचलन के वर्ग के बराबर है।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Variance is the average of squared deviations from the mean.",
         "Standard deviation is the square root of variance.",
-        "Printed answer key: (D) The square of the standard deviation"
+        "Printed answer key: (A) The square of the standard deviation"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -551,10 +551,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "25वां प्रतिशत (P25) समान है:",
       "options_hindi": [
-        "पहला क्वारटाइल (Q1)",
+        "पहला डेसाइल (D1)",
         "दूसरा क्वारटाइल (Q2)",
         "तीसरा क्वारटाइल (Q3)",
-        "पहला डेसाइल (D1)"
+        "पहला क्वारटाइल (Q1)"
       ],
       "option_labels": [
         "A",
@@ -567,19 +567,19 @@
       "language": "bilingual",
       "question_english": "The 25th percentile (P25) is identical to the:",
       "options_english": [
-        "First Quartile (Q1)",
+        "First Decile (D1)",
         "Second Quartile (Q2)",
         "Third Quartile (Q3)",
-        "First Decile (D1)"
+        "First Quartile (Q1)"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Quartiles divide ordered distributions into four equal parts, with each quartile representing twenty-five percent of total observations. The first quartile marks the lower twenty-five percent threshold, making it mathematically identical to the 25th percentile, as both partition points designate the score below which exactly one-quarter of cases fall.",
-      "explanation_hindi": "सही उत्तर (a) है। क्वारटाइल क्रमबद्ध वितरण को चार समान भागों में विभाजित करते हैं, प्रत्येक क्वारटाइल कुल अवलोकनों का बीस-पांच प्रतिशत दर्शाता है। पहला क्वारटाइल निचले बीस-पांच प्रतिशत के थ्रेशोल्ड को चिह्नित करता है, जिससे यह गणितीय रूप से 25वें प्रतिशत के समान होता है, क्योंकि दोनों विभाजन बिंदु उस स्कोर को निर्दिष्ट करते हैं जिसके नीचे ठीक एक-चौथाई मामले आते हैं।",
+      "explanation_hindi": "सही उत्तर (d) है। क्वारटाइल क्रमबद्ध वितरण को चार समान भागों में विभाजित करते हैं, प्रत्येक क्वारटाइल कुल अवलोकनों का बीस-पांच प्रतिशत दर्शाता है। पहला क्वारटाइल निचले बीस-पांच प्रतिशत के थ्रेशोल्ड को चिह्नित करता है, जिससे यह गणितीय रूप से 25वें प्रतिशत के समान होता है, क्योंकि दोनों विभाजन बिंदु उस स्कोर को निर्दिष्ट करते हैं जिसके नीचे ठीक एक-चौथाई मामले आते हैं।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "The first quartile is the same as the 25th percentile.",
-        "Printed answer key: (A) First Quartile (Q1)",
+        "Printed answer key: (D) First Quartile (Q1)",
         "Quartiles divide data into four equal parts."
       ],
       "ai_processed": true,
@@ -590,9 +590,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "स्टेनाइन स्कोर कच्चे स्कोर को 1 से 9 के बीच के पैमाने में परिवर्तित करते हैं। स्टेनाइन स्केल का औसत और मानक विचलन क्या है?",
       "options_hindi": [
-        "औसत = 5, मानक विचलन = 2",
-        "औसत = 5, मानक विचलन = 10",
         "औसत = 10, मानक विचलन = 3",
+        "औसत = 5, मानक विचलन = 10",
+        "औसत = 5, मानक विचलन = 2",
         "औसत = 0, मानक विचलन ="
       ],
       "option_labels": [
@@ -606,20 +606,20 @@
       "language": "bilingual",
       "question_english": "Stanine scores transform raw scores into a scale ranging from 1 to 9. What are the mean and standard deviation of a stanine scale?",
       "options_english": [
-        "Mean = 5, SD = 2",
-        "Mean = 5, SD = 10",
         "Mean = 10, SD = 3",
+        "Mean = 5, SD = 10",
+        "Mean = 5, SD = 2",
         "Mean = 0, SD ="
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Stanine, short for standard nine, is a standardized scoring system that maps raw test scores onto a simplified nine-point scale ranging from 1 to 9. The stanine distribution is constructed to have a theoretical mean of 5 and a standard deviation of 2, providing an easily understandable single-digit metric for reporting student achievement levels.",
-      "explanation_hindi": "सही उत्तर (a) है। स्टेनाइन, जिसका संक्षिप्त रूप मानक नौ है, एक मानकीकृत स्कोरिंग प्रणाली है जो कच्चे परीक्षण स्कोर को 1 से 9 के बीच के सरल नौ-बिंदु पैमाने पर मानचित्रित करती है। स्टेनाइन वितरण को 5 के सिद्धांतात्मक औसत और 2 के मानक विचलन के साथ बनाया गया है, जो छात्र उपलब्धि स्तरों की रिपोर्टिंग के लिए एक आसानी से समझने योग्य एकल-अंक मीट्रिक प्रदान करता है।",
+      "explanation_hindi": "सही उत्तर (c) है। स्टेनाइन, जिसका संक्षिप्त रूप मानक नौ है, एक मानकीकृत स्कोरिंग प्रणाली है जो कच्चे परीक्षण स्कोर को 1 से 9 के बीच के सरल नौ-बिंदु पैमाने पर मानचित्रित करती है। स्टेनाइन वितरण को 5 के सिद्धांतात्मक औसत और 2 के मानक विचलन के साथ बनाया गया है, जो छात्र उपलब्धि स्तरों की रिपोर्टिंग के लिए एक आसानी से समझने योग्य एकल-अंक मीट्रिक प्रदान करता है।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "स्टेनाइन स्केल का औसत 5 और मानक विचलन 2 है।",
         "स्टेनाइन स्कोर 1 से 9 के बीच होते हैं।",
-        "Printed answer key: (A) Mean = 5, SD = 2"
+        "Printed answer key: (C) Mean = 5, SD = 2"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -629,8 +629,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दो कथन दिए गए हैं: एक को\nअसर्शन (A) और दूसरे को कारण (R) के रूप में\nलेबल किया गया है।\nअसर्शन (A): एक आवृत्ति वितरण में, वर्ग अंतराल 20-29\nका सटीक निम्न सीमा है:",
       "options_hindi": [
-        "A और R दोनों सत्य हैं, और R, A की सही व्याख्या है।",
         "A और R दोनों सत्य हैं, लेकिन R, A की सही व्याख्या नहीं है।",
+        "A और R दोनों सत्य हैं, और R, A की सही व्याख्या है।",
         "A सत्य है, लेकिन R असत्य है।",
         "A असत्य है, लेकिन R सत्य है।"
       ],
@@ -645,19 +645,19 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled\nas Assertion (A) and the other is labelled as\nReason (R).\nAssertion (A): In a frequency distribution, the\nexact lower limit of the class interval 20-29 is",
       "options_english": [
-        "Both A and R are true, and R is the correct explanation of A.",
         "Both A and R are true, but R is NOT the correct explanation of A.",
+        "Both A and R are true, and R is the correct explanation of A.",
         "A is true, but R is false.",
         "A is false, but R is true."
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Class boundaries establish true exact limits for continuous data presented in discrete frequency tables. Subtracting 0.5 from the stated lower limit of 20 gives an exact lower limit of 19.5, while adding 0.5 to the upper limit of 29 gives 29.5, eliminating gaps between adjacent intervals to ensure continuous measurement representation.",
-      "explanation_hindi": "सही उत्तर (a) है। वर्ग सीमाएँ निरंतर डेटा के लिए सटीक सीमाएँ स्थापित करती हैं जो विविक्त आवृत्ति तालिकाओं में प्रस्तुत की जाती हैं। 20 के निम्न सीमा से 0.5 घटाने पर 19.5 की सटीक निम्न सीमा मिलती है, जबकि 29 के ऊपरी सीमा में 0.5 जोड़ने पर 29.5 मिलती है, जो निकटवर्ती अंतरालों के बीच के अंतराल को समाप्त करती है ताकि निरंतर मापन प्रतिनिधित्व सुनिश्चित हो सके।",
+      "explanation_hindi": "सही उत्तर (b) है। वर्ग सीमाएँ निरंतर डेटा के लिए सटीक सीमाएँ स्थापित करती हैं जो विविक्त आवृत्ति तालिकाओं में प्रस्तुत की जाती हैं। 20 के निम्न सीमा से 0.5 घटाने पर 19.5 की सटीक निम्न सीमा मिलती है, जबकि 29 के ऊपरी सीमा में 0.5 जोड़ने पर 29.5 मिलती है, जो निकटवर्ती अंतरालों के बीच के अंतराल को समाप्त करती है ताकि निरंतर मापन प्रतिनिधित्व सुनिश्चित हो सके।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Class boundaries ensure accurate limits for continuous data.",
-        "Printed answer key: (a) Both A and R are true and R is the correct"
+        "Printed answer key: (B) Both A and R are true and R is the correct"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

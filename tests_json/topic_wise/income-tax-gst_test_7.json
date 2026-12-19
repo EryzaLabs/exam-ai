@@ -48,10 +48,10 @@
       "created_at": "2026-10-20T16:50:00.000+00:00",
       "question_hindi": "एक सरकारी स्कूल बाहरी छात्रों को आमंत्रित करते हुए एक ग्रीष्मकालीन शिविर (समर कैंप) आयोजित करता है, जिसमें शौक कक्षाओं (जैसे मिट्टी के बर्तन बनाना, उन्नत रोबोटिक्स) के लिए प्रति छात्र ₹1,000 का शुल्क लिया जाता है, जो किसी मान्यता प्राप्त योग्यता का हिस्सा नहीं हैं। जीएसटी के तहत इसे किस प्रकार माना जाएगा?",
       "options_hindi": [
-        "कर-मुक्त, क्योंकि स्कूल भवन में आयोजित कोई भी गतिविधि स्वतः कर-मुक्त होती है।",
+        "करयोग्य (Taxable), क्योंकि मनोरंजक/शौक गतिविधियाँ किसी विधि द्वारा मान्यता प्राप्त योग्यता प्रदान नहीं करती हैं",
         "कर-मुक्त, क्योंकि भागीदारी शुल्क प्रति छात्र ₹5,000 से कम है।",
         "केवल तभी करयोग्य जब सभी पाठ्यक्रमों से कुल वार्षिक शुल्क संग्रह ₹20 लाख से अधिक हो जाए।",
-        "करयोग्य (Taxable), क्योंकि मनोरंजक/शौक गतिविधियाँ किसी विधि द्वारा मान्यता प्राप्त योग्यता प्रदान नहीं करती हैं"
+        "कर-मुक्त, क्योंकि स्कूल भवन में आयोजित कोई भी गतिविधि स्वतः कर-मुक्त होती है।"
       ],
       "option_labels": [
         "A",
@@ -64,18 +64,18 @@
       "language": "bilingual",
       "question_english": "A government school conducts a summer camp inviting external students, charging a participation fee of ₹1,000 per student for hobby and recreational classes (e.g., pottery, advanced robotics) that do not form part of any prescribed curriculum leading to a recognized qualification. How is this transaction treated under GST?",
       "options_english": [
-        "Exempt, as any activity conducted within a school building is automatically exempt.",
+        "Taxable, because recreational hobby activities do not lead to a legally recognized qualification.",
         "Exempt, because the participation fee is below ₹5,000 per student.",
         "Taxable only if the total annual fee collection from all courses exceeds ₹20 lakhs.",
-        "Taxable, because recreational hobby activities do not lead to a legally recognized qualification."
+        "Exempt, as any activity conducted within a school building is automatically exempt."
       ],
-      "correct_answer": "d",
+      "correct_answer": "a",
       "explanation_english": "Under Notification No. 12/2017-Central Tax (Rate), the statutory exemption for educational institutions under Entry 66 applies strictly to: (i) pre-school education and education up to higher secondary school or equivalent, (ii) education as part of a curriculum for obtaining a qualification recognized by any law for the time being in force, or (iii) approved vocational courses. Recreational summer camps, commercial hobby classes, or informal training provided to non-enrolled external students do not form part of a curriculum leading to a recognized qualification. Therefore, such standalone commercial activities fail to meet the exemption criteria and are taxable under GST.",
       "explanation_hindi": "अधिसूचना संख्या 12/2017-केंद्रीय कर (दर) के तहत प्रविष्टि 66 के अंतर्गत शैक्षणिक संस्थानों को मिलने वाली जीएसटी छूट केवल ऐसी शिक्षा पर लागू होती है जो पूर्व-प्राथमिक से 12वीं तक की नियमित शिक्षा हो, अथवा किसी कानून द्वारा मान्यता प्राप्त डिग्री/डिप्लोमा प्राप्त करने वाले पाठ्यक्रम का हिस्सा हो। बाहरी छात्रों के लिए आयोजित हॉबी क्लासेस या समर कैंप किसी कानून द्वारा मान्यता प्राप्त शैक्षणिक योग्यता प्रदान नहीं करते हैं। अतः ये गतिविधियाँ शैक्षणिक छूट के दायरे में नहीं आती हैं और इन पर ली जाने वाली फीस जीएसटी के तहत करयोग्य (Taxable) होती है।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "hard",
       "key_facts": [
-        "Printed answer key: (d) Taxable, as recreational activities do not lead to a recognized qualification.",
+        "Printed answer key: (A) Taxable, as recreational activities do not lead to a recognized qualification.",
         "Answer explanation extracted from supplied reference material: lead to a recognized qualification. Services supplied by an educational institution are exempt from GST only when they relate to education that leads to a qualification recognized by Indian law. Organizing recreational summer camps or commercial hobby classes for external non-enrolled students does not grant recognized qualifications, rendering such participation fees fully taxable under GST."
       ],
       "ai_processed": true,
@@ -87,8 +87,8 @@
       "question_hindi": "एक विद्यालय को आंतरिक लेखापरीक्षा में यह आपत्ति प्राप्त होती है कि डीडीओ द्वारा डेटा प्रविष्टि की त्रुटि के कारण नवीनतम फॉर्म 24Q में कई शिक्षकों की प्रविष्टियाँ \"PAN Invalid\" (अमान्य पैन) के रूप में चिह्नित हैं। संबंधित कर्मचारियों पर इस लिपिकीय त्रुटि का तात्कालिक प्रभाव क्या होगा?",
       "options_hindi": [
         "आयकर विभाग द्वारा कर्मचारियों के व्यक्तिगत बैंक खातों को तुरंत फ्रीज (freeze) कर दिया जाएगा।",
-        "कर्मचारियों पर जानबूझकर कर चोरी के आरोप में आयकर विभाग द्वारा तत्काल मुकदमा चलाया जाएगा।",
         "वेतन से काटा गया टीडीएस कर्मचारियों के फॉर्म 26AS/AIS में प्रदर्शित नहीं होगा, जिससे वे आईटीआर दाखिल करते समय टैक्स क्रेडिट का दावा नहीं कर पाएंगे",
+        "कर्मचारियों पर जानबूझकर कर चोरी के आरोप में आयकर विभाग द्वारा तत्काल मुकदमा चलाया जाएगा।",
         "कोई प्रभाव नहीं पड़ेगा, क्योंकि आयकर विभाग का सिस्टम स्वतः ही कर्मचारियों के नामों का सही पैन (PAN) से मिलान कर लेता है।"
       ],
       "option_labels": [
@@ -103,17 +103,17 @@
       "question_english": "A school audit notes that several teacher entries in the latest Form 24Q are marked as \"PAN Invalid\" due to clerical data entry errors by the DDO. What is the immediate consequence of this error on the concerned employees?",
       "options_english": [
         "The employees' personal bank accounts will be immediately frozen by the tax department.",
-        "The employees will face immediate criminal prosecution for willful tax evasion.",
         "The deducted TDS will not reflect in their Form 26AS/AIS, preventing them from claiming tax credit when filing their annual ITR.",
+        "The employees will face immediate criminal prosecution for willful tax evasion.",
         "There is no impact, because the department's system automatically maps names to the correct PANs."
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "Tax Deducted at Source (TDS) is strictly mapped and credited in the Income Tax Department's central database using the employee's 10-character Permanent Account Number (PAN). If the DDO enters an invalid or erroneous PAN in Form 24Q, the Central Processing Cell (CPC-TDS) cannot map the tax payment to the employee's tax ledger. Consequently, the deducted tax fails to appear in the employee's Form 26AS and Annual Information Statement (AIS). When the employee files their Income Tax Return (ITR), the tax department's automated system disallows the TDS credit claim, resulting in an unjustified tax demand notice with interest under Section 234B/234C. To resolve this, the DDO must immediately file a C3 correction statement on TRACES to update the valid PAN.",
       "explanation_hindi": "स्रोत पर काटा गया कर (TDS) आयकर विभाग के केंद्रीय डेटाबेस में कर्मचारी के 10-अंकीय स्थायी खाता संख्या (PAN) के आधार पर ही क्रेडिट होता है। यदि डीडीओ फॉर्म 24Q में गलत या अमान्य पैन दर्ज कर देता है, तो CPC-TDS उस कटौती को कर्मचारी के कर खाते से नहीं जोड़ पाता। इसके परिणामस्वरूप, वेतन से काटा गया टीडीएस कर्मचारी के 'फॉर्म 26AS' और 'वार्षिक सूचना विवरण' (AIS) में प्रदर्शित नहीं होता। जब कर्मचारी अपना वार्षिक आयकर रिटर्न (ITR) दाखिल करता है, तो कर क्रेडिट उपलब्ध न होने के कारण पोर्टल पर कर मांग (Tax Demand Notice) निकल आती है। इसे सुधारने के लिए डीडीओ को ट्रेसेस पर C3 शुद्धि विवरणी (Correction Statement) दाखिल करनी पड़ती है।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (C) TDS will not reflect in Form 26AS, blocking tax credit claims during filing.",
+        "Printed answer key: (B) TDS will not reflect in Form 26AS, blocking tax credit claims during filing.",
         "Answer explanation extracted from supplied reference material: tax credit claims during filing. If an employee's PAN is recorded as invalid in Form 24Q, the tax deducted from their salary cannot be linked to their tax record. As a result, the TDS will not reflect in their Form 26AS, preventing them from claiming corresponding tax credits while filing their annual income tax return."
       ],
       "ai_processed": true,
@@ -125,8 +125,8 @@
       "question_hindi": "आयकर अधिनियम, 1961 की धारा 14 के अंतर्गत निम्नलिखित में से किसे एक विशिष्ट \"आय का शीर्ष\" (Head of Income) के रूप में मान्यता प्राप्त नहीं है?",
       "options_hindi": [
         "वेतन से आय (Income from Salaries)",
-        "बैंक जमा से आय (Income from Bank Deposits)",
         "गृह संपत्ति से आय (Income from House Property)",
+        "बैंक जमा से आय (Income from Bank Deposits)",
         "पूंजीगत अभिलाभ (Income from Capital Gains)"
       ],
       "option_labels": [
@@ -141,17 +141,17 @@
       "question_english": "Which of the following is NOT recognized as a distinct \"Head of Income\" under Section 14 of the Income Tax Act, 1961?",
       "options_english": [
         "Income from Salaries",
-        "Income from Bank Deposits",
         "Income from House Property",
+        "Income from Bank Deposits",
         "Income from Capital Gains"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "Under Section 14 of the Income Tax Act, 1961, all income for the purposes of charge of income-tax and computation of total income is classified under exactly five statutory heads of income:\n1. Salaries (Sections 15–17)\n2. Income from house property (Sections 22–27)\n3. Profits and gains of business or profession (Sections 28–44DB)\n4. Capital gains (Sections 45–55A)\n5. Income from other sources (Sections 56–59).\nThere is no statutory head called 'Income from Bank Deposits'. Interest earned from savings accounts, fixed deposits, or recurring deposits in banks is assessed under the residual head 'Income from Other Sources' (Section 56).",
       "explanation_hindi": "आयकर अधिनियम, 1961 की धारा 14 के अनुसार कुल आय की गणना के लिए आय को केवल पाँच वैधानिक शीर्षों (Heads of Income) में वर्गीकृत किया गया है:\n1. वेतन से आय\n2. गृह संपत्ति से आय\n3. व्यवसाय या पेशे के लाभ एवं अभिलाभ\n4. पूंजीगत अभिलाभ\n5. अन्य स्रोतों से आय।\n'बैंक जमा से आय' कोई स्वतंत्र शीर्ष नहीं है; बैंक सावधि जमा (FD) या बचत खाते से प्राप्त ब्याज धारा 56 के अंतर्गत 'अन्य स्रोतों से आय' शीर्ष के अधीन कर-योग्य होता है।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (B) Income from Bank Deposits",
+        "Printed answer key: (C) Income from Bank Deposits",
         "Answer explanation extracted from supplied reference material: Section 14 of the Income Tax Act classifies total income under five specific heads: Salaries, House Property, Profits and Gains of Business or Profession, Capital Gains, and Income from Other Sources. Interest earned from bank deposits is classified under Income from Other Sources rather than standing as an independent head of income."
       ],
       "ai_processed": true,
@@ -162,9 +162,9 @@
       "created_at": "2026-10-20T16:50:00.000+00:00",
       "question_hindi": "आयकर अधिनियम, 1961 की धारा 192 के तहत आहरण एवं संवितरण अधिकारी (DDO) के निम्नलिखित कर्तव्यों पर विचार कीजिए:\nI. वित्तीय वर्ष के लिए 'वेतन' शीर्ष के तहत कर्मचारी की कुल कर योग्य आय का आकलन करना।\nII. लागू दरों पर अनुमानित आय पर देय कर की गणना करना।\nIII. वेतन भुगतान से प्रत्येक माह समान किस्तों में परिकलित कर की कटौती करना।\nIV. प्रत्येक व्यक्तिगत कर्मचारी की ओर से वार्षिक आयकर रिटर्न (ITR) दाखिल करना।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
       "options_hindi": [
-        "केवल I, II और III",
-        "केवल I, III और IV",
         "केवल II, III और IV",
+        "केवल I, III और IV",
+        "केवल I, II और III",
         "I, II, III और IV"
       ],
       "option_labels": [
@@ -178,18 +178,18 @@
       "language": "bilingual",
       "question_english": "Consider the following duties of a Drawing and Disbursing Officer (DDO) under Section 192 of the Income Tax Act, 1961:\nI. Estimating the total taxable income of the employee under the head 'Salaries' for the financial year.\nII. Computing the tax payable on the estimated income at the rates in force.\nIII. Deducting the computed tax in equal monthly installments from salary payments.\nIV. Filing an annual income tax return (ITR) on behalf of each individual employee.\nWhich of the statements given above are correct?",
       "options_english": [
-        "I, II, and III only",
-        "I, III, and IV only",
         "II, III, and IV only",
+        "I, III, and IV only",
+        "I, II, and III only",
         "I, II, III, and IV"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Statements I, II, and III are correct, while Statement IV is incorrect.\n\nUnder Section 192 of the Income Tax Act, 1961, any person responsible for paying salary income must:\n1. Estimate the total income of the assessee under 'Salaries' for the financial year (after allowing permissible standard deduction, HRA exemption, and Chapter VI-A deductions).\n2. Compute the income-tax payable on such estimated income on the basis of the rates in force for the financial year.\n3. Deduct the tax so computed in equal installments during the financial year at the time of each monthly payment.\n4. Deposit the deducted tax to the government account and issue Form 16.\n\nStatement IV is incorrect because filing the personal annual Income Tax Return (ITR-1/ITR-2) under Section 139(1) is the exclusive individual responsibility of the employee, not the employer or DDO.",
       "explanation_hindi": "कथन I, II और III सही हैं, जबकि कथन IV गलत है।\n\nआयकर अधिनियम, 1961 की धारा 192 के तहत, वेतन आय का भुगतान करने के लिए जिम्मेदार व्यक्ति (DDO) को निम्नलिखित कार्य करने होते हैं:\n1. वित्तीय वर्ष के लिए 'वेतन' शीर्ष के तहत करदाता की कुल आय का अनुमान लगाना (अनुमेय मानक कटौती, HRA छूट और अध्याय VI-A कटौतियों को शामिल करने के बाद)।\n2. वित्तीय वर्ष के लिए लागू दरों के आधार पर ऐसी अनुमानित आय पर देय आयकर की गणना करना।\n3. प्रत्येक माह वेतन भुगतान के समय समान किस्तों में इस प्रकार परिकलित कर की कटौती करना।\n4. काटे गए कर को सरकारी खाते में जमा करना और फॉर्म 16 जारी करना।\n\nकथन IV गलत है क्योंकि धारा 139(1) के तहत व्यक्तिगत वार्षिक आयकर रिटर्न (ITR-1/ITR-2) दाखिल करना कर्मचारी की अपनी व्यक्तिगत जिम्मेदारी है, न कि नियोक्ता या DDO की।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (A) I, II, and III only",
+        "Printed answer key: (C) I, II, and III only",
         "Answer explanation extracted from supplied reference material: Under Section 192, a Drawing and Disbursing Officer must estimate the employee's annual total income, compute applicable tax liability, and deduct tax in equal monthly installments. However, filing individual income tax returns remains the personal legal duty of the employee and is not part of the employer's statutory responsibilities under this section."
       ],
       "ai_processed": true,
@@ -200,9 +200,9 @@
       "created_at": "2026-10-20T16:50:00.000+00:00",
       "question_hindi": "एक प्रधानाचार्य द्वारा प्राप्त किए जाने वाले आय के निम्नलिखित घटकों पर विचार कीजिए:\nI. महंगाई भत्ता (Dearness Allowance)\nII. परिवहन भत्ता (Transport Allowance)\nIII. कानूनी वारिस द्वारा प्राप्त पारिवारिक पेंशन (Family Pension)\nIV. मकान किराया भत्ता (House Rent Allowance)\nउपर्युक्त में से कौन-से घटक \"वेतन से आय\" शीर्ष के अंतर्गत आकलित किए जाते हैं?",
       "options_hindi": [
-        "केवल I, II और IV",
-        "केवल I और IV",
         "केवल II, III और IV",
+        "केवल I और IV",
+        "केवल I, II और IV",
         "I, II, III और IV"
       ],
       "option_labels": [
@@ -216,18 +216,18 @@
       "language": "bilingual",
       "question_english": "Consider the following components of receipts/income that may pertain to a school Principal or their family:\nI. Dearness Allowance\nII. Transport Allowance\nIII. Family Pension received by the surviving legal heir\nIV. House Rent Allowance\nWhich of the components listed above are assessed under the head \"Income from Salaries\"?",
       "options_english": [
-        "I, II, and IV only",
-        "I and IV only",
         "II, III, and IV only",
+        "I and IV only",
+        "I, II, and IV only",
         "I, II, III, and IV"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Under Section 17(1) of the Income Tax Act, 1961, payments made by an employer to an employee during or arising out of service—such as Dearness Allowance (DA), Transport Allowance, and House Rent Allowance (HRA)—are classified and taxed under the head 'Income from Salaries'. In contrast, 'Family Pension' received by the surviving spouse or legal heir of a deceased employee is paid after the employee's death. Because there is no employer-employee relationship between the government and the surviving legal heir, family pension is assessable under the head 'Income from Other Sources' under Section 56(2)(ia), subject to standard deduction under Section 57(iia). Therefore, only items I, II, and IV are taxed under Salaries.",
       "explanation_hindi": "आयकर अधिनियम, 1961 की धारा 17(1) के अंतर्गत नियोक्ता द्वारा कार्यरत कर्मचारी को प्रदान किए जाने वाले भत्ते जैसे महंगाई भत्ता (DA), परिवहन भत्ता (Transport Allowance) और मकान किराया भत्ता (HRA) 'वेतन से आय' शीर्ष के अधीन कर-योग्य होते हैं। इसके विपरीत, कर्मचारी के निधन के उपरांत उसके विधिक वारिस/आश्रित पति या पत्नी द्वारा प्राप्त 'पारिवारिक पेंशन' पर कोई नियोक्ता-कर्मचारी संबंध लागू नहीं होता, इसलिए इसे धारा 56 के तहत 'अन्य स्रोतों से आय' शीर्ष में रखा जाता है (जिसमें धारा 57(iia) के तहत मानक कटौती मिलती है)। अतः केवल I, II और IV ही 'वेतन' शीर्ष के अंतर्गत आते हैं।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (A) I, II, and IV only",
+        "Printed answer key: (C) I, II, and IV only",
         "Answer explanation extracted from supplied reference material: Dearness allowance, transport allowance, and house rent allowance are components paid by an employer to an active employee and are categorized under the head Salaries. Conversely, family pension received by a legal heir is paid after the employee's death and is assessed under the head Income from Other Sources due to lack of employment."
       ],
       "ai_processed": true,
@@ -353,8 +353,8 @@
       "question_hindi": "कार्यालय प्रमुख (HOO) के रूप में कार्य करते हुए एक प्राचार्य स्कूल भवन की पुताई (सफेदी) और रंग-रोगन के लिए एक स्थानीय ठेकेदार को नियुक्त करते हैं। अनुबंध भुगतान की कुल राशि ₹40,000 है। आयकर अधिनियम, 1961 की किस धारा के तहत आहरण एवं संवितरण अधिकारी (DDO) को स्रोत पर कर कटौती (TDS) करनी होगी?",
       "options_hindi": [
         "धारा 192",
-        "धारा 194J",
         "धारा 194C",
+        "धारा 194J",
         "धारा 194A"
       ],
       "option_labels": [
@@ -369,17 +369,17 @@
       "question_english": "A Principal, acting as the Head of Office (HOO), engages a local contractor for whitewashing and painting the school building. The total value of the contract payment is ₹40,000. Under which section of the Income Tax Act, 1961 is the DDO required to deduct Tax Deducted at Source (TDS)?",
       "options_english": [
         "Section 192",
-        "Section 194J",
         "Section 194C",
+        "Section 194J",
         "Section 194A"
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "Under Section 194C of the Income Tax Act, 1961, any person responsible for paying any sum to a resident contractor for carrying out any 'work' (including civil construction, repair, whitewashing, painting, or maintenance) in pursuance of a contract is required to deduct tax at source (TDS).\n\nThe statutory threshold limits under Section 194C are:\n1. A single contract payment exceeding ₹30,000, OR\n2. Aggregate payments to the contractor exceeding ₹1,00,000 during the financial year.\n\nSince the contract payment of ₹40,000 exceeds the individual threshold of ₹30,000, the DDO is legally mandated to deduct TDS under Section 194C (at 1% if the contractor is an individual/HUF, or 2% for corporate/other entities).\n\nOther sections:\n- Section 192 applies to salaries.\n- Section 194J applies to fees for professional or technical services.\n- Section 194A applies to interest other than interest on securities.",
       "explanation_hindi": "आयकर अधिनियम, 1961 की धारा 194C के तहत, किसी अनुबंध के अनुसरण में किसी भी 'कार्य' (जिसमें भवन निर्माण, मरम्मत, पुताई/सफेदी, पेंटिंग या रखरखाव शामिल है) को पूरा करने के लिए किसी निवासी ठेकेदार को भुगतान करने वाला व्यक्ति स्रोत पर कर कटौती (TDS) करने के लिए उत्तरदायी है।\n\nधारा 194C के तहत वैधानिक सीमाएँ निम्नलिखित हैं:\n1. एकल अनुबंध भुगतान ₹30,000 से अधिक हो, अथवा\n2. वित्तीय वर्ष के दौरान ठेकेदार को किए गए भुगतानों का कुल योग ₹1,00,000 से अधिक हो।\n\nचूँकि ₹40,000 का अनुबंध भुगतान ₹30,000 की व्यक्तिगत सीमा से अधिक है, इसलिए DDO को धारा 194C के तहत TDS काटना अनिवार्य है (यदि ठेकेदार व्यक्तिगत/HUF है तो 1% की दर से, अथवा अन्य संस्थाओं के लिए 2% की दर से)।\n\nअन्य धाराएँ:\n- धारा 192 वेतन भुगतान पर लागू होती है।\n- धारा 194J व्यावसायिक या तकनीकी सेवाओं के शुल्क पर लागू होती है।\n- धारा 194A प्रतिभूतियों पर ब्याज से इतर अन्य ब्याज पर लागू होती है।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (C) Section 194C",
+        "Printed answer key: (B) Section 194C",
         "Answer explanation extracted from supplied reference material: Section 194C of the Income Tax Act mandates tax deduction at source on payments made to contractors for carrying out any work, including maintenance or repair activities like whitewashing. When the payment for a contract exceeds thirty thousand rupees individually or one lakh rupees aggregate annually, the deductor must withhold tax under this section."
       ],
       "ai_processed": true,
@@ -391,8 +391,8 @@
       "question_hindi": "एक नया कर कटौती और संग्रहण खाता संख्या (TAN) आवंटित कराने हेतु आयकर विभाग के समक्ष कौन-सा वैधानिक फॉर्म प्रस्तुत करना अनिवार्य है?",
       "options_hindi": [
         "फॉर्म 49A (Form 49A)",
-        "फॉर्म 16 (Form 16)",
         "फॉर्म 49B (Form 49B)",
+        "फॉर्म 16 (Form 16)",
         "फॉर्म 24G (Form 24G)"
       ],
       "option_labels": [
@@ -407,17 +407,17 @@
       "question_english": "Which statutory form is prescribed under the Income Tax Rules for applying for the allotment of a new Tax Deduction and Collection Account Number (TAN)?",
       "options_english": [
         "Form 49A",
-        "Form 16",
         "Form 49B",
+        "Form 16",
         "Form 24G"
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "Under Rule 114A of the Income Tax Rules, 1962, an application for the allotment of a Tax Deduction and Collection Account Number (TAN) under Section 203A must be submitted in Form 49B. This form collects organizational details, category of deductor (Central/State Government, autonomous body, etc.), and jurisdictional address. In comparison, Form 49A is prescribed for applying for a Permanent Account Number (PAN) by Indian entities/citizens, Form 16 is the annual certificate of tax deducted on salary issued to employees, and Form 24G is the monthly statement submitted by Pay and Accounts Officers (PAO) for book-entry tax remittances.",
       "explanation_hindi": "आयकर नियम, 1962 के नियम 114A के अनुसार, आयकर अधिनियम की धारा 203A के अंतर्गत नए कर कटौती और संग्रहण खाता संख्या (TAN) के आवंटन हेतु आवेदन 'फॉर्म 49B' (Form 49B) में ऑनलाइन या TIN सुविधा केंद्र के माध्यम से प्रस्तुत किया जाता है। इसके विपरीत, फॉर्म 49A का उपयोग भारतीय नागरिकों/संस्थाओं द्वारा पैन (PAN) आवंटन हेतु किया जाता है, फॉर्म 16 वेतन पर टीडीएस प्रमाण-पत्र है तथा फॉर्म 24G कोषागार या वेतन एवं लेखा अधिकारी द्वारा बुक ट्रांसफर से टीडीएस जमा करने पर भरा जाता है।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (C) Form 49B",
+        "Printed answer key: (B) Form 49B",
         "Answer explanation extracted from supplied reference material: Application for the allotment of a new Tax Deduction and Collection Account Number must be submitted in Form 49B in accordance with Rule 114A of the Income Tax Rules. In contrast, Form 49A is utilized for applying for a Permanent Account Number by Indian citizens and domestic entities."
       ],
       "ai_processed": true,

@@ -11,9 +11,9 @@
       "question_hindi": "एक वर्ड प्रोसेसर में, हेडर और फ़ुटर डिफ़ॉल्ट रूप से कहाँ दिखाई देते हैं?",
       "options_hindi": [
         "प्रत्येक पृष्ठ के ठीक मध्य में",
-        "पृष्ठ के शीर्ष और निचले मार्जिन में",
+        "पृष्ठ के बाएँ मार्जिन के साथ",
         "पृष्ठ के दाएँ किनारे के साथ",
-        "पृष्ठ के बाएँ मार्जिन के साथ"
+        "पृष्ठ के शीर्ष और निचले मार्जिन में"
       ],
       "option_labels": [
         "A",
@@ -27,19 +27,19 @@
       "question_english": "In a word processor, where do headers and footers appear by default?",
       "options_english": [
         "In the exact center of each page",
-        "In the top and bottom page margins",
+        "Along the left margin of the page",
         "Along the right edge of the page",
-        "Along the left margin of the page"
+        "In the top and bottom page margins"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Headers and footers occupy dedicated areas within the top and bottom margins of each page, outside the main body text area. Word processors replicate them automatically across consecutive pages within a section to display recurring metadata such as document titles, chapter headings, page numbers, dates, and institutional names.",
-      "explanation_hindi": "सही उत्तर (b) है। हेडर और फ़ुटर प्रत्येक पृष्ठ के शीर्ष और निचले मार्जिन के भीतर मुख्य पाठ क्षेत्र से बाहर स्थित होते हैं। वर्ड प्रोसेसर इन्हें एक अनुभाग के लगातार पृष्ठों पर स्वतः दोहराते हैं ताकि दस्तावेज़ शीर्षक, अध्याय नाम, पृष्ठ संख्या, दिनांक और संस्था का नाम जैसी आवर्ती जानकारी प्रदर्शित हो सके।",
+      "explanation_hindi": "सही उत्तर (d) है। हेडर और फ़ुटर प्रत्येक पृष्ठ के शीर्ष और निचले मार्जिन के भीतर मुख्य पाठ क्षेत्र से बाहर स्थित होते हैं। वर्ड प्रोसेसर इन्हें एक अनुभाग के लगातार पृष्ठों पर स्वतः दोहराते हैं ताकि दस्तावेज़ शीर्षक, अध्याय नाम, पृष्ठ संख्या, दिनांक और संस्था का नाम जैसी आवर्ती जानकारी प्रदर्शित हो सके।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "easy",
       "key_facts": [
         "Headers sit in the top margin and footers sit in the bottom margin of a page.",
         "They commonly hold page numbers, document titles, dates, and section labels.",
-        "Printed answer key: (B) In the top and bottom page margins"
+        "Printed answer key: (D) In the top and bottom page margins"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -47,10 +47,10 @@
     {
       "id": "5f0353be-d287-41fb-985e-2ceb753ffd07",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "49. स्प्रेडशीट में डिजिटल उपस्थिति रिकॉर्ड बनाए रखने का संस्थागत उद्देश्य क्या है?",
+      "question_hindi": "स्प्रेडशीट में डिजिटल उपस्थिति रिकॉर्ड बनाए रखने का संस्थागत उद्देश्य क्या है?",
       "options_hindi": [
-        "स्वचालित हार्डवेयर रखरखाव निगरानी और प्रणाली निदान लॉगिंग",
         "उपस्थिति प्रतिशत की गणना और प्रवृत्तियों का ट्रैकिंग",
+        "स्वचालित हार्डवेयर रखरखाव निगरानी और प्रणाली निदान लॉगिंग",
         "सभी संगठनात्मक होस्ट कंप्यूटरों के लिए गतिशील नेटवर्क आईपी पते उत्पन्न करना",
         "केंद्रीय आईटी डेटा केंद्रों में भौतिक सर्वर बैकअप हार्ड ड्राइव को बदलना"
       ],
@@ -65,20 +65,20 @@
       "language": "bilingual",
       "question_english": "What institutional purpose does maintaining digital attendance records in spreadsheets serve?",
       "options_english": [
-        "Automatic hardware maintenance monitoring and system diagnostics logging",
         "Calculating percentage attendance and tracking trends",
+        "Automatic hardware maintenance monitoring and system diagnostics logging",
         "Generating dynamic network IP addresses for all organizational host computers",
         "Replacing physical server backup hard drives across central IT data centers"
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "Maintaining digital attendance records within structured spreadsheet applications provides significant institutional utility for administrative monitoring. Spreadsheets enable automated calculation of attendance percentages, monitoring of cumulative absenteeism, and tracking trends over time, which are essential for effective management and resource allocation.",
-      "explanation_hindi": "सही उत्तर (b) है। संरचित स्प्रेडशीट अनुप्रयोगों में डिजिटल उपस्थिति रिकॉर्ड बनाए रखना प्रशासनिक निगरानी के लिए महत्वपूर्ण संस्थागत उपयोगिता प्रदान करता है। स्प्रेडशीट उपस्थिति प्रतिशत की स्वचालित गणना, संचयी अनुपस्थिति की निगरानी और समय के साथ प्रवृत्तियों का ट्रैकिंग सक्षम बनाते हैं, जो प्रभावी प्रबंधन और संसाधन आवंटन के लिए आवश्यक हैं।",
+      "explanation_hindi": "सही उत्तर (a) है। संरचित स्प्रेडशीट अनुप्रयोगों में डिजिटल उपस्थिति रिकॉर्ड बनाए रखना प्रशासनिक निगरानी के लिए महत्वपूर्ण संस्थागत उपयोगिता प्रदान करता है। स्प्रेडशीट उपस्थिति प्रतिशत की स्वचालित गणना, संचयी अनुपस्थिति की निगरानी और समय के साथ प्रवृत्तियों का ट्रैकिंग सक्षम बनाते हैं, जो प्रभावी प्रबंधन और संसाधन आवंटन के लिए आवश्यक हैं।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
       "key_facts": [
         "Digital attendance records enhance administrative monitoring.",
         "Spreadsheets automate attendance percentage calculations.",
-        "Printed answer key: (B) Calculating percentage attendance and tracking trends"
+        "Printed answer key: (A) Calculating percentage attendance and tracking trends"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -86,12 +86,12 @@
     {
       "id": "a02d4a09-ceeb-4785-ba82-85c68e56cb5b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "42. स्प्रेडशीट अनुप्रयोगों में वर्कबुक और वर्कशीट के बीच मूलभूत अंतर क्या है?",
+      "question_hindi": "स्प्रेडशीट अनुप्रयोगों में वर्कबुक और वर्कशीट के बीच मूलभूत अंतर क्या है?",
       "options_hindi": [
-        "एक वर्कबुक एक या अधिक व्यक्तिगत ग्रिड वर्कशीट का फ़ाइल है",
+        "एक वर्कबुक पासवर्ड से सुरक्षित नहीं हो सकता; एक वर्कशीट को सुरक्षित किया जा सकता है",
         "एक वर्कबुक एक व्यक्तिगत ग्रिड पृष्ठ है; एक वर्कशीट सहेजे गए फ़ाइलों का संग्रह है",
         "एक वर्कबुक केवल चार्ट रखता है; एक वर्कशीट केवल पाठ शीर्षक रखती है",
-        "एक वर्कबुक पासवर्ड से सुरक्षित नहीं हो सकता; एक वर्कशीट को सुरक्षित किया जा सकता है"
+        "एक वर्कबुक एक या अधिक व्यक्तिगत ग्रिड वर्कशीट का फ़ाइल है"
       ],
       "option_labels": [
         "A",
@@ -104,21 +104,21 @@
       "language": "bilingual",
       "question_english": "What is the fundamental difference between a workbook and a worksheet in spreadsheet applications?",
       "options_english": [
-        "A workbook is the file containing one or more individual grid worksheets",
+        "A workbook cannot be password protected; a worksheet can be protected",
         "A workbook is an individual grid page; a worksheet is a collection of saved files",
         "A workbook holds only charts; a worksheet holds only textual titles",
-        "A workbook cannot be password protected; a worksheet can be protected"
+        "A workbook is the file containing one or more individual grid worksheets"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Understanding file hierarchy in spreadsheet software requires distinguishing between workbooks and worksheets. A workbook represents the primary standalone file saved to storage media, functioning as a comprehensive container. Conversely, a worksheet is an individual grid canvas composed of rows and columns contained within that workbook. A single workbook can hold multiple interconnected worksheets, enabling organized management of complex data collections.",
-      "explanation_hindi": "सही उत्तर (a) है। स्प्रेडशीट सॉफ़्टवेयर में फ़ाइल संरचना को समझने के लिए वर्कबुक और वर्कशीट के बीच अंतर करना आवश्यक है। एक वर्कबुक प्राथमिक स्वतंत्र फ़ाइल है जो संग्रहण मीडिया में सहेजी जाती है, जो एक व्यापक कंटेनर के रूप में कार्य करती है। इसके विपरीत, एक वर्कशीट एक व्यक्तिगत ग्रिड कैनवास है जो उस वर्कबुक के भीतर पंक्तियों और कॉलम से बना होता है। एक वर्कबुक में कई आपस में जुड़े वर्कशीट हो सकते हैं, जो जटिल डेटा संग्रह के संगठित प्रबंधन को सक्षम बनाते हैं।",
+      "explanation_hindi": "सही उत्तर (d) है। स्प्रेडशीट सॉफ़्टवेयर में फ़ाइल संरचना को समझने के लिए वर्कबुक और वर्कशीट के बीच अंतर करना आवश्यक है। एक वर्कबुक प्राथमिक स्वतंत्र फ़ाइल है जो संग्रहण मीडिया में सहेजी जाती है, जो एक व्यापक कंटेनर के रूप में कार्य करती है। इसके विपरीत, एक वर्कशीट एक व्यक्तिगत ग्रिड कैनवास है जो उस वर्कबुक के भीतर पंक्तियों और कॉलम से बना होता है। एक वर्कबुक में कई आपस में जुड़े वर्कशीट हो सकते हैं, जो जटिल डेटा संग्रह के संगठित प्रबंधन को सक्षम बनाते हैं।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
       "key_facts": [
         "वर्कबुक एक या अधिक वर्कशीट का संग्रह है।",
         "वर्कशीट पंक्तियों और कॉलम का एक ग्रिड है।",
         "एक वर्कबुक में कई वर्कशीट हो सकती हैं।",
-        "Printed answer key: (A) A workbook is the file containing one or more"
+        "Printed answer key: (D) A workbook is the file containing one or more"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -126,7 +126,7 @@
     {
       "id": "8ae6b207-c674-464c-ae1b-bc32cbf96894",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "77. दस्तावेज़ समीक्षा में परिवर्तनों को ट्रैक करने के क्रम पर विचार करें:",
+      "question_hindi": "दस्तावेज़ समीक्षा में परिवर्तनों को ट्रैक करने के क्रम पर विचार करें:",
       "options_hindi": [
         "1 → 2 → 3 → 4",
         "2 → 1 → 4 → 3",
@@ -166,7 +166,7 @@
     {
       "id": "7d64aa82-f734-41ed-b82c-7fe1cd31d086",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "70. वर्ड प्रोसेसिंग में पैराग्राफ संरेखण के संबंध में निम्नलिखित कथनों पर विचार करें:\nकथन A: वर्ड प्रोसेसिंग में, बाईं संरेखण पाठ को बाईं पृष्ठ सीमा के साथ संरेखित करता है और दाहिनी ओर असमान किनारा होता है।\nकथन B: न्यायसंगत संरेखण शब्दों के बीच की दूरी को समायोजित करता है ताकि पाठ बाईं और दाईं दोनों सीमाओं के साथ संरेखित हो।\nकथन C: केंद्रित संरेखण पाठ को पृष्ठ सीमाओं के बीच सममित रूप से रखता है।\nकथन D: पाठ संरेखण विकल्प केवल पूरे दस्तावेज़ पर एक साथ लागू किए जा सकते हैं।\nउपरोक्त में से कौन सा कथन सही है?",
+      "question_hindi": "वर्ड प्रोसेसिंग में पैराग्राफ संरेखण के संबंध में निम्नलिखित कथनों पर विचार करें:\nकथन A: वर्ड प्रोसेसिंग में, बाईं संरेखण पाठ को बाईं पृष्ठ सीमा के साथ संरेखित करता है और दाहिनी ओर असमान किनारा होता है।\nकथन B: न्यायसंगत संरेखण शब्दों के बीच की दूरी को समायोजित करता है ताकि पाठ बाईं और दाईं दोनों सीमाओं के साथ संरेखित हो।\nकथन C: केंद्रित संरेखण पाठ को पृष्ठ सीमाओं के बीच सममित रूप से रखता है।\nकथन D: पाठ संरेखण विकल्प केवल पूरे दस्तावेज़ पर एक साथ लागू किए जा सकते हैं।\nउपरोक्त में से कौन सा कथन सही है?",
       "options_hindi": [
         "केवल A, B और C",
         "केवल B, C और D",
@@ -206,10 +206,10 @@
     {
       "id": "41592731-b87f-4dfc-ab45-60a963430afc",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "41. एक वर्ड प्रोसेसिंग दस्तावेज़ को PDF प्रारूप में निर्यात करने के लिए निम्नलिखित चरणों पर विचार करें:\nI. अंतिम वर्ड प्रोसेसिंग दस्तावेज़ खोलें\nII. फ़ाइल मेनू तक पहुँचें और निर्यात या सहेजें विकल्प चुनें\nIII. लक्ष्य फ़ाइल एक्सटेंशन के रूप में PDF (*.pdf) चुनें\nIV. रूपांतरण पूरा करने के लिए प्रकाशित या सहेजें पर क्लिक करें\nनिम्नलिखित में से कौन सा सही अनुक्रम दर्शाता है?",
+      "question_hindi": "एक वर्ड प्रोसेसिंग दस्तावेज़ को PDF प्रारूप में निर्यात करने के लिए निम्नलिखित चरणों पर विचार करें:\nI. अंतिम वर्ड प्रोसेसिंग दस्तावेज़ खोलें\nII. फ़ाइल मेनू तक पहुँचें और निर्यात या सहेजें विकल्प चुनें\nIII. लक्ष्य फ़ाइल एक्सटेंशन के रूप में PDF (*.pdf) चुनें\nIV. रूपांतरण पूरा करने के लिए प्रकाशित या सहेजें पर क्लिक करें\nनिम्नलिखित में से कौन सा सही अनुक्रम दर्शाता है?",
       "options_hindi": [
-        "I, II, III, IV",
         "II, I, IV, III",
+        "I, II, III, IV",
         "III, I, II, IV",
         "IV, III, II, I"
       ],
@@ -224,19 +224,19 @@
       "language": "bilingual",
       "question_english": "Consider the following steps for exporting a word processing document to PDF format:\nI. Open the finalized word processing document\nII. Access File menu and choose Export or Save As option\nIII. Select PDF (*.pdf) as target file extension\nIV. Click Publish or Save to complete conversion\nWhich of the following represents the correct sequence?",
       "options_english": [
-        "I, II, III, IV",
         "II, I, IV, III",
+        "I, II, III, IV",
         "III, I, II, IV",
         "IV, III, II, I"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Converting a finalized word processing document into Portable Document Format follows a clear sequential workflow. First, the user opens the finalized document within the word processing software. Second, the user navigates to the File menu and selects the Export or Save As option. Third, PDF is chosen as the target file extension from the format drop-down list. Fourth, the conversion is published.",
-      "explanation_hindi": "सही उत्तर (a) है। एक अंतिम वर्ड प्रोसेसिंग दस्तावेज़ को पोर्टेबल दस्तावेज़ प्रारूप में परिवर्तित करना एक स्पष्ट अनुक्रमित कार्यप्रवाह का पालन करता है। पहले, उपयोगकर्ता अंतिम दस्तावेज़ को वर्ड प्रोसेसिंग सॉफ़्टवेयर में खोलता है। दूसरे, उपयोगकर्ता फ़ाइल मेनू पर जाता है और निर्यात या सहेजें विकल्प का चयन करता है। तीसरे, प्रारूप ड्रॉप-डाउन सूची से PDF को लक्ष्य फ़ाइल एक्सटेंशन के रूप में चुना जाता है। चौथे, रूपांतरण प्रकाशित किया जाता है।",
+      "explanation_hindi": "सही उत्तर (b) है। एक अंतिम वर्ड प्रोसेसिंग दस्तावेज़ को पोर्टेबल दस्तावेज़ प्रारूप में परिवर्तित करना एक स्पष्ट अनुक्रमित कार्यप्रवाह का पालन करता है। पहले, उपयोगकर्ता अंतिम दस्तावेज़ को वर्ड प्रोसेसिंग सॉफ़्टवेयर में खोलता है। दूसरे, उपयोगकर्ता फ़ाइल मेनू पर जाता है और निर्यात या सहेजें विकल्प का चयन करता है। तीसरे, प्रारूप ड्रॉप-डाउन सूची से PDF को लक्ष्य फ़ाइल एक्सटेंशन के रूप में चुना जाता है। चौथे, रूपांतरण प्रकाशित किया जाता है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
       "key_facts": [
         "PDF format preserves document formatting across different platforms.",
-        "Printed answer key: (A) I, II, III, IV"
+        "Printed answer key: (B) I, II, III, IV"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -246,9 +246,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "एक शब्द दस्तावेज़ में मानक 3x3 तालिका डालने के लिए अनुक्रम पर विचार करें:",
       "options_hindi": [
-        "1 → 2 → 3 → 4",
-        "2 → 1 → 3 → 4",
         "1 → 3 → 4 → 2",
+        "2 → 1 → 3 → 4",
+        "1 → 2 → 3 → 4",
         "2 → 3 → 1 → 4"
       ],
       "option_labels": [
@@ -262,21 +262,21 @@
       "language": "bilingual",
       "question_english": "Consider the sequence for inserting a standard 3x3 table into a word document:",
       "options_english": [
-        "1 → 2 → 3 → 4",
-        "2 → 1 → 3 → 4",
         "1 → 3 → 4 → 2",
+        "2 → 1 → 3 → 4",
+        "1 → 2 → 3 → 4",
         "2 → 3 → 1 → 4"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Inserting a structured table into a word processing document follows a standardized sequential execution flow. First, the user places the insertion cursor at the exact document location where the table should appear. Second, the user selects the Table menu under the Insert tab. Third, the user highlights a 3x3 grid matrix or specifies three columns and three rows. Fourth, the insertion is confirmed.",
-      "explanation_hindi": "सही उत्तर (a) है। एक संरचित तालिका को शब्द प्रसंस्करण दस्तावेज़ में डालना एक मानकीकृत अनुक्रमिक निष्पादन प्रवाह का पालन करता है। पहले, उपयोगकर्ता उस दस्तावेज़ स्थान पर सम्मिलन कर्सर रखता है जहाँ तालिका दिखाई देनी चाहिए। दूसरे, उपयोगकर्ता Insert टैब के तहत Table मेनू का चयन करता है। तीसरे, उपयोगकर्ता 3x3 ग्रिड मैट्रिक्स को हाइलाइट करता है या तीन कॉलम और तीन पंक्तियाँ निर्दिष्ट करता है। चौथे, सम्मिलन की पुष्टि की जाती है।",
+      "explanation_hindi": "सही उत्तर (c) है। एक संरचित तालिका को शब्द प्रसंस्करण दस्तावेज़ में डालना एक मानकीकृत अनुक्रमिक निष्पादन प्रवाह का पालन करता है। पहले, उपयोगकर्ता उस दस्तावेज़ स्थान पर सम्मिलन कर्सर रखता है जहाँ तालिका दिखाई देनी चाहिए। दूसरे, उपयोगकर्ता Insert टैब के तहत Table मेनू का चयन करता है। तीसरे, उपयोगकर्ता 3x3 ग्रिड मैट्रिक्स को हाइलाइट करता है या तीन कॉलम और तीन पंक्तियाँ निर्दिष्ट करता है। चौथे, सम्मिलन की पुष्टि की जाती है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "easy",
       "key_facts": [
         "Inserting tables is a fundamental feature of word processing.",
         "The Table menu is found under the Insert tab.",
         "A 3x3 table consists of three rows and three columns.",
-        "Printed answer key: (A) 1 → 2 → 3 → 4"
+        "Printed answer key: (C) 1 → 2 → 3 → 4"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -284,11 +284,11 @@
     {
       "id": "e9d14b64-cedc-49cf-8d58-601532cfabc9",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "28. दस्तावेज़ और स्प्रेडशीट डेटा संचालन में CSV का क्या अर्थ है?",
+      "question_hindi": "दस्तावेज़ और स्प्रेडशीट डेटा संचालन में CSV का क्या अर्थ है?",
       "options_hindi": [
         "नियंत्रण प्रणाली सत्यापन",
-        "कोमा-सेपरेटेड वैल्यूज़",
         "केंद्रीय सॉफ़्टवेयर संस्करणन",
+        "कोमा-सेपरेटेड वैल्यूज़",
         "कॉलम संरचित मान्यता"
       ],
       "option_labels": [
@@ -303,20 +303,20 @@
       "question_english": "What does CSV stand for in document and spreadsheet data operations?",
       "options_english": [
         "Control System Verification",
-        "Comma-Separated Values",
         "Central Software Versioning",
+        "Comma-Separated Values",
         "Column Structured Validation"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "The acronym CSV represents Comma-Separated Values, which is a standard plain-text file format used for storing structured tabular data. In a CSV file, individual data fields within a row are separated by commas, while consecutive rows represent distinct database records. Due to its simplicity, lightweight architecture, and universal support across software platforms, CSV serves as an ideal format for data interchange.",
-      "explanation_hindi": "सही उत्तर (b) है। CSV का अर्थ कोमा-सेपरेटेड वैल्यूज़ है, जो संरचित तालिका डेटा को संग्रहीत करने के लिए एक मानक प्लेन-टेक्स्ट फ़ाइल प्रारूप है। एक CSV फ़ाइल में, एक पंक्ति के भीतर व्यक्तिगत डेटा फ़ील्ड कोमा द्वारा अलग किए जाते हैं, जबकि लगातार पंक्तियाँ अलग-अलग डेटाबेस रिकॉर्ड का प्रतिनिधित्व करती हैं। इसकी सरलता, हल्के आर्किटेक्चर और सॉफ़्टवेयर प्लेटफ़ॉर्म के बीच सार्वभौमिक समर्थन के कारण, CSV डेटा इंटरचेंज के लिए एक आदर्श प्रारूप के रूप में कार्य करता है।",
+      "explanation_hindi": "सही उत्तर (c) है। CSV का अर्थ कोमा-सेपरेटेड वैल्यूज़ है, जो संरचित तालिका डेटा को संग्रहीत करने के लिए एक मानक प्लेन-टेक्स्ट फ़ाइल प्रारूप है। एक CSV फ़ाइल में, एक पंक्ति के भीतर व्यक्तिगत डेटा फ़ील्ड कोमा द्वारा अलग किए जाते हैं, जबकि लगातार पंक्तियाँ अलग-अलग डेटाबेस रिकॉर्ड का प्रतिनिधित्व करती हैं। इसकी सरलता, हल्के आर्किटेक्चर और सॉफ़्टवेयर प्लेटफ़ॉर्म के बीच सार्वभौमिक समर्थन के कारण, CSV डेटा इंटरचेंज के लिए एक आदर्श प्रारूप के रूप में कार्य करता है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "easy",
       "key_facts": [
         "CSV का अर्थ कोमा-सेपरेटेड वैल्यूज़ है।",
         "CSV फ़ाइलें संरचित तालिका डेटा को संग्रहीत करने के लिए उपयोग की जाती हैं।",
         "CSV फ़ाइलों में डेटा फ़ील्ड कोमा द्वारा अलग होते हैं।",
-        "Printed answer key: (B) Comma-Separated Values"
+        "Printed answer key: (C) Comma-Separated Values"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -324,11 +324,11 @@
     {
       "id": "23404ab6-91a7-4237-a373-071abbe42e8d",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "79. शब्द संसाधकों में कौन सा उपकरण स्वचालित रूप से दस्तावेज़ पाठ की मानक शैली और व्याकरण नियमों के खिलाफ जांच करता है?",
+      "question_hindi": "शब्द संसाधकों में कौन सा उपकरण स्वचालित रूप से दस्तावेज़ पाठ की मानक शैली और व्याकरण नियमों के खिलाफ जांच करता है?",
       "options_hindi": [
-        "व्याकरण जांचक",
-        "मेल मर्ज",
         "डेटा मान्यता",
+        "मेल मर्ज",
+        "व्याकरण जांचक",
         "पृष्ठ विराम"
       ],
       "option_labels": [
@@ -342,20 +342,20 @@
       "language": "bilingual",
       "question_english": "What tool in word processors automatically checks document text against standard style and grammar rules?",
       "options_english": [
-        "Grammar Checker",
-        "Mail Merge",
         "Data Validation",
+        "Mail Merge",
+        "Grammar Checker",
         "Page Break"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Proofreading tools in modern word processors automatically scan document text against standard language grammar, syntax, and stylistic guidelines. The built-in Grammar Checker identifies structural issues such as subject-verb disagreement, incorrect punctuation, passive voice overuse, and run-on sentences. It highlights flagged passages and provides real-time corrective suggestions, assisting users in maintaining high linguistic quality and formal tone across administrative documentation.",
-      "explanation_hindi": "सही उत्तर (a) है। आधुनिक शब्द संसाधकों में प्रूफरीडिंग उपकरण स्वचालित रूप से दस्तावेज़ पाठ को मानक भाषा व्याकरण, वाक्य रचना और शैलीगत दिशानिर्देशों के खिलाफ स्कैन करते हैं। अंतर्निहित व्याकरण जांचक संरचनात्मक मुद्दों की पहचान करता है जैसे कि विषय-क्रिया असहमति, गलत विराम चिह्न, निष्क्रिय वॉयस का अधिक उपयोग, और रन-ऑन वाक्य। यह झंडा उठाए गए अंशों को उजागर करता है और वास्तविक समय में सुधारात्मक सुझाव प्रदान करता है, जिससे उपयोगकर्ताओं को प्रशासनिक दस्तावेज़ों में उच्च भाषाई गुणवत्ता और औपचारिक स्वर बनाए रखने में मदद मिलती है।",
+      "explanation_hindi": "सही उत्तर (c) है। आधुनिक शब्द संसाधकों में प्रूफरीडिंग उपकरण स्वचालित रूप से दस्तावेज़ पाठ को मानक भाषा व्याकरण, वाक्य रचना और शैलीगत दिशानिर्देशों के खिलाफ स्कैन करते हैं। अंतर्निहित व्याकरण जांचक संरचनात्मक मुद्दों की पहचान करता है जैसे कि विषय-क्रिया असहमति, गलत विराम चिह्न, निष्क्रिय वॉयस का अधिक उपयोग, और रन-ऑन वाक्य। यह झंडा उठाए गए अंशों को उजागर करता है और वास्तविक समय में सुधारात्मक सुझाव प्रदान करता है, जिससे उपयोगकर्ताओं को प्रशासनिक दस्तावेज़ों में उच्च भाषाई गुणवत्ता और औपचारिक स्वर बनाए रखने में मदद मिलती है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "easy",
       "key_facts": [
         "व्याकरण जांचक दस्तावेज़ पाठ की स्वचालित जांच करता है।",
         "यह संरचनात्मक मुद्दों को उजागर करता है।",
-        "Printed answer key: (A) Grammar Checker"
+        "Printed answer key: (C) Grammar Checker"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -363,7 +363,7 @@
     {
       "id": "8252568e-2d71-4dbd-907c-383227a032d7",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "81. कौन सा सूत्र परीक्षा परिणामों से कुल पास गिनती की गणना करता है, जिसमें कोशिकाएँ D2:D40 \"PASS\" या \"FAIL\" हैं?",
+      "question_hindi": "कौन सा सूत्र परीक्षा परिणामों से कुल पास गिनती की गणना करता है, जिसमें कोशिकाएँ D2:D40 \"PASS\" या \"FAIL\" हैं?",
       "options_hindi": [
         "=SUM(D2:D40, \"PASS_CRITERIA\")",
         "=COUNTIF(D2:D40,\"PASS\")",
@@ -442,7 +442,7 @@
     {
       "id": "79a6d324-9045-4f18-8d20-2ab9fd309a58",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "32. दस्तावेज़ लेआउट और फ़ॉर्मेटिंग के संबंध में निम्नलिखित कथनों पर विचार करें:\nकथन A: इंडेंटेशन पाठ को बाएँ या दाएँ पृष्ठ के मार्जिन से दूरी निर्धारित करता है।\nकथन B: लाइन स्पेसिंग एक पैराग्राफ में पाठ की पंक्तियों के बीच का ऊर्ध्वाधर स्थान समायोजित करता है।\nकथन C: पाठ संरेखण विकल्पों में बाएँ, दाएँ, केंद्रित और न्यायसंगत शामिल हैं।\nउपरोक्त में से कौन सा कथन सही है?",
+      "question_hindi": "दस्तावेज़ लेआउट और फ़ॉर्मेटिंग के संबंध में निम्नलिखित कथनों पर विचार करें:\nकथन A: इंडेंटेशन पाठ को बाएँ या दाएँ पृष्ठ के मार्जिन से दूरी निर्धारित करता है।\nकथन B: लाइन स्पेसिंग एक पैराग्राफ में पाठ की पंक्तियों के बीच का ऊर्ध्वाधर स्थान समायोजित करता है।\nकथन C: पाठ संरेखण विकल्पों में बाएँ, दाएँ, केंद्रित और न्यायसंगत शामिल हैं।\nउपरोक्त में से कौन सा कथन सही है?",
       "options_hindi": [
         "केवल A और B",
         "केवल B और C",
@@ -482,11 +482,11 @@
     {
       "id": "cd723b43-f66f-42ef-8edf-61ff704f16bd",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "50. कौन सा सूत्र D5 से D25 तक सूचीबद्ध कुल वित्तीय व्यय की गणना करता है?",
+      "question_hindi": "कौन सा सूत्र D5 से D25 तक सूचीबद्ध कुल वित्तीय व्यय की गणना करता है?",
       "options_hindi": [
-        "=SUM(D5:D25)",
-        "=TOTAL(D5:D25)",
         "=ADD(D5:D25)",
+        "=TOTAL(D5:D25)",
+        "=SUM(D5:D25)",
         "=COUNT(D5:D25)"
       ],
       "option_labels": [
@@ -500,20 +500,20 @@
       "language": "bilingual",
       "question_english": "Which formula calculates the total financial expenditure listed in cells D5 through D25?",
       "options_english": [
-        "=SUM(D5:D25)",
-        "=TOTAL(D5:D25)",
         "=ADD(D5:D25)",
+        "=TOTAL(D5:D25)",
+        "=SUM(D5:D25)",
         "=COUNT(D5:D25)"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Financial tracking requires reliable mathematical summation tools across itemized expenditure columns. The SUM function is the standard built-in spreadsheet command used to add numerical values across a defined range of cells. Utilizing the formula =SUM(D5:D25) instructs the spreadsheet calculation engine to add all numeric figures listed continuously from cell D5 through cell D25, returning the grand total financial expenditure instantly.",
-      "explanation_hindi": "सही उत्तर (a) है। वित्तीय ट्रैकिंग के लिए सूचीबद्ध व्यय कॉलम में विश्वसनीय गणितीय योग उपकरणों की आवश्यकता होती है। SUM फ़ंक्शन एक मानक अंतर्निहित स्प्रेडशीट कमांड है जिसका उपयोग परिभाषित सेल रेंज में संख्यात्मक मानों को जोड़ने के लिए किया जाता है। सूत्र =SUM(D5:D25) का उपयोग करने से स्प्रेडशीट गणना इंजन को निर्देश मिलता है कि वह D5 से D25 तक लगातार सूचीबद्ध सभी संख्यात्मक आंकड़ों को जोड़कर कुल वित्तीय व्यय तुरंत लौटाए।",
+      "explanation_hindi": "सही उत्तर (c) है। वित्तीय ट्रैकिंग के लिए सूचीबद्ध व्यय कॉलम में विश्वसनीय गणितीय योग उपकरणों की आवश्यकता होती है। SUM फ़ंक्शन एक मानक अंतर्निहित स्प्रेडशीट कमांड है जिसका उपयोग परिभाषित सेल रेंज में संख्यात्मक मानों को जोड़ने के लिए किया जाता है। सूत्र =SUM(D5:D25) का उपयोग करने से स्प्रेडशीट गणना इंजन को निर्देश मिलता है कि वह D5 से D25 तक लगातार सूचीबद्ध सभी संख्यात्मक आंकड़ों को जोड़कर कुल वित्तीय व्यय तुरंत लौटाए।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "easy",
       "key_facts": [
         "SUM function is used for adding values in a range.",
         "The formula =SUM(D5:D25) adds values from cell D5 to D25.",
-        "Printed answer key: (A) =SUM(D5:D25)"
+        "Printed answer key: (C) =SUM(D5:D25)"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -521,11 +521,11 @@
     {
       "id": "b1b37e7b-9b6e-48c8-b1a7-bee9fd5827a9",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "3. फ़ाइल प्रकार ड्रॉपडाउन चयन से PDF प्रारूप चुनें।",
+      "question_hindi": "फ़ाइल प्रकार ड्रॉपडाउन चयन से PDF प्रारूप चुनें।",
       "options_hindi": [
-        "बोल्ड",
-        "अंडरलाइन",
         "इटैलिक",
+        "अंडरलाइन",
+        "बोल्ड",
         "स्ट्राइकथ्रू"
       ],
       "option_labels": [
@@ -539,20 +539,20 @@
       "language": "bilingual",
       "question_english": "Choose PDF format from File Type dropdown selection.",
       "options_english": [
-        "Bold",
-        "Underline",
         "Italic",
+        "Underline",
+        "Bold",
         "Strikethrough"
       ],
-      "correct_answer": "c",
+      "correct_answer": "a",
       "explanation_english": "Typographic styling tools provide distinct visual cues within written communications to highlight key concepts or specific technical terms. The italic font style renders characters with a slanted orientation, making emphasized text stand out from surrounding standard upright typography. This formatting control is widely used in administrative and academic documentation to draw attention to foreign expressions, titles of works, technical definitions, or critical procedural terms without altering font size.",
-      "explanation_hindi": "सही उत्तर (c) है। टाइपोग्राफिक स्टाइलिंग उपकरण लिखित संचार में प्रमुख अवधारणाओं या विशिष्ट तकनीकी शर्तों को उजागर करने के लिए स्पष्ट दृश्य संकेत प्रदान करते हैं। इटैलिक फ़ॉन्ट शैली अक्षरों को तिरछी स्थिति में प्रस्तुत करती है, जिससे जोर दिया गया पाठ सामान्य सीधी टाइपोग्राफी से अलग दिखाई देता है। यह प्रारूपण नियंत्रण प्रशासनिक और शैक्षणिक दस्तावेज़ों में विदेशी अभिव्यक्तियों, कार्यों के शीर्षकों, तकनीकी परिभाषाओं या महत्वपूर्ण प्रक्रियात्मक शर्तों पर ध्यान आकर्षित करने के लिए व्यापक रूप से उपयोग किया जाता है।",
+      "explanation_hindi": "सही उत्तर (a) है। टाइपोग्राफिक स्टाइलिंग उपकरण लिखित संचार में प्रमुख अवधारणाओं या विशिष्ट तकनीकी शर्तों को उजागर करने के लिए स्पष्ट दृश्य संकेत प्रदान करते हैं। इटैलिक फ़ॉन्ट शैली अक्षरों को तिरछी स्थिति में प्रस्तुत करती है, जिससे जोर दिया गया पाठ सामान्य सीधी टाइपोग्राफी से अलग दिखाई देता है। यह प्रारूपण नियंत्रण प्रशासनिक और शैक्षणिक दस्तावेज़ों में विदेशी अभिव्यक्तियों, कार्यों के शीर्षकों, तकनीकी परिभाषाओं या महत्वपूर्ण प्रक्रियात्मक शर्तों पर ध्यान आकर्षित करने के लिए व्यापक रूप से उपयोग किया जाता है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
       "key_facts": [
         "Typographic styling enhances document readability.",
         "Italic font is used for emphasis in texts.",
-        "Printed answer key: (C) Italic"
+        "Printed answer key: (A) Italic"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -562,8 +562,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "डायनामिक पृष्ठ संख्या को वर्ड प्रोसेसिंग दस्तावेज़ के शीर्षकों या पाद लेखों में कैसे अपडेट किया जाता है?",
       "options_hindi": [
-        "जब पृष्ठ बदलते हैं तो वे स्वचालित रूप से अपडेट होते हैं",
         "उन्हें हर मुद्रित दस्तावेज़ पृष्ठ पर मैन्युअल रूप से टाइप और फॉर्मेट करना होता है",
+        "जब पृष्ठ बदलते हैं तो वे स्वचालित रूप से अपडेट होते हैं",
         "वे केवल तब अपडेट होते हैं जब सक्रिय फ़ाइल को CSV टेक्स्ट प्रारूप में निर्यात किया जाता है",
         "उन्हें मान बदलने के लिए बैकग्राउंड विज़ुअल बेसिक मैक्रो निष्पादन स्क्रिप्ट की आवश्यकता होती है"
       ],
@@ -578,19 +578,19 @@
       "language": "bilingual",
       "question_english": "How are dynamic page numbers inserted in word processing document headers or footers updated?",
       "options_english": [
-        "They update automatically when pages change",
         "They must be manually typed and formatted on every printed document page",
+        "They update automatically when pages change",
         "They update only when the active file is exported to CSV text format",
         "They require background visual basic macro execution scripts to change values"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Dynamic page numbering fields inserted within headers or footers provide automated page tracking across word processing documents. Rather than requiring static manual input, dynamic fields evaluate document pagination automatically. Whenever text is added, deleted, or restructured, causing page counts to shift, the word processor dynamically updates numbering values across every page, ensuring sequential accuracy without manual intervention during drafting and layout adjustments.",
-      "explanation_hindi": "सही उत्तर (a) है। डायनामिक पृष्ठ संख्या के क्षेत्र जो शीर्षकों या पाद लेखों में डाले जाते हैं, वे वर्ड प्रोसेसिंग दस्तावेज़ों में स्वचालित पृष्ठ ट्रैकिंग प्रदान करते हैं। स्थिर मैन्युअल इनपुट की आवश्यकता के बजाय, डायनामिक क्षेत्र स्वचालित रूप से दस्तावेज़ पृष्ठांकन का मूल्यांकन करते हैं। जब भी पाठ जोड़ा, हटाया या पुनर्गठित किया जाता है, जिससे पृष्ठ गणनाएँ बदलती हैं, वर्ड प्रोसेसर स्वचालित रूप से हर पृष्ठ पर संख्या मानों को अपडेट करता है, जिससे ड्राफ्टिंग और लेआउट समायोजन के दौरान मैन्युअल हस्तक्षेप के बिना अनुक्रमिक सटीकता सुनिश्चित होती है।",
+      "explanation_hindi": "सही उत्तर (b) है। डायनामिक पृष्ठ संख्या के क्षेत्र जो शीर्षकों या पाद लेखों में डाले जाते हैं, वे वर्ड प्रोसेसिंग दस्तावेज़ों में स्वचालित पृष्ठ ट्रैकिंग प्रदान करते हैं। स्थिर मैन्युअल इनपुट की आवश्यकता के बजाय, डायनामिक क्षेत्र स्वचालित रूप से दस्तावेज़ पृष्ठांकन का मूल्यांकन करते हैं। जब भी पाठ जोड़ा, हटाया या पुनर्गठित किया जाता है, जिससे पृष्ठ गणनाएँ बदलती हैं, वर्ड प्रोसेसर स्वचालित रूप से हर पृष्ठ पर संख्या मानों को अपडेट करता है, जिससे ड्राफ्टिंग और लेआउट समायोजन के दौरान मैन्युअल हस्तक्षेप के बिना अनुक्रमिक सटीकता सुनिश्चित होती है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "easy",
       "key_facts": [
         "Dynamic fields in word processing update automatically with document changes.",
-        "Printed answer key: (A) They update automatically when pages change."
+        "Printed answer key: (B) They update automatically when pages change."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -598,11 +598,11 @@
     {
       "id": "77d58ec3-3825-4d92-a7ed-0f765dd3e155",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "89. संस्थागत मार्क शीट प्रोसेसिंग में, कौन सा\nकार्य यह जांचता है कि छात्र की उपस्थिति >=75%\nऔर अंक >=40 है ताकि “योग्य” लौटाया जा सके?",
+      "question_hindi": "संस्थागत मार्क शीट प्रोसेसिंग में, कौन सा\nकार्य यह जांचता है कि छात्र की उपस्थिति >=75%\nऔर अंक >=40 है ताकि “योग्य” लौटाया जा सके?",
       "options_hindi": [
         "=SUM(उपस्थिति>=75,\nअंक>=40,\nथ्रेशोल्ड_सीमा)",
-        "=COUNT(उपस्थिति_रिकॉर्ड,\nअंक_\nशीट_प्रविष्टियाँ)",
         "=IF(AND(A>=75,M>=40),”योग्य”,”अयोग्य”)",
+        "=COUNT(उपस्थिति_रिकॉर्ड,\nअंक_\nशीट_प्रविष्टियाँ)",
         "=AVERAGE(उपस्थिति>=75, अंक>=40,\nक्लास_मीन)"
       ],
       "option_labels": [
@@ -614,23 +614,23 @@
       "source": "AI-generated from supplied reference material; Word Processing and Spreadsheet Applications",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "89. In institutional mark sheet processing, what\nfunction checks if student attendance is >=75%\nAND mark is >=40 to return “Eligible”?",
+      "question_english": "In institutional mark sheet processing, what\nfunction checks if student attendance is >=75%\nAND mark is >=40 to return “Eligible”?",
       "options_english": [
         "=SUM(Attendance>=75,\nMark>=40,\nThreshold_Limit)",
-        "=COUNT(Attendance_Records,\nMark_\nSheet_Entries)",
         "=IF(AND(A>=75,M>=40),”Eligible”,”Ineligible”)",
+        "=COUNT(Attendance_Records,\nMark_\nSheet_Entries)",
         "=AVERAGE(Attendance>=75, Mark>=40,\nClass_Mean)"
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "Evaluating multi-condition administrative rules in spreadsheet mark sheets requires combining logical operators within conditional formulas. The function syntax =IF(AND(A>=75,M>=40),”Eligible”,”Ineligible”) utilizes the AND operator to test whether attendance percentage is greater than or equal to 75 AND examination mark is greater than or equal to 40. Only when both parameters evaluate to true does the formula output “Eligible”, automating institutional candidate verification.",
-      "explanation_hindi": "सही उत्तर (c) है। स्प्रेडशीट मार्क शीट में बहु-शर्त प्रशासनिक नियमों का मूल्यांकन करने के लिए, शर्तीय सूत्रों के भीतर तार्किक ऑपरेटरों को संयोजित करना आवश्यक है। फ़ंक्शन सिंटैक्स =IF(AND(A>=75,M>=40),”योग्य”,”अयोग्य”) AND ऑपरेटर का उपयोग करता है यह परीक्षण करने के लिए कि उपस्थिति प्रतिशत 75 के बराबर या उससे अधिक है और परीक्षा अंक 40 के बराबर या उससे अधिक है। केवल जब दोनों पैरामीटर सत्य के रूप में मूल्यांकन होते हैं, तो सूत्र “योग्य” आउटपुट करता है, संस्थागत उम्मीदवार सत्यापन को स्वचालित करता है।",
+      "explanation_hindi": "सही उत्तर (b) है। स्प्रेडशीट मार्क शीट में बहु-शर्त प्रशासनिक नियमों का मूल्यांकन करने के लिए, शर्तीय सूत्रों के भीतर तार्किक ऑपरेटरों को संयोजित करना आवश्यक है। फ़ंक्शन सिंटैक्स =IF(AND(A>=75,M>=40),”योग्य”,”अयोग्य”) AND ऑपरेटर का उपयोग करता है यह परीक्षण करने के लिए कि उपस्थिति प्रतिशत 75 के बराबर या उससे अधिक है और परीक्षा अंक 40 के बराबर या उससे अधिक है। केवल जब दोनों पैरामीटर सत्य के रूप में मूल्यांकन होते हैं, तो सूत्र “योग्य” आउटपुट करता है, संस्थागत उम्मीदवार सत्यापन को स्वचालित करता है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
       "key_facts": [
         "IF function evaluates conditions and returns specified values.",
         "AND operator checks multiple conditions simultaneously.",
         "Attendance and marks are criteria for eligibility.",
-        "Printed answer key: (C) =IF(AND(A>=75,M>=40),”Eligible”,”Ineligible”)"
+        "Printed answer key: (B) =IF(AND(A>=75,M>=40),”Eligible”,”Ineligible”)"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -638,12 +638,12 @@
     {
       "id": "e0b6cfea-6dbc-4118-b53c-dd40b4108e0f",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "94. स्प्रेडशीट में वर्तमान तिथि स्वचालित रूप से लौटाने वाला फ़ॉर्मूला क्या है?",
+      "question_hindi": "स्प्रेडशीट में वर्तमान तिथि स्वचालित रूप से लौटाने वाला फ़ॉर्मूला क्या है?",
       "options_hindi": [
         "=DATE()",
-        "=NOW()",
+        "=TODAY()",
         "=CURRENT()",
-        "=TODAY()"
+        "=NOW()"
       ],
       "option_labels": [
         "A",
@@ -657,19 +657,19 @@
       "question_english": "What formula returns current date automatically in a spreadsheet?",
       "options_english": [
         "=DATE()",
-        "=NOW()",
+        "=TODAY()",
         "=CURRENT()",
-        "=TODAY()"
+        "=NOW()"
       ],
-      "correct_answer": "d",
+      "correct_answer": "b",
       "explanation_english": "Dynamic date tracking in spreadsheet applications is achieved through built-in volatile functions. The function formula =TODAY() fetches and displays the current operating system date inside the target cell. Unlike static text entries, =TODAY() recalculates automatically whenever the worksheet is opened or recalculated, ensuring that daily logs, tracking schedules, invoice calculations, and administrative report headers continuously reflect the active current calendar date without manual updating.",
-      "explanation_hindi": "सही उत्तर (d) है। स्प्रेडशीट अनुप्रयोगों में गतिशील तिथि ट्रैकिंग अंतर्निहित अस्थायी कार्यों के माध्यम से प्राप्त की जाती है। फ़ंक्शन फ़ॉर्मूला =TODAY() वर्तमान ऑपरेटिंग सिस्टम की तिथि को लक्षित सेल के अंदर लाता है और प्रदर्शित करता है। स्थिर पाठ प्रविष्टियों के विपरीत, =TODAY() स्वचालित रूप से पुनर्गणना करता है जब भी कार्यपत्रक खोला या पुनर्गणना किया जाता है, यह सुनिश्चित करता है कि दैनिक लॉग, ट्रैकिंग कार्यक्रम, चालान गणनाएँ और प्रशासनिक रिपोर्ट शीर्षक सक्रिय वर्तमान कैलेंडर तिथि को बिना मैनुअल अपडेट के निरंतर दर्शाते हैं।",
+      "explanation_hindi": "सही उत्तर (b) है। स्प्रेडशीट अनुप्रयोगों में गतिशील तिथि ट्रैकिंग अंतर्निहित अस्थायी कार्यों के माध्यम से प्राप्त की जाती है। फ़ंक्शन फ़ॉर्मूला =TODAY() वर्तमान ऑपरेटिंग सिस्टम की तिथि को लक्षित सेल के अंदर लाता है और प्रदर्शित करता है। स्थिर पाठ प्रविष्टियों के विपरीत, =TODAY() स्वचालित रूप से पुनर्गणना करता है जब भी कार्यपत्रक खोला या पुनर्गणना किया जाता है, यह सुनिश्चित करता है कि दैनिक लॉग, ट्रैकिंग कार्यक्रम, चालान गणनाएँ और प्रशासनिक रिपोर्ट शीर्षक सक्रिय वर्तमान कैलेंडर तिथि को बिना मैनुअल अपडेट के निरंतर दर्शाते हैं।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "easy",
       "key_facts": [
         "The =TODAY() function updates automatically.",
         "It is used for dynamic date tracking in spreadsheets.",
-        "Printed answer key: (D) =TODAY()"
+        "Printed answer key: (B) =TODAY()"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -677,12 +677,12 @@
     {
       "id": "fac50c46-65a4-41fb-9e35-fb7a4633cb07",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "97. दस्तावेज़ समीक्षा के दौरान “खोजें और बदलें” उपकरण का प्राथमिक कार्य क्या है?",
+      "question_hindi": "दस्तावेज़ समीक्षा के दौरान “खोजें और बदलें” उपकरण का प्राथमिक कार्य क्या है?",
       "options_hindi": [
         "स्वचालित रूप से पूरे दस्तावेज़ के पाठ का अनुवाद विभिन्न विदेशी भाषाओं में करना",
-        "दस्तावेज़ में लक्षित शर्तों को व्यवस्थित रूप से बदलना",
+        "दस्तावेज़ के पूरे पृष्ठ की ओरिएंटेशन सेटिंग्स को गतिशील रूप से चित्र से परिदृश्य लेआउट में बदलना",
         "रिपोर्ट के अनुच्छेदों में लिखे गए सभी संख्यात्मक मानों का जटिल गणितीय योग करना",
-        "दस्तावेज़ के पूरे पृष्ठ की ओरिएंटेशन सेटिंग्स को गतिशील रूप से चित्र से परिदृश्य लेआउट में बदलना"
+        "दस्तावेज़ में लक्षित शर्तों को व्यवस्थित रूप से बदलना"
       ],
       "option_labels": [
         "A",
@@ -696,19 +696,19 @@
       "question_english": "What is the primary function of the “Find and Replace” tool during document review?",
       "options_english": [
         "To translate entire document text into different foreign languages automatically using web engines",
-        "To replace target terms across a document systematically",
+        "To change entire document page orientation settings dynamically from portrait to landscape layout",
         "To compute complex mathematical sums of all numerical values written inside report paragraphs",
-        "To change entire document page orientation settings dynamically from portrait to landscape layout"
+        "To replace target terms across a document systematically"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Document editing frequently requires updating repeated administrative terminology, officer titles, or reference codes across extensive reports. The primary operational objective of the “Find and Replace” tool is to locate every instance of a designated search term throughout a document and systematically substitute it with specified replacement text. This automated process replaces tedious manual proofreading, eliminates editing oversights, and ensures terminology consistency across official institutional documentation.",
-      "explanation_hindi": "सही उत्तर (b) है। दस्तावेज़ संपादन में अक्सर विस्तृत रिपोर्ट में बार-बार उपयोग होने वाले प्रशासनिक शब्दावली, अधिकारी शीर्षक, या संदर्भ कोड को अपडेट करने की आवश्यकता होती है। “खोजें और बदलें” उपकरण का प्राथमिक कार्य दस्तावेज़ में निर्दिष्ट खोज शब्द के हर उदाहरण को ढूंढना और उसे व्यवस्थित रूप से निर्दिष्ट प्रतिस्थापन पाठ से बदलना है। यह स्वचालित प्रक्रिया थकाऊ मैनुअल प्रूफरीडिंग को प्रतिस्थापित करती है, संपादन में चूक को समाप्त करती है, और आधिकारिक संस्थागत दस्तावेज़ों में शब्दावली की स्थिरता सुनिश्चित करती है।",
+      "explanation_hindi": "सही उत्तर (d) है। दस्तावेज़ संपादन में अक्सर विस्तृत रिपोर्ट में बार-बार उपयोग होने वाले प्रशासनिक शब्दावली, अधिकारी शीर्षक, या संदर्भ कोड को अपडेट करने की आवश्यकता होती है। “खोजें और बदलें” उपकरण का प्राथमिक कार्य दस्तावेज़ में निर्दिष्ट खोज शब्द के हर उदाहरण को ढूंढना और उसे व्यवस्थित रूप से निर्दिष्ट प्रतिस्थापन पाठ से बदलना है। यह स्वचालित प्रक्रिया थकाऊ मैनुअल प्रूफरीडिंग को प्रतिस्थापित करती है, संपादन में चूक को समाप्त करती है, और आधिकारिक संस्थागत दस्तावेज़ों में शब्दावली की स्थिरता सुनिश्चित करती है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
       "key_facts": [
         "खोजें और बदलें उपकरण दस्तावेज़ में लक्षित शब्दों को बदलने के लिए है।",
         "यह मैनुअल प्रूफरीडिंग की आवश्यकता को समाप्त करता है।",
-        "Printed answer key: (B) To replace target terms across a document"
+        "Printed answer key: (D) To replace target terms across a document"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -716,11 +716,11 @@
     {
       "id": "8398fb7a-dd13-42b4-9f9e-f95ef0839ddd",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "78. एक CSV फ़ाइल को स्प्रेडशीट में आयात करने के लिए निम्नलिखित चरणों पर विचार करें:\nI. स्प्रेडशीट एप्लिकेशन खोलें और ओपन या आयात डेटा चुनें\nII. लक्षित .csv टेक्स्ट फ़ाइल ब्राउज़ करें और चुनें\nIII. आयात विज़ार्ड में सीमांकक वर्ण (जैसे, कॉमा या टैब) निर्दिष्ट करें\nIV. डेटा कॉलम प्रकारों की पुष्टि करें और आयातित डेटासेट को वर्कशीट में लोड करें\nनिम्नलिखित में से कौन सा सही अनुक्रम का प्रतिनिधित्व करता है?",
+      "question_hindi": "एक CSV फ़ाइल को स्प्रेडशीट में आयात करने के लिए निम्नलिखित चरणों पर विचार करें:\nI. स्प्रेडशीट एप्लिकेशन खोलें और ओपन या आयात डेटा चुनें\nII. लक्षित .csv टेक्स्ट फ़ाइल ब्राउज़ करें और चुनें\nIII. आयात विज़ार्ड में सीमांकक वर्ण (जैसे, कॉमा या टैब) निर्दिष्ट करें\nIV. डेटा कॉलम प्रकारों की पुष्टि करें और आयातित डेटासेट को वर्कशीट में लोड करें\nनिम्नलिखित में से कौन सा सही अनुक्रम का प्रतिनिधित्व करता है?",
       "options_hindi": [
-        "I, II, III, IV",
-        "II, I, IV, III",
         "III, I, II, IV",
+        "II, I, IV, III",
+        "I, II, III, IV",
         "IV, III, II, I"
       ],
       "option_labels": [
@@ -734,20 +734,20 @@
       "language": "bilingual",
       "question_english": "Consider the following steps for importing a CSV file into a spreadsheet:\nI. Open spreadsheet application and choose Open or Import Data\nII. Browse and select target .csv text file\nIII. Specify delimiter character (e.g., Comma or Tab) in import wizard\nIV. Confirm data column types and load imported dataset into worksheet\nWhich of the following represents the correct sequential order?",
       "options_english": [
-        "I, II, III, IV",
-        "II, I, IV, III",
         "III, I, II, IV",
+        "II, I, IV, III",
+        "I, II, III, IV",
         "IV, III, II, I"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Importing a CSV data file into spreadsheet software involves a precise sequential execution sequence. First, the user opens the spreadsheet application and selects the Open or Import Data command. Second, the user browses file directories and selects the target .csv file. Third, the user specifies the appropriate delimiter character, such as a comma or tab, within the import wizard. Fourth, column data types are verified.",
-      "explanation_hindi": "सही उत्तर (a) है। CSV डेटा फ़ाइल को स्प्रेडशीट सॉफ़्टवेयर में आयात करना एक सटीक अनुक्रमिक निष्पादन अनुक्रम को शामिल करता है। पहले, उपयोगकर्ता स्प्रेडशीट एप्लिकेशन खोलता है और ओपन या आयात डेटा कमांड का चयन करता है। दूसरे, उपयोगकर्ता फ़ाइल निर्देशिकाओं को ब्राउज़ करता है और लक्षित .csv फ़ाइल का चयन करता है। तीसरे, उपयोगकर्ता आयात विज़ार्ड में कॉमा या टैब जैसे उपयुक्त सीमांकक वर्ण निर्दिष्ट करता है। चौथे, कॉलम डेटा प्रकारों की पुष्टि की जाती है।",
+      "explanation_hindi": "सही उत्तर (c) है। CSV डेटा फ़ाइल को स्प्रेडशीट सॉफ़्टवेयर में आयात करना एक सटीक अनुक्रमिक निष्पादन अनुक्रम को शामिल करता है। पहले, उपयोगकर्ता स्प्रेडशीट एप्लिकेशन खोलता है और ओपन या आयात डेटा कमांड का चयन करता है। दूसरे, उपयोगकर्ता फ़ाइल निर्देशिकाओं को ब्राउज़ करता है और लक्षित .csv फ़ाइल का चयन करता है। तीसरे, उपयोगकर्ता आयात विज़ार्ड में कॉमा या टैब जैसे उपयुक्त सीमांकक वर्ण निर्दिष्ट करता है। चौथे, कॉलम डेटा प्रकारों की पुष्टि की जाती है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
       "key_facts": [
         "CSV फ़ाइलों का आयात एक क्रमिक प्रक्रिया है।",
         "उपयोगकर्ता को सीमांकक वर्ण निर्दिष्ट करना आवश्यक है।",
-        "Printed answer key: (A) I, II, III, IV"
+        "Printed answer key: (C) I, II, III, IV"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -757,10 +757,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दो कथन दिए गए हैं: एक को\nअसर्शन (A) के रूप में लेबल किया गया है और दूसरे को\nकारण (R) के रूप में लेबल किया गया है।\n\nसभी आधिकारिक पत्रों, परिपत्रों और प्रशासनिक मेमो में दृश्य स्थिरता और ब्रांडिंग अनुपालन की आवश्यकता होती है। पूर्व-निर्धारित संस्थागत दस्तावेज़ टेम्पलेट्स सभी आधिकारिक पत्रों, परिपत्रों और प्रशासनिक मेमो में पूर्ण स्थिरता सुनिश्चित करते हैं।",
       "options_hindi": [
-        "A और R दोनों सत्य हैं और R सही है",
+        "A और R दोनों गलत हैं",
         "A सत्य है, लेकिन R गलत है",
         "A गलत है, लेकिन R सत्य है",
-        "A और R दोनों गलत हैं"
+        "A और R दोनों सत्य हैं और R सही है"
       ],
       "option_labels": [
         "A",
@@ -773,21 +773,21 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).\n\nDepartmental communication requires visual consistency and branding compliance across all outward correspondence. Pre-configured institutional document templates ensure complete consistency across official letters, circulars, and administrative memos issued by an organization.",
       "options_english": [
-        "Both A and R are true and R is the correct explanation of A.",
+        "Both A and R are false.",
         "A is true, but R is false.",
         "A is false, but R is true.",
-        "Both A and R are false."
+        "Both A and R are true and R is the correct explanation of A."
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "The correct answer is 'Both A and R are true and R is the correct explanation of A.' Departmental communication requires visual consistency and branding compliance across all outward correspondence. Pre-configured institutional document templates ensure complete consistency across official letters, circulars, and administrative memos issued by an organization. Templates preserve preformatted page margins, running headers, footers, official institutional logos, typography, and standard signature blocks. This structural pre-configuration streamlines drafting while guaranteeing visual standardization across organizational communications, validating both statements as correct.",
-      "explanation_hindi": "सही उत्तर (a) है। सभी आधिकारिक पत्रों, परिपत्रों और प्रशासनिक मेमो में दृश्य स्थिरता और ब्रांडिंग अनुपालन की आवश्यकता होती है। पूर्व-निर्धारित संस्थागत दस्तावेज़ टेम्पलेट्स सभी आधिकारिक पत्रों, परिपत्रों और प्रशासनिक मेमो में पूर्ण स्थिरता सुनिश्चित करते हैं। टेम्पलेट्स पूर्व-निर्धारित पृष्ठ सीमाओं, चलती शीर्षकों, पाद लेखों, आधिकारिक संस्थागत लोगो, टाइपोग्राफी और मानक हस्ताक्षर ब्लॉकों को संरक्षित करते हैं। यह संरचनात्मक पूर्व-निर्धारण ड्राफ्टिंग को सरल बनाता है जबकि संगठनात्मक संचार में दृश्य मानकीकरण की गारंटी देता है, दोनों कथनों को सही ठहराता है।",
+      "explanation_hindi": "सही उत्तर (d) है। सभी आधिकारिक पत्रों, परिपत्रों और प्रशासनिक मेमो में दृश्य स्थिरता और ब्रांडिंग अनुपालन की आवश्यकता होती है। पूर्व-निर्धारित संस्थागत दस्तावेज़ टेम्पलेट्स सभी आधिकारिक पत्रों, परिपत्रों और प्रशासनिक मेमो में पूर्ण स्थिरता सुनिश्चित करते हैं। टेम्पलेट्स पूर्व-निर्धारित पृष्ठ सीमाओं, चलती शीर्षकों, पाद लेखों, आधिकारिक संस्थागत लोगो, टाइपोग्राफी और मानक हस्ताक्षर ब्लॉकों को संरक्षित करते हैं। यह संरचनात्मक पूर्व-निर्धारण ड्राफ्टिंग को सरल बनाता है जबकि संगठनात्मक संचार में दृश्य मानकीकरण की गारंटी देता है, दोनों कथनों को सही ठहराता है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
       "key_facts": [
         "Departmental communication requires visual consistency.",
         "Pre-configured templates ensure standardization.",
         "Templates preserve formatting elements like headers and footers.",
-        "Printed answer key: (A) Both A and R are true and R is the correct explanation of A."
+        "Printed answer key: (D) Both A and R are true and R is the correct explanation of A."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

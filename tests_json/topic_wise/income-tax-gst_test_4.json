@@ -10,8 +10,8 @@
       "created_at": "2026-10-20T16:50:00.000+00:00",
       "question_hindi": "यदि आधार से लिंक न होने के कारण किसी कर्मचारी का स्थायी खाता संख्या (PAN) 'निष्क्रिय' (inoperative) हो जाता है, तो नियोक्ता (DDO) द्वारा उसके वेतन पर टीडीएस (TDS) कटौती के संबंध में तत्काल विधिक परिणाम क्या होता है?",
       "options_hindi": [
-        "जब तक पैन लिंक नहीं हो जाता, तब तक टीडीएस बिल्कुल नहीं काटा जाएगा",
         "कर्मचारी को पैन प्रस्तुत न करने वाला माना जाएगा और धारा 206AA के तहत 20% की उच्च टीडीएस दर लागू होगी",
+        "जब तक पैन लिंक नहीं हो जाता, तब तक टीडीएस बिल्कुल नहीं काटा जाएगा",
         "टीडीएस सामान्य दरों पर काटा जाएगा, लेकिन कर्मचारी आयकर रिफंड का दावा करने से वंचित रहेगा",
         "कर्मचारी को आचरण नियमों के तहत तत्काल सेवा से स्वतः निलंबित मान लिया जाएगा"
       ],
@@ -26,18 +26,18 @@
       "language": "bilingual",
       "question_english": "If an employee's Permanent Account Number (PAN) becomes 'inoperative' due to non-linking with Aadhaar, what is the immediate legal consequence regarding TDS deduction on their salary by the employer (DDO)?",
       "options_english": [
-        "TDS will not be deducted at all until the PAN is linked",
         "The employee is deemed to have failed to furnish a PAN, attracting a higher TDS rate of 20% under Section 206AA",
+        "TDS will not be deducted at all until the PAN is linked",
         "TDS is deducted at normal rates, but the employee is barred from claiming an income tax refund",
         "The employee faces immediate deemed suspension from service under Conduct Rules"
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "Under Rule 114AAA(3) of the Income Tax Rules, 1962 and CBDT Circular No. 03/2023 dated March 28, 2023, where a person's PAN has become inoperative due to failure to link it with Aadhaar:\n1. The PAN holder is treated as if they have not furnished or quoted the PAN for all provisions of the Act.\n2. Consequently, under Section 206AA, tax must be deducted at source at a higher rate (i.e. at 20% or the applicable rate, whichever is higher).\n3. Furthermore, no tax refunds will be issued for inoperative PANs, and no interest is payable on refunds under Section 244A for the inoperative period.\nTherefore, the DDO is legally obligated to deduct TDS at the higher rate of 20% under Section 206AA.",
       "explanation_hindi": "आयकर नियम, 1962 के नियम 114AAA(3) और सीबीडीटी (CBDT) परिपत्र संख्या 03/2023 (दिनांक 28 मार्च 2023) के अनुसार, यदि आधार से लिंक न होने के कारण किसी व्यक्ति का पैन 'निष्क्रिय' हो जाता है:\n1. उस व्यक्ति को आयकर अधिनियम के समस्त प्रावधानों के लिए पैन प्रस्तुत न करने वाला (Non-furnishing of PAN) माना जाता है।\n2. परिणामस्वरूप, धारा 206AA के तहत DDO/नियोक्ता द्वारा उसके वेतन पर 20% (या लागू दर, जो भी अधिक हो) की उच्च दंडात्मक दर से टीडीएस काटना अनिवार्य हो जाता है।\n3. इसके अतिरिक्त, निष्क्रिय पैन होने पर आयकर रिफंड जारी नहीं किया जाता और निष्क्रिय अवधि के लिए रिफंड पर ब्याज भी देय नहीं होता है।\nअतः कर्मचारी को पैन न रखने वाला मानकर 20% की उच्च दर से टीडीएस काटा जाएगा।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (B) The employee is deemed to have no PAN, attracting higher TDS (20%).",
+        "Printed answer key: (A) The employee is deemed to have no PAN, attracting higher TDS (20%).",
         "Answer explanation extracted from supplied reference material: attracting higher TDS (20%). When an employee's Permanent Account Number becomes inoperative due to non-linking with Aadhaar, tax law treats the individual as if they failed to furnish a PAN. Consequently, the employer is legally required under Section 206AA to deduct Tax Deducted at Source at the higher statutory penalty rate of twenty percent."
       ],
       "ai_processed": true,
@@ -277,9 +277,9 @@
       "question_hindi": "विद्यालय के वित्तीय प्रशासन में प्रयुक्त होने वाले विभिन्न सांविधिक कर दस्तावेजों और उनके दाखिल करने अथवा जारी करने की आवृत्ति के संदर्भ में, निम्नलिखित में से कौन-सा युग्म गलत सुमेलित है?",
       "options_hindi": [
         "फॉर्म 24Q – वेतन पर टीडीएस का त्रैमासिक विवरण",
-        "फॉर्म 26Q – वेतन के अतिरिक्त अन्य भुगतानों पर टीडीएस का त्रैमासिक विवरण",
+        "फॉर्म 26AS – कटौतीकर्ताओं द्वारा दाखिल किया जाने वाला मासिक रिटर्न",
         "फॉर्म 16 – वेतन से स्रोत पर काटे गए कर का वार्षिक प्रमाण-पत्र",
-        "फॉर्म 26AS – कटौतीकर्ताओं द्वारा दाखिल किया जाने वाला मासिक रिटर्न"
+        "फॉर्म 26Q – वेतन के अतिरिक्त अन्य भुगतानों पर टीडीएस का त्रैमासिक विवरण"
       ],
       "option_labels": [
         "A",
@@ -293,17 +293,17 @@
       "question_english": "With reference to statutory tax documents and their periodicity of filing or issuance in school administration, which of the following pairs is INCORRECTLY matched?",
       "options_english": [
         "Form 24Q – Quarterly statement of TDS on salaries",
-        "Form 26Q – Quarterly statement of TDS on payments other than salaries",
+        "Form 26AS – Monthly return filed by deductors",
         "Form 16 – Annual certificate of tax deducted at source from salary",
-        "Form 26AS – Monthly return filed by deductors"
+        "Form 26Q – Quarterly statement of TDS on payments other than salaries"
       ],
-      "correct_answer": "d",
+      "correct_answer": "b",
       "explanation_english": "Form 26AS is NOT a monthly return filed by deductors; rather, it is an annual consolidated tax credit statement generated dynamically by the Income Tax Department's TRACES portal against an individual's PAN. It reflects all TDS deducted, TCS collected, advance tax, self-assessment tax, and specified financial transactions across the entire financial year. In contrast, Form 24Q and Form 26Q are quarterly statements of TDS required to be filed by deductors (such as DDOs) under Section 200(3), and Form 16 is an annual tax deduction certificate issued to salaried employees under Section 203 by 15th June of the following financial year. Thus, pair D is incorrectly matched.",
       "explanation_hindi": "फॉर्म 26AS कटौतीकर्ताओं (DDO) द्वारा मासिक रूप से दाखिल किया जाने वाला कोई रिटर्न नहीं है, बल्कि यह आयकर विभाग के TRACES पोर्टल द्वारा किसी व्यक्ति के पैन (PAN) पर गतिशील रूप से तैयार किया जाने वाला एक समेकित वार्षिक कर क्रेडिट विवरण (Annual Tax Statement) है। इसमें संबंधित वित्तीय वर्ष के दौरान काटे गए टीडीएस (TDS), टीसीएस (TCS), अग्रिम कर एवं स्व-निर्धारण कर का पूरा ब्योरा स्वतः दर्ज होता रहता है। इसके विपरीत, फॉर्म 24Q (वेतन टीडीएस) एवं फॉर्म 26Q (गैर-वेतन टीडीएस) DDO द्वारा धारा 200(3) के तहत दाखिल की जाने वाली त्रैमासिक विवरणियां हैं, तथा फॉर्म 16 धारा 203 के तहत 15 जून तक जारी किया जाने वाला वार्षिक वेतन टीडीएस प्रमाण-पत्र है। अतः युग्म D गलत है।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (D) Form 26AS - Monthly",
+        "Printed answer key: (B) Form 26AS - Monthly",
         "Answer explanation extracted from supplied reference material: Form 24Q and Form 26Q are filed quarterly by deductors to report salary and non-salary TDS respectively. Form 16 is issued annually as a salary tax certificate. Conversely, Form 26AS is an annual consolidated tax credit statement generated continuously by the tax system rather than being filed monthly by deductors."
       ],
       "ai_processed": true,
@@ -315,8 +315,8 @@
       "question_hindi": "दिल्ली में स्थित एक सरकारी विद्यालय हरियाणा में पंजीकृत एक अधिकृत विक्रेता से प्रयोगशाला उपकरण का क्रय (आदेश) करता है। आपूर्तिकर्ता/विक्रेता द्वारा टैक्स इनवॉइस पर किस प्रकार का वस्तु एवं सेवा कर (GST) लगाया जाना चाहिए?",
       "options_hindi": [
         "CGST + SGST (दिल्ली)",
-        "एकीकृत जीएसटी (IGST)",
         "CGST + SGST (हरियाणा)",
+        "एकीकृत जीएसटी (IGST)",
         "शून्य जीएसटी, क्योंकि शैक्षणिक संस्थानों को वस्तुओं की खरीद पर पूर्ण छूट प्राप्त है"
       ],
       "option_labels": [
@@ -331,17 +331,17 @@
       "question_english": "A government school located in Delhi places an order and procures laboratory equipment from an authorized vendor whose registered place of business is in Haryana. Which type of Goods and Services Tax (GST) must be charged by the supplier on the tax invoice?",
       "options_english": [
         "CGST + SGST (Delhi)",
-        "Integrated GST (IGST)",
         "CGST + SGST (Haryana)",
+        "Integrated GST (IGST)",
         "Nil GST, as educational institutions enjoy blanket exemption on procurement of goods"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "Under Section 7(1) of the Integrated Goods and Services Tax (IGST) Act, 2017:\n1. Where the location of the supplier (Haryana) and the place of supply (Delhi, where goods are delivered to the recipient school) are in two different States/Union Territories, the transaction constitutes an 'Inter-State supply'.\n2. Under Section 5(1) of the IGST Act, 2017, Integrated Goods and Services Tax (IGST) is levied on all inter-state supplies of goods or services.\n3. Note on exemptions: While certain educational services provided by or to educational institutions are exempt under Notification No. 12/2017-Central Tax (Rate), procurement of taxable goods (such as science apparatus/laboratory equipment) does NOT enjoy any blanket exemption. The supplier must charge IGST on the tax invoice.\nTherefore, the correct tax is IGST.",
       "explanation_hindi": "एकीकृत वस्तु एवं सेवा कर (IGST) अधिनियम, 2017 की धारा 7(1) के अनुसार:\n1. जब आपूर्तिकर्ता का स्थान (हरियाणा) और आपूर्ति का स्थान (दिल्ली, जहाँ स्कूल को सामान प्राप्त हुआ) दो भिन्न राज्यों या केंद्र शासित प्रदेशों में हों, तो यह आपूर्ति 'अंतर-राज्यीय आपूर्ति' (Inter-State Supply) कहलाती है।\n2. IGST अधिनियम की धारा 5(1) के तहत, सभी अंतर-राज्यीय आपूर्ति पर केंद्र सरकार द्वारा एकीकृत जीएसटी (IGST) लगाया जाता है।\n3. छूट संबंधी नियम: अधिसूचना संख्या 12/2017-सेंट्रल टैक्स (रेट) के तहत शैक्षणिक संस्थानों द्वारा या उनको दी जाने वाली कुछ विशिष्ट सेवाओं को तो छूट दी गई है, परंतु प्रयोगशाला उपकरण जैसी वस्तुओं की खरीद पर कोई सामान्य छूट नहीं है। अतः विक्रेता को टैक्स इनवॉइस पर आईजीएसटी (IGST) ही लगाना होगा।\nअतः सही उत्तर IGST है।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (B) IGST",
+        "Printed answer key: (C) IGST",
         "Answer explanation extracted from supplied reference material: Supply of laboratory equipment from a seller in Haryana to a recipient school located in Delhi constitutes an inter-state supply under GST law. Under Section 5 of the Integrated Goods and Services Tax Act, all inter-state supplies of goods or services attract Integrated GST, which is collected by the Central Government."
       ],
       "ai_processed": true,
@@ -392,8 +392,8 @@
       "options_hindi": [
         "आईटीएनएस 280 (ITNS 280)",
         "आईटीएनएस 282 (ITNS 282)",
-        "आईटीएनएस 283 (ITNS 283)",
-        "आईटीएनएस 281 (ITNS 281)"
+        "आईटीएनएस 281 (ITNS 281)",
+        "आईटीएनएस 283 (ITNS 283)"
       ],
       "option_labels": [
         "A",
@@ -408,16 +408,16 @@
       "options_english": [
         "ITNS 280",
         "ITNS 282",
-        "ITNS 283",
-        "ITNS 281"
+        "ITNS 281",
+        "ITNS 283"
       ],
-      "correct_answer": "d",
+      "correct_answer": "c",
       "explanation_english": "Challan ITNS 281 is the designated single-copy tax payment voucher under the Online Tax Accounting System (OLTAS) used exclusively for depositing Tax Deducted at Source (TDS) and Tax Collected at Source (TCS) by corporate and non-corporate deductors/DDOs. When making a payment via ITNS 281, the DDO specifies Major Head 0020 (Company Deductees) or 0021 (Non-Company Deductees), the nature of payment (Minor Head 200 for regular deduction, 400 for regular assessment demand), and the relevant section code (e.g., 92B for salary, 94C for contractors). In comparison, Challan ITNS 280 is used for Advance Tax, Self-Assessment Tax, and Regular Assessment Tax paid by taxpayers on their own taxable income.",
       "explanation_hindi": "आयकर विभाग के ओल्टास (OLTAS) प्रणाली के अंतर्गत, 'चालान ITNS 281' विशेष रूप से कटौतीकर्ता द्वारा काटे गए टीडीएस (TDS) और टीसीएस (TCS) की राशि को सरकारी खाते में जमा करने हेतु निर्धारित है। डीडीओ चाहे वेतन (धारा 192) का टीडीएस जमा कर रहे हों या ठेकेदारों (धारा 194C) का, उन्हें चालान ITNS 281 का उपयोग करना होता है। इसमें मेजर हेड 0020 (कंपनियां) या 0021 (गैर-कंपनी), माइनर हेड 200 (नियमित टीडीएस) और कटौती की धारा का चयन किया जाता है। इसके विपरीत, ITNS 280 का उपयोग करदाताओं द्वारा स्वयं के अग्रिम कर (Advance Tax) या स्व-मूल्यांकन कर (Self-Assessment Tax) के भुगतान हेतु किया जाता है।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (D) ITNS 281",
+        "Printed answer key: (C) ITNS 281",
         "Answer explanation extracted from supplied reference material: Challan ITNS 281 is the designated tax payment voucher used for depositing Tax Deducted at Source and Tax Collected at Source into the central government account. Deductors use this challan for both corporate and non-corporate TDS remittances, whether making payments online or through authorized bank branches."
       ],
       "ai_processed": true,
@@ -430,8 +430,8 @@
       "options_hindi": [
         "केवल केंद्रीय जीएसटी (CGST)",
         "केवल एकीकृत जीएसटी (IGST)",
-        "राज्य जीएसटी (SGST) और एकीकृत जीएसटी (IGST)",
-        "केंद्रीय जीएसटी (CGST) और राज्य जीएसटी (SGST) [या UTGST]"
+        "केंद्रीय जीएसटी (CGST) और राज्य जीएसटी (SGST) [या UTGST]",
+        "राज्य जीएसटी (SGST) और एकीकृत जीएसटी (IGST)"
       ],
       "option_labels": [
         "A",
@@ -446,16 +446,16 @@
       "options_english": [
         "Only Central GST (CGST)",
         "Only Integrated GST (IGST)",
-        "State GST (SGST) and Integrated GST (IGST)",
-        "Central GST (CGST) and State GST (SGST) [or UTGST]"
+        "Central GST (CGST) and State GST (SGST) [or UTGST]",
+        "State GST (SGST) and Integrated GST (IGST)"
       ],
-      "correct_answer": "d",
+      "correct_answer": "c",
       "explanation_english": "India adopted a dual GST architecture given its federal constitutional structure, where both the Central and State Governments concurrently levy indirect tax on a common taxable base:\n1. Intra-State Supply: When the location of the supplier and the place of supply are in the same State or Union Territory, the supply is termed intra-state. On such transactions, Central GST (CGST) is levied by the Central Government and State GST (SGST) is levied by the State Government [or Union Territory GST (UTGST) in Union Territories without a legislature], both at equal rates.\n2. Inter-State Supply: When the supplier and place of supply are in different States/UTs, Integrated GST (IGST) is levied by the Centre under the IGST Act, 2017.\nTherefore, on intra-state supplies, CGST and SGST/UTGST are levied simultaneously.",
       "explanation_hindi": "भारत ने अपने संघीय ढांचे के अनुरूप दोहरा जीएसटी (Dual GST) मॉडल अपनाया है, जिसमें केंद्र और राज्य दोनों एक ही कर योग्य आधार पर समवर्ती रूप से कर लगाते हैं:\n1. अंतः-राज्य आपूर्ति (Intra-State Supply): जब आपूर्तिकर्ता का स्थान और आपूर्ति का स्थान एक ही राज्य या केंद्र शासित प्रदेश के भीतर हो, तो इसे अंतः-राज्य आपूर्ति कहते हैं। ऐसी आपूर्ति पर केंद्र सरकार द्वारा 'केंद्रीय जीएसटी' (CGST) और संबंधित राज्य सरकार द्वारा 'राज्य जीएसटी' (SGST) [विधानसभा रहित केंद्र शासित प्रदेशों में UTGST] दोनों समान अनुपात में लगाए जाते हैं।\n2. अंतर-राज्यीय आपूर्ति (Inter-State Supply): जब आपूर्तिकर्ता और आपूर्ति का स्थान अलग-अलग राज्यों में हों, तो केवल एकीकृत जीएसटी (IGST) लगाया जाता है।\nअतः अंतः-राज्य आपूर्ति पर CGST और SGST (या UTGST) का संयोजन लगाया जाता है।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (D) Central GST (CGST) and State GST (SGST)",
+        "Printed answer key: (C) Central GST (CGST) and State GST (SGST)",
         "Answer explanation extracted from supplied reference material: (SGST) Under the dual Goods and Services Tax structure implemented in India, an intra-state supply of goods or services occurs within the boundaries of a single state or union territory. Such transactions attract both Central GST levied by the Union Government and State GST levied by the respective State Government in equal proportion."
       ],
       "ai_processed": true,
@@ -694,9 +694,9 @@
       "created_at": "2026-10-20T16:50:00.000+00:00",
       "question_hindi": "आयकर अधिनियम, 1961 के तहत संक्षिप्त नाम \"TAN\" (टैन) का पूर्ण रूप क्या है?",
       "options_hindi": [
-        "टैक्स डिडक्शन एंड कलेक्शन अकाउंट नंबर",
-        "टैक्स असेसमेंट एंड रजिस्ट्रेशन नंबर",
         "टैक्सपेयर आइडेंटिफिकेशन एंड एलोकेशन नंबर",
+        "टैक्स असेसमेंट एंड रजिस्ट्रेशन नंबर",
+        "टैक्स डिडक्शन एंड कलेक्शन अकाउंट नंबर",
         "टैक्स अलॉटमेंट नंबर"
       ],
       "option_labels": [
@@ -710,18 +710,18 @@
       "language": "bilingual",
       "question_english": "Under the Income Tax Act, 1961, what does the acronym \"TAN\" stand for?",
       "options_english": [
-        "Tax Deduction and Collection Account Number",
-        "Tax Assessment and Registration Number",
         "Taxpayer Identification and Allocation Number",
+        "Tax Assessment and Registration Number",
+        "Tax Deduction and Collection Account Number",
         "Tax Allotment Number"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Under Section 203A of the Income Tax Act, 1961, TAN stands for 'Tax Deduction and Collection Account Number'. It is a unique 10-digit alphanumeric identifier issued by the Income Tax Department to all persons and offices responsible for deducting tax at source (TDS) or collecting tax at source (TCS). Every Drawing and Disbursing Officer (DDO) in a school or government office must obtain a TAN and quote it mandatorily in all TDS challans, quarterly TDS statements (e.g., Form 24Q for salaries), and Form 16 certificates issued to employees.",
       "explanation_hindi": "आयकर अधिनियम, 1961 की धारा 203A के तहत, TAN का पूर्ण रूप 'Tax Deduction and Collection Account Number' (कर कटौती और संग्रह खाता संख्या) है। यह 10 वर्णों (अक्षरों और अंकों) का एक विशिष्ट पहचान कोड है जो आयकर विभाग द्वारा उन सभी व्यक्तियों और कार्यालयों को जारी किया जाता है जो स्रोत पर कर कटौती (TDS) या संग्रह (TCS) के लिए उत्तरदायी हैं। प्रत्येक स्कूल या सरकारी कार्यालय के आहरण एवं संवितरण अधिकारी (DDO) के लिए TAN प्राप्त करना और इसे सभी टीडीएस चालान, त्रैमासिक रिटर्न (जैसे वेतन के लिए Form 24Q) और फॉर्म 16 प्रमाणपत्रों में लिखना अनिवार्य है।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (a) Tax Deduction and Collection Account Number",
+        "Printed answer key: (C) Tax Deduction and Collection Account Number",
         "Answer explanation extracted from supplied reference material: Number TAN stands for Tax Deduction and Collection Account Number. It is a mandatory ten-character alphanumeric identification number issued by the Income Tax Department to government offices, businesses, and entities that are legally required to deduct or collect tax at source on payments under the provisions of the Income Tax Act 1961."
       ],
       "ai_processed": true,
@@ -732,8 +732,8 @@
       "created_at": "2026-10-20T16:50:00.000+00:00",
       "question_hindi": "एक नियमित शिक्षक नवंबर माह में शिक्षा निदेशालय के अधीन सेवा से त्यागपत्र (इस्तीफा) देता है। DDO को इस त्यागपत्र दे चुके कर्मचारी को कानूनी रूप से किस तिथि तक फॉर्म 16 जारी करना आवश्यक है?",
       "options_hindi": [
-        "अगले वित्तीय वर्ष के 15 जून को या उससे पहले",
         "त्यागपत्र और कार्यमुक्ति के आधिकारिक दिन ही तत्काल",
+        "अगले वित्तीय वर्ष के 15 जून को या उससे पहले",
         "त्यागपत्र की प्रभावी तिथि से ठीक तीस दिनों के भीतर",
         "DDO को वर्ष के मध्य में त्यागपत्र देने वाले कर्मचारियों को फॉर्म 16 जारी करने से छूट प्राप्त है"
       ],
@@ -748,18 +748,18 @@
       "language": "bilingual",
       "question_english": "A regular teacher resigns from service under the Directorate of Education in November. By when is the DDO legally required to issue Form 16 to this resigned employee?",
       "options_english": [
-        "On or before 15th June of the following financial year",
         "Immediately on the official day of resignation and discharge",
+        "On or before 15th June of the following financial year",
         "Within exactly thirty days from the effective date of resignation",
         "The DDO is exempt from issuing Form 16 to employees who resign mid-year"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Under Rule 31 of the Income Tax Rules, 1962, the statutory due date for an employer/DDO to issue Form 16 is 15th June of the financial year immediately following the financial year in which tax was deducted.\n\nKey considerations:\n1. Even if an employee resigns, retires, or is discharged midway through the financial year (e.g., in November), the employer can only generate Part A and Part B of Form 16 from TRACES after filing the quarterly TDS statements (Form 24Q), including the annual final quarter return due on 31st May.\n2. Therefore, the legally enforceable statutory deadline for issuing Form 16 remains 15th June of the subsequent financial year.\n3. While the DDO may issue an provisional income and tax deduction statement to assist the employee with their subsequent employer (for Form 12B purposes), the official TRACES-generated Form 16 has the statutory deadline of 15th June.",
       "explanation_hindi": "आयकर नियम, 1962 के नियम 31 के तहत, नियोक्ता/DDO द्वारा फॉर्म 16 जारी करने की वैधानिक अंतिम तिथि उस वित्तीय वर्ष के ठीक बाद आने वाले वित्तीय वर्ष की 15 जून होती है जिसमें कर की कटौती की गई थी।\n\nप्रमुख बिंदु:\n1. भले ही कोई कर्मचारी वित्तीय वर्ष के मध्य में (जैसे नवंबर में) त्यागपत्र दे दे या सेवानिवृत्त हो जाए, नियोक्ता ट्रेसेस (TRACES) पोर्टल से फॉर्म 16 केवल तभी जनरेट कर सकता है जब वह 31 मई तक चौथी तिमाही का टीडीएस रिटर्न (फॉर्म 24Q) दाखिल कर दे।\n2. इसलिए, फॉर्म 16 जारी करने की कानूनी रूप से बाध्यकारी वैधानिक समय सीमा अगले वित्तीय वर्ष की 15 जून ही रहती है।\n3. हालांकि DDO कर्मचारी को उसके नए नियोक्ता के पास फॉर्म 12B भरने के लिए एक अंतरिम आय और कर कटौती विवरण दे सकता है, लेकिन आधिकारिक फॉर्म 16 के लिए वैधानिक समय सीमा 15 जून ही लागू होती है।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (A) By 15th June of the following financial year",
+        "Printed answer key: (B) By 15th June of the following financial year",
         "Answer explanation extracted from supplied reference material: Even if an employee resigns, retires, or leaves service during the financial year, the statutory due date for issuing Form 16 remains June fifteenth of the financial year immediately following the year in which tax was deducted. The employer is obligated to issue this certificate covering the period of service rendered."
       ],
       "ai_processed": true,

@@ -49,8 +49,8 @@
       "question_hindi": "दिल्ली सरकार के एक नए कर्मचारी को राष्ट्रीय पेंशन प्रणाली (NPS) में शामिल (onboard) करने का सही कालानुक्रमिक (chronological) क्रम निम्नलिखित में से कौन-सा है?",
       "options_hindi": [
         "सीआरए (CRA) के माध्यम से प्रान खोलना, पहला अंशदान भेजना, पेंशन फंड मैनेजर का चयन करना, ग्राहक विवरण अपलोड करना।",
-        "वेतन कटौती शुरू करना, पीएओ द्वारा स्वचालित रूप से प्रान जनरेट करना, सीएसआरएफ फॉर्म जमा करना, सीआरए में विवरण अपलोड करना।",
         "डीडीओ (DDO) को सीएसआरएफ (CSRF) जमा करना, पीएओ (PAO) को अग्रेषित करना, सीआरए (CRA) द्वारा प्रान (PRAN) जनरेट करना, और वेतन कटौती शुरू करना।",
+        "वेतन कटौती शुरू करना, पीएओ द्वारा स्वचालित रूप से प्रान जनरेट करना, सीएसआरएफ फॉर्म जमा करना, सीआरए में विवरण अपलोड करना।",
         "ऑनलाइन पेंशन फंड मैनेजर का चयन करना, सीआरए को सीधे सीएसआरएफ जमा करना, प्रान जनरेट करना, और डीडीओ को सूचित करना।"
       ],
       "option_labels": [
@@ -65,17 +65,17 @@
       "question_english": "Which of the following represents the correct chronological sequence of administrative steps for onboarding a newly appointed Delhi Government employee into the National Pension System (NPS)?",
       "options_english": [
         "Opening PRAN through CRA, remitting the first monthly contribution, selecting Pension Fund Manager, uploading subscriber details.",
-        "Commencing monthly salary deductions, automatic generation of PRAN by PAO, submitting CSRF form, uploading details to CRA.",
         "Submitting CSRF form to DDO, forwarding to PAO, PRAN generation by CRA, and commencing statutory monthly salary deduction.",
+        "Commencing monthly salary deductions, automatic generation of PRAN by PAO, submitting CSRF form, uploading details to CRA.",
         "Selecting Pension Fund Manager online, submitting CSRF directly to CRA, PRAN generation, and informing the DDO."
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "The statutory and procedural workflow for onboarding a new government entrant into the NPS architecture follows a defined chronological hierarchy:\n1. The newly appointed government servant completes the Common Subscriber Registration Form (CSRF / Form S1) along with identity, address, and bank proofs, and submits it to the Drawing and Disbursing Officer (DDO) / Head of Office.\n2. The DDO verifies employment details, certifies the application, and forwards it to the designated Pay and Accounts Office (PAO / Nodal Office).\n3. The PAO verifies and uploads subscriber data to the Central Recordkeeping Agency (CRA - Protean / KFintech).\n4. The CRA registers the subscriber and generates the unique 12-digit Permanent Retirement Account Number (PRAN).\n5. Once PRAN is communicated to the DDO/PAO, it is linked to the payroll system, enabling the first and subsequent monthly salary deductions (10% employee contribution + 14% government contribution) to be deducted and remitted.",
       "explanation_hindi": "सरकारी सेवा में नए कर्मचारी को एनपीएस (NPS) में पंजीकृत करने का सही प्रशासनिक एवं कालानुक्रमिक क्रम निम्नलिखित है:\n1. कर्मचारी द्वारा आवश्यक केवाईसी और बैंक विवरण के साथ 'सामान्य ग्राहक पंजीकरण फॉर्म' (CSRF/Form S1) भरकर आहरण एवं संवितरण अधिकारी (DDO) के पास जमा करना।\n2. डीडीओ द्वारा विवरणों का सत्यापन और प्रमाणीकरण करके फॉर्म को संबंधित वेतन एवं लेखा कार्यालय (PAO) को अग्रेषित करना।\n3. पीएओ द्वारा विवरणों को केंद्रीय रिकॉर्डकीपिंग एजेंसी (CRA) के सिस्टम में अपलोड/प्रसारित करना।\n4. सीआरए द्वारा स्थायी सेवानिवृत्ति खाता संख्या (PRAN) उत्पन्न एवं जारी करना।\n5. प्रान प्राप्त होने के उपरांत पे-रोल सिस्टम में प्रान दर्ज कर नियमित मासिक वेतन कटौती (10% कर्मचारी और 14% सरकारी अंशदान) प्रारंभ करना।",
       "topic": "CCS Pension Rules, 2021 and NPS",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (C) Submitting CSRF to DDO, forwarding to PAO, PRAN generation by CRA, and commencing salary deduction.",
+        "Printed answer key: (B) Submitting CSRF to DDO, forwarding to PAO, PRAN generation by CRA, and commencing salary deduction.",
         "Answer explanation extracted from supplied reference material: Onboarding a new employee into the National Pension System follows a structured sequence. The employee submits the filled Common Subscriber Registration Form to the Drawing and Disbursing Officer, who verifies and forwards it to the Pay and Accounts Office. The Central Recordkeeping Agency then generates the PRAN, enabling mandatory monthly salary deductions to commence smoothly."
       ],
       "ai_processed": true,
@@ -126,8 +126,8 @@
       "question_hindi": "सक्रिय सेवा के दौरान कर्मचारी के मासिक वित्तीय अंशदान के संबंध में पुरानी पेंशन योजना (OPS) और राष्ट्रीय पेंशन प्रणाली (NPS) के बीच क्या मूलभूत अंतर है?",
       "options_hindi": [
         "OPS के तहत, सरकारी कर्मचारी पेंशन के लिए मूल वेतन का 10% अंशदान करते हैं, जबकि NPS के तहत वे प्रति माह 14% अंशदान करते हैं।",
-        "OPS के तहत, कर्मचारी द्वारा पेंशन कोष में कोई अनिवार्य अंशदान नहीं किया जाता, जबकि NPS में मासिक वेतन से अनिवार्य कटौती की जाती है।",
         "OPS के तहत, सेवारत कर्मचारियों को पारिवारिक पेंशन कवरेज के लिए मासिक प्रीमियम देना होता है, जबकि NPS में पारिवारिक कवरेज पूरी तरह निःशुल्क है।",
+        "OPS के तहत, कर्मचारी द्वारा पेंशन कोष में कोई अनिवार्य अंशदान नहीं किया जाता, जबकि NPS में मासिक वेतन से अनिवार्य कटौती की जाती है।",
         "OPS के तहत, कर्मचारी अंशदान सीधे शेयर बाजार में निवेश किया जाता है, जबकि NPS के तहत इसे भारत की संचित निधि में रखा जाता है।"
       ],
       "option_labels": [
@@ -142,17 +142,17 @@
       "question_english": "What is the fundamental difference between the Old Pension Scheme (OPS) and the National Pension System (NPS) with respect to an employee's monthly contribution during active service?",
       "options_english": [
         "Under OPS, government servants contribute 10% of Basic Pay towards pension, whereas under NPS, they contribute 14% monthly.",
-        "Under OPS, there is no mandatory contribution to a pension fund by the employee, whereas NPS mandates a monthly salary deduction.",
         "Under OPS, serving employees must pay a monthly premium for family pension coverage, whereas under NPS, family coverage is entirely free.",
+        "Under OPS, there is no mandatory contribution to a pension fund by the employee, whereas NPS mandates a monthly salary deduction.",
         "Under OPS, employee deductions are invested directly into equity markets, whereas under NPS, they are retained in the Consolidated Fund of India."
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "Under the Old Pension Scheme (governed by the CCS (Pension) Rules, 2021, which replaced the 1972 Rules), an employee makes no mandatory monthly contribution towards a pension corpus; pension and family pension are non-contributory defined benefits met from the Consolidated Fund of India (GPF is a separate refundable savings account). In contrast, under Rule 5 of the Central Civil Services (Implementation of National Pension System) Rules, 2021, every Central Government employee covered by NPS (appointed on or after 1 January 2004) contributes 10% of (Basic Pay + Dearness Allowance) every month, matched by a 14% Government contribution under Rule 6. Effective 1 April 2025, NPS-covered Central Government employees may also opt for the Unified Pension Scheme (UPS) within the NPS framework, which retains the 10% employee contribution with an 18.5% total Government contribution.",
-      "explanation_hindi": "सही उत्तर (b) है। पुरानी पेंशन योजना (सीसीएस (पेंशन) नियम, 2021 द्वारा शासित, जिसने 1972 के नियमों का स्थान लिया) गैर-अंशदायी परिभाषित लाभ योजना है, जिसमें कर्मचारी को पेंशन कोष हेतु कोई अनिवार्य मासिक अंशदान नहीं देना होता (GPF केवल एक अलग वापसी-योग्य बचत खाता है)। इसके विपरीत, सीसीएस (एनपीएस का क्रियान्वयन) नियम, 2021 के नियम 5 के तहत 1 जनवरी 2004 को या उसके बाद नियुक्त NPS कर्मचारियों के वेतन (मूल वेतन + महंगाई भत्ता) से 10% अनिवार्य मासिक कटौती की जाती है, जिसमें सरकार नियम 6 के अंतर्गत 14% अंशदान जोड़ती है। 1 अप्रैल 2025 से NPS के अंतर्गत केंद्रीय कर्मचारियों को एकीकृत पेंशन योजना (UPS) चुनने का विकल्प भी दिया गया है, जिसमें 10% कर्मचारी अंशदान यथावत रहता है और कुल सरकारी अंशदान 18.5% होता है।",
+      "explanation_hindi": "सही उत्तर (c) है। पुरानी पेंशन योजना (सीसीएस (पेंशन) नियम, 2021 द्वारा शासित, जिसने 1972 के नियमों का स्थान लिया) गैर-अंशदायी परिभाषित लाभ योजना है, जिसमें कर्मचारी को पेंशन कोष हेतु कोई अनिवार्य मासिक अंशदान नहीं देना होता (GPF केवल एक अलग वापसी-योग्य बचत खाता है)। इसके विपरीत, सीसीएस (एनपीएस का क्रियान्वयन) नियम, 2021 के नियम 5 के तहत 1 जनवरी 2004 को या उसके बाद नियुक्त NPS कर्मचारियों के वेतन (मूल वेतन + महंगाई भत्ता) से 10% अनिवार्य मासिक कटौती की जाती है, जिसमें सरकार नियम 6 के अंतर्गत 14% अंशदान जोड़ती है। 1 अप्रैल 2025 से NPS के अंतर्गत केंद्रीय कर्मचारियों को एकीकृत पेंशन योजना (UPS) चुनने का विकल्प भी दिया गया है, जिसमें 10% कर्मचारी अंशदान यथावत रहता है और कुल सरकारी अंशदान 18.5% होता है।",
       "topic": "CCS Pension Rules, 2021 and NPS",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (B) Under OPS, there is no mandatory contribution to a pension fund by the employee, whereas NPS mandates a monthly salary deduction.",
+        "Printed answer key: (C) Under OPS, there is no mandatory contribution to a pension fund by the employee, whereas NPS mandates a monthly salary deduction.",
         "Under CCS (Implementation of NPS) Rules, 2021: employee contributes 10% and Government 14% of Basic Pay + DA.",
         "Unified Pension Scheme (UPS) option notified effective 1 April 2025 retains 10% employee contribution."
       ],
@@ -164,9 +164,9 @@
       "created_at": "2026-10-20T19:00:00.000+00:00",
       "question_hindi": "केंद्रीय सिविल सेवा (पेंशन) नियम, 2021 के नियम 43 के तहत, 20 वर्ष की अर्हक सेवा पूरी करने के बाद स्वैच्छिक सेवानिवृत्ति (Voluntary Retirement) चाहने वाले सरकारी कर्मचारी को नियुक्ति प्राधिकारी को कितने समय का लिखित नोटिस देना अनिवार्य है?",
       "options_hindi": [
-        "कम से कम एक माह",
-        "कम से कम दो माह",
         "कम से कम तीन माह",
+        "कम से कम दो माह",
+        "कम से कम एक माह",
         "कम से कम छह माह"
       ],
       "option_labels": [
@@ -180,18 +180,18 @@
       "language": "bilingual",
       "question_english": "Under Rule 43 of the Central Civil Services (Pension) Rules, 2021, a government servant seeking voluntary retirement after completing at least 20 years of qualifying service must give a mandatory written notice of what duration to the appointing authority?",
       "options_english": [
-        "At least one month",
-        "At least two months",
         "At least three months",
+        "At least two months",
+        "At least one month",
         "At least six months"
       ],
-      "correct_answer": "c",
+      "correct_answer": "a",
       "explanation_english": "Under Rule 43 of the Central Civil Services (Pension) Rules, 2021 (which corresponds to Rule 48-A of the erstwhile 1972 Rules), a Government servant who has completed twenty years of qualifying service may retire voluntarily from service by giving a notice of not less than three (3) months in writing to the Appointing Authority. The notice must explicitly state the intended date of retirement. The appointing authority can accept the notice, or, where disciplinary proceedings or criminal investigations are pending or contemplated, withhold acceptance. The appointing authority is also empowered to relax the 3-month requirement upon specific request by the government servant, provided no administrative inconvenience or public interest suffers. If the appointing authority does not issue an order of refusal before the expiry of the notice period, the retirement becomes effective automatically on the intended date.",
       "explanation_hindi": "केंद्रीय सिविल सेवा (पेंशन) नियम, 2021 के नियम 43 (पूर्ववर्ती 1972 नियमों के नियम 48-ए के अनुरूप) के अनुसार, कोई भी सरकारी सेवक जिसने कम से कम 20 वर्ष की अर्हक सेवा (Qualifying Service) पूरी कर ली हो, नियुक्ति प्राधिकारी (Appointing Authority) को न्यूनतम तीन (3) महीने का लिखित नोटिस देकर सेवा से स्वैच्छिक सेवानिवृत्ति ले सकता है। इस नोटिस में उस तारीख का स्पष्ट उल्लेख होना चाहिए जिससे सेवानिवृत्ति प्रभावी होनी है। यदि कर्मचारी के विरुद्ध कोई अनुशासनात्मक या सतर्कता जांच लंबित न हो, तो नियुक्ति प्राधिकारी इसे स्वीकार करता है। कर्मचारी के अनुरोध पर सक्षम प्राधिकारी तीन माह के नोटिस की अवधि में छूट (relaxation) भी दे सकता है। यदि नोटिस अवधि की समाप्ति से पहले इसे सक्षम प्राधिकारी द्वारा अस्वीकार नहीं किया जाता है, तो निर्दिष्ट तिथि से स्वैच्छिक सेवानिवृत्ति स्वतः प्रभावी मानी जाती है।",
       "topic": "CCS Pension Rules, 2021 and NPS",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (C) Three months",
+        "Printed answer key: (A) Three months",
         "Answer explanation extracted from supplied reference material: Under Rule 43 of the Central Civil Services (Pension) Rules, 2021, a government servant seeking voluntary retirement after completing twenty years of qualifying service must give a mandatory written notice of at least three months to the appointing authority, clearly specifying the intended date on which voluntary retirement should take effect."
       ],
       "ai_processed": true,
@@ -317,9 +317,9 @@
       "question_hindi": "पेंशन के रूपांतरित (Commuted) हिस्से पर देय महंगाई राहत (Dearness Relief - DR) के संबंध में निम्नलिखित में से कौन-सा कथन सही है?",
       "options_hindi": [
         "महंगाई राहत (DR) केवल घटी हुई (रूपांतरण के बाद शेष शुद्ध) पेंशन पर ही देय होती है।",
-        "महंगाई राहत (DR) मूल, गैर-रूपांतरित (सकल) मूल पेंशन पर देय होती है।",
+        "पेंशन रूपांतरित कराने वाले पेंशनभोगियों के लिए DR की गणना मानक दर के आधे पर की जाती है।",
         "महंगाई राहत 15 वर्ष बाद रूपांतरित हिस्सा बहाल होने तक पूरी तरह से स्थगित रहती है।",
-        "पेंशन रूपांतरित कराने वाले पेंशनभोगियों के लिए DR की गणना मानक दर के आधे पर की जाती है।"
+        "महंगाई राहत (DR) मूल, गैर-रूपांतरित (सकल) मूल पेंशन पर देय होती है।"
       ],
       "option_labels": [
         "A",
@@ -333,17 +333,17 @@
       "question_english": "Which of the following statements is TRUE regarding the Dearness Relief (DR) payable when a pensioner has commuted a portion of their basic pension?",
       "options_english": [
         "DR is payable only on the reduced (net) pension amount.",
-        "DR is payable on the original, uncommuted (gross) basic pension.",
+        "DR is calculated at half the standard rate for pensioners who have commuted their pension.",
         "DR is strictly suspended until the commuted portion is restored after 15 years.",
-        "DR is calculated at half the standard rate for pensioners who have commuted their pension."
+        "DR is payable on the original, uncommuted (gross) basic pension."
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Under Rule 52 of the CCS (Pension) Rules, 2021 and the CCS (Commutation of Pension) Rules, 1981:\n1. **Base for Dearness Relief:** Dearness Relief (DR) is granted to pensioners to compensate for inflation and the rising cost of living. Statutory rules explicitly lay down that Dearness Relief is calculated on the **original, gross uncommuted basic pension**, and NOT on the reduced pension resulting from commutation.\n2. **Computation Formula:**\n   $$\\text{Total Monthly Pension Disbursed} = (\\text{Basic Pension} - \\text{Commuted Value}) + \\text{DR on full Basic Pension} + \\text{Additional Pension (if applicable)}$$\n3. **15-Year Restoration:** Commutation represents a lump-sum advance of up to 40% of the basic pension, which is recovered over 15 years and fully restored thereafter. Because commutation is an advance against basic pay, it does not reduce the pensioner's entitlement to full price neutralization via Dearness Relief.",
       "explanation_hindi": "केंद्रीय सिविल सेवा (पेंशन) नियम, 2021 के नियम 52 तथा CCS (पेंशन का रूपांतरण) नियम, 1981 के अनुसार:\n1. **महंगाई राहत (DR) का आधार:** पेंशनभोगियों को बढ़ती महंगाई से सुरक्षा देने के लिए महंगाई राहत प्रदान की जाती है। नियमों के अनुसार DR की गणना सदैव **मूल, संपूर्ण (सकल) गैर-रूपांतरित मूल पेंशन** पर की जाती है, न कि रूपांतरण के पश्चात घटी हुई शुद्ध पेंशन पर।\n2. **मासिक भुगतान सूत्र:**\n   $$\\text{मासिक पेंशन संवितरण} = (\\text{मूल पेंशन} - \\text{रूपांतरित राशि}) + \\text{पूरी मूल पेंशन पर देय DR}$$\n3. **15 वर्ष बाद बहाली:** पेंशन का रूपांतरण (अधिकतम 40% तक) केवल एकमुश्त अग्रिम आहरण है जिसे 15 वर्षों तक मासिक रूप से काटा जाता है और तत्पश्चात मूल पेंशन पुनः बहाल हो जाती है। चूंकि यह मूल पेंशन का अग्रिम है, अतः जीवन-यापन सूचकांक पर आधारित महंगाई राहत में कोई कटौती नहीं की जाती।",
       "topic": "CCS Pension Rules, 2021 and NPS",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (B) DR is payable on the original, uncommuted (gross) basic pension.",
+        "Printed answer key: (D) DR is payable on the original, uncommuted (gross) basic pension.",
         "Answer explanation extracted from supplied reference material: Dearness Relief granted to pensioners is calculated on the original, uncommuted gross basic pension. Commuting a fraction of basic pension reduces the net monthly pension paid, but it does not diminish the Dearness Relief component, which continues to be computed on the full basic pension rate prior to commutation."
       ],
       "ai_processed": true,
@@ -354,8 +354,8 @@
       "created_at": "2026-10-20T19:00:00.000+00:00",
       "question_hindi": "एक प्रशासनिक परिदृश्य में, सक्रिय टियर-I राष्ट्रीय पेंशन प्रणाली (NPS) खाताधारक एक शिक्षक अपने पूर्व में खोले गए सामान्य भविष्य निधि (GPF) खाते से एक अग्रिम (advance) लेता है। लागू सेवा और पेंशन नियमों के तहत, यहाँ किस मूलभूत नियम का उल्लंघन हुआ है?",
       "options_hindi": [
-        "शिक्षक के लिए नियमों के तहत यह अनिवार्य है कि वह अग्रिम केवल टियर-II खाते से ले, GPF से नहीं।",
         "NPS अभिदाता सामान्य भविष्य निधि (GPF) खाता रखने, अंशदान करने या उससे अग्रिम प्राप्त करने के लिए पूर्णतः अपात्र हैं।",
+        "शिक्षक के लिए नियमों के तहत यह अनिवार्य है कि वह अग्रिम केवल टियर-II खाते से ले, GPF से नहीं।",
         "GPF अग्रिम के लिए अनिवार्य रूप से 10 वर्ष की न्यूनतम नियमित सेवा पूरी होना आवश्यक है, चाहे NPS लागू हो या न हो।",
         "शिक्षक ने PFRDA नियामक बोर्ड से अनिवार्य पूर्व प्रशासनिक अनुमति प्राप्त नहीं की थी।"
       ],
@@ -370,18 +370,18 @@
       "language": "bilingual",
       "question_english": "In an administrative scenario, a teacher who holds an active Tier-I National Pension System (NPS) account takes a temporary advance from a General Provident Fund (GPF) account opened during earlier temporary service. Under the applicable service and pension rules, which fundamental provision is violated?",
       "options_english": [
-        "The teacher is required by statutory rules to draw an advance solely from the Tier-II account, not from GPF.",
         "NPS subscribers are entirely ineligible to subscribe to, maintain, or draw advances from GPF accounts.",
+        "The teacher is required by statutory rules to draw an advance solely from the Tier-II account, not from GPF.",
         "GPF advances strictly mandate a minimum of 10 completed years of regular service, irrespective of NPS coverage.",
         "The teacher failed to obtain mandatory prior statutory sanction from the PFRDA regulatory board."
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "Central Government employees appointed on or after January 1, 2004 are mandatorily covered under the National Pension System (NPS) regulated by PFRDA and the Central Civil Services (Implementation of National Pension System) Rules, 2021. Under Rule 4 of the General Provident Fund (Central Services) Rules, 1960, eligibility to subscribe to GPF is strictly restricted to government servants appointed on or before December 31, 2003. Employees covered under NPS are completely debarred and ineligible to open, maintain, or contribute to a GPF account. Consequently, obtaining or operating a GPF advance by an NPS subscriber is legally impermissible and constitutes a violation of statutory pension eligibility framework. Any erroneous opening of GPF for an NPS employee requires immediate closure and transfer/adjustment of funds as per Department of Expenditure guidelines.",
       "explanation_hindi": "1 जनवरी 2004 को या उसके पश्चात नियुक्त केंद्र सरकार के सभी कर्मचारी अनिवार्य रूप से राष्ट्रीय पेंशन प्रणाली (NPS) के अंतर्गत आते हैं, जो PFRDA तथा केंद्रीय सिविल सेवा (राष्ट्रीय पेंशन प्रणाली का क्रियान्वयन) नियम, 2021 द्वारा शासित है। सामान्य भविष्य निधि (केंद्रीय सेवाएं) नियम, 1960 (GPF Rules, 1960) के नियम 4 के अनुसार, GPF की सदस्यता केवल 31 दिसंबर 2003 को या उससे पूर्व नियुक्त सरकारी कर्मचारियों तक ही सीमित है। NPS के अंतर्गत आने वाले कर्मचारी GPF खाता खोलने, बनाए रखने, अंशदान करने या GPF से अग्रिम/आहरण प्राप्त करने के लिए पूर्णतः अपात्र हैं। अतः किसी NPS अंशदाता द्वारा GPF खाता संचालित करना या अग्रिम लेना वैधानिक नियमों का प्रत्यक्ष उल्लंघन है।",
       "topic": "CCS Pension Rules, 2021 and NPS",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (B) NPS subscribers are entirely ineligible for GPF accounts or advances.",
+        "Printed answer key: (A) NPS subscribers are entirely ineligible for GPF accounts or advances.",
         "Answer explanation extracted from supplied reference material: GPF accounts or advances. Employees recruited on or after January 1, 2004 are governed by the National Pension System and are strictly ineligible to maintain General Provident Fund accounts or apply for GPF advances. Possessing or operating a GPF account while covered under NPS violates core pension applicability rules established by government guidelines."
       ],
       "ai_processed": true,
@@ -393,9 +393,9 @@
       "question_hindi": "एक प्रशिक्षित स्नातक शिक्षक (TGT) को अनुशासनात्मक जांच के दौरान छह महीने के लिए निलंबित रखा गया, जिस दौरान उन्हें केवल निर्वाह भत्ता (Subsistence Allowance) प्राप्त हुआ। दोषमुक्त किए बिना पुनः बहाली पर, सक्षम प्राधिकारी ने उस अवधि को 'गैर-कर्तव्य' (Non-duty) मानने का आदेश दिया। इस अवधि के NPS अंशदान का क्या होगा?",
       "options_hindi": [
         "सरकार पूर्वव्यापी प्रभाव से अपने 14% नियोक्ता अंशदान को प्रान (PRAN) में जमा करेगी, जबकि शिक्षक को अंशदान से पूर्ण छूट दी जाएगी।",
-        "आहरण एवं संवितरण अधिकारी (DDO) को प्राप्त निर्वाह भत्ते से 10% कटौती करके उसे टियर I में जमा करना आवश्यक है।",
+        "निर्वाह भत्ते से कोई NPS कटौती नहीं की जाती है, तथा गैर-कर्तव्य अवधि के लिए किसी भी पक्ष द्वारा कोई पूर्वव्यापी अंशदान देय नहीं होता है।",
         "बहाली पर प्रान खाते को सक्रिय रखने के लिए कर्मचारी को 24% (कर्मचारी और नियोक्ता दोनों का हिस्सा) जमा करना अनिवार्य होगा।",
-        "निर्वाह भत्ते से कोई NPS कटौती नहीं की जाती है, तथा गैर-कर्तव्य अवधि के लिए किसी भी पक्ष द्वारा कोई पूर्वव्यापी अंशदान देय नहीं होता है।"
+        "आहरण एवं संवितरण अधिकारी (DDO) को प्राप्त निर्वाह भत्ते से 10% कटौती करके उसे टियर I में जमा करना आवश्यक है।"
       ],
       "option_labels": [
         "A",
@@ -409,17 +409,17 @@
       "question_english": "A Trained Graduate Teacher (TGT) was placed under suspension for six months pending a disciplinary inquiry, receiving only a subsistence allowance under FR 53. Upon reinstatement without exoneration, the competent authority ordered that the suspension period be treated as 'non-duty'. What happens to the NPS contributions for this six-month period?",
       "options_english": [
         "The government retrospectively deposits the full 14% employer share into the PRAN, while exempting the teacher from contributing.",
-        "The DDO is required to deduct 10% from the monthly subsistence allowance drawn and remit it to Tier I.",
+        "No NPS deductions are made from the subsistence allowance, and the non-duty period entails no retrospective contribution from either side.",
         "The employee must deposit a combined 24% covering both employee and employer shares to keep the PRAN active.",
-        "No NPS deductions are made from the subsistence allowance, and the non-duty period entails no retrospective contribution from either side."
+        "The DDO is required to deduct 10% from the monthly subsistence allowance drawn and remit it to Tier I."
       ],
-      "correct_answer": "d",
+      "correct_answer": "b",
       "explanation_english": "The treatment of NPS contributions during suspension and subsequent reinstatement is regulated under Rules 5 and 6 of the CCS (Implementation of NPS) Rules, 2021, read with Fundamental Rules (FR) 53 and 54.\n\nStatutory Principles:\n1. No Deduction from Subsistence Allowance: Under FR 53, a suspended government servant receives a subsistence allowance, not salary. Rule 5 explicitly provides that no contribution towards NPS Tier I shall be deducted from the subsistence allowance paid to an employee under suspension.\n2. Consequence of 'Non-Duty' Order: When the suspension period is treated as 'non-duty' (or dies non / leave without pay) upon reinstatement without complete exoneration under FR 54, the employee does not earn pay and allowances for that period. Because no salary accrues, no employee contribution is due or recoverable retrospectively.\n3. Employer Matching Linked to Employee Share: Under Rule 6, the government's 14% matching contribution is contingent upon the accrual and deduction of the employee's contribution from salary. Since no salary was earned and the period does not count as duty, the government does not deposit any employer contribution into the PRAN for that duration.\n4. Contrasting Scenario (Exoneration): Only if the suspension is regularized as 'duty' with full pay and allowances under FR 54(2) will the arrears of salary be drawn, the employee's 10% contribution deducted retrospectively, and the government's 14% share credited with interest.",
       "explanation_hindi": "निलंबन और उसके बाद बहाली के दौरान NPS अंशदान का उपचार सीसीएस (NPS का क्रियान्वयन) नियम, 2021 के नियम 5 और 6 तथा मूलभूत नियम (FR) 53 और 54 द्वारा शासित होता है।\n\nसांविधिक नियम एवं सिद्धांत:\n1. निर्वाह भत्ते से कटौती नहीं: FR 53 के तहत निलंबित कर्मचारी को वेतन नहीं बल्कि निर्वाह भत्ता (Subsistence Allowance) मिलता है। नियम 5 स्पष्ट करता है कि निलंबन के दौरान दिए जाने वाले निर्वाह भत्ते से NPS टियर I के लिए कोई कटौती नहीं की जाएगी।\n2. 'गैर-कर्तव्य' (Non-duty) का प्रभाव: जब निलंबन अवधि को बिना दोषमुक्ति के FR 54 के तहत 'गैर-कर्तव्य' (Non-duty / Dies-non) माना जाता है, तो कर्मचारी उस अवधि के लिए वेतन और भत्तों का हकदार नहीं होता है। जब वेतन ही देय नहीं है, तो कर्मचारी से किसी पूर्वव्यापी NPS अंशदान की वसूली का प्रश्न ही नहीं उठता।\n3. सरकारी अंशदान की स्थिति: नियम 6 के तहत 14% सरकारी अंशदान केवल तभी देय होता है जब कर्मचारी का वेतन देय हो और उसमें से कटौती की गई हो। गैर-कर्तव्य अवधि के लिए सरकार द्वारा भी कोई अंशदान प्रान (PRAN) में जमा नहीं किया जाता।\n4. पूर्ण दोषमुक्ति की स्थिति: यदि कर्मचारी को पूर्णतः दोषमुक्त कर दिया जाता और अवधि को FR 54(2) के तहत 'ड्यूटी' माना जाता, तो पूरा वेतन एरियर बनता, जिसमें से 10% कर्मचारी अंशदान और 14% सरकारी अंशदान ब्याज सहित प्रान में जमा किया जाता।",
       "topic": "CCS Pension Rules, 2021 and NPS",
       "difficulty": "hard",
       "key_facts": [
-        "Printed answer key: (D) No NPS deductions are made from subsistence allowance, and non-duty periods require no retrospective contribution.",
+        "Printed answer key: (B) No NPS deductions are made from subsistence allowance, and non-duty periods require no retrospective contribution.",
         "Answer explanation extracted from supplied reference material: During suspension, an employee receives a subsistence allowance, from which no National Pension System contributions are deducted. When the suspension period is subsequently treated as non-duty upon reinstatement, no retrospective NPS contributions are recovered from the employee, nor does the government deposit matching contributions into the PRAN for that non-duty duration."
       ],
       "ai_processed": true,
@@ -469,8 +469,8 @@
       "question_hindi": "पुरानी पेंशन योजना (OPS / CCS Pension Rules) के अंतर्गत पेंशन की गणना हेतु कुल अर्हक सेवा (Qualifying Service) निकालते समय वर्ष के किसी अंश (Fraction of a year) को किस प्रकार माना जाता है?",
       "options_hindi": [
         "पूरे एक कैलेंडर वर्ष से कम की किसी भी आंशिक सेवा अवधि को पूरी तरह नजरअंदाज कर दिया जाता है।",
-        "छह महीने या उससे अधिक के अंश को पूरा एक वर्ष माना जाता है, जबकि छह महीने से कम को छोड़ दिया जाता है।",
         "तीन महीने या उससे अधिक के अंश को पूर्ण छह-माही अवधि (अर्ध-वर्ष) मान लिया जाता है।",
+        "छह महीने या उससे अधिक के अंश को पूरा एक वर्ष माना जाता है, जबकि छह महीने से कम को छोड़ दिया जाता है।",
         "अर्हक सेवा की गणना छह-माही इकाइयों में पूर्णांकित किए बिना केवल दिनों में सटीक रूप से की जाती है।"
       ],
       "option_labels": [
@@ -485,17 +485,17 @@
       "question_english": "For calculating pension under the Old Pension Scheme (CCS Pension Rules), how is a fraction of a year treated in computing total qualifying service?",
       "options_english": [
         "Any fractional period of service less than a full calendar year is completely ignored.",
-        "A fraction of six months and above is rounded off to a full year, while less than six months is disregarded.",
         "A fraction of three months and above is treated as a completed six-monthly period (one-half year).",
+        "A fraction of six months and above is rounded off to a full year, while less than six months is disregarded.",
         "Qualifying service is computed precisely in calendar days without any rounding to six-monthly units."
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "Under Rule 35 and Rule 44 of the Central Civil Services (Pension) Rules, 2021 (corresponding to Rule 49(3) of the CCS Pension Rules, 1972), qualifying service is calculated in terms of completed six-monthly periods (half-years). In calculating the length of qualifying service, a fraction of a year equal to three months and above is rounded off and treated as a completed six-monthly period, whereas a fraction of less than three months is completely ignored. For instance, if an employee has completed 9 years, 9 months, and 10 days of service, the 9 months and 10 days fraction contains one completed 6-month period and a remainder of 3 months and 10 days (which exceeds 3 months), so the service is rounded up to 10 completed years (20 half-yearly periods), thereby meeting the 10-year threshold required for pension eligibility. This rounding-off provision ensures substantial administrative justice to employees on the verge of qualifying milestones. In the Bhavishya portal and Service Book verification, the Head of Office (HOO) and DDO must meticulously compute completed half-yearly units to ensure accurate pension entitlement and avoid audit objections.",
       "explanation_hindi": "केंद्रीय सिविल सेवा (पेंशन) नियम, 2021 के नियम 35 तथा नियम 44 (पूर्ववर्ती 1972 नियमों के नियम 49(3)) के अनुसार, अर्हक सेवा (Qualifying Service) की गणना पूर्ण छह-माही अवधियों (छमाही / Half-yearly periods) में की जाती है। वर्ष के किसी अंश का निर्धारण करते समय यह वैधानिक नियम है कि तीन माह या उससे अधिक के अंश को एक पूर्ण छह-माही अवधि (अर्ध-वर्ष) मान लिया जाता है, जबकि तीन माह से कम के अंश को पूरी तरह छोड़ दिया जाता है। उदाहरण के लिए, यदि किसी कर्मचारी की कुल सेवा 9 वर्ष 9 माह और 10 दिन है, तो 9 माह 10 दिन में एक 6 माह की अवधि तथा शेष 3 माह 10 दिन (जो 3 माह से अधिक है) शामिल हैं, अतः इसे 10 पूर्ण वर्ष (20 छमाही अवधियां) मान लिया जाएगा। इससे कर्मचारी न्यूनतम 10 वर्ष की अर्हक सेवा पूर्ण कर पेंशन का पात्र बन जाता है। कार्यालय प्रमुख (HOO) और DDO को 'भविष्य' (Bhavishya) पोर्टल और सेवा पुस्तिका में छमाही अवधियों का सही अंकन करना चाहिए ताकि पेंशनभोगी को नियमों के अनुसार उचित लाभ मिल सके।",
       "topic": "CCS Pension Rules, 2021 and NPS",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (C) A fraction of three months and above is treated as a completed one-half year (six months).",
+        "Printed answer key: (B) A fraction of three months and above is treated as a completed one-half year (six months).",
         "Answer explanation extracted from supplied reference material: For computing qualifying service under the Old Pension Scheme, service is calculated in six-monthly completed periods. In treating fractions of a year, a fraction of three months or more is rounded off and counted as a completed six-month period, whereas any fraction of service under three months is completely ignored in computations."
       ],
       "ai_processed": true,

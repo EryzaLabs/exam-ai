@@ -10,8 +10,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "डिजिटल सार्वजनिक अवसंरचना और सॉफ़्टवेयर एकीकरण के संदर्भ में 'API' का क्या अर्थ है?",
       "options_hindi": [
-        "अनुप्रयोग प्रोग्रामिंग इंटरफ़ेस",
         "स्वचालित प्रक्रिया एकीकरण",
+        "अनुप्रयोग प्रोग्रामिंग इंटरफ़ेस",
         "उन्नत सार्वजनिक अवसंरचना",
         "प्रशासनिक कार्यक्रम इंटरफ़ेस"
       ],
@@ -26,21 +26,21 @@
       "language": "bilingual",
       "question_english": "What does ‘API’ stand for in the context of Digital Public Infrastructure and software integration?",
       "options_english": [
-        "Application Programming Interface",
         "Automated Process Integration",
+        "Application Programming Interface",
         "Advanced Public Infrastructure",
         "Administrative Program Interface"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "API stands for Application Programming Interface in software engineering and digital public infrastructure. It consists of a set of standardized protocols, routines, and tools that allow different software applications to communicate and exchange data seamlessly. Open APIs enable third-party developers to integrate core public utility services, such as identity verification and payment gateways, into new mobile and web applications efficiently.",
-      "explanation_hindi": "सही उत्तर (a) है। API का अर्थ अनुप्रयोग प्रोग्रामिंग इंटरफ़ेस है, जो सॉफ़्टवेयर इंजीनियरिंग और डिजिटल सार्वजनिक अवसंरचना में महत्वपूर्ण है। यह मानकीकृत प्रोटोकॉल, प्रक्रियाओं और उपकरणों का एक सेट है जो विभिन्न सॉफ़्टवेयर अनुप्रयोगों को संवाद करने और डेटा का आदान-प्रदान करने की अनुमति देता है। ओपन API तीसरे पक्ष के डेवलपर्स को पहचान सत्यापन और भुगतान गेटवे जैसी सार्वजनिक उपयोगिता सेवाओं को नए मोबाइल और वेब अनुप्रयोगों में प्रभावी ढंग से एकीकृत करने में सक्षम बनाता है।",
+      "explanation_hindi": "सही उत्तर (b) है। API का अर्थ अनुप्रयोग प्रोग्रामिंग इंटरफ़ेस है, जो सॉफ़्टवेयर इंजीनियरिंग और डिजिटल सार्वजनिक अवसंरचना में महत्वपूर्ण है। यह मानकीकृत प्रोटोकॉल, प्रक्रियाओं और उपकरणों का एक सेट है जो विभिन्न सॉफ़्टवेयर अनुप्रयोगों को संवाद करने और डेटा का आदान-प्रदान करने की अनुमति देता है। ओपन API तीसरे पक्ष के डेवलपर्स को पहचान सत्यापन और भुगतान गेटवे जैसी सार्वजनिक उपयोगिता सेवाओं को नए मोबाइल और वेब अनुप्रयोगों में प्रभावी ढंग से एकीकृत करने में सक्षम बनाता है।",
       "topic": "Digital India, Citizen-Centric E-Governance",
       "difficulty": "easy",
       "key_facts": [
         "API का अर्थ अनुप्रयोग प्रोग्रामिंग इंटरफ़ेस है।",
         "यह विभिन्न सॉफ़्टवेयर अनुप्रयोगों के बीच डेटा का आदान-प्रदान करने की अनुमति देता है।",
         "ओपन API तीसरे पक्ष के डेवलपर्स को सेवाओं को एकीकृत करने में मदद करता है।",
-        "Printed answer key: (A) Application Programming Interface"
+        "Printed answer key: (B) Application Programming Interface"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -48,11 +48,11 @@
     {
       "id": "52949368-0fd8-4e2e-a568-0cbd2ec35717",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "48. निम्नलिखित चरणों पर विचार करें जो आमतौर पर\ne-KYC प्रमाणीकरण की प्रक्रिया में होते हैं:\nI. उपयोगकर्ता सेवा का अनुरोध करता है और\nअनुरोध करने वाली संस्था को आधार संख्या प्रदान करता है।\nII. अनुरोध करने वाली संस्था बायोमेट्रिक डेटा कैप्चर करती है या\nUIDAI डेटाबेस को OTP अनुरोध भेजती है।\nIII. UIDAI उपयोगकर्ता विवरणों को केंद्रीय पहचान\nभंडार के खिलाफ प्रमाणीकरण करता है।\nIV. UIDAI सत्यापित जनसांख्यिकीय/बायोमेट्रिक\nपुष्टि के साथ डिजिटल रूप से हस्ताक्षरित प्रतिक्रिया लौटाता है।\nनिम्नलिखित में से कौन सा सही तार्किक अनुक्रम का प्रतिनिधित्व करता है?",
+      "question_hindi": "निम्नलिखित चरणों पर विचार करें जो आमतौर पर\ne-KYC प्रमाणीकरण की प्रक्रिया में होते हैं:\nI. उपयोगकर्ता सेवा का अनुरोध करता है और\nअनुरोध करने वाली संस्था को आधार संख्या प्रदान करता है।\nII. अनुरोध करने वाली संस्था बायोमेट्रिक डेटा कैप्चर करती है या\nUIDAI डेटाबेस को OTP अनुरोध भेजती है।\nIII. UIDAI उपयोगकर्ता विवरणों को केंद्रीय पहचान\nभंडार के खिलाफ प्रमाणीकरण करता है।\nIV. UIDAI सत्यापित जनसांख्यिकीय/बायोमेट्रिक\nपुष्टि के साथ डिजिटल रूप से हस्ताक्षरित प्रतिक्रिया लौटाता है।\nनिम्नलिखित में से कौन सा सही तार्किक अनुक्रम का प्रतिनिधित्व करता है?",
       "options_hindi": [
-        "I - II - III - IV",
-        "II - I - IV - III",
         "III - I - II - IV",
+        "II - I - IV - III",
+        "I - II - III - IV",
         "I - III - II - IV"
       ],
       "option_labels": [
@@ -66,21 +66,21 @@
       "language": "bilingual",
       "question_english": "Consider the following steps in the typical process of e-KYC validation via Aadhaar:\nI. User requests service and provides Aadhaar number to the requesting entity.\nII. Requesting entity captures biometric or sends OTP request to UIDAI database.\nIII. UIDAI authenticates user details against central identity repository.\nIV. UIDAI returns digitally signed response containing verified demographic/biometric confirmation.\nWhich of the following represents the correct logical sequence?",
       "options_english": [
-        "I - II - III - IV",
-        "II - I - IV - III",
         "III - I - II - IV",
+        "II - I - IV - III",
+        "I - II - III - IV",
         "I - III - II - IV"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "The Aadhaar-based e-KYC validation process follows a logical sequential workflow. First, the user requests a service and provides their Aadhaar number to the requesting service entity. Second, the entity captures biometric data or requests an OTP from the central database. Third, the UIDAI database authenticates the user details against central identity repositories. Finally, UIDAI transmits a digitally signed response confirming verified demographic or biometric identity.",
-      "explanation_hindi": "सही उत्तर (a) है। आधार आधारित e-KYC प्रमाणीकरण प्रक्रिया एक तार्किक अनुक्रमिक कार्यप्रवाह का पालन करती है। पहले, उपयोगकर्ता सेवा का अनुरोध करता है और अनुरोध करने वाली सेवा संस्था को अपनी आधार संख्या प्रदान करता है। दूसरे, संस्था बायोमेट्रिक डेटा कैप्चर करती है या केंद्रीय डेटाबेस से OTP का अनुरोध करती है। तीसरे, UIDAI डेटाबेस उपयोगकर्ता विवरणों को केंद्रीय पहचान भंडार के खिलाफ प्रमाणीकरण करता है। अंततः, UIDAI सत्यापित जनसांख्यिकीय या बायोमेट्रिक पहचान की पुष्टि करने वाली डिजिटल रूप से हस्ताक्षरित प्रतिक्रिया भेजता है।",
+      "explanation_hindi": "सही उत्तर (c) है। आधार आधारित e-KYC प्रमाणीकरण प्रक्रिया एक तार्किक अनुक्रमिक कार्यप्रवाह का पालन करती है। पहले, उपयोगकर्ता सेवा का अनुरोध करता है और अनुरोध करने वाली सेवा संस्था को अपनी आधार संख्या प्रदान करता है। दूसरे, संस्था बायोमेट्रिक डेटा कैप्चर करती है या केंद्रीय डेटाबेस से OTP का अनुरोध करती है। तीसरे, UIDAI डेटाबेस उपयोगकर्ता विवरणों को केंद्रीय पहचान भंडार के खिलाफ प्रमाणीकरण करता है। अंततः, UIDAI सत्यापित जनसांख्यिकीय या बायोमेट्रिक पहचान की पुष्टि करने वाली डिजिटल रूप से हस्ताक्षरित प्रतिक्रिया भेजता है।",
       "topic": "Digital India, Citizen-Centric E-Governance",
       "difficulty": "medium",
       "key_facts": [
         "e-KYC is a process for verifying identity using Aadhaar.",
         "UIDAI stands for Unique Identification Authority of India.",
         "The process includes biometric data capture and OTP verification.",
-        "Printed answer key: (A) I - II - III - IV"
+        "Printed answer key: (C) I - II - III - IV"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -129,10 +129,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "डिजी लॉकर के माध्यम से जारी प्रमाण पत्र प्राप्त करने में शामिल निम्नलिखित चरणों के क्रम पर विचार करें:\nI. नागरिक आधार/मोबाइल सत्यापन का उपयोग करके डिजी लॉकर खाते में लॉगिन करता है।\nII. नागरिक जारी करने वाली प्राधिकरण (जैसे, राज्य शिक्षा बोर्ड) और संबंधित दस्तावेज़ प्रकार का चयन करता है।\nIII. नागरिक आवश्यक खोज विवरण प्रदान करता है (जैसे, रोल नंबर, पासिंग वर्ष)।\nIV. प्रणाली जारीकर्ता डेटाबेस से URI लाती है और प्रामाणिक डिजिटल दस्तावेज़ को उपयोगकर्ता प्रोफ़ाइल से जोड़ती है।\nनिम्नलिखित में से कौन सा सही तार्किक क्रम दर्शाता है?",
       "options_hindi": [
-        "I - II - III - IV",
+        "IV - I - II - III",
         "II - I - IV - III",
         "I - III - II - IV",
-        "IV - I - II - III"
+        "I - II - III - IV"
       ],
       "option_labels": [
         "A",
@@ -145,20 +145,20 @@
       "language": "bilingual",
       "question_english": "Consider the following sequence of steps involved in obtaining an issued certificate via DigiLocker:\nI. Citizen creates/logs into DigiLocker account using Aadhaar/Mobile verification.\nII. Citizen selects the issuing authority (e.g., State Board of Education) and relevant document type.\nIII. Citizen provides required search details (e.g., Roll Number, Passing Year).\nIV. System fetches URI from issuer database and links authentic digital document to user profile.\nWhich of the following represents the correct logical sequence?",
       "options_english": [
-        "I - II - III - IV",
+        "IV - I - II - III",
         "II - I - IV - III",
         "I - III - II - IV",
-        "IV - I - II - III"
+        "I - II - III - IV"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Retrieving an authentic document through DigiLocker follows a structured digital workflow. First, the citizen logs into their DigiLocker account using verified Aadhaar or mobile verification. Next, the citizen selects the issuing authority and the type of document they need. After providing the necessary search details, the system fetches the URI from the issuer's database and links the authentic digital document to the user's profile. This sequence ensures a smooth and efficient process for obtaining digital certificates.",
-      "explanation_hindi": "सही उत्तर (a) है। डिजी लॉकर के माध्यम से प्रामाणिक दस्तावेज़ प्राप्त करने की प्रक्रिया एक संरचित डिजिटल कार्यप्रवाह का पालन करती है। सबसे पहले, नागरिक सत्यापित आधार या मोबाइल सत्यापन का उपयोग करके अपने डिजी लॉकर खाते में लॉगिन करता है। इसके बाद, नागरिक जारी करने वाली प्राधिकरण और आवश्यक दस्तावेज़ के प्रकार का चयन करता है। आवश्यक खोज विवरण प्रदान करने के बाद, प्रणाली जारीकर्ता के डेटाबेस से URI लाती है और प्रामाणिक डिजिटल दस्तावेज़ को उपयोगकर्ता प्रोफ़ाइल से जोड़ती है। यह क्रम डिजिटल प्रमाण पत्र प्राप्त करने की प्रक्रिया को सुगम और प्रभावी बनाता है।",
+      "explanation_hindi": "सही उत्तर (d) है। डिजी लॉकर के माध्यम से प्रामाणिक दस्तावेज़ प्राप्त करने की प्रक्रिया एक संरचित डिजिटल कार्यप्रवाह का पालन करती है। सबसे पहले, नागरिक सत्यापित आधार या मोबाइल सत्यापन का उपयोग करके अपने डिजी लॉकर खाते में लॉगिन करता है। इसके बाद, नागरिक जारी करने वाली प्राधिकरण और आवश्यक दस्तावेज़ के प्रकार का चयन करता है। आवश्यक खोज विवरण प्रदान करने के बाद, प्रणाली जारीकर्ता के डेटाबेस से URI लाती है और प्रामाणिक डिजिटल दस्तावेज़ को उपयोगकर्ता प्रोफ़ाइल से जोड़ती है। यह क्रम डिजिटल प्रमाण पत्र प्राप्त करने की प्रक्रिया को सुगम और प्रभावी बनाता है।",
       "topic": "Digital India, Citizen-Centric E-Governance",
       "difficulty": "medium",
       "key_facts": [
         "DigiLocker allows citizens to access and store digital documents securely.",
         "The process involves verification, selection, and linking of documents.",
-        "Printed answer key: (A) I - II - III - IV"
+        "Printed answer key: (D) I - II - III - IV"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -166,10 +166,10 @@
     {
       "id": "e8ea02d8-5bc8-480d-a5c9-8c371925872f",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "78. निम्नलिखित प्रमुख डिजिटल इंडिया पहलों पर विचार करें:\nI. भौतिक ऑप्टिकल फाइबर नेटवर्क का निर्माण (भारतनेट)\nII. डिजिटल पहचान ढांचे का निर्माण (आधार)\nIII. भुगतान इंटरफेस का एकीकरण (यूपीआई)\nIV. एकीकृत नागरिक सेवा ऐप का शुभारंभ (उमंग)\nनिम्नलिखित में से कौन सा सही अनुक्रम दर्शाता है जो बुनियादी ढांचे से अनुप्रयोग तक के लॉन्चिंग फोकस क्षेत्र के अनुसार है?",
+      "question_hindi": "निम्नलिखित प्रमुख डिजिटल इंडिया पहलों पर विचार करें:\nI. भौतिक ऑप्टिकल फाइबर नेटवर्क का निर्माण (भारतनेट)\nII. डिजिटल पहचान ढांचे का निर्माण (आधार)\nIII. भुगतान इंटरफेस का एकीकरण (यूपीआई)\nIV. एकीकृत नागरिक सेवा ऐप का शुभारंभ (उमंग)\nनिम्नलिखित में से कौन सा सही अनुक्रम दर्शाता है जो बुनियादी ढांचे से अनुप्रयोग तक के लॉन्चिंग फोकस क्षेत्र के अनुसार है?",
       "options_hindi": [
-        "I - II - III - IV",
         "II - I - III - IV",
+        "I - II - III - IV",
         "IV - III - II - I",
         "III - II - I - IV"
       ],
@@ -184,21 +184,21 @@
       "language": "bilingual",
       "question_english": "Consider the following key Digital India initiatives:\nI. Laying physical optical fibre network (BharatNet)\nII. Building digital identity framework (Aadhaar)\nIII. Unifying payment interfaces (UPI)\nIV. Launching unified citizen service app (UMANG)\nWhich of the following represents the correct sequence by their launching focus area from infrastructure to application?",
       "options_english": [
-        "I - II - III - IV",
         "II - I - III - IV",
+        "I - II - III - IV",
         "IV - III - II - I",
         "III - II - I - IV"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "The evolutionary path of Digital India initiatives moves systematically from foundational connectivity infrastructure to top-level citizen applications. The deployment begins with establishing physical optical fibre networks via BharatNet. Next, building the digital identity framework through Aadhaar creates universal verification. This enables unifying payment interfaces through UPI for digital transactions. Finally, unified application platforms like UMANG deliver multi-departmental services directly to citizens.",
-      "explanation_hindi": "सही उत्तर (a) है। डिजिटल इंडिया पहलों का विकासात्मक मार्ग बुनियादी कनेक्टिविटी अवसंरचना से नागरिक अनुप्रयोगों तक व्यवस्थित रूप से आगे बढ़ता है। तैनाती की शुरुआत भारतनेट के माध्यम से भौतिक ऑप्टिकल फाइबर नेटवर्क स्थापित करने से होती है। इसके बाद, आधार के माध्यम से डिजिटल पहचान ढांचे का निर्माण सार्वभौमिक सत्यापन करता है। यह यूपीआई के माध्यम से डिजिटल लेनदेन के लिए भुगतान इंटरफेस के एकीकरण को सक्षम बनाता है। अंततः, उमंग जैसे एकीकृत अनुप्रयोग प्लेटफार्म नागरिकों को सीधे बहु-विभागीय सेवाएँ प्रदान करते हैं।",
+      "explanation_hindi": "सही उत्तर (b) है। डिजिटल इंडिया पहलों का विकासात्मक मार्ग बुनियादी कनेक्टिविटी अवसंरचना से नागरिक अनुप्रयोगों तक व्यवस्थित रूप से आगे बढ़ता है। तैनाती की शुरुआत भारतनेट के माध्यम से भौतिक ऑप्टिकल फाइबर नेटवर्क स्थापित करने से होती है। इसके बाद, आधार के माध्यम से डिजिटल पहचान ढांचे का निर्माण सार्वभौमिक सत्यापन करता है। यह यूपीआई के माध्यम से डिजिटल लेनदेन के लिए भुगतान इंटरफेस के एकीकरण को सक्षम बनाता है। अंततः, उमंग जैसे एकीकृत अनुप्रयोग प्लेटफार्म नागरिकों को सीधे बहु-विभागीय सेवाएँ प्रदान करते हैं।",
       "topic": "Digital India, Citizen-Centric E-Governance",
       "difficulty": "medium",
       "key_facts": [
         "Digital India initiatives focus on enhancing connectivity and citizen services.",
         "BharatNet aims to provide broadband connectivity to rural areas.",
         "Aadhaar serves as a unique identification system for Indian residents.",
-        "Printed answer key: (A) I - II - III - IV"
+        "Printed answer key: (B) I - II - III - IV"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -206,12 +206,12 @@
     {
       "id": "0e74c40e-4efb-4dab-96b7-b414b0147554",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "67. पीएमजीडीआईएसएचए योजना के तहत ग्रामीण परिवार के लिए प्रशिक्षण का लक्षित जनसंख्या आकार क्या है?",
+      "question_hindi": "पीएमजीडीआईएसएचए योजना के तहत ग्रामीण परिवार के लिए प्रशिक्षण का लक्षित जनसंख्या आकार क्या है?",
       "options_hindi": [
         "हर शहरी वाणिज्यिक प्रतिष्ठान के सभी स्थायी श्रमिक",
         "मेट्रो शहरों में प्राथमिक और माध्यमिक सरकारी स्कूल के शिक्षक",
-        "योग्य ग्रामीण परिवार के लिए एक व्यक्ति",
-        "औद्योगिक नगरों में निवास करने वाले सभी सेवानिवृत्त वरिष्ठ नागरिक"
+        "औद्योगिक नगरों में निवास करने वाले सभी सेवानिवृत्त वरिष्ठ नागरिक",
+        "योग्य ग्रामीण परिवार के लिए एक व्यक्ति"
       ],
       "option_labels": [
         "A",
@@ -226,18 +226,18 @@
       "options_english": [
         "All permanent workers of every urban commercial establishment",
         "Primary and secondary government school teachers in metro cities",
-        "One person per eligible rural household",
-        "All retired senior citizens residing in industrial townships"
+        "All retired senior citizens residing in industrial townships",
+        "One person per eligible rural household"
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "The PMGDISHA scheme specifically targets training one digitally illiterate person per eligible rural household across Indian villages. By training a designated family member in basic computer and smartphone operations, digital payments, and e-governance navigation, the initiative ensures that every rural household gains the capability to access online public services independently. This targeted approach accelerates digital literacy and socio-economic empowerment across rural communities.",
-      "explanation_hindi": "सही उत्तर (c) है। पीएमजीडीआईएसएचए योजना विशेष रूप से योग्य ग्रामीण परिवार के लिए एक डिजिटल रूप से निरक्षर व्यक्ति के प्रशिक्षण को लक्षित करती है। एक निर्धारित परिवार के सदस्य को बुनियादी कंप्यूटर और स्मार्टफोन संचालन, डिजिटल भुगतान और ई-गवर्नेंस नेविगेशन में प्रशिक्षित करके, यह पहल सुनिश्चित करती है कि हर ग्रामीण परिवार स्वतंत्र रूप से ऑनलाइन सार्वजनिक सेवाओं तक पहुंच प्राप्त कर सके। यह लक्षित दृष्टिकोण ग्रामीण समुदायों में डिजिटल साक्षरता और सामाजिक-आर्थिक सशक्तिकरण को तेज करता है।",
+      "explanation_hindi": "सही उत्तर (d) है। पीएमजीडीआईएसएचए योजना विशेष रूप से योग्य ग्रामीण परिवार के लिए एक डिजिटल रूप से निरक्षर व्यक्ति के प्रशिक्षण को लक्षित करती है। एक निर्धारित परिवार के सदस्य को बुनियादी कंप्यूटर और स्मार्टफोन संचालन, डिजिटल भुगतान और ई-गवर्नेंस नेविगेशन में प्रशिक्षित करके, यह पहल सुनिश्चित करती है कि हर ग्रामीण परिवार स्वतंत्र रूप से ऑनलाइन सार्वजनिक सेवाओं तक पहुंच प्राप्त कर सके। यह लक्षित दृष्टिकोण ग्रामीण समुदायों में डिजिटल साक्षरता और सामाजिक-आर्थिक सशक्तिकरण को तेज करता है।",
       "topic": "Digital India, Citizen-Centric E-Governance",
       "difficulty": "easy",
       "key_facts": [
         "PMGDISHA aims to enhance digital literacy in rural areas.",
         "One person from each eligible rural household is targeted for training.",
-        "Printed answer key: (C) One person per eligible rural household"
+        "Printed answer key: (D) One person per eligible rural household"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -247,8 +247,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "‘e-NAM’ (राष्ट्रीय कृषि बाजार) के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. यह एक पैन-इंडिया इलेक्ट्रॉनिक ट्रेडिंग पोर्टल है जो मौजूदा एपीएमसी मंडियों को नेटवर्क करता है।\nB. यह कृषि वस्तुओं के लिए एक एकीकृत राष्ट्रीय बाजार बनाता है।\nC. यह वास्तविक समय में मांग और आपूर्ति के आधार पर मूल्य निर्धारण को बढ़ावा देता है।\nD. यह उत्पादों के व्यापार के लिए भौतिक नकद-केवल लेनदेन को अनिवार्य करता है।\nउपरोक्त में से कौन से कथन सही हैं?",
       "options_hindi": [
-        "केवल A, B और C",
         "केवल B, C और D",
+        "केवल A, B और C",
         "केवल A, C और D",
         "A, B, C और"
       ],
@@ -263,21 +263,21 @@
       "language": "bilingual",
       "question_english": "Consider the following statements regarding ‘e-NAM’ (National Agriculture Market):\nA. It is a pan-India electronic trading portal that networks existing APMC mandis.\nB. It creates a unified national market for agricultural commodities.\nC. It promotes real-time price discovery based on actual demand and supply.\nD. It mandates physical cash-only transactions for trading produce.\nWhich of the statements given above are correct?",
       "options_english": [
-        "A, B and C only",
         "B, C and D only",
+        "A, B and C only",
         "A, C and D only",
         "A, B, C and"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "The National Agriculture Market is a pan-India electronic trading portal that networks existing Agricultural Produce Market Committee mandis into a unified national market for agricultural commodities. It facilitates real-time price discovery based on demand and supply, promoting online auctions and direct digital payments. Option statements claiming that e-NAM mandates physical cash-only transactions are incorrect, as the platform actively promotes electronic payments to farmers.",
-      "explanation_hindi": "सही उत्तर (a) है। राष्ट्रीय कृषि बाजार एक पैन-इंडिया इलेक्ट्रॉनिक ट्रेडिंग पोर्टल है जो मौजूदा कृषि उत्पाद बाजार समिति मंडियों को एकीकृत राष्ट्रीय बाजार में नेटवर्क करता है। यह मांग और आपूर्ति के आधार पर वास्तविक समय में मूल्य निर्धारण को बढ़ावा देता है, ऑनलाइन नीलामियों और सीधे डिजिटल भुगतान को प्रोत्साहित करता है। विकल्प में दिए गए कथन जो यह कहते हैं कि e-NAM भौतिक नकद-केवल लेनदेन को अनिवार्य करता है, गलत हैं, क्योंकि यह प्लेटफॉर्म किसानों के लिए इलेक्ट्रॉनिक भुगतान को सक्रिय रूप से बढ़ावा देता है।",
+      "explanation_hindi": "सही उत्तर (b) है। राष्ट्रीय कृषि बाजार एक पैन-इंडिया इलेक्ट्रॉनिक ट्रेडिंग पोर्टल है जो मौजूदा कृषि उत्पाद बाजार समिति मंडियों को एकीकृत राष्ट्रीय बाजार में नेटवर्क करता है। यह मांग और आपूर्ति के आधार पर वास्तविक समय में मूल्य निर्धारण को बढ़ावा देता है, ऑनलाइन नीलामियों और सीधे डिजिटल भुगतान को प्रोत्साहित करता है। विकल्प में दिए गए कथन जो यह कहते हैं कि e-NAM भौतिक नकद-केवल लेनदेन को अनिवार्य करता है, गलत हैं, क्योंकि यह प्लेटफॉर्म किसानों के लिए इलेक्ट्रॉनिक भुगतान को सक्रिय रूप से बढ़ावा देता है।",
       "topic": "Digital India, Citizen-Centric E-Governance",
       "difficulty": "medium",
       "key_facts": [
         "e-NAM is a pan-India electronic trading portal.",
         "It creates a unified national market for agricultural commodities.",
         "It promotes real-time price discovery based on demand and supply.",
-        "Printed answer key: (A) A, B and C only"
+        "Printed answer key: (B) A, B and C only"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -285,12 +285,12 @@
     {
       "id": "9328e25f-fd63-48f7-bdaa-cc34c7bd0078",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "88. एक डिजिटल रूप से हस्ताक्षरित जन्म प्रमाण पत्र जारी करने में शामिल निम्नलिखित चरणों पर विचार करें:\nI. अस्पताल/आवेदक द्वारा पोर्टल पर जन्म विवरण का पंजीकरण।\nII. स्थानीय जन्म और मृत्यु रजिस्ट्रार द्वारा प्रक्रिया और सत्यापन।\nIII. इलेक्ट्रॉनिक रिकॉर्ड पर सक्षम प्राधिकरण द्वारा डिजिटल हस्ताक्षर लगाया गया।\nIV. नागरिक पोर्टल या डिजी लॉकर से सत्यापित डिजिटल प्रमाण पत्र डाउनलोड करता है।\nनिम्नलिखित में से कौन सा सही तार्किक अनुक्रम का प्रतिनिधित्व करता है?",
+      "question_hindi": "एक डिजिटल रूप से हस्ताक्षरित जन्म प्रमाण पत्र जारी करने में शामिल निम्नलिखित चरणों पर विचार करें:\nI. अस्पताल/आवेदक द्वारा पोर्टल पर जन्म विवरण का पंजीकरण।\nII. स्थानीय जन्म और मृत्यु रजिस्ट्रार द्वारा प्रक्रिया और सत्यापन।\nIII. इलेक्ट्रॉनिक रिकॉर्ड पर सक्षम प्राधिकरण द्वारा डिजिटल हस्ताक्षर लगाया गया।\nIV. नागरिक पोर्टल या डिजी लॉकर से सत्यापित डिजिटल प्रमाण पत्र डाउनलोड करता है।\nनिम्नलिखित में से कौन सा सही तार्किक अनुक्रम का प्रतिनिधित्व करता है?",
       "options_hindi": [
-        "I - II - III - IV",
+        "I - III - II - IV",
         "II - I - IV - III",
         "III - II - I - IV",
-        "I - III - II - IV"
+        "I - II - III - IV"
       ],
       "option_labels": [
         "A",
@@ -301,23 +301,23 @@
       "source": "AI-generated from supplied reference material; Digital India, Citizen-Centric E-Governance",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "88. Consider the following steps involved in issuing a digitally signed birth certificate via an e-District / MeeSeva portal:\nI. Registration of birth details by hospital/applicant on portal.\nII. Processing and verification by the local Registrar of Births and Deaths.\nIII. Digital signature affixed by the competent authority on the electronic record.\nIV. Citizen downloads verified digital certificate from portal or DigiLocker.\nWhich of the following represents the correct logical sequence?",
+      "question_english": "Consider the following steps involved in issuing a digitally signed birth certificate via an e-District / MeeSeva portal:\nI. Registration of birth details by hospital/applicant on portal.\nII. Processing and verification by the local Registrar of Births and Deaths.\nIII. Digital signature affixed by the competent authority on the electronic record.\nIV. Citizen downloads verified digital certificate from portal or DigiLocker.\nWhich of the following represents the correct logical sequence?",
       "options_english": [
-        "I - II - III - IV",
+        "I - III - II - IV",
         "II - I - IV - III",
         "III - II - I - IV",
-        "I - III - II - IV"
+        "I - II - III - IV"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Issuing a birth certificate via an e-District or MeeSeva portal follows a structured logical sequence. First, the applicant or hospital registers birth details on the official digital portal. Second, the local Registrar of Births and Deaths verifies the submitted data. Third, the competent authority affixes a digital signature to the electronic document. Finally, the citizen downloads the verified certificate from the portal.",
-      "explanation_hindi": "सही उत्तर (a) है। जन्म प्रमाण पत्र जारी करने की प्रक्रिया एक सुव्यवस्थित तार्किक अनुक्रम का पालन करती है। पहले, आवेदक या अस्पताल आधिकारिक डिजिटल पोर्टल पर जन्म विवरण पंजीकृत करता है। दूसरे, स्थानीय जन्म और मृत्यु रजिस्ट्रार प्रस्तुत डेटा का सत्यापन करता है। तीसरे, सक्षम प्राधिकरण इलेक्ट्रॉनिक दस्तावेज़ पर डिजिटल हस्ताक्षर लगाता है। अंततः, नागरिक पोर्टल से सत्यापित प्रमाण पत्र डाउनलोड करता है।",
+      "explanation_hindi": "सही उत्तर (d) है। जन्म प्रमाण पत्र जारी करने की प्रक्रिया एक सुव्यवस्थित तार्किक अनुक्रम का पालन करती है। पहले, आवेदक या अस्पताल आधिकारिक डिजिटल पोर्टल पर जन्म विवरण पंजीकृत करता है। दूसरे, स्थानीय जन्म और मृत्यु रजिस्ट्रार प्रस्तुत डेटा का सत्यापन करता है। तीसरे, सक्षम प्राधिकरण इलेक्ट्रॉनिक दस्तावेज़ पर डिजिटल हस्ताक्षर लगाता है। अंततः, नागरिक पोर्टल से सत्यापित प्रमाण पत्र डाउनलोड करता है।",
       "topic": "Digital India, Citizen-Centric E-Governance",
       "difficulty": "medium",
       "key_facts": [
         "Digital portals streamline the process of issuing birth certificates.",
         "Verification by local authorities is crucial for authenticity.",
         "Digital signatures enhance the security of electronic documents.",
-        "Printed answer key: (A) I - II - III - IV"
+        "Printed answer key: (D) I - II - III - IV"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -325,11 +325,11 @@
     {
       "id": "985b440e-3064-45fa-ba50-dc908f91ef65",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "38. ई-गवर्नेंस परिपक्वता के निम्नलिखित कार्यात्मक चरणों पर विचार करें:\nI. सूचना प्रदान करना (वेबसाइटों पर स्थिर जानकारी प्रकाशित करना)\nII. द्वि-तरफा इंटरैक्शन (फॉर्म डाउनलोड करना और पूछताछ प्रस्तुत करना)\nIII. लेन-देन स्तर (ऑनलाइन शुल्क भुगतान और स्थिति ट्रैकिंग)\nIV. निर्बाध एकीकरण (अंतर-संचालनीय अंत-से-अंत बहु-एजेंसी सेवा वितरण)\nनिम्नलिखित में से कौन सा सही क्रम का प्रतिनिधित्व करता है, जो बुनियादी से उन्नत की ओर है?",
+      "question_hindi": "ई-गवर्नेंस परिपक्वता के निम्नलिखित कार्यात्मक चरणों पर विचार करें:\nI. सूचना प्रदान करना (वेबसाइटों पर स्थिर जानकारी प्रकाशित करना)\nII. द्वि-तरफा इंटरैक्शन (फॉर्म डाउनलोड करना और पूछताछ प्रस्तुत करना)\nIII. लेन-देन स्तर (ऑनलाइन शुल्क भुगतान और स्थिति ट्रैकिंग)\nIV. निर्बाध एकीकरण (अंतर-संचालनीय अंत-से-अंत बहु-एजेंसी सेवा वितरण)\nनिम्नलिखित में से कौन सा सही क्रम का प्रतिनिधित्व करता है, जो बुनियादी से उन्नत की ओर है?",
       "options_hindi": [
-        "I - II - III - IV",
-        "II - I - IV - III",
         "III - II - I - IV",
+        "II - I - IV - III",
+        "I - II - III - IV",
         "I - III - II - IV"
       ],
       "option_labels": [
@@ -343,19 +343,19 @@
       "language": "bilingual",
       "question_english": "Consider the following functional stages of e-governance maturity:\nI. Information Provision (Publishing static info on websites)\nII. Two-way Interaction (Downloading forms and submitting inquiries)\nIII. Transactional Level (Online fee payment and status tracking)\nIV. Seamless Integration (Interoperable end-to-end multi-agency service delivery)\nWhich of the following represents the correct sequence in order from basic to advanced?",
       "options_english": [
-        "I - II - III - IV",
-        "II - I - IV - III",
         "III - II - I - IV",
+        "II - I - IV - III",
+        "I - II - III - IV",
         "I - III - II - IV"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "E-governance maturity progresses systematically through four evolutionary stages. The process begins with Information Provision, where static government information is published online. Next is Two-way Interaction, allowing citizens to download forms and submit online inquiries. The third level is Transactional, enabling complete online fee payments and application tracking. Finally, Seamless Integration achieves fully interoperable, automated end-to-end service delivery across multiple government agencies without manual barriers.",
-      "explanation_hindi": "सही उत्तर (a) है। ई-गवर्नेंस परिपक्वता चार विकासात्मक चरणों के माध्यम से व्यवस्थित रूप से आगे बढ़ती है। प्रक्रिया सूचना प्रदान करने से शुरू होती है, जहाँ स्थिर सरकारी जानकारी ऑनलाइन प्रकाशित की जाती है। इसके बाद द्वि-तरफा इंटरैक्शन आता है, जो नागरिकों को फॉर्म डाउनलोड करने और ऑनलाइन पूछताछ प्रस्तुत करने की अनुमति देता है। तीसरा स्तर लेन-देन है, जो पूर्ण ऑनलाइन शुल्क भुगतान और आवेदन ट्रैकिंग को सक्षम बनाता है। अंततः, निर्बाध एकीकरण कई सरकारी एजेंसियों के बीच बिना मैनुअल बाधाओं के पूरी तरह से अंतर-संचालनीय, स्वचालित अंत-से-अंत सेवा वितरण को प्राप्त करता है।",
+      "explanation_hindi": "सही उत्तर (c) है। ई-गवर्नेंस परिपक्वता चार विकासात्मक चरणों के माध्यम से व्यवस्थित रूप से आगे बढ़ती है। प्रक्रिया सूचना प्रदान करने से शुरू होती है, जहाँ स्थिर सरकारी जानकारी ऑनलाइन प्रकाशित की जाती है। इसके बाद द्वि-तरफा इंटरैक्शन आता है, जो नागरिकों को फॉर्म डाउनलोड करने और ऑनलाइन पूछताछ प्रस्तुत करने की अनुमति देता है। तीसरा स्तर लेन-देन है, जो पूर्ण ऑनलाइन शुल्क भुगतान और आवेदन ट्रैकिंग को सक्षम बनाता है। अंततः, निर्बाध एकीकरण कई सरकारी एजेंसियों के बीच बिना मैनुअल बाधाओं के पूरी तरह से अंतर-संचालनीय, स्वचालित अंत-से-अंत सेवा वितरण को प्राप्त करता है।",
       "topic": "Digital India, Citizen-Centric E-Governance",
       "difficulty": "medium",
       "key_facts": [
         "ई-गवर्नेंस परिपक्वता के चार चरण: सूचना प्रदान करना, द्वि-तरफा इंटरैक्शन, लेन-देन स्तर, निर्बाध एकीकरण।",
-        "Printed answer key: (A) I - II - III - IV"
+        "Printed answer key: (C) I - II - III - IV"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -367,8 +367,8 @@
       "options_hindi": [
         "विदेशी निगमों के लिए वाणिज्यिक आयकर रिटर्न का ऑनलाइन फाइलिंग",
         "राज्य सीमाओं के पार रेलवे मालगाड़ियों का वास्तविक समय ट्रैकिंग",
-        "ग्रामीण स्कूलों को भौतिक हार्डवेयर उपकरणों का वितरण",
-        "नागरिकों से विचारों की भागीदारी और भीड़-स्रोत शासन"
+        "नागरिकों से विचारों की भागीदारी और भीड़-स्रोत शासन",
+        "ग्रामीण स्कूलों को भौतिक हार्डवेयर उपकरणों का वितरण"
       ],
       "option_labels": [
         "A",
@@ -383,19 +383,19 @@
       "options_english": [
         "Online filing of commercial income tax returns for foreign corporations",
         "Real-time tracking of railway freight trains across state borders",
-        "Distribution of physical hardware devices to rural schools",
-        "Participatory governance and crowdsourcing of ideas from citizens"
+        "Participatory governance and crowdsourcing of ideas from citizens",
+        "Distribution of physical hardware devices to rural schools"
       ],
-      "correct_answer": "d",
+      "correct_answer": "c",
       "explanation_english": "Launched in July 2014, the MyGov platform is an innovative engagement platform designed to foster active citizen participation in national governance. It enables citizens to share ideas, submit feedback on public policy drafts, participate in discussions, and contribute to government projects. By creating a direct channel for citizen engagement, MyGov enhances transparency, accountability, and responsiveness in governance, making it a cornerstone of participatory governance in India.",
-      "explanation_hindi": "सही उत्तर (d) है। जुलाई 2014 में लॉन्च किया गया MyGov प्लेटफ़ॉर्म एक अभिनव संलग्नता प्लेटफ़ॉर्म है जिसे राष्ट्रीय शासन में सक्रिय नागरिक भागीदारी को बढ़ावा देने के लिए डिज़ाइन किया गया है। यह नागरिकों को विचार साझा करने, सार्वजनिक नीति ड्राफ्ट पर फीडबैक देने, चर्चाओं में भाग लेने और सरकारी परियोजनाओं में योगदान करने की अनुमति देता है। नागरिक संलग्नता के लिए एक सीधा चैनल बनाकर, MyGov शासन में पारदर्शिता, जवाबदेही और उत्तरदायित्व को बढ़ाता है, जिससे यह भारत में भागीदारी शासन का एक मुख्य आधार बनता है।",
+      "explanation_hindi": "सही उत्तर (c) है। जुलाई 2014 में लॉन्च किया गया MyGov प्लेटफ़ॉर्म एक अभिनव संलग्नता प्लेटफ़ॉर्म है जिसे राष्ट्रीय शासन में सक्रिय नागरिक भागीदारी को बढ़ावा देने के लिए डिज़ाइन किया गया है। यह नागरिकों को विचार साझा करने, सार्वजनिक नीति ड्राफ्ट पर फीडबैक देने, चर्चाओं में भाग लेने और सरकारी परियोजनाओं में योगदान करने की अनुमति देता है। नागरिक संलग्नता के लिए एक सीधा चैनल बनाकर, MyGov शासन में पारदर्शिता, जवाबदेही और उत्तरदायित्व को बढ़ाता है, जिससे यह भारत में भागीदारी शासन का एक मुख्य आधार बनता है।",
       "topic": "Digital India, Citizen-Centric E-Governance",
       "difficulty": "medium",
       "key_facts": [
         "MyGov platform was launched in July 2014.",
         "It fosters active citizen participation in governance.",
         "It enhances transparency and accountability.",
-        "Printed answer key: (D) Participatory governance and crowdsourcing"
+        "Printed answer key: (C) Participatory governance and crowdsourcing"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -442,7 +442,7 @@
     {
       "id": "2a19751a-b068-439c-bd83-fb3e76403036",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "85. 'राष्ट्रीय एकल खिड़की प्रणाली' (NSWS) के बारे में निम्नलिखित कथनों पर विचार करें:\nA. यह एक एकल बुद्धिमत्ता मंच प्रदान करता है\nजो निवेशकों को आवश्यक अनुमतियों पर मार्गदर्शन करता है। \nB. यह निवेशकों को बार-बार कई मंत्रालयों के पोर्टल पर जाने की आवश्यकता को समाप्त करता है। \nC. यह आवेदन की स्थिति को वास्तविक समय में ट्रैक करने की अनुमति देता है। \nउपरोक्त में से कौन से कथन सही हैं?",
+      "question_hindi": "'राष्ट्रीय एकल खिड़की प्रणाली' (NSWS) के बारे में निम्नलिखित कथनों पर विचार करें:\nA. यह एक एकल बुद्धिमत्ता मंच प्रदान करता है\nजो निवेशकों को आवश्यक अनुमतियों पर मार्गदर्शन करता है। \nB. यह निवेशकों को बार-बार कई मंत्रालयों के पोर्टल पर जाने की आवश्यकता को समाप्त करता है। \nC. यह आवेदन की स्थिति को वास्तविक समय में ट्रैक करने की अनुमति देता है। \nउपरोक्त में से कौन से कथन सही हैं?",
       "options_hindi": [
         "केवल A और B",
         "केवल B और C",
@@ -482,10 +482,10 @@
     {
       "id": "f1930905-c9e7-45a8-bed5-304cd06fb2ee",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "58. 'इंडिया स्टैक' अवधारणा की निम्नलिखित परतों पर विचार करें:\nI. प्रेजेंस-लेस लेयर (आधार पहचान)\nII. पेपरलेस लेयर (ई-केवाईसी और डिजिलॉकर/ई-साइन)\nIII. कैशलेस लेयर (यूपीआई और आधार भुगतान पुल)\nIV. सहमति परत (डेटा सशक्तिकरण और सुरक्षा वास्तुकला)\nनिम्नलिखित में से कौन सी सही अनुक्रम का प्रतिनिधित्व करती है जो आधारभूत परत से ऊपर की ओर है?",
+      "question_hindi": "'इंडिया स्टैक' अवधारणा की निम्नलिखित परतों पर विचार करें:\nI. प्रेजेंस-लेस लेयर (आधार पहचान)\nII. पेपरलेस लेयर (ई-केवाईसी और डिजिलॉकर/ई-साइन)\nIII. कैशलेस लेयर (यूपीआई और आधार भुगतान पुल)\nIV. सहमति परत (डेटा सशक्तिकरण और सुरक्षा वास्तुकला)\nनिम्नलिखित में से कौन सी सही अनुक्रम का प्रतिनिधित्व करती है जो आधारभूत परत से ऊपर की ओर है?",
       "options_hindi": [
-        "I - II - III - IV",
         "II - I - IV - III",
+        "I - II - III - IV",
         "III - II - I - IV",
         "IV - III - II - I"
       ],
@@ -498,23 +498,23 @@
       "source": "AI-generated from supplied reference material; Digital India, Citizen-Centric E-Governance",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "58. Consider the following layers of the ‘India Stack’\nconcept:\nI. Presence-less Layer (Aadhaar Identity)\nII. Paperless Layer (e-KYC and DigiLocker/\neSign)\nIII. Cashless Layer (UPI and Aadhaar Payment\nBridge)\nIV. Consent Layer (Data Empowerment and\nProtection Architecture)\nWhich of the following represents the correct\nsequence from the foundational layer upwards?",
+      "question_english": "Consider the following layers of the ‘India Stack’\nconcept:\nI. Presence-less Layer (Aadhaar Identity)\nII. Paperless Layer (e-KYC and DigiLocker/\neSign)\nIII. Cashless Layer (UPI and Aadhaar Payment\nBridge)\nIV. Consent Layer (Data Empowerment and\nProtection Architecture)\nWhich of the following represents the correct\nsequence from the foundational layer upwards?",
       "options_english": [
-        "I - II - III - IV",
         "II - I - IV - III",
+        "I - II - III - IV",
         "III - II - I - IV",
         "IV - III - II - I"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "The India Stack framework is built upon four progressive infrastructure layers. At the foundation lies the Presence-less Layer, providing digital identity verification through Aadhaar. Built upon it is the Paperless Layer, enabling document storage and signatures via DigiLocker and eSign. Next is the Cashless Layer, facilitating real-time payments through UPI. Finally, the top Consent Layer (DEPA) enables secure, user-controlled sharing of personal and financial data.",
-      "explanation_hindi": "सही उत्तर (a) है। इंडिया स्टैक ढांचा चार प्रगतिशील बुनियादी ढांचा परतों पर आधारित है। आधार पर प्रेजेंस-लेस लेयर है, जो आधार के माध्यम से डिजिटल पहचान सत्यापन प्रदान करता है। इसके ऊपर पेपरलेस लेयर है, जो डिजिलॉकर और ई-साइन के माध्यम से दस्तावेज़ भंडारण और हस्ताक्षर की अनुमति देता है। अगली कैशलेस लेयर है, जो यूपीआई के माध्यम से वास्तविक समय में भुगतान की सुविधा प्रदान करती है। अंततः, शीर्ष सहमति परत (DEPA) व्यक्तिगत और वित्तीय डेटा के सुरक्षित, उपयोगकर्ता-नियंत्रित साझा करने की अनुमति देती है।",
+      "explanation_hindi": "सही उत्तर (b) है। इंडिया स्टैक ढांचा चार प्रगतिशील बुनियादी ढांचा परतों पर आधारित है। आधार पर प्रेजेंस-लेस लेयर है, जो आधार के माध्यम से डिजिटल पहचान सत्यापन प्रदान करता है। इसके ऊपर पेपरलेस लेयर है, जो डिजिलॉकर और ई-साइन के माध्यम से दस्तावेज़ भंडारण और हस्ताक्षर की अनुमति देता है। अगली कैशलेस लेयर है, जो यूपीआई के माध्यम से वास्तविक समय में भुगतान की सुविधा प्रदान करती है। अंततः, शीर्ष सहमति परत (DEPA) व्यक्तिगत और वित्तीय डेटा के सुरक्षित, उपयोगकर्ता-नियंत्रित साझा करने की अनुमति देती है।",
       "topic": "Digital India, Citizen-Centric E-Governance",
       "difficulty": "medium",
       "key_facts": [
         "India Stack consists of multiple layers for digital infrastructure.",
         "Presence-less Layer is based on Aadhaar for identity verification.",
         "Paperless Layer enables document storage and e-signatures.",
-        "Printed answer key: (A) I - II - III - IV"
+        "Printed answer key: (B) I - II - III - IV"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -524,9 +524,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "‘वाहन’ प्लेटफार्म का मुख्य कार्य क्या है, जो MoRTH के अंतर्गत है?",
       "options_hindi": [
-        "मानक ड्राइवर कौशल विकास परीक्षण मान्यता प्राप्त ग्रामीण ड्राइविंग स्कूलों में",
-        "केंद्रीकृत रेलवे यात्री टिकट आरक्षण और सीट आवंटन बुकिंग इंजन",
         "वाहन पंजीकरण और ट्रैकिंग के लिए केंद्रीकृत डेटाबेस",
+        "केंद्रीकृत रेलवे यात्री टिकट आरक्षण और सीट आवंटन बुकिंग इंजन",
+        "मानक ड्राइवर कौशल विकास परीक्षण मान्यता प्राप्त ग्रामीण ड्राइविंग स्कूलों में",
         "नागरिक उड्डयन प्रशिक्षण के लिए इंटरैक्टिव एयर ट्रैफिक कंट्रोल रडार सिमुलेशन पोर्टल"
       ],
       "option_labels": [
@@ -540,20 +540,20 @@
       "language": "bilingual",
       "question_english": "What is the main function of the ‘Vahan’ platform under MoRTH?",
       "options_english": [
-        "Mandatory driver skill development testing in accredited rural driving schools",
-        "Centralized railway passenger ticket reservation and seat allotment booking engine",
         "Centralized database for vehicle registration and tracking",
+        "Centralized railway passenger ticket reservation and seat allotment booking engine",
+        "Mandatory driver skill development testing in accredited rural driving schools",
         "Interactive air traffic control radar simulation portal for civil aviation training"
       ],
-      "correct_answer": "c",
+      "correct_answer": "a",
       "explanation_english": "The Vahan platform, managed by the Ministry of Road Transport and Highways, is a nationwide centralized database for vehicle registration and tracking. It digitizes operations across Regional Transport Offices, facilitating online vehicle registration, ownership transfers, fitness certification, and road tax payments. Vahan maintains accurate vehicle records across states, aiding law enforcement agencies, improving revenue collection, and simplifying commercial vehicle permit management.",
-      "explanation_hindi": "सही उत्तर (c) है। वाहन प्लेटफार्म, जो सड़क परिवहन और राजमार्ग मंत्रालय द्वारा प्रबंधित है, वाहन पंजीकरण और ट्रैकिंग के लिए एक राष्ट्रीय केंद्रीकृत डेटाबेस है। यह क्षेत्रीय परिवहन कार्यालयों में संचालन को डिजिटाइज़ करता है, ऑनलाइन वाहन पंजीकरण, स्वामित्व हस्तांतरण, फिटनेस प्रमाणन, और सड़क कर भुगतान की सुविधा प्रदान करता है। वाहन राज्यों में सटीक वाहन रिकॉर्ड बनाए रखता है, कानून प्रवर्तन एजेंसियों की सहायता करता है, राजस्व संग्रह में सुधार करता है, और वाणिज्यिक वाहन परमिट प्रबंधन को सरल बनाता है।",
+      "explanation_hindi": "सही उत्तर (a) है। वाहन प्लेटफार्म, जो सड़क परिवहन और राजमार्ग मंत्रालय द्वारा प्रबंधित है, वाहन पंजीकरण और ट्रैकिंग के लिए एक राष्ट्रीय केंद्रीकृत डेटाबेस है। यह क्षेत्रीय परिवहन कार्यालयों में संचालन को डिजिटाइज़ करता है, ऑनलाइन वाहन पंजीकरण, स्वामित्व हस्तांतरण, फिटनेस प्रमाणन, और सड़क कर भुगतान की सुविधा प्रदान करता है। वाहन राज्यों में सटीक वाहन रिकॉर्ड बनाए रखता है, कानून प्रवर्तन एजेंसियों की सहायता करता है, राजस्व संग्रह में सुधार करता है, और वाणिज्यिक वाहन परमिट प्रबंधन को सरल बनाता है।",
       "topic": "Digital India, Citizen-Centric E-Governance",
       "difficulty": "medium",
       "key_facts": [
         "वाहन प्लेटफार्म वाहन पंजीकरण और ट्रैकिंग के लिए केंद्रीकृत डेटाबेस है।",
         "यह ऑनलाइन पंजीकरण और स्वामित्व हस्तांतरण की सुविधा देता है।",
-        "Printed answer key: (C) Centralized database for vehicle registration and tracking"
+        "Printed answer key: (A) Centralized database for vehicle registration and tracking"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -563,8 +563,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "निम्नलिखित ई-गवर्नेंस मॉडल को सूची I में उनके संबंधित व्यावहारिक उदाहरण के साथ सूची II में मिलान करें:\nसूची I: (ई-गवर्नेंस मॉडल)\nP. G2C\nQ. G2B\nR. G2G\nS. G2E\nसूची II: (व्यावहारिक उदाहरण)\nI. सरकारी कर्मचारियों के लिए वार्षिक संपत्ति रिटर्न जमा करने और वेतन पर्ची देखने के लिए पोर्टल\nII. मीसेवा पोर्टल के माध्यम से एक छात्र को जाति प्रमाण पत्र जारी करना\nIII. कॉर्पोरेट संस्थाओं के लिए कारखाना पर्यावरण लाइसेंस के लिए आवेदन करने के लिए एकल-खिड़की पोर्टल\nIV. ई-ऑफिस प्लेटफार्म के माध्यम से अंतर्विभागीय फ़ाइल प्रसंस्करण\nनीचे दिए गए कोड का उपयोग करके सही उत्तर चुनें:",
       "options_hindi": [
-        "P-II, Q-III, R-IV, S-I",
         "P-I, Q-II, R-III, S-IV",
+        "P-II, Q-III, R-IV, S-I",
         "P-III, Q-IV, R-I, S-II",
         "P-IV, Q-I, R-II, S-III"
       ],
@@ -579,21 +579,21 @@
       "language": "bilingual",
       "question_english": "Match the following E-Governance Models in List I with their corresponding Practical Example in List II:\nList I: (E-Governance Model)\nP. G2C\nQ. G2B\nR. G2G\nS. G2E\nList II: (Practical Example)\nI. Portal for government employees to submit annual asset returns and view payslips\nII. Issuance of caste certificate to a student via MeeSeva portal\nIII. Single-window portal for corporate entities to apply for factory environment licenses\nIV. Inter-departmental file processing via e-Office platform\nSelect the correct answer using the codes given below:",
       "options_english": [
-        "P-II, Q-III, R-IV, S-I",
         "P-I, Q-II, R-III, S-IV",
+        "P-II, Q-III, R-IV, S-I",
         "P-III, Q-IV, R-I, S-II",
         "P-IV, Q-I, R-II, S-III"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Different e-governance models serve distinct administrative functions. Issuing a caste certificate to a student via MeeSeva represents a Government-to-Citizen interaction. A single-window portal providing environmental clearances to businesses exemplifies Government-to-Business governance. Processing inter-departmental files via e-Office illustrates Government-to-Government administration. Finally, an employee portal enabling civil servants to view payslips and file tax returns reflects the Government-to-Employee model.",
-      "explanation_hindi": "सही उत्तर (a) है। विभिन्न ई-गवर्नेंस मॉडल विभिन्न प्रशासनिक कार्यों की सेवा करते हैं। मीसेवा के माध्यम से एक छात्र को जाति प्रमाण पत्र जारी करना सरकार से नागरिक के बीच बातचीत का प्रतिनिधित्व करता है। व्यवसायों को पर्यावरणीय मंजूरी प्रदान करने वाला एकल-खिड़की पोर्टल सरकार से व्यवसाय के शासन का उदाहरण है। ई-ऑफिस के माध्यम से अंतर्विभागीय फ़ाइलों को संसाधित करना सरकार से सरकार के प्रशासन को दर्शाता है। अंततः, एक कर्मचारी पोर्टल जो सिविल सेवकों को वेतन पर्चियाँ देखने और कर रिटर्न दाखिल करने में सक्षम बनाता है, सरकार से कर्मचारी मॉडल को दर्शाता है।",
+      "explanation_hindi": "सही उत्तर (b) है। विभिन्न ई-गवर्नेंस मॉडल विभिन्न प्रशासनिक कार्यों की सेवा करते हैं। मीसेवा के माध्यम से एक छात्र को जाति प्रमाण पत्र जारी करना सरकार से नागरिक के बीच बातचीत का प्रतिनिधित्व करता है। व्यवसायों को पर्यावरणीय मंजूरी प्रदान करने वाला एकल-खिड़की पोर्टल सरकार से व्यवसाय के शासन का उदाहरण है। ई-ऑफिस के माध्यम से अंतर्विभागीय फ़ाइलों को संसाधित करना सरकार से सरकार के प्रशासन को दर्शाता है। अंततः, एक कर्मचारी पोर्टल जो सिविल सेवकों को वेतन पर्चियाँ देखने और कर रिटर्न दाखिल करने में सक्षम बनाता है, सरकार से कर्मचारी मॉडल को दर्शाता है।",
       "topic": "Digital India, Citizen-Centric E-Governance",
       "difficulty": "medium",
       "key_facts": [
         "G2C, G2B, G2G, और G2E मॉडल विभिन्न प्रशासनिक कार्यों का प्रतिनिधित्व करते हैं।",
         "मीसेवा पोर्टल का उपयोग नागरिकों को सेवाएँ प्रदान करने के लिए किया जाता है।",
         "एकल-खिड़की पोर्टल व्यवसायों के लिए आवेदन प्रक्रिया को सरल बनाता है।",
-        "Printed answer key: (A) P-II, Q-III, R-IV, S-I"
+        "Printed answer key: (B) P-II, Q-III, R-IV, S-I"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -640,7 +640,7 @@
     {
       "id": "92f786ec-7960-4ec0-9d75-5f7250b7fa0f",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "15. अदhaar प्लेटफ़ॉर्म के संबंध में निम्नलिखित कथनों पर विचार करें, जिसे भारत की अद्वितीय पहचान प्राधिकरण (UIDAI) द्वारा प्रबंधित किया जाता है:\nA. अदhaar एक 12-अंकों की यादृच्छिक संख्या है जो भारत के निवासियों को जैविक और जनसांख्यिकीय डेटा के आधार पर जारी की जाती है।\nB. अदhaar संविधानिक कानून के तहत भारतीय नागरिकता और आय का निर्णायक प्रमाण है।\nC. अदhaar ऑनलाइन वास्तविक समय जैविक और OTP-आधारित पहचान प्रमाणीकरण प्रदान करता है।\nD. अदhaar प्रत्यक्ष लाभ हस्तांतरण (DBT) योजनाओं के लिए मौलिक आधार के रूप में कार्य करता है।\nउपरोक्त में से कौन से कथन सही हैं?\n(1) केवल A, C और D\n(2) केवल A, B और C",
+      "question_hindi": "अदhaar प्लेटफ़ॉर्म के संबंध में निम्नलिखित कथनों पर विचार करें, जिसे भारत की अद्वितीय पहचान प्राधिकरण (UIDAI) द्वारा प्रबंधित किया जाता है:\nA. अदhaar एक 12-अंकों की यादृच्छिक संख्या है जो भारत के निवासियों को जैविक और जनसांख्यिकीय डेटा के आधार पर जारी की जाती है।\nB. अदhaar संविधानिक कानून के तहत भारतीय नागरिकता और आय का निर्णायक प्रमाण है।\nC. अदhaar ऑनलाइन वास्तविक समय जैविक और OTP-आधारित पहचान प्रमाणीकरण प्रदान करता है।\nD. अदhaar प्रत्यक्ष लाभ हस्तांतरण (DBT) योजनाओं के लिए मौलिक आधार के रूप में कार्य करता है।\nउपरोक्त में से कौन से कथन सही हैं?\n(1) केवल A, C और D\n(2) केवल A, B और C",
       "options_hindi": [
         "केवल A, C और D",
         "केवल A, B और C",
@@ -656,7 +656,7 @@
       "source": "AI-generated from supplied reference material; Digital India, Citizen-Centric E-Governance",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "15. Consider the following statements regarding the Aadhaar platform managed by Unique Identification Authority of India (UIDAI):\nA. Aadhaar is a 12-digit random number issued to residents of India based on biometric and demographic data.\nB. Aadhaar serves as conclusive proof of Indian citizenship and age under constitutional law.\nC. Aadhaar provides online real-time biometric and OTP-based identity authentication.\nD. Aadhaar serves as the foundational core for Direct Benefit Transfer (DBT) schemes.\nWhich of the statements given above are correct?\n(1) A, C and D only\n(2) A, B and C only",
+      "question_english": "Consider the following statements regarding the Aadhaar platform managed by Unique Identification Authority of India (UIDAI):\nA. Aadhaar is a 12-digit random number issued to residents of India based on biometric and demographic data.\nB. Aadhaar serves as conclusive proof of Indian citizenship and age under constitutional law.\nC. Aadhaar provides online real-time biometric and OTP-based identity authentication.\nD. Aadhaar serves as the foundational core for Direct Benefit Transfer (DBT) schemes.\nWhich of the statements given above are correct?\n(1) A, C and D only\n(2) A, B and C only",
       "options_english": [
         "A, C and D only",
         "A, B and C only",
@@ -682,9 +682,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दो कथन दिए गए हैं, एक को\nअसर्शन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है:\nअसर्शन (A): ओपन गवर्नमेंट डेटा (OGD)\nप्लेटफार्म प्रशासनिक\nपारदर्शिता\nऔर\nनागरिक\nभागीदारी को बढ़ाने में महत्वपूर्ण भूमिका निभाते हैं।\nकारण (R): डेटा सेट को खुले,\nमशीन-पठनीय प्रारूपों में प्रकाशित करना नागरिकों,\nपत्रकारों और शोधकर्ताओं को सरकार के\nप्रदर्शन का ऑडिट करने और नवोन्मेषी उपकरण बनाने में सक्षम बनाता है।",
       "options_hindi": [
-        "दोनों A और R सत्य हैं और R A का सही स्पष्टीकरण है।",
-        "दोनों A और R सत्य हैं लेकिन R A का सही स्पष्टीकरण नहीं है।",
         "A सत्य है लेकिन R असत्य है।",
+        "दोनों A और R सत्य हैं लेकिन R A का सही स्पष्टीकरण नहीं है।",
+        "दोनों A और R सत्य हैं और R A का सही स्पष्टीकरण है।",
         "A असत्य है लेकिन R सत्य है।"
       ],
       "option_labels": [
@@ -698,20 +698,20 @@
       "language": "bilingual",
       "question_english": "Given below are two statements, one labeled as\nAssertion (A) and the other as Reason (R):\nAssertion (A): Open Government Data (OGD)\nplatforms play a vital role in enhancing\nadministrative transparency and civic participation.\nReason (R): Publishing datasets in open,\nmachine-readable formats enables citizens,\njournalists, and researchers to audit government\nperformance and build innovative tools.",
       "options_english": [
-        "Both A and R are true and R is the correct explanation of A.",
-        "Both A and R are true but R is not the correct explanation of A.",
         "A is true but R is false.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "Both A and R are true and R is the correct explanation of A.",
         "A is false but R is true."
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Open Government Data platforms play a critical role in enhancing administrative transparency, civic trust, and public participation. By releasing non-sensitive official datasets in standardized, machine-readable formats on portals like data.gov.in, the government enables citizens, journalists, and researchers to audit administrative performance independently. This open access facilitates evidence-based policy analysis and technological tool development, confirming that data transparency directly drives public accountability.",
-      "explanation_hindi": "सही उत्तर (a) है। ओपन गवर्नमेंट डेटा प्लेटफार्म प्रशासनिक पारदर्शिता, नागरिक विश्वास और सार्वजनिक भागीदारी को बढ़ाने में महत्वपूर्ण भूमिका निभाते हैं। गैर-संवेदनशील आधिकारिक डेटा सेट को मानकीकृत, मशीन-पठनीय प्रारूपों में जारी करके, सरकार नागरिकों, पत्रकारों और शोधकर्ताओं को स्वतंत्र रूप से प्रशासनिक प्रदर्शन का ऑडिट करने में सक्षम बनाती है। यह खुला डेटा साक्ष्य-आधारित नीति विश्लेषण और तकनीकी उपकरणों के विकास को सुविधाजनक बनाता है, यह पुष्टि करते हुए कि डेटा पारदर्शिता सीधे सार्वजनिक जवाबदेही को बढ़ावा देती है।",
+      "explanation_hindi": "सही उत्तर (c) है। ओपन गवर्नमेंट डेटा प्लेटफार्म प्रशासनिक पारदर्शिता, नागरिक विश्वास और सार्वजनिक भागीदारी को बढ़ाने में महत्वपूर्ण भूमिका निभाते हैं। गैर-संवेदनशील आधिकारिक डेटा सेट को मानकीकृत, मशीन-पठनीय प्रारूपों में जारी करके, सरकार नागरिकों, पत्रकारों और शोधकर्ताओं को स्वतंत्र रूप से प्रशासनिक प्रदर्शन का ऑडिट करने में सक्षम बनाती है। यह खुला डेटा साक्ष्य-आधारित नीति विश्लेषण और तकनीकी उपकरणों के विकास को सुविधाजनक बनाता है, यह पुष्टि करते हुए कि डेटा पारदर्शिता सीधे सार्वजनिक जवाबदेही को बढ़ावा देती है।",
       "topic": "Digital India, Citizen-Centric E-Governance",
       "difficulty": "medium",
       "key_facts": [
         "Open Government Data platforms enhance transparency and civic participation.",
         "Standardized, machine-readable formats allow independent auditing of government performance.",
-        "Printed answer key: (A) Both A and R are true and R is the correct explanation of A."
+        "Printed answer key: (C) Both A and R are true and R is the correct explanation of A."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

@@ -86,10 +86,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "परिवर्तनशीलता का वह माप जो चरम मानों (आउटलेयर) से सबसे अधिक प्रभावित होता है, वह है:",
       "options_hindi": [
-        "रेंज",
+        "स्टैण्डर्ड डेविएशन",
         "क्वारटाइल डेविएशन",
         "मीन डेविएशन",
-        "स्टैण्डर्ड डेविएशन"
+        "रेंज"
       ],
       "option_labels": [
         "A",
@@ -102,20 +102,20 @@
       "language": "bilingual",
       "question_english": "The measure of variability that is most affected by extreme values (outliers) is the:",
       "options_english": [
-        "Range",
+        "Standard Deviation",
         "Quartile Deviation",
         "Mean Deviation",
-        "Standard Deviation"
+        "Range"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "The range is the measure of variability most sensitive to extreme values because its calculation depends exclusively on the maximum and minimum scores. A single extreme outlier drastically expands the range, giving a distorted impression of dataset dispersion that ignores intermediate score distributions.",
-      "explanation_hindi": "सही उत्तर (a) है। रेंज परिवर्तनशीलता का वह माप है जो चरम मानों से सबसे अधिक प्रभावित होता है क्योंकि इसकी गणना अधिकतम और न्यूनतम स्कोर पर निर्भर करती है। एकल चरम आउटलेयर रेंज को नाटकीय रूप से बढ़ा देता है, जिससे डेटा सेट के फैलाव का एक विकृत प्रभाव उत्पन्न होता है जो मध्यवर्ती स्कोर वितरण को नजरअंदाज करता है।",
+      "explanation_hindi": "सही उत्तर (d) है। रेंज परिवर्तनशीलता का वह माप है जो चरम मानों से सबसे अधिक प्रभावित होता है क्योंकि इसकी गणना अधिकतम और न्यूनतम स्कोर पर निर्भर करती है। एकल चरम आउटलेयर रेंज को नाटकीय रूप से बढ़ा देता है, जिससे डेटा सेट के फैलाव का एक विकृत प्रभाव उत्पन्न होता है जो मध्यवर्ती स्कोर वितरण को नजरअंदाज करता है।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "The range is calculated as the difference between the maximum and minimum values.",
         "Extreme values can significantly distort the perception of variability.",
-        "Printed answer key: (A) Range"
+        "Printed answer key: (D) Range"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -125,8 +125,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "Z-स्कोर के बारे में निम्नलिखित कथनों पर विचार करें:\nI. Z-स्कोर वितरण का औसत हमेशा",
       "options_hindi": [
-        "I and III only",
         "I and II only",
+        "I and III only",
         "II and III only",
         "I, II and III"
       ],
@@ -141,20 +141,20 @@
       "language": "bilingual",
       "question_english": "Consider the following statements about Z-scores:\nI. The mean of a Z-score distribution is always",
       "options_english": [
-        "I and III only",
         "I and II only",
+        "I and III only",
         "II and III only",
         "I, II and III"
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "Converting raw scores to standardized Z-scores rescales the original distribution to a standardized mean of 0 and a standard deviation of 1. Z-scores take positive values for scores above the mean and negative values for scores below the mean, retaining negative numbers whenever a raw score falls below the average. This means that the mean of the Z-score distribution is always 0, which is a fundamental property of Z-scores.",
-      "explanation_hindi": "सही उत्तर (b) है। कच्चे स्कोर को मानकीकृत Z-स्कोर में परिवर्तित करने से मूल वितरण को 0 के मानकीकृत औसत और 1 के मानक विचलन में पुनः मापित किया जाता है। Z-स्कोर औसत से ऊपर के स्कोर के लिए सकारात्मक मान लेते हैं और औसत से नीचे के स्कोर के लिए नकारात्मक मान लेते हैं, जब भी कोई कच्चा स्कोर औसत से नीचे होता है, नकारात्मक संख्याओं को बनाए रखते हैं। इसका अर्थ है कि Z-स्कोर वितरण का औसत हमेशा 0 होता है, जो Z-स्कोर का एक मौलिक गुण है।",
+      "explanation_hindi": "सही उत्तर (a) है। कच्चे स्कोर को मानकीकृत Z-स्कोर में परिवर्तित करने से मूल वितरण को 0 के मानकीकृत औसत और 1 के मानक विचलन में पुनः मापित किया जाता है। Z-स्कोर औसत से ऊपर के स्कोर के लिए सकारात्मक मान लेते हैं और औसत से नीचे के स्कोर के लिए नकारात्मक मान लेते हैं, जब भी कोई कच्चा स्कोर औसत से नीचे होता है, नकारात्मक संख्याओं को बनाए रखते हैं। इसका अर्थ है कि Z-स्कोर वितरण का औसत हमेशा 0 होता है, जो Z-स्कोर का एक मौलिक गुण है।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Z-scores standardize scores to a mean of 0 and a standard deviation of 1.",
         "Positive Z-scores indicate scores above the mean, while negative Z-scores indicate scores below the mean.",
-        "Printed answer key: (B) I and II only"
+        "Printed answer key: (A) I and II only"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -164,10 +164,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "शिक्षण प्रशासन में सांख्यिकी का प्राथमिक उद्देश्य निम्नलिखित में से किसे सबसे अच्छे तरीके से परिभाषित करता है?",
       "options_hindi": [
-        "शिक्षण डेटा को निर्णय लेने के लिए संक्षेपित, विश्लेषित और व्याख्यायित करना",
+        "वार्षिक संस्थागत रिपोर्ट प्रस्तुत करने की नियमित प्रशासनिक आवश्यकताओं को पूरा करना",
         "गुणात्मक शैक्षणिक मूल्यांकन को कठोर संख्यात्मक मेट्रिक्स से बदलना",
         "छात्रों को व्यवस्थित रूप से रैंक करना ताकि निम्न प्रदर्शन करने वालों को बाहर किया जा सके",
-        "वार्षिक संस्थागत रिपोर्ट प्रस्तुत करने की नियमित प्रशासनिक आवश्यकताओं को पूरा करना"
+        "शिक्षण डेटा को निर्णय लेने के लिए संक्षेपित, विश्लेषित और व्याख्यायित करना"
       ],
       "option_labels": [
         "A",
@@ -180,19 +180,19 @@
       "language": "bilingual",
       "question_english": "Which of the following best defines the primary purpose of statistics in educational administration?",
       "options_english": [
-        "To summarize, analyze, and interpret educational data for decision-making",
+        "To fulfill routine administrative requirements of submitting annual institutional reports",
         "To replace qualitative pedagogical evaluations with rigid numerical metrics",
         "To rank students systematically for the sole purpose of weeding out low performers",
-        "To fulfill routine administrative requirements of submitting annual institutional reports"
+        "To summarize, analyze, and interpret educational data for decision-making"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Educational statistics serves as a foundational tool for administrators by transforming raw quantitative data into meaningful insights. It enables educators to collect, summarize, analyze, and interpret information systematically. Through this analytical process, school leaders can evaluate student performance, assess institutional effectiveness, identify educational trends, and make informed evidence-based decisions to improve academic quality and resource allocation.",
-      "explanation_hindi": "सही उत्तर (a) है। शैक्षिक सांख्यिकी प्रशासनिक अधिकारियों के लिए एक मौलिक उपकरण के रूप में कार्य करती है, जो कच्चे मात्रात्मक डेटा को अर्थपूर्ण अंतर्दृष्टियों में बदलती है। यह शिक्षकों को जानकारी को व्यवस्थित रूप से एकत्रित, संक्षेपित, विश्लेषित और व्याख्यायित करने में सक्षम बनाती है। इस विश्लेषणात्मक प्रक्रिया के माध्यम से, स्कूल के नेता छात्र प्रदर्शन का मूल्यांकन कर सकते हैं, संस्थागत प्रभावशीलता का आकलन कर सकते हैं, शैक्षिक प्रवृत्तियों की पहचान कर सकते हैं, और शैक्षणिक गुणवत्ता और संसाधन आवंटन में सुधार के लिए सूचित साक्ष्य-आधारित निर्णय ले सकते हैं।",
+      "explanation_hindi": "सही उत्तर (d) है। शैक्षिक सांख्यिकी प्रशासनिक अधिकारियों के लिए एक मौलिक उपकरण के रूप में कार्य करती है, जो कच्चे मात्रात्मक डेटा को अर्थपूर्ण अंतर्दृष्टियों में बदलती है। यह शिक्षकों को जानकारी को व्यवस्थित रूप से एकत्रित, संक्षेपित, विश्लेषित और व्याख्यायित करने में सक्षम बनाती है। इस विश्लेषणात्मक प्रक्रिया के माध्यम से, स्कूल के नेता छात्र प्रदर्शन का मूल्यांकन कर सकते हैं, संस्थागत प्रभावशीलता का आकलन कर सकते हैं, शैक्षिक प्रवृत्तियों की पहचान कर सकते हैं, और शैक्षणिक गुणवत्ता और संसाधन आवंटन में सुधार के लिए सूचित साक्ष्य-आधारित निर्णय ले सकते हैं।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Statistical analysis is crucial for informed decision-making in education.",
-        "Printed answer key: (A) To summarize, analyze, and interpret educational data for decision-making."
+        "Printed answer key: (D) To summarize, analyze, and interpret educational data for decision-making."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -202,8 +202,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "निम्नलिखित में से कौन सा एक प्रभावी स्कूल रिपोर्ट कार्ड डिजाइन करने के लिए मान्यता प्राप्त सिद्धांत नहीं है?",
       "options_hindi": [
-        "छात्रों की विफलताओं और कमियों पर पूरी तरह से ध्यान केंद्रित करना",
         "स्पष्ट, सरल और जार्गन-मुक्त भाषा का उपयोग करना जो सभी माता-पिता के लिए आसानी से समझने योग्य हो",
+        "छात्रों की विफलताओं और कमियों पर पूरी तरह से ध्यान केंद्रित करना",
         "मानकीकृत मात्रात्मक ग्रेड के साथ विस्तृत गुणात्मक रचनात्मक फीडबैक शामिल करना",
         "शैक्षणिक और सह-शैक्षणिक क्षेत्रों में व्यापक छात्र प्रदर्शन को दर्शाना"
       ],
@@ -218,19 +218,19 @@
       "language": "bilingual",
       "question_english": "Which of the following is not a recognized principle of designing an effective school report card?",
       "options_english": [
-        "Focusing exclusively on student failures and shortcomings",
         "Using clear, simple, and jargon-free language that is easily understandable to all parents",
+        "Focusing exclusively on student failures and shortcomings",
         "Including detailed qualitative constructive feedback alongside standardized quantitative grades",
         "Reflecting comprehensive student performance across both scholastic and coscholastic domains"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Parent income levels within a school district often form a skewed distribution due to extreme high or low values. The median serves as the preferred measure of central tendency in skewed distributions because it relies on positional ranking rather than raw algebraic sums, rendering it immune to extreme score distortions and providing a representative central point.",
-      "explanation_hindi": "सही उत्तर (a) है। एक स्कूल रिपोर्ट कार्ड को प्रभावी ढंग से डिजाइन करने के लिए यह आवश्यक है कि हम छात्रों की विफलताओं और कमियों पर ध्यान केंद्रित न करें। स्कूल जिले के भीतर माता-पिता की आय स्तर अक्सर अत्यधिक उच्च या निम्न मूल्यों के कारण एक विकृत वितरण बनाते हैं। माध्य को विकृत वितरण में केंद्रीय प्रवृत्ति का पसंदीदा माप माना जाता है क्योंकि यह कच्चे बीजगणितीय योग के बजाय स्थिति रैंकिंग पर निर्भर करता है, जिससे यह अत्यधिक स्कोर विकृतियों के प्रति प्रतिरक्षित होता है और एक प्रतिनिधि केंद्रीय बिंदु प्रदान करता है।",
+      "explanation_hindi": "सही उत्तर (b) है। एक स्कूल रिपोर्ट कार्ड को प्रभावी ढंग से डिजाइन करने के लिए यह आवश्यक है कि हम छात्रों की विफलताओं और कमियों पर ध्यान केंद्रित न करें। स्कूल जिले के भीतर माता-पिता की आय स्तर अक्सर अत्यधिक उच्च या निम्न मूल्यों के कारण एक विकृत वितरण बनाते हैं। माध्य को विकृत वितरण में केंद्रीय प्रवृत्ति का पसंदीदा माप माना जाता है क्योंकि यह कच्चे बीजगणितीय योग के बजाय स्थिति रैंकिंग पर निर्भर करता है, जिससे यह अत्यधिक स्कोर विकृतियों के प्रति प्रतिरक्षित होता है और एक प्रतिनिधि केंद्रीय बिंदु प्रदान करता है।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Effective report cards should not focus solely on failures.",
-        "Printed answer key: (A) Focusing exclusively on student failures and shortcomings"
+        "Printed answer key: (B) Focusing exclusively on student failures and shortcomings"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -240,10 +240,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "एक परीक्षण उच्च विभेदन लेकिन निम्न कठिनाई सूचकांक दिखाता है (जिसका अर्थ है कि बहुत अधिक प्रतिशत छात्रों ने पास किया)। यह संकेत करता है कि परीक्षण था:",
       "options_hindi": [
-        "आसान, फिर भी शीर्ष छात्रों को अन्य छात्रों से अलग करने में प्रभावी",
+        "अन्य विकल्प",
         "कुल मिलाकर बहुत कठिन और परीक्षण के लिए संरचनात्मक रूप से खराब",
         "पूर्ण रूप से सांख्यिकीय रूप से अमान्य",
-        "अन्य विकल्प"
+        "आसान, फिर भी शीर्ष छात्रों को अन्य छात्रों से अलग करने में प्रभावी"
       ],
       "option_labels": [
         "A",
@@ -256,20 +256,20 @@
       "language": "bilingual",
       "question_english": "A test shows high discrimination but low difficulty index (meaning a very high percentage of students passed). This indicates the test was:",
       "options_english": [
-        "Easy, yet effective at separating top students from others",
+        "अन्य विकल्प",
         "Too difficult overall and structurally poorly constructed for testing",
         "Completely statistically invalid for measuring",
-        "अन्य विकल्प"
+        "Easy, yet effective at separating top students from others"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "A low difficulty index value indicates that a large proportion of students answered an item correctly, signifying an easy test question. Coupled with a high item discrimination index, it demonstrates that despite overall high pass rates, the item successfully distinguished high-performing examinees from lower-performing examinees within the overall group. This combination suggests that the test is effective in assessing student performance despite its ease.",
-      "explanation_hindi": "सही उत्तर (a) है। निम्न कठिनाई सूचकांक मूल्य यह दर्शाता है कि छात्रों का एक बड़ा अनुपात एक प्रश्न का सही उत्तर देता है, जो एक आसान परीक्षण प्रश्न को दर्शाता है। उच्च वस्तु विभेदन सूचकांक के साथ मिलकर, यह दर्शाता है कि कुल मिलाकर उच्च पास दरों के बावजूद, यह वस्तु उच्च प्रदर्शन करने वाले परीक्षार्थियों को निम्न प्रदर्शन करने वाले परीक्षार्थियों से सफलतापूर्वक अलग करती है। यह संयोजन यह सुझाव देता है कि परीक्षण छात्रों के प्रदर्शन का आकलन करने में प्रभावी है, भले ही यह आसान हो।",
+      "explanation_hindi": "सही उत्तर (d) है। निम्न कठिनाई सूचकांक मूल्य यह दर्शाता है कि छात्रों का एक बड़ा अनुपात एक प्रश्न का सही उत्तर देता है, जो एक आसान परीक्षण प्रश्न को दर्शाता है। उच्च वस्तु विभेदन सूचकांक के साथ मिलकर, यह दर्शाता है कि कुल मिलाकर उच्च पास दरों के बावजूद, यह वस्तु उच्च प्रदर्शन करने वाले परीक्षार्थियों को निम्न प्रदर्शन करने वाले परीक्षार्थियों से सफलतापूर्वक अलग करती है। यह संयोजन यह सुझाव देता है कि परीक्षण छात्रों के प्रदर्शन का आकलन करने में प्रभावी है, भले ही यह आसान हो।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "A high discrimination index indicates effective assessment.",
         "A low difficulty index suggests that most students can answer correctly.",
-        "Printed answer key: (A) Easy, yet effective at separating top students from others"
+        "Printed answer key: (D) Easy, yet effective at separating top students from others"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -281,8 +281,8 @@
       "options_hindi": [
         "क्रमबद्ध पैमाने पर मापी गई डेटा के सटीक मध्य बिंदु की गणना करना",
         "समूहित निरंतर हिस्टोग्राम से ग्राफ़िक रूप से मौलिक मान निर्धारित करना",
-        "नमूना सांख्यिकी से जनसंख्या पैरामीटर का अनुमान लगाना",
-        "एक व्यक्तिगत कच्चे प्रदर्शन स्कोर की सापेक्ष प्रतिशत रैंक की गणना करना"
+        "एक व्यक्तिगत कच्चे प्रदर्शन स्कोर की सापेक्ष प्रतिशत रैंक की गणना करना",
+        "नमूना सांख्यिकी से जनसंख्या पैरामीटर का अनुमान लगाना"
       ],
       "option_labels": [
         "A",
@@ -297,17 +297,17 @@
       "options_english": [
         "Calculating the exact median position of data measured on an ordinal scale",
         "Graphically determining the modal value from a grouped continuous histogram",
-        "Estimating population parameters from sample statistics",
-        "Computing the relative percentile rank of an individual raw performance score"
+        "Computing the relative percentile rank of an individual raw performance score",
+        "Estimating population parameters from sample statistics"
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "Degrees of freedom represent the number of independent values free to vary when estimating population parameters from sample statistics. This concept plays a critical role in inferential statistics, adjusting calculations for sample constraints to ensure unbiased estimates of population variance and accurate statistical hypothesis testing using t and chi-square distributions.",
-      "explanation_hindi": "सही उत्तर (c) है। स्वतंत्रता के डिग्री उस स्वतंत्र मूल्यों की संख्या का प्रतिनिधित्व करते हैं जो नमूना सांख्यिकी से जनसंख्या पैरामीटर का अनुमान लगाने के दौरान भिन्न हो सकते हैं। यह अवधारणा अनुमानात्मक सांख्यिकी में महत्वपूर्ण भूमिका निभाती है, नमूना प्रतिबंधों के लिए गणनाओं को समायोजित करती है ताकि जनसंख्या विविधता के पूर्वाग्रह रहित अनुमान और t और chi-square वितरण का उपयोग करके सटीक सांख्यिकीय परिकल्पना परीक्षण सुनिश्चित किया जा सके।",
+      "explanation_hindi": "सही उत्तर (d) है। स्वतंत्रता के डिग्री उस स्वतंत्र मूल्यों की संख्या का प्रतिनिधित्व करते हैं जो नमूना सांख्यिकी से जनसंख्या पैरामीटर का अनुमान लगाने के दौरान भिन्न हो सकते हैं। यह अवधारणा अनुमानात्मक सांख्यिकी में महत्वपूर्ण भूमिका निभाती है, नमूना प्रतिबंधों के लिए गणनाओं को समायोजित करती है ताकि जनसंख्या विविधता के पूर्वाग्रह रहित अनुमान और t और chi-square वितरण का उपयोग करके सटीक सांख्यिकीय परिकल्पना परीक्षण सुनिश्चित किया जा सके।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Degrees of freedom are crucial for estimating population parameters from sample statistics.",
-        "Printed answer key: (C) Estimating population parameters from sample statistics"
+        "Printed answer key: (D) Estimating population parameters from sample statistics"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -317,9 +317,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "एक पूर्णतः सामान्य संभाव्यता वक्र (मेसोकुर्टिक) के लिए कर्टोसिस का मान क्या है?",
       "options_hindi": [
-        "3.00 (मानक क्षण नोटेशन में) या 0.263 प्रतिशत नोटेशन में",
-        "0.00",
         "0.263",
+        "0.00",
+        "3.00 (मानक क्षण नोटेशन में) या 0.263 प्रतिशत नोटेशन में",
         "1.00"
       ],
       "option_labels": [
@@ -333,19 +333,19 @@
       "language": "bilingual",
       "question_english": "What is the value of kurtosis for a perfectly Normal Probability Curve (Mesokurtic)?",
       "options_english": [
-        "3.00 (in standard moment notation) or 0.263 in percentile notation",
-        "0.00",
         "0.263",
+        "0.00",
+        "3.00 (in standard moment notation) or 0.263 in percentile notation",
         "1.00"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "A standard mesokurtic normal distribution has fixed mathematical kurtosis parameters. Measured using moment coefficients, normal kurtosis yields a value of 3.00, whereas using percentile and quartile formulas yields a value of 0.263. Deviations above or below these benchmark numbers signal leptokurtic or platykurtic structural departures from normality.",
-      "explanation_hindi": "सही उत्तर (a) है। एक मानक मेसोकुर्टिक सामान्य वितरण के लिए निश्चित गणितीय कर्टोसिस पैरामीटर होते हैं। क्षण गुणांक का उपयोग करके मापा जाने पर, सामान्य कर्टोसिस का मान 3.00 होता है, जबकि प्रतिशत और चौथाई सूत्रों का उपयोग करने पर इसका मान 0.263 होता है। इन बेंचमार्क संख्याओं से ऊपर या नीचे के विचलन लिप्टोकुर्टिक या प्लेटोकुर्टिक संरचनात्मक प्रस्थान को संकेत करते हैं।",
+      "explanation_hindi": "सही उत्तर (c) है। एक मानक मेसोकुर्टिक सामान्य वितरण के लिए निश्चित गणितीय कर्टोसिस पैरामीटर होते हैं। क्षण गुणांक का उपयोग करके मापा जाने पर, सामान्य कर्टोसिस का मान 3.00 होता है, जबकि प्रतिशत और चौथाई सूत्रों का उपयोग करने पर इसका मान 0.263 होता है। इन बेंचमार्क संख्याओं से ऊपर या नीचे के विचलन लिप्टोकुर्टिक या प्लेटोकुर्टिक संरचनात्मक प्रस्थान को संकेत करते हैं।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Kurtosis measures the 'tailedness' of the probability distribution.",
-        "Printed answer key: (A) 3.00 (in standard moment notation) or 0.263 in percentile notation."
+        "Printed answer key: (C) 3.00 (in standard moment notation) or 0.263 in percentile notation."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -355,8 +355,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दो कथन दिए गए हैं: एक को\nAssertion (A) और दूसरे को\nReason (R) के रूप में लेबल किया गया है।\nAssertion (A): किसी वितरण का 50वां पर्सेंटाइल (P50) इसके माध्यिका के बराबर होता है।\nReason (R): माध्यिका वितरण को दो समान भागों में विभाजित करती है, जिसमें 50% मामले इसके नीचे होते हैं।",
       "options_hindi": [
-        "दोनों A और R सत्य हैं और R A का सही स्पष्टीकरण है",
         "दोनों A और R सत्य हैं लेकिन R A का सही स्पष्टीकरण नहीं है",
+        "दोनों A और R सत्य हैं और R A का सही स्पष्टीकरण है",
         "A सत्य है लेकिन R गलत है",
         "A गलत है लेकिन R सत्य है"
       ],
@@ -371,20 +371,20 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).\nAssertion (A): The 50th percentile (P50) of a distribution is exactly equal to its median.\nReason (R): The median divides the distribution into two equal halves, with 50% of the cases lying below it.",
       "options_english": [
-        "Both A and R are true and R is the correct explanation of A",
         "Both A and R are true but R is not the correct explanation of A",
+        "Both A and R are true and R is the correct explanation of A",
         "A is true but R is false",
         "A is false but R is true"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "The median is defined as the positional middle score of an ordered dataset, splitting the distribution into two equal parts. By definition, percentiles divide distributions into one hundred equal portions. Therefore, the 50th percentile corresponds to the median, as both metrics mark the exact threshold below which fifty percent of all cases fall.",
-      "explanation_hindi": "सही उत्तर (a) है। माध्यिका को एक क्रमबद्ध डेटा सेट के मध्य स्कोर के रूप में परिभाषित किया जाता है, जो वितरण को दो समान भागों में विभाजित करता है। परिभाषा के अनुसार, पर्सेंटाइल वितरण को एक सौ समान भागों में विभाजित करते हैं। इसलिए, 50वां पर्सेंटाइल माध्यिका के बराबर होता है, क्योंकि दोनों मेट्रिक्स उस सटीक सीमा को चिह्नित करते हैं जिसके नीचे पचास प्रतिशत सभी मामले आते हैं।",
+      "explanation_hindi": "सही उत्तर (b) है। माध्यिका को एक क्रमबद्ध डेटा सेट के मध्य स्कोर के रूप में परिभाषित किया जाता है, जो वितरण को दो समान भागों में विभाजित करता है। परिभाषा के अनुसार, पर्सेंटाइल वितरण को एक सौ समान भागों में विभाजित करते हैं। इसलिए, 50वां पर्सेंटाइल माध्यिका के बराबर होता है, क्योंकि दोनों मेट्रिक्स उस सटीक सीमा को चिह्नित करते हैं जिसके नीचे पचास प्रतिशत सभी मामले आते हैं।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "The median is the middle value in a dataset.",
         "Percentiles divide data into 100 equal parts.",
-        "Printed answer key: (A) Both A and R are true and R is the correct explanation of A"
+        "Printed answer key: (B) Both A and R are true and R is the correct explanation of A"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -472,8 +472,8 @@
       "question_hindi": "20। निम्नलिखित विशेषताओं पर विचार करें:\nI. यह वितरण में हर स्कोर के सटीक मान को ध्यान में रखता है। \nII. यह विचलनों के बीजगणितीय चिह्न (+/-) की अनदेखी करता है। \nIII. यह उन्नत शैक्षिक अनुसंधान में सबसे सामान्य रूप से उपयोग किया जाने वाला फैलाव का माप है। \nकौन सा कथन सही है?",
       "options_hindi": [
         "केवल I",
-        "केवल I और II",
         "II और III केवल",
+        "केवल I और II",
         "I, II, और III"
       ],
       "option_labels": [
@@ -488,19 +488,19 @@
       "question_english": "Consider the following characteristics of Mean Deviation:\nI. It takes into account the exact value of every score in the distribution.\nII. It ignores the algebraic signs (+/-) of the deviations.\nIII. It is the most commonly used measure of dispersion in advanced educational research.\nWhich statement(s) is/are correct?",
       "options_english": [
         "I only",
-        "I and II only",
         "II and III only",
+        "I and II only",
         "I, II, and III"
       ],
-      "correct_answer": "b",
-      "explanation_english": "The correct answer is (b). Mean deviation is a measure of dispersion that considers the absolute values of deviations from the mean, thus accounting for every score in the distribution. However, it ignores the algebraic signs, which can lead to a misrepresentation of the data's variability. While it is useful, it is not as commonly used in advanced research as standard deviation, which adheres to algebraic principles and provides a more accurate representation of data spread.",
-      "explanation_hindi": "सही उत्तर (b) है। माध्य विचलन एक फैलाव का माप है जो माध्य से विचलनों के परिमाण को ध्यान में रखता है, इस प्रकार वितरण में हर स्कोर को ध्यान में रखता है। हालाँकि, यह बीजगणितीय चिह्नों की अनदेखी करता है, जो डेटा की विविधता के गलत प्रतिनिधित्व का कारण बन सकता है। जबकि यह उपयोगी है, यह उन्नत अनुसंधान में मानक विचलन के रूप में सामान्यतः उपयोग नहीं किया जाता है, जो बीजगणितीय सिद्धांतों का पालन करता है और डेटा फैलाव का अधिक सटीक प्रतिनिधित्व प्रदान करता है।",
+      "correct_answer": "c",
+      "explanation_english": "The correct answer is (c). Mean deviation is a measure of dispersion that considers the absolute values of deviations from the mean, thus accounting for every score in the distribution. However, it ignores the algebraic signs, which can lead to a misrepresentation of the data's variability. While it is useful, it is not as commonly used in advanced research as standard deviation, which adheres to algebraic principles and provides a more accurate representation of data spread.",
+      "explanation_hindi": "सही उत्तर (c) है। माध्य विचलन एक फैलाव का माप है जो माध्य से विचलनों के परिमाण को ध्यान में रखता है, इस प्रकार वितरण में हर स्कोर को ध्यान में रखता है। हालाँकि, यह बीजगणितीय चिह्नों की अनदेखी करता है, जो डेटा की विविधता के गलत प्रतिनिधित्व का कारण बन सकता है। जबकि यह उपयोगी है, यह उन्नत अनुसंधान में मानक विचलन के रूप में सामान्यतः उपयोग नहीं किया जाता है, जो बीजगणितीय सिद्धांतों का पालन करता है और डेटा फैलाव का अधिक सटीक प्रतिनिधित्व प्रदान करता है।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Mean deviation considers absolute values of deviations.",
         "It ignores algebraic signs, affecting variability representation.",
-        "Printed answer key: (B) I and II only"
+        "Printed answer key: (C) I and II only"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -510,8 +510,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दिए गए दो कथन हैं: एक को\nअसर्शन (A) के रूप में लेबल किया गया है\nऔर दूसरे को कारण (R) के रूप में लेबल किया गया है।\nअसर्शन (A): एक सामान्य संभाव्यता वक्र\n(NPC) आधार रेखा के प्रति आसिम्प्टोटिक है।\nकारण (R): यह वक्र कभी भी वास्तव में\nX-धुरी को नहीं छूता, जिसका अर्थ है कि स्कोर\nसिद्धांत रूप से दोनों दिशाओं में अनंत तक\nविस्तारित हो सकते हैं।",
       "options_hindi": [
-        "दोनों A और R सत्य हैं और R A का सही स्पष्टीकरण है",
         "दोनों A और R सत्य हैं लेकिन R A का सही स्पष्टीकरण नहीं है",
+        "दोनों A और R सत्य हैं और R A का सही स्पष्टीकरण है",
         "A सत्य है लेकिन R गलत है",
         "A गलत है लेकिन R सत्य है"
       ],
@@ -526,20 +526,20 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled\nas Assertion (A) and the other is labelled as\nReason (R).\nAssertion (A): A Normal Probability Curve\n(NPC) is asymptotic to the base line.\nReason (R): The curve never actually touches\nthe X-axis, implying that scores can theoretically\nextend to infinity in both directions.",
       "options_english": [
-        "Both A and R are true and R is the correct explanation of A",
         "Both A and R are true but R is not the correct explanation of A",
+        "Both A and R are true and R is the correct explanation of A",
         "A is true but R is false",
         "A is false but R is true"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "The Normal Probability Curve is asymptotic to its horizontal baseline, meaning the tails approach the horizontal axis ever more closely without ever touching it. Mathematically, this property signifies that extreme theoretical scores extend indefinitely toward positive and negative infinity, reflecting the theoretical possibility of obtaining extreme standard deviation scores.",
-      "explanation_hindi": "सही उत्तर (a) है। सामान्य संभाव्यता वक्र अपने क्षैतिज आधार रेखा के प्रति आसिम्प्टोटिक है, जिसका अर्थ है कि पूंछें क्षैतिज धुरी के प्रति कभी भी नहीं छूती हैं। गणितीय रूप से, यह गुण यह दर्शाता है कि चरम सिद्धांतिक स्कोर सकारात्मक और नकारात्मक अनंतता की ओर अनंत रूप से विस्तारित हो सकते हैं, जो चरम मानक विचलन स्कोर प्राप्त करने की सिद्धांतिक संभावना को दर्शाता है।",
+      "explanation_hindi": "सही उत्तर (b) है। सामान्य संभाव्यता वक्र अपने क्षैतिज आधार रेखा के प्रति आसिम्प्टोटिक है, जिसका अर्थ है कि पूंछें क्षैतिज धुरी के प्रति कभी भी नहीं छूती हैं। गणितीय रूप से, यह गुण यह दर्शाता है कि चरम सिद्धांतिक स्कोर सकारात्मक और नकारात्मक अनंतता की ओर अनंत रूप से विस्तारित हो सकते हैं, जो चरम मानक विचलन स्कोर प्राप्त करने की सिद्धांतिक संभावना को दर्शाता है।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Normal Probability Curve is asymptotic to the baseline.",
         "Extreme scores can theoretically extend to infinity.",
-        "Printed answer key: (A) Both A and R are true and R is the correct explanation of A."
+        "Printed answer key: (B) Both A and R are true and R is the correct explanation of A."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -550,9 +550,9 @@
       "question_hindi": "कौन-सी ग्राफिकल प्रस्तुति एक वृत्त है जिसे क्षेत्रों में विभाजित किया गया है, जिनका क्षेत्र उन श्रेणियों की आवृत्तियों के अनुपात में है जिन्हें वे दर्शाते हैं?",
       "options_hindi": [
         "हिस्टोग्राम",
-        "फ्रीक्वेंसी पॉलीगॉन",
+        "पाई चार्ट",
         "ओगिव",
-        "पाई चार्ट"
+        "फ्रीक्वेंसी पॉलीगॉन"
       ],
       "option_labels": [
         "A",
@@ -566,19 +566,19 @@
       "question_english": "Which graphical representation consists of a circle divided into sectors whose areas are proportional to the frequencies of the categories they represent?",
       "options_english": [
         "Histogram",
-        "Frequency Polygon",
+        "Pie Chart",
         "Ogive",
-        "Pie Chart"
+        "Frequency Polygon"
       ],
-      "correct_answer": "d",
+      "correct_answer": "b",
       "explanation_english": "A pie chart is a circular graphic divided into proportional sectors representing categorical data components. The central angle and surface area of each sector are directly proportional to the percentage or frequency of the category it represents, providing an intuitive visual breakdown of parts relative to a whole.",
-      "explanation_hindi": "सही उत्तर (d) है। पाई चार्ट एक वृत्तीय ग्राफिक है जिसे अनुपातिक क्षेत्रों में विभाजित किया गया है जो श्रेणीबद्ध डेटा घटकों का प्रतिनिधित्व करता है। प्रत्येक क्षेत्र का केंद्रीय कोण और सतह क्षेत्र उस श्रेणी के प्रतिशत या आवृत्ति के सीधे अनुपात में होता है जिसे यह दर्शाता है, जो एक संपूर्ण के सापेक्ष भागों का सहज दृश्य विभाजन प्रदान करता है।",
+      "explanation_hindi": "सही उत्तर (b) है। पाई चार्ट एक वृत्तीय ग्राफिक है जिसे अनुपातिक क्षेत्रों में विभाजित किया गया है जो श्रेणीबद्ध डेटा घटकों का प्रतिनिधित्व करता है। प्रत्येक क्षेत्र का केंद्रीय कोण और सतह क्षेत्र उस श्रेणी के प्रतिशत या आवृत्ति के सीधे अनुपात में होता है जिसे यह दर्शाता है, जो एक संपूर्ण के सापेक्ष भागों का सहज दृश्य विभाजन प्रदान करता है।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Pie charts are effective for displaying relative proportions of categories.",
         "Each sector's area represents the frequency of the corresponding category.",
-        "Printed answer key: (D) Pie Chart"
+        "Printed answer key: (B) Pie Chart"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -590,8 +590,8 @@
       "options_hindi": [
         "प्रगति रिपोर्ट केवल एक समापन माप के रूप में कार्य करती है, जबकि अंतिम रिपोर्ट कार्ड विशेष रूप से एक प्रारंभिक उद्देश्य के लिए कार्य करता है।",
         "प्रगति रिपोर्ट केवल संख्यात्मक अंक रिकॉर्ड करती है, जबकि अंतिम रिपोर्ट कार्ड विशेष रूप से अक्षर ग्रेड प्रदर्शित करता है।",
-        "प्रगति रिपोर्ट अंतरिम फीडबैक देती है, जबकि रिपोर्ट कार्ड अंतिम उपलब्धियों का सारांश प्रस्तुत करता है।",
-        "प्रगति रिपोर्ट सह-शैक्षणिक व्यक्तिगत विकास का मूल्यांकन करती है, जबकि अंतिम रिपोर्ट कार्ड शैक्षणिक विषयों का आकलन करती है।"
+        "प्रगति रिपोर्ट सह-शैक्षणिक व्यक्तिगत विकास का मूल्यांकन करती है, जबकि अंतिम रिपोर्ट कार्ड शैक्षणिक विषयों का आकलन करती है।",
+        "प्रगति रिपोर्ट अंतरिम फीडबैक देती है, जबकि रिपोर्ट कार्ड अंतिम उपलब्धियों का सारांश प्रस्तुत करता है।"
       ],
       "option_labels": [
         "A",
@@ -606,18 +606,18 @@
       "options_english": [
         "A Progress Report functions solely as a summative measure, whereas a final Report Card serves an exclusively formative purpose.",
         "A Progress Report strictly records numerical marks, whereas a final Report Card exclusively displays letter grades.",
-        "A Progress Report gives interim feedback, whereas a Report Card summarizes final achievement.",
-        "A Progress Report evaluates co-scholastic personal growth, whereas a final Report Card assesses scholastic academic subjects."
+        "A Progress Report evaluates co-scholastic personal growth, whereas a final Report Card assesses scholastic academic subjects.",
+        "A Progress Report gives interim feedback, whereas a Report Card summarizes final achievement."
       ],
-      "correct_answer": "d",
+      "correct_answer": "c",
       "explanation_english": "A Progress Report evaluates co-scholastic personal growth, providing interim feedback on a student's development, while a final Report Card summarizes the student's overall academic achievement at the end of a term. This distinction is crucial as it highlights the different purposes of these documents in the educational assessment process. The Progress Report focuses on ongoing development, whereas the Report Card reflects final outcomes.",
-      "explanation_hindi": "सही उत्तर (d) है। प्रगति रिपोर्ट सह-शैक्षणिक व्यक्तिगत विकास का मूल्यांकन करती है, जो छात्र के विकास पर अंतरिम फीडबैक प्रदान करती है, जबकि अंतिम रिपोर्ट कार्ड एक अवधि के अंत में छात्र की समग्र शैक्षणिक उपलब्धियों का सारांश प्रस्तुत करता है। यह अंतर महत्वपूर्ण है क्योंकि यह शैक्षणिक मूल्यांकन प्रक्रिया में इन दस्तावेजों के विभिन्न उद्देश्यों को उजागर करता है। प्रगति रिपोर्ट चल रहे विकास पर ध्यान केंद्रित करती है, जबकि रिपोर्ट कार्ड अंतिम परिणामों को दर्शाता है।",
+      "explanation_hindi": "सही उत्तर (c) है। प्रगति रिपोर्ट सह-शैक्षणिक व्यक्तिगत विकास का मूल्यांकन करती है, जो छात्र के विकास पर अंतरिम फीडबैक प्रदान करती है, जबकि अंतिम रिपोर्ट कार्ड एक अवधि के अंत में छात्र की समग्र शैक्षणिक उपलब्धियों का सारांश प्रस्तुत करता है। यह अंतर महत्वपूर्ण है क्योंकि यह शैक्षणिक मूल्यांकन प्रक्रिया में इन दस्तावेजों के विभिन्न उद्देश्यों को उजागर करता है। प्रगति रिपोर्ट चल रहे विकास पर ध्यान केंद्रित करती है, जबकि रिपोर्ट कार्ड अंतिम परिणामों को दर्शाता है।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "प्रगति रिपोर्ट सह-शैक्षणिक विकास का मूल्यांकन करती है।",
         "अंतिम रिपोर्ट कार्ड शैक्षणिक उपलब्धियों का सारांश प्रस्तुत करता है।",
-        "Printed answer key: (D) प्रगति रिपोर्ट सह-शैक्षणिक व्यक्तिगत विकास का मूल्यांकन करती है, जबकि अंतिम रिपोर्ट कार्ड शैक्षणिक विषयों का आकलन करती है।"
+        "Printed answer key: (C) प्रगति रिपोर्ट सह-शैक्षणिक व्यक्तिगत विकास का मूल्यांकन करती है, जबकि अंतिम रिपोर्ट कार्ड शैक्षणिक विषयों का आकलन करती है।"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -704,8 +704,8 @@
       "question_hindi": "किसी परीक्षण की विश्वसनीयता का आकलन करने के लिए सामान्यतः निम्नलिखित में से किसका प्रयोग किया जाता है?",
       "options_hindi": [
         "माध्य विचलन",
-        "क्रोनबैक का अल्फा, एक सहसंबंध-आधारित गुणांक",
         "शतमक क्रम",
+        "क्रोनबैक का अल्फा, एक सहसंबंध-आधारित गुणांक",
         "मानक प्राप्तांक (z-score)"
       ],
       "option_labels": [
@@ -720,18 +720,18 @@
       "question_english": "Which of the following is commonly used to estimate the reliability of a test?",
       "options_english": [
         "Mean deviation",
-        "Cronbach's alpha, a correlation-based coefficient",
         "Percentile rank",
+        "Cronbach's alpha, a correlation-based coefficient",
         "Standard score (z-score)"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "Reliability is estimated with correlation-based coefficients such as Pearson's r and Cronbach's alpha, which show the consistency of scores.",
-      "explanation_hindi": "सही उत्तर (b) है। विश्वसनीयता का आकलन पियर्सन r और क्रोनबैक अल्फा जैसे सहसंबंध-आधारित गुणांकों से किया जाता है, जो अंकों की संगति दर्शाते हैं।",
+      "explanation_hindi": "सही उत्तर (c) है। विश्वसनीयता का आकलन पियर्सन r और क्रोनबैक अल्फा जैसे सहसंबंध-आधारित गुणांकों से किया जाता है, जो अंकों की संगति दर्शाते हैं।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Reliability is estimated with correlation-based coefficients such as Pearson's r and Cronbach's alpha, which show the consistency of scores..",
-        "Printed answer key: (B) Cronbach's alpha, a correlation-based coefficient"
+        "Printed answer key: (C) Cronbach's alpha, a correlation-based coefficient"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

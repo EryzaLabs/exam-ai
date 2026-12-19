@@ -10,9 +10,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दो कथन दिए गए हैं: एक को कथन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है। \nकथन (A): एक सरकारी कर्मचारी जो नियमित आधार पर एक नई पोस्ट पर नियुक्त होता है, वह अपनी पिछली पोस्ट पर स्थायी रूप से अधिकार नहीं रख सकता। \nकारण (R): FR 9(13) के तहत, एक अधिकार उस स्थायी पद को धारण करने का शीर्षक है, जो तब समाप्त हो जाता है जब वह किसी अन्य स्थायी पद पर पुष्टि हो जाते हैं।",
       "options_hindi": [
-        "दोनों A और R सत्य हैं और R A का सही स्पष्टीकरण है",
-        "दोनों A और R सत्य हैं लेकिन R A का सही स्पष्टीकरण नहीं है",
         "A सत्य है लेकिन R गलत है",
+        "दोनों A और R सत्य हैं लेकिन R A का सही स्पष्टीकरण नहीं है",
+        "दोनों A और R सत्य हैं और R A का सही स्पष्टीकरण है",
         "A और R दोनों गलत हैं"
       ],
       "option_labels": [
@@ -26,20 +26,20 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). \nAssertion (A): A government servant who is appointed to a new post on a regular basis cannot retain a lien on their previous post permanently. \nReason (R): Under FR 9(13), a lien represents the title of a government servant to hold substantively a permanent post, which ceases once they are confirmed in another permanent post.",
       "options_english": [
-        "Both A and R are true and R is the correct explanation of A",
-        "Both A and R are true but R is not the correct explanation of A",
         "A is true but R is false",
+        "Both A and R are true but R is not the correct explanation of A",
+        "Both A and R are true and R is the correct explanation of A",
         "Both A and R are false"
       ],
-      "correct_answer": "a",
-      "explanation_english": "The correct answer is (a). A permanent government servant holds a lien on a post, which represents the legal title to hold substantively a permanent post under Fundamental Rule 9(13). When appointed and confirmed in another permanent post, the employee acquires a new lien, causing the previous lien to terminate automatically to avoid dual permanent holdings.",
-      "explanation_hindi": "सही उत्तर (a) है। एक स्थायी सरकारी कर्मचारी एक पद पर अधिकार रखता है, जो FR 9(13) के तहत स्थायी पद को धारण करने का कानूनी शीर्षक है। जब किसी अन्य स्थायी पद पर नियुक्त और पुष्टि की जाती है, तो कर्मचारी एक नया अधिकार प्राप्त करता है, जिससे पिछले अधिकार का स्वतः समाप्त होना होता है ताकि दो स्थायी पदों का धारक न हो सके।",
+      "correct_answer": "c",
+      "explanation_english": "The correct answer is (c). A permanent government servant holds a lien on a post, which represents the legal title to hold substantively a permanent post under Fundamental Rule 9(13). When appointed and confirmed in another permanent post, the employee acquires a new lien, causing the previous lien to terminate automatically to avoid dual permanent holdings.",
+      "explanation_hindi": "सही उत्तर (c) है। एक स्थायी सरकारी कर्मचारी एक पद पर अधिकार रखता है, जो FR 9(13) के तहत स्थायी पद को धारण करने का कानूनी शीर्षक है। जब किसी अन्य स्थायी पद पर नियुक्त और पुष्टि की जाती है, तो कर्मचारी एक नया अधिकार प्राप्त करता है, जिससे पिछले अधिकार का स्वतः समाप्त होना होता है ताकि दो स्थायी पदों का धारक न हो सके।",
       "topic": "Fundamental and Supplementary Rules FR and SR",
       "difficulty": "medium",
       "key_facts": [
         "FR 9(13) outlines the rules regarding lien for government servants.",
         "A lien ceases when a government servant is confirmed in a new permanent post.",
-        "Printed answer key: (A) Both A and R are true and R is the correct explanation of A"
+        "Printed answer key: (C) Both A and R are true and R is the correct explanation of A"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -50,8 +50,8 @@
       "question_hindi": "यदि एक सरकारी कर्मचारी बिना अनुमति के छुट्टी की अवधि समाप्त होने के बाद अनुपस्थित रहता है, तो FR 17-A और CCS (छुट्टी) नियमों के तहत क्या परिणाम होता है?",
       "options_hindi": [
         "अनधिकृत अनुपस्थिति की अवधि को प्राधिकरण द्वारा बिना वेतन के असाधारण छुट्टी के रूप में स्वचालित रूप से नियमित किया जाता है",
-        "अनधिकृत अनुपस्थिति की अवधि को खाते में उपलब्ध आधी वेतन छुट्टी के संतुलन के खिलाफ स्वचालित रूप से डेबिट किया जाता है",
         "कोई छुट्टी वेतन नहीं दिया जाता है, और यह सेवा में एक ब्रेक का कारण बनता है (डाईस-नॉन) जब तक कि नियमित नहीं किया जाता",
+        "अनधिकृत अनुपस्थिति की अवधि को खाते में उपलब्ध आधी वेतन छुट्टी के संतुलन के खिलाफ स्वचालित रूप से डेबिट किया जाता है",
         "कर्मचारी को एक स्वचालित छुट्टी विस्तार दिया जाता है, जो कि अवधि पर दस प्रतिशत वेतन दंड लगाने के अधीन है"
       ],
       "option_labels": [
@@ -66,20 +66,20 @@
       "question_english": "If a government servant stays absent after the expiry of leave without authorization, what is the consequence under FR 17-A and CCS (Leave) Rules?",
       "options_english": [
         "The period of unauthorized absence is automatically regularized as Extraordinary Leave without pay by the authority",
-        "The period of unauthorized absence is automatically debited against available Half Pay Leave balance in the account",
         "No leave salary is paid, and it causes a break in service (dies-non) unless regularized",
+        "The period of unauthorized absence is automatically debited against available Half Pay Leave balance in the account",
         "The employee is granted an automatic leave extension subject to imposing a ten percent salary penalty on the period"
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "No leave salary is paid, and it causes a break in service (dies-non) unless regularized. Under Fundamental Rule 17-A and Leave Rules, overstaying sanctioned leave without explicit prior permission results in unauthorized absence. No leave salary is payable for such period, and the absence is treated as dies-non, causing an interruption or break in service unless formally regularized by the competent administrative authority.",
-      "explanation_hindi": "सही उत्तर (c) है। कोई छुट्टी वेतन नहीं दिया जाता है, और यह सेवा में एक ब्रेक का कारण बनता है (डाईस-नॉन) जब तक कि नियमित नहीं किया जाता। मौलिक नियम 17-ए और छुट्टी नियमों के तहत, बिना स्पष्ट पूर्व अनुमति के स्वीकृत छुट्टी की अवधि को पार करना अनधिकृत अनुपस्थिति का परिणाम होता है। ऐसी अवधि के लिए कोई छुट्टी वेतन देय नहीं है, और अनुपस्थिति को डाईस-नॉन के रूप में माना जाता है, जो सेवा में एक रुकावट या ब्रेक का कारण बनता है जब तक कि इसे सक्षम प्रशासनिक प्राधिकरण द्वारा औपचारिक रूप से नियमित नहीं किया जाता।",
+      "explanation_hindi": "सही उत्तर (b) है। कोई छुट्टी वेतन नहीं दिया जाता है, और यह सेवा में एक ब्रेक का कारण बनता है (डाईस-नॉन) जब तक कि नियमित नहीं किया जाता। मौलिक नियम 17-ए और छुट्टी नियमों के तहत, बिना स्पष्ट पूर्व अनुमति के स्वीकृत छुट्टी की अवधि को पार करना अनधिकृत अनुपस्थिति का परिणाम होता है। ऐसी अवधि के लिए कोई छुट्टी वेतन देय नहीं है, और अनुपस्थिति को डाईस-नॉन के रूप में माना जाता है, जो सेवा में एक रुकावट या ब्रेक का कारण बनता है जब तक कि इसे सक्षम प्रशासनिक प्राधिकरण द्वारा औपचारिक रूप से नियमित नहीं किया जाता।",
       "topic": "Fundamental and Supplementary Rules FR and SR",
       "difficulty": "medium",
       "key_facts": [
         "Fundamental Rule 17-A outlines the consequences of unauthorized absence.",
         "CCS (Leave) Rules specify that no leave salary is payable during unauthorized absence.",
         "Absence is treated as dies-non unless regularized.",
-        "Printed answer key: (C) No leave salary is paid, and it causes a break"
+        "Printed answer key: (B) No leave salary is paid, and it causes a break"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -130,8 +130,8 @@
       "options_hindi": [
         "I, II और IV",
         "I, III और IV",
-        "II, III और IV",
-        "I, II, III और IV"
+        "I, II, III और IV",
+        "II, III और IV"
       ],
       "option_labels": [
         "A",
@@ -146,18 +146,18 @@
       "options_english": [
         "I, II and IV",
         "I, III and IV",
-        "II, III and IV",
-        "I, II, III and IV"
+        "I, II, III and IV",
+        "II, III and IV"
       ],
-      "correct_answer": "d",
+      "correct_answer": "c",
       "explanation_english": "All statements I, II, III, and IV are correct regarding Commuted Leave. Commuted Leave is granted on medical grounds or for approved study in public interest without a medical certificate. Female employees can take up to 60 days of Commuted Leave following maternity leave without medical certification. If an employee resigns while on Commuted Leave, it must be reconverted to Half Pay Leave for recovery of excess salary.",
-      "explanation_hindi": "सही उत्तर (d) है। समायोजित अवकाश के बारे में सभी कथन I, II, III और IV सही हैं। समायोजित अवकाश चिकित्सा कारणों पर या सार्वजनिक हित में स्वीकृत अध्ययन के लिए चिकित्सा प्रमाणपत्र के बिना दिया जाता है। महिला कर्मचारियों को मातृत्व अवकाश के बाद चिकित्सा प्रमाणपत्र के बिना 60 दिनों तक समायोजित अवकाश लेने की अनुमति है। यदि कोई कर्मचारी समायोजित अवकाश के दौरान इस्तीफा देता है, तो इसे आधे वेतन की छुट्टी में वापस परिवर्तित किया जाना चाहिए ताकि अतिरिक्त वेतन की वसूली की जा सके।",
+      "explanation_hindi": "सही उत्तर (c) है। समायोजित अवकाश के बारे में सभी कथन I, II, III और IV सही हैं। समायोजित अवकाश चिकित्सा कारणों पर या सार्वजनिक हित में स्वीकृत अध्ययन के लिए चिकित्सा प्रमाणपत्र के बिना दिया जाता है। महिला कर्मचारियों को मातृत्व अवकाश के बाद चिकित्सा प्रमाणपत्र के बिना 60 दिनों तक समायोजित अवकाश लेने की अनुमति है। यदि कोई कर्मचारी समायोजित अवकाश के दौरान इस्तीफा देता है, तो इसे आधे वेतन की छुट्टी में वापस परिवर्तित किया जाना चाहिए ताकि अतिरिक्त वेतन की वसूली की जा सके।",
       "topic": "Fundamental and Supplementary Rules FR and SR",
       "difficulty": "medium",
       "key_facts": [
         "Commuted Leave can be granted on medical grounds or for approved study.",
         "Female employees can take up to 60 days of Commuted Leave after maternity leave.",
-        "Printed answer key: (D) I, II, III and IV"
+        "Printed answer key: (C) I, II, III and IV"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -167,10 +167,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "कौन-सी भत्ता विशेष रूप से एक कर्मचारी को तब दी जाती है जब उन्हें सार्वजनिक हित में दूसरे विभाग में प्रतिनियुक्ति पर स्थानांतरित किया जाता है, प्रतिनियुक्ति पद के वेतन का विकल्प चुनने के बदले?",
       "options_hindi": [
-        "प्रतिनियुक्ति (कार्य) भत्ता",
+        "गैर-व्यवसायिक भत्ता",
         "विदेशी सेवा भत्ता",
         "विशेष मुआवजा भत्ता",
-        "गैर-व्यवसायिक भत्ता"
+        "प्रतिनियुक्ति (कार्य) भत्ता"
       ],
       "option_labels": [
         "A",
@@ -183,20 +183,20 @@
       "language": "bilingual",
       "question_english": "Which allowance is specifically granted to an employee when they are transferred on deputation to another department in the public interest, in lieu of opting for the pay of the deputation post?",
       "options_english": [
-        "Deputation (Duty) Allowance",
+        "Non-Practicing Allowance",
         "Foreign Service Allowance",
         "Special Compensatory Allowance",
-        "Non-Practicing Allowance"
+        "Deputation (Duty) Allowance"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "When a government servant is transferred on deputation to another department in public interest without opting for the pay scale of the deputation post, they are granted Deputation (Duty) Allowance. This allowance compensates the employee for taking up official responsibilities in a different administrative setup or cadre outside their parent department.",
-      "explanation_hindi": "सही उत्तर (a) है। जब एक सरकारी कर्मचारी को सार्वजनिक हित में दूसरे विभाग में प्रतिनियुक्ति पर स्थानांतरित किया जाता है और वे प्रतिनियुक्ति पद के वेतन का विकल्प नहीं चुनते, तो उन्हें प्रतिनियुक्ति (कार्य) भत्ता दिया जाता है। यह भत्ता कर्मचारी को उनके मूल विभाग से बाहर एक अलग प्रशासनिक सेटअप या श्रेणी में आधिकारिक जिम्मेदारियों को संभालने के लिए मुआवजा प्रदान करता है।",
+      "explanation_hindi": "सही उत्तर (d) है। जब एक सरकारी कर्मचारी को सार्वजनिक हित में दूसरे विभाग में प्रतिनियुक्ति पर स्थानांतरित किया जाता है और वे प्रतिनियुक्ति पद के वेतन का विकल्प नहीं चुनते, तो उन्हें प्रतिनियुक्ति (कार्य) भत्ता दिया जाता है। यह भत्ता कर्मचारी को उनके मूल विभाग से बाहर एक अलग प्रशासनिक सेटअप या श्रेणी में आधिकारिक जिम्मेदारियों को संभालने के लिए मुआवजा प्रदान करता है।",
       "topic": "Fundamental and Supplementary Rules FR and SR",
       "difficulty": "easy",
       "key_facts": [
         "Deputation (Duty) Allowance is granted during deputation.",
         "It compensates for responsibilities in a different department.",
-        "Printed answer key: (A) Deputation (Duty) Allowance"
+        "Printed answer key: (D) Deputation (Duty) Allowance"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -246,9 +246,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दो कथन दिए गए हैं: एक को\nअसर्शन (A) और दूसरे को\nकारण (R) के रूप में लेबल किया गया है।",
       "options_hindi": [
-        "A और R दोनों सत्य हैं, और R, A की सही व्याख्या है।",
-        "A और R दोनों सत्य हैं, लेकिन R, A की सही व्याख्या नहीं है।",
         "A सत्य है, लेकिन R असत्य है।",
+        "A और R दोनों सत्य हैं, लेकिन R, A की सही व्याख्या नहीं है।",
+        "A और R दोनों सत्य हैं, और R, A की सही व्याख्या है।",
         "A असत्य है, लेकिन R सत्य है।"
       ],
       "option_labels": [
@@ -262,20 +262,20 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).",
       "options_english": [
-        "Both A and R are true, and R is the correct explanation of A.",
-        "Both A and R are true, but R is NOT the correct explanation of A.",
         "A is true, but R is false.",
+        "Both A and R are true, but R is NOT the correct explanation of A.",
+        "Both A and R are true, and R is the correct explanation of A.",
         "A is false, but R is true."
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Both A and R are true and R is the correct explanation of A. Under Central Civil Services Leave Rules, Commuted Leave not exceeding half the amount of Half Pay Leave due can be granted on medical certificate. When Commuted Leave is sanctioned, double the number of days is debited against the employee’s Half Pay Leave account, while granting full pay salary for that period.",
-      "explanation_hindi": "सही उत्तर (a) है। दोनों A और R सत्य हैं और R, A का सही स्पष्टीकरण है। केंद्रीय सिविल सेवा अवकाश नियमों के तहत, चिकित्सा प्रमाणपत्र पर आधे वेतन की छुट्टी के आधे हिस्से से अधिक नहीं, समायोजित अवकाश दिया जा सकता है। जब समायोजित अवकाश स्वीकृत किया जाता है, तो कर्मचारियों के आधे वेतन की छुट्टी खाते से दिनों की संख्या को दोगुना किया जाता है, जबकि उस अवधि के लिए पूर्ण वेतन दिया जाता है।",
+      "explanation_hindi": "सही उत्तर (c) है। दोनों A और R सत्य हैं और R, A का सही स्पष्टीकरण है। केंद्रीय सिविल सेवा अवकाश नियमों के तहत, चिकित्सा प्रमाणपत्र पर आधे वेतन की छुट्टी के आधे हिस्से से अधिक नहीं, समायोजित अवकाश दिया जा सकता है। जब समायोजित अवकाश स्वीकृत किया जाता है, तो कर्मचारियों के आधे वेतन की छुट्टी खाते से दिनों की संख्या को दोगुना किया जाता है, जबकि उस अवधि के लिए पूर्ण वेतन दिया जाता है।",
       "topic": "Fundamental and Supplementary Rules FR and SR",
       "difficulty": "medium",
       "key_facts": [
         "Commuted Leave can be granted on medical grounds.",
         "Double the number of days is debited against Half Pay Leave account.",
-        "Printed answer key: (A) Both A and R are true and R is the correct."
+        "Printed answer key: (C) Both A and R are true and R is the correct."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -324,8 +324,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "केंद्रीय सिविल सेवा (जॉइनिंग टाइम) नियम, 1979 के तहत, जॉइनिंग टाइम वेतन बराबर है:\n(A) पुराने पद पर चार्ज छोड़ने से पहले का वेतन\n(B) नए पद से सीधे जुड़े हुए स्थायी या कार्यकारी वेतन\n(C) औसत वेतन जो कि",
       "options_hindi": [
-        "चार्ज छोड़ने से पहले का वेतन",
         "नए पद से जुड़े स्थायी या कार्यकारी वेतन",
+        "चार्ज छोड़ने से पहले का वेतन",
         "औसत वेतन जो कि",
         "अन्य विकल्प"
       ],
@@ -340,20 +340,20 @@
       "language": "bilingual",
       "question_english": "Under the Central Civil Services (Joining Time) Rules, 1979, the joining time pay is equal to:\nPay drawn before relinquishing charge at the old post.",
       "options_english": [
-        "Pay drawn before relinquishing charge at the old post",
         "The substantive or officiating pay attached directly to the new post",
+        "Pay drawn before relinquishing charge at the old post",
         "The average pay calculated between the",
         "अन्य विकल्प"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Under the Central Civil Services Joining Time Rules 1979, joining time pay is equal to the pay drawn by the government servant immediately before relinquishing charge at the old post. The employee also continues to draw applicable Dearness Allowance and House Rent Allowance admissible at the old station during transit.",
-      "explanation_hindi": "सही उत्तर (a) है। केंद्रीय सिविल सेवा जॉइनिंग टाइम नियम 1979 के तहत, जॉइनिंग टाइम वेतन उस सरकारी कर्मचारी द्वारा चार्ज छोड़ने से पहले प्राप्त वेतन के बराबर होता है। कर्मचारी ट्रांजिट के दौरान पुराने स्थान पर लागू महंगाई भत्ता और हाउस रेंट भत्ता भी प्राप्त करता है।",
+      "explanation_hindi": "सही उत्तर (b) है। केंद्रीय सिविल सेवा जॉइनिंग टाइम नियम 1979 के तहत, जॉइनिंग टाइम वेतन उस सरकारी कर्मचारी द्वारा चार्ज छोड़ने से पहले प्राप्त वेतन के बराबर होता है। कर्मचारी ट्रांजिट के दौरान पुराने स्थान पर लागू महंगाई भत्ता और हाउस रेंट भत्ता भी प्राप्त करता है।",
       "topic": "Fundamental and Supplementary Rules FR and SR",
       "difficulty": "easy",
       "key_facts": [
         "Central Civil Services (Joining Time) Rules, 1979",
         "Joining time pay is equal to pay drawn before relinquishing charge.",
-        "Printed answer key: (A) Pay drawn before relinquishing charge at the"
+        "Printed answer key: (B) Pay drawn before relinquishing charge at the"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -404,9 +404,9 @@
       "question_hindi": "I, II और IV के संबंध में, निम्नलिखित में से कौन सा सही है?",
       "options_hindi": [
         "प्राथमिक परिभाषा और वैधानिक ढांचा",
-        "सामान्य सिद्धांत",
+        "रणनीतिक दिशानिर्देश",
         "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "सामान्य सिद्धांत"
       ],
       "option_labels": [
         "A",
@@ -420,20 +420,20 @@
       "question_english": "Regarding I, II and IV, which of the following is correct?",
       "options_english": [
         "Primary definition and statutory framework",
-        "General principles",
+        "Strategic guidelines",
         "Operational criteria",
-        "Strategic guidelines"
+        "General principles"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Joining time enables government servants to join a new post at the same or a different station in public interest. Maximum joining time is 15 days for distances exceeding 1000 kilometers. Unutilized joining time can be credited to earned leave rather than forfeited, and joining time is not admissible for voluntary transfer requests.",
-      "explanation_hindi": "सही उत्तर (b) है।joining time सरकारी कर्मचारियों को सार्वजनिक हित में एक नए पद पर उसी या किसी अन्य स्थान पर शामिल होने की अनुमति देता है। 1000 किलोमीटर से अधिक की दूरी के लिए अधिकतम joining time 15 दिन है। अप्रयुक्त joining time को अर्जित अवकाश में श्रेय दिया जा सकता है, न कि जब्त किया जा सकता है, और स्वैच्छिक स्थानांतरण अनुरोधों के लिए joining time स्वीकार्य नहीं है।",
+      "explanation_hindi": "सही उत्तर (d) है।joining time सरकारी कर्मचारियों को सार्वजनिक हित में एक नए पद पर उसी या किसी अन्य स्थान पर शामिल होने की अनुमति देता है। 1000 किलोमीटर से अधिक की दूरी के लिए अधिकतम joining time 15 दिन है। अप्रयुक्त joining time को अर्जित अवकाश में श्रेय दिया जा सकता है, न कि जब्त किया जा सकता है, और स्वैच्छिक स्थानांतरण अनुरोधों के लिए joining time स्वीकार्य नहीं है।",
       "topic": "Fundamental and Supplementary Rules FR and SR",
       "difficulty": "medium",
       "key_facts": [
         "Joining time is a provision for government servants to transition to new posts.",
         "Maximum joining time is 15 days for distances over 1000 kilometers.",
         "Unutilized joining time can be credited to earned leave.",
-        "Printed answer key: (B) General principles"
+        "Printed answer key: (D) General principles"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -443,8 +443,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "सुश्री गुप्ता, एक प्रधान, को एक व्यक्तिगत आपात स्थिति है। वह 15 दिनों के लिए अर्जित अवकाश (ईएल) के लिए आवेदन करती हैं। सक्षम प्राधिकरण उनके अवकाश को अस्वीकृत करता है यह कहते हुए कि चल रहे आधिकारिक परीक्षा हैं। वह तर्क करती हैं कि चूंकि उनके खाते में 200 दिनों का ईएल है, इसलिए उन्हें इसे लेने का अधिकार है। सही प्रशासनिक स्थिति क्या है?",
       "options_hindi": [
-        "सुश्री गुप्ता सही हैं; संचयित ईएल को किसी भी प्रशासनिक परिस्थितियों के तहत अस्वीकृत नहीं किया जा सकता।",
         "स्वीकृति प्राधिकरण सार्वजनिक सेवा की आवश्यकताओं के अनुसार अवकाश को अस्वीकृत या रद्द कर सकता है।",
+        "सुश्री गुप्ता सही हैं; संचयित ईएल को किसी भी प्रशासनिक परिस्थितियों के तहत अस्वीकृत नहीं किया जा सकता।",
         "अवकाश केवल प्रशासनिक प्राधिकरण द्वारा अस्वीकृत किया जा सकता है यदि कर्मचारी का कुल अवकाश बैलेंस 30 दिनों से कम है।",
         "उन्हें आधिकारिक बोर्ड परीक्षा कर्तव्यों के दौरान अर्जित अवकाश के बजाय स्वचालित रूप से आधा वेतन अवकाश दिया जाना चाहिए।"
       ],
@@ -459,20 +459,20 @@
       "language": "bilingual",
       "question_english": "Ms. Gupta, a Principal, has a personal emergency. She applies for Earned Leave (EL) for 15 days. The competent authority denies her leave citing ongoing official examinations. She argues that since she has 200 days of EL in her account, she has a right to take it. What is the correct administrative position?",
       "options_english": [
-        "Ms. Gupta is correct; accumulated EL cannot be denied under any administrative circumstances during official service.",
         "The sanctioning authority may refuse or revoke leave per public service exigencies.",
+        "Ms. Gupta is correct; accumulated EL cannot be denied under any administrative circumstances during official service.",
         "Leave can only be denied by the administrative authority if the employee’s total leave balance is less than 30 days.",
         "She must automatically be granted Half Pay Leave instead of Earned Leave during official board examination duties."
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "Accumulation of earned leave does not grant an absolute right to take leave. Under Central Civil Services Leave Rules, the competent authority retains administrative discretion to refuse, curtail, or revoke leave whenever public service exigencies require the employee’s physical presence on duty, such as during official examination duties in educational institutions.",
-      "explanation_hindi": "सही उत्तर (b) है। अर्जित अवकाश का संचय अवकाश लेने का पूर्ण अधिकार नहीं देता। केंद्रीय सिविल सेवाएँ अवकाश नियमों के तहत, सक्षम प्राधिकरण के पास प्रशासनिक विवेक है कि वह सार्वजनिक सेवा की आवश्यकताओं के अनुसार अवकाश को अस्वीकृत, कम या रद्द कर सकता है, जैसे कि शैक्षणिक संस्थानों में आधिकारिक परीक्षा कर्तव्यों के दौरान कर्मचारी की शारीरिक उपस्थिति की आवश्यकता होती है।",
+      "explanation_hindi": "सही उत्तर (a) है। अर्जित अवकाश का संचय अवकाश लेने का पूर्ण अधिकार नहीं देता। केंद्रीय सिविल सेवाएँ अवकाश नियमों के तहत, सक्षम प्राधिकरण के पास प्रशासनिक विवेक है कि वह सार्वजनिक सेवा की आवश्यकताओं के अनुसार अवकाश को अस्वीकृत, कम या रद्द कर सकता है, जैसे कि शैक्षणिक संस्थानों में आधिकारिक परीक्षा कर्तव्यों के दौरान कर्मचारी की शारीरिक उपस्थिति की आवश्यकता होती है।",
       "topic": "Fundamental and Supplementary Rules FR and SR",
       "difficulty": "medium",
       "key_facts": [
         "Accumulation of earned leave does not grant an absolute right to take leave.",
         "The competent authority has discretion to refuse or revoke leave based on public service exigencies.",
-        "Printed answer key: (B) The sanctioning authority may refuse or revoke leave per public service exigencies."
+        "Printed answer key: (A) The sanctioning authority may refuse or revoke leave per public service exigencies."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -522,8 +522,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "मूल नियम (FR) और पूरक नियम (SR) भारत सरकार द्वारा निम्नलिखित में से किस तिथि से लागू किए गए थे?",
       "options_hindi": [
-        "1 जनवरी 1922",
         "26 जनवरी 1950",
+        "1 जनवरी 1922",
         "1 अप्रैल 1972",
         "1 जनवरी 1986"
       ],
@@ -538,20 +538,20 @@
       "language": "bilingual",
       "question_english": "The Fundamental Rules (FR) and Supplementary Rules (SR) were originally brought into force by the Government of India with effect from which of the following dates?",
       "options_english": [
-        "1st January 1922",
         "26th January 1950",
+        "1st January 1922",
         "1st April 1972",
         "1st January 1986"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "The Fundamental Rules and Supplementary Rules were originally brought into force by the Government of India with effect from 1st January 1922. These rules regulate the conditions of service, pay, leave, allowances, and deputation of civil servants. They were enacted under the Government of India Act 1919 and continue to govern civil services today.",
-      "explanation_hindi": "सही उत्तर (a) है। मूल नियम और पूरक नियम भारत सरकार द्वारा 1 जनवरी 1922 से लागू किए गए थे। ये नियम नागरिक सेवकों की सेवा की शर्तें, वेतन, छुट्टियाँ, भत्ते और प्रतिनियुक्ति को नियंत्रित करते हैं। इन्हें भारत सरकार अधिनियम 1919 के तहत लागू किया गया था और आज भी ये नागरिक सेवाओं पर लागू होते हैं।",
+      "explanation_hindi": "सही उत्तर (b) है। मूल नियम और पूरक नियम भारत सरकार द्वारा 1 जनवरी 1922 से लागू किए गए थे। ये नियम नागरिक सेवकों की सेवा की शर्तें, वेतन, छुट्टियाँ, भत्ते और प्रतिनियुक्ति को नियंत्रित करते हैं। इन्हें भारत सरकार अधिनियम 1919 के तहत लागू किया गया था और आज भी ये नागरिक सेवाओं पर लागू होते हैं।",
       "topic": "Fundamental and Supplementary Rules FR and SR",
       "difficulty": "easy",
       "key_facts": [
         "मूल नियम और पूरक नियम 1 जनवरी 1922 से लागू हुए।",
         "ये नियम नागरिक सेवकों की सेवा की शर्तों को नियंत्रित करते हैं।",
-        "Printed answer key: (A) 1st January 1922"
+        "Printed answer key: (B) 1st January 1922"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -561,10 +561,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "आधारभूत नियमों के अंतर्गत, \"विदेशी सेवा\" को निम्नलिखित में से किस प्रकार से सबसे अच्छा परिभाषित किया गया है?",
       "options_hindi": [
-        "जिस सेवा में एक सरकारी कर्मचारी को भारत, राज्य या संघ क्षेत्र के समेकित कोष के अलावा किसी अन्य स्रोत से वेतन प्राप्त होता है",
+        "जिस सेवा को भारत सरकार में नियोजित विदेशी नागरिकों द्वारा प्रदान किया जाता है",
         "जिस सेवा को एक सरकारी कर्मचारी भारत के क्षेत्र के बाहर प्रदान करता है",
         "जिस सेवा को एक सरकारी कर्मचारी केंद्रीय सरकार के अन्य मंत्रालय में प्रतिनियुक्ति पर प्रदान करता है",
-        "जिस सेवा को भारत सरकार में नियोजित विदेशी नागरिकों द्वारा प्रदान किया जाता है"
+        "जिस सेवा में एक सरकारी कर्मचारी को भारत, राज्य या संघ क्षेत्र के समेकित कोष के अलावा किसी अन्य स्रोत से वेतन प्राप्त होता है"
       ],
       "option_labels": [
         "A",
@@ -577,20 +577,20 @@
       "language": "bilingual",
       "question_english": "Under the Fundamental Rules, which of the following best defines “Foreign Service”?",
       "options_english": [
-        "Service in which a government servant receives pay from any source other than the Consolidated Fund of India, State, or Union Territory",
+        "Service rendered by foreign nationals employed in the Government of India",
         "Service rendered by a government servant outside the territory of India",
         "Service rendered by a government employee on deputation to another Ministry within the Central Government",
-        "Service rendered by foreign nationals employed in the Government of India"
+        "Service in which a government servant receives pay from any source other than the Consolidated Fund of India, State, or Union Territory"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Under the Fundamental Rules, Foreign Service refers to service rendered by a government servant who receives pay from any source other than the Consolidated Fund of India, a State, or a Union Territory. During foreign service, the government employee retains a lien on their permanent cadre post while serving an outside organization.",
-      "explanation_hindi": "सही उत्तर (a) है। आधारभूत नियमों के अंतर्गत, विदेशी सेवा उस सेवा को संदर्भित करती है जिसे एक सरकारी कर्मचारी किसी अन्य स्रोत से वेतन प्राप्त करते हुए प्रदान करता है, जो भारत, राज्य या संघ क्षेत्र के समेकित कोष से अलग है। विदेशी सेवा के दौरान, सरकारी कर्मचारी अपने स्थायी कैडर पद पर अधिकार बनाए रखते हैं जबकि वे किसी बाहरी संगठन में कार्यरत होते हैं।",
+      "explanation_hindi": "सही उत्तर (d) है। आधारभूत नियमों के अंतर्गत, विदेशी सेवा उस सेवा को संदर्भित करती है जिसे एक सरकारी कर्मचारी किसी अन्य स्रोत से वेतन प्राप्त करते हुए प्रदान करता है, जो भारत, राज्य या संघ क्षेत्र के समेकित कोष से अलग है। विदेशी सेवा के दौरान, सरकारी कर्मचारी अपने स्थायी कैडर पद पर अधिकार बनाए रखते हैं जबकि वे किसी बाहरी संगठन में कार्यरत होते हैं।",
       "topic": "Fundamental and Supplementary Rules FR and SR",
       "difficulty": "medium",
       "key_facts": [
         "विदेशी सेवा का अर्थ है सरकारी कर्मचारी का वेतन किसी अन्य स्रोत से प्राप्त करना।",
         "यह नियम सरकारी कर्मचारियों के लिए उनके स्थायी पद पर अधिकार बनाए रखने की अनुमति देता है।",
-        "Printed answer key: (A) Service in which a government servant"
+        "Printed answer key: (D) Service in which a government servant"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -639,10 +639,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "एक कर्मचारी के लिए आधा वेतन अवकाश (HPL) कैसे गणना किया जाता है जो आधा वर्ष पूरा करने से पहले सेवा से इस्तीफा देता है?\n(A) उन्हें इस्तीफे की सही तारीख की परवाह किए बिना उस आधे वर्ष के लिए पूरे 10 दिनों का क्रेडिट मिलता है\n(B) HPL क्रेडिट पूरी तरह से गैर-स्वीकृत है और पूरे आधे वर्ष के लिए रद्द कर दिया गया है\n(C) HPL का क्रेडिट केवल 5/3 दिनों के हिसाब से दिया जाता है\n(D) HPL का क्रेडिट केवल पूर्ण महीनों के लिए दिया जाता है",
       "options_hindi": [
-        "उन्हें इस्तीफे की सही तारीख की परवाह किए बिना उस आधे वर्ष के लिए पूरे 10 दिनों का क्रेडिट मिलता है",
+        "HPL का क्रेडिट केवल पूर्ण महीनों के लिए दिया जाता है",
         "HPL क्रेडिट पूरी तरह से गैर-स्वीकृत है और पूरे आधे वर्ष के लिए रद्द कर दिया गया है",
         "HPL का क्रेडिट केवल 5/3 दिनों के हिसाब से दिया जाता है",
-        "HPL का क्रेडिट केवल पूर्ण महीनों के लिए दिया जाता है"
+        "उन्हें इस्तीफे की सही तारीख की परवाह किए बिना उस आधे वर्ष के लिए पूरे 10 दिनों का क्रेडिट मिलता है"
       ],
       "option_labels": [
         "A",
@@ -655,19 +655,19 @@
       "language": "bilingual",
       "question_english": "How is Half Pay Leave (HPL) calculated for an employee who resigns from service before completing the half-year?\n(A) They get the full 10 days credit for that half-year regardless of the exact date of resignation\n(B) HPL credit is completely non-admissible and cancelled for the entire half-year\n(C) HPL is credited at 5/3 days per completed month\n(D) HPL is credited only for completed months",
       "options_english": [
-        "They get the full 10 days credit for that half-year regardless of the exact date of resignation",
+        "HPL is credited only for completed months",
         "HPL credit is completely non-admissible and cancelled for the entire half-year",
         "HPL is credited at 5/3 days per completed month",
-        "HPL is credited only for completed months"
+        "They get the full 10 days credit for that half-year regardless of the exact date of resignation"
       ],
-      "correct_answer": "d",
+      "correct_answer": "a",
       "explanation_english": "When a government servant resigns or is removed from service before completing a half-year, Half Pay Leave credit for that half-year is calculated proportionately. The leave account is credited at the rate of 5/3 days for each completed calendar month of service rendered during that specific half-year.",
-      "explanation_hindi": "सही उत्तर (d) है। जब एक सरकारी कर्मचारी आधा वर्ष पूरा करने से पहले इस्तीफा देता है या सेवा से हटा दिया जाता है, तो उस आधे वर्ष के लिए आधा वेतन अवकाश का क्रेडिट अनुपात में गणना किया जाता है। अवकाश खाता उस विशेष आधे वर्ष के दौरान प्रदत्त प्रत्येक पूर्ण कैलेंडर महीने के लिए 5/3 दिनों की दर से क्रेडिट किया जाता है।",
+      "explanation_hindi": "सही उत्तर (a) है। जब एक सरकारी कर्मचारी आधा वर्ष पूरा करने से पहले इस्तीफा देता है या सेवा से हटा दिया जाता है, तो उस आधे वर्ष के लिए आधा वेतन अवकाश का क्रेडिट अनुपात में गणना किया जाता है। अवकाश खाता उस विशेष आधे वर्ष के दौरान प्रदत्त प्रत्येक पूर्ण कैलेंडर महीने के लिए 5/3 दिनों की दर से क्रेडिट किया जाता है।",
       "topic": "Fundamental and Supplementary Rules FR and SR",
       "difficulty": "medium",
       "key_facts": [
         "Half Pay Leave is credited at the rate of 5/3 days for each completed month.",
-        "Printed answer key: (D) HPL is credited only for completed months."
+        "Printed answer key: (A) HPL is credited only for completed months."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

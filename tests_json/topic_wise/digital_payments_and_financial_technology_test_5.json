@@ -8,7 +8,7 @@
     {
       "id": "04c79048-4165-43af-8cf2-bdf8fea9c588",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "26. किस प्रकार का कार्ड उपयोगकर्ता को एक पूर्व-स्वीकृत क्रेडिट सीमा तक खर्च करने की अनुमति देता है जो जारी करने वाले बैंक द्वारा विस्तारित की गई है, बजाय इसके कि सीधे बचत या चालू खाते से पैसे काटे जाएं?",
+      "question_hindi": "किस प्रकार का कार्ड उपयोगकर्ता को एक पूर्व-स्वीकृत क्रेडिट सीमा तक खर्च करने की अनुमति देता है जो जारी करने वाले बैंक द्वारा विस्तारित की गई है, बजाय इसके कि सीधे बचत या चालू खाते से पैसे काटे जाएं?",
       "options_hindi": [
         "क्रेडिट कार्ड",
         "डेबिट कार्ड",
@@ -47,11 +47,11 @@
     {
       "id": "d417ce3f-a515-4342-86e5-a8bc7448cc14",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "99. डेबिट कार्ड का कौन सा घटक एन्क्रिप्टेड डेटा रखता है जो पारंपरिक मैग्नेटिक स्ट्राइप कार्ड की तुलना में क्लोनिंग के खिलाफ बेहतर सुरक्षा प्रदान करता है?",
+      "question_hindi": "डेबिट कार्ड का कौन सा घटक एन्क्रिप्टेड डेटा रखता है जो पारंपरिक मैग्नेटिक स्ट्राइप कार्ड की तुलना में क्लोनिंग के खिलाफ बेहतर सुरक्षा प्रदान करता है?",
       "options_hindi": [
-        "हस्ताक्षर पट्टी",
-        "उभरा हुआ कार्डधारक नाम",
         "ईएमवी माइक्रोचिप",
+        "उभरा हुआ कार्डधारक नाम",
+        "हस्ताक्षर पट्टी",
         "बैंक लोगो होलोग्राम"
       ],
       "option_labels": [
@@ -65,20 +65,20 @@
       "language": "bilingual",
       "question_english": "Which component of a debit card contains encrypted data that provides enhanced protection against cloning compared to traditional magnetic stripe cards?",
       "options_english": [
-        "Signature Strip",
-        "Embossed Cardholder Name",
         "EMV Microchip",
+        "Embossed Cardholder Name",
+        "Signature Strip",
         "Bank Logo Hologram"
       ],
-      "correct_answer": "c",
+      "correct_answer": "a",
       "explanation_english": "The integrated EMV microchip on modern debit cards provides enhanced defense against unauthorized card cloning and counterfeiting compared to magnetic stripe cards. The microchip generates dynamic cryptographic codes unique to each transaction, ensuring that intercepted transaction data cannot be reused to create duplicate cards or execute fraudulent transactions, thereby maintaining high standards of payment card security.",
-      "explanation_hindi": "सही उत्तर (c) है। आधुनिक डेबिट कार्ड पर एकीकृत ईएमवी माइक्रोचिप अवैध कार्ड क्लोनिंग और जालसाजी के खिलाफ बेहतर सुरक्षा प्रदान करती है। यह माइक्रोचिप प्रत्येक लेनदेन के लिए अद्वितीय गतिशील क्रिप्टोग्राफिक कोड उत्पन्न करती है, यह सुनिश्चित करते हुए कि अवैध रूप से प्राप्त लेनदेन डेटा को डुप्लिकेट कार्ड बनाने या धोखाधड़ी लेनदेन करने के लिए पुन: उपयोग नहीं किया जा सकता है, जिससे भुगतान कार्ड सुरक्षा के उच्च मानकों को बनाए रखा जा सके।",
+      "explanation_hindi": "सही उत्तर (a) है। आधुनिक डेबिट कार्ड पर एकीकृत ईएमवी माइक्रोचिप अवैध कार्ड क्लोनिंग और जालसाजी के खिलाफ बेहतर सुरक्षा प्रदान करती है। यह माइक्रोचिप प्रत्येक लेनदेन के लिए अद्वितीय गतिशील क्रिप्टोग्राफिक कोड उत्पन्न करती है, यह सुनिश्चित करते हुए कि अवैध रूप से प्राप्त लेनदेन डेटा को डुप्लिकेट कार्ड बनाने या धोखाधड़ी लेनदेन करने के लिए पुन: उपयोग नहीं किया जा सकता है, जिससे भुगतान कार्ड सुरक्षा के उच्च मानकों को बनाए रखा जा सके।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
         "EMV microchips enhance card security against cloning.",
         "Dynamic cryptographic codes are generated for each transaction.",
-        "Printed answer key: (C) EMV Microchip",
+        "Printed answer key: (A) EMV Microchip",
         "Modern debit cards use advanced security features."
       ],
       "ai_processed": true,
@@ -89,8 +89,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "सूची I को सूची II के साथ मिलाएं:\nसूची I: (डिजिटल भुगतान प्रकार/प्लेटफ़ॉर्म)\nP. आरटीजीएस\nQ. एनईएफटी\nR. आईएमपीएस\nS. यूपीआई\nसूची II: (मुख्य प्रोटोकॉल / संचालन घंटे)\nI. वास्तविक समय निरंतर सकल निपटान 24x7 संचालित\nII. आधे घंटे के बैचों में स्थगित नेट निपटान 24x7 संचालित\nIII. तत्काल भुगतान सेवा 24x7 संचालित\nIV. आभासी भुगतान पते का उपयोग करते हुए इंटरऑपरेबल वास्तविक समय भुगतान इंटरफेस",
       "options_hindi": [
-        "P-I, Q-II, R-III, S-IV",
         "P-II, Q-I, R-IV, S-III",
+        "P-I, Q-II, R-III, S-IV",
         "P-III, Q-IV, R-I, S-II",
         "P-IV, Q-III, R-II, S-I"
       ],
@@ -105,12 +105,12 @@
       "language": "bilingual",
       "question_english": "Match List I with List II:\nList I: (Digital Payment Type/Platform)\nP. RTGS\nQ. NEFT\nR. IMPS\nS. UPI\nList II: (Core Protocol / Operating Hours)\nI. Real-time continuous gross settlement operating 24x7\nII. Deferred net settlement in half-hourly batches operating 24x7\nIII. Instant payment service operating 24x7\nIV. Interoperable real-time payment interface utilizing virtual payment addresses",
       "options_english": [
-        "P-I, Q-II, R-III, S-IV",
         "P-II, Q-I, R-IV, S-III",
+        "P-I, Q-II, R-III, S-IV",
         "P-III, Q-IV, R-I, S-II",
         "P-IV, Q-III, R-II, S-I"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Real Time Gross Settlement processes large transfers continuously on a gross basis round-the-clock. National Electronic Funds Transfer settles electronic payments in half-hourly deferred net batches continuously. The Immediate Payment Service offers instant 24x7 fund transfers operated by NPCI. The Unified Payments Interface provides an interoperable real-time payment interface utilizing virtual payment addresses built over instant payment architecture.",
       "explanation_hindi": "वास्तविक समय सकल निपटान बड़े हस्तांतरणों को निरंतर रूप से सकल आधार पर 24x7 संचालित करता है। राष्ट्रीय इलेक्ट्रॉनिक फंड ट्रांसफर आधे घंटे के स्थगित नेट बैचों में इलेक्ट्रॉनिक भुगतान का निपटान करता है। तत्काल भुगतान सेवा 24x7 फंड ट्रांसफर की पेशकश करती है जो NPCI द्वारा संचालित होती है। एकीकृत भुगतान इंटरफेस आभासी भुगतान पते का उपयोग करते हुए एक इंटरऑपरेबल वास्तविक समय भुगतान इंटरफेस प्रदान करता है।",
       "topic": "Digital Payments and Financial Technology",
@@ -119,7 +119,7 @@
         "आरटीजीएस वास्तविक समय निरंतर सकल निपटान है जो 24x7 संचालित होता है।",
         "एनईएफटी आधे घंटे के बैचों में स्थगित नेट निपटान करता है।",
         "आईएमपीएस तात्कालिक धन हस्तांतरण की पेशकश करता है।",
-        "Printed answer key: (A) P-I, Q-II, R-III, S-IV"
+        "Printed answer key: (B) P-I, Q-II, R-III, S-IV"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -127,11 +127,11 @@
     {
       "id": "321b001c-4894-4e05-9cdc-0c6fd087de2a",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "88. QR कोड भुगतान करने के लिए निम्नलिखित चरणों को सही क्रम में व्यवस्थित करें:\nA. उपयोगकर्ता स्मार्टफोन पर UPI भुगतान एप्लिकेशन खोलता है।\nB. उपयोगकर्ता मोबाइल कैमरे का उपयोग करके व्यापारी का QR कोड स्कैन करता है।\nC. एप्लिकेशन व्यापारी का नाम प्रदर्शित करता है; उपयोगकर्ता लेनदेन की राशि (यदि स्थिर हो) दर्ज करता है और पुष्टि करता है।\nD. उपयोगकर्ता तत्काल धन हस्तांतरण के लिए 4/6-अंकों का UPI पिन दर्ज करता है।\nनीचे दिए गए विकल्पों में से सही उत्तर चुनें:",
+      "question_hindi": "QR कोड भुगतान करने के लिए निम्नलिखित चरणों को सही क्रम में व्यवस्थित करें:\nA. उपयोगकर्ता स्मार्टफोन पर UPI भुगतान एप्लिकेशन खोलता है।\nB. उपयोगकर्ता मोबाइल कैमरे का उपयोग करके व्यापारी का QR कोड स्कैन करता है।\nC. एप्लिकेशन व्यापारी का नाम प्रदर्शित करता है; उपयोगकर्ता लेनदेन की राशि (यदि स्थिर हो) दर्ज करता है और पुष्टि करता है।\nD. उपयोगकर्ता तत्काल धन हस्तांतरण के लिए 4/6-अंकों का UPI पिन दर्ज करता है।\nनीचे दिए गए विकल्पों में से सही उत्तर चुनें:",
       "options_hindi": [
-        "A, B, C, D",
-        "B, A, C, D",
         "A, C, B, D",
+        "B, A, C, D",
+        "A, B, C, D",
         "C, A, B,"
       ],
       "option_labels": [
@@ -143,23 +143,23 @@
       "source": "AI-generated from supplied reference material; Digital Payments and Financial Technology",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "88. Arrange the following steps in the correct operational sequence for performing a QR code payment:\nA. User opens UPI payment application on smartphone.\nB. User scans the merchant’s QR code using mobile camera.\nC. App displays merchant name; user enters transaction amount (if static) and confirms.\nD. User enters 4/6-digit UPI PIN to authorize instant fund transfer.\nChoose the correct answer from the options given below:",
+      "question_english": "Arrange the following steps in the correct operational sequence for performing a QR code payment:\nA. User opens UPI payment application on smartphone.\nB. User scans the merchant’s QR code using mobile camera.\nC. App displays merchant name; user enters transaction amount (if static) and confirms.\nD. User enters 4/6-digit UPI PIN to authorize instant fund transfer.\nChoose the correct answer from the options given below:",
       "options_english": [
-        "A, B, C, D",
-        "B, A, C, D",
         "A, C, B, D",
+        "B, A, C, D",
+        "A, B, C, D",
         "C, A, B,"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Performing a QR code payment involves opening a compatible mobile payment application on a smartphone and pointing the camera to scan the merchant’s displayed matrix barcode. The application decodes recipient details, prompting the user to verify the merchant name and input the transaction amount if required. Finally, entering the confidential personal identification number completes the fund transfer.",
-      "explanation_hindi": "सही उत्तर (a) है। QR कोड भुगतान करने के लिए एक संगत मोबाइल भुगतान एप्लिकेशन खोलना और व्यापारी द्वारा प्रदर्शित मैट्रिक्स बारकोड को स्कैन करने के लिए कैमरा का उपयोग करना शामिल है। एप्लिकेशन प्राप्तकर्ता विवरण को डिकोड करता है, उपयोगकर्ता को व्यापारी का नाम सत्यापित करने और आवश्यक होने पर लेनदेन की राशि दर्ज करने के लिए प्रेरित करता है। अंततः, गोपनीय व्यक्तिगत पहचान संख्या दर्ज करना धन हस्तांतरण को पूरा करता है।",
+      "explanation_hindi": "सही उत्तर (c) है। QR कोड भुगतान करने के लिए एक संगत मोबाइल भुगतान एप्लिकेशन खोलना और व्यापारी द्वारा प्रदर्शित मैट्रिक्स बारकोड को स्कैन करने के लिए कैमरा का उपयोग करना शामिल है। एप्लिकेशन प्राप्तकर्ता विवरण को डिकोड करता है, उपयोगकर्ता को व्यापारी का नाम सत्यापित करने और आवश्यक होने पर लेनदेन की राशि दर्ज करने के लिए प्रेरित करता है। अंततः, गोपनीय व्यक्तिगत पहचान संख्या दर्ज करना धन हस्तांतरण को पूरा करता है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
         "QR कोड भुगतान के लिए UPI एप्लिकेशन का उपयोग किया जाता है।",
         "उपयोगकर्ता को व्यापारी का QR कोड स्कैन करना होता है।",
         "लेनदेन की राशि दर्ज करने के बाद UPI पिन दर्ज करना आवश्यक है।",
-        "Printed answer key: (A) A, B, C, D"
+        "Printed answer key: (C) A, B, C, D"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -167,12 +167,12 @@
     {
       "id": "510cd8a3-096d-41fa-9997-5477b6f9b957",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "51. निम्नलिखित में से कौन सा स्कूल डिजिटल शुल्क भुगतान में अभिभावक समुदाय की भागीदारी के लिए एक आवश्यक सुरक्षित प्रथा माना जाता है?",
+      "question_hindi": "निम्नलिखित में से कौन सा स्कूल डिजिटल शुल्क भुगतान में अभिभावक समुदाय की भागीदारी के लिए एक आवश्यक सुरक्षित प्रथा माना जाता है?",
       "options_hindi": [
         "कक्षा समूह में सभी अभिभावक सदस्यों के बीच एकल खाता पासवर्ड साझा करना ताकि पहुँच को सरल बनाया जा सके।",
         "अभिभावकों को त्वरित ट्यूशन शुल्क छूट का वादा करने वाले प्रचारात्मक तीसरे पक्ष के एसएमएस लिंक पर क्लिक करने की सलाह देना।",
-        "डिजिटल साक्षरता कार्यशालाएँ आयोजित करना और आधिकारिक चरण-दर-चरण भुगतान गाइड प्रकाशित करना।",
-        "अभिभावकों को अविश्वसनीय तीसरे पक्ष के संदेशवाहकों के माध्यम से भौतिक नकद भुगतान भेजने के लिए प्रोत्साहित करना।"
+        "अभिभावकों को अविश्वसनीय तीसरे पक्ष के संदेशवाहकों के माध्यम से भौतिक नकद भुगतान भेजने के लिए प्रोत्साहित करना।",
+        "डिजिटल साक्षरता कार्यशालाएँ आयोजित करना और आधिकारिक चरण-दर-चरण भुगतान गाइड प्रकाशित करना।"
       ],
       "option_labels": [
         "A",
@@ -187,18 +187,18 @@
       "options_english": [
         "Sharing a single account password among all parent members in a class group to streamline access.",
         "Advising parents to click promotional third-party SMS links promising instant tuition fee discounts.",
-        "Conducting digital literacy workshops and publishing official step-by-step payment guides.",
-        "Encouraging parents to send physical cash payments through unverified third-party messengers."
+        "Encouraging parents to send physical cash payments through unverified third-party messengers.",
+        "Conducting digital literacy workshops and publishing official step-by-step payment guides."
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "Conducting digital literacy workshops and publishing official step-by-step payment guides promotes digital financial literacy. This ensures that parents understand how to navigate online fee payment systems safely. Educating non-technical stakeholders on account security, transaction verification protocols, and fraud prevention techniques builds organizational trust, minimizes user errors, and protects community members from falling victim to unauthorized links or unverified payment schemes.",
-      "explanation_hindi": "सही उत्तर (c) है। डिजिटल साक्षरता कार्यशालाएँ आयोजित करना और आधिकारिक चरण-दर-चरण भुगतान गाइड प्रकाशित करना डिजिटल वित्तीय साक्षरता को बढ़ावा देता है। यह सुनिश्चित करता है कि अभिभावक ऑनलाइन शुल्क भुगतान प्रणालियों को सुरक्षित रूप से नेविगेट करना समझें। गैर-तकनीकी हितधारकों को खाता सुरक्षा, लेनदेन सत्यापन प्रोटोकॉल, और धोखाधड़ी रोकथाम तकनीकों पर शिक्षित करना संगठनात्मक विश्वास को बढ़ाता है, उपयोगकर्ता त्रुटियों को कम करता है, और समुदाय के सदस्यों को अनधिकृत लिंक या अविश्वसनीय भुगतान योजनाओं का शिकार बनने से बचाता है।",
+      "explanation_hindi": "सही उत्तर (d) है। डिजिटल साक्षरता कार्यशालाएँ आयोजित करना और आधिकारिक चरण-दर-चरण भुगतान गाइड प्रकाशित करना डिजिटल वित्तीय साक्षरता को बढ़ावा देता है। यह सुनिश्चित करता है कि अभिभावक ऑनलाइन शुल्क भुगतान प्रणालियों को सुरक्षित रूप से नेविगेट करना समझें। गैर-तकनीकी हितधारकों को खाता सुरक्षा, लेनदेन सत्यापन प्रोटोकॉल, और धोखाधड़ी रोकथाम तकनीकों पर शिक्षित करना संगठनात्मक विश्वास को बढ़ाता है, उपयोगकर्ता त्रुटियों को कम करता है, और समुदाय के सदस्यों को अनधिकृत लिंक या अविश्वसनीय भुगतान योजनाओं का शिकार बनने से बचाता है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
         "Digital literacy workshops enhance understanding of online payment systems.",
         "Educating parents on security reduces risks of fraud.",
-        "Printed answer key: (C) Conducting digital literacy workshops and publishing official step-by-step payment guides."
+        "Printed answer key: (D) Conducting digital literacy workshops and publishing official step-by-step payment guides."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -206,10 +206,10 @@
     {
       "id": "10da3a29-362d-419a-9daf-7b162e2d49b7",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "35. नीचे दो कथन दिए गए हैं: एक को कथन A के रूप में लेबल किया गया है और दूसरे को कथन R के रूप में लेबल किया गया है।\nकथन A: निकट क्षेत्र संचार (NFC) प्रौद्योगिकी केवल कार्ड को एक बिक्री बिंदु (PoS) टर्मिनल के खिलाफ टैप करके संपर्क रहित कार्ड भुगतान की अनुमति देती है।\nकथन R: NFC कुछ सेंटीमीटर की दूरी के भीतर छोटे-रेंज के वायरलेस रेडियो आवृत्ति संकेतों का उपयोग करता है।\nउपरोक्त कथनों के प्रकाश में, नीचे दिए गए विकल्पों में से सही उत्तर चुनें:",
+      "question_hindi": "नीचे दो कथन दिए गए हैं: एक को कथन A के रूप में लेबल किया गया है और दूसरे को कथन R के रूप में लेबल किया गया है।\nकथन A: निकट क्षेत्र संचार (NFC) प्रौद्योगिकी केवल कार्ड को एक बिक्री बिंदु (PoS) टर्मिनल के खिलाफ टैप करके संपर्क रहित कार्ड भुगतान की अनुमति देती है।\nकथन R: NFC कुछ सेंटीमीटर की दूरी के भीतर छोटे-रेंज के वायरलेस रेडियो आवृत्ति संकेतों का उपयोग करता है।\nउपरोक्त कथनों के प्रकाश में, नीचे दिए गए विकल्पों में से सही उत्तर चुनें:",
       "options_hindi": [
-        "दोनों A और R सत्य हैं और R, A का सही स्पष्टीकरण है।",
         "दोनों A और R सत्य हैं लेकिन R, A का सही स्पष्टीकरण नहीं है।",
+        "दोनों A और R सत्य हैं और R, A का सही स्पष्टीकरण है।",
         "A सत्य है लेकिन R गलत है।",
         "A गलत है लेकिन R सत्य है।"
       ],
@@ -222,21 +222,21 @@
       "source": "AI-generated from supplied reference material; Digital Payments and Financial Technology",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "35. Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.\nAssertion A: Near Field Communication (NFC) technology allows contactless card payments by simply tapping the card against a Point of Sale (PoS) terminal.\nReason R: NFC operates using short-range wireless radio frequency signals within a distance of a few centimeters.\nIn the light of the above statements, choose the correct answer from the options given below:",
+      "question_english": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.\nAssertion A: Near Field Communication (NFC) technology allows contactless card payments by simply tapping the card against a Point of Sale (PoS) terminal.\nReason R: NFC operates using short-range wireless radio frequency signals within a distance of a few centimeters.\nIn the light of the above statements, choose the correct answer from the options given below:",
       "options_english": [
-        "Both A and R are true and R is the correct explanation of A.",
         "Both A and R are true but R is not the correct explanation of A.",
+        "Both A and R are true and R is the correct explanation of A.",
         "A is true but R is false.",
         "A is false but R is true."
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Contactless payment technology permits cardholders to complete transactions by holding their card adjacent to a point-of-sale terminal without physical contact. This capability is enabled by Near Field Communication, which utilizes short-range radio frequency signals operating within a distance of a few centimeters to transmit encrypted transaction data securely between the card chip and the reader.",
-      "explanation_hindi": "सही उत्तर (a) है। संपर्क रहित भुगतान प्रौद्योगिकी कार्डधारकों को बिना भौतिक संपर्क के बिक्री बिंदु टर्मिनल के निकट अपने कार्ड को रखकर लेनदेन पूरा करने की अनुमति देती है। यह क्षमता निकट क्षेत्र संचार द्वारा सक्षम की जाती है, जो कुछ सेंटीमीटर की दूरी के भीतर छोटे-रेंज के रेडियो आवृत्ति संकेतों का उपयोग करके कार्ड चिप और रीडर के बीच एन्क्रिप्टेड लेनदेन डेटा को सुरक्षित रूप से प्रसारित करती है।",
+      "explanation_hindi": "सही उत्तर (b) है। संपर्क रहित भुगतान प्रौद्योगिकी कार्डधारकों को बिना भौतिक संपर्क के बिक्री बिंदु टर्मिनल के निकट अपने कार्ड को रखकर लेनदेन पूरा करने की अनुमति देती है। यह क्षमता निकट क्षेत्र संचार द्वारा सक्षम की जाती है, जो कुछ सेंटीमीटर की दूरी के भीतर छोटे-रेंज के रेडियो आवृत्ति संकेतों का उपयोग करके कार्ड चिप और रीडर के बीच एन्क्रिप्टेड लेनदेन डेटा को सुरक्षित रूप से प्रसारित करती है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
         "NFC तकनीक संपर्क रहित कार्ड भुगतान की अनुमति देती है।",
-        "Printed answer key: (A) Both A and R are true and R is the correct explanation of A."
+        "Printed answer key: (B) Both A and R are true and R is the correct explanation of A."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -244,11 +244,11 @@
     {
       "id": "7997e114-50b8-4646-94eb-de49390f7077",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "53. डिजिटल लेनदेन शिकायत निवारण में चार्जबैक का प्राथमिक उद्देश्य क्या है?",
+      "question_hindi": "डिजिटल लेनदेन शिकायत निवारण में चार्जबैक का प्राथमिक उद्देश्य क्या है?",
       "options_hindi": [
         "एक नियामक शुल्क जो स्वचालित रूप से उन उपभोक्ताओं से लिया जाता है जो मानक दैनिक ऑनलाइन भुगतान आवृत्तियों को पार कर जाते हैं।",
-        "एक आवर्ती परिचालन शुल्क जो सीधे तीसरे पक्ष के भुगतान गेटवे विक्रेताओं को नेटवर्क रखरखाव के लिए दिया जाता है।",
         "एक औपचारिक प्रक्रिया जहां विवादित कार्ड लेनदेन से धन को खाते के धारक को वापस किया जाता है।",
+        "एक आवर्ती परिचालन शुल्क जो सीधे तीसरे पक्ष के भुगतान गेटवे विक्रेताओं को नेटवर्क रखरखाव के लिए दिया जाता है।",
         "एक अनिवार्य ब्याज जुर्माना जो उन व्यापारियों पर लगाया जाता है जो भौतिक मुद्रा नोट स्वीकार करने में विफल रहते हैं।"
       ],
       "option_labels": [
@@ -263,19 +263,19 @@
       "question_english": "What is the primary purpose of a Chargeback in digital transaction grievance redressal?\nA regulatory fee automatically billed to consumers who exceed standard daily online payment frequencies.\nA recurring operational fee paid directly to third-party payment gateway vendors for network upkeep.\nA formal process where funds from disputed card transactions are returned to the account holder.",
       "options_english": [
         "A regulatory fee automatically billed to consumers who exceed standard daily online payment frequencies.",
-        "A recurring operational fee paid directly to third-party payment gateway vendors for network upkeep.",
         "A formal process where funds from disputed card transactions are returned to the account holder.",
+        "A recurring operational fee paid directly to third-party payment gateway vendors for network upkeep.",
         "A mandatory interest penalty imposed on merchants who fail to accept physical currency notes."
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "A chargeback is a formal transaction reversal mechanism in electronic payment systems where disputed card transaction funds are returned to the payment cardholder. Initiated through the issuing bank, this protective remedy addresses unauthorized transactions, fraudulent debits, merchant non-delivery of services, or billing errors, providing consumers with a structured legal recourse to recover funds after formal investigation.",
-      "explanation_hindi": "सही उत्तर (c) है। चार्जबैक एक औपचारिक लेनदेन उलटने की प्रक्रिया है जिसमें विवादित कार्ड लेनदेन से धन को भुगतान कार्डधारक को वापस किया जाता है। इसे जारी करने वाले बैंक के माध्यम से शुरू किया जाता है, यह सुरक्षा उपाय अनधिकृत लेनदेन, धोखाधड़ी से डेबिट, व्यापारी द्वारा सेवाओं की गैर-डिलीवरी या बिलिंग त्रुटियों को संबोधित करता है, और उपभोक्ताओं को औपचारिक जांच के बाद धन की वसूली के लिए एक संरचित कानूनी उपाय प्रदान करता है।",
+      "explanation_hindi": "सही उत्तर (b) है। चार्जबैक एक औपचारिक लेनदेन उलटने की प्रक्रिया है जिसमें विवादित कार्ड लेनदेन से धन को भुगतान कार्डधारक को वापस किया जाता है। इसे जारी करने वाले बैंक के माध्यम से शुरू किया जाता है, यह सुरक्षा उपाय अनधिकृत लेनदेन, धोखाधड़ी से डेबिट, व्यापारी द्वारा सेवाओं की गैर-डिलीवरी या बिलिंग त्रुटियों को संबोधित करता है, और उपभोक्ताओं को औपचारिक जांच के बाद धन की वसूली के लिए एक संरचित कानूनी उपाय प्रदान करता है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
         "चार्जबैक एक औपचारिक लेनदेन उलटने की प्रक्रिया है।",
         "यह अनधिकृत लेनदेन और धोखाधड़ी से सुरक्षा प्रदान करता है।",
-        "Printed answer key: (C) A formal process where funds from disputed card transactions are returned to the account holder."
+        "Printed answer key: (B) A formal process where funds from disputed card transactions are returned to the account holder."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -285,10 +285,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "डिजिटल भुगतान प्रणालियों में, वास्तविक समय ग्रॉस निपटान (RTGS) और राष्ट्रीय इलेक्ट्रॉनिक फंड ट्रांसफर (NEFT) के बीच मुख्य अंतर क्या है?",
       "options_hindi": [
-        "RTGS लेनदेन को व्यक्तिगत रूप से वास्तविक समय में निपटाता है, जबकि NEFT उन्हें आवधिक नेट बैच में निपटाता है।",
+        "NEFT केवल मानक कार्य घंटों के दौरान कार्य करता है, जबकि RTGS सप्ताहांत पर पूरी तरह से ऑफ़लाइन रहता है।",
         "NEFT विशेष रूप से बड़े संस्थागत ट्रांसफर के लिए है, जबकि RTGS खुदरा लेनदेन को संभालता है।",
         "RTGS अनिवार्य आधार पहचान सत्यापन पर निर्भर करता है, जबकि NEFT पंजीकृत मोबाइल नंबरों की आवश्यकता होती है।",
-        "NEFT केवल मानक कार्य घंटों के दौरान कार्य करता है, जबकि RTGS सप्ताहांत पर पूरी तरह से ऑफ़लाइन रहता है।"
+        "RTGS लेनदेन को व्यक्तिगत रूप से वास्तविक समय में निपटाता है, जबकि NEFT उन्हें आवधिक नेट बैच में निपटाता है।"
       ],
       "option_labels": [
         "A",
@@ -301,20 +301,20 @@
       "language": "bilingual",
       "question_english": "In digital payment systems, what is the primary distinction between Real Time Gross Settlement (RTGS) and National Electronic Funds Transfer (NEFT)?",
       "options_english": [
-        "RTGS settles transactions individually in real-time, while NEFT clears them in periodic net batches.",
+        "NEFT functions strictly during standard working hours, while RTGS remains completely offline on weekends.",
         "NEFT is intended exclusively for large institutional transfers, while RTGS handles retail transactions.",
         "RTGS relies on mandatory Aadhaar identity verification, while NEFT requires registered mobile numbers.",
-        "NEFT functions strictly during standard working hours, while RTGS remains completely offline on weekends."
+        "RTGS settles transactions individually in real-time, while NEFT clears them in periodic net batches."
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Real Time Gross Settlement processes financial transactions individually and continuously on a real-time basis, meaning settlement occurs immediately upon instruction without batching. In contrast, National Electronic Funds Transfer clears fund transfers in periodic half-hourly deferred net settlement batches. Consequently, real-time gross processing provides immediate, final settlement for individual transactions, whereas deferred net settlement groups multiple transactions together for periodic clearance.",
-      "explanation_hindi": "सही उत्तर (a) है। वास्तविक समय ग्रॉस निपटान वित्तीय लेनदेन को व्यक्तिगत रूप से और निरंतर वास्तविक समय के आधार पर संसाधित करता है, जिसका अर्थ है कि निपटान तुरंत निर्देश पर होता है बिना बैचिंग के। इसके विपरीत, राष्ट्रीय इलेक्ट्रॉनिक फंड ट्रांसफर आवधिक आधे घंटे के लिए स्थगित नेट निपटान बैच में फंड ट्रांसफर को निपटाता है। परिणामस्वरूप, वास्तविक समय ग्रॉस प्रोसेसिंग व्यक्तिगत लेनदेन के लिए तत्काल, अंतिम निपटान प्रदान करती है, जबकि स्थगित नेट निपटान कई लेनदेन को एक साथ समूहित करता है।",
+      "explanation_hindi": "सही उत्तर (d) है। वास्तविक समय ग्रॉस निपटान वित्तीय लेनदेन को व्यक्तिगत रूप से और निरंतर वास्तविक समय के आधार पर संसाधित करता है, जिसका अर्थ है कि निपटान तुरंत निर्देश पर होता है बिना बैचिंग के। इसके विपरीत, राष्ट्रीय इलेक्ट्रॉनिक फंड ट्रांसफर आवधिक आधे घंटे के लिए स्थगित नेट निपटान बैच में फंड ट्रांसफर को निपटाता है। परिणामस्वरूप, वास्तविक समय ग्रॉस प्रोसेसिंग व्यक्तिगत लेनदेन के लिए तत्काल, अंतिम निपटान प्रदान करती है, जबकि स्थगित नेट निपटान कई लेनदेन को एक साथ समूहित करता है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
         "RTGS लेनदेन को व्यक्तिगत रूप से और वास्तविक समय में निपटाता है।",
         "NEFT आवधिक बैचों में फंड ट्रांसफर को निपटाता है।",
-        "Printed answer key: (A) RTGS settles transactions individually in"
+        "Printed answer key: (D) RTGS settles transactions individually in"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -322,7 +322,7 @@
     {
       "id": "d650ff36-f801-4406-80a3-02f8623d1383",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "54. सामान्य डिजिटल वित्तीय शब्दावली के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. वॉलेट एक डिजिटल खाता है जिसका उपयोग भुगतान के लिए धन संग्रहित करने के लिए किया जाता है।\nB. भुगतान गेटवे एक ऑनलाइन सॉफ़्टवेयर सेवा है जो व्यापारी साइटों को अधिग्रहण बैंकों से जोड़ती है।\nC. व्यापारी आईडी (MID) एक अद्वितीय संख्या है जो एक अधिग्रहणकर्ता द्वारा व्यापारी की पहचान के लिए प्रदान की जाती है।\nD. वर्चुअल पेमेंट एड्रेस (VPA) एटीएम लेनदेन के लिए प्रदान किया गया एक भौतिक स्मार्ट कार्ड है।\nउपरोक्त में से कौन से कथन सही हैं?",
+      "question_hindi": "सामान्य डिजिटल वित्तीय शब्दावली के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. वॉलेट एक डिजिटल खाता है जिसका उपयोग भुगतान के लिए धन संग्रहित करने के लिए किया जाता है।\nB. भुगतान गेटवे एक ऑनलाइन सॉफ़्टवेयर सेवा है जो व्यापारी साइटों को अधिग्रहण बैंकों से जोड़ती है।\nC. व्यापारी आईडी (MID) एक अद्वितीय संख्या है जो एक अधिग्रहणकर्ता द्वारा व्यापारी की पहचान के लिए प्रदान की जाती है।\nD. वर्चुअल पेमेंट एड्रेस (VPA) एटीएम लेनदेन के लिए प्रदान किया गया एक भौतिक स्मार्ट कार्ड है।\nउपरोक्त में से कौन से कथन सही हैं?",
       "options_hindi": [
         "केवल A, B और C",
         "केवल B, C और D",
@@ -361,12 +361,12 @@
     {
       "id": "916103b4-8949-4eb9-aeaf-40a4217f9d21",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "20. सूची I को सूची II के साथ मिलाएं:\nसूची I: (भुगतान अवसंरचना/उपकरण)\nP. भारतQR\nQ. USSD (*99#)\nR. AEPS\nS. NEFT\nसूची II: (मुख्य तकनीक / विशेषता)\nI. कार्ड-आधारित और UPI भुगतानों के लिए इंटरऑपरेबल QR कोड मानक\nII. जीएसएम फीचर फोन का उपयोग करके गैर-इंटरनेट मोबाइल बैंकिंग\nIII. माइक्रो-एटीएम में आधार-आधारित बायोमेट्रिक प्रमाणीकरण\nIV. आधे घंटे में बैचों में स्थगित नेट निपटान (DNS)\nनीचे दिए गए विकल्पों में से सही उत्तर चुनें:",
+      "question_hindi": "सूची I को सूची II के साथ मिलाएं:\nसूची I: (भुगतान अवसंरचना/उपकरण)\nP. भारतQR\nQ. USSD (*99#)\nR. AEPS\nS. NEFT\nसूची II: (मुख्य तकनीक / विशेषता)\nI. कार्ड-आधारित और UPI भुगतानों के लिए इंटरऑपरेबल QR कोड मानक\nII. जीएसएम फीचर फोन का उपयोग करके गैर-इंटरनेट मोबाइल बैंकिंग\nIII. माइक्रो-एटीएम में आधार-आधारित बायोमेट्रिक प्रमाणीकरण\nIV. आधे घंटे में बैचों में स्थगित नेट निपटान (DNS)\nनीचे दिए गए विकल्पों में से सही उत्तर चुनें:",
       "options_hindi": [
-        "P-I, Q-II, R-III, S-IV",
+        "P-III, Q-II, R-I, S-IV",
         "P-II, Q-I, R-IV, S-III",
         "P-I, Q-III, R-II, S-IV",
-        "P-III, Q-II, R-I, S-IV"
+        "P-I, Q-II, R-III, S-IV"
       ],
       "option_labels": [
         "A",
@@ -379,20 +379,20 @@
       "language": "bilingual",
       "question_english": "Match List I with List II:\nList I: (Payment Infrastructure/Tool)\nP. BharatQR\nQ. USSD (*99#)\nR. AEPS\nS. NEFT\nList II: (Core Technology / Feature)\nI. Interoperable QR code standard for card-based and UPI payments\nII. Non-internet mobile banking using GSM feature phones\nIII. Aadhaar-based biometric authentication at Micro-ATMs\nIV. Deferred Net Settlement (DNS) in half-hourly batches\nChoose the correct answer from the options given below:",
       "options_english": [
-        "P-I, Q-II, R-III, S-IV",
+        "P-III, Q-II, R-I, S-IV",
         "P-II, Q-I, R-IV, S-III",
         "P-I, Q-III, R-II, S-IV",
-        "P-III, Q-II, R-I, S-IV"
+        "P-I, Q-II, R-III, S-IV"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "BharatQR is an interoperable matrix payment standard uniting card schemes and instant interfaces. Unstructured Supplementary Service Data enables mobile banking on basic feature phones using standardized short codes without internet access. The Aadhaar Enabled Payment System uses biometric verification for basic financial operations at Micro ATMs. National Electronic Funds Transfer clears transactions in scheduled half-hourly deferred net batches.",
-      "explanation_hindi": "सही उत्तर (a) है। भारतQR एक इंटरऑपरेबल मैट्रिक्स भुगतान मानक है जो कार्ड योजनाओं और तात्कालिक इंटरफेस को एकीकृत करता है। अनस्ट्रक्चर्ड सप्लीमेंट्री सर्विस डेटा बिना इंटरनेट एक्सेस के मानक शॉर्ट कोड का उपयोग करके बेसिक फीचर फोन पर मोबाइल बैंकिंग को सक्षम बनाता है। आधार सक्षम भुगतान प्रणाली माइक्रो एटीएम में बुनियादी वित्तीय संचालन के लिए बायोमेट्रिक प्रमाणीकरण का उपयोग करती है। राष्ट्रीय इलेक्ट्रॉनिक फंड ट्रांसफर निर्धारित आधे घंटे में स्थगित नेट बैचों में लेनदेन को निपटाता है।",
+      "explanation_hindi": "सही उत्तर (d) है। भारतQR एक इंटरऑपरेबल मैट्रिक्स भुगतान मानक है जो कार्ड योजनाओं और तात्कालिक इंटरफेस को एकीकृत करता है। अनस्ट्रक्चर्ड सप्लीमेंट्री सर्विस डेटा बिना इंटरनेट एक्सेस के मानक शॉर्ट कोड का उपयोग करके बेसिक फीचर फोन पर मोबाइल बैंकिंग को सक्षम बनाता है। आधार सक्षम भुगतान प्रणाली माइक्रो एटीएम में बुनियादी वित्तीय संचालन के लिए बायोमेट्रिक प्रमाणीकरण का उपयोग करती है। राष्ट्रीय इलेक्ट्रॉनिक फंड ट्रांसफर निर्धारित आधे घंटे में स्थगित नेट बैचों में लेनदेन को निपटाता है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
         "BharatQR is an interoperable payment standard.",
         "USSD enables mobile banking on feature phones.",
-        "Printed answer key: (A) P-I, Q-II, R-III, S-IV"
+        "Printed answer key: (D) P-I, Q-II, R-III, S-IV"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -400,11 +400,11 @@
     {
       "id": "5a690b76-424b-48c2-ac5a-de776120635b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "8.\n\nएक संस्थागत सेटिंग जैसे स्कूल प्रशासन में, कौन-सी प्रक्रिया यह सुनिश्चित करती है कि बैंक स्टेटमेंट में दर्ज डिजिटल शुल्क भुगतान स्कूल प्रबंधन लेखांकन लेजर में उत्पन्न रसीदों से मेल खाते हैं?",
+      "question_hindi": "एक संस्थागत सेटिंग जैसे स्कूल प्रशासन में, कौन-सी प्रक्रिया यह सुनिश्चित करती है कि बैंक स्टेटमेंट में दर्ज डिजिटल शुल्क भुगतान स्कूल प्रबंधन लेखांकन लेजर में उत्पन्न रसीदों से मेल खाते हैं?",
       "options_hindi": [
-        "बैंक समन्वय",
-        "लेनदेन टोकनाइजेशन",
         "बायोमेट्रिक डुप्लिकेशन",
+        "लेनदेन टोकनाइजेशन",
+        "बैंक समन्वय",
         "व्यापारी ऑनबोर्डिंग"
       ],
       "option_labels": [
@@ -418,21 +418,21 @@
       "language": "bilingual",
       "question_english": "In an institutional setting such as a school administration, which process ensures that the digital fee payments recorded in the bank statement match the receipts generated in the school management accounting ledger?",
       "options_english": [
-        "Bank Reconciliation",
-        "Transaction Tokenization",
         "Biometric De-duplication",
+        "Transaction Tokenization",
+        "Bank Reconciliation",
         "Merchant Onboarding"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Bank reconciliation is an accounting process that compares internal financial records against official bank statements to confirm consistency and identify any discrepancies. In educational institutions, performing periodic bank reconciliation ensures that all digital fee payments are accurately reflected in the financial records, thereby enhancing transparency and accountability in financial management.",
-      "explanation_hindi": "सही उत्तर (a) है। बैंक समन्वय एक लेखांकन प्रक्रिया है जो आंतरिक वित्तीय रिकॉर्ड को आधिकारिक बैंक स्टेटमेंट के खिलाफ तुलना करती है ताकि संगति की पुष्टि की जा सके और किसी भी विसंगति की पहचान की जा सके। शैक्षणिक संस्थानों में, समय-समय पर बैंक समन्वय करना यह सुनिश्चित करता है कि सभी डिजिटल शुल्क भुगतान वित्तीय रिकॉर्ड में सही ढंग से परिलक्षित हों, जिससे वित्तीय प्रबंधन में पारदर्शिता और जवाबदेही बढ़ती है।",
+      "explanation_hindi": "सही उत्तर (c) है। बैंक समन्वय एक लेखांकन प्रक्रिया है जो आंतरिक वित्तीय रिकॉर्ड को आधिकारिक बैंक स्टेटमेंट के खिलाफ तुलना करती है ताकि संगति की पुष्टि की जा सके और किसी भी विसंगति की पहचान की जा सके। शैक्षणिक संस्थानों में, समय-समय पर बैंक समन्वय करना यह सुनिश्चित करता है कि सभी डिजिटल शुल्क भुगतान वित्तीय रिकॉर्ड में सही ढंग से परिलक्षित हों, जिससे वित्तीय प्रबंधन में पारदर्शिता और जवाबदेही बढ़ती है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
         "Bank reconciliation ensures consistency between records and statements.",
         "It identifies discrepancies in financial records.",
         "Enhances transparency and accountability in financial management.",
-        "Printed answer key: (A) Bank Reconciliation"
+        "Printed answer key: (C) Bank Reconciliation"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -440,7 +440,7 @@
     {
       "id": "c915a2c1-9f69-4638-bd1f-d23064f1431b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "34. स्कूल प्रशासन के लिए डिजिटल भुगतान प्रणालियों के लाभों के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. पारदर्शिता को बढ़ाता है और भौतिक नकद हैंडलिंग के जोखिमों को समाप्त करता है।\nB. लेनदेन रिकॉर्ड का स्वचालित निर्माण बहीखाता और वित्तीय ऑडिट को सरल बनाता है।\nC. स्कूल शुल्क भुगतान ट्रैकिंग में माता-पिता की भागीदारी की आवश्यकता को समाप्त करता है।\nD. मैनुअल रसीद जारी करने से संबंधित प्रशासनिक ओवरहेड को कम करता है।\nउपरोक्त में से कौन से कथन सही हैं?",
+      "question_hindi": "स्कूल प्रशासन के लिए डिजिटल भुगतान प्रणालियों के लाभों के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. पारदर्शिता को बढ़ाता है और भौतिक नकद हैंडलिंग के जोखिमों को समाप्त करता है।\nB. लेनदेन रिकॉर्ड का स्वचालित निर्माण बहीखाता और वित्तीय ऑडिट को सरल बनाता है।\nC. स्कूल शुल्क भुगतान ट्रैकिंग में माता-पिता की भागीदारी की आवश्यकता को समाप्त करता है।\nD. मैनुअल रसीद जारी करने से संबंधित प्रशासनिक ओवरहेड को कम करता है।\nउपरोक्त में से कौन से कथन सही हैं?",
       "options_hindi": [
         "केवल A, B और D",
         "केवल A और C",
@@ -456,7 +456,7 @@
       "source": "AI-generated from supplied reference material; Digital Payments and Financial Technology",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "34. Consider the following statements regarding the benefits of digital payment systems for school administration:\nA. Enhances transparency and eliminates physical cash handling risks.\nB. Automated generation of transaction records simplifies bookkeeping and financial audit.\nC. Eliminates the necessity for parental involvement in school fee payment tracking.\nD. Reduces administrative overhead associated with manual receipt issuing.\nWhich of the statements given above are correct?",
+      "question_english": "Consider the following statements regarding the benefits of digital payment systems for school administration:\nA. Enhances transparency and eliminates physical cash handling risks.\nB. Automated generation of transaction records simplifies bookkeeping and financial audit.\nC. Eliminates the necessity for parental involvement in school fee payment tracking.\nD. Reduces administrative overhead associated with manual receipt issuing.\nWhich of the statements given above are correct?",
       "options_english": [
         "A, B and D only",
         "A and C only",
@@ -478,7 +478,7 @@
     {
       "id": "b94c208f-eab4-46c0-816d-25d0af704843",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "13. कौन सा सुरक्षा मानक जो प्रमुख क्रेडिट कार्ड ब्रांडों द्वारा स्थापित किया गया है, उन संगठनों के लिए परिचालन आवश्यकताओं को परिभाषित करता है जो ब्रांडेड क्रेडिट कार्ड को संभालते हैं ताकि भुगतान धोखाधड़ी को रोका जा सके?",
+      "question_hindi": "कौन सा सुरक्षा मानक जो प्रमुख क्रेडिट कार्ड ब्रांडों द्वारा स्थापित किया गया है, उन संगठनों के लिए परिचालन आवश्यकताओं को परिभाषित करता है जो ब्रांडेड क्रेडिट कार्ड को संभालते हैं ताकि भुगतान धोखाधड़ी को रोका जा सके?",
       "options_hindi": [
         "ISO/IEC 27001 सूचना सुरक्षा प्रबंधन प्रणाली",
         "सारबेंस-ऑक्सले अधिनियम (SOX) कॉर्पोरेट शासन कानून",
@@ -517,7 +517,7 @@
     {
       "id": "40ab48c0-f6b3-414a-8fbb-90435baf573b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "14. ऑनलाइन शुल्क संग्रह के दौरान उत्पन्न डिजिटल रसीदों के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. डिजिटल रसीदें वित्तीय लेनदेन के लिए एक सत्यापित डिजिटल ऑडिट ट्रेल प्रदान करती हैं। \nB. ये कागज के उपयोग को कम करती हैं और भौतिक रिकॉर्ड के नुकसान या छेड़छाड़ के जोखिम को कम करती हैं। \nC. प्रत्येक डिजिटल रसीद में एक अद्वितीय लेनदेन संदर्भ संख्या होती है जो भुगतान गेटवे या बैंक द्वारा जारी की जाती है। \nD. डिजिटल रसीदें सरकारी नियमों के तहत आधिकारिक लेखांकन के लिए कानूनी रूप से अमान्य हैं। \nउपरोक्त में से कौन से कथन सही हैं?",
+      "question_hindi": "ऑनलाइन शुल्क संग्रह के दौरान उत्पन्न डिजिटल रसीदों के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. डिजिटल रसीदें वित्तीय लेनदेन के लिए एक सत्यापित डिजिटल ऑडिट ट्रेल प्रदान करती हैं। \nB. ये कागज के उपयोग को कम करती हैं और भौतिक रिकॉर्ड के नुकसान या छेड़छाड़ के जोखिम को कम करती हैं। \nC. प्रत्येक डिजिटल रसीद में एक अद्वितीय लेनदेन संदर्भ संख्या होती है जो भुगतान गेटवे या बैंक द्वारा जारी की जाती है। \nD. डिजिटल रसीदें सरकारी नियमों के तहत आधिकारिक लेखांकन के लिए कानूनी रूप से अमान्य हैं। \nउपरोक्त में से कौन से कथन सही हैं?",
       "options_hindi": [
         "केवल A, B और C",
         "केवल B, C और D",
@@ -558,9 +558,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "इन खुदरा भुगतान प्रणालियों के भारत में\nपरिचय की सही कालानुक्रमिक क्रम का चयन करें:\nA. रियल टाइम ग्रॉस सेटलमेंट (RTGS)\nB. इमीडिएट पेमेंट सर्विस (IMPS)\nC. यूनिफाइड पेमेंट्स इंटरफेस (UPI)\nD. नेशनल इलेक्ट्रॉनिक फंड्स ट्रांसफर (NEFT)\nनीचे दिए गए विकल्पों में से सही उत्तर चुनें:",
       "options_hindi": [
-        "A, D, B, C",
-        "D, A, B, C",
         "A, B, D, C",
+        "D, A, B, C",
+        "A, D, B, C",
         "D, B, A,"
       ],
       "option_labels": [
@@ -574,14 +574,14 @@
       "language": "bilingual",
       "question_english": "Select the correct chronological sequence of the introduction of these retail payment systems in India:\nA. Real Time Gross Settlement (RTGS)\nB. Immediate Payment Service (IMPS)\nC. Unified Payments Interface (UPI)\nD. National Electronic Funds Transfer (NEFT)\nChoose the correct answer from the options given below:",
       "options_english": [
-        "A, D, B, C",
-        "D, A, B, C",
         "A, B, D, C",
+        "D, A, B, C",
+        "A, D, B, C",
         "D, B, A,"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "The introduction of retail payment systems in India followed a specific timeline. Real Time Gross Settlement (RTGS) was introduced in 2004 for high-value transactions, followed by National Electronic Funds Transfer (NEFT) in 2005 for retail transactions. The Immediate Payment Service (IMPS) was launched in 2010 to facilitate instant payments, and the Unified Payments Interface (UPI) was introduced in 2016 to enhance mobile payment interoperability. Thus, the correct sequence is A, D, B, C.",
-      "explanation_hindi": "सही उत्तर (a) है। भारत में खुदरा भुगतान प्रणालियों का परिचय एक विशिष्ट समयरेखा का पालन करता है। रियल टाइम ग्रॉस सेटलमेंट (RTGS) 2004 में उच्च मूल्य के लेनदेन के लिए पेश किया गया, इसके बाद 2005 में नेशनल इलेक्ट्रॉनिक फंड्स ट्रांसफर (NEFT) खुदरा लेनदेन के लिए आया। इमीडिएट पेमेंट सर्विस (IMPS) 2010 में तात्कालिक भुगतान की सुविधा के लिए शुरू की गई, और यूनिफाइड पेमेंट्स इंटरफेस (UPI) 2016 में मोबाइल भुगतान की अंतःक्रियाशीलता को बढ़ाने के लिए पेश किया गया। इसलिए, सही क्रम A, D, B, C है।",
+      "explanation_hindi": "सही उत्तर (c) है। भारत में खुदरा भुगतान प्रणालियों का परिचय एक विशिष्ट समयरेखा का पालन करता है। रियल टाइम ग्रॉस सेटलमेंट (RTGS) 2004 में उच्च मूल्य के लेनदेन के लिए पेश किया गया, इसके बाद 2005 में नेशनल इलेक्ट्रॉनिक फंड्स ट्रांसफर (NEFT) खुदरा लेनदेन के लिए आया। इमीडिएट पेमेंट सर्विस (IMPS) 2010 में तात्कालिक भुगतान की सुविधा के लिए शुरू की गई, और यूनिफाइड पेमेंट्स इंटरफेस (UPI) 2016 में मोबाइल भुगतान की अंतःक्रियाशीलता को बढ़ाने के लिए पेश किया गया। इसलिए, सही क्रम A, D, B, C है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
@@ -589,7 +589,7 @@
         "NEFT was launched in 2005 for retail transactions.",
         "IMPS was introduced in 2010 for instant payments.",
         "UPI was launched in 2016 for mobile payment interoperability.",
-        "Printed answer key: (A) A, D, B, C"
+        "Printed answer key: (C) A, D, B, C"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -597,12 +597,12 @@
     {
       "id": "13867569-8ea3-445a-a91d-b35053048ff2",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "11. भौतिक डेबिट या क्रेडिट कार्ड के पिछले हिस्से पर स्थित कार्ड सत्यापन मूल्य (CVV) का कार्य क्या है?\n(1) यह एटीएम कियोस्क पर कार्ड निकासी के लिए एक प्राथमिक प्रमाणीकरण पिन के रूप में कार्य करता है।\n(2) यह उपयोगकर्ता खाते के निर्माण के लिए सटीक भौगोलिक शाखा कोड की पहचान करता है।\n(3) यह बिना किसी कोड के उच्च मूल्य की आवर्ती भुगतानों को स्वचालित रूप से अधिकृत करता है।\n(4) यह सुरक्षा सत्यापन सुविधा के रूप में कार्य करता है।",
+      "question_hindi": "भौतिक डेबिट या क्रेडिट कार्ड के पिछले हिस्से पर स्थित कार्ड सत्यापन मूल्य (CVV) का कार्य क्या है?\n(1) यह एटीएम कियोस्क पर कार्ड निकासी के लिए एक प्राथमिक प्रमाणीकरण पिन के रूप में कार्य करता है।\n(2) यह उपयोगकर्ता खाते के निर्माण के लिए सटीक भौगोलिक शाखा कोड की पहचान करता है।\n(3) यह बिना किसी कोड के उच्च मूल्य की आवर्ती भुगतानों को स्वचालित रूप से अधिकृत करता है।\n(4) यह सुरक्षा सत्यापन सुविधा के रूप में कार्य करता है।",
       "options_hindi": [
         "विकल्प A",
         "विकल्प B",
-        "विकल्प C",
-        "विकल्प D"
+        "विकल्प D",
+        "विकल्प C"
       ],
       "option_labels": [
         "A",
@@ -615,20 +615,20 @@
       "language": "bilingual",
       "question_english": "What is the function of the Card Verification Value (CVV) located on the back of a physical debit or credit card?",
       "options_english": [
-        "(1) It operates as a primary authentication PIN for card withdrawals at ATM kiosks.",
-        "(2) It identifies the exact geographical branch code where the user account was created.",
-        "(3) It automatically authorizes high-value recurring payments without entering an authorization code.",
-        "(4) It serves as a security validation feature."
+        "It operates as a primary authentication PIN for card withdrawals at ATM kiosks.",
+        "It identifies the exact geographical branch code where the user account was created.",
+        "It serves as a security validation feature.",
+        "It automatically authorizes high-value recurring payments without entering an authorization code."
       ],
-      "correct_answer": "d",
+      "correct_answer": "c",
       "explanation_english": "The Card Verification Value (CVV) is a three-digit or four-digit numeric security code located on the signature strip on the back of payment cards. It is specifically designed to validate card authenticity during online or card-not-present transactions. This feature ensures that the person initiating the payment possesses physical access to the card, significantly reducing the risk of fraudulent electronic card transactions.",
-      "explanation_hindi": "सही उत्तर (d) है। कार्ड सत्यापन मूल्य (CVV) एक तीन-अंक या चार-अंक का संख्यात्मक सुरक्षा कोड है जो भुगतान कार्ड के पिछले हिस्से पर हस्ताक्षर पट्टी पर स्थित होता है। यह ऑनलाइन या कार्ड-नॉट-प्रेजेंट लेनदेन के दौरान कार्ड की प्रामाणिकता को मान्य करने के लिए विशेष रूप से डिज़ाइन किया गया है। यह सुविधा यह सुनिश्चित करती है कि भुगतान शुरू करने वाला व्यक्ति कार्ड तक भौतिक पहुंच रखता है, जिससे धोखाधड़ी वाले इलेक्ट्रॉनिक कार्ड लेनदेन के जोखिम को काफी कम किया जा सकता है।",
+      "explanation_hindi": "सही उत्तर (c) है। कार्ड सत्यापन मूल्य (CVV) एक तीन-अंक या चार-अंक का संख्यात्मक सुरक्षा कोड है जो भुगतान कार्ड के पिछले हिस्से पर हस्ताक्षर पट्टी पर स्थित होता है। यह ऑनलाइन या कार्ड-नॉट-प्रेजेंट लेनदेन के दौरान कार्ड की प्रामाणिकता को मान्य करने के लिए विशेष रूप से डिज़ाइन किया गया है। यह सुविधा यह सुनिश्चित करती है कि भुगतान शुरू करने वाला व्यक्ति कार्ड तक भौतिक पहुंच रखता है, जिससे धोखाधड़ी वाले इलेक्ट्रॉनिक कार्ड लेनदेन के जोखिम को काफी कम किया जा सकता है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
         "CVV is a security feature for online transactions.",
         "It helps in reducing fraudulent activities.",
-        "Printed answer key: (D) It serves as a security validation feature."
+        "Printed answer key: (C) It serves as a security validation feature."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -636,12 +636,12 @@
     {
       "id": "eb5509b6-fc10-48d5-b84f-ae92c17ba00b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "37. (3) एक भुगतान प्लेटफार्म की क्षमता के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "(3) एक भुगतान प्लेटफार्म की क्षमता के संबंध में, निम्नलिखित में से कौन सा सही है?",
       "options_hindi": [
         "(3) एक भुगतान प्लेटफार्म की प्राथमिक परिभाषा और मानक विशेषताएँ",
         "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "रणनीतिक दिशानिर्देश",
+        "संचालनात्मक मानदंड"
       ],
       "option_labels": [
         "A",
@@ -656,18 +656,18 @@
       "options_english": [
         "Primary definition and standard features of (3) The capability of one payment platform",
         "General principles",
-        "Operational criteria",
-        "Strategic guidelines"
+        "Strategic guidelines",
+        "Operational criteria"
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "Interoperability in electronic payment networks refers to the technical compatibility that allows distinct payment systems, banking platforms, or mobile wallet providers to interact seamlessly with one another. This standardized compatibility enables consumers and businesses to send and receive financial payments across different service providers without requiring accounts or applications restricted to a single financial institution.",
-      "explanation_hindi": "सही उत्तर (c) है। इलेक्ट्रॉनिक भुगतान नेटवर्क में अंतःक्रियाशीलता का तात्पर्य तकनीकी संगतता से है, जो विभिन्न भुगतान प्रणालियों, बैंकिंग प्लेटफार्मों या मोबाइल वॉलेट प्रदाताओं को एक-दूसरे के साथ निर्बाध रूप से बातचीत करने की अनुमति देती है। यह मानकीकृत संगतता उपभोक्ताओं और व्यवसायों को विभिन्न सेवा प्रदाताओं के बीच वित्तीय भुगतान भेजने और प्राप्त करने में सक्षम बनाती है।",
+      "explanation_hindi": "सही उत्तर (d) है। इलेक्ट्रॉनिक भुगतान नेटवर्क में अंतःक्रियाशीलता का तात्पर्य तकनीकी संगतता से है, जो विभिन्न भुगतान प्रणालियों, बैंकिंग प्लेटफार्मों या मोबाइल वॉलेट प्रदाताओं को एक-दूसरे के साथ निर्बाध रूप से बातचीत करने की अनुमति देती है। यह मानकीकृत संगतता उपभोक्ताओं और व्यवसायों को विभिन्न सेवा प्रदाताओं के बीच वित्तीय भुगतान भेजने और प्राप्त करने में सक्षम बनाती है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
         "भुगतान प्लेटफार्म की अंतःक्रियाशीलता तकनीकी संगतता को संदर्भित करती है",
         "यह विभिन्न सेवा प्रदाताओं के बीच भुगतान भेजने और प्राप्त करने की अनुमति देती है",
-        "Printed answer key: (c) The capability of one payment platform"
+        "Printed answer key: (D) The capability of one payment platform"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -714,10 +714,10 @@
     {
       "id": "7c5de8cb-6890-4292-aad9-95f8f2ecccae",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "28. एक ऑनलाइन स्कूल शुल्क भुगतान लेनदेन में शामिल निम्नलिखित चरणों को सही संचालन अनुक्रम में व्यवस्थित करें:\nA. माता-पिता स्कूल पोर्टल पर भुगतान मोड (UPI/नेट बैंकिंग/कार्ड) का चयन करते हैं। \nB. माता-पिता को तात्कालिक डिजिटल रसीद और भुगतान की पुष्टि प्राप्त होती है। \nC. भुगतान गेटवे प्रमाणीकरण (OTP/PIN) के लिए अनुरोध को जारी करने वाले बैंक को पुनर्निर्देशित करता है। \nD. जारी करने वाला बैंक प्रमाण पत्रों को प्रमाणित करता है और माता-पिता के खाते से राशि काटता है, गेटवे को पुष्टि भेजता है। \nनीचे दिए गए विकल्पों में से सही उत्तर चुनें:",
+      "question_hindi": "एक ऑनलाइन स्कूल शुल्क भुगतान लेनदेन में शामिल निम्नलिखित चरणों को सही संचालन अनुक्रम में व्यवस्थित करें:\nA. माता-पिता स्कूल पोर्टल पर भुगतान मोड (UPI/नेट बैंकिंग/कार्ड) का चयन करते हैं। \nB. माता-पिता को तात्कालिक डिजिटल रसीद और भुगतान की पुष्टि प्राप्त होती है। \nC. भुगतान गेटवे प्रमाणीकरण (OTP/PIN) के लिए अनुरोध को जारी करने वाले बैंक को पुनर्निर्देशित करता है। \nD. जारी करने वाला बैंक प्रमाण पत्रों को प्रमाणित करता है और माता-पिता के खाते से राशि काटता है, गेटवे को पुष्टि भेजता है। \nनीचे दिए गए विकल्पों में से सही उत्तर चुनें:",
       "options_hindi": [
-        "A, C, D, B",
         "A, D, C, B",
+        "A, C, D, B",
         "C, A, D, B",
         "A, B, C"
       ],
@@ -732,20 +732,20 @@
       "language": "bilingual",
       "question_english": "Arrange the following steps involved in an online school fee payment transaction via a payment gateway in the correct operational sequence:\nA. Parent selects payment mode (UPI/Net Banking/Card) on the school portal.\nB. Parent receives instant digital receipt and payment confirmation.\nC. Payment gateway redirects request to the issuing bank for authentication (OTP/PIN).\nD. Issuing bank authenticates credentials and debits parent’s account, sending confirmation to gateway.\nChoose the correct answer from the options given below:",
       "options_english": [
-        "A, C, D, B",
         "A, D, C, B",
+        "A, C, D, B",
         "C, A, D, B",
         "A, B, C"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "The online payment flow begins when the user selects a preferred payment method on the portal. The payment gateway routes the request to the issuing bank for user authentication via a multi-factor security code. Once the issuing bank verifies credentials and debits the account, approval confirmation is returned, culminating in the generation of a digital payment receipt.",
-      "explanation_hindi": "सही उत्तर (a) है। ऑनलाइन भुगतान प्रवाह तब शुरू होता है जब उपयोगकर्ता पोर्टल पर पसंदीदा भुगतान विधि का चयन करता है। भुगतान गेटवे उपयोगकर्ता प्रमाणीकरण के लिए अनुरोध को जारी करने वाले बैंक को पुनर्निर्देशित करता है। एक बार जब जारी करने वाला बैंक प्रमाण पत्रों को सत्यापित करता है और खाते से राशि काटता है, तो स्वीकृति की पुष्टि लौटाई जाती है, जो डिजिटल भुगतान रसीद के निर्माण में परिणत होती है।",
+      "explanation_hindi": "सही उत्तर (b) है। ऑनलाइन भुगतान प्रवाह तब शुरू होता है जब उपयोगकर्ता पोर्टल पर पसंदीदा भुगतान विधि का चयन करता है। भुगतान गेटवे उपयोगकर्ता प्रमाणीकरण के लिए अनुरोध को जारी करने वाले बैंक को पुनर्निर्देशित करता है। एक बार जब जारी करने वाला बैंक प्रमाण पत्रों को सत्यापित करता है और खाते से राशि काटता है, तो स्वीकृति की पुष्टि लौटाई जाती है, जो डिजिटल भुगतान रसीद के निर्माण में परिणत होती है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
         "Online payment transactions involve multiple steps for security and verification.",
         "Payment gateways play a crucial role in routing requests to banks.",
-        "Printed answer key: (A) A, C, D, B"
+        "Printed answer key: (B) A, C, D, B"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

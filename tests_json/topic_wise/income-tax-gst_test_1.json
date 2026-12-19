@@ -87,9 +87,9 @@
       "question_hindi": "एक विद्यालय के डीडीओ (DDO) को 5 जून को ज्ञात होता है कि वे चौथी तिमाही (जनवरी-मार्च) का टीडीएस रिटर्न दाखिल करना भूल गए हैं, जिसकी वैधानिक अंतिम तिथि 31 मई थी। आयकर अधिनियम, 1961 की धारा 234E के अंतर्गत देय वैधानिक विलंब शुल्क (Late Fee) क्या है?",
       "options_hindi": [
         "बिना किसी अधिकतम सीमा के, चूक जारी रहने वाले प्रत्येक दिन के लिए ₹100",
-        "विफलता के प्रत्येक दिन के लिए ₹200 का विलंब शुल्क, जो उस तिमाही के कुल टीडीएस की राशि तक सीमित है",
+        "प्रतिदिन कुल टीडीएस राशि का 1%",
         "विलंब की अवधि पर विचार किए बिना ₹5,000 का एकमुश्त अनिवार्य जुर्माना",
-        "प्रतिदिन कुल टीडीएस राशि का 1%"
+        "विफलता के प्रत्येक दिन के लिए ₹200 का विलंब शुल्क, जो उस तिमाही के कुल टीडीएस की राशि तक सीमित है"
       ],
       "option_labels": [
         "A",
@@ -103,17 +103,17 @@
       "question_english": "A school DDO realizes on 5th June that they forgot to file the Q4 (January–March) quarterly TDS return, which was statutorily due on 31st May. What is the statutory late filing fee applicable under Section 234E of the Income Tax Act?",
       "options_english": [
         "₹100 for every single day during which the failure continues, without any upper ceiling limit.",
-        "₹200 per day of failure, subject to a maximum cap equal to the total TDS deductible for that quarter.",
+        "1% of the total TDS amount per day of delay.",
         "A flat statutory penalty of ₹5,000 regardless of the duration of delay.",
-        "1% of the total TDS amount per day of delay."
+        "₹200 per day of failure, subject to a maximum cap equal to the total TDS deductible for that quarter."
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Under Section 234E of the Income Tax Act, 1961, where a person fails to deliver or cause to be delivered a statement of TDS (such as Form 24Q or Form 26Q) within the prescribed due date, they are liable to pay a mandatory fee of ₹200 for every day during which the failure continues. However, Section 234E(2) specifies an important statutory limitation: the total late fee payable shall not exceed the total amount of tax deductible/collectible for that particular quarter. This fee is mandatory and is computed automatically by TRACES/CPC-TDS before the return can be processed.",
       "explanation_hindi": "आयकर अधिनियम, 1961 की धारा 234E के अनुसार, यदि कोई कटौतीकर्ता/डीडीओ निर्धारित समय-सीमा (जैसे Q4 के लिए 31 मई) के भीतर टीडीएस विवरणी (Form 24Q/26Q) दाखिल करने में विफल रहता है, तो उसे चूक जारी रहने तक ₹200 प्रतिदिन की दर से अनिवार्य विलंब शुल्क देना होता है। धारा 234E(2) के तहत यह स्पष्ट सीमा निर्धारित है कि संचित विलंब शुल्क की कुल राशि उस तिमाही के कुल कटौती योग्य टीडीएस (TDS) से अधिक नहीं हो सकती। यह राशि रिटर्न दाखिल करने से पूर्व चालान द्वारा जमा की जाती है।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (B) ₹200 per day of failure, capped at total TDS amount.",
+        "Printed answer key: (D) ₹200 per day of failure, capped at total TDS amount.",
         "Answer explanation extracted from supplied reference material: amount. Under Section 234E of the Income Tax Act, delay in filing a quarterly TDS return attracts a mandatory late fee of two hundred rupees for every single day during which the compliance failure continues. The total fee accumulated cannot exceed the total amount of tax deductible for that specific quarter."
       ],
       "ai_processed": true,
@@ -239,8 +239,8 @@
       "question_hindi": "आयकर प्रावधानों के संदर्भ में, कौन-सी धारा विशेष रूप से नियोक्ता को 'वेतन' मद के अंतर्गत कर्मचारी की अनुमानित आय पर स्रोत पर कर कटौती (TDS) करने का आदेश देती है?",
       "options_hindi": [
         "धारा 194C",
-        "धारा 194J",
         "धारा 192",
+        "धारा 194J",
         "धारा 201"
       ],
       "option_labels": [
@@ -255,17 +255,17 @@
       "question_english": "In the context of the Income Tax Act, 1961, which section specifically mandates the employer to deduct tax at source (TDS) on the estimated income of an employee under the head 'Salaries'?",
       "options_english": [
         "Section 194C",
-        "Section 194J",
         "Section 192",
+        "Section 194J",
         "Section 201"
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "Section 192 of the Income Tax Act, 1961 specifically governs the deduction of tax at source on payments made under the head 'Salaries'. It mandates that any person responsible for paying any income chargeable under the head 'Salaries' shall deduct income tax at the time of payment on the estimated total income of the employee at the average rate of income tax computed on the basis of applicable slab rates. In contrast, Section 194C applies to payments to contractors, Section 194J applies to fees for professional or technical services, and Section 201 deals with the consequences of failure to deduct or pay tax.",
       "explanation_hindi": "आयकर अधिनियम, 1961 की धारा 192 विशेष रूप से 'वेतन' मद के अंतर्गत किए जाने वाले भुगतानों पर स्रोत पर कर कटौती (TDS) का प्रावधान करती है। इसके अनुसार, नियोक्ता/DDO वित्तीय वर्ष के दौरान कर्मचारी की अनुमानित वार्षिक आय पर लागू औसत कर दर के आधार पर प्रत्येक माह वेतन भुगतान के समय टीडीएस की कटौती करता है। धारा 194C ठेकेदारों के भुगतानों पर, धारा 194J व्यावसायिक या तकनीकी सेवाओं के शुल्क पर तथा धारा 201 कर कटौती न करने या जमा न करने के परिणामों से संबंधित है।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (C) Section 192",
+        "Printed answer key: (B) Section 192",
         "Answer explanation extracted from supplied reference material: Section 192 of the Income Tax Act 1961 mandates every employer responsible for paying income under the head salaries to deduct tax at source. The deduction is calculated on the estimated total income of the employee for the financial year using the average rate of tax applicable to the corresponding income tax slabs."
       ],
       "ai_processed": true,
@@ -314,10 +314,10 @@
       "created_at": "2026-10-20T16:50:00.000+00:00",
       "question_hindi": "सरकारी और मान्यता प्राप्त स्कूलों के लिए इनपुट टैक्स क्रेडिट (ITC) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\nI. चूँकि स्कूलों द्वारा प्रदान की जाने वाली मुख्य शैक्षणिक सेवाएँ जीएसटी से मुक्त हैं, इसलिए स्कूल आमतौर पर अपनी खरीदी गई वस्तुओं और सेवाओं पर ITC का दावा नहीं कर सकते।\nII. कंप्यूटर लैब के लिए कंप्यूटर की खरीद पर स्कूल द्वारा चुकाया गया जीएसटी स्कूल के लिए एक लागत (व्यय) बन जाता है क्योंकि धारा 17(2) के तहत ITC अवरुद्ध (ब्लॉक) है।\nIII. स्कूल अपने बुनियादी ढाँचे के विकास पर चुकाए गए सभी जीएसटी के सीधे नकद रिफंड का दावा जीएसटी परिषद से कर सकते हैं।\nउपरोक्त कथनों में से कौन-सा/से सही है/हैं?",
       "options_hindi": [
-        "केवल I और II",
+        "I, II और III सभी",
         "केवल II और III",
         "केवल I और III",
-        "I, II और III सभी"
+        "केवल I और II"
       ],
       "option_labels": [
         "A",
@@ -330,18 +330,18 @@
       "language": "bilingual",
       "question_english": "Consider the following statements regarding Input Tax Credit (ITC) for government and recognized schools:\nI. Since the primary educational services provided by schools are exempt from GST, schools generally cannot claim ITC on the goods and services they purchase.\nII. The GST paid on the purchase of computers for a computer lab by a school becomes a cost to the school as ITC is blocked under Section 17(2).\nIII. Schools can claim a direct cash refund of all GST paid on infrastructure development from the GST Council.\nWhich of the statements given above is/are correct?",
       "options_english": [
-        "I and II only",
+        "I, II, and III",
         "II and III only",
         "I and III only",
-        "I, II, and III"
+        "I and II only"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Under Section 17(2) of the CGST Act, 2017, where goods or services are used by a registered person partly for effecting taxable supplies and partly for effecting exempt supplies, the amount of credit is restricted to so much of the input tax as is attributable to taxable supplies. Because schools supply exempt educational services (under Entry 66 of Notification No. 12/2017), they are not entitled to avail ITC on their purchases. Consequently, GST paid on computer hardware, science lab apparatus, furniture, or stationery is an outright non-recoverable expense (cost) to the school (Statements I and II are correct). Statement III is incorrect: the GST Council is a constitutional recommendatory body, not a tax-refund disbursing authority, and GST law does not permit any refund of input taxes incurred on capital goods or works contracts used for exempt educational supplies.",
       "explanation_hindi": "CGST अधिनियम, 2017 की धारा 17(2) के अनुसार, यदि खरीदी गई वस्तुओं या सेवाओं का उपयोग कर-मुक्त आपूर्ति (Exempt Supplies) के लिए किया जाता है, तो उस पर इनपुट टैक्स क्रेडिट (ITC) प्राप्त नहीं किया जा सकता। चूँकि स्कूल मुख्य रूप से कर-मुक्त शैक्षणिक सेवाएँ देते हैं, अतः वे कंप्यूटर, लैब उपकरण, फर्नीचर या स्टेशनरी की खरीद पर चुकाए गए जीएसटी का क्रेडिट नहीं ले सकते। इसलिए चुकाया गया जीएसटी स्कूल के लिए शुद्ध अतिरिक्त खर्च बन जाता है (कथन I और II सही हैं)। कथन III गलत है क्योंकि जीएसटी परिषद कोई रिफंड प्राधिकरण नहीं है और कर-मुक्त सेवाओं हेतु खरीदे गए बुनियादी सामान पर जीएसटी रिफंड का कोई कानूनी प्रावधान नहीं है।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (a) I and II only",
+        "Printed answer key: (D) I and II only",
         "Answer explanation extracted from supplied reference material: Because primary educational services supplied by schools are exempt from GST, schools cannot utilize Input Tax Credit to offset tax paid on procurements. Consequently, GST paid on computer hardware, lab equipment, or furniture becomes an outright cost to the institution without any refund mechanism available from tax authorities."
       ],
       "ai_processed": true,
@@ -352,8 +352,8 @@
       "created_at": "2026-10-20T16:50:00.000+00:00",
       "question_hindi": "किस संविधान संशोधन अधिनियम ने भारत में वस्तु एवं सेवा कर (GST) व्यवस्था को लागू करने का मार्ग प्रशस्त किया?",
       "options_hindi": [
-        "101वाँ संविधान संशोधन अधिनियम",
         "100वाँ संविधान संशोधन अधिनियम",
+        "101वाँ संविधान संशोधन अधिनियम",
         "73वाँ संविधान संशोधन अधिनियम",
         "105वाँ संविधान संशोधन अधिनियम"
       ],
@@ -368,18 +368,18 @@
       "language": "bilingual",
       "question_english": "Which Constitutional Amendment Act paved the way for the introduction and implementation of the Goods and Services Tax (GST) regime in India?",
       "options_english": [
-        "101st Constitutional Amendment Act",
         "100th Constitutional Amendment Act",
+        "101st Constitutional Amendment Act",
         "73rd Constitutional Amendment Act",
         "105th Constitutional Amendment Act"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "The Goods and Services Tax (GST) was introduced in India through the Constitution (One Hundred and First Amendment) Act, 2016, which received Presidential assent on September 8, 2016 and came into full legal effect on July 1, 2017.\nKey constitutional provisions introduced by this amendment include:\n- Article 246A: Conferred concurrent powers on Parliament and State Legislatures to make laws with respect to goods and services tax.\n- Article 269A: Provided for the levy and collection of GST on inter-state supply and imports by the Government of India, to be apportioned between the Union and the States.\n- Article 279A: Established the Goods and Services Tax Council (GST Council) chaired by the Union Finance Minister.\n(Note: The 100th Amendment dealt with the Land Boundary Agreement with Bangladesh; the 73rd introduced Panchayati Raj in 1992; and the 105th restored state governments' power to identify Socially and Educationally Backward Classes).",
       "explanation_hindi": "भारत में वस्तु एवं सेवा कर (GST) को 'संविधान (एक सौ एकवाँ संशोधन) अधिनियम, 2016' के माध्यम से लागू किया गया, जिसे 8 सितंबर 2016 को राष्ट्रपति की स्वीकृति प्राप्त हुई तथा 1 जुलाई 2017 से राष्ट्रव्यापी रूप से प्रभावी किया गया।\nइस संशोधन द्वारा किए गए प्रमुख संवैधानिक परिवर्तन:\n- अनुच्छेद 246A: संसद और राज्य विधानसभाओं को वस्तु एवं सेवा कर लगाने हेतु समवर्ती विधायी शक्तियां प्रदान की गईं।\n- अनुच्छेद 269A: अंतर-राज्यीय आपूर्ति और आयात पर केंद्र सरकार द्वारा जीएसटी लगाने व वसूलने तथा उसे केंद्र और राज्यों के बीच विभाजित करने का प्रावधान किया गया।\n- अनुच्छेद 279A: जीएसटी परिषद (GST Council) के गठन का प्रावधान किया गया, जिसकी अध्यक्षता केंद्रीय वित्त मंत्री करते हैं।\n(अन्य विकल्प: 100वाँ संशोधन भारत-बांग्लादेश भूमि सीमा समझौता; 73वाँ संशोधन 1992 पंचायती राज; 105वाँ संशोधन राज्यों को SEBC की पहचान करने का अधिकार बहाल करने से संबंधित है)।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (A) 101st Amendment Act",
+        "Printed answer key: (B) 101st Amendment Act",
         "Answer explanation extracted from supplied reference material: The Goods and Services Tax was introduced in India through the Constitution One Hundred and First Amendment Act 2016. This landmark constitutional amendment inserted Article 246A, empowering both Parliament and State Legislatures to concurrently frame laws for levying indirect taxes on the supply of goods and services across the country."
       ],
       "ai_processed": true,
@@ -505,8 +505,8 @@
       "question_hindi": "एक नए प्रधानाचार्य (Principal) एक सरकारी विद्यालय का कार्यभार संभालते हैं, जहाँ पूर्व आहरण एवं संवितरण अधिकारी (DDO) का स्थानांतरण हो चुका है। विद्यालय के लिए टीडीएस (TDS) रिटर्न दाखिल करने हेतु उपयोग किए जाने वाले टैन (TAN) के संदर्भ में नए प्रधानाचार्य को क्या करना चाहिए?",
       "options_hindi": [
         "विद्यालय की भविष्य की कर कटौतियों हेतु अपने व्यक्तिगत नाम से तत्काल एक नए टैन (TAN) के लिए आवेदन करना चाहिए।",
-        "कार्यालय/डीडीओ पद के नाम पर आवंटित विद्यालय के मौजूदा टैन (TAN) का ही उपयोग जारी रखना चाहिए।",
         "व्यक्तिगत जवाबदेही सुनिश्चित करने के लिए टैन (TAN) के स्थान पर अपने व्यक्तिगत पैन (PAN) का उपयोग करना चाहिए।",
+        "कार्यालय/डीडीओ पद के नाम पर आवंटित विद्यालय के मौजूदा टैन (TAN) का ही उपयोग जारी रखना चाहिए।",
         "स्थानांतरित डीडीओ से अपने नए पदस्थापन स्थल से विद्यालय का रिटर्न दाखिल करना जारी रखने का अनुरोध करना चाहिए।"
       ],
       "option_labels": [
@@ -521,17 +521,17 @@
       "question_english": "A new Principal assumes charge of a government school following the transfer of the previous Drawing and Disbursing Officer (DDO). With respect to the Tax Deduction and Collection Account Number (TAN) required for filing TDS returns for the school, what should the new Principal do?",
       "options_english": [
         "Apply immediately for a new TAN in their personal name for future school tax deductions.",
-        "Continue using the school's existing TAN allotted to the office/post of the DDO.",
         "Use their personal PAN instead of TAN to ensure individual accountability.",
+        "Continue using the school's existing TAN allotted to the office/post of the DDO.",
         "Request the previous DDO to continue filing the school's returns from their new posting."
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "Under Section 203A of the Income Tax Act, 1961, every person deducting or collecting tax at source must apply for and quote a Tax Deduction and Collection Account Number (TAN). In the case of government offices, schools, and institutions, the TAN is allotted to the drawing and disbursing office/post (e.g., Principal/DDO of the school) rather than to an individual officer in their personal capacity. Consequently, whenever there is an administrative transfer, retirement, or change in incumbency, the successor DDO must continue to utilize the existing permanent TAN already allotted to that office for all tax deductions, challan payments (ITNS 281), and quarterly return filings (Form 24Q/26Q). Applying for multiple TANs for the same deductor office is prohibited and invites penalty under Section 272BB.",
       "explanation_hindi": "आयकर अधिनियम, 1961 की धारा 203A के अनुसार, स्रोत पर कर कटौती (TDS) करने वाले प्रत्येक व्यक्ति या कार्यालय के लिए कर कटौती एवं संग्रहण खाता संख्या (TAN) प्राप्त करना और उद्धृत करना अनिवार्य है। सरकारी विद्यालयों या कार्यालयों में टैन (TAN) किसी अधिकारी विशेष के व्यक्तिगत नाम पर नहीं, बल्कि उस कार्यालय के आहरण एवं संवितरण अधिकारी (DDO) के पद के नाम पर आवंटित होता है। इसलिए, जब पूर्व प्रधानाचार्य/डीडीओ का स्थानांतरण होता है, तो कार्यभार ग्रहण करने वाले नए प्रधानाचार्य को विद्यालय के उसी पूर्व-आवंटित स्थायी टैन (TAN) का उपयोग जारी रखना चाहिए। एक ही कार्यालय के लिए दूसरा टैन लेना न केवल अनावश्यक है, बल्कि आयकर नियमों के तहत प्रतिबंधित भी है।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (B) Continue using the school's existing TAN allotted to the office position.",
+        "Printed answer key: (C) Continue using the school's existing TAN allotted to the office position.",
         "Answer explanation extracted from supplied reference material: allotted to the office position. A Tax Deduction Account Number is allotted specifically to an office or designated organizational position rather than an individual officer. When a new Principal takes charge as Drawing and Disbursing Officer, they must continue utilizing the school's existing permanent TAN for all statutory tax deductions, deposits, and quarterly return filings."
       ],
       "ai_processed": true,
@@ -732,9 +732,9 @@
       "created_at": "2026-10-20T16:50:00.000+00:00",
       "question_hindi": "भारत में वस्तु एवं सेवा कर (GST) ढांचे के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\nI. जीएसटी एक गंतव्य-आधारित उपभोग कर (destination-based consumption tax) है।\nII. जीएसटी के तहत विनिर्माता और खुदरा विक्रेता के बीच इनपुट टैक्स क्रेडिट (ITC) श्रृंखला को जानबूझकर तोड़ दिया गया है।\nIII. अंतर-राज्यीय आपूर्ति और आयात पर केंद्र सरकार द्वारा एकीकृत जीएसटी (IGST) लगाया और एकत्र किया जाता है।\nIV. मानव उपभोग के लिए मादक शराब (एल्कोहल) पूरी तरह से जीएसटी ढांचे के तहत समाहित है।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
       "options_hindi": [
-        "केवल I और III",
-        "केवल I, II और III",
         "केवल II और IV",
+        "केवल I, II और III",
+        "केवल I और III",
         "केवल I, III और IV"
       ],
       "option_labels": [
@@ -748,18 +748,18 @@
       "language": "bilingual",
       "question_english": "Consider the following statements regarding the Goods and Services Tax (GST) framework in India:\nI. GST is a destination-based consumption tax.\nII. The input tax credit (ITC) chain is deliberately broken between the manufacturer and the retailer under GST.\nIII. Integrated GST (IGST) is levied and collected by the Central Government on inter-state supplies and imports.\nIV. Alcoholic liquor for human consumption is completely subsumed under the GST framework.\nWhich of the statements given above are correct?",
       "options_english": [
-        "I and III only",
-        "I, II, and III only",
         "II and IV only",
+        "I, II, and III only",
+        "I and III only",
         "I, III, and IV only"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "An analysis of each statement reveals:\n- Statement I is correct: GST is a multi-stage, destination-based consumption tax, meaning the tax revenue ultimately accrues to the jurisdiction where the consumption of goods or services occurs.\n- Statement II is incorrect: The primary objective of GST is to ensure an unbroken, seamless chain of Input Tax Credit (ITC) from the raw material manufacturer down to the final retailer, eliminating the cascading effect of taxes ('tax on tax').\n- Statement III is correct: Under Article 269A of the Constitution and Section 5 of the IGST Act, 2017, IGST is levied and collected by the Central Government on all inter-state supplies of goods and services and on imports into India.\n- Statement IV is incorrect: Alcoholic liquor for human consumption is constitutionally excluded from the definition of GST under Article 366(12A) and continues to be taxed under State Excise Duty and State VAT.\nTherefore, only statements I and III are correct.",
       "explanation_hindi": "कथनों का विस्तृत विश्लेषण:\n- कथन I सही है: जीएसटी एक बहु-स्तरीय, गंतव्य-आधारित उपभोग कर है। इसका तात्पर्य यह है कि कर का राजस्व उस राज्य या क्षेत्राधिकार को प्राप्त होता है जहाँ वस्तुओं या सेवाओं का अंतिम उपभोग होता है।\n- कथन II गलत है: जीएसटी का मुख्य उद्देश्य विनिर्माता से लेकर अंतिम खुदरा विक्रेता तक इनपुट टैक्स क्रेडिट (ITC) की एक निर्बाध और निरंतर श्रृंखला प्रदान करना है, जिससे कर-पर-कर (कैस्केडिंग प्रभाव) पूरी तरह समाप्त हो जाता है।\n- कथन III सही है: संविधान के अनुच्छेद 269A तथा IGST अधिनियम, 2017 की धारा 5 के अंतर्गत, अंतर-राज्यीय आपूर्ति तथा भारत में होने वाले आयातों पर केंद्र सरकार द्वारा एकीकृत जीएसटी (IGST) लगाया और वसूला जाता है।\n- कथन IV गलत है: संविधान के अनुच्छेद 366(12A) के तहत मानव उपभोग हेतु मादक शराब को जीएसटी की परिभाषा से बाहर रखा गया है। इस पर आज भी राज्य उत्पाद शुल्क और वैट (VAT) लागू हैं।\nअतः केवल कथन I और III सही हैं।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "hard",
       "key_facts": [
-        "Printed answer key: (A) I and III only",
+        "Printed answer key: (C) I and III only",
         "Answer explanation extracted from supplied reference material: Goods and Services Tax is a destination-based consumption tax where Integrated GST is levied by the Central Government on inter-state transactions and imports. An uninterrupted input tax credit chain flows across supply chains. Alcoholic liquor for human consumption remains constitutionally excluded from the GST framework and is taxed under state levies."
       ],
       "ai_processed": true,

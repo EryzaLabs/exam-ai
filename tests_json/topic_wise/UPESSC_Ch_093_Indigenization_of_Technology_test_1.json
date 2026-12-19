@@ -19,18 +19,18 @@
       "question_english": "What does TOTP (Time-based One-Time Password) rely on to generate time-sensitive codes?",
       "question_hindi": "TOTP (समय-आधारित एकल-उपयोग पासवर्ड) समय-संवेदनशील कोड उत्पन्न करने के लिए किस पर निर्भर करता है?",
       "options_english": [
-        "A secret PIN and a device ID",
-        "A username and password",
         "A shared secret key and the current time",
+        "A username and password",
+        "A secret PIN and a device ID",
         "A password and a fingerprint scan"
       ],
       "options_hindi": [
-        "एक सीक्रेट PIN और एक डिवाइस ID",
-        "एक उपयोगकर्ता नाम और पासवर्ड",
         "एक साझा सीक्रेट की और वर्तमान समय",
+        "एक उपयोगकर्ता नाम और पासवर्ड",
+        "एक सीक्रेट PIN और एक डिवाइस ID",
         "एक पासवर्ड और एक फिंगरप्रिंट स्कैन"
       ],
-      "correct_answer": "c",
+      "correct_answer": "a",
       "explanation_english": "TOTP relies on a shared secret key and the current time to generate time-sensitive codes, ensuring that the codes are unique and valid only for a short period.",
       "explanation_hindi": "TOTP एक साझा गुप्त कुंजी और वर्तमान समय पर निर्भर करता है ताकि समय-संवेदनशील कोड उत्पन्न किए जा सकें, यह सुनिश्चित करते हुए कि कोड अद्वितीय और केवल एक छोटे समय के लिए मान्य हैं।"
     },
@@ -77,18 +77,18 @@
       "question_english": "________ received the very first Nobel Prize in Physics in 1901 for his discovery of X-rays.",
       "question_hindi": "________ को एक्स-रे की खोज के लिए 1901 में भौतिकी का पहला नोबेल पुरस्कार मिला।",
       "options_english": [
-        "Wilhelm Röntgen",
-        "Ivan Pavlov",
         "Ernst Mach",
+        "Ivan Pavlov",
+        "Wilhelm Röntgen",
         "Dmitri Mendeleev"
       ],
       "options_hindi": [
-        "विल्हेम रॉन्टगन",
-        "इवान पावलोव",
         "अर्नस्ट मच",
+        "इवान पावलोव",
+        "विल्हेम रॉन्टगन",
         "दिमित्री मेंडेलीव"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Wilhelm Röntgen received the first Nobel Prize in Physics in 1901 for his discovery of X-rays, which revolutionized medical imaging.",
       "explanation_hindi": "विल्हेम रोंटजन को 1901 में एक्स-रे की खोज के लिए भौतिकी में पहला नोबेल पुरस्कार मिला, जिसने चिकित्सा इमेजिंग में क्रांति ला दी।"
     },
@@ -108,16 +108,16 @@
       "options_english": [
         "Semi-synchronous orbit",
         "Molniya orbit",
-        "Geostationary orbit",
-        "Sun-synchronous orbit"
+        "Sun-synchronous orbit",
+        "Geostationary orbit"
       ],
       "options_hindi": [
         "अर्ध-समकालिक कक्षा",
         "मोलनिया कक्षा",
-        "भूस्थिर कक्षा",
-        "सूर्य-समकालिक कक्षा"
+        "सूर्य-समकालिक कक्षा",
+        "भूस्थिर कक्षा"
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "Geostationary orbit is considered the most suitable for weather monitoring satellites as it allows them to remain fixed over a specific point on Earth.",
       "explanation_hindi": "भू-स्थिर कक्षा मौसम निगरानी उपग्रहों के लिए सबसे उपयुक्त मानी जाती है क्योंकि यह उन्हें पृथ्वी के एक विशिष्ट बिंदु के ऊपर स्थिर रहने की अनुमति देती है।"
     },
@@ -135,18 +135,18 @@
       "question_english": "Who invented the bifocal glasses?",
       "question_hindi": "द्विफोकसी चश्मे का आविष्कार किसने किया था?",
       "options_english": [
-        "Thomas Alva Edison",
         "Benjamin franklin",
+        "Thomas Alva Edison",
         "Evangelista",
         "Isaac newton"
       ],
       "options_hindi": [
-        "थॉमस अल्वा एडिसन",
         "बेंजामिन फ्रैंकलिन",
+        "थॉमस अल्वा एडिसन",
         "इवानजेलिस्टा",
         "आइजैक न्यूटन"
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "Benjamin Franklin invented bifocal glasses, allowing people to see both near and far without changing glasses.",
       "explanation_hindi": "बेंजामिन फ्रैंकलिन ने बिफोकल चश्मे का आविष्कार किया, जिससे लोग बिना चश्मा बदले नजदीक और दूर दोनों देख सकते थे।"
     },
@@ -165,17 +165,17 @@
       "question_hindi": "मई 2023 में, निम्नलिखित में से किस संस्थान के शोधकर्ताओं ने 'पाइरीलियम लवण', एक प्रकार के कार्बनिक रसायनों का उपयोग करके एक नए प्रकार के इलेक्ट्रोलाइट का विकास किया?",
       "options_english": [
         "IIT-Mumbai",
-        "IISc Bengaluru",
+        "IIT-Madras",
         "IIT-Guwahati",
-        "IIT-Madras"
+        "IISc Bengaluru"
       ],
       "options_hindi": [
         "IIT-मुंबई",
-        "IISc बेंगलुरु",
+        "IIT-मद्रास",
         "IIT-गुवाहाटी",
-        "IIT-मद्रास"
+        "IISc बेंगलुरु"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Researchers from IISc Bengaluru developed a new type of electrolyte using 'pyrylium salts', which can enhance battery performance.",
       "explanation_hindi": "IISc बेंगलुरु के शोधकर्ताओं ने 'पायरीलियम साल्ट' का उपयोग करके एक नए प्रकार के इलेक्ट्रोलाइट का विकास किया, जो बैटरी के प्रदर्शन को बढ़ा सकता है।"
     },
@@ -194,17 +194,17 @@
       "question_hindi": "क्रायो-इलेक्ट्रॉन माइक्रोस्कोपी (क्रायो-EM) में मैगिक तकनीक किसमें सुधार करती है?",
       "options_english": [
         "Color rendering",
-        "Sample freezing speed",
+        "Imaging of ultra-dilute samples",
         "Radiation shielding",
-        "Imaging of ultra-dilute samples"
+        "Sample freezing speed"
       ],
       "options_hindi": [
         "कलर रेंडरिंग",
-        "सैंपल फ्रीजिंग स्पीड",
+        "अल्ट्रा-डाइल्यूट सैंपल की इमेजिंग",
         "रेडिएशन शील्डिंग",
-        "अल्ट्रा-डाइल्यूट सैंपल की इमेजिंग"
+        "सैंपल फ्रीजिंग स्पीड"
       ],
-      "correct_answer": "d",
+      "correct_answer": "b",
       "explanation_english": "The MagIC technique improves the imaging of ultra-dilute samples in cryo-electron microscopy, enhancing the quality of the images obtained.",
       "explanation_hindi": "MagIC तकनीक क्रायो-इलेक्ट्रॉन माइक्रोस्कोपी में अल्ट्रा-डायल्यूट नमूनों की इमेजिंग में सुधार करती है, प्राप्त छवियों की गुणवत्ता को बढ़ाती है।"
     },
@@ -224,16 +224,16 @@
       "options_english": [
         "William Herschel",
         "Henry Ford",
-        "Newton",
-        "Edward Jenner"
+        "Edward Jenner",
+        "Newton"
       ],
       "options_hindi": [
         "विलियम हर्शेल",
         "हेनरी फोर्ड",
-        "न्यूटन",
-        "एडवर्ड जेनर"
+        "एडवर्ड जेनर",
+        "न्यूटन"
       ],
-      "correct_answer": "d",
+      "correct_answer": "c",
       "explanation_english": "Edward Jenner is credited with inventing vaccination, which laid the foundation for immunology and disease prevention.",
       "explanation_hindi": "एडवर्ड जेनर को टीकाकरण का आविष्कार करने का श्रेय दिया जाता है, जिसने इम्यूनोलॉजी और रोग निवारण की नींव रखी।"
     },
@@ -252,17 +252,17 @@
       "question_hindi": "अंतरिक्ष अन्वेषण में PRATUSH प्रणाली का प्राथमिक कार्य क्या है?",
       "options_english": [
         "To capture radio signals from distant galaxies",
-        "To detect faint radio signals from hydrogen atoms during the Cosmic Dawn",
         "To monitor cosmic radiation levels",
+        "To detect faint radio signals from hydrogen atoms during the Cosmic Dawn",
         "To study interstellar magnetic fields"
       ],
       "options_hindi": [
         "दूर की आकाशगंगाओं से रेडियो संकेतों को कैप्चर करना",
-        "कॉस्मिक डॉन के दौरान हाइड्रोजन परमाणुओं से कमजोर रेडियो संकेतों का पता लगाना",
         "ब्रह्मांडीय विकिरण के स्तरों की निगरानी करना",
+        "कॉस्मिक डॉन के दौरान हाइड्रोजन परमाणुओं से कमजोर रेडियो संकेतों का पता लगाना",
         "अंतरतारकीय चुंबकीय क्षेत्रों का अध्ययन करना"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "The primary function of the PRATUSH system is to detect faint radio signals from hydrogen atoms during the Cosmic Dawn, aiding in understanding the early universe.",
       "explanation_hindi": "PRATUSH प्रणाली का प्राथमिक कार्य कॉस्मिक डॉन के दौरान हाइड्रोजन परमाणुओं से कमजोर रेडियो संकेतों का पता लगाना है, जो प्रारंभिक ब्रह्मांड को समझने में मदद करता है।"
     },
@@ -280,18 +280,18 @@
       "question_english": "The solar system was discovered by ________ and he was from ________.",
       "question_hindi": "सौर प्रणाली की खोज ________ द्वारा की गई थी और वह ________ से थे।",
       "options_english": [
-        "Kepler, Germany",
         "Galileo Galilei, Italy",
+        "Kepler, Germany",
         "Ptolemy, Egypt",
         "Nicholas Copernicus, Poland"
       ],
       "options_hindi": [
-        "केप्लर, जर्मनी",
         "गैलीलियो गैलीली, इटली",
+        "केप्लर, जर्मनी",
         "टॉल्मी, मिस्र",
         "निकोलस कोपरनिकस, पोलैंड"
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "Galileo Galilei, from Italy, is credited with significant discoveries in astronomy, including the moons of Jupiter.",
       "explanation_hindi": "गैलीलियो गैलीली, जो इटली से थे, को खगोल विज्ञान में महत्वपूर्ण खोजों का श्रेय दिया जाता है, जिसमें बृहस्पति के चंद्रमा शामिल हैं।"
     }

@@ -8,10 +8,10 @@
     {
       "id": "f98b126c-d2d9-4356-a255-0022f376f8cb",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "93. पूर्ण दस्तावेज़ में स्पेल चेक निष्पादित करने के लिए निम्नलिखित चरणों पर विचार करें:\nI. वर्ड प्रोसेसर रिबन पर Review टैब पर क्लिक करें\nII. टूल लॉन्च करने के लिए Spelling & Grammar बटन पर क्लिक करें",
+      "question_hindi": "पूर्ण दस्तावेज़ में स्पेल चेक निष्पादित करने के लिए निम्नलिखित चरणों पर विचार करें:\nI. वर्ड प्रोसेसर रिबन पर Review टैब पर क्लिक करें\nII. टूल लॉन्च करने के लिए Spelling & Grammar बटन पर क्लिक करें",
       "options_hindi": [
-        "I, II, III, IV",
         "I, II, IV, III",
+        "I, II, III, IV",
         "II, I, III, IV",
         "III, IV, I, II"
       ],
@@ -26,20 +26,20 @@
       "language": "bilingual",
       "question_english": "Consider the following steps for executing Spell Check across a completed document:\nI. Click Review tab on word processor ribbon\nII. Click Spelling & Grammar button to launch tool",
       "options_english": [
-        "I, II, III, IV",
         "I, II, IV, III",
+        "I, II, III, IV",
         "II, I, III, IV",
         "III, IV, I, II"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Running a spell check proofreading pass across a finalized document follows a sequential workflow within word processing software. First, the user accesses the Review tab on the application ribbon menu. Second, the user clicks the Spelling & Grammar button to launch the automated proofreading tool. Third, the user systematically evaluates flagged words and selects Ignore, Change, or Add. Fourth, the completion confirmation dialog box is dismissed.",
-      "explanation_hindi": "सही उत्तर (a) है। पूर्ण दस्तावेज़ में स्पेल चेक चलाने की प्रक्रिया वर्ड प्रोसेसिंग सॉफ़्टवेयर में एक अनुक्रमिक कार्यप्रवाह का पालन करती है। सबसे पहले, उपयोगकर्ता एप्लिकेशन रिबन मेनू पर Review टैब तक पहुँचता है। दूसरे, उपयोगकर्ता स्वचालित प्रूफरीडिंग टूल लॉन्च करने के लिए Spelling & Grammar बटन पर क्लिक करता है। तीसरे, उपयोगकर्ता चिह्नित शब्दों का व्यवस्थित रूप से मूल्यांकन करता है और Ignore, Change, या Add का चयन करता है। चौथे, पूर्णता पुष्टि संवाद बॉक्स को बंद किया जाता है।",
+      "explanation_hindi": "सही उत्तर (b) है। पूर्ण दस्तावेज़ में स्पेल चेक चलाने की प्रक्रिया वर्ड प्रोसेसिंग सॉफ़्टवेयर में एक अनुक्रमिक कार्यप्रवाह का पालन करती है। सबसे पहले, उपयोगकर्ता एप्लिकेशन रिबन मेनू पर Review टैब तक पहुँचता है। दूसरे, उपयोगकर्ता स्वचालित प्रूफरीडिंग टूल लॉन्च करने के लिए Spelling & Grammar बटन पर क्लिक करता है। तीसरे, उपयोगकर्ता चिह्नित शब्दों का व्यवस्थित रूप से मूल्यांकन करता है और Ignore, Change, या Add का चयन करता है। चौथे, पूर्णता पुष्टि संवाद बॉक्स को बंद किया जाता है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
       "key_facts": [
         "Spell check helps identify and correct spelling errors.",
         "The Review tab contains various editing tools in word processors.",
-        "Printed answer key: (A) I, II, III, IV"
+        "Printed answer key: (B) I, II, III, IV"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -51,8 +51,8 @@
       "options_hindi": [
         "दोनों A और R सत्य हैं और R, A का सही स्पष्टीकरण है।",
         "दोनों A और R सत्य हैं लेकिन R, A का सही स्पष्टीकरण नहीं है।",
-        "A सत्य है लेकिन R गलत है।",
-        "A गलत है लेकिन R सत्य है।"
+        "A गलत है लेकिन R सत्य है।",
+        "A सत्य है लेकिन R गलत है।"
       ],
       "option_labels": [
         "A",
@@ -67,19 +67,19 @@
       "options_english": [
         "Both A and R are true and R is the correct explanation of A.",
         "Both A and R are true but R is not the correct explanation of A.",
-        "A is true but R is false.",
-        "A is false but R is true."
+        "A is false but R is true.",
+        "A is true but R is false."
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "CSV files offer lightweight, plain-text structure, making them highly efficient for exchanging raw tabular data across diverse operating systems and database applications. However, because CSV files store unformatted text separated by delimiter characters, they cannot retain dynamic formula logic, visual cell formatting, background colors, or embedded graphical charts. Consequently, while the assertion highlighting portable data exchange utility is true, the reason claiming formatting preservation is false.",
-      "explanation_hindi": "सही उत्तर (c) है। CSV फ़ाइलें हल्की, प्लेन-टेक्स्ट संरचना प्रदान करती हैं, जिससे वे विभिन्न ऑपरेटिंग सिस्टम और डेटाबेस अनुप्रयोगों के बीच कच्चे तालिका डेटा के विनिमय के लिए अत्यधिक कुशल होती हैं। हालाँकि, क्योंकि CSV फ़ाइलें बिना प्रारूपित पाठ को सीमांकक वर्णों द्वारा अलग करती हैं, वे गतिशील सूत्र तर्क, दृश्य सेल प्रारूपण, पृष्ठभूमि रंग, या अंतर्निहित ग्राफिकल चार्ट को बनाए नहीं रख सकती हैं। इसलिए, जबकि डेटा विनिमय की उपयोगिता को उजागर करने वाला कथन सत्य है, प्रारूपण संरक्षण का दावा करने वाला कारण गलत है।",
+      "explanation_hindi": "सही उत्तर (d) है। CSV फ़ाइलें हल्की, प्लेन-टेक्स्ट संरचना प्रदान करती हैं, जिससे वे विभिन्न ऑपरेटिंग सिस्टम और डेटाबेस अनुप्रयोगों के बीच कच्चे तालिका डेटा के विनिमय के लिए अत्यधिक कुशल होती हैं। हालाँकि, क्योंकि CSV फ़ाइलें बिना प्रारूपित पाठ को सीमांकक वर्णों द्वारा अलग करती हैं, वे गतिशील सूत्र तर्क, दृश्य सेल प्रारूपण, पृष्ठभूमि रंग, या अंतर्निहित ग्राफिकल चार्ट को बनाए नहीं रख सकती हैं। इसलिए, जबकि डेटा विनिमय की उपयोगिता को उजागर करने वाला कथन सत्य है, प्रारूपण संरक्षण का दावा करने वाला कारण गलत है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
       "key_facts": [
         "CSV files are lightweight and ideal for data exchange.",
         "CSV files cannot retain complex formatting.",
         "CSV files store unformatted text separated by delimiters.",
-        "Printed answer key: (C) A is true but R is false."
+        "Printed answer key: (D) A is true but R is false."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -89,8 +89,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "संस्थानिक मार्क शीट तैयार करते समय, ग्रेड वर्गीकरण (जैसे, डिस्टिंक्शन, फर्स्ट क्लास, सेकंड क्लास, फेल) को कैसे स्वचालित किया जा सकता है?",
       "options_hindi": [
-        "स्कोर रेंज के आधार पर नेस्टेड IF फॉर्मूला का उपयोग करके।",
         "व्यक्तिगत छात्र के पत्र ग्रेड को लाइन दर लाइन टाइप करके।",
+        "स्कोर रेंज के आधार पर नेस्टेड IF फॉर्मूला का उपयोग करके।",
         "वैश्विक पृष्ठ सेटअप ओरिएंटेशन और पृष्ठ लेआउट परिवर्तन लागू करके।",
         "फॉर्मेटेड मार्क शीट डेटा को CSV प्लेन टेक्स्ट फॉर्मेट में निर्यात करके।"
       ],
@@ -105,20 +105,20 @@
       "language": "bilingual",
       "question_english": "In preparing institutional mark sheets, how can grade classifications (e.g., Distinction, First Class, Second Class, Fail) be automated?",
       "options_english": [
-        "By using nested IF formulas based on score ranges.",
         "By manually typing individual student letter grades line by line.",
+        "By using nested IF formulas based on score ranges.",
         "By applying global Page Setup orientation and page layout changes.",
         "By exporting formatted mark sheet data into CSV plain text format."
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Automating academic performance classifications within spreadsheet mark sheets is efficiently managed through logical formula structures. Implementing nested IF formulas allows administrators to evaluate individual student scores and assign corresponding grades automatically, streamlining the grading process and reducing manual errors. This method enhances accuracy and efficiency in educational institutions, ensuring timely and precise reporting of student performance.",
-      "explanation_hindi": "सही उत्तर (a) है। स्प्रेडशीट मार्क शीट में शैक्षणिक प्रदर्शन वर्गीकरण को स्वचालित करना तार्किक फॉर्मूला संरचनाओं के माध्यम से कुशलतापूर्वक प्रबंधित किया जाता है। नेस्टेड IF फॉर्मूलों को लागू करने से प्रशासकों को व्यक्तिगत छात्र के स्कोर का मूल्यांकन करने और स्वचालित रूप से संबंधित ग्रेड असाइन करने की अनुमति मिलती है, जिससे ग्रेडिंग प्रक्रिया को सरल बनाया जा सकता है और मैनुअल त्रुटियों को कम किया जा सकता है। यह विधि शैक्षणिक संस्थानों में सटीकता और दक्षता को बढ़ाती है, जिससे छात्रों के प्रदर्शन की समय पर और सटीक रिपोर्टिंग सुनिश्चित होती है।",
+      "explanation_hindi": "सही उत्तर (b) है। स्प्रेडशीट मार्क शीट में शैक्षणिक प्रदर्शन वर्गीकरण को स्वचालित करना तार्किक फॉर्मूला संरचनाओं के माध्यम से कुशलतापूर्वक प्रबंधित किया जाता है। नेस्टेड IF फॉर्मूलों को लागू करने से प्रशासकों को व्यक्तिगत छात्र के स्कोर का मूल्यांकन करने और स्वचालित रूप से संबंधित ग्रेड असाइन करने की अनुमति मिलती है, जिससे ग्रेडिंग प्रक्रिया को सरल बनाया जा सकता है और मैनुअल त्रुटियों को कम किया जा सकता है। यह विधि शैक्षणिक संस्थानों में सटीकता और दक्षता को बढ़ाती है, जिससे छात्रों के प्रदर्शन की समय पर और सटीक रिपोर्टिंग सुनिश्चित होती है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
       "key_facts": [
         "नेस्टेड IF फॉर्मूला का उपयोग ग्रेड वर्गीकरण को स्वचालित करने के लिए किया जाता है।",
         "यह विधि शैक्षणिक संस्थानों में सटीकता और दक्षता बढ़ाती है।",
-        "Printed answer key: (A) By using nested IF formulas based on score."
+        "Printed answer key: (B) By using nested IF formulas based on score."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -128,10 +128,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "स्प्रेडशीट इनपुट फ़ील्ड पर डेटा मान्यता नियम लागू करने का प्राथमिक उद्देश्य क्या है?",
       "options_hindi": [
-        "सेल डेटा प्रविष्टि को पूर्वनिर्धारित मानदंडों तक सीमित करना",
+        "सक्रिय स्प्रेडशीट फ़ाइलों को तेज़ आउटबाउंड ईमेल ट्रांसमिशन के लिए संकुचित करना",
         "जब भी डेटा दर्ज किया जाता है, स्वचालित रूप से प्रारूपित भौतिक हार्ड कॉपी प्रिंट करना",
         "सभी संख्यात्मक मानों को स्वचालित रूप से मानकीकृत मुद्रा प्रतीकों में परिवर्तित करना",
-        "सक्रिय स्प्रेडशीट फ़ाइलों को तेज़ आउटबाउंड ईमेल ट्रांसमिशन के लिए संकुचित करना"
+        "सेल डेटा प्रविष्टि को पूर्वनिर्धारित मानदंडों तक सीमित करना"
       ],
       "option_labels": [
         "A",
@@ -144,21 +144,21 @@
       "language": "bilingual",
       "question_english": "What is the primary objective of applying Data Validation rules to spreadsheet input fields?",
       "options_english": [
-        "To restrict cell data entry to predefined criteria",
+        "To compress active spreadsheet files for faster outbound email transmission",
         "To automatically print formatted physical hard copies whenever data is entered",
         "To convert all numerical values automatically into standardized currency symbols",
-        "To compress active spreadsheet files for faster outbound email transmission"
+        "To restrict cell data entry to predefined criteria"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Data validation is a critical control mechanism in spreadsheet management used to maintain database integrity and prevent data entry errors. By establishing custom validation rules on target cell ranges, administrators restrict user inputs to predefined data types, acceptable numeric ranges, specific date parameters, or predefined drop-down selections. Invalid entries trigger customized error alerts, ensuring that collected administrative information remains reliable and properly formatted.",
-      "explanation_hindi": "सही उत्तर (a) है। डेटा मान्यता स्प्रेडशीट प्रबंधन में एक महत्वपूर्ण नियंत्रण तंत्र है जिसका उपयोग डेटाबेस की अखंडता बनाए रखने और डेटा प्रविष्टि की त्रुटियों को रोकने के लिए किया जाता है। लक्षित सेल रेंज पर कस्टम मान्यता नियम स्थापित करके, प्रशासक उपयोगकर्ता इनपुट को पूर्वनिर्धारित डेटा प्रकारों, स्वीकार्य संख्यात्मक रेंज, विशिष्ट तिथि पैरामीटर, या पूर्वनिर्धारित ड्रॉप-डाउन चयन तक सीमित करते हैं। अमान्य प्रविष्टियाँ अनुकूलित त्रुटि अलर्ट को सक्रिय करती हैं, यह सुनिश्चित करते हुए कि एकत्रित प्रशासनिक जानकारी विश्वसनीय और सही ढंग से स्वरूपित है।",
+      "explanation_hindi": "सही उत्तर (d) है। डेटा मान्यता स्प्रेडशीट प्रबंधन में एक महत्वपूर्ण नियंत्रण तंत्र है जिसका उपयोग डेटाबेस की अखंडता बनाए रखने और डेटा प्रविष्टि की त्रुटियों को रोकने के लिए किया जाता है। लक्षित सेल रेंज पर कस्टम मान्यता नियम स्थापित करके, प्रशासक उपयोगकर्ता इनपुट को पूर्वनिर्धारित डेटा प्रकारों, स्वीकार्य संख्यात्मक रेंज, विशिष्ट तिथि पैरामीटर, या पूर्वनिर्धारित ड्रॉप-डाउन चयन तक सीमित करते हैं। अमान्य प्रविष्टियाँ अनुकूलित त्रुटि अलर्ट को सक्रिय करती हैं, यह सुनिश्चित करते हुए कि एकत्रित प्रशासनिक जानकारी विश्वसनीय और सही ढंग से स्वरूपित है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
       "key_facts": [
         "Data validation maintains database integrity.",
         "Restricts inputs to predefined criteria.",
         "Triggers error alerts for invalid entries.",
-        "Printed answer key: (A) To restrict cell data entry to predefined criteria"
+        "Printed answer key: (D) To restrict cell data entry to predefined criteria"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -166,7 +166,7 @@
     {
       "id": "2f8e81f9-2ae9-436f-b679-2d36983b40b5",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "44. स्प्रेडशीट सूत्र =COUNT(A1:A20) क्या गणना करता है?",
+      "question_hindi": "स्प्रेडशीट सूत्र =COUNT(A1:A20) क्या गणना करता है?",
       "options_hindi": [
         "A1:A20 रेंज में सभी संख्यात्मक मानों का संचयी गणितीय योग",
         "A1:A20 रेंज में संख्यात्मक कोशिकाओं की संख्या",
@@ -205,11 +205,11 @@
     {
       "id": "17b50758-7778-4fe6-8779-cdbbde7c48a0",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "87. कौन सा स्प्रेडशीट फीचर तालिका रिकॉर्ड को खोज मानदंड के आधार पर गतिशील रूप से फ़िल्टर करता है बिना गैर-मैचिंग पंक्तियों को हटाए?",
+      "question_hindi": "कौन सा स्प्रेडशीट फीचर तालिका रिकॉर्ड को खोज मानदंड के आधार पर गतिशील रूप से फ़िल्टर करता है बिना गैर-मैचिंग पंक्तियों को हटाए?",
       "options_hindi": [
-        "ऑटोफ़िल्टर",
-        "डुप्लिकेट हटाएँ",
         "शर्तीय स्वरूपण",
+        "डुप्लिकेट हटाएँ",
+        "ऑटोफ़िल्टर",
         "सामग्री साफ़ करें"
       ],
       "option_labels": [
@@ -223,20 +223,20 @@
       "language": "bilingual",
       "question_english": "What spreadsheet feature filters table records dynamically based on search criteria without deleting non-matching rows?",
       "options_english": [
-        "AutoFilter",
-        "Remove Duplicates",
         "Conditional Formatting",
+        "Remove Duplicates",
+        "AutoFilter",
         "Clear Contents"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Analyzing targeted records within extensive spreadsheet tables requires dynamic data filtering mechanisms. The AutoFilter feature places clickable drop-down control arrows on column header cells, allowing users to filter dataset records dynamically according to selected values, numerical ranges, or text conditions. AutoFilter temporarily hides non-matching rows from visual display without deleting underlying data records, permitting quick restoration of complete datasets when filters are cleared.",
-      "explanation_hindi": "सही उत्तर (a) है। व्यापक स्प्रेडशीट तालिकाओं में लक्षित रिकॉर्ड का विश्लेषण करने के लिए गतिशील डेटा फ़िल्टरिंग तंत्र की आवश्यकता होती है। ऑटोफ़िल्टर फीचर कॉलम हेडर सेल पर क्लिक करने योग्य ड्रॉप-डाउन नियंत्रण तीर रखता है, जिससे उपयोगकर्ता चयनित मानों, संख्यात्मक रेंज, या पाठ स्थितियों के अनुसार डेटा सेट रिकॉर्ड को गतिशील रूप से फ़िल्टर कर सकते हैं। ऑटोफ़िल्टर अस्थायी रूप से गैर-मैचिंग पंक्तियों को दृश्य प्रदर्शन से छिपाता है बिना अंतर्निहित डेटा रिकॉर्ड को हटाए, जिससे फ़िल्टर हटाने पर पूर्ण डेटा सेट को जल्दी से पुनर्स्थापित किया जा सकता है।",
+      "explanation_hindi": "सही उत्तर (c) है। व्यापक स्प्रेडशीट तालिकाओं में लक्षित रिकॉर्ड का विश्लेषण करने के लिए गतिशील डेटा फ़िल्टरिंग तंत्र की आवश्यकता होती है। ऑटोफ़िल्टर फीचर कॉलम हेडर सेल पर क्लिक करने योग्य ड्रॉप-डाउन नियंत्रण तीर रखता है, जिससे उपयोगकर्ता चयनित मानों, संख्यात्मक रेंज, या पाठ स्थितियों के अनुसार डेटा सेट रिकॉर्ड को गतिशील रूप से फ़िल्टर कर सकते हैं। ऑटोफ़िल्टर अस्थायी रूप से गैर-मैचिंग पंक्तियों को दृश्य प्रदर्शन से छिपाता है बिना अंतर्निहित डेटा रिकॉर्ड को हटाए, जिससे फ़िल्टर हटाने पर पूर्ण डेटा सेट को जल्दी से पुनर्स्थापित किया जा सकता है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
       "key_facts": [
         "AutoFilter allows dynamic filtering of spreadsheet records.",
         "It hides non-matching rows without deleting data.",
-        "Printed answer key: (A) AutoFilter"
+        "Printed answer key: (C) AutoFilter"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -284,11 +284,11 @@
     {
       "id": "2409b1d8-8635-4ee8-8b2a-62323ec48960",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "21. कौन सा स्प्रेडशीट फीचर विशेष रूप से\nआधिकारिक रिकॉर्ड के लिए आवश्यक न्यूनतम\nथ्रेशोल्ड मानदंडों के खिलाफ उपस्थिति प्रतिशतों\nकी पुष्टि करने के लिए उपयोग किया जाता है?",
+      "question_hindi": "कौन सा स्प्रेडशीट फीचर विशेष रूप से\nआधिकारिक रिकॉर्ड के लिए आवश्यक न्यूनतम\nथ्रेशोल्ड मानदंडों के खिलाफ उपस्थिति प्रतिशतों\nकी पुष्टि करने के लिए उपयोग किया जाता है?",
       "options_hindi": [
         "मेल मर्ज विज़ार्ड",
-        "लैंडस्केप पेज ओरिएंटेशन",
         "कंडीशनल IF फॉर्मूले",
+        "लैंडस्केप पेज ओरिएंटेशन",
         "फॉन्ट स्टाइल पैलेट"
       ],
       "option_labels": [
@@ -303,19 +303,19 @@
       "question_english": "Which spreadsheet feature is specifically used to verify attendance percentages against required minimum threshold criteria for official records?",
       "options_english": [
         "Mail Merge Wizard",
-        "Landscape Page Orientation",
         "Conditional IF formulas",
+        "Landscape Page Orientation",
         "Font Style Palette"
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "Tracking administrative compliance and academic eligibility requires systematic verification of performance metrics against predefined benchmarks. In spreadsheet applications, conditional IF formulas evaluate student or employee attendance percentages against mandatory statutory thresholds. By specifying logical parameters within the formula structure, the system automatically tags records meeting or failing specified requirements, thereby streamlining large-scale administrative review processes and reducing manual checking errors.",
-      "explanation_hindi": "सही उत्तर (c) है। प्रशासनिक अनुपालन और शैक्षणिक पात्रता को ट्रैक करने के लिए प्रदर्शन मैट्रिक्स की पूर्व निर्धारित मानदंडों के खिलाफ प्रणालीगत पुष्टि की आवश्यकता होती है। स्प्रेडशीट अनुप्रयोगों में, कंडीशनल IF फॉर्मूले छात्र या कर्मचारी की उपस्थिति प्रतिशतों का मूल्यांकन अनिवार्य वैधानिक थ्रेशोल्ड के खिलाफ करते हैं। फॉर्मूला संरचना के भीतर तार्किक पैरामीटर निर्दिष्ट करके, प्रणाली स्वचालित रूप से उन रिकॉर्डों को टैग करती है जो निर्दिष्ट आवश्यकताओं को पूरा करते हैं या विफल होते हैं, जिससे बड़े पैमाने पर प्रशासनिक समीक्षा प्रक्रियाओं को सरल बनाया जा सकता है और मैनुअल जांच की त्रुटियों को कम किया जा सकता है।",
+      "explanation_hindi": "सही उत्तर (b) है। प्रशासनिक अनुपालन और शैक्षणिक पात्रता को ट्रैक करने के लिए प्रदर्शन मैट्रिक्स की पूर्व निर्धारित मानदंडों के खिलाफ प्रणालीगत पुष्टि की आवश्यकता होती है। स्प्रेडशीट अनुप्रयोगों में, कंडीशनल IF फॉर्मूले छात्र या कर्मचारी की उपस्थिति प्रतिशतों का मूल्यांकन अनिवार्य वैधानिक थ्रेशोल्ड के खिलाफ करते हैं। फॉर्मूला संरचना के भीतर तार्किक पैरामीटर निर्दिष्ट करके, प्रणाली स्वचालित रूप से उन रिकॉर्डों को टैग करती है जो निर्दिष्ट आवश्यकताओं को पूरा करते हैं या विफल होते हैं, जिससे बड़े पैमाने पर प्रशासनिक समीक्षा प्रक्रियाओं को सरल बनाया जा सकता है और मैनुअल जांच की त्रुटियों को कम किया जा सकता है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
       "key_facts": [
         "Conditional IF formulas are used to evaluate conditions in spreadsheets.",
         "They help in verifying attendance against required thresholds.",
-        "Printed answer key: (C) Conditional IF formulas"
+        "Printed answer key: (B) Conditional IF formulas"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -323,12 +323,12 @@
     {
       "id": "3fbd8fea-eada-4134-ba74-d7387ae3424a",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "48. उत्तीर्ण/अवर्ती परीक्षा स्थिति की गणना करते समय, कौन सा सूत्र छात्र के अंक को C2 सेल में उत्तीर्ण स्कोर 40 के खिलाफ सही ढंग से मूल्यांकित करता है?",
+      "question_hindi": "उत्तीर्ण/अवर्ती परीक्षा स्थिति की गणना करते समय, कौन सा सूत्र छात्र के अंक को C2 सेल में उत्तीर्ण स्कोर 40 के खिलाफ सही ढंग से मूल्यांकित करता है?",
       "options_hindi": [
         "=COUNT(C2>=40,\n“THRESHOLD”,\n“EVAL”)",
-        "=IF(C2>=40,”PASS”,”FAIL”)",
+        "=AVERAGE(C2, 40, “TOTAL_SCORE”)",
         "=SUM(C2:40, “PASS_MARK_VALUE”)",
-        "=AVERAGE(C2, 40, “TOTAL_SCORE”)"
+        "=IF(C2>=40,”PASS”,”FAIL”)"
       ],
       "option_labels": [
         "A",
@@ -342,19 +342,19 @@
       "question_english": "In calculating pass/fail exam status, which formula correctly evaluates a student mark in cell C2 against passing score 40?",
       "options_english": [
         "=COUNT(C2>=40, “THRESHOLD”, “EVAL”)",
-        "=IF(C2>=40,”PASS”,”FAIL”)",
+        "=AVERAGE(C2, 40, “TOTAL_SCORE”)",
         "=SUM(C2:40, “PASS_MARK_VALUE”)",
-        "=AVERAGE(C2, 40, “TOTAL_SCORE”)"
+        "=IF(C2>=40,”PASS”,”FAIL”)"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Automating pass and fail academic evaluations in spreadsheets requires logical conditional formulas. The correct syntax =IF(C2>=40,”PASS”,”FAIL”) evaluates the student mark stored in cell C2 against the passing threshold value of 40. If the numeric mark is greater than or equal to 40, the formula returns the text string “PASS”; otherwise, it evaluates to false and outputs “FAIL” automatically across mark sheets.",
-      "explanation_hindi": "सही उत्तर (b) है। शैक्षणिक उत्तीर्ण और अवर्ती मूल्यांकन को स्वचालित करने के लिए तार्किक शर्तीय सूत्रों की आवश्यकता होती है। सही वाक्यविन्यास =IF(C2>=40,”PASS”,”FAIL”) C2 सेल में संग्रहीत छात्र के अंक को 40 के उत्तीर्ण मान के खिलाफ मूल्यांकित करता है। यदि अंक 40 के बराबर या उससे अधिक है, तो सूत्र “PASS” लौटाता है; अन्यथा, यह गलत मान का मूल्यांकन करता है और स्वचालित रूप से “FAIL” आउटपुट करता है।",
+      "explanation_hindi": "सही उत्तर (d) है। शैक्षणिक उत्तीर्ण और अवर्ती मूल्यांकन को स्वचालित करने के लिए तार्किक शर्तीय सूत्रों की आवश्यकता होती है। सही वाक्यविन्यास =IF(C2>=40,”PASS”,”FAIL”) C2 सेल में संग्रहीत छात्र के अंक को 40 के उत्तीर्ण मान के खिलाफ मूल्यांकित करता है। यदि अंक 40 के बराबर या उससे अधिक है, तो सूत्र “PASS” लौटाता है; अन्यथा, यह गलत मान का मूल्यांकन करता है और स्वचालित रूप से “FAIL” आउटपुट करता है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "easy",
       "key_facts": [
         "Logical conditional formulas are essential for automating evaluations.",
         "The IF function is used to evaluate conditions in spreadsheets.",
-        "Printed answer key: (B) =IF(C2>=40,”PASS”,”FAIL”)"
+        "Printed answer key: (D) =IF(C2>=40,”PASS”,”FAIL”)"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -401,11 +401,11 @@
     {
       "id": "e2b2050d-d1fa-4634-bd3c-76cc2585110b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "84. सूची I को सूची II से मिलाएं:\nसूची I: (चार्ट प्रकार)\nP. पाई चार्ट\nQ. रेखा चार्ट\nR. बार / कॉलम चार्ट\nS. स्कैटर प्लॉट\nसूची II: (सर्वश्रेष्ठ संस्थागत अनुप्रयोग)\nI. वित्तीय वर्ष के दौरान मासिक व्यय प्रवृत्तियों को दिखाना\nII. विभिन्न शैक्षणिक विभागों में नामांकन संख्याओं की तुलना करना\nIII. कुल बजट के अनुपातात्मक व्यय आवंटन को प्रदर्शित करना\nIV. छात्र उपस्थिति दर और परीक्षा के अंकों के बीच संबंध को स्पष्ट करना",
+      "question_hindi": "सूची I को सूची II से मिलाएं:\nसूची I: (चार्ट प्रकार)\nP. पाई चार्ट\nQ. रेखा चार्ट\nR. बार / कॉलम चार्ट\nS. स्कैटर प्लॉट\nसूची II: (सर्वश्रेष्ठ संस्थागत अनुप्रयोग)\nI. वित्तीय वर्ष के दौरान मासिक व्यय प्रवृत्तियों को दिखाना\nII. विभिन्न शैक्षणिक विभागों में नामांकन संख्याओं की तुलना करना\nIII. कुल बजट के अनुपातात्मक व्यय आवंटन को प्रदर्शित करना\nIV. छात्र उपस्थिति दर और परीक्षा के अंकों के बीच संबंध को स्पष्ट करना",
       "options_hindi": [
-        "P-III, Q-I, R-II, S-IV",
-        "P-I, Q-II, R-III, S-IV",
         "P-II, Q-III, R-IV, S-I",
+        "P-I, Q-II, R-III, S-IV",
+        "P-III, Q-I, R-II, S-IV",
         "P-IV, Q-I, R-II, S-III"
       ],
       "option_labels": [
@@ -419,21 +419,21 @@
       "language": "bilingual",
       "question_english": "Match List I with List II:\nList I: (Chart Type)\nP. Pie Chart\nQ. Line Chart\nR. Bar / Column Chart\nS. Scatter Plot\nList II: (Best Institutional Application)\nI. Showing monthly expenditure trends over a financial year\nII. Comparing enrollment numbers across different academic departments\nIII. Displaying proportional expenditure allocation of total budget\nIV. Illustrating correlation between student attendance rate and test scores",
       "options_english": [
-        "P-III, Q-I, R-II, S-IV",
-        "P-I, Q-II, R-III, S-IV",
         "P-II, Q-III, R-IV, S-I",
+        "P-I, Q-II, R-III, S-IV",
+        "P-III, Q-I, R-II, S-IV",
         "P-IV, Q-I, R-II, S-III"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Selecting the optimal chart type depends on the analytical relationship being visually communicated. A pie chart displays proportional budget allocations relative to a complete total. A line chart tracks continuous monthly expenditure trends over a financial year. A bar or column chart compares discrete categorical metrics, such as enrollment across academic departments. Finally, a scatter plot illustrates statistical correlation between two continuous variables like attendance and exam scores.",
-      "explanation_hindi": "सही उत्तर (a) है। चार्ट प्रकार का चयन उस विश्लेषणात्मक संबंध पर निर्भर करता है जिसे दृश्य रूप से संप्रेषित किया जा रहा है। पाई चार्ट कुल के सापेक्ष अनुपातात्मक बजट आवंटन को प्रदर्शित करता है। रेखा चार्ट वित्तीय वर्ष के दौरान निरंतर मासिक व्यय प्रवृत्तियों को ट्रैक करता है। बार या कॉलम चार्ट नामांकन जैसे विवेचनात्मक श्रेणीगत मैट्रिक्स की तुलना करता है। अंततः, स्कैटर प्लॉट दो निरंतर चर जैसे उपस्थिति और परीक्षा के अंकों के बीच सांख्यिकीय संबंध को स्पष्ट करता है।",
+      "explanation_hindi": "सही उत्तर (c) है। चार्ट प्रकार का चयन उस विश्लेषणात्मक संबंध पर निर्भर करता है जिसे दृश्य रूप से संप्रेषित किया जा रहा है। पाई चार्ट कुल के सापेक्ष अनुपातात्मक बजट आवंटन को प्रदर्शित करता है। रेखा चार्ट वित्तीय वर्ष के दौरान निरंतर मासिक व्यय प्रवृत्तियों को ट्रैक करता है। बार या कॉलम चार्ट नामांकन जैसे विवेचनात्मक श्रेणीगत मैट्रिक्स की तुलना करता है। अंततः, स्कैटर प्लॉट दो निरंतर चर जैसे उपस्थिति और परीक्षा के अंकों के बीच सांख्यिकीय संबंध को स्पष्ट करता है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
       "key_facts": [
         "चार्ट प्रकार का चयन विश्लेषणात्मक संबंध पर निर्भर करता है।",
         "पाई चार्ट अनुपातात्मक बजट आवंटन दिखाता है।",
         "रेखा चार्ट मासिक व्यय प्रवृत्तियों को ट्रैक करता है।",
-        "Printed answer key: (A) P-III, Q-I, R-II, S-IV"
+        "Printed answer key: (C) P-III, Q-I, R-II, S-IV"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -443,9 +443,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "आधिकारिक संस्थागत पत्राचार के लिए पूर्व-डिज़ाइन किए गए टेम्पलेट्स का प्राथमिक उद्देश्य क्या है?",
       "options_hindi": [
-        "मानकीकृत दस्तावेज़ प्रारूपण और लेआउट को लागू करने के लिए।",
-        "अनधिकृत प्रशासनिक उपयोगकर्ताओं को दस्तावेज़ पाठ देखने से रोकने के लिए।",
         "स्वचालित रूप से स्वरूपित पाठ दस्तावेज़ों को डेटाबेस तालिकाओं में परिवर्तित करने के लिए।",
+        "अनधिकृत प्रशासनिक उपयोगकर्ताओं को दस्तावेज़ पाठ देखने से रोकने के लिए।",
+        "मानकीकृत दस्तावेज़ प्रारूपण और लेआउट को लागू करने के लिए।",
         "मानक संचालन प्रणाली भंडारण स्थान की आवश्यकताओं को पूरी तरह से समाप्त करने के लिए।"
       ],
       "option_labels": [
@@ -459,20 +459,20 @@
       "language": "bilingual",
       "question_english": "What is the primary purpose of using predesigned templates for official institutional correspondence?",
       "options_english": [
-        "To enforce standardized document formatting and layout.",
-        "To prevent unauthorized administrative users from viewing document text.",
         "To automatically convert formatted text documents into database tables.",
+        "To prevent unauthorized administrative users from viewing document text.",
+        "To enforce standardized document formatting and layout.",
         "To completely eliminate standard operating system storage space requirements."
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Document templates serve as pre-configured master frameworks that contain standardized formatting, typography, margin dimensions, headers, footers, and institutional branding elements. Utilizing templates across an administration ensures visual uniformity, structural consistency, and brand compliance across all official communications. Furthermore, pre-designed templates accelerate workflow productivity by eliminating the need to repeatedly construct document layouts from scratch, allowing administrative personnel to focus directly on drafting relevant content.",
-      "explanation_hindi": "सही उत्तर (a) है। दस्तावेज़ टेम्पलेट्स पूर्व-निर्धारित मास्टर ढांचे के रूप में कार्य करते हैं जिनमें मानकीकृत प्रारूपण, टाइपोग्राफी, मार्जिन आयाम, शीर्षक, पाद लेख और संस्थागत ब्रांडिंग तत्व होते हैं। प्रशासन में टेम्पलेट्स का उपयोग दृश्य समानता, संरचनात्मक स्थिरता और सभी आधिकारिक संचार में ब्रांड अनुपालन सुनिश्चित करता है। इसके अलावा, पूर्व-डिज़ाइन किए गए टेम्पलेट्स कार्यप्रवाह उत्पादकता को तेज करते हैं क्योंकि यह बार-बार दस्तावेज़ लेआउट को फिर से बनाने की आवश्यकता को समाप्त करता है, जिससे प्रशासनिक कर्मियों को प्रासंगिक सामग्री को सीधे तैयार करने पर ध्यान केंद्रित करने की अनुमति मिलती है।",
+      "explanation_hindi": "सही उत्तर (c) है। दस्तावेज़ टेम्पलेट्स पूर्व-निर्धारित मास्टर ढांचे के रूप में कार्य करते हैं जिनमें मानकीकृत प्रारूपण, टाइपोग्राफी, मार्जिन आयाम, शीर्षक, पाद लेख और संस्थागत ब्रांडिंग तत्व होते हैं। प्रशासन में टेम्पलेट्स का उपयोग दृश्य समानता, संरचनात्मक स्थिरता और सभी आधिकारिक संचार में ब्रांड अनुपालन सुनिश्चित करता है। इसके अलावा, पूर्व-डिज़ाइन किए गए टेम्पलेट्स कार्यप्रवाह उत्पादकता को तेज करते हैं क्योंकि यह बार-बार दस्तावेज़ लेआउट को फिर से बनाने की आवश्यकता को समाप्त करता है, जिससे प्रशासनिक कर्मियों को प्रासंगिक सामग्री को सीधे तैयार करने पर ध्यान केंद्रित करने की अनुमति मिलती है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "easy",
       "key_facts": [
         "Templates ensure standardized formatting and layout.",
         "They enhance productivity by reducing repetitive tasks.",
-        "Printed answer key: (A) To enforce standardized document formatting and layout."
+        "Printed answer key: (C) To enforce standardized document formatting and layout."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -482,9 +482,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दो कथन दिए गए हैं: एक को\nअसर्शन (A) के रूप में लेबल किया गया है और दूसरे को\nकारण (R) के रूप में लेबल किया गया है।\nअसर्शन (A): बार चार्ट और कॉलम चार्ट\nअलग-अलग श्रेणियों में मात्राओं की तुलना के लिए\nप्रभावी होते हैं।\nकारण (R): चार्ट कच्चे सारणीबद्ध डेटा को\nपरिवर्तित करते हैं।",
       "options_hindi": [
-        "दोनों A और R सत्य हैं और R सही है।",
-        "A सत्य है, लेकिन R असत्य है।",
         "A असत्य है, लेकिन R सत्य है।",
+        "A सत्य है, लेकिन R असत्य है।",
+        "दोनों A और R सत्य हैं और R सही है।",
         "दोनों A और R असत्य हैं।"
       ],
       "option_labels": [
@@ -498,20 +498,20 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): Bar charts and column charts are effective for comparing quantities across discrete categories. Reason (R): Charts convert raw tabular data.",
       "options_english": [
-        "Both A and R are true and R is the correct.",
-        "A is true, but R is false.",
         "A is false, but R is true.",
+        "A is true, but R is false.",
+        "Both A and R are true and R is the correct.",
         "Both A and R are false."
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Bar charts and column charts use rectangular bars of proportional lengths to visually display and compare discrete categorical data. By translating raw tabular numeric figures into clear visual graphic structures, charts allow administrative personnel to perform rapid comparative evaluations, spot performance variations across departments, and analyze categorical metrics effectively during institutional reporting, validating both assertion and reason as correct logical statements.",
-      "explanation_hindi": "सही उत्तर (a) है। बार चार्ट और कॉलम चार्ट आयताकार बार का उपयोग करते हैं जो अनुपातिक लंबाई के होते हैं ताकि अलग-अलग श्रेणियों के डेटा को दृश्य रूप से प्रदर्शित और तुलना की जा सके। कच्चे सारणीबद्ध संख्यात्मक आंकड़ों को स्पष्ट दृश्य ग्राफिक संरचनाओं में परिवर्तित करके, चार्ट प्रशासनिक कर्मचारियों को त्वरित तुलना करने, विभागों में प्रदर्शन भिन्नताओं को पहचानने और संस्थागत रिपोर्टिंग के दौरान श्रेणीबद्ध मैट्रिक्स का प्रभावी ढंग से विश्लेषण करने की अनुमति देते हैं, जो असर्शन और कारण दोनों को सही तार्किक कथन के रूप में मान्य करता है।",
+      "explanation_hindi": "सही उत्तर (c) है। बार चार्ट और कॉलम चार्ट आयताकार बार का उपयोग करते हैं जो अनुपातिक लंबाई के होते हैं ताकि अलग-अलग श्रेणियों के डेटा को दृश्य रूप से प्रदर्शित और तुलना की जा सके। कच्चे सारणीबद्ध संख्यात्मक आंकड़ों को स्पष्ट दृश्य ग्राफिक संरचनाओं में परिवर्तित करके, चार्ट प्रशासनिक कर्मचारियों को त्वरित तुलना करने, विभागों में प्रदर्शन भिन्नताओं को पहचानने और संस्थागत रिपोर्टिंग के दौरान श्रेणीबद्ध मैट्रिक्स का प्रभावी ढंग से विश्लेषण करने की अनुमति देते हैं, जो असर्शन और कारण दोनों को सही तार्किक कथन के रूप में मान्य करता है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
       "key_facts": [
         "बार चार्ट और कॉलम चार्ट श्रेणीबद्ध डेटा की तुलना के लिए प्रभावी होते हैं।",
         "चार्ट कच्चे डेटा को दृश्य रूप में परिवर्तित करते हैं।",
-        "Printed answer key: (A) Both A and R are true and R is the correct."
+        "Printed answer key: (C) Both A and R are true and R is the correct."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -521,10 +521,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "मेल मर्ज प्रक्रिया सेट करने के लिए निम्नलिखित चरणों पर विचार करें:",
       "options_hindi": [
-        "1 → 2 → 3 → 4",
+        "3 → 1 → 2 → 4",
         "2 → 1 → 3 → 4",
         "1 → 3 → 2 → 4",
-        "3 → 1 → 2 → 4"
+        "1 → 2 → 3 → 4"
       ],
       "option_labels": [
         "A",
@@ -537,20 +537,20 @@
       "language": "bilingual",
       "question_english": "Consider the following steps in setting up a Mail Merge process:",
       "options_english": [
-        "1 → 2 → 3 → 4",
+        "3 → 1 → 2 → 4",
         "2 → 1 → 3 → 4",
         "1 → 3 → 2 → 4",
-        "3 → 1 → 2 → 4"
+        "1 → 2 → 3 → 4"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Executing a successful mail merge process follows a strict procedural sequence within office productivity suites. First, the user selects the primary main document type, such as circular letters or labels. Second, the user establishes a connection to an external recipient data source. Third, dynamic merge field placeholders are inserted into the main text body. Finally, the user previews merged outputs and executes the final completion step.",
-      "explanation_hindi": "सही उत्तर (a) है। एक सफल मेल मर्ज प्रक्रिया को कार्यालय उत्पादकता सूट के भीतर एक सख्त प्रक्रियात्मक अनुक्रम का पालन करना होता है। पहले, उपयोगकर्ता प्राथमिक मुख्य दस्तावेज़ प्रकार का चयन करता है, जैसे परिपत्र पत्र या लेबल। दूसरे, उपयोगकर्ता एक बाहरी प्राप्तकर्ता डेटा स्रोत से कनेक्शन स्थापित करता है। तीसरे, मुख्य पाठ शरीर में गतिशील मर्ज फ़ील्ड प्लेसहोल्डर डाले जाते हैं। अंततः, उपयोगकर्ता मर्ज किए गए आउटपुट का पूर्वावलोकन करता है और अंतिम पूर्णता चरण को निष्पादित करता है।",
+      "explanation_hindi": "सही उत्तर (d) है। एक सफल मेल मर्ज प्रक्रिया को कार्यालय उत्पादकता सूट के भीतर एक सख्त प्रक्रियात्मक अनुक्रम का पालन करना होता है। पहले, उपयोगकर्ता प्राथमिक मुख्य दस्तावेज़ प्रकार का चयन करता है, जैसे परिपत्र पत्र या लेबल। दूसरे, उपयोगकर्ता एक बाहरी प्राप्तकर्ता डेटा स्रोत से कनेक्शन स्थापित करता है। तीसरे, मुख्य पाठ शरीर में गतिशील मर्ज फ़ील्ड प्लेसहोल्डर डाले जाते हैं। अंततः, उपयोगकर्ता मर्ज किए गए आउटपुट का पूर्वावलोकन करता है और अंतिम पूर्णता चरण को निष्पादित करता है।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
       "key_facts": [
         "Mail merge requires a specific sequence of steps.",
         "The main document type must be selected first.",
-        "Printed answer key: (A) 1 → 2 → 3 → 4"
+        "Printed answer key: (D) 1 → 2 → 3 → 4"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -558,7 +558,7 @@
     {
       "id": "2c0a083b-d3a4-4536-b2e6-3fbf7da422ee",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "60. सूची I को सूची II के साथ मिलाएं:\nसूची I: (फाइल एक्सटेंशन / प्रारूप)\nP. .docx\nQ. .xlsx\nR. .csv\nS. .pdf\nसूची II: (मुख्य विशेषताएँ)\nI. मानक संपादनीय स्प्रेडशीट कार्यपुस्तक प्रारूप\nII. मानक संपादनीय शब्द प्रसंस्करण दस्तावेज़ प्रारूप\nIII. साधारण पाठ टैब/कोमा सीमांकित तालिका डेटा प्रारूप\nIV. प्लेटफार्मों के बीच केवल पढ़ने योग्य निश्चित लेआउट दस्तावेज़ प्रारूप",
+      "question_hindi": "सूची I को सूची II के साथ मिलाएं:\nसूची I: (फाइल एक्सटेंशन / प्रारूप)\nP. .docx\nQ. .xlsx\nR. .csv\nS. .pdf\nसूची II: (मुख्य विशेषताएँ)\nI. मानक संपादनीय स्प्रेडशीट कार्यपुस्तक प्रारूप\nII. मानक संपादनीय शब्द प्रसंस्करण दस्तावेज़ प्रारूप\nIII. साधारण पाठ टैब/कोमा सीमांकित तालिका डेटा प्रारूप\nIV. प्लेटफार्मों के बीच केवल पढ़ने योग्य निश्चित लेआउट दस्तावेज़ प्रारूप",
       "options_hindi": [
         "विकल्प A",
         "विकल्प B",
@@ -599,9 +599,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "कौन सी समीक्षा विशेषता कई संस्थागत सहयोगियों\nको मूल पाठ को बदले बिना साइड नोट्स जोड़ने\nकी अनुमति देती है?",
       "options_hindi": [
-        "स्पेल चेक सत्यापन",
-        "ऑटोफॉर्मेट स्टाइलिंग",
         "टिप्पणियाँ",
+        "ऑटोफॉर्मेट स्टाइलिंग",
+        "स्पेल चेक सत्यापन",
         "पृष्ठ विराम सम्मिलन"
       ],
       "option_labels": [
@@ -615,20 +615,20 @@
       "language": "bilingual",
       "question_english": "Which reviewing feature enables multiple institutional collaborators to add side notes without altering the original body text?",
       "options_english": [
-        "Spell Check verification",
-        "AutoFormat styling",
         "Comments",
+        "AutoFormat styling",
+        "Spell Check verification",
         "Page Break insertion"
       ],
-      "correct_answer": "c",
+      "correct_answer": "a",
       "explanation_english": "Collaborative document review workflows rely heavily on non-destructive feedback mechanisms. The comments feature in word processors permits reviewers and editors to attach explanatory side notes, contextual questions, or editorial feedback to specific text passages. Because comments reside in a dedicated review margin outside the main document body, collaborators can discuss proposed content revisions without altering underlying body text or formatting structures.",
-      "explanation_hindi": "सही उत्तर (c) है। सहयोगी दस्तावेज़ समीक्षा कार्यप्रवाह गैर-नाशक प्रतिक्रिया तंत्र पर बहुत निर्भर करते हैं। वर्ड प्रोसेसर में टिप्पणियाँ विशेषता समीक्षकों और संपादकों को विशिष्ट पाठ अंशों पर व्याख्यात्मक साइड नोट्स, संदर्भात्मक प्रश्न या संपादकीय प्रतिक्रिया संलग्न करने की अनुमति देती है। चूंकि टिप्पणियाँ मुख्य दस्तावेज़ के शरीर के बाहर एक समर्पित समीक्षा मार्जिन में स्थित होती हैं, सहयोगी प्रस्तावित सामग्री संशोधनों पर चर्चा कर सकते हैं बिना मूल पाठ या प्रारूप संरचनाओं को बदले।",
+      "explanation_hindi": "सही उत्तर (a) है। सहयोगी दस्तावेज़ समीक्षा कार्यप्रवाह गैर-नाशक प्रतिक्रिया तंत्र पर बहुत निर्भर करते हैं। वर्ड प्रोसेसर में टिप्पणियाँ विशेषता समीक्षकों और संपादकों को विशिष्ट पाठ अंशों पर व्याख्यात्मक साइड नोट्स, संदर्भात्मक प्रश्न या संपादकीय प्रतिक्रिया संलग्न करने की अनुमति देती है। चूंकि टिप्पणियाँ मुख्य दस्तावेज़ के शरीर के बाहर एक समर्पित समीक्षा मार्जिन में स्थित होती हैं, सहयोगी प्रस्तावित सामग्री संशोधनों पर चर्चा कर सकते हैं बिना मूल पाठ या प्रारूप संरचनाओं को बदले।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
       "key_facts": [
         "Comments allow non-destructive feedback in document reviews.",
         "They enable collaboration without altering the main text.",
-        "Printed answer key: (C) Comments"
+        "Printed answer key: (A) Comments"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -636,12 +636,12 @@
     {
       "id": "ecb8854d-fd3b-45f2-a9bd-ecf7421a3b8d",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "25. कौन सा प्रशासनिक नियंत्रण साझा स्प्रेडशीट में अनधिकृत उपयोगकर्ताओं को सेल मानों या संरचना को संशोधित करने से रोकता है?",
+      "question_hindi": "कौन सा प्रशासनिक नियंत्रण साझा स्प्रेडशीट में अनधिकृत उपयोगकर्ताओं को सेल मानों या संरचना को संशोधित करने से रोकता है?",
       "options_hindi": [
         "फ्रीज़ पेन व्यू नियंत्रण",
         "पाठ संरेखण प्रारूपण",
-        "पासवर्ड लॉक",
-        "प्रिंट क्षेत्र सेटअप कॉन्फ़िगरेशन"
+        "प्रिंट क्षेत्र सेटअप कॉन्फ़िगरेशन",
+        "पासवर्ड लॉक"
       ],
       "option_labels": [
         "A",
@@ -656,19 +656,19 @@
       "options_english": [
         "Freeze Panes view controls",
         "Text Alignment formatting",
-        "Password lock",
-        "Print Area Setup configurations"
+        "Print Area Setup configurations",
+        "Password lock"
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "Securing sensitive organizational datasets within shared spreadsheet workbooks requires administrative access controls to prevent accidental or unauthorized modifications. Applying a password lock allows administrators to restrict unauthorized users from editing cell values, modifying dynamic formulas, altering column structures, or deleting worksheets. This protective control enforces data governance policies, preserves structural integrity, and ensures that shared departmental records remain protected during collaborative administrative operations.",
-      "explanation_hindi": "सही उत्तर (c) है। संवेदनशील संगठनात्मक डेटा सेट को साझा स्प्रेडशीट कार्यपुस्तकों में सुरक्षित करने के लिए प्रशासनिक पहुंच नियंत्रण की आवश्यकता होती है ताकि आकस्मिक या अनधिकृत संशोधनों को रोका जा सके। पासवर्ड लॉक लागू करने से प्रशासकों को अनधिकृत उपयोगकर्ताओं को सेल मानों को संपादित करने, गतिशील सूत्रों को संशोधित करने, कॉलम संरचनाओं को बदलने या कार्यपत्रकों को हटाने से रोकने की अनुमति मिलती है। यह सुरक्षा नियंत्रण डेटा शासन नीतियों को लागू करता है, संरचनात्मक अखंडता को बनाए रखता है, और सुनिश्चित करता है कि साझा विभागीय रिकॉर्ड सहयोगात्मक प्रशासनिक संचालन के दौरान सुरक्षित रहें।",
+      "explanation_hindi": "सही उत्तर (d) है। संवेदनशील संगठनात्मक डेटा सेट को साझा स्प्रेडशीट कार्यपुस्तकों में सुरक्षित करने के लिए प्रशासनिक पहुंच नियंत्रण की आवश्यकता होती है ताकि आकस्मिक या अनधिकृत संशोधनों को रोका जा सके। पासवर्ड लॉक लागू करने से प्रशासकों को अनधिकृत उपयोगकर्ताओं को सेल मानों को संपादित करने, गतिशील सूत्रों को संशोधित करने, कॉलम संरचनाओं को बदलने या कार्यपत्रकों को हटाने से रोकने की अनुमति मिलती है। यह सुरक्षा नियंत्रण डेटा शासन नीतियों को लागू करता है, संरचनात्मक अखंडता को बनाए रखता है, और सुनिश्चित करता है कि साझा विभागीय रिकॉर्ड सहयोगात्मक प्रशासनिक संचालन के दौरान सुरक्षित रहें।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
       "key_facts": [
         "Administrative controls are essential for data security in shared spreadsheets.",
         "A password lock restricts unauthorized modifications.",
         "Protective controls enforce data governance policies.",
-        "Printed answer key: (C) Password lock"
+        "Printed answer key: (D) Password lock"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -676,7 +676,7 @@
     {
       "id": "87ff0967-60da-42f7-a18d-826bc0b44d4b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "16. कौन सा बुनियादी स्प्रेडशीट सूत्र एक निर्दिष्ट संख्या के\nरेंज का अंकगणितीय औसत निकालता है?",
+      "question_hindi": "कौन सा बुनियादी स्प्रेडशीट सूत्र एक निर्दिष्ट संख्या के\nरेंज का अंकगणितीय औसत निकालता है?",
       "options_hindi": [
         "=SUM()",
         "=AVERAGE()",
@@ -715,7 +715,7 @@
     {
       "id": "86e5e375-4245-4c4c-a6c2-eca441fb5846",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "40. निम्नलिखित चरणों पर विचार करें\nस्प्रेडशीट सेल की एक श्रृंखला में डेटा मान्यता लागू करने के लिए:",
+      "question_hindi": "निम्नलिखित चरणों पर विचार करें\nस्प्रेडशीट सेल की एक श्रृंखला में डेटा मान्यता लागू करने के लिए:",
       "options_hindi": [
         "चरण 1 → चरण 2 → चरण 3 → चरण 4",
         "चरण 2 → चरण 1 → चरण 4 → चरण 3",
@@ -753,7 +753,7 @@
     {
       "id": "e3e0ab44-0a34-470c-9296-f2b517c69259",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "29. जब एक सूत्र एक संख्यात्मक मान को शून्य से विभाजित करने का प्रयास करता है, तो स्प्रेडशीट सेल में कौन सा त्रुटि कोड प्रकट होता है?",
+      "question_hindi": "जब एक सूत्र एक संख्यात्मक मान को शून्य से विभाजित करने का प्रयास करता है, तो स्प्रेडशीट सेल में कौन सा त्रुटि कोड प्रकट होता है?",
       "options_hindi": [
         "#VALUE!",
         "#NAME?",

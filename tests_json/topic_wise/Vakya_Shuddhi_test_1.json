@@ -61,18 +61,18 @@
         "D"
       ],
       "options_english": [
-        "Inappropriate change in the words of the idiom",
-        "Use of a proverb instead of an idiom in the sentence",
         "Presence of grammatical errors in sentence structure",
+        "Use of a proverb instead of an idiom in the sentence",
+        "Inappropriate change in the words of the idiom",
         "Inconsistency in gender agreement in the sentence"
       ],
       "options_hindi": [
-        "मुहावरे के शब्दों में अनुचित परिवर्तन",
-        "वाक्य में मुहावरे के स्थान पर लोकोक्ति का प्रयोग",
         "वाक्य संरचना में कारक सम्बन्धी अशुद्धि का होना",
+        "वाक्य में मुहावरे के स्थान पर लोकोक्ति का प्रयोग",
+        "मुहावरे के शब्दों में अनुचित परिवर्तन",
         "वाक्य के पदों में लिं ग सम्बन्धी असंगति का होना"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "The error is an inappropriate change in the words of the idiom. Idioms are fixed phrases in a language whose words cannot be altered. The standard idiom for surrendering or conceding is 'to kneel down'. In this sentence, the original words of the idiom 'to kneel' have been replaced with 'to put pressure on the knees', which destroys the natural construction of the idiom. Therefore, this is an error of inappropriate change.",
       "explanation_hindi": "मुहावरे के शब्दों में अनुचित परिवर्तन। मुहावरे भाषा के ऐसे रूढ़ पदबंध होते हैं जिनके शब्दों को बदला नहीं जा सकता। आत्मसमर्पण करने या हार मानने के अर्थ में मानक एवं रूढ़ मुहावरा 'घुटने टेकना' है। इस वाक्य में मुहावरे के मूल शब्दों 'टेकना' के स्थान पर 'पर बल दिए' लिखकर मुहावरे की स्वाभाविक रचना को नष्ट कर दिया गया है। अतः यह अनुचित परिवर्तन की त्रुटि है।",
       "difficulty": "medium",
@@ -85,7 +85,7 @@
       "processed_at": "2026-10-29T17:10:16Z"
     },
     {
-      "id": "a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6",
+      "id": "a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6_dup2",
       "created_at": "2023-10-29T21:00:00Z",
       "subject": "General Hindi",
       "topic": "Vakya Shuddhi",
@@ -218,18 +218,18 @@
         "D"
       ],
       "options_english": [
-        "He is a revered person.",
         "He is a worshipable person.",
+        "He is a revered person.",
         "I have immense respect for you.",
         "This is a highly respected platform."
       ],
       "options_hindi": [
-        "वह एक पूजनीय व्यक्ति हैं।",
         "वह एक पूज्यनीय व्यक्ति हैं।",
+        "वह एक पूजनीय व्यक्ति हैं।",
         "आपके प्रति मेरी अपार श्रद्धा है।",
         "यह एक अति आदरणीय मंच है।"
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "The sentence 'He is a worshipable person.' is grammatically incorrect. According to grammatical rules, the words 'पूजनीय' (worshipable) and 'पूज्य' (revered) are derived from the Sanskrit root 'पूज्' with the suffixes 'अनीय' or 'य'. Using both suffixes together to form 'पूज्यनीय' is incorrect. Therefore, the correct terms are 'पूजनीय' or 'पूज्य'.",
       "explanation_hindi": "वह एक पूज्यनीय व्यक्ति हैं। व्याकरणिक नियमों के अनुसार पूज्य अथवा आदरणीय के अर्थ में संस्कृत की 'पूज्' धातु से या तो 'अनीय' प्रत्यय लगाकर 'पूजनीय' शब्द बनता है अथवा 'य' प्रत्यय लगाकर 'पूज्य' शब्द निर्मित होता है। मूल शब्द में दोनों प्रत्ययों का एक साथ प्रयोग करके 'पूज्यनीय' लिखना व्याकरण की दृष्टि से अशुद्ध है। अतः शुद्ध शब्द केवल 'पूजनीय' या 'पूज्य' ही प्रयुक्त होना चाहिए।",
       "difficulty": "medium",
@@ -258,24 +258,24 @@
       ],
       "options_english": [
         "Roko, mat jaane do. (with comma)",
-        "Roko mat jaane do. (without comma)",
+        "Kya aap Dilli jaaenge? (question)",
         "Haan, main kal jaaunga. (with comma)",
-        "Kya aap Dilli jaaenge? (question)"
+        "Roko mat jaane do. (without comma)"
       ],
       "options_hindi": [
         "रोको, मत जाने दो। (अल्पविराम सहित)",
-        "रोको मत जाने दो। (अल्पविराम रहित)",
+        "क्या आप दिल्ली जाएँगे? (प्रश्नवाचक सहित)",
         "हाँ, मैं कल जाऊँगा। (अल्पविराम सहित)",
-        "क्या आप दिल्ली जाएँगे? (प्रश्नवाचक सहित)"
+        "रोको मत जाने दो। (अल्पविराम रहित)"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "The sentence \"रोको मत जाने दो।\" is incorrect and ambiguous because it omits the comma. Placing the comma after 'रोको' means 'Stop, do not let go', whereas placing it after 'मत' means 'Do not stop, let go'. The other three sentences use punctuation accurately.",
-      "explanation_hindi": "\"रोको मत जाने दो।\" वाक्य में अल्पविराम न होने के कारण अर्थ अस्पष्ट और द्विअर्थी हो जाता है। 'रोको' के बाद अल्पविराम लगाने से अर्थ 'रोकने' का और 'मत' के बाद लगाने से अर्थ 'जाने देने' का होता है। अन्य तीनों वाक्यों में विराम-चिह्न शुद्ध हैं। सही उत्तर (b) है।",
+      "explanation_hindi": "\"रोको मत जाने दो।\" वाक्य में अल्पविराम न होने के कारण अर्थ अस्पष्ट और द्विअर्थी हो जाता है। 'रोको' के बाद अल्पविराम लगाने से अर्थ 'रोकने' का और 'मत' के बाद लगाने से अर्थ 'जाने देने' का होता है। अन्य तीनों वाक्यों में विराम-चिह्न शुद्ध हैं। सही उत्तर (d) है।",
       "difficulty": "medium",
       "key_facts": [
         "Comma placement completely flips the meaning of 'रोको मत जाने दो।'.",
         "Proper punctuation prevents structural ambiguity in written Hindi.",
-        "Printed answer key: (B)"
+        "Printed answer key: (D)"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T16:59:32Z"
@@ -296,18 +296,18 @@
         "D"
       ],
       "options_english": [
-        "Although he works hard, he does not succeed.",
         "Keep working hard so that you can pass the exam.",
+        "Although he works hard, he does not succeed.",
         "He told his friend that he would definitely come on time.",
         "Although he is very poor, he always remains honest."
       ],
       "options_hindi": [
-        "यद्यपि वह परिश्रम करता है, परन्तु सफल नहीं होता।",
         "निरंतर परिश्रम करो ताकि तुम परीक्षा में उत्तीर्ण हो सको।",
+        "यद्यपि वह परिश्रम करता है, परन्तु सफल नहीं होता।",
         "उसने अपने मित्र से कहा कि वह समय पर अवश्य आएगा।",
         "यद्यपि वह अत्यंत निर्धन है, तथापि वह सदैव ईमानदार रहता है।"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "The sentence 'Although he works hard, he does not succeed.' contains an incorrect usage of conjunctional particles. In Hindi grammar, the conjunction 'यद्यपि' is always paired with 'तथापि' as a supplementary particle, not 'परन्तु'. The use of 'परन्तु' with 'यद्यपि' creates a conjunctional inconsistency. The correct form of the sentence should be 'Although he works hard, he does not succeed.' with 'तथापि'. Proper pairing of conjunctions is essential.",
       "explanation_hindi": "यद्यपि वह परिश्रम करता है, परन्तु सफल नहीं होता। इस वाक्य में समुच्चयबोधक अव्यय का गलत प्रयोग किया गया है। हिंदी व्याकरण में 'यद्यपि' के साथ सदैव 'तथापि' का प्रयोग किया जाता है, 'परन्तु' का नहीं। 'यद्यपि' के साथ 'परन्तु' का प्रयोग समुच्चयबोधक असंगति उत्पन्न करता है। सही वाक्य 'यद्यपि वह परिश्रम करता है, तथापि सफल नहीं होता' होगा। सही योजक युग्म प्रयोग अनिवार्य है।",
       "difficulty": "medium",
@@ -337,17 +337,17 @@
       ],
       "options_english": [
         "His antics fell flat.",
-        "Seeing corruption, my ears perked up.",
         "As soon as he saw the enemy, his hair stood on end.",
+        "Seeing corruption, my ears perked up.",
         "He celebrated his success in the exam by lighting ghee lamps."
       ],
       "options_hindi": [
         "उसकी करतूतों पर पानी फिर गया।",
-        "भ्रष्टाचार देखकर मेरा कान खड़ा हो गया।",
         "शत्रु को देखते ही उसके रोंगटे खड़े हो गए।",
+        "भ्रष्टाचार देखकर मेरा कान खड़ा हो गया।",
         "उसने परीक्षा में सफलता प्राप्त कर घी के दीये जलाए।"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "The sentence 'Seeing corruption, my ears perked up.' contains an incorrect usage of the idiom. Idioms are fixed expressions in language that cannot be altered in their literal form. The idiom 'कान खड़े होना' means to be alert or vigilant and is used in plural form. Writing it in singular form as 'कान खड़ा हो गया' distorts the natural structure and established meaning of the idiom. Therefore, this usage is considered incorrect.",
       "explanation_hindi": "भ्रष्टाचार देखकर मेरा कान खड़ा हो गया। इस वाक्य में मुहावरे का अशुद्ध प्रयोग किया गया है। मुहावरे भाषा के रूढ़ प्रयोग होते हैं, जिनके शाब्दिक रूप या अंगों में परिवर्तन नहीं किया जा सकता। सचेत या चौकन्ना होने के अर्थ में प्रचलित मुहावरा 'कान खड़े होना' है, जो बहुवचन रूप में प्रयुक्त होता है। इसके स्थान पर एकवचन रूप 'कान खड़ा हो गया' लिखना मुहावरे की स्वाभाविक बनावट और रूढ़ अर्थ को विकृत करता है। अतः यह प्रयोग अशुद्ध माना जाता है।",
       "difficulty": "medium",
@@ -376,18 +376,18 @@
         "D"
       ],
       "options_english": [
-        "I do not want to do this work.",
+        "Ram told his friend to come to my house.",
         "The one who works hard will succeed.",
         "He told me that he will not come.",
-        "Ram told his friend to come to my house."
+        "I do not want to do this work."
       ],
       "options_hindi": [
-        "मेरे को यह काम नहीं करना है।",
+        "राम ने अपने मित्र से कहा कि तुम मेरे घर आओ।",
         "जो परिश्रम करेगा, वही सफल होगा।",
         "उसने मुझसे कहा कि वह नहीं आएगा।",
-        "राम ने अपने मित्र से कहा कि तुम मेरे घर आओ।"
+        "मेरे को यह काम नहीं करना है।"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "The sentence 'I do not want to do this work.' contains an improper use of the pronoun. In standard Hindi grammar, the first-person singular pronoun 'मैं' should be used in the dative or accusative case as 'मुझे' or 'मुझको'. The forms 'मेरे को' or 'तेरे को' used in colloquial language are considered incorrect in standard Hindi. The correct form of the sentence would be 'मुझे यह काम नहीं करना है'. Proper use of pronouns is essential.",
       "explanation_hindi": "मेरे को यह काम नहीं करना है। मानक हिंदी व्याकरण में उत्तम पुरुष एकवचन सर्वनाम 'मैं' के सम्प्रदान या कर्म कारक रूप के लिए 'मुझे' या 'मुझको' शब्द का प्रयोग किया जाता है। क्षेत्रीय या बोलचाल की भाषा में प्रयुक्त 'मेरे को' अथवा 'तेरे को' जैसे रूप मानक हिंदी में सर्वनाम संबंधी अशुद्धि माने जाते हैं। वाक्य का शुद्ध मानक रूप 'मुझे यह काम नहीं करना है' होगा। सर्वनाम का शुद्ध प्रयोग अनिवार्य है।",
       "difficulty": "medium",
@@ -401,7 +401,7 @@
       "processed_at": "2026-10-29T16:59:32Z"
     },
     {
-      "id": "a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6",
+      "id": "a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6_dup3",
       "created_at": "2026-10-29T21:00:00Z",
       "subject": "General Hindi",
       "topic": "Vakya Shuddhi",
@@ -417,17 +417,17 @@
       ],
       "options_english": [
         "Leaves fall from the tree.",
-        "He ate four rotis.",
         "Meera was a famous poet.",
+        "He ate four rotis.",
         "Students are reading the book."
       ],
       "options_hindi": [
         "वृक्ष से पत्ते गिरते हैं।",
-        "उसने चार रोटियाँ खाईं।",
         "मीरा एक प्रसिद्ध कवि थी।",
+        "उसने चार रोटियाँ खाईं।",
         "छात्र पुस्तक पढ़ रहे हैं।"
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "The sentence 'Meera was a famous poet' contains a gender incongruity. According to Hindi grammar rules, a feminine noun should be accompanied by a feminine adjective or word. 'Meera' is a feminine noun, hence the term 'poet' is considered incorrect in terms of gender. The term 'kaviyitri' should be used for a female creator or poet. The word 'poet' is only used with masculine nouns. Thus, not using a word that corresponds to the gender of the noun is termed gender incongruity.",
       "explanation_hindi": "मीरा एक प्रसिद्ध कवि थी। हिंदी व्याकरण के नियमानुसार स्त्रीलिं ग संज्ञा के लिए स्त्रीलिं ग विशेषण या शब्द का प्रयोग किया जाता है। 'मीरा' एक स्त्रीलिं ग संज्ञा पद है, अतः उनके संदर्भ में 'कवि' शब्द का प्रयोग लिं ग की दृष्टि से अशुद्ध माना जाता है। महिला रचनाकार या स्त्रीलिं गकर्ता के लिए 'कवयित्री' शब्द का प्रयोग किया जाना चाहिए। 'कवि' शब्द केवल पुल्लिंग संज्ञा पदों के साथ ही प्रयुक्त होता है। इस प्रकार संज्ञा के लिं ग के अनुरूप शब्द का प्रयोग न होना लिं ग-असंगति कहलाता है।",
       "difficulty": "medium",
@@ -654,18 +654,18 @@
         "D"
       ],
       "options_english": [
-        "May your grace continue.",
         "She is a learned woman.",
+        "May your grace continue.",
         "Dr. Vijaya is a skilled doctor.",
         "Mahadevi Verma was a great poetess."
       ],
       "options_hindi": [
-        "आपकी कृपा बनी रहे।",
         "वह एक विद्वान महिला है।",
+        "आपकी कृपा बनी रहे।",
         "डॉ. विजया एक कुशल डॉक्टर हैं।",
         "महादेवी वर्मा एक महान कवयित्री थीं।"
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "The sentence 'She is a learned woman.' is incorrect because the adjective 'विद्वान' is masculine and should not be used with a feminine noun. The correct feminine form 'विदुषी' should be used instead. Therefore, the correct sentence should be 'वह एक विदुषी महिला है.' which maintains gender agreement.",
       "explanation_hindi": "वह एक विद्वान महिला है।\nविशेषण शब्दों का प्रयोग विशेष्य संज्ञा के लिं ग के अनुसार होना चाहिए। 'विद्वान' पुल्लिंग विशेषण शब्द है जो पुरुष के लिए प्रयुक्त होता है। महिला अथवा स्त्रीलिं ग विशेष्य के लिए इसके समकक्ष स्त्रीलिं ग विशेषण शब्द 'विदुषी' का प्रयोग अनिवार्य रूप से किया जाता है। स्त्रीलिं ग संज्ञा पद के साथ पुल्लिंग विशेषण का प्रयोग लिं ग-असंगति दोष उत्पन्न करता है। शुद्ध रूप 'विदुषी महिला' है।",
       "difficulty": "medium",
@@ -694,17 +694,17 @@
       ],
       "options_english": [
         "We had said that you should not come.",
-        "We had spoken that you should not come.",
         "I had said that you should not come.",
+        "We had spoken that you should not come.",
         "It was said by me that you should not come."
       ],
       "options_hindi": [
         "हम कहे थे कि तुम नहीं आना।",
-        "हमने बोला था कि तुम मत आओ।",
         "मैंने कहा था कि आप न आएँ ।",
+        "हमने बोला था कि तुम मत आओ।",
         "मेरे द्वारा कहा गया कि तुम मत आना।"
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "I had said that you should not come. In standard formal Hindi, the first-person singular pronoun 'मैंने' is used instead of 'हम'. Similarly, the verb 'to speak' is replaced with 'to say' ('कहा था') for expressing statements. The respectful form 'आप' with the negative particle 'न' and the verb 'आएँ' is considered the standard formal expression.",
       "explanation_hindi": "मैंने कहा था कि आप न आएँ । मानक औपचारिक हिंदी में उत्तम पुरुष एकवचन के लिए सर्वनाम 'मैंने' का प्रयोग किया जाता है, 'हम' का नहीं। इसी प्रकार 'बोलना' क्रिया के स्थान पर कथन व्यक्त करने के लिए 'कहना' क्रिया ('कहा था') अधिक उपयुक्त और मानक होती है। मध्यम पुरुष के आदरसूचक रूप 'आप' के साथ निषेधात्मक अव्यय 'न' तथा क्रिया 'आएँ' का प्रयोग मानक औपचारिक अभिव्यक्ति की कसौटी माना जाता है।",
       "difficulty": "medium",
@@ -733,17 +733,17 @@
       ],
       "options_english": [
         "I go for a walk in the evening.",
-        "I go for a walk in the morning.",
         "I go for a walk in the afternoon.",
+        "I go for a walk in the morning.",
         "I go for a walk at night."
       ],
       "options_hindi": [
         "मैं सायंकाल के समय घूमने जाता हूँ।",
-        "मैं सुबह घूमने जाता हूँ।",
         "मैं अपराह्न में घूमने जाता हूँ।",
+        "मैं सुबह घूमने जाता हूँ।",
         "मैं रात में घूमने जाता हूँ।"
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "The sentence 'I go for a walk in the evening' contains unnecessary word usage. The term 'evening' already implies a specific time, and adding 'time' is redundant. The grammatically correct form would be 'I go for a walk in the evening' as the additional word is superfluous.",
       "explanation_hindi": "मैं सायंकाल के समय घूमने जाता हूँ। भाषा में अर्थ की स्पष्टता और लाघव हेतु अनावश्यक पदों के प्रयोग से बचना चाहिए। 'सायंकाल' शब्द स्वयं में 'सायं' और 'काल' के योग से बना है, जिसका अर्थ संध्या का समय होता है। इसके साथ पुनः 'समय' शब्द का प्रयोग करना अनावश्यक शब्द-प्रयोग या पद-बाहुल्य दोष कहलाता है। इस वाक्य का व्याकरणिक रूप से शुद्ध प्रयोग 'मैं सायंकाल घूमने जाता हूँ' होगा, क्योंकि अतिरिक्त शब्द निरर्थक है।",
       "difficulty": "medium",
@@ -771,18 +771,18 @@
         "D"
       ],
       "options_english": [
-        "Adjectives must always be used after the nouns.",
+        "Adverbial adjectives come before the verb and after the noun.",
         "The gender and number of adjectives agree with the nouns.",
         "The form of the adjective can change with the noun.",
-        "Adverbial adjectives come before the verb and after the noun."
+        "Adjectives must always be used after the nouns."
       ],
       "options_hindi": [
-        "विशेषण सदैव विशेष्य के बाद ही प्रयुक्त होना चाहिए।",
+        "विधेय विशेषण क्रिया से पूर्व और विशेष्य के बाद आता है।",
         "विशेषण का लिं ग और वचन विशेष्य के अनुसार होता है।",
         "विशेष्य के परिवर्तन से विशेषण का रूप बदल सकता है।",
-        "विधेय विशेषण क्रिया से पूर्व और विशेष्य के बाद आता है।"
+        "विशेषण सदैव विशेष्य के बाद ही प्रयुक्त होना चाहिए।"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "The statement 'Adjectives must always be used after the nouns.' is incorrect. According to Hindi grammar rules, adjectives can be used both before and after the nouns. When an adjective precedes the noun, it is called 'विशेष्य विशेषण' (attributive adjective), and when it follows, it is called 'विधेय विशेषण' (predicative adjective). Therefore, this statement is completely false and grammatically incorrect.",
       "explanation_hindi": "विशेषण सदैव विशेष्य के बाद ही प्रयुक्त होना चाहिए। हिंदी व्याकरण के नियमों के अनुसार विशेषण का प्रयोग विशेष्य के पहले भी हो सकता है और बाद में भी। जब विशेषण विशेष्य से पूर्व प्रयुक्त होता है, तो उसे 'विशेष्य विशेषण' कहते हैं (जैसे 'काली गाय')। जब विशेषण विशेष्य के बाद आता है, तो उसे 'विधेय विशेषण' कहते हैं। अतः यह कथन पूर्णतः असत्य एवं व्याकरणिक रूप से अशुद्ध है।",
       "difficulty": "medium",

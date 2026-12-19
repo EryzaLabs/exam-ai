@@ -124,9 +124,9 @@
       "created_at": "2026-10-21T19:00:00.000+00:00",
       "question_hindi": "शैक्षणिक ऐप्स से संबंधित निम्नलिखित परिदृश्यों पर विचार कीजिए:\nI. एक ऐप जो वास्तविक समय में बोली जाने वाली भाषा का अनुवाद करता है।\nII. एक ऐप जो भौतिकी के अनुकरणीय/आभासी प्रयोग (simulated experiments) प्रदान करता है।\nIII. एक ऐप जिसका उपयोग स्कूल बस के जीपीएस (GPS) स्थानों को ट्रैक करने के लिए किया जाता है।\nउपर्युक्त में से किन्हें विद्यार्थियों के सीखने हेतु 'अनुदेशात्मक/शैक्षणिक ऐप्स' के रूप में वर्गीकृत किया गया है?",
       "options_hindi": [
-        "केवल I और II",
-        "केवल I और III",
         "केवल II और III",
+        "केवल I और III",
+        "केवल I और II",
         "I, II और III"
       ],
       "option_labels": [
@@ -140,18 +140,18 @@
       "language": "bilingual",
       "question_english": "Consider the following scenarios involving educational apps:\nI. An app that translates spoken language in real-time.\nII. An app that provides simulated physics experiments.\nIII. An app used to track school bus GPS locations.\nWhich of the above are categorized as instructional/pedagogical apps for student learning?",
       "options_english": [
-        "I and II only",
-        "I and III only",
         "II and III only",
+        "I and III only",
+        "I and II only",
         "I, II and III"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Software applications deployed within educational institutions are classified based on their functional domain into instructional/pedagogical apps and administrative/logistical apps. Pedagogical apps directly interact with the learner's cognitive architecture to facilitate the acquisition of knowledge, skills, or linguistic competencies. An application that translates spoken languages in real time (Scenario I) directly aids foreign language acquisition, phonetic comparisons, and cross-cultural communication. An interactive physics simulation app (Scenario II, such as PhET Interactive Simulations) directly scaffolds scientific conceptual understanding, inquiry-based experimentation, and hypothesis testing. On the contrary, a GPS bus tracking app (Scenario III) is an administrative and student safety management tool; it does not involve curriculum content or cognitive learning. Therefore, only I and II are instructional/pedagogical tools.",
       "explanation_hindi": "शैक्षिक संस्थानों में प्रयुक्त होने वाले सॉफ्टवेयर और मोबाइल अनुप्रयोगों को मुख्य रूप से दो श्रेणियों में विभाजित किया जाता है: शैक्षणिक/अनुदेशात्मक अनुप्रयोग (Pedagogical apps) और प्रशासनिक/प्रबंधन अनुप्रयोग (Administrative apps)। अनुदेशात्मक ऐप वे होते हैं जो प्रत्यक्ष रूप से छात्रों के संज्ञानात्मक विकास, ज्ञान अर्जन या भाषाई कौशल को सुगम बनाते हैं। वास्तविक समय में भाषा अनुवाद करने वाला ऐप (कथन I) बहुभाषी अधिगम और उच्चारण सुधार में सीधे मदद करता है। भौतिकी के प्रयोगों का सिमुलेशन कराने वाला ऐप (कथन II जैसे PhET) वैज्ञानिक अवधारणाओं को स्पष्ट करने वाला शैक्षणिक साधन है। इसके विपरीत, स्कूल बस को ट्रैक करने वाला जीपीएस ऐप (कथन III) परिवहन प्रबंधन और सुरक्षा से संबंधित प्रशासनिक उपकरण है, इसका छात्र के प्रत्यक्ष सीखने से संबंध नहीं है। अतः केवल I और II शैक्षणिक ऐप हैं।",
       "topic": "Instructional Aids and Educational Technology",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (A) I and II only",
+        "Printed answer key: (C) I and II only",
         "Answer explanation extracted from supplied reference material: Language translation applications and simulated physics lab environments function as instructional tools that support student learning and cognitive skill development. Tracking school bus GPS locations serves logistics and administrative safety functions rather than direct student learning goals."
       ],
       "ai_processed": true,
@@ -200,8 +200,8 @@
       "created_at": "2026-10-21T19:00:00.000+00:00",
       "question_hindi": "भारत सरकार द्वारा 'स्वयं' (SWAYAM) प्लेटफॉर्म की शुरुआत शिक्षा नीति के किन तीन मूलभूत सिद्धांतों (Cardinal Principles) को प्राप्त करने के उद्देश्य से की गई थी?",
       "options_hindi": [
-        "पहुँच (Access), समता (Equity) और गुणवत्ता (Quality)",
         "वहनीयता (Affordability), गति और नियंत्रण",
+        "पहुँच (Access), समता (Equity) और गुणवत्ता (Quality)",
         "स्वचालन (Automation), ग्रेडिंग और मात्रा",
         "स्वायत्तता (Autonomy), विस्तार और परीक्षण"
       ],
@@ -216,18 +216,18 @@
       "language": "bilingual",
       "question_english": "The SWAYAM (Study Webs of Active-Learning for Young Aspiring Minds) platform was launched by the Government of India to achieve which three cardinal principles of education policy?",
       "options_english": [
-        "Access, Equity, and Quality",
         "Affordability, Speed, and Control",
+        "Access, Equity, and Quality",
         "Automation, Grading, and Quantity",
         "Autonomy, Expansion, and Testing"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Launched on 9 July 2017 and overseen by the Ministry of Education (formerly MHRD), SWAYAM is India's national MOOC platform designed to achieve the three cardinal principles of India's Education Policy: Access (reaching learners everywhere, including the most disadvantaged), Equity (bridging socio-economic and digital divides), and Quality (delivering free courses curated by leading faculty and national coordinators such as NCERT, NIOS, UGC, NPTEL, CEC, IIMB, NITTTR, AICTE, and IGNOU).",
-      "explanation_hindi": "सही उत्तर (a) है। शिक्षा मंत्रालय (पूर्व में मानव संसाधन विकास मंत्रालय) के अंतर्गत 9 जुलाई 2017 को शुरू किया गया 'स्वयं' (SWAYAM) भारत का राष्ट्रीय MOOC मंच है, जिसे राष्ट्रीय शिक्षा नीति के तीन आधारभूत सिद्धांतों—पहुँच (Access), समता (Equity) और गुणवत्ता (Quality)—को साकार करने के लिए निर्मित किया गया है। यह दूरस्थ व वंचित शिक्षार्थियों सहित सभी को निःशुल्क एवं उच्च गुणवत्ता वाले ऑनलाइन पाठ्यक्रम उपलब्ध कराता है।",
+      "explanation_hindi": "सही उत्तर (b) है। शिक्षा मंत्रालय (पूर्व में मानव संसाधन विकास मंत्रालय) के अंतर्गत 9 जुलाई 2017 को शुरू किया गया 'स्वयं' (SWAYAM) भारत का राष्ट्रीय MOOC मंच है, जिसे राष्ट्रीय शिक्षा नीति के तीन आधारभूत सिद्धांतों—पहुँच (Access), समता (Equity) और गुणवत्ता (Quality)—को साकार करने के लिए निर्मित किया गया है। यह दूरस्थ व वंचित शिक्षार्थियों सहित सभी को निःशुल्क एवं उच्च गुणवत्ता वाले ऑनलाइन पाठ्यक्रम उपलब्ध कराता है।",
       "topic": "Instructional Aids and Educational Technology",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (A) Access, Equity, and Quality",
+        "Printed answer key: (B) Access, Equity, and Quality",
         "SWAYAM is overseen by the Ministry of Education (formerly MHRD) and was launched in July 2017."
       ],
       "ai_processed": true,
@@ -238,8 +238,8 @@
       "created_at": "2026-10-21T19:00:00.000+00:00",
       "question_hindi": "त्रि-आयामी (3D) शिक्षण सहायक सामग्रियों के वर्गीकरण में, एक 'मॉडल' (प्रतिरूप) और एक 'डायोरामा' (Diorama / त्रिविम दृश्य) के बीच के मूलभूत अंतर को निम्नलिखित में से कौन-सा कथन सर्वोत्तम रूप से स्पष्ट करता है?",
       "options_hindi": [
-        "मॉडल किसी एकल भौतिक वस्तु या संरचना का प्रतिनिधित्व करता है, जबकि डायोरामा किसी संपूर्ण दृश्य, प्राकृतिक आवास या ऐतिहासिक घटना को चित्रित करता है",
         "मॉडल अनिवार्य रूप से द्वि-आयामी (2D) होता है, जबकि डायोरामा हमेशा त्रि-आयामी (3D) होता है",
+        "मॉडल किसी एकल भौतिक वस्तु या संरचना का प्रतिनिधित्व करता है, जबकि डायोरामा किसी संपूर्ण दृश्य, प्राकृतिक आवास या ऐतिहासिक घटना को चित्रित करता है",
         "मॉडल को श्रव्य सामग्री के रूप में वर्गीकृत किया जाता है, जबकि डायोरामा पूरी तरह से प्रक्षेपित दृश्य सामग्री है",
         "मॉडल को संचालित करने के लिए हमेशा विद्युत शक्ति की आवश्यकता होती है, जबकि डायोरामा में कभी बिजली की आवश्यकता नहीं होती"
       ],
@@ -254,18 +254,18 @@
       "language": "bilingual",
       "question_english": "In the taxonomy of three-dimensional instructional media, which statement best articulates the fundamental distinction between a ‘Model’ and a ‘Diorama’?",
       "options_english": [
-        "A model represents an individual physical object or system, whereas a diorama depicts an integrated composite scene, ecological habitat, or historical event",
         "A model is inherently flat and two-dimensional, whereas a diorama is uniquely three-dimensional",
+        "A model represents an individual physical object or system, whereas a diorama depicts an integrated composite scene, ecological habitat, or historical event",
         "A model is classified as an acoustic audio aid, whereas a diorama is classified solely as a projected visual aid",
         "A model invariably requires an external electrical power source to operate, whereas a diorama never uses electricity"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Both models and dioramas belong to the category of three-dimensional (3D) non-projected instructional aids, but they serve distinct pedagogical and representational purposes:\n- A Model is a recognizable three-dimensional replica, miniaturization, or enlargement of an individual physical object, mechanical apparatus, or biological organ (e.g., a scale model of the human eye, an internal combustion engine, or an atom). Its primary focus is revealing the structure, components, or operation of that specific object.\n- A Diorama is a miniature, three-dimensional composite scenic display that places sculpted figures, buildings, vegetation, and terrain against a realistically painted, curved background in a lighted viewing container. It reconstructs an entire ecological habitat (such as a tundra or coral reef) or a contextual historical event (such as an ancient Harappan marketplace or a historic battle scene). Both are three-dimensional, neither is an audio aid, and neither inherently depends on electricity.",
       "explanation_hindi": "यद्यपि 'मॉडल' (प्रतिरूप) और 'डायोरामा' (त्रिविम दृश्य-पटल) दोनों ही त्रि-आयामी (3D) दृश्य शिक्षण सहायक सामग्रियां हैं, परंतु उनके प्रस्तुतीकरण में स्पष्ट अंतर होता है:\n- मॉडल (Model): किसी विशिष्ट भौतिक वस्तु, मशीन या जैविक अंग का त्रि-आयामी प्रतिरूप होता है (जैसे मानव नेत्र का मॉडल, हृदय का मॉडल या सौर मंडल का मॉडल)। यह मुख्य रूप से उस वस्तु की संरचना और आंतरिक अंगों को समझाने के लिए होता है।\n- डायोरामा (Diorama): किसी वस्तु विशेष के बजाय एक संपूर्ण यथार्थवादी दृश्य, प्राकृतिक पर्यावास या ऐतिहासिक घटना (जैसे वर्षावन का पारिस्थितिकी तंत्र, हड़प्पा सभ्यता का नगर-जीवन, या पानीपत का युद्ध) का त्रि-आयामी मंचन होता है। इसमें मूर्तियों और वस्तुओं को एक चित्रित पृष्ठभूमि के साथ इस प्रकार संयोजित किया जाता है कि वह एक सजीव दृश्य प्रतीत होता है।",
       "topic": "Instructional Aids and Educational Technology",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (A) A model represents an object; a diorama depicts a whole scene or habitat",
+        "Printed answer key: (B) A model represents an object; a diorama depicts a whole scene or habitat",
         "Answer explanation extracted from supplied reference material: A model is a three-dimensional representation of a single physical object, biological organ, or mechanical structure. A diorama is a multi-element three-dimensional display that places sculpted figures and objects within a detailed background scene to represent an entire habitat or historical event."
       ],
       "ai_processed": true,
@@ -466,9 +466,9 @@
       "created_at": "2026-10-21T19:00:00.000+00:00",
       "question_hindi": "निम्नलिखित में से कौन-सा पारंपरिक शिक्षण सहायक साधन पदानुक्रमित संबंधों (hierarchical relationships), जैसे कि सरकार या संस्था की संगठनात्मक संरचना, को प्रदर्शित करने के लिए सर्वाधिक उपयुक्त है?",
       "options_hindi": [
-        "प्रवाह संचित्र / प्रवाह चार्ट (Flow chart)",
-        "दंड आरेख / बार ग्राफ (Bar graph)",
         "वृत्त आरेख / पाई चार्ट (Pie chart)",
+        "दंड आरेख / बार ग्राफ (Bar graph)",
+        "प्रवाह संचित्र / प्रवाह चार्ट (Flow chart)",
         "चित्रात्मक आरेख / पिक्टोग्राफ (Pictograph)"
       ],
       "option_labels": [
@@ -482,18 +482,18 @@
       "language": "bilingual",
       "question_english": "Which traditional instructional aid is most suitable for displaying hierarchical relationships, such as the administrative or organizational structure of a government?",
       "options_english": [
-        "Flow chart",
-        "Bar graph",
         "Pie chart",
+        "Bar graph",
+        "Flow chart",
         "Pictograph"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "A flow chart (or organizational flow diagram) is a specialized graphic aid designed to systematically represent sequential workflows, administrative procedures, and institutional hierarchies. By using interconnected rectangular blocks and directional connecting arrows, it clearly maps lines of reporting authority, bureaucratic echelons, and departmental governance within institutions (such as the executive, legislative, and judicial branches). Conversely, bar graphs compare discrete numerical variables, pie charts represent proportional distributions of a total, and pictographs use visual icons to represent quantitative statistics.",
       "explanation_hindi": "प्रवाह संचित्र या प्रवाह चार्ट (Flow chart) एक ऐसा दृश्य शिक्षण सहायक साधन है जिसका उपयोग किसी प्रक्रिया के क्रमिक चरणों अथवा किसी संस्थागत या प्रशासनिक संरचना के पदानुक्रम (hierarchy) को दर्शाने के लिए किया जाता है। इसमें परस्पर जुड़े हुए प्रकोष्ठों (boxes) और दिशा-सूचक तीरों (arrows) का प्रयोग करके सत्ता, दायित्व तथा रिपोर्टिंग संबंधों को स्पष्ट रूप से चित्रित किया जाता है, जैसे किसी सरकार के विभिन्न अंगों (कार्यपालिका, विधायिका, न्यायपालिका) या प्रशासनिक पदों का विभाजन। इसके विपरीत, बार ग्राफ सांख्यिकीय तुलना के लिए, पाई चार्ट अनुपातिक वितरण दर्शाने के लिए और पिक्टोग्राफ चित्रों द्वारा सांख्यिकीय आँकड़ों को व्यक्त करने के लिए प्रयुक्त होते हैं।",
       "topic": "Instructional Aids and Educational Technology",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (A) Flow chart",
+        "Printed answer key: (C) Flow chart",
         "Answer explanation extracted from supplied reference material: A flow chart is a graphic representation designed to illustrate sequential processes, systematic procedures, or organizational structures. It utilizes connected boxes and directional arrows to clearly map reporting relationships, administrative authority, and functional hierarchies within institutions, making complex structural frameworks easily understandable for learners."
       ],
       "ai_processed": true,

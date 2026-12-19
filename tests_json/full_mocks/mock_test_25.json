@@ -50,9 +50,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "असंगठित डेटा के लिए मानक विचलन की गणना करने के लिए निम्नलिखित चरणों पर विचार करें:\nI. प्रत्येक विचलन का वर्ग करें।\nII. स्कोर का औसत निकालें।\nIII. वर्ग विचलनों का योग करें और N से विभाजित करें।\nIV. प्रत्येक स्कोर का औसत से विचलन निकालें।\nV. परिणाम का वर्गमूल निकालें।\nसही तार्किक अनुक्रम क्या है?",
       "options_hindi": [
-        "II, IV, I, III, V",
-        "IV, II, I, III, V",
         "II, I, IV, III, V",
+        "IV, II, I, III, V",
+        "II, IV, I, III, V",
         "II, IV, III, I, V"
       ],
       "option_labels": [
@@ -66,19 +66,19 @@
       "language": "bilingual",
       "question_english": "Consider the following steps in calculating Standard Deviation for ungrouped data:\nI. Square each deviation.\nII. Find the mean of the scores.\nIII. Sum the squared deviations and divide by N.\nIV. Calculate the deviation of each score from the mean.\nV. Find the square root of the result.\nWhat is the correct logical sequence?",
       "options_english": [
-        "II, IV, I, III, V",
-        "IV, II, I, III, V",
         "II, I, IV, III, V",
+        "IV, II, I, III, V",
+        "II, IV, I, III, V",
         "II, IV, III, I, V"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Calculating standard deviation for ungrouped data follows a logical step sequence: first, calculate the group mean; second, find the deviation of each score from that mean; third, square each individual deviation; fourth, sum the squared deviations and divide by N; and finally, take the square root of that variance value.",
-      "explanation_hindi": "सही उत्तर (a) है। असंगठित डेटा के लिए मानक विचलन की गणना करने के लिए तार्किक चरणों का अनुक्रम है: पहले, समूह का औसत निकालें; दूसरे, उस औसत से प्रत्येक स्कोर का विचलन निकालें; तीसरे, प्रत्येक व्यक्तिगत विचलन का वर्ग करें; चौथे, वर्ग विचलनों का योग करें और N से विभाजित करें; और अंत में, उस विविधता के मान का वर्गमूल निकालें।",
+      "explanation_hindi": "सही उत्तर (c) है। असंगठित डेटा के लिए मानक विचलन की गणना करने के लिए तार्किक चरणों का अनुक्रम है: पहले, समूह का औसत निकालें; दूसरे, उस औसत से प्रत्येक स्कोर का विचलन निकालें; तीसरे, प्रत्येक व्यक्तिगत विचलन का वर्ग करें; चौथे, वर्ग विचलनों का योग करें और N से विभाजित करें; और अंत में, उस विविधता के मान का वर्गमूल निकालें।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "The correct sequence for calculating standard deviation is crucial for accurate results.",
-        "Printed answer key: (A) II, IV, I, III, V."
+        "Printed answer key: (C) II, IV, I, III, V."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -126,12 +126,12 @@
     {
       "id": "89db33d3-2072-40b6-93c7-2767c8aed4ec",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "45. सूची I को सूची II के साथ मिलाएं:\nसूची I: (एसडीजी-संबंधित राष्ट्रीय पहलों)\nP. स्वच्छ भारत मिशन (ग्रामीण)\nQ. आयुष्मान भारत - पीएमजेएवाई\nR. पीएम आवास योजना\nS. पीएम उज्ज्वला योजना\nसूची II: (संबंधित एसडीजी)\nI. एसडीजी 3 (स्वास्थ्य)\nII. एसडीजी 6 (स्वच्छ जल और स्वच्छता)\nIII. एसडीजी 11 (सतत शहर और समुदाय)\nIV. एसडीजी 7 (सस्ती और स्वच्छ ऊर्जा)",
+      "question_hindi": "सूची I को सूची II के साथ मिलाएं:\nसूची I: (एसडीजी-संबंधित राष्ट्रीय पहलों)\nP. स्वच्छ भारत मिशन (ग्रामीण)\nQ. आयुष्मान भारत - पीएमजेएवाई\nR. पीएम आवास योजना\nS. पीएम उज्ज्वला योजना\nसूची II: (संबंधित एसडीजी)\nI. एसडीजी 3 (स्वास्थ्य)\nII. एसडीजी 6 (स्वच्छ जल और स्वच्छता)\nIII. एसडीजी 11 (सतत शहर और समुदाय)\nIV. एसडीजी 7 (सस्ती और स्वच्छ ऊर्जा)",
       "options_hindi": [
-        "P-II, Q-I, R-III, S-IV",
+        "P-III, Q-II, R-I, S-IV",
         "P-I, Q-II, R-III, S-IV",
         "P-I, Q-IV, R-III, S-II",
-        "P-III, Q-II, R-I, S-IV"
+        "P-II, Q-I, R-III, S-IV"
       ],
       "option_labels": [
         "A",
@@ -142,20 +142,20 @@
       "source": "AI-generated from supplied reference material; Sustainable Development Goals and Global Development Agenda",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "45. Match List I with List II:\nList I: (SDG-related National Initiatives)\nP. Swachh Bharat Mission (Gramin)\nQ. Ayushman Bharat - PMJAY\nR. PM Awas Yojana\nS. PM Ujjwala Yojana\nList II: (Corresponding SDGs)\nI. SDG 3 (Health)\nII. SDG 6 (Clean Water & Sanitation)\nIII. SDG 11 (Sustainable Cities and Communities)\nIV. SDG 7 (Affordable and Clean Energy)",
+      "question_english": "Match List I with List II:\nList I: (SDG-related National Initiatives)\nP. Swachh Bharat Mission (Gramin)\nQ. Ayushman Bharat - PMJAY\nR. PM Awas Yojana\nS. PM Ujjwala Yojana\nList II: (Corresponding SDGs)\nI. SDG 3 (Health)\nII. SDG 6 (Clean Water & Sanitation)\nIII. SDG 11 (Sustainable Cities and Communities)\nIV. SDG 7 (Affordable and Clean Energy)",
       "options_english": [
-        "P-II, Q-I, R-III, S-IV",
+        "P-III, Q-II, R-I, S-IV",
         "P-I, Q-II, R-III, S-IV",
         "P-I, Q-IV, R-III, S-II",
-        "P-III, Q-II, R-I, S-IV"
+        "P-II, Q-I, R-III, S-IV"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "India’s key flagship schemes directly map to specific Sustainable Development Goals based on their primary development focus. Swachh Bharat Mission (Gramin) promotes sanitation and hygiene, supporting SDG 6. Ayushman Bharat PMJAY expands health coverage, aligning with SDG 3. Pradhan Mantri Awas Yojana provides affordable urban and rural housing under SDG 11, while PM Ujjwala Yojana supplies clean cooking fuel aligning with SDG 7.",
       "explanation_hindi": "भारत की प्रमुख प्रमुख योजनाएँ उनके प्राथमिक विकास फोकस के आधार पर विशिष्ट सतत विकास लक्ष्यों से सीधे संबंधित हैं। स्वच्छ भारत मिशन (ग्रामीण) स्वच्छता और स्वच्छता को बढ़ावा देता है, जो एसडीजी 6 का समर्थन करता है। आयुष्मान भारत पीएमजेएवाई स्वास्थ्य कवरेज का विस्तार करता है, जो एसडीजी 3 के साथ मेल खाता है। प्रधानमंत्री आवास योजना शहरी और ग्रामीण आवास प्रदान करती है जो एसडीजी 11 के अंतर्गत आती है, जबकि पीएम उज्ज्वला योजना स्वच्छ खाना पकाने के ईंधन की आपूर्ति करती है जो एसडीजी 7 के साथ मेल खाती है।",
       "topic": "Sustainable Development Goals and Global Development Agenda",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (A) P-II, Q-I, R-IV, S-III",
+        "Printed answer key: (D) P-II, Q-I, R-IV, S-III",
         "Answer explanation extracted from supplied reference material: India's flagship schemes map to specific SDGs based on their focus."
       ],
       "ai_processed": true,
@@ -254,18 +254,18 @@
         "D"
       ],
       "options_english": [
-        "P-III, Q-II, R-IV, S-I",
-        "P-II, Q-III, R-I, S-IV",
         "P-III, Q-IV, R-II, S-I",
+        "P-II, Q-III, R-I, S-IV",
+        "P-III, Q-II, R-IV, S-I",
         "P-I, Q-II, R-IV, S-III"
       ],
       "options_hindi": [
-        "P-III, Q-II, R-IV, S-I",
-        "P-II, Q-III, R-I, S-IV",
         "P-III, Q-IV, R-II, S-I",
+        "P-II, Q-III, R-I, S-IV",
+        "P-III, Q-II, R-IV, S-I",
         "P-I, Q-II, R-IV, S-III"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "P-III, Q-II, R-IV, S-I. Each grammatical tense corresponds to a distinct temporal or aspectual function in discourse. The present simple articulates general truths, habits, or timeless facts. The present perfect denotes past occurrences whose relevance or effects persist into the present moment. The past perfect marks actions completed prior to another past event or moment. Finally, the future perfect indicates an action that will be completed before a designated point in future time.",
       "explanation_hindi": "P-III, Q-II, R-IV, S-I। प्रत्येक व्याकरणिक काल संवाद में एक विशिष्ट कालिक या पहलू कार्य से मेल खाता है। वर्तमान सरल सामान्य सत्य, आदतों या शाश्वत तथ्यों को व्यक्त करता है। वर्तमान पूर्ण उन भूतकालीन घटनाओं को दर्शाता है जिनका प्रासंगिकता या प्रभाव वर्तमान क्षण में जारी है। भूतकाल पूर्ण उन कार्यों को चिह्नित करता है जो किसी अन्य भूतकालीन घटना या क्षण से पहले पूर्ण हो चुके हैं। अंततः, भविष्य पूर्ण एक ऐसे कार्य को इंगित करता है जो भविष्य के एक निर्दिष्ट बिंदु से पहले पूर्ण होगा।",
       "difficulty": "medium",
@@ -320,7 +320,7 @@
     {
       "id": "b91cd88a-eaa2-44aa-95e9-55b1ecade89b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "31. निम्नलिखित में से कौन सा निदानात्मक परीक्षण के निर्माण में सबसे महत्वपूर्ण सिद्धांत है?",
+      "question_hindi": "निम्नलिखित में से कौन सा निदानात्मक परीक्षण के निर्माण में सबसे महत्वपूर्ण सिद्धांत है?",
       "options_hindi": [
         "यह प्रतिभाशाली छात्रों को प्रभावी रूप से चुनौती देने के लिए अत्यधिक कठिनाई स्तर होना चाहिए",
         "यह सामान्य ग्रेड रिपोर्टिंग के लिए एक एकल, समेकित समग्र स्कोर प्रदान करना चाहिए",
@@ -360,9 +360,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "सूची I को सूची II के साथ मिलाएं:\nसूची I: (शब्द प्रसंस्करण विशेषता)\nP. शीर्षक\nQ. पाद लेख\nR. फुटनोट\nS. वॉटरमार्क\nसूची II: (मुख्य उद्देश्य)\nI. प्रत्येक दस्तावेज़ पृष्ठ के शीर्ष सीमा पर पाठ\nII. प्रत्येक दस्तावेज़ पृष्ठ के नीचे सीमा पर पाठ\nIII. स्थिति दर्शाने वाला अर्ध-पारदर्शी पृष्ठभूमि छवि या पाठ (जैसे DRAFT)\nIV. विशिष्ट शब्द के लिए पृष्ठ के नीचे संदर्भ या उद्धरण नोट",
       "options_hindi": [
-        "P-I, Q-II, R-IV, S-III",
-        "P-II, Q-I, R-III, S-IV",
         "P-III, Q-IV, R-I, S-II",
+        "P-II, Q-I, R-III, S-IV",
+        "P-I, Q-II, R-IV, S-III",
         "P-IV, Q-III, R-II, S-I"
       ],
       "option_labels": [
@@ -376,21 +376,21 @@
       "language": "bilingual",
       "question_english": "Match List I with List II:\nList I: (Word Processing Feature)\nP. Header\nQ. Footer\nR. Footnote\nS. Watermark\nList II: (Core Purpose)\nI. Text appearing at top margin of every document page\nII. Text appearing at bottom margin of every document page\nIII. Semi-transparent background image or text indicating status (e.g. DRAFT)\nIV. Reference or citation note located at page bottom for specific term",
       "options_english": [
-        "P-I, Q-II, R-IV, S-III",
-        "P-II, Q-I, R-III, S-IV",
         "P-III, Q-IV, R-I, S-II",
+        "P-II, Q-I, R-III, S-IV",
+        "P-I, Q-II, R-IV, S-III",
         "P-IV, Q-III, R-II, S-I"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "The correct answer is 'P-I, Q-II, R-IV, S-III'. Specialized document features serve distinct contextual roles in formal word processing. Headers display recurring text at the top margin of every page, while footers appear consistently along bottom margins. Footnotes place reference citations or supplementary explanatory notes at the base of the specific page containing the citation mark. Watermarks render semi-transparent background text or logos behind body content to indicate document status such as draft or confidential.",
-      "explanation_hindi": "सही उत्तर (a) है। विशेष दस्तावेज़ सुविधाएँ औपचारिक शब्द प्रसंस्करण में विशिष्ट संदर्भीय भूमिकाएँ निभाती हैं। शीर्षक प्रत्येक पृष्ठ के शीर्ष सीमा पर पुनरावृत्त पाठ प्रदर्शित करते हैं, जबकि पाद लेख नीचे की सीमाओं के साथ लगातार दिखाई देते हैं। फुटनोट संदर्भ उद्धरण या पूरक व्याख्यात्मक नोट्स को उस विशेष पृष्ठ के नीचे रखते हैं जिसमें उद्धरण चिह्न होता है। वॉटरमार्क अर्ध-पारदर्शी पृष्ठभूमि पाठ या लोगो को शरीर की सामग्री के पीछे प्रदर्शित करते हैं ताकि दस्तावेज़ की स्थिति जैसे ड्राफ्ट या गोपनीयता को दर्शाया जा सके।",
+      "explanation_hindi": "सही उत्तर (c) है। विशेष दस्तावेज़ सुविधाएँ औपचारिक शब्द प्रसंस्करण में विशिष्ट संदर्भीय भूमिकाएँ निभाती हैं। शीर्षक प्रत्येक पृष्ठ के शीर्ष सीमा पर पुनरावृत्त पाठ प्रदर्शित करते हैं, जबकि पाद लेख नीचे की सीमाओं के साथ लगातार दिखाई देते हैं। फुटनोट संदर्भ उद्धरण या पूरक व्याख्यात्मक नोट्स को उस विशेष पृष्ठ के नीचे रखते हैं जिसमें उद्धरण चिह्न होता है। वॉटरमार्क अर्ध-पारदर्शी पृष्ठभूमि पाठ या लोगो को शरीर की सामग्री के पीछे प्रदर्शित करते हैं ताकि दस्तावेज़ की स्थिति जैसे ड्राफ्ट या गोपनीयता को दर्शाया जा सके।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
       "key_facts": [
         "Headers display text at the top margin.",
         "Footers appear at the bottom margin.",
         "Footnotes provide reference citations.",
-        "Printed answer key: (A) P-I, Q-II, R-IV, S-III"
+        "Printed answer key: (C) P-I, Q-II, R-IV, S-III"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -441,16 +441,16 @@
       "options_english": [
         "6 months summer vacation + 3 months winter vacation",
         "Taken whenever the Principal feels tired",
-        "Aligned with State Government / Directorate / Basic Shiksha Parishad annual holiday calendar (plus DM cold-wave/heatwave advisories)",
-        "No vacations exist in Indian schools"
+        "No vacations exist in Indian schools",
+        "Aligned with State Government / Directorate / Basic Shiksha Parishad annual holiday calendar (plus DM cold-wave/heatwave advisories)"
       ],
       "options_hindi": [
         "6 माह ग्रीष्म + 3 माह शीतकालीन अवकाश",
         "जब भी प्रधानाचार्य थकान महसूस करें तब अवकाश",
-        "राज्य सरकार / निदेशालय / बेसिक शिक्षा परिषद के वार्षिक अवकाश कैलेंडर (तथा DM की शीतलहर/लू एडवाइजरी) के अनुरूप, न्यूनतम शिक्षण दिवस सुरक्षित रखते हुए",
-        "भारतीय विद्यालयों में कोई अवकाश नहीं होता"
+        "भारतीय विद्यालयों में कोई अवकाश नहीं होता",
+        "राज्य सरकार / निदेशालय / बेसिक शिक्षा परिषद के वार्षिक अवकाश कैलेंडर (तथा DM की शीतलहर/लू एडवाइजरी) के अनुरूप, न्यूनतम शिक्षण दिवस सुरक्षित रखते हुए"
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "District Magistrates can alter school timings or declare local weather closures, which the Principal accommodates via buffer/remedial days.",
       "explanation_hindi": "जिलाधिकारी मौसम के अनुसार समय या स्थानीय अवकाश बदल सकते हैं, जिसे प्रधानाचार्य बफर/उपचारात्मक दिनों से समायोजित करते हैं।"
     },
@@ -470,16 +470,16 @@
       "options_english": [
         "Write entries once a month from memory",
         "Keep cash receipts out of the Cash Book",
-        "Every monetary transaction (receipt or payment) MUST be entered in the Cash Book immediately as it occurs, attested daily by the Head of Office/DDO, with zero overwriting/erasing",
-        "Use correction fluid (whitener) freely"
+        "Use correction fluid (whitener) freely",
+        "Every monetary transaction (receipt or payment) MUST be entered in the Cash Book immediately as it occurs, attested daily by the Head of Office/DDO, with zero overwriting/erasing"
       ],
       "options_hindi": [
         "माह में एक बार स्मृति से प्रविष्टियाँ लिखना",
         "नकद प्राप्तियों को रोकड़ बही से बाहर रखना",
-        "प्रत्येक मौद्रिक लेनदेन (प्राप्ति या भुगतान) घटित होते ही तुरंत रोकड़ बही में दर्ज किया जाना चाहिए, कार्यालय प्रमुख/DDO द्वारा दैनिक सत्यापित हो, तथा कोई ओवरराइटिंग/मिटाना न हो",
-        "सफेदी (Whitener) का स्वतंत्र उपयोग करना"
+        "सफेदी (Whitener) का स्वतंत्र उपयोग करना",
+        "प्रत्येक मौद्रिक लेनदेन (प्राप्ति या भुगतान) घटित होते ही तुरंत रोकड़ बही में दर्ज किया जाना चाहिए, कार्यालय प्रमुख/DDO द्वारा दैनिक सत्यापित हो, तथा कोई ओवरराइटिंग/मिटाना न हो"
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "Monthly closing, physical cash verification certificate, and bank reconciliation must be signed by the Principal.",
       "explanation_hindi": "मासिक बंदी, भौतिक नकदी सत्यापन प्रमाणपत्र और बैंक समाधान पर प्रधानाचार्य के हस्ताक्षर अनिवार्य हैं।"
     },
@@ -528,17 +528,17 @@
       "question_hindi": "प्रारूप समिति के अध्यक्ष के रूप में डॉ. बी. आर. अंबेडकर के नेतृत्व में निर्मित कौन-से संवैधानिक अनुच्छेद सीधे शैक्षिक अधिकारों और भेदभाव-निषेध की गारंटी देते हैं?",
       "options_english": [
         "Articles 352 and 356 only",
-        "Articles 110 and 112 only",
+        "Articles 15(4), 28, 29, 30, 45, and 46",
         "Article 370 only",
-        "Articles 15(4), 28, 29, 30, 45, and 46"
+        "Articles 110 and 112 only"
       ],
       "options_hindi": [
         "केवल अनुच्छेद 352 और 356",
-        "केवल अनुच्छेद 110 और 112",
+        "अनुच्छेद 15(4), 28, 29, 30, 45 और 46",
         "केवल अनुच्छेद 370",
-        "अनुच्छेद 15(4), 28, 29, 30, 45 और 46"
+        "केवल अनुच्छेद 110 और 112"
       ],
-      "correct_answer": "d",
+      "correct_answer": "b",
       "explanation_english": "Ambedkar embedded educational justice (Article 46 for SC/ST uplift, Article 45 for 6–14 free schooling, Article 29(2) barring admission discrimination) into the Constitution.",
       "explanation_hindi": "अंबेडकर ने संविधान में शैक्षिक न्याय (अनुच्छेद 46, 45, 29(2) व 30) को मजबूती से स्थापित किया।"
     },
@@ -558,18 +558,18 @@
         "D"
       ],
       "options_english": [
-        "Flat space; large size",
+        "Difficult; odd (number)",
         "Straight path; curved or twisted",
         "Beautiful form; ugly sight",
-        "Difficult; odd (number)"
+        "Flat space; large size"
       ],
       "options_hindi": [
-        "समतल स्थान ; बड़ा आकार",
+        "कठिन ; असम (संख्या)",
         "सीधा मार्ग ; वक्र अथवा टेढ़ा",
         "सुंदर रूप ; कुरूप दृश्य",
-        "कठिन ; असम (संख्या)"
+        "समतल स्थान ; बड़ा आकार"
       ],
-      "correct_answer": "d",
+      "correct_answer": "a",
       "explanation_english": "'विषम' is a polysemous word that expresses different meanings in different contexts. In the first sentence, 'विषम' means the difficulty or 'difficult' nature of the path. In the second sentence, 'विषम' refers to those numbers in mathematics that are not divisible by two, i.e., 'odd' (numbers). Therefore, the correct order of meanings is difficult and odd.",
       "explanation_hindi": "'विषम' शब्द अलग-अलग संदर्भों में भिन्न-भिन्न अर्थ व्यक्त करने वाला अनेकार्थी शब्द है। पहले वाक्य में 'विषम' का अर्थ मार्ग की विकटता अथवा 'कठिन' अवस्था से है। दूसरे वाक्य में 'विषम' का अर्थ गणितीय संदर्भ में उन संख्याओ ं से है जो दो से विभाजित नहीं होतीं, अर्थात् 'असम' (ओड नंबर)। अतः अर्थों का सही क्रम कठिन तथा असम होता है।",
       "difficulty": "medium",
@@ -598,17 +598,17 @@
       ],
       "options_english": [
         "Both A and R are true and R is the correct explanation of A.",
-        "Both A and R are true, but R is NOT the correct explanation of A.",
         "A is true, but R is false.",
+        "Both A and R are true, but R is NOT the correct explanation of A.",
         "A is false, but R is true."
       ],
       "options_hindi": [
         "A और R दोनों सत्य हैं और R A का सही स्पष्टीकरण है।",
-        "A और R दोनों सत्य हैं, लेकिन R A का सही स्पष्टीकरण नहीं है।",
         "A सत्य है, लेकिन R असत्य है।",
+        "A और R दोनों सत्य हैं, लेकिन R A का सही स्पष्टीकरण नहीं है।",
         "A असत्य है, लेकिन R सत्य है।"
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "A is true, but R is false. The assertion correctly states that the definite article precedes names of musical instruments when referring to skill or performance, such as playing an instrument. However, the reason is incorrect because musical instruments in such contexts do not represent abstract concepts. Instead, the instrument functions as a generic class of physical object associated with a specific artistic or technical skill rather than an abstraction.",
       "explanation_hindi": "A सत्य है, लेकिन R असत्य है। आशय सही ढंग से बताता है कि निश्चित लेख संगीत वाद्ययंत्रों के नामों के पहले आता है जब कौशल या प्रदर्शन का संदर्भ दिया जाता है, जैसे किसी वाद्य यंत्र को बजाना। हालाँकि, कारण गलत है क्योंकि ऐसे संदर्भों में संगीत वाद्ययंत्र अमूर्त अवधारणाओं का प्रतिनिधित्व नहीं करते हैं। इसके बजाय, वाद्य यंत्र एक विशिष्ट कलात्मक या तकनीकी कौशल से संबंधित भौतिक वस्तुओं की सामान्य श्रेणी के रूप में कार्य करता है न कि एक अमूर्तता के रूप में।",
       "difficulty": "medium",
@@ -637,16 +637,16 @@
       "options_english": [
         "Earning wealth, defeating rivals, and avoiding work",
         "Obeying only personal wishes",
-        "Duty to God/Dharma & Country, Helping other people at all times, and Obeying the Scout/Guide Law",
-        "Passing exams by memorizing"
+        "Passing exams by memorizing",
+        "Duty to God/Dharma & Country, Helping other people at all times, and Obeying the Scout/Guide Law"
       ],
       "options_hindi": [
         "धन कमाना, प्रतिद्वंद्वियों को हराना और काम से बचना",
         "केवल व्यक्तिगत इच्छाओं का पालन करना",
-        "ईश्वर/धर्म और देश के प्रति कर्तव्य, हर समय दूसरों की सहायता करना, और स्काउट/गाइड नियम का पालन करना",
-        "रटकर परीक्षा उत्तीर्ण करना"
+        "रटकर परीक्षा उत्तीर्ण करना",
+        "ईश्वर/धर्म और देश के प्रति कर्तव्य, हर समय दूसरों की सहायता करना, और स्काउट/गाइड नियम का पालन करना"
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "The Promise and the 9-point Scout/Guide Law form the ethical compass of the movement.",
       "explanation_hindi": "प्रतिज्ञा और 9-सूत्री स्काउट/गाइड नियम इस आंदोलन का नैतिक दिशा-निर्देश बनाते हैं।"
     },
@@ -656,8 +656,8 @@
       "question_hindi": "पेंशन के समायोजन के संबंध में निम्नलिखित कथनों पर विचार करें:\nI. समायोजन मूल्य की गणना पेंशनर की अगली जन्मदिन की आयु के आधार पर समायोजन कारक तालिका का उपयोग करके की जाती है।\nII. सेवानिवृत्ति के समय विभागीय कार्यवाही का सामना कर रहे पेंशनर को तुरंत उनके अस्थायी पेंशन का समायोजन करने के लिए पात्र है।\nIII. समायोजन के कारण मासिक पेंशन में कमी उस दिन से प्रभावी होती है जब समायोजित मूल्य पेंशनर के बैंक खाते में जमा किया जाता है।\nउपरोक्त में से कौन से कथन सही हैं?",
       "options_hindi": [
         "I और II",
-        "I और III",
         "II और III",
+        "I और III",
         "I, II, और III"
       ],
       "option_labels": [
@@ -672,19 +672,19 @@
       "question_english": "Consider the following statements regarding the Commutation of Pension:\nI. The commutation value is calculated using a Commutation Factor table based on the age on the next birthday of the pensioner.\nII. A pensioner facing departmental proceedings at the time of retirement is eligible to commute their provisional pension immediately.\nIII. The reduction in the monthly pension on account of commutation becomes operative from the date the commuted value is credited to the pensioner’s bank account.\nWhich of the statements given above are correct?",
       "options_english": [
         "I and II",
-        "I and III",
         "II and III",
+        "I and III",
         "I, II, and III"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "The lump-sum commutation value of pension is calculated using a commutation table based on the pensioner’s age on their next birthday. The monthly pension reduction operates from the date the commuted value is credited to the pensioner’s account. However, an official facing departmental proceedings cannot commute any portion of provisional pension.",
-      "explanation_hindi": "सही उत्तर (b) है। समायोजन मूल्य की गणना पेंशनर की अगली जन्मदिन की आयु के आधार पर समायोजन तालिका का उपयोग करके की जाती है। मासिक पेंशन में कमी उस दिन से प्रभावी होती है जब समायोजित मूल्य पेंशनर के खाते में जमा किया जाता है। हालांकि, विभागीय कार्यवाही का सामना कर रहे अधिकारी को अस्थायी पेंशन का कोई भाग समायोजित करने की अनुमति नहीं है।",
+      "explanation_hindi": "सही उत्तर (c) है। समायोजन मूल्य की गणना पेंशनर की अगली जन्मदिन की आयु के आधार पर समायोजन तालिका का उपयोग करके की जाती है। मासिक पेंशन में कमी उस दिन से प्रभावी होती है जब समायोजित मूल्य पेंशनर के खाते में जमा किया जाता है। हालांकि, विभागीय कार्यवाही का सामना कर रहे अधिकारी को अस्थायी पेंशन का कोई भाग समायोजित करने की अनुमति नहीं है।",
       "topic": "CCS Pension Rules 2021 and NPS",
       "difficulty": "medium",
       "key_facts": [
         "समायोजन मूल्य की गणना अगली जन्मदिन की आयु के आधार पर की जाती है।",
         "मासिक पेंशन में कमी उस दिन से प्रभावी होती है जब समायोजित मूल्य जमा किया जाता है।",
-        "Printed answer key: (B) I and III"
+        "Printed answer key: (C) I and III"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -705,17 +705,17 @@
       "question_hindi": "CBSE संबद्धता उप-नियम, 2018 के अंतर्गत प्रति कक्षा/अनुभाग अधिकतम अनुमेय छात्र संख्या और न्यूनतम कक्षा कक्ष आकार क्या है?",
       "options_english": [
         "Maximum 5 students per section",
-        "Optimum 40 students per section (maximum 45 in exceptional cases) in classrooms of at least ~500 sq. ft.",
+        "No limit on students per classroom",
         "120 students per section in a 100 sq. ft. room",
-        "No limit on students per classroom"
+        "Optimum 40 students per section (maximum 45 in exceptional cases) in classrooms of at least ~500 sq. ft."
       ],
       "options_hindi": [
         "प्रति अनुभाग अधिकतम 5 छात्र",
-        "प्रति अनुभाग आदर्श 40 छात्र (असाधारण स्थिति में अधिकतम 45) और न्यूनतम ~500 वर्ग फुट (लगभग 46.5 वर्ग मीटर) का कक्षा कक्ष",
+        "कक्षा में छात्रों की कोई सीमा नहीं",
         "100 वर्ग फुट के कमरे में 120 छात्र",
-        "कक्षा में छात्रों की कोई सीमा नहीं"
+        "प्रति अनुभाग आदर्श 40 छात्र (असाधारण स्थिति में अधिकतम 45) और न्यूनतम ~500 वर्ग फुट (लगभग 46.5 वर्ग मीटर) का कक्षा कक्ष"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Preventing overcrowding ensures safe learning environments and effective teacher-student interaction.",
       "explanation_hindi": "भीड़भाड़ रोकना सुरक्षित शिक्षण वातावरण और प्रभावी शिक्षक-छात्र संवाद सुनिश्चित करता है।"
     },
@@ -734,18 +734,18 @@
       "question_english": "Assertion (A): Clause 43 of the Charter Act of 1813 is regarded as the constitutional starting point of State responsibility for Indian education.\nReason (R): It directed the Governor-General in Council to set apart not less than one lakh rupees annually for literature, learned natives, and promotion of scientific knowledge.",
       "question_hindi": "अभिकथन (A): 1813 के चार्टर अधिनियम का खंड 43 भारतीय शिक्षा के प्रति राज्य के उत्तरदायित्व का संवैधानिक प्रारंभ बिंदु माना जाता है।\nकारण (R): इसने सपरिषद गवर्नर-जनरल को साहित्य, विद्वान भारतीयों और वैज्ञानिक ज्ञान के संवर्धन हेतु प्रतिवर्ष कम से कम एक लाख रुपये पृथक रखने का निर्देश दिया।",
       "options_english": [
-        "Both (A) and (R) are true and (R) is the correct explanation of (A)",
-        "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
         "(A) is true but (R) is false",
+        "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
+        "Both (A) and (R) are true and (R) is the correct explanation of (A)",
         "(A) is false but (R) is true"
       ],
       "options_hindi": [
-        "(A) और (R) दोनों सत्य हैं और (R), (A) की सही व्याख्या है",
-        "(A) और (R) दोनों सत्य हैं किंतु (R), (A) की सही व्याख्या नहीं है",
         "(A) सत्य है किंतु (R) असत्य है",
+        "(A) और (R) दोनों सत्य हैं किंतु (R), (A) की सही व्याख्या नहीं है",
+        "(A) और (R) दोनों सत्य हैं और (R), (A) की सही व्याख्या है",
         "(A) असत्य है किंतु (R) सत्य है"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Clause 43 for the first time legally obliged the East India Company to allocate public revenue (at least Rs. 1 lakh/year) for education in India, marking formal State entry into educational funding.",
       "explanation_hindi": "खंड 43 ने पहली बार ईस्ट इंडिया कंपनी को भारत में शिक्षा हेतु सार्वजनिक राजस्व (कम से कम ₹1 लाख/वर्ष) आवंटित करने का वैधानिक दायित्व सौंपा।"
     },
@@ -763,18 +763,18 @@
       "question_english": "Which co-curricular/national-building contributions earn extra recognition in Chief Minister / State Teacher Awards?",
       "question_hindi": "मुख्यमंत्री / राज्य अध्यापक पुरस्कारों में कौन-से सह-पाठ्यचर्या/राष्ट्र-निर्माण योगदान अतिरिक्त मान्यता दिलाते हैं?",
       "options_english": [
-        "Cancelling morning assemblies",
         "Active leadership in Eco-Clubs, Scout & Guide, NCC/NSS, Mission Shakti, Voters' Awareness (SVEEP), and disaster/blood donation drives",
+        "Cancelling morning assemblies",
         "Avoiding community contact",
         "Organizing commercial coaching fairs"
       ],
       "options_hindi": [
-        "प्रातःकालीन सभाएं रद्द करना",
         "इको-क्लब, स्काउट एवं गाइड, NCC/NSS, मिशन शक्ति, मतदाता जागरूकता (SVEEP) और आपदा/रक्तदान अभियानों में सक्रिय नेतृत्व",
+        "प्रातःकालीन सभाएं रद्द करना",
         "सामुदायिक संपर्क से बचना",
         "व्यावसायिक कोचिंग मेले आयोजित करना"
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "Holistic educators who connect classrooms to civic responsibility (SVEEP, environment, Mission Shakti) stand out in selection.",
       "explanation_hindi": "कक्षाओं को नागरिक जिम्मेदारी (SVEEP, पर्यावरण, मिशन शक्ति) से जोड़ने वाले समग्र शिक्षक चयन में अलग पहचान बनाते हैं।"
     },
@@ -831,17 +831,17 @@
       "question_hindi": "एक स्वायत्त महाविद्यालय (UGC विनियम, 2023) में कौन-से दो वैधानिक निकाय क्रमिक रूप से वार्षिक महाविद्यालय बजट की संवीक्षा और अनुमोदन करते हैं?",
       "options_english": [
         "First by Student Union -> finally by Canteen",
-        "First examined and recommended by the Finance Committee -> finally approved by the Governing Body",
         "Directly by CBSE",
+        "First examined and recommended by the Finance Committee -> finally approved by the Governing Body",
         "First by Library -> finally by Sports Coach"
       ],
       "options_hindi": [
         "प्रथम छात्र संघ -> अंतिम कैंटीन द्वारा",
-        "प्रथम वित्त समिति (Finance Committee) द्वारा जांच एवं संस्तुति -> अंतिम अनुमोदन शासी निकाय (Governing Body) द्वारा",
         "सीधे CBSE द्वारा",
+        "प्रथम वित्त समिति (Finance Committee) द्वारा जांच एवं संस्तुति -> अंतिम अनुमोदन शासी निकाय (Governing Body) द्वारा",
         "प्रथम पुस्तकालय -> अंतिम खेल प्रशिक्षक द्वारा"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "Governing Body approval gives legal authorization for executing the autonomous college budget.",
       "explanation_hindi": "शासी निकाय का अनुमोदन स्वायत्त महाविद्यालय बजट के निष्पादन को विधिक प्राधिकार देता है।"
     },
@@ -889,18 +889,18 @@
       "question_english": "What does 'IQAC' stand for in NAAC's quality assurance architecture for Higher Education Colleges, and who chairs it?",
       "question_hindi": "उच्च शिक्षा महाविद्यालयों के लिए NAAC की गुणवत्ता आश्वासन संरचना में 'IQAC' का पूर्ण रूप क्या है, और इसकी अध्यक्षता कौन करता है?",
       "options_english": [
-        "Internal Quality Assurance Cell — chaired by the Principal (Head of the Institution), with a senior teacher as IQAC Coordinator",
+        "Income Quota Assessment Cell",
         "Indian Quality Audit Commission — chaired by the Chief Minister",
         "International Quiz & Athletics Club",
-        "Income Quota Assessment Cell"
+        "Internal Quality Assurance Cell — chaired by the Principal (Head of the Institution), with a senior teacher as IQAC Coordinator"
       ],
       "options_hindi": [
-        "आंतरिक गुणवत्ता आश्वासन प्रकोष्ठ (Internal Quality Assurance Cell) — प्राचार्य (संस्था प्रमुख) द्वारा अध्यक्षता, तथा एक वरिष्ठ शिक्षक IQAC समन्वयक के रूप में",
+        "आय कोटा आकलन प्रकोष्ठ",
         "भारतीय गुणवत्ता लेखापरीक्षा आयोग",
         "अंतर्राष्ट्रीय क्विज़ एवं एथलेटिक्स क्लब",
-        "आय कोटा आकलन प्रकोष्ठ"
+        "आंतरिक गुणवत्ता आश्वासन प्रकोष्ठ (Internal Quality Assurance Cell) — प्राचार्य (संस्था प्रमुख) द्वारा अध्यक्षता, तथा एक वरिष्ठ शिक्षक IQAC समन्वयक के रूप में"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Every accredited college must establish an IQAC as a post-accreditation quality sustenance measure, preparing the Annual Quality Assurance Report (AQAR) and Self-Study Report (SSR).",
       "explanation_hindi": "प्रत्येक प्रत्यायित महाविद्यालय को गुणवत्ता बनाए रखने हेतु IQAC स्थापित करना अनिवार्य है, जो वार्षिक AQAR और SSR तैयार करता है।"
     },
@@ -945,7 +945,7 @@
     {
       "id": "1028d1c0-858a-4698-a9db-fed85007c8d6",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "48. सूचना का अधिकार अधिनियम, 2005 के तहत अपील और\nसहायता के निम्नलिखित चरणों को सही क्रम में\nव्यवस्थित करें:\nI. सार्वजनिक सूचना अधिकारी (PIO) को आवेदन\nII. पहले अपीलीय प्राधिकरण (FAA) को पहली अपील\nIII. केंद्रीय/राज्य सूचना आयोग को दूसरी अपील\nIV. अनुच्छेद 226 के तहत उच्च न्यायालय में\n writ याचिका\nसही अनुक्रम का चयन करें:",
+      "question_hindi": "सूचना का अधिकार अधिनियम, 2005 के तहत अपील और\nसहायता के निम्नलिखित चरणों को सही क्रम में\nव्यवस्थित करें:\nI. सार्वजनिक सूचना अधिकारी (PIO) को आवेदन\nII. पहले अपीलीय प्राधिकरण (FAA) को पहली अपील\nIII. केंद्रीय/राज्य सूचना आयोग को दूसरी अपील\nIV. अनुच्छेद 226 के तहत उच्च न्यायालय में\n writ याचिका\nसही अनुक्रम का चयन करें:",
       "options_hindi": [
         "I, II, III, IV",
         "II, I, III, IV",
@@ -961,7 +961,7 @@
       "source": "AI-generated from supplied reference material; Constitution and Fundamental Framework",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "48. Arrange the following stages of appeal and\nrecourse under the Right to Information Act,\n2005 in the correct ascending order of hierarchy:\nI. Application to Public Information Officer\n(PIO)\nII. First Appeal to First Appellate Authority\n(FAA)\nIII. Second Appeal to Central/State Information\nCommission\nIV. Writ Petition in High Court under Article\n226\nSelect the correct sequence:",
+      "question_english": "Arrange the following stages of appeal and\nrecourse under the Right to Information Act,\n2005 in the correct ascending order of hierarchy:\nI. Application to Public Information Officer\n(PIO)\nII. First Appeal to First Appellate Authority\n(FAA)\nIII. Second Appeal to Central/State Information\nCommission\nIV. Writ Petition in High Court under Article\n226\nSelect the correct sequence:",
       "options_english": [
         "I, II, III, IV",
         "II, I, III, IV",
@@ -1110,18 +1110,18 @@
       "question_english": "Which open-source digital technology architecture powers DIKSHA?",
       "question_hindi": "कौन-सा ओपन-सोर्स डिजिटल प्रौद्योगिकी आर्किटेक्चर DIKSHA को संचालित करता है?",
       "options_english": [
-        "Proprietary closed-source COBOL mainframe",
         "Sunbird (open-source, MIT-licensed digital public infrastructure developed with EkStep Foundation)",
+        "Proprietary closed-source COBOL mainframe",
         "Blockchain cryptocurrency mining",
         "Offline MS-DOS floppy system"
       ],
       "options_hindi": [
-        "मालिकाना क्लोज्ड-सोर्स COBOL मेनफ्रेम",
         "सनबर्ड (Sunbird - EkStep फाउंडेशन के साथ विकसित ओपन-सोर्स, MIT-लाइसेंस प्राप्त डिजिटल पब्लिक इन्फ्रास्ट्रक्चर)",
+        "मालिकाना क्लोज्ड-सोर्स COBOL मेनफ्रेम",
         "ब्लॉकचेन क्रिप्टोकरेंसी माइनिंग",
         "ऑफलाइन MS-DOS फ्लॉपी सिस्टम"
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "DIKSHA is built on the open-source Sunbird building blocks, enabling multi-state customization, QR-code energised textbooks, and massive scale.",
       "explanation_hindi": "DIKSHA ओपन-सोर्स सनबर्ड बिल्डिंग ब्लॉक्स पर निर्मित है, जो बहु-राज्य अनुकूलन, QR-कोड युक्त पाठ्यपुस्तकों और व्यापक स्तर को सक्षम बनाता है।"
     },
@@ -1140,17 +1140,17 @@
       "question_hindi": "डिजिटल पोर्टलों को एकीकृत करते समय 'छात्र और शिक्षक डेटा गोपनीयता' को कौन-सा नैतिक एवं विधिक सिद्धांत नियंत्रित करता है?",
       "options_english": [
         "Uploading student Aadhaar and bank details onto public WhatsApp groups",
-        "Protecting Aadhaar, bank details, medical/disability records, and phone numbers via role-based access, consent, and India's Digital Personal Data Protection (DPDP) Act, 2023 principles—never posting raw PII publicly",
+        "Sharing portal passwords with unauthorized outsiders",
         "Selling student data to private coaching marketers",
-        "Sharing portal passwords with unauthorized outsiders"
+        "Protecting Aadhaar, bank details, medical/disability records, and phone numbers via role-based access, consent, and India's Digital Personal Data Protection (DPDP) Act, 2023 principles—never posting raw PII publicly"
       ],
       "options_hindi": [
         "छात्र आधार व बैंक विवरण सार्वजनिक व्हाट्सएप समूहों पर डालना",
-        "रोल-आधारित पहुँच, सहमति और भारत के डिजिटल व्यक्तिगत डेटा संरक्षण (DPDP) अधिनियम, 2023 के सिद्धांतों द्वारा आधार, बैंक विवरण, चिकित्सा/दिव्यांगता अभिलेखों की रक्षा करना—कभी कच्चा व्यक्तिगत डेटा सार्वजनिक न करना",
+        "अनधिकृत बाहरी लोगों के साथ पोर्टल पासवर्ड साझा करना",
         "निजी कोचिंग विक्रेताओं को छात्र डेटा बेचना",
-        "अनधिकृत बाहरी लोगों के साथ पोर्टल पासवर्ड साझा करना"
+        "रोल-आधारित पहुँच, सहमति और भारत के डिजिटल व्यक्तिगत डेटा संरक्षण (DPDP) अधिनियम, 2023 के सिद्धांतों द्वारा आधार, बैंक विवरण, चिकित्सा/दिव्यांगता अभिलेखों की रक्षा करना—कभी कच्चा व्यक्तिगत डेटा सार्वजनिक न करना"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Principals are data fiduciaries responsible for safeguarding sensitive personal information.",
       "explanation_hindi": "प्रधानाचार्य संवेदनशील व्यक्तिगत जानकारी की सुरक्षा के लिए उत्तरदायी डेटा न्यासी होते हैं।"
     },
@@ -1169,18 +1169,18 @@
       "question_english": "What is 'Confirmation Bias' in Principal decision-making, and how can data-driven protocols counter it?",
       "question_hindi": "प्रधानाचार्य के निर्णय-निर्माण में 'पुष्टिकरण पूर्वाग्रह' (Confirmation Bias) क्या है, और डेटा-आधारित प्रोटोकॉल इसे कैसे रोकते हैं?",
       "options_english": [
-        "Confirming decisions in writing",
-        "Confirming teacher attendance daily",
         "Seeking or interpreting evidence only to confirm one's pre-existing belief (e.g., assuming a section is weak)",
+        "Confirming teacher attendance daily",
+        "Confirming decisions in writing",
         "Listening to all sides objectively"
       ],
       "options_hindi": [
-        "निर्णयों की लिखित पुष्टि करना",
-        "प्रतिदिन शिक्षक उपस्थिति की पुष्टि करना",
         "केवल अपनी पूर्व-धारणा की पुष्टि करने वाले साक्ष्य खोजना या व्याख्या करना",
+        "प्रतिदिन शिक्षक उपस्थिति की पुष्टि करना",
+        "निर्णयों की लिखित पुष्टि करना",
         "निष्पक्ष रूप से सभी पक्षों को सुनना"
       ],
-      "correct_answer": "c",
+      "correct_answer": "a",
       "explanation_english": "Structured evidence protocols protect fairness in student placement, teacher evaluation, and discipline.",
       "explanation_hindi": "संरचित साक्ष्य प्रोटोकॉल छात्र आवंटन, शिक्षक मूल्यांकन और अनुशासन में निष्पक्षता की रक्षा करते हैं।"
     },
@@ -1229,8 +1229,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "राष्ट्रीय पेंशन प्रणाली (NPS) के अंतर्गत एक कर्मचारी 60 वर्ष की आयु में सेवा से बाहर हो जाता है। न्यूनतम प्रतिशत कितना होना चाहिए जो संचित पेंशन धन का उपयोग एक वार्षिकी खरीदने के लिए किया जाना चाहिए?",
       "options_hindi": [
-        "20%",
         "40%",
+        "20%",
         "60%",
         "100%"
       ],
@@ -1245,20 +1245,20 @@
       "language": "bilingual",
       "question_english": "An employee covered under the National Pension System (NPS) exits from service at the age of 60. What is the minimum percentage of the accumulated pension wealth that must be utilized to purchase an annuity?",
       "options_english": [
-        "20%",
         "40%",
+        "20%",
         "60%",
         "100%"
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "Upon reaching superannuation at age sixty, a subscriber under the National Pension System must utilize at least forty percent of accumulated pension wealth to purchase an annuity providing monthly pension. The remaining balance up to sixty percent can be withdrawn as a tax-free lump sum payment at exit time.",
-      "explanation_hindi": "सही उत्तर (b) है। जब कोई राष्ट्रीय पेंशन प्रणाली (NPS) के अंतर्गत 60 वर्ष की आयु में सेवानिवृत्त होता है, तो उसे संचित पेंशन धन का कम से कम चालीस प्रतिशत वार्षिकी खरीदने के लिए उपयोग करना चाहिए, जो मासिक पेंशन प्रदान करती है। शेष राशि, जो साठ प्रतिशत तक हो सकती है, उसे निकासी के समय कर-मुक्त एकमुश्त भुगतान के रूप में निकाला जा सकता है।",
+      "explanation_hindi": "सही उत्तर (a) है। जब कोई राष्ट्रीय पेंशन प्रणाली (NPS) के अंतर्गत 60 वर्ष की आयु में सेवानिवृत्त होता है, तो उसे संचित पेंशन धन का कम से कम चालीस प्रतिशत वार्षिकी खरीदने के लिए उपयोग करना चाहिए, जो मासिक पेंशन प्रदान करती है। शेष राशि, जो साठ प्रतिशत तक हो सकती है, उसे निकासी के समय कर-मुक्त एकमुश्त भुगतान के रूप में निकाला जा सकता है।",
       "topic": "Delhi Government School Admission Guidelines",
       "difficulty": "medium",
       "key_facts": [
         "राष्ट्रीय पेंशन प्रणाली (NPS) के अंतर्गत 40% का उपयोग अनिवार्य है",
         "सेवानिवृत्ति पर वार्षिकी खरीदने की आवश्यकता",
-        "Printed answer key: (B) 40%"
+        "Printed answer key: (A) 40%"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -1310,16 +1310,16 @@
       "options_english": [
         "Only persons holding a university Bachelor's degree",
         "Percentage of population who can speak English only",
-        "Percentage of population aged 7 years and above who can both read and write with understanding in any language",
-        "Percentage of total population including infants aged 0–2"
+        "Percentage of total population including infants aged 0–2",
+        "Percentage of population aged 7 years and above who can both read and write with understanding in any language"
       ],
       "options_hindi": [
         "केवल विश्वविद्यालय स्नातक डिग्री धारक व्यक्ति",
         "केवल अंग्रेजी बोलने वाली जनसंख्या का प्रतिशत",
-        "7 वर्ष और उससे अधिक आयु की जनसंख्या का वह प्रतिशत जो किसी भी भाषा को समझ के साथ पढ़ और लिख दोनों सकता है",
-        "0–2 वर्ष के शिशुओं सहित कुल जनसंख्या का प्रतिशत"
+        "0–2 वर्ष के शिशुओं सहित कुल जनसंख्या का प्रतिशत",
+        "7 वर्ष और उससे अधिक आयु की जनसंख्या का वह प्रतिशत जो किसी भी भाषा को समझ के साथ पढ़ और लिख दोनों सकता है"
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "Understanding the 7+ years definition (used since Census 1991; earlier 5+ years) vs ULLAS's 15+ years target group is a classic exam distinction.",
       "explanation_hindi": "7+ वर्ष की साक्षरता परिभाषा (1991 जनगणना से) बनाम ULLAS के 15+ वर्ष लक्ष्य समूह का अंतर परीक्षा में अक्सर पूछा जाता है।"
     },
@@ -1339,17 +1339,17 @@
       "question_hindi": "उ.प्र. में अशासकीय सहायता प्राप्त (Aided) माध्यमिक विद्यालयों के लिए 'प्रोजेक्ट अलंकार' में अवसंरचना वित्तपोषण सामान्यतः कैसे साझा किया जाता है?",
       "options_english": [
         "100% funded by foreign banks",
-        "Zero State contribution for aided schools",
         "State Government provides 75% grant and the School Management Committee contributes 25%",
+        "Zero State contribution for aided schools",
         "100% paid by students' pocket money"
       ],
       "options_hindi": [
         "100% विदेशी बैंकों द्वारा वित्तपोषित",
-        "सहायता प्राप्त स्कूलों के लिए शून्य राज्य योगदान",
         "राज्य सरकार 75% अनुदान देती है और विद्यालय प्रबंध समिति 25% अंशदान करती है",
+        "सहायता प्राप्त स्कूलों के लिए शून्य राज्य योगदान",
         "100% छात्रों के जेबखर्च से"
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "The 75:25 State-Management partnership incentivizes aided school managements to upgrade classrooms, labs, and sanitation.",
       "explanation_hindi": "75:25 राज्य-प्रबंध तंत्र साझेदारी सहायता प्राप्त विद्यालय प्रबंधनों को कक्षाओं, प्रयोगशालाओं और स्वच्छता के उन्नयन हेतु प्रोत्साहित करती है।"
     },
@@ -1358,8 +1358,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "एक प्रधानाचार्य को पता चलता है कि एक नए नियुक्त\nPGT ने अपनी पूर्व नौकरी और बर्खास्तगी के इतिहास का\nउल्लेख नहीं किया है। प्रधानाचार्य अनुशासनात्मक\nकार्रवाई शुरू करने का निर्णय लेते हैं। अनुशासनात्मक\nप्रक्रिया का कौन सा चरण कानूनी रूप से पहले आना चाहिए?",
       "options_hindi": [
-        "एक छोटे प्रशासनिक दंड का औपचारिक प्रवर्तन",
         "आरोपों के लेखों का निर्माण और सेवा",
+        "एक छोटे प्रशासनिक दंड का औपचारिक प्रवर्तन",
         "एक नामित जांच अधिकारी की नियुक्ति",
         "बर्खास्तगी के लिए कारण बताओ नोटिस जारी करना"
       ],
@@ -1374,20 +1374,20 @@
       "language": "bilingual",
       "question_english": "A Principal discovers that a newly appointed PGT has not disclosed their prior employment and termination history. The Principal decides to initiate disciplinary proceedings. Which stage of the disciplinary process should legally come first?",
       "options_english": [
-        "Formal imposition of a minor administrative penalty",
         "Framing and serving of articles of charge",
+        "Formal imposition of a minor administrative penalty",
         "Appointment of a designated Inquiry Officer",
         "Issuing a show-cause notice for dismissal"
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "Disciplinary proceedings for major penalties under Rule 14 of CCS (CCA) Rules follow a strict sequence. The process begins with framing and delivering the charge sheet. The charged officer submits a written statement of defence. If charges are denied, an Inquiry Officer is appointed. Finally, the Disciplinary Authority considers the inquiry report.",
-      "explanation_hindi": "सही उत्तर (b) है। अनुशासनात्मक प्रक्रियाएँ CCS (CCA) नियमों के तहत प्रमुख दंडों के लिए नियम 14 के तहत एक सख्त अनुक्रम का पालन करती हैं। प्रक्रिया आरोप पत्र के निर्माण और वितरण से शुरू होती है। आरोपित अधिकारी एक लिखित बचाव प्रस्तुत करता है। यदि आरोपों का खंडन किया जाता है, तो एक जांच अधिकारी की नियुक्ति की जाती है। अंततः, अनुशासनात्मक प्राधिकरण जांच रिपोर्ट पर विचार करता है।",
+      "explanation_hindi": "सही उत्तर (a) है। अनुशासनात्मक प्रक्रियाएँ CCS (CCA) नियमों के तहत प्रमुख दंडों के लिए नियम 14 के तहत एक सख्त अनुक्रम का पालन करती हैं। प्रक्रिया आरोप पत्र के निर्माण और वितरण से शुरू होती है। आरोपित अधिकारी एक लिखित बचाव प्रस्तुत करता है। यदि आरोपों का खंडन किया जाता है, तो एक जांच अधिकारी की नियुक्ति की जाती है। अंततः, अनुशासनात्मक प्राधिकरण जांच रिपोर्ट पर विचार करता है।",
       "topic": "DoE Directorate of Education Delhi Circulars and Guidelines",
       "difficulty": "medium",
       "key_facts": [
         "CCS (CCA) Rules, Rule 14 outlines the disciplinary process.",
         "The first step is framing and serving articles of charge.",
-        "Printed answer key: (B) Framing and serving of articles of charge"
+        "Printed answer key: (A) Framing and serving of articles of charge"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -1408,16 +1408,16 @@
       "options_english": [
         "Leaving school taps running overnight",
         "Wasting drinking water for fun",
-        "Filling rainwater pits with plastic",
-        "Monitoring tap leaks, greywater reuse for school gardens, rooftop rainwater harvesting pits, and educating families on groundwater recharge"
+        "Monitoring tap leaks, greywater reuse for school gardens, rooftop rainwater harvesting pits, and educating families on groundwater recharge",
+        "Filling rainwater pits with plastic"
       ],
       "options_hindi": [
         "रात भर स्कूल के नल खुले छोड़ना",
         "मजे के लिए पेयजल बर्बाद करना",
-        "वर्षा जल गड्ढों को प्लास्टिक से भरना",
-        "नल रिसाव की निगरानी, विद्यालय बगीचों हेतु ग्रे-वॉटर पुनर्चक्रण, छत वर्षा जल संचयन गड्ढे और भूजल पुनर्भरण पर परिवारों को जागरूक करना"
+        "नल रिसाव की निगरानी, विद्यालय बगीचों हेतु ग्रे-वॉटर पुनर्चक्रण, छत वर्षा जल संचयन गड्ढे और भूजल पुनर्भरण पर परिवारों को जागरूक करना",
+        "वर्षा जल गड्ढों को प्लास्टिक से भरना"
       ],
-      "correct_answer": "d",
+      "correct_answer": "c",
       "explanation_english": "Water-wise schools become community models in water-stressed districts.",
       "explanation_hindi": "जल-संवेदनशील विद्यालय जल-संकट वाले जिलों में सामुदायिक आदर्श बनते हैं।"
     },
@@ -1438,16 +1438,16 @@
       "options_english": [
         "Indian Independence Act, 1947",
         "Indian Councils Act, 1909",
-        "Government of India Act, 1935",
-        "Charter Act, 1813"
+        "Charter Act, 1813",
+        "Government of India Act, 1935"
       ],
       "options_hindi": [
         "भारतीय स्वतंत्रता अधिनियम, 1947",
         "भारतीय परिषद अधिनियम, 1909",
-        "भारत शासन अधिनियम, 1935",
-        "चार्टर अधिनियम, 1813"
+        "चार्टर अधिनियम, 1813",
+        "भारत शासन अधिनियम, 1935"
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "The Government of India Act, 1935 replaced provincial Dyarchy with Provincial Autonomy (implemented 1937), while CABE was revived in 1935.",
       "explanation_hindi": "भारत शासन अधिनियम, 1935 ने प्रांतीय द्वैध शासन समाप्त कर प्रांतीय स्वायत्तता (1937) लागू की और 1935 में CABE पुनर्जीवित हुआ।"
     },
@@ -1456,10 +1456,10 @@
       "created_at": "2026-10-26T00:00:00.000+00:00",
       "question_hindi": "निम्नलिखित परिदृश्य को पढ़ें और उसके बाद के प्रश्न का उत्तर दें:\n    एक शिक्षक कक्षा के निरंतर और समग्र मूल्यांकन\n    अंक की गणना में एक महत्वपूर्ण त्रुटि करता है। प्रधान\n    शिक्षक को बुलाते हैं, गलती को बताते हैं, प्रणालीगत\n    प्रभाव को समझाते हैं, और शिक्षक से पूछते हैं कि वे\n    भविष्य में इसे सहयोगात्मक रूप से कैसे रोक सकते हैं,\n    बजाय इसके कि उन्हें सार्वजनिक रूप से अपमानित किया जाए।\n    यह दृष्टिकोण एक उदाहरण है:",
       "options_hindi": [
-        "भावनात्मक विनियमन और रचनात्मक प्रतिक्रिया",
+        "निष्क्रिय परिवर्तनकारी संघर्ष से बचाव",
         "संविधानिक निवारक संस्थागत निरीक्षण",
         "पूर्ण प्रशासनिक जिम्मेदारी का परित्याग",
-        "निष्क्रिय परिवर्तनकारी संघर्ष से बचाव"
+        "भावनात्मक विनियमन और रचनात्मक प्रतिक्रिया"
       ],
       "option_labels": [
         "A",
@@ -1472,18 +1472,18 @@
       "language": "bilingual",
       "question_english": "Read the following scenario and answer the question that follows:\n    A teacher makes a significant error in calculating the continuous and comprehensive evaluation marks of a class. The Principal calls the teacher, points out the mistake, explains the systemic impact, and asks the teacher how they can collaboratively prevent this in the future, rather than publicly humiliating them.\n    This approach is an example of:",
       "options_english": [
-        "Emotional regulation and constructive feedback",
+        "Passive transformational conflict avoidance",
         "Systematic preventive institutional inspection",
         "Complete administrative abdication of responsibility",
-        "Passive transformational conflict avoidance"
+        "Emotional regulation and constructive feedback"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Addressing administrative errors calmly and seeking collaborative solutions illustrates emotional regulation and constructive feedback. Rather than publicly reprimanding the teacher, the principal manages personal frustration, explains the error’s systemic impact, and engages the teacher in supportive problem-solving, preserving self-esteem while reinforcing accountability and institutional accuracy.",
-      "explanation_hindi": "सही उत्तर (a) है। प्रशासनिक त्रुटियों को शांतिपूर्ण ढंग से संबोधित करना और सहयोगात्मक समाधान की तलाश करना भावनात्मक विनियमन और रचनात्मक प्रतिक्रिया को दर्शाता है। शिक्षक को सार्वजनिक रूप से reprimanding करने के बजाय, प्रधान व्यक्तिगत निराशा को प्रबंधित करता है, त्रुटि के प्रणालीगत प्रभाव को समझाता है, और शिक्षक को सहायक समस्या-समाधान में संलग्न करता है, आत्म-सम्मान को बनाए रखते हुए जिम्मेदारी और संस्थागत सटीकता को मजबूत करता है।",
+      "explanation_hindi": "सही उत्तर (d) है। प्रशासनिक त्रुटियों को शांतिपूर्ण ढंग से संबोधित करना और सहयोगात्मक समाधान की तलाश करना भावनात्मक विनियमन और रचनात्मक प्रतिक्रिया को दर्शाता है। शिक्षक को सार्वजनिक रूप से reprimanding करने के बजाय, प्रधान व्यक्तिगत निराशा को प्रबंधित करता है, त्रुटि के प्रणालीगत प्रभाव को समझाता है, और शिक्षक को सहायक समस्या-समाधान में संलग्न करता है, आत्म-सम्मान को बनाए रखते हुए जिम्मेदारी और संस्थागत सटीकता को मजबूत करता है।",
       "topic": "Emotional Intelligence",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (A) Emotional regulation and constructive feedback",
+        "Printed answer key: (D) Emotional regulation and constructive feedback",
         "Answer explanation extracted from supplied reference material: Addressing administrative errors calmly and seeking collaborative solutions illustrates emotional regulation and constructive feedback."
       ],
       "ai_processed": true,
@@ -1492,11 +1492,11 @@
     {
       "id": "936b76e8-8c86-4828-af4c-418aaa52eaf3",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "70. भारत में आर्द्रभूमि संरक्षण नियमों के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. आर्द्रभूमियों (संरक्षण और प्रबंधन) नियम, 2017 ने 2010 के नियमों को प्रतिस्थापित किया। \nB. राज्य आर्द्रभूमि प्राधिकरणों का गठन संबंधित राज्यों में आर्द्रभूमियों की पहचान और प्रबंधन के लिए किया गया। \nC. इन नियमों के तहत आर्द्रभूमि भूमि का गैर-आर्द्रभूमि उपयोग के लिए रूपांतरण सख्ती से निषिद्ध है। \nD. नदी चैनल और धान के खेतों को 2017 के नियमों के तहत संरक्षित आर्द्रभूमियों की परिभाषा में स्पष्ट रूप से शामिल किया गया है। \nउपरोक्त में से कौन से कथन सही हैं?",
+      "question_hindi": "भारत में आर्द्रभूमि संरक्षण नियमों के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. आर्द्रभूमियों (संरक्षण और प्रबंधन) नियम, 2017 ने 2010 के नियमों को प्रतिस्थापित किया। \nB. राज्य आर्द्रभूमि प्राधिकरणों का गठन संबंधित राज्यों में आर्द्रभूमियों की पहचान और प्रबंधन के लिए किया गया। \nC. इन नियमों के तहत आर्द्रभूमि भूमि का गैर-आर्द्रभूमि उपयोग के लिए रूपांतरण सख्ती से निषिद्ध है। \nD. नदी चैनल और धान के खेतों को 2017 के नियमों के तहत संरक्षित आर्द्रभूमियों की परिभाषा में स्पष्ट रूप से शामिल किया गया है। \nउपरोक्त में से कौन से कथन सही हैं?",
       "options_hindi": [
-        "A, B और C",
-        "B, C और D",
         "A और D केवल",
+        "B, C और D",
+        "A, B और C",
         "A, B, C और"
       ],
       "option_labels": [
@@ -1508,20 +1508,20 @@
       "source": "AI-generated from supplied reference material; Environment and Ecology of India",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "70. Consider the following statements regarding the Wetland Conservation Rules in India:\nA. The Wetlands (Conservation and Management) Rules, 2017 replaced the 2010 rules.\nB. State Wetland Authorities were constituted to identify and manage wetlands in respective states.\nC. The conversion of wetland land for non-wetland uses is strictly prohibited under these rules.\nD. River channels and paddy fields are explicitly included under the definition of protected wetlands under the 2017 rules.\nWhich of the statements given above are correct?",
+      "question_english": "Consider the following statements regarding the Wetland Conservation Rules in India:\nA. The Wetlands (Conservation and Management) Rules, 2017 replaced the 2010 rules.\nB. State Wetland Authorities were constituted to identify and manage wetlands in respective states.\nC. The conversion of wetland land for non-wetland uses is strictly prohibited under these rules.\nD. River channels and paddy fields are explicitly included under the definition of protected wetlands under the 2017 rules.\nWhich of the statements given above are correct?",
       "options_english": [
-        "A, B and C",
-        "B, C and D",
         "A and D only",
+        "B, C and D",
+        "A, B and C",
         "A, B, C and"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "The Wetlands (Conservation and Management) Rules 2017 replaced the earlier 2010 framework, mandating State Wetland Authorities to identify and manage wetlands in respective states. The 2017 rules strictly prohibit land conversion for non-wetland uses. However, river channels, paddy fields, artificial aquaculture ponds, and salt pans are explicitly excluded from protected wetlands under the statutory 2017 rules definition.",
-      "explanation_hindi": "सही उत्तर (a) है। आर्द्रभूमियों (संरक्षण और प्रबंधन) नियम 2017 ने पूर्व के 2010 ढांचे को प्रतिस्थापित किया, जिसमें संबंधित राज्यों में आर्द्रभूमियों की पहचान और प्रबंधन के लिए राज्य आर्द्रभूमि प्राधिकरणों का गठन किया गया। 2017 के नियम गैर-आर्द्रभूमि उपयोग के लिए भूमि रूपांतरण को सख्ती से निषिद्ध करते हैं। हालाँकि, नदी चैनल, धान के खेत, कृत्रिम एक्वाकल्चर तालाब और नमक के खेतों को 2017 के नियमों की वैधानिक परिभाषा के तहत संरक्षित आर्द्रभूमियों से स्पष्ट रूप से बाहर रखा गया है।",
+      "explanation_hindi": "सही उत्तर (c) है। आर्द्रभूमियों (संरक्षण और प्रबंधन) नियम 2017 ने पूर्व के 2010 ढांचे को प्रतिस्थापित किया, जिसमें संबंधित राज्यों में आर्द्रभूमियों की पहचान और प्रबंधन के लिए राज्य आर्द्रभूमि प्राधिकरणों का गठन किया गया। 2017 के नियम गैर-आर्द्रभूमि उपयोग के लिए भूमि रूपांतरण को सख्ती से निषिद्ध करते हैं। हालाँकि, नदी चैनल, धान के खेत, कृत्रिम एक्वाकल्चर तालाब और नमक के खेतों को 2017 के नियमों की वैधानिक परिभाषा के तहत संरक्षित आर्द्रभूमियों से स्पष्ट रूप से बाहर रखा गया है।",
       "topic": "Environment and Ecology of India",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (A) A, B and C",
+        "Printed answer key: (C) A, B and C",
         "Answer explanation extracted from supplied reference material: The Wetlands (Conservation and Management) Rules 2017 replaced the earlier 2010 framework, mandating State Wetland Authorities to identify and manage wetlands in respective states."
       ],
       "ai_processed": true,
@@ -1533,8 +1533,8 @@
       "question_hindi": "नैतिक सिद्धांतों और उनके प्रशासनिक अनुप्रयोग के संदर्भ में\n      गलत जोड़ी की पहचान करें:",
       "options_hindi": [
         "स्वायत्तता – एक शिक्षक के पेशेवर निर्णय का सम्मान करना\n          शिक्षण विधियों का चयन करते समय",
-        "निष्ठा – स्कूल समुदाय के प्रति किए गए वादों और\n          प्रतिबद्धताओं का सम्मान करना",
         "सत्यनिष्ठा – नामांकन डेटा को गलत तरीके से प्रस्तुत करना\n          उच्च अनुदान प्राप्त करने के लिए",
+        "निष्ठा – स्कूल समुदाय के प्रति किए गए वादों और\n          प्रतिबद्धताओं का सम्मान करना",
         "कल्याण – कमजोर छात्रों के लिए एक मुफ्त सुधारात्मक\n          कोचिंग कार्यक्रम लागू करना"
       ],
       "option_labels": [
@@ -1549,17 +1549,17 @@
       "question_english": "Identify the incorrect pair regarding ethical\n      principles and their administrative application:",
       "options_english": [
         "Autonomy – Respecting a teacher’s professional judgment in selecting pedagogical methods",
-        "Fidelity – Honoring commitments and promises made to the school community",
         "Veracity – Falsifying enrollment data to secure higher grant-in-aid",
+        "Fidelity – Honoring commitments and promises made to the school community",
         "Beneficence – Implementing a free remedial coaching program for weaker students"
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "Veracity represents the ethical commitment\n      to truthfulness, honesty, and non-deception in\n      all administrative activities and disclosures.\n      Falsifying official documentation, such as school\n      enrollment statistics to illegitimately obtain\n      additional financial grants, directly violates\n      veracity. Such fraudulent behavior constitutes\n      illegal administrative misconduct, breaching\n      institutional trust and violating statutory\n      government financial regulations completely.",
-      "explanation_hindi": "सही उत्तर (c) है। सत्यनिष्ठा का अर्थ है सभी प्रशासनिक\n      गतिविधियों और खुलासों में सत्यता, ईमानदारी और धोखाधड़ी\n      से बचने की नैतिक प्रतिबद्धता। जैसे कि स्कूल नामांकन\n      आंकड़ों को गलत तरीके से प्रस्तुत करना ताकि अतिरिक्त\n      वित्तीय अनुदान प्राप्त किया जा सके, यह सत्यनिष्ठा का\n      सीधा उल्लंघन है। ऐसा धोखाधड़ी व्यवहार अवैध प्रशासनिक\n      misconduct का गठन करता है, जो संस्थागत विश्वास का\n      उल्लंघन करता है और सरकारी वित्तीय नियमों का पूरी तरह से\n      उल्लंघन करता है।",
+      "explanation_hindi": "सही उत्तर (b) है। सत्यनिष्ठा का अर्थ है सभी प्रशासनिक\n      गतिविधियों और खुलासों में सत्यता, ईमानदारी और धोखाधड़ी\n      से बचने की नैतिक प्रतिबद्धता। जैसे कि स्कूल नामांकन\n      आंकड़ों को गलत तरीके से प्रस्तुत करना ताकि अतिरिक्त\n      वित्तीय अनुदान प्राप्त किया जा सके, यह सत्यनिष्ठा का\n      सीधा उल्लंघन है। ऐसा धोखाधड़ी व्यवहार अवैध प्रशासनिक\n      misconduct का गठन करता है, जो संस्थागत विश्वास का\n      उल्लंघन करता है और सरकारी वित्तीय नियमों का पूरी तरह से\n      उल्लंघन करता है।",
       "topic": "Ethics in School Management",
       "difficulty": "hard",
       "key_facts": [
-        "Printed answer key: (C) Veracity – Falsifying enrollment data to",
+        "Printed answer key: (B) Veracity – Falsifying enrollment data to",
         "Answer explanation extracted from supplied reference material: Veracity represents the ethical commitment to truthfulness, honesty, and non-deception in all administrative activities and disclosures."
       ],
       "ai_processed": true,
@@ -1580,28 +1580,28 @@
       "question_hindi": "शैक्षिक वित्त में 'वाउचिंग एवं सत्यापन' (Vouching & Verification) का क्या अर्थ है?",
       "options_english": [
         "Destroying bills after payment",
-        "Accepting verbal promises",
         "Checking every payment entry in the Cash Book against an original stamped/signed receipt, invoice, sanction order, and Stock Register entry",
+        "Accepting verbal promises",
         "Guessing expenses at year-end"
       ],
       "options_hindi": [
         "भुगतान के बाद बिल नष्ट करना",
-        "मौखिक वादे स्वीकार करना",
         "रोकड़ बही में प्रत्येक भुगतान प्रविष्टि का मूल मुहरबंद/हस्ताक्षरित रसीद, चालान, स्वीकृति आदेश और स्टॉक पंजिका प्रविष्टि से मिलान करना",
+        "मौखिक वादे स्वीकार करना",
         "वर्ष के अंत में व्यय का अनुमान लगाना"
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "No voucher, no payment—this is the bedrock of public accounting.",
       "explanation_hindi": "बिना वाउचर कोई भुगतान नहीं—यह सार्वजनिक लेखांकन की आधारशिला है।"
     },
     {
       "id": "252c4447-8689-4ba4-89e1-e7f31350cf2e",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "88. सूची I को सूची II के साथ मिलाएं।\nसूची I: (INC वार्षिक सत्र)\nP. 1885 बंबई सत्र\nQ. 1906 कोलकाता सत्र\nR. 1924 बेलगाम सत्र\nS. 1929 लाहौर सत्र\n\nसूची II:\nI. वुमेश चंद्र बनर्जी द्वारा अध्यक्षता\nII. स्वराज को राष्ट्रीय लक्ष्य के रूप में घोषित किया गया\nIII. महात्मा गांधी द्वारा अध्यक्षता\nIV. पूर्ण स्वराज अपनाया गया",
+      "question_hindi": "सूची I को सूची II के साथ मिलाएं।\nसूची I: (INC वार्षिक सत्र)\nP. 1885 बंबई सत्र\nQ. 1906 कोलकाता सत्र\nR. 1924 बेलगाम सत्र\nS. 1929 लाहौर सत्र\n\nसूची II:\nI. वुमेश चंद्र बनर्जी द्वारा अध्यक्षता\nII. स्वराज को राष्ट्रीय लक्ष्य के रूप में घोषित किया गया\nIII. महात्मा गांधी द्वारा अध्यक्षता\nIV. पूर्ण स्वराज अपनाया गया",
       "options_hindi": [
-        "P-I, Q-II, R-III, S-IV",
-        "P-IV, Q-II, R-I, S-III",
         "P-II, Q-III, R-IV, S-I",
+        "P-IV, Q-II, R-I, S-III",
+        "P-I, Q-II, R-III, S-IV",
         "P-III, Q-I, R-II, S-IV"
       ],
       "option_labels": [
@@ -1613,20 +1613,20 @@
       "source": "AI-generated from supplied reference material; Freedom Struggle",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "88. Match List I with List II.\nList I: (INC Annual Session)\nP. 1885 Bombay Session\nQ. 1906 Calcutta Session\nR. 1924 Belgaum Session\nS. 1929 Lahore Session\n\nList II:\nI. Presided by Womesh Chandra Bonnerjee\nII. Swaraj declared as the national goal\nIII. Presided by Mahatma Gandhi\nIV. Poorna Swaraj adopted",
+      "question_english": "Match List I with List II.\nList I: (INC Annual Session)\nP. 1885 Bombay Session\nQ. 1906 Calcutta Session\nR. 1924 Belgaum Session\nS. 1929 Lahore Session\n\nList II:\nI. Presided by Womesh Chandra Bonnerjee\nII. Swaraj declared as the national goal\nIII. Presided by Mahatma Gandhi\nIV. Poorna Swaraj adopted",
       "options_english": [
-        "P-I, Q-II, R-III, S-IV",
-        "P-IV, Q-II, R-I, S-III",
         "P-II, Q-III, R-IV, S-I",
+        "P-IV, Q-II, R-I, S-III",
+        "P-I, Q-II, R-III, S-IV",
         "P-III, Q-I, R-II, S-IV"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "The correct matches are as follows: P-I refers to the 1885 Bombay Session, which was presided over by Womesh Chandra Bonnerjee. Q-II corresponds to the 1906 Calcutta Session, chaired by Dadabhai Naoroji, where Swaraj was declared as the national goal. R-III is the 1924 Belgaum Session, presided over by Mahatma Gandhi, marking his only term as Congress President. Finally, S-IV refers to the 1929 Lahore Session, where Jawaharlal Nehru presided and Poorna Swaraj was adopted.",
       "explanation_hindi": "सही मिलान इस प्रकार हैं: P-I 1885 बंबई सत्र को संदर्भित करता है, जिसकी अध्यक्षता वुमेश चंद्र बनर्जी ने की थी। Q-II 1906 कोलकाता सत्र से संबंधित है, जिसकी अध्यक्षता दादाभाई नौरोजी ने की थी, जहाँ स्वराज को राष्ट्रीय लक्ष्य के रूप में घोषित किया गया था। R-III 1924 बेलगाम सत्र है, जिसकी अध्यक्षता महात्मा गांधी ने की थी, जो कांग्रेस अध्यक्ष के रूप में उनका एकमात्र कार्यकाल था। अंततः, S-IV 1929 लाहौर सत्र को संदर्भित करता है, जहाँ जवाहरलाल नेहरू ने अध्यक्षता की और पूर्ण स्वराज अपनाया गया।",
       "topic": "Freedom Struggle",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (A) P-IV, Q-II, R-I, S-III",
+        "Printed answer key: (C) P-IV, Q-II, R-I, S-III",
         "Answer explanation extracted from supplied reference material: Womesh Chandra Bonnerjee presided over the inaugural 1885 Bombay Session of Congress. Dadabhai Naoroji chaired the 1906 Calcutta Session, where Swaraj was first declared as the national goal. Mahatma Gandhi presided over the 1924 Belgaum Session, his only time as Congress President. Jawaharlal Nehru presided over the 1929 Lahore Session, where Poorna Swaraj was officially adopted by delegates."
       ],
       "ai_processed": true,
@@ -1724,18 +1724,18 @@
       "question_english": "In Gandhi's educational philosophy, what is the relationship between 'Ultimate Aim' and 'Immediate Aim' of education?",
       "question_hindi": "गांधीजी के शैक्षिक दर्शन में शिक्षा के 'अंतिम उद्देश्य' और 'तात्कालिक उद्देश्य' के बीच क्या संबंध है?",
       "options_english": [
-        "Both aims mean accumulating maximum wealth",
-        "Gandhi denied any spiritual aim",
         "Ultimate aim = Self-realization / Truth & Ahimsa (spiritual liberation)",
+        "Gandhi denied any spiritual aim",
+        "Both aims mean accumulating maximum wealth",
         "Ultimate aim = getting an ICS job; Immediate aim = learning Latin"
       ],
       "options_hindi": [
-        "दोनों का अर्थ अधिकतम धन संचय है",
-        "गांधीजी ने किसी आध्यात्मिक उद्देश्य से इनकार किया",
         "अंतिम उद्देश्य = आत्म-साक्षात्कार / सत्य व अहिंसा",
+        "गांधीजी ने किसी आध्यात्मिक उद्देश्य से इनकार किया",
+        "दोनों का अर्थ अधिकतम धन संचय है",
         "अंतिम उद्देश्य = ICS नौकरी; तात्कालिक उद्देश्य = लैटिन सीखना"
       ],
-      "correct_answer": "c",
+      "correct_answer": "a",
       "explanation_english": "Philosophically an Idealist-Naturalist-Pragmatist synthesis, Gandhi placed Truth/Self-realization at the summit while grounding daily schooling in vocational self-reliance and character.",
       "explanation_hindi": "आदर्शवाद, प्रकृतिवाद और प्रयोजनवाद के समन्वय के रूप में गांधीजी ने सत्य/आत्म-साक्षात्कार को सर्वोच्च और चरित्र व स्वावलंबन को तात्कालिक लक्ष्य माना।"
     },
@@ -1755,16 +1755,16 @@
       "options_english": [
         "Oral interview of vendor without financial bid",
         "Selection of highest-priced bidder automatically",
-        "Least Cost System (LCS) or Quality and Cost Based Selection (QCBS) as specified in the bid document",
-        "Lottery draw without technical qualification"
+        "Lottery draw without technical qualification",
+        "Least Cost System (LCS) or Quality and Cost Based Selection (QCBS) as specified in the bid document"
       ],
       "options_hindi": [
         "वित्तीय बोली के बिना विक्रेता का मौखिक साक्षात्कार",
         "सबसे अधिक कीमत वाले बोलीदाता का स्वतः चयन",
-        "बिड दस्तावेज में निर्दिष्ट न्यूनतम लागत प्रणाली (LCS) या गुणवत्ता एवं लागत आधारित चयन (QCBS)",
-        "तकनीकी योग्यता के बिना लॉटरी ड्रा"
+        "तकनीकी योग्यता के बिना लॉटरी ड्रा",
+        "बिड दस्तावेज में निर्दिष्ट न्यूनतम लागत प्रणाली (LCS) या गुणवत्ता एवं लागत आधारित चयन (QCBS)"
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "GeM supports both Least Cost System (L1 among technically qualified bidders) and Quality and Cost Based Selection (QCBS) for complex services and consultancy contracts.",
       "explanation_hindi": "GeM जटिल सेवाओं और परामर्श अनुबंधों के लिए न्यूनतम लागत प्रणाली (LCS) तथा गुणवत्ता एवं लागत आधारित चयन (QCBS) दोनों का समर्थन करता है।"
     },
@@ -1810,11 +1810,11 @@
     {
       "id": "e5cd5514-419f-469b-9f4b-80a2f4e2f058",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "45. राज्य सूचना आयोग (SIC) के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. राज्य मुख्य सूचना आयुक्त और राज्य सूचना आयुक्तों की नियुक्ति राज्यपाल द्वारा की जाती है। \nB. नियुक्ति एक समिति की सिफारिश पर की जाती है जिसमें मुख्यमंत्री, विधानसभा में विपक्ष के नेता, और मुख्यमंत्री द्वारा नामित एक कैबिनेट मंत्री शामिल होते हैं। \nC. राज्य सूचना आयोग सूचना का अधिकार अधिनियम के तहत किसी भी मामले की जांच करते समय सिविल कोर्ट के अधिकार रखता है। \nD. राज्य मुख्य सूचना आयुक्त को उसी पद पर पुनर्नियुक्ति के लिए पात्र माना जाता है। \nउपरोक्त में से कौन से कथन सही हैं?",
+      "question_hindi": "राज्य सूचना आयोग (SIC) के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. राज्य मुख्य सूचना आयुक्त और राज्य सूचना आयुक्तों की नियुक्ति राज्यपाल द्वारा की जाती है। \nB. नियुक्ति एक समिति की सिफारिश पर की जाती है जिसमें मुख्यमंत्री, विधानसभा में विपक्ष के नेता, और मुख्यमंत्री द्वारा नामित एक कैबिनेट मंत्री शामिल होते हैं। \nC. राज्य सूचना आयोग सूचना का अधिकार अधिनियम के तहत किसी भी मामले की जांच करते समय सिविल कोर्ट के अधिकार रखता है। \nD. राज्य मुख्य सूचना आयुक्त को उसी पद पर पुनर्नियुक्ति के लिए पात्र माना जाता है। \nउपरोक्त में से कौन से कथन सही हैं?",
       "options_hindi": [
         "केवल A और B",
-        "केवल A, B और C",
         "केवल B, C और D",
+        "केवल A, B और C",
         "A, B, C और"
       ],
       "option_labels": [
@@ -1826,20 +1826,20 @@
       "source": "AI-generated from supplied reference material; Governance Structure and Constitutional Bodies",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "45. Consider the following statements regarding the State Information Commission (SIC):\nA. The State Chief Information Commissioner and State Information Commissioners are appointed by the Governor.\nB. The appointment is made on the recommendation of a committee consisting of the Chief Minister, Leader of Opposition in the Legislative Assembly, and a Cabinet Minister nominated by the Chief Minister.\nC. The State Information Commission has the powers of a Civil Court while inquiring into any matter under the RTI Act.\nD. The State Chief Information Commissioner is eligible for reappointment to the same position.\nWhich of the statements given above are correct?",
+      "question_english": "Consider the following statements regarding the State Information Commission (SIC):\nA. The State Chief Information Commissioner and State Information Commissioners are appointed by the Governor.\nB. The appointment is made on the recommendation of a committee consisting of the Chief Minister, Leader of Opposition in the Legislative Assembly, and a Cabinet Minister nominated by the Chief Minister.\nC. The State Information Commission has the powers of a Civil Court while inquiring into any matter under the RTI Act.\nD. The State Chief Information Commissioner is eligible for reappointment to the same position.\nWhich of the statements given above are correct?",
       "options_english": [
         "A and B only",
-        "A, B and C only",
         "B, C and D only",
+        "A, B and C only",
         "A, B, C and"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "State Information Commissioners are appointed by the Governor on the recommendation of a committee comprising the Chief Minister, Leader of Opposition, and a nominated Cabinet Minister. The commission exercises civil court powers under Section 18. However, under Section 15(6) of the RTI Act, 2005, the State Chief Information Commissioner is not eligible for reappointment to the same office, rendering statement D incorrect and validating statements A, B, and C.",
-      "explanation_hindi": "सही उत्तर (b) है। राज्य सूचना आयुक्तों की नियुक्ति राज्यपाल द्वारा मुख्यमंत्री, विपक्ष के नेता और एक नामित कैबिनेट मंत्री की सिफारिश पर की जाती है। आयोग धारा 18 के तहत सिविल कोर्ट के अधिकारों का प्रयोग करता है। हालाँकि, सूचना का अधिकार अधिनियम, 2005 की धारा 15(6) के तहत, राज्य मुख्य सूचना आयुक्त को उसी पद पर पुनर्नियुक्ति के लिए पात्र नहीं माना जाता है, जिससे कथन D गलत हो जाता है और कथन A, B और C को सही ठहराता है।",
+      "explanation_hindi": "सही उत्तर (c) है। राज्य सूचना आयुक्तों की नियुक्ति राज्यपाल द्वारा मुख्यमंत्री, विपक्ष के नेता और एक नामित कैबिनेट मंत्री की सिफारिश पर की जाती है। आयोग धारा 18 के तहत सिविल कोर्ट के अधिकारों का प्रयोग करता है। हालाँकि, सूचना का अधिकार अधिनियम, 2005 की धारा 15(6) के तहत, राज्य मुख्य सूचना आयुक्त को उसी पद पर पुनर्नियुक्ति के लिए पात्र नहीं माना जाता है, जिससे कथन D गलत हो जाता है और कथन A, B और C को सही ठहराता है।",
       "topic": "Governance Structure and Constitutional Bodies",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (B) A, B and C only",
+        "Printed answer key: (C) A, B and C only",
         "Answer explanation extracted from supplied reference material: The commission exercises civil court powers under Section 18."
       ],
       "ai_processed": true,
@@ -1862,16 +1862,16 @@
       "options_english": [
         "Merging Dacca into Madras University",
         "Making Dacca an agricultural farm only",
-        "Establishing a new residential and teaching university at Dacca",
-        "Closing all schools in East Bengal"
+        "Closing all schools in East Bengal",
+        "Establishing a new residential and teaching university at Dacca"
       ],
       "options_hindi": [
         "ढाका को मद्रास विश्वविद्यालय में मिलाना",
         "ढाका को केवल कृषि फार्म बनाना",
-        "ढाका में एक नया आवासीय एवं शिक्षण विश्वविद्यालय स्थापित करना",
-        "पूर्वी बंगाल के सभी विद्यालय बंद करना"
+        "पूर्वी बंगाल के सभी विद्यालय बंद करना",
+        "ढाका में एक नया आवासीय एवं शिक्षण विश्वविद्यालय स्थापित करना"
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "First promised by Hardinge in 1912 after the annulment of Bengal Partition, Dacca University was formally backed in the 1913 Resolution and opened in 1921.",
       "explanation_hindi": "1912 में हार्डिंग द्वारा घोषित ढाका विश्वविद्यालय को 1913 प्रस्ताव में औपचारिक समर्थन मिला और यह 1921 में खुला।"
     },
@@ -1891,16 +1891,16 @@
       "options_english": [
         "Ignoring the error forever",
         "Asking a student to hack it",
-        "Creating a brand-new duplicate eHRMS ID",
-        "OTP-based password reset / Reporting Officer & District NIC/BSA/DIOS Establishment correction against verified original documents"
+        "OTP-based password reset / Reporting Officer & District NIC/BSA/DIOS Establishment correction against verified original documents",
+        "Creating a brand-new duplicate eHRMS ID"
       ],
       "options_hindi": [
         "त्रुटि को सदैव के लिए अनदेखा करना",
         "छात्र से हैक करने को कहना",
-        "बिल्कुल नई डुप्लीकेट eHRMS ID बनाना",
-        "OTP-आधारित पासवर्ड रीसेट / सत्यापित मूल दस्तावेजों के आधार पर रिपोर्टिंग अधिकारी व जिला स्थापना/DIOS/BSA द्वारा सुधार"
+        "OTP-आधारित पासवर्ड रीसेट / सत्यापित मूल दस्तावेजों के आधार पर रिपोर्टिंग अधिकारी व जिला स्थापना/DIOS/BSA द्वारा सुधार",
+        "बिल्कुल नई डुप्लीकेट eHRMS ID बनाना"
       ],
-      "correct_answer": "d",
+      "correct_answer": "c",
       "explanation_english": "Never create duplicate eHRMS IDs; always correct via Establishment Officer.",
       "explanation_hindi": "कभी भी डुप्लीकेट eHRMS ID न बनाएँ; सदैव स्थापना अधिकारी के माध्यम से सुधार कराएँ।"
     },
@@ -1919,25 +1919,25 @@
       "question_english": "What was the Hartog Committee's view on 'Compulsory Primary Education'?",
       "question_hindi": "'अनिवार्य प्राथमिक शिक्षा' पर हर्टोग समिति का क्या दृष्टिकोण था?",
       "options_english": [
-        "It made university education compulsory",
-        "It demanded immediate prison sentences for all parents across India in 1929",
         "It warned against hasty, nominal compulsion where schools lacked buildings/teachers",
+        "It demanded immediate prison sentences for all parents across India in 1929",
+        "It made university education compulsory",
         "It banned compulsory education forever"
       ],
       "options_hindi": [
-        "इसने विश्वविद्यालय शिक्षा को अनिवार्य बनाया",
-        "इसने 1929 में पूरे भारत में अभिभावकों को तुरंत जेल भेजने की माँग की",
         "इसने बिना भवन/शिक्षकों के जल्दबाज़ी में नाममात्र की अनिवार्यता के विरुद्ध चेतावनी दी",
+        "इसने 1929 में पूरे भारत में अभिभावकों को तुरंत जेल भेजने की माँग की",
+        "इसने विश्वविद्यालय शिक्षा को अनिवार्य बनाया",
         "इसने अनिवार्य शिक्षा सदा के लिए प्रतिबंधित की"
       ],
-      "correct_answer": "c",
+      "correct_answer": "a",
       "explanation_english": "Hartog's caution against premature compulsion contrasted sharply with nationalist demands for rapid universalization.",
       "explanation_hindi": "समयपूर्व अनिवार्यता के प्रति हर्टोग की सावधानी तीव्र सार्वभौमिकरण की राष्ट्रवादी माँग से बिल्कुल विपरीत थी।"
     },
     {
       "id": "55fb4eaf-20bd-4a44-b1d0-4fa36ab66e11",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "40. भक्त आंदोलन के संतों के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. कबीर ने निर्गुण भक्ति का प्रचार किया और\nसाधारण दोहों के माध्यम से हिंदू-मुस्लिम एकता पर जोर दिया।\nB. गुरु नानक ने जाति बाधाओं को समाप्त करने के लिए\n'लंगर' (सामुदायिक रसोई) की स्थापना की।\nC. चैतन्य महाप्रभु ने बंगाल में गौड़ीय\nवैष्णववाद और 'कीर्तन' का प्रचार किया।\nउपरोक्त में से कौन से कथन सही हैं?",
+      "question_hindi": "भक्त आंदोलन के संतों के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. कबीर ने निर्गुण भक्ति का प्रचार किया और\nसाधारण दोहों के माध्यम से हिंदू-मुस्लिम एकता पर जोर दिया।\nB. गुरु नानक ने जाति बाधाओं को समाप्त करने के लिए\n'लंगर' (सामुदायिक रसोई) की स्थापना की।\nC. चैतन्य महाप्रभु ने बंगाल में गौड़ीय\nवैष्णववाद और 'कीर्तन' का प्रचार किया।\nउपरोक्त में से कौन से कथन सही हैं?",
       "options_hindi": [
         "केवल A और B",
         "केवल B और C",
@@ -1953,7 +1953,7 @@
       "source": "AI-generated from supplied reference material; History of India",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "40. Consider the following statements regarding\nBhakti Movement saints:\nA. Kabir preached nirguna bhakti and\nemphasized Hindu-Muslim unity through\nsimple couplets (Dohas).\nB. Guru Nanak established the institution of\n‘Langar’ (community kitchen) to eradicate\ncaste barriers.\nC. Chaitanya Mahaprabhu popularized Gaudiya\nVaishnavism and ‘Kirtan’ in Bengal.\nWhich of the statements given above are correct?",
+      "question_english": "Consider the following statements regarding\nBhakti Movement saints:\nA. Kabir preached nirguna bhakti and\nemphasized Hindu-Muslim unity through\nsimple couplets (Dohas).\nB. Guru Nanak established the institution of\n‘Langar’ (community kitchen) to eradicate\ncaste barriers.\nC. Chaitanya Mahaprabhu popularized Gaudiya\nVaishnavism and ‘Kirtan’ in Bengal.\nWhich of the statements given above are correct?",
       "options_english": [
         "A and B only",
         "B and C only",
@@ -2028,17 +2028,17 @@
       "question_hindi": "वायसराय लॉर्ड रिपन ने भारतीय शिक्षा आयोग (हंटर आयोग) की नियुक्ति किस तिथि को की, और इसके अध्यक्ष कौन थे?",
       "options_english": [
         "19 July 1854; Sir Charles Wood",
-        "29 June 1966; D. S. Kothari",
+        "3 February 1882; Sir William Wilson Hunter",
         "14 September 1917; Michael Sadler",
-        "3 February 1882; Sir William Wilson Hunter"
+        "29 June 1966; D. S. Kothari"
       ],
       "options_hindi": [
         "19 जुलाई 1854; सर चार्ल्स वुड",
-        "29 जून 1966; डी. एस. कोठारी",
+        "3 फ़रवरी 1882; सर विलियम विल्सन हंटर",
         "14 सितंबर 1917; माइकल सैडलर",
-        "3 फ़रवरी 1882; सर विलियम विल्सन हंटर"
+        "29 जून 1966; डी. एस. कोठारी"
       ],
-      "correct_answer": "d",
+      "correct_answer": "b",
       "explanation_english": "Lord Ripon appointed the 20-member Commission (including 8 Indian members) on 3 February 1882 under W. W. Hunter; B. L. Rice was Secretary.",
       "explanation_hindi": "लॉर्ड रिपन ने 3 फ़रवरी 1882 को डब्ल्यू. डब्ल्यू. हंटर की अध्यक्षता में 20-सदस्यीय (8 भारतीय सदस्यों सहित) आयोग नियुक्त किया।"
     },
@@ -2056,18 +2056,18 @@
       "question_english": "Under Samagra Shiksha's ICT component, what must a Principal ensure for sustainable Computer Lab / Smart Class upkeep?",
       "question_hindi": "समग्र शिक्षा के ICT घटक के अंतर्गत कंप्यूटर लैब / स्मार्ट क्लास के स्थायी रखरखाव हेतु प्रधानाचार्य को क्या सुनिश्चित करना चाहिए?",
       "options_english": [
-        "Dust-free ventilated rooms, surge protection/UPS, antivirus & content filtering, functional internet, trained teacher roster, and regular student lab periods",
         "Allowing unauthorized gaming downloads",
+        "Dust-free ventilated rooms, surge protection/UPS, antivirus & content filtering, functional internet, trained teacher roster, and regular student lab periods",
         "Keeping zero power backup or surge protection",
         "Locking computers permanently to prevent dust"
       ],
       "options_hindi": [
-        "धूल-मुक्त हवादार कक्ष, सर्ज प्रोटेक्शन/UPS, एंटीवायरस व कंटेंट फ़िल्टरिंग, कार्यशील इंटरनेट, प्रशिक्षित शिक्षक रोस्टर और नियमित छात्र लैब कालांश",
         "अनधिकृत गेमिंग डाउनलोड की अनुमति देना",
+        "धूल-मुक्त हवादार कक्ष, सर्ज प्रोटेक्शन/UPS, एंटीवायरस व कंटेंट फ़िल्टरिंग, कार्यशील इंटरनेट, प्रशिक्षित शिक्षक रोस्टर और नियमित छात्र लैब कालांश",
         "कोई पावर बैकअप न रखना",
         "धूल से बचाने हेतु कंप्यूटर स्थायी रूप से बंद रखना"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Preventive maintenance and scheduled student access turn hardware into lasting learning capital.",
       "explanation_hindi": "निवारक रखरखाव और निर्धारित छात्र पहुँच हार्डवेयर को स्थायी अधिगम पूंजी में बदलते हैं।"
     },
@@ -2155,16 +2155,16 @@
       "options_english": [
         "Profit, Competition, and Exclusion",
         "Tuition, Ranking, and Fines",
-        "Military Combat, Weaponry, and Politics",
-        "Protection of Health & Life, Service to the Sick & Suffering, and International Friendship / Peace"
+        "Protection of Health & Life, Service to the Sick & Suffering, and International Friendship / Peace",
+        "Military Combat, Weaponry, and Politics"
       ],
       "options_hindi": [
         "लाभ, प्रतिस्पर्धा, और बहिष्करण",
         "ट्यूशन, रैंकिंग, और जुर्माना",
-        "सैन्य युद्ध, हथियार, और राजनीति",
-        "स्वास्थ्य एवं जीवन की रक्षा, बीमार एवं पीड़ितों की सेवा, और अंतर्राष्ट्रीय मित्रता / शांति"
+        "स्वास्थ्य एवं जीवन की रक्षा, बीमार एवं पीड़ितों की सेवा, और अंतर्राष्ट्रीय मित्रता / शांति",
+        "सैन्य युद्ध, हथियार, और राजनीति"
       ],
-      "correct_answer": "d",
+      "correct_answer": "c",
       "explanation_english": "JRC/YRC centres on Health & Hygiene, Humanitarian Service (first aid, blood donation, disaster relief), and Universal Friendship.",
       "explanation_hindi": "JRC/YRC स्वास्थ्य एवं स्वच्छता, मानवीय सेवा (प्राथमिक उपचार, रक्तदान, आपदा राहत) और विश्व बंधुत्व पर केंद्रित है।"
     },
@@ -2178,18 +2178,18 @@
       "question_english": "Consider the following statements about section 16-E:\n1. If the Committee of Management disagrees with the Selection Committee's recommendation for a Head of Institution, the matter is referred to the Regional Deputy Director of Education whose decision is final.\n2. For a teacher's post, such disagreement is referred to the Inspector whose decision is final.\n3. An appointment of a Head made in contravention of the Act may be cancelled by the Director after hearing him.\n4. An appointment of a teacher made in contravention of the Act may be cancelled by the Director after affording an opportunity of being heard.\nWhich of the statements given above are correct?",
       "question_hindi": "धारा 16-ङ के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. यदि प्रबन्ध समिति प्रधान पद हेतु चयन समिति की सिफारिश से सहमत न हो तो मामला क्षेत्रीय उप शिक्षा निदेशक को भेजा जाएगा, जिसका निर्णय अन्तिम होगा।\n2. अध्यापक पद के लिए ऐसी असहमति निरीक्षक को भेजी जाएगी, जिसका निर्णय अन्तिम होगा।\n3. अधिनियम के उल्लंघन में की गई प्रधान की नियुक्ति को निदेशक सुनवाई के बाद निरस्त कर सकता है।\n4. अधिनियम के उल्लंघन में की गई अध्यापक की नियुक्ति को निदेशक सुनवाई का अवसर देकर निरस्त कर सकता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
       "options_english": [
-        "1, 2 and 3 only",
         "1, 2 and 4 only",
+        "1, 2 and 3 only",
         "2, 3 and 4 only",
         "1, 3 and 4 only"
       ],
       "options_hindi": [
-        "केवल 1, 2 और 3",
         "केवल 1, 2 और 4",
+        "केवल 1, 2 और 3",
         "केवल 2, 3 और 4",
         "केवल 1, 3 और 4"
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "s.16-E(8) assigns disagreement to the RDDE (Head) and Inspector (teacher). s.16-E(10): for a Head, the STATE GOVERNMENT cancels; for a teacher, the DIRECTOR cancels, in each case after hearing. Statement 3 wrongly names the Director.",
       "explanation_hindi": "धारा 16-ङ(8): असहमति का निर्णय प्रधान के लिए क्षेत्रीय उप निदेशक व अध्यापक के लिए निरीक्षक करता है। धारा 16-ङ(10): प्रधान की नियुक्ति राज्य सरकार तथा अध्यापक की नियुक्ति निदेशक सुनवाई के बाद निरस्त करता है। कथन 3 में निदेशक का नाम गलत है।",
       "posMarks": 3,
@@ -2221,18 +2221,18 @@
       "question_english": "In J. Krishnamurti's educational philosophy, what is the true meaning of 'Freedom and Order'?",
       "question_hindi": "जे. कृष्णमूर्ति के शैक्षिक दर्शन में 'स्वतंत्रता और व्यवस्था' (Freedom and Order) का वास्तविक अर्थ क्या है?",
       "options_english": [
-        "True freedom is not doing whatever one pleases (chaos), nor is order imposed by external authority/fear",
         "Order can only come from corporal punishment",
+        "True freedom is not doing whatever one pleases (chaos), nor is order imposed by external authority/fear",
         "Freedom is only for teachers, not students",
         "Freedom means total anarchy with zero responsibility"
       ],
       "options_hindi": [
-        "सच्ची स्वतंत्रता मनमानी (अराजकता) नहीं है, न ही व्यवस्था बाह्य सत्ता/भय से थोपी जाती है",
         "व्यवस्था केवल शारीरिक दंड से ही आ सकती है",
+        "सच्ची स्वतंत्रता मनमानी (अराजकता) नहीं है, न ही व्यवस्था बाह्य सत्ता/भय से थोपी जाती है",
         "स्वतंत्रता केवल शिक्षकों के लिए है, छात्रों के लिए नहीं",
         "स्वतंत्रता का अर्थ शून्य उत्तरदायित्व वाली अराजकता है"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Authority, fear, and reward-punishment systems condition the mind into conformity rather than genuine intelligence.",
       "explanation_hindi": "सत्ता, भय और पुरस्कार-दंड प्रणाली मस्तिष्क को वास्तविक बुद्धिमत्ता के बजाय अनुरूपता (conformity) में ढालती है।"
     },
@@ -2292,17 +2292,17 @@
       "question_hindi": "सामाजिक व राष्ट्रीय एकता प्राप्त करने तथा शैक्षिक पृथक्करण समाप्त करने के लिए कोठारी आयोग ने कौन-सा ऐतिहासिक संस्थागत सुधार प्रस्तावित किया?",
       "options_english": [
         "Closing all public government schools",
-        "The Common School System",
         "Segregated schools based strictly on parental income",
+        "The Common School System",
         "Separate elite private schools exclusively for children of bureaucrats"
       ],
       "options_hindi": [
         "सभी सरकारी विद्यालयों को बंद करना",
-        "समान विद्यालय प्रणाली",
         "माता-पिता की आय के आधार पर पृथक विद्यालय",
+        "समान विद्यालय प्रणाली",
         "केवल नौकरशाहों के बच्चों के लिए पृथक विशिष्ट निजी विद्यालय"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "The Common School System with neighbourhood schools was aimed at bridging the gulf between rich private-school elites and poor masses.",
       "explanation_hindi": "पड़ोस के विद्यालयों वाली समान विद्यालय प्रणाली का उद्देश्य अमीर निजी-स्कूल वर्ग और गरीब जनसामान्य के बीच की खाई पाटना था।"
     },
@@ -2390,18 +2390,18 @@
         "D"
       ],
       "options_english": [
-        "लड़के",
-        "लड़का",
         "लड़की",
+        "लड़का",
+        "लड़के",
         "लड़कों"
       ],
       "options_hindi": [
-        "लड़के",
-        "लड़का",
         "लड़की",
+        "लड़का",
+        "लड़के",
         "लड़कों"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "'लड़का' is a masculine noun that follows the grammatical rule of replacing the vowel 'आ' with 'ए' to form its plural. Thus, the plural form is 'लड़के'. The other options are either singular forms or incorrect plural forms, making them invalid in this context.",
       "explanation_hindi": "'लड़का' एक पुल्लिंग संज्ञा है जो व्याकरणिक नियम के अनुसार 'आ' स्वर को 'ए' से बदलकर बहुवचन में 'लड़के' बनता है। अन्य विकल्प या तो एकवचन रूप हैं या गलत बहुवचन रूप हैं, जिससे वे इस संदर्भ में अमान्य हैं।",
       "difficulty": "medium",
@@ -2428,18 +2428,18 @@
       "question_english": "Which of the following was NOT an argument used by Macaulay to justify English over Sanskrit and Arabic?",
       "question_hindi": "संस्कृत और अरबी की तुलना में अंग्रेज़ी को उचित ठहराने के लिए मैकाले द्वारा निम्नलिखित में से किस तर्क का उपयोग नहीं किया गया?",
       "options_english": [
-        "English was already the spoken mother tongue of rural Bengal",
+        "Whereas students had to be bribed with stipends to attend Sanskrit/Arabic colleges, students willingly paid fees to learn English",
         "English was the language of the ruling class and likely to become the language of commerce throughout the seas of the East",
         "English gave access to the vastest intellectual wealth, including modern science and law",
-        "Whereas students had to be bribed with stipends to attend Sanskrit/Arabic colleges, students willingly paid fees to learn English"
+        "English was already the spoken mother tongue of rural Bengal"
       ],
       "options_hindi": [
-        "अंग्रेज़ी पहले से ग्रामीण बंगाल की बोली जाने वाली मातृभाषा थी",
+        "जहाँ संस्कृत/अरबी कॉलेजों में छात्रों को वृत्ति देनी पड़ती थी, वहीं अंग्रेज़ी सीखने के लिए छात्र स्वेच्छा से शुल्क देते थे",
         "अंग्रेज़ी शासक वर्ग की भाषा थी और पूर्व के समुद्रों में वाणिज्य की भाषा बनने की संभावना रखती थी",
         "अंग्रेज़ी आधुनिक विज्ञान और विधि सहित विशाल बौद्धिक संपदा तक पहुँच देती थी",
-        "जहाँ संस्कृत/अरबी कॉलेजों में छात्रों को वृत्ति देनी पड़ती थी, वहीं अंग्रेज़ी सीखने के लिए छात्र स्वेच्छा से शुल्क देते थे"
+        "अंग्रेज़ी पहले से ग्रामीण बंगाल की बोली जाने वाली मातृभाषा थी"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Macaulay cited imperial status, global commerce, scientific wealth, and fee-paying demand (citing the School Book Society's brisk sales of English books vs unsold Oriental volumes), never claiming English was rural Bengal's mother tongue.",
       "explanation_hindi": "मैकाले ने शासन, वाणिज्य, वैज्ञानिक संपदा और शुल्क-आधारित माँग के तर्क दिए; उसने कभी नहीं कहा कि अंग्रेज़ी ग्रामीण बंगाल की मातृभाषा है।"
     },
@@ -2459,17 +2459,17 @@
       "question_hindi": "हेनरी मिंट्जबर्ग के प्रबंधकीय भूमिकाओं के क्लासिक अध्ययन में प्रधानाचार्य की 10 भूमिकाएँ किन तीन व्यापक श्रेणियों में आती हैं?",
       "options_english": [
         "Only Figurehead and Disseminator",
-        "Interpersonal Roles (Figurehead, Leader, Liaison), Informational Roles (Monitor, Disseminator, Spokesperson), and Decisional Roles",
         "Teaching, Sweeping, and Guarding Roles",
+        "Interpersonal Roles (Figurehead, Leader, Liaison), Informational Roles (Monitor, Disseminator, Spokesperson), and Decisional Roles",
         "Clerical, Military, and Judicial Roles"
       ],
       "options_hindi": [
         "केवल प्रतीक प्रमुख और प्रसारक",
-        "अंतर्वैयक्तिक भूमिकाएँ (Figurehead, Leader, Liaison), सूचनात्मक भूमिकाएँ (Monitor, Disseminator, Spokesperson), और निर्णयात्मक भूमिकाएँ",
         "शिक्षण, सफाई और पहरेदारी भूमिकाएँ",
+        "अंतर्वैयक्तिक भूमिकाएँ (Figurehead, Leader, Liaison), सूचनात्मक भूमिकाएँ (Monitor, Disseminator, Spokesperson), और निर्णयात्मक भूमिकाएँ",
         "लिपिकीय, सैन्य और न्यायिक भूमिकाएँ"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "Mintzberg captured the fragmented, fast-paced, multi-role reality of modern school principalship.",
       "explanation_hindi": "मिंट्जबर्ग ने आधुनिक प्रधानाचार्यत्व की बहु-आयामी, तीव्र गति वाली वास्तविकता को स्पष्ट किया।"
     },
@@ -2487,18 +2487,18 @@
       "question_english": "Which portal serves as the unified digital backbone of Mission Prerna (hosting DBT, MDM, Kayakalp, Inspection, and Teacher Data)?",
       "question_hindi": "कौन-सा पोर्टल मिशन प्रेरणा की एकीकृत डिजिटल रीढ़ के रूप में कार्य करता है (DBT, MDM, कायाकल्प, निरीक्षण और शिक्षक डेटा को होस्ट करता है)?",
       "options_english": [
-        "prernaup.in (Mission Prerna Portal)",
         "cbse.gov.in",
+        "prernaup.in (Mission Prerna Portal)",
         "ugc.ac.in",
         "mca.gov.in"
       ],
       "options_hindi": [
-        "prernaup.in (मिशन प्रेरणा पोर्टल)",
         "cbse.gov.in",
+        "prernaup.in (मिशन प्रेरणा पोर्टल)",
         "ugc.ac.in",
         "mca.gov.in"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "prernaup.in integrates school profiles, Kayakalp status, DBT verification, MDM tracking, and academic mentoring inspections.",
       "explanation_hindi": "prernaup.in विद्यालय प्रोफाइल, कायाकल्प स्थिति, DBT सत्यापन, MDM ट्रैकिंग और शैक्षणिक मेंटरिंग निरीक्षण को एकीकृत करता है।"
     },
@@ -2507,9 +2507,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दिए गए दो कथन हैं: एक को\nअसर्शन (A) के रूप में लेबल किया गया है\nऔर दूसरे को कारण (R) के रूप में लेबल किया गया है।\nअसर्शन (A): अग्नि सुरक्षा अभ्यास\nकभी-कभी बिना सूचना के आयोजित किए जाने चाहिए।\nकारण (R): बिना सूचना के अभ्यास\nस्कूल की जनसंख्या की वास्तविक तैयारी और\nअचानक आपातकाल के दौरान प्रतिक्रिया का मूल्यांकन करने में मदद करते हैं।",
       "options_hindi": [
-        "विकल्प A",
-        "विकल्प B",
         "विकल्प C",
+        "विकल्प B",
+        "विकल्प A",
         "विकल्प D"
       ],
       "option_labels": [
@@ -2523,20 +2523,20 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): Fire safety drills should occasionally be conducted unannounced. Reason (R): Unannounced drills help evaluate the true preparedness and reflexive response of the school population during an unexpected emergency.",
       "options_english": [
-        "Both A and R are true and R is the correct",
-        "Both A and R are true but R is not the correct",
         "A is true but R is false",
+        "Both A and R are true but R is not the correct",
+        "Both A and R are true and R is the correct",
         "A is false but R is true"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Conducting unannounced fire safety drills provides accurate evaluations of institutional preparedness, response efficiency, and practical system readiness under realistic conditions. Scheduled drills often lead to preplanned responses that fail to reflect actual emergency behaviors. Surprise scenario drills expose operational bottlenecks, test real-time reactions, and ensure that the school population is genuinely prepared for emergencies.",
-      "explanation_hindi": "सही उत्तर (a) है। बिना सूचना के अग्नि सुरक्षा अभ्यास आयोजित करने से संस्थागत तैयारी, प्रतिक्रिया दक्षता और वास्तविक परिस्थितियों में प्रणाली की तत्परता का सटीक मूल्यांकन होता है। निर्धारित अभ्यास अक्सर पूर्व-निर्धारित प्रतिक्रियाओं की ओर ले जाते हैं जो वास्तविक आपातकालीन व्यवहार को नहीं दर्शाते। आश्चर्यजनक परिदृश्य अभ्यास संचालन में बाधाओं को उजागर करते हैं, वास्तविक समय की प्रतिक्रियाओं का परीक्षण करते हैं, और सुनिश्चित करते हैं कि स्कूल की जनसंख्या आपातकाल के लिए वास्तव में तैयार है।",
+      "explanation_hindi": "सही उत्तर (c) है। बिना सूचना के अग्नि सुरक्षा अभ्यास आयोजित करने से संस्थागत तैयारी, प्रतिक्रिया दक्षता और वास्तविक परिस्थितियों में प्रणाली की तत्परता का सटीक मूल्यांकन होता है। निर्धारित अभ्यास अक्सर पूर्व-निर्धारित प्रतिक्रियाओं की ओर ले जाते हैं जो वास्तविक आपातकालीन व्यवहार को नहीं दर्शाते। आश्चर्यजनक परिदृश्य अभ्यास संचालन में बाधाओं को उजागर करते हैं, वास्तविक समय की प्रतिक्रियाओं का परीक्षण करते हैं, और सुनिश्चित करते हैं कि स्कूल की जनसंख्या आपातकाल के लिए वास्तव में तैयार है।",
       "topic": "MoE NCPCR and NDMA Guidelines for School Safety and Security",
       "difficulty": "medium",
       "key_facts": [
         "Unannounced drills enhance preparedness evaluation.",
         "Surprise drills reveal operational bottlenecks.",
-        "Printed answer key: (A) Both A and R are true and R is the correct"
+        "Printed answer key: (C) Both A and R are true and R is the correct"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -2555,18 +2555,18 @@
       "question_english": "How should 'Practical Work & Lab Experiments' be integrated into Monthly Syllabus Division for Science/Geography/Computer subjects?",
       "question_hindi": "विज्ञान/भूगोल/कंप्यूटर विषयों के मासिक पाठ्यक्रम विभाजन में 'प्रयोगात्मक कार्य एवं प्रयोगशाला प्रयोगों' को कैसे एकीकृत किया जाना चाहिए?",
       "options_english": [
-        "Mapped concurrently every month alongside the corresponding theory chapters—NOT dumped all into January right before Board practicals",
+        "Done only once in February for 1 day",
         "Done only theoretically on blackboard",
         "Skipped completely in Class XI",
-        "Done only once in February for 1 day"
+        "Mapped concurrently every month alongside the corresponding theory chapters—NOT dumped all into January right before Board practicals"
       ],
       "options_hindi": [
-        "संबंधित सैद्धांतिक अध्यायों के साथ-साथ प्रत्येक माह समानांतर रूप से नियोजित—न कि बोर्ड प्रयोगात्मक से ठीक पहले जनवरी में एक साथ थोपा जाए",
+        "केवल फरवरी में 1 दिन के लिए किया जाए",
         "केवल श्यामपट्ट पर सैद्धांतिक रूप से कराया जाए",
         "कक्षा XI में पूरी तरह छोड़ दिया जाए",
-        "केवल फरवरी में 1 दिन के लिए किया जाए"
+        "संबंधित सैद्धांतिक अध्यायों के साथ-साथ प्रत्येक माह समानांतर रूप से नियोजित—न कि बोर्ड प्रयोगात्मक से ठीक पहले जनवरी में एक साथ थोपा जाए"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Concurrent lab integration reinforces theory concepts deeply.",
       "explanation_hindi": "समानांतर प्रयोगशाला एकीकरण सैद्धांतिक अवधारणाओं को गहराई से सुदृढ़ करता है।"
     },
@@ -2576,9 +2576,9 @@
       "question_hindi": "एक प्रधान एक नए नियुक्त गणित शिक्षक को कक्षा प्रबंधन में संघर्ष करते हुए देखता है। औपचारिक मेमो जारी करने के बजाय, प्रधान शिक्षक के साथ बैठता है, विशिष्ट विघटनकारी व्यवहारों का विश्लेषण करता है, एक व्यवहार प्रबंधन रणनीति विकसित करता है, और एक अनुवर्ती अवलोकन निर्धारित करता है। यह दृष्टिकोण किसका उदाहरण है:",
       "options_hindi": [
         "निवारक पर्यवेक्षण",
-        "क्लिनिकल पर्यवेक्षण",
+        "सुधारात्मक निरीक्षण",
         "लैसेज़-फेयर पर्यवेक्षण",
-        "सुधारात्मक निरीक्षण"
+        "क्लिनिकल पर्यवेक्षण"
       ],
       "option_labels": [
         "A",
@@ -2592,17 +2592,17 @@
       "question_english": "A Principal observes a newly appointed Mathematics teacher struggling with classroom management. Instead of issuing a formal memo, the Principal sits with the teacher, analyzes the specific disruptive behaviors, jointly develops a behavior management strategy, and schedules a follow-up observation. This approach exemplifies:",
       "options_english": [
         "Preventive supervision",
-        "Clinical supervision",
+        "Corrective inspection",
         "Laissez-faire supervision",
-        "Corrective inspection"
+        "Clinical supervision"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Clinical supervision is a structured, collaborative process designed to enhance pedagogical performance through direct classroom observation and supportive feedback. By working directly with the teacher to analyze specific classroom management challenges, construct action plans, and conduct follow-up reviews, the supervisor provides non-punitive, professional guidance aimed at fostering instructional competence and continuous self-reflection.",
-      "explanation_hindi": "सही उत्तर (b) है। क्लिनिकल पर्यवेक्षण एक संरचित, सहयोगात्मक प्रक्रिया है जो प्रत्यक्ष कक्षा अवलोकन और सहायक फीडबैक के माध्यम से शैक्षणिक प्रदर्शन को बढ़ाने के लिए डिज़ाइन की गई है। शिक्षक के साथ मिलकर विशिष्ट कक्षा प्रबंधन चुनौतियों का विश्लेषण करना, कार्य योजनाएँ बनाना और अनुवर्ती समीक्षाएँ करना, पर्यवेक्षक द्वारा पेश की गई गैर- दंडात्मक, पेशेवर मार्गदर्शन प्रदान करता है, जिसका उद्देश्य शैक्षणिक क्षमता और निरंतर आत्म-प्रतिबिंब को बढ़ावा देना है।",
+      "explanation_hindi": "सही उत्तर (d) है। क्लिनिकल पर्यवेक्षण एक संरचित, सहयोगात्मक प्रक्रिया है जो प्रत्यक्ष कक्षा अवलोकन और सहायक फीडबैक के माध्यम से शैक्षणिक प्रदर्शन को बढ़ाने के लिए डिज़ाइन की गई है। शिक्षक के साथ मिलकर विशिष्ट कक्षा प्रबंधन चुनौतियों का विश्लेषण करना, कार्य योजनाएँ बनाना और अनुवर्ती समीक्षाएँ करना, पर्यवेक्षक द्वारा पेश की गई गैर- दंडात्मक, पेशेवर मार्गदर्शन प्रदान करता है, जिसका उद्देश्य शैक्षणिक क्षमता और निरंतर आत्म-प्रतिबिंब को बढ़ावा देना है।",
       "topic": "Morale: Concept and Determining Factors",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (B) Clinical supervision",
+        "Printed answer key: (D) Clinical supervision",
         "Answer explanation extracted from supplied reference material: Clinical supervision is a structured, collaborative process designed to enhance pedagogical performance through direct classroom observation and supportive feedback."
       ],
       "ai_processed": true,
@@ -2622,18 +2622,18 @@
       "question_english": "How should 'CWSN (Children with Special Needs)' be included in Morning Assembly?",
       "question_hindi": "प्रातःकालीन सभा में 'विशेष आवश्यकता वाले बच्चों (CWSN)' को कैसे शामिल किया जाना चाहिए?",
       "options_english": [
-        "Never letting CWSN hold the microphone",
         "Accessible ground space/seating, sign-language/visual cues where needed, and active turns on stage (singing, news, thought, pledge) alongside peers",
+        "Never letting CWSN hold the microphone",
         "Keeping CWSN locked inside classrooms during assembly",
         "Segregating them behind the building"
       ],
       "options_hindi": [
-        "CWSN को कभी माइक न पकड़ने देना",
         "सुगम स्थान/बैठक, आवश्यकतानुसार सांकेतिक भाषा/दृश्य संकेत, और सहपाठियों के साथ मंच पर सक्रिय अवसर",
+        "CWSN को कभी माइक न पकड़ने देना",
         "सभा के दौरान CWSN को कक्षाओं के अंदर बंद रखना",
         "उन्हें इमारत के पीछे अलग रखना"
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "Visible inclusion in assembly models dignity and belonging for the entire school.",
       "explanation_hindi": "सभा में दृश्यमान समावेशन पूरे विद्यालय के लिए गरिमा और अपनत्व का आदर्श प्रस्तुत करता है।"
     },
@@ -2642,9 +2642,9 @@
       "created_at": "2026-10-26T00:00:00.000+00:00",
       "question_hindi": "मैकक्लेलैंड के सिद्धांत के अनुसार, एक शिक्षक जो उच्च उपलब्धि की आवश्यकता (nAch) रखता है, के बारे में निम्नलिखित कथनों पर विचार करें:\nI. वे शैक्षणिक समस्याओं के समाधान के लिए व्यक्तिगत जिम्मेदारी लेते हैं।\nII. वे केवल दोस्तों के बजाय उच्च प्रदर्शन करने वाले सहयोगियों के साथ काम करना पसंद करते हैं।\nIII. वे बड़े डेस्क जैसे स्थिति प्रतीकों से अत्यधिक प्रेरित होते हैं।\nउपरोक्त में से कौन से कथन सही हैं?",
       "options_hindi": [
-        "केवल I और II",
-        "केवल I और III",
         "केवल II और III",
+        "केवल I और III",
+        "केवल I और II",
         "I, II और III"
       ],
       "option_labels": [
@@ -2658,18 +2658,18 @@
       "language": "bilingual",
       "question_english": "Consider the following statements regarding a\n teacher with a high Need for Achievement (nAch)\n in a school according to McClelland’s theory:\n I. They take personal responsibility for finding\n solutions to pedagogical problems.\n II. They prefer working with high-performing\n colleagues rather than just friends.\n III. They are highly motivated by status symbols\n like a larger desk.\n Which of the above statements is/are correct?",
       "options_english": [
-        "I and II only",
-        "I and III only",
         "II and III only",
+        "I and III only",
+        "I and II only",
         "I, II and III"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Educators high in achievement drive take\n personal responsibility for solving instructional\n problems and prefer collaborating with\n competent, high-performing peers over casual\n friends. Status symbols like large desks appeal to\n power-driven individuals, whereas achievement-\n driven teachers are motivated by task mastery,\n problem-solving, and objective goal attainment.",
-      "explanation_hindi": "सही उत्तर (a) है। उच्च उपलब्धि की आवश्यकता वाले शिक्षक शैक्षणिक समस्याओं के समाधान के लिए व्यक्तिगत जिम्मेदारी लेते हैं और सक्षम, उच्च प्रदर्शन करने वाले साथियों के साथ सहयोग करना पसंद करते हैं। स्थिति प्रतीकों जैसे बड़े डेस्क का आकर्षण शक्ति-प्रेरित व्यक्तियों को होता है, जबकि उपलब्धि-प्रेरित शिक्षक कार्य में महारत, समस्या समाधान और उद्देश्यपूर्ण लक्ष्य प्राप्ति से प्रेरित होते हैं।",
+      "explanation_hindi": "सही उत्तर (c) है। उच्च उपलब्धि की आवश्यकता वाले शिक्षक शैक्षणिक समस्याओं के समाधान के लिए व्यक्तिगत जिम्मेदारी लेते हैं और सक्षम, उच्च प्रदर्शन करने वाले साथियों के साथ सहयोग करना पसंद करते हैं। स्थिति प्रतीकों जैसे बड़े डेस्क का आकर्षण शक्ति-प्रेरित व्यक्तियों को होता है, जबकि उपलब्धि-प्रेरित शिक्षक कार्य में महारत, समस्या समाधान और उद्देश्यपूर्ण लक्ष्य प्राप्ति से प्रेरित होते हैं।",
       "topic": "Motivation Theories and Managerial Application",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (A) I and II only",
+        "Printed answer key: (C) I and II only",
         "Answer explanation extracted from supplied reference material: Educators high in achievement drive take personal responsibility for solving instructional problems and prefer collaborating with competent, high-performing peers over casual friends."
       ],
       "ai_processed": true,
@@ -2690,18 +2690,18 @@
       "question_english": "What Triple Benefit Scheme did the Mudaliar Commission advocate to improve the service conditions of secondary teachers?",
       "question_hindi": "माध्यमिक शिक्षकों की सेवा शर्तों में सुधार के लिए मुदालियर आयोग ने किस 'त्रि-लाभ योजना' (Triple Benefit Scheme) की वकालत की?",
       "options_english": [
-        "Three annual bonuses without salary",
         "Pension, Provident Fund, and Life Insurance",
+        "Three annual bonuses without salary",
         "Only medical allowance without pension",
         "Free car, foreign tour, and bungalow"
       ],
       "options_hindi": [
-        "वेतन के बिना तीन वार्षिक बोनस",
         "पेंशन, भविष्य निधि (Provident Fund) और जीवन बीमा",
+        "वेतन के बिना तीन वार्षिक बोनस",
         "पेंशन के बिना केवल चिकित्सा भत्ता",
         "मुफ्त कार, विदेश यात्रा और बंगला"
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "Along with uniform pay scales and arbitration boards, the Triple Benefit Scheme was recommended to attract talent to teaching.",
       "explanation_hindi": "समान वेतनमान और मध्यस्थता बोर्डों के साथ शिक्षण में प्रतिभा आकर्षित करने हेतु त्रि-लाभ योजना की सिफारिश की गई।"
     },
@@ -2759,18 +2759,18 @@
       "question_english": "How does 'Community & Parent Engagement' support NIPUN Bharat at the school level?",
       "question_hindi": "विद्यालय स्तर पर 'सामुदायिक और अभिभावक सहभागिता' निपुण भारत का समर्थन कैसे करती है?",
       "options_english": [
-        "Through parent orientations, Mother-Child Melas, TLM sharing, and regular home reading/storytelling encouragement",
+        "Replacing teachers with untrained parents",
         "Banning parents from entering school",
         "Charging parents hourly consultation fees",
-        "Replacing teachers with untrained parents"
+        "Through parent orientations, Mother-Child Melas, TLM sharing, and regular home reading/storytelling encouragement"
       ],
       "options_hindi": [
-        "अभिभावक उन्मुखीकरण, माता-शिशु मेलों, TLM साझाकरण और नियमित घरेलू पठन/कहानी सुनाने के प्रोत्साहन के माध्यम से",
+        "शिक्षकों को अप्रशिक्षित अभिभावकों से बदलकर",
         "अभिभावकों के विद्यालय प्रवेश पर प्रतिबंध लगाकर",
         "अभिभावकों से प्रति घंटे परामर्श शुल्क लेकर",
-        "शिक्षकों को अप्रशिक्षित अभिभावकों से बदलकर"
+        "अभिभावक उन्मुखीकरण, माता-शिशु मेलों, TLM साझाकरण और नियमित घरेलू पठन/कहानी सुनाने के प्रोत्साहन के माध्यम से"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "NIPUN Bharat guidelines dedicate a stakeholder role to parents and SMCs—tracking attendance and supporting print-rich home habits.",
       "explanation_hindi": "निपुण भारत दिशानिर्देश अभिभावकों और SMCs को उपस्थिति ट्रैक करने और घर पर पठन-समृद्ध आदतों का समर्थन करने की प्रमुख भूमिका देते हैं।"
     },
@@ -2788,18 +2788,18 @@
       "question_english": "How does NISHTHA address 'School-Based Assessment (SBA)' and 'Competency-Based Education'?",
       "question_hindi": "निष्ठा 'विद्यालय-आधारित मूल्यांकन (SBA)' और 'दक्षता-आधारित शिक्षा' को कैसे संबोधित करता है?",
       "options_english": [
-        "Trains teachers to design rubrics, portfolios, peer/self-assessments, and open-ended competency items rather than rote recall tests",
-        "Recommends cancelling all classroom feedback",
         "Promotes corporal punishment for low scores",
+        "Recommends cancelling all classroom feedback",
+        "Trains teachers to design rubrics, portfolios, peer/self-assessments, and open-ended competency items rather than rote recall tests",
         "Advises teachers to copy guidebooks"
       ],
       "options_hindi": [
-        "शिक्षकों को रटने वाले परीक्षणों के बजाय रूब्रिक, पोर्टफोलियो, सहकर्मी/स्व-मूल्यांकन और मुक्त-अंत दक्षता प्रश्न तैयार करने का प्रशिक्षण देता है",
-        "सभी कक्षा फीडबैक रद्द करने की सिफारिश करता है",
         "कम अंकों के लिए शारीरिक दंड को बढ़ावा देता है",
+        "सभी कक्षा फीडबैक रद्द करने की सिफारिश करता है",
+        "शिक्षकों को रटने वाले परीक्षणों के बजाय रूब्रिक, पोर्टफोलियो, सहकर्मी/स्व-मूल्यांकन और मुक्त-अंत दक्षता प्रश्न तैयार करने का प्रशिक्षण देता है",
         "शिक्षकों को गाइडबुक की नकल करने की सलाह देता है"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Dedicated NISHTHA modules build teacher capacity in formative SBA, learning outcome alignment, and joyful competency assessment.",
       "explanation_hindi": "समर्पित निष्ठा मॉड्यूल रचनात्मक SBA, लर्निंग आउटकम संरेखण और आनंददायक दक्षता मूल्यांकन में शिक्षक क्षमता का निर्माण करते हैं।"
     },
@@ -2819,16 +2819,16 @@
       "options_english": [
         "'Be Prepared'",
         "'Service Before Self'",
-        "'Not Me But You'",
-        "'Unity and Discipline' (एकता और अनुशासन)"
+        "'Unity and Discipline' (एकता और अनुशासन)",
+        "'Not Me But You'"
       ],
       "options_hindi": [
         "'तैयार रहो'",
         "'स्वयं से पहले सेवा'",
-        "'मैं नहीं बल्कि आप'",
-        "'एकता और अनुशासन' (Unity and Discipline)"
+        "'एकता और अनुशासन' (Unity and Discipline)",
+        "'मैं नहीं बल्कि आप'"
       ],
-      "correct_answer": "d",
+      "correct_answer": "c",
       "explanation_english": "NCC's motto is 'Unity and Discipline' (एकता और अनुशासन), emphasizing national integration, secularism, and disciplined citizenship.",
       "explanation_hindi": "NCC का आदर्श वाक्य 'एकता और अनुशासन' है, जो राष्ट्रीय एकता, धर्मनिरपेक्षता और अनुशासित नागरिकता पर बल देता है।"
     },
@@ -2876,18 +2876,18 @@
       "question_english": "Under NEP 2020's Community Engagement & Service credit framework, how can colleges leverage NSS?",
       "question_hindi": "NEP 2020 के सामुदायिक जुड़ाव और सेवा क्रेडिट ढांचे के अंतर्गत, महाविद्यालय NSS का लाभ कैसे उठा सकते हैं?",
       "options_english": [
-        "Deleting NSS from college prospectus",
-        "Restricting NSS to alumni only",
         "Mapping NSS Regular & Special Camp activities to Community Engagement / Skill Enhancement / Value-Added credits",
+        "Restricting NSS to alumni only",
+        "Deleting NSS from college prospectus",
         "Replacing NSS with online gaming"
       ],
       "options_hindi": [
-        "कॉलेज प्रॉस्पेक्टस से NSS को हटाकर",
-        "NSS को केवल पूर्व छात्रों तक सीमित करके",
         "NSS की नियमित और विशेष शिविर गतिविधियों को सामुदायिक जुड़ाव / कौशल संवर्धन / मूल्य-वर्धित क्रेडिट से मैप करके",
+        "NSS को केवल पूर्व छात्रों तक सीमित करके",
+        "कॉलेज प्रॉस्पेक्टस से NSS को हटाकर",
         "NSS को ऑनलाइन गेमिंग से बदलकर"
       ],
-      "correct_answer": "c",
+      "correct_answer": "a",
       "explanation_english": "Universities increasingly award 2–4 academic credits per semester or bonus weightage for certified NSS participation under NEP 2020.",
       "explanation_hindi": "विश्वविद्यालय NEP 2020 के तहत प्रमाणित NSS भागीदारी के लिए प्रति सेमेस्टर 2–4 शैक्षणिक क्रेडिट या बोनस भारांक प्रदान कर रहे हैं।"
     },
@@ -2905,18 +2905,18 @@
       "question_english": "How does MoE disseminate the best practices of National Awardee teachers nationwide?",
       "question_hindi": "शिक्षा मंत्रालय राष्ट्रीय पुरस्कार विजेता शिक्षकों की सर्वोत्तम प्रथाओं को देशभर में कैसे प्रसारित करता है?",
       "options_english": [
-        "Locking files in a basement",
+        "Through NCERT/CIET video documentaries, compendiums published on Teachers' Day, DIKSHA showcases, and teacher-mentoring webinars",
         "Keeping their work secret",
         "Publishing only in paid foreign journals",
-        "Through NCERT/CIET video documentaries, compendiums published on Teachers' Day, DIKSHA showcases, and teacher-mentoring webinars"
+        "Locking files in a basement"
       ],
       "options_hindi": [
-        "फाइलों को तहखाने में बंद करके",
+        "NCERT/CIET वीडियो वृत्तचित्रों, शिक्षक दिवस पर प्रकाशित संकलनों, DIKSHA शोकेस और शिक्षक-मेंटरिंग वेबिनार के माध्यम से",
         "उनके कार्य को गुप्त रखकर",
         "केवल सशुल्क विदेशी पत्रिकाओं में प्रकाशित करके",
-        "NCERT/CIET वीडियो वृत्तचित्रों, शिक्षक दिवस पर प्रकाशित संकलनों, DIKSHA शोकेस और शिक्षक-मेंटरिंग वेबिनार के माध्यम से"
+        "फाइलों को तहखाने में बंद करके"
       ],
-      "correct_answer": "d",
+      "correct_answer": "a",
       "explanation_english": "Awardees act as national peer-mentors whose innovations inspire thousands of schools via DIKSHA and NCERT compendiums.",
       "explanation_hindi": "पुरस्कार विजेता राष्ट्रीय सहकर्मी-मेंटर्स के रूप में कार्य करते हैं जिनके नवाचार DIKSHA और NCERT संकलनों के माध्यम से हजारों विद्यालयों को प्रेरित करते हैं।"
     },
@@ -2937,16 +2937,16 @@
       "options_english": [
         "Gitanjali",
         "Ignited Minds",
-        "Hind Swaraj",
-        "The Discovery of India"
+        "The Discovery of India",
+        "Hind Swaraj"
       ],
       "options_hindi": [
         "गीतांजलि",
         "इग्नाइटेड माइंड्स",
-        "हिंद स्वराज",
-        "द डिस्कवरी ऑफ़ इंडिया (भारत की खोज)"
+        "द डिस्कवरी ऑफ़ इंडिया (भारत की खोज)",
+        "हिंद स्वराज"
       ],
-      "correct_answer": "d",
+      "correct_answer": "c",
       "explanation_english": "In 'The Discovery of India', Nehru wrote extensively on scientific temper, historical consciousness, and synthesizing India's heritage with modern science.",
       "explanation_hindi": "'भारत की खोज' (1946) में नेहरूजी ने वैज्ञानिक दृष्टिकोण और भारतीय विरासत तथा आधुनिक विज्ञान के समन्वय पर विस्तार से लिखा।"
     },
@@ -2993,18 +2993,18 @@
       "question_english": "Under Operation Kayakalp, why is 'Submersible / Running Water Supply' prioritized over mere handpumps?",
       "question_hindi": "ऑपरेशन कायाकल्प के अंतर्गत केवल हैंडपंप के बजाय 'सबमर्सिबल / बहते पानी की आपूर्ति' को क्यों प्राथमिकता दी जाती है?",
       "options_english": [
-        "To run commercial car washes",
+        "Running piped water is essential for functional toilets, urinals, group handwashing stations, and kitchen-cum-stores",
         "Handpumps use too much electricity",
         "Piped water needs no overhead tank",
-        "Running piped water is essential for functional toilets, urinals, group handwashing stations, and kitchen-cum-stores"
+        "To run commercial car washes"
       ],
       "options_hindi": [
-        "व्यावसायिक कार धुलाई चलाने के लिए",
+        "क्रियाशील शौचालयों, मूत्रालयों, समूह हैंडवाशिंग स्टेशनों और रसोई घर के लिए पाइप द्वारा बहता पानी अनिवार्य है",
         "हैंडपंप बहुत अधिक बिजली खर्च करते हैं",
         "पाइप पानी के लिए किसी टंकी की आवश्यकता नहीं होती",
-        "क्रियाशील शौचालयों, मूत्रालयों, समूह हैंडवाशिंग स्टेशनों और रसोई घर के लिए पाइप द्वारा बहता पानी अनिवार्य है"
+        "व्यावसायिक कार धुलाई चलाने के लिए"
       ],
-      "correct_answer": "d",
+      "correct_answer": "a",
       "explanation_english": "Without overhead tanks and piped running water, toilets become unusable; hence running water supply is a foundational WASH parameter.",
       "explanation_hindi": "ओवरहेड टैंक और पाइपयुक्त बहते पानी के बिना शौचालय अनुपयोगी हो जाते हैं; इसलिए बहते पानी की आपूर्ति एक आधारभूत WASH पैरामीटर है।"
     },
@@ -3084,16 +3084,16 @@
       "options_english": [
         "Primary Faculty Monitoring System — run by CBSE",
         "Private Fund Management Software — run by private banks",
-        "Public Financial Management System — developed and implemented by the Controller General of Accounts (CGA), Department of Expenditure, Ministry of Finance",
-        "Pension Fund Marketing Scheme — run by SEBI"
+        "Pension Fund Marketing Scheme — run by SEBI",
+        "Public Financial Management System — developed and implemented by the Controller General of Accounts (CGA), Department of Expenditure, Ministry of Finance"
       ],
       "options_hindi": [
         "CBSE द्वारा संचालित प्राथमिक संकाय अनुश्रवण प्रणाली",
         "निजी बैंकों द्वारा संचालित निजी निधि सॉफ्टवेयर",
-        "Public Financial Management System — लेखा महानियंत्रक (CGA), व्यय विभाग, वित्त मंत्रालय द्वारा विकसित और संचालित",
-        "SEBI द्वारा संचालित पेंशन निधि विपणन योजना"
+        "SEBI द्वारा संचालित पेंशन निधि विपणन योजना",
+        "Public Financial Management System — लेखा महानियंत्रक (CGA), व्यय विभाग, वित्त मंत्रालय द्वारा विकसित और संचालित"
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "Originally launched as CPSMS in 2008–09, PFMS is now the universal digital backbone for Central/CSS fund tracking and DBT.",
       "explanation_hindi": "मूलतः 2008–09 में CPSMS के रूप में प्रारंभ PFMS अब केंद्रीय/केंद्र प्रायोजित योजना निधि ट्रैकिंग और DBT की सार्वभौमिक डिजिटल रीढ़ है।"
     },
@@ -3112,17 +3112,17 @@
       "question_hindi": "उत्तर प्रदेश में दैनिक पीएम पोषण भोजन लाभार्थी संख्या को ट्रैक करने और बढ़ी हुई रिपोर्टिंग को रोकने के लिए किस स्वचालित निगरानी तंत्र का उपयोग किया जाता है?",
       "options_english": [
         "Newspaper advertisements",
-        "Annual Census every 10 years",
         "IVRS (Interactive Voice Response System) / Automated Daily Monitoring System (ADMS) / Prerna MDM module",
+        "Annual Census every 10 years",
         "Manual postcard mailed once a year"
       ],
       "options_hindi": [
         "समाचार-पत्र विज्ञापन",
-        "प्रत्येक 10 वर्ष में वार्षिक जनगणना",
         "IVRS (इंटरैक्टिव वॉयस रिस्पॉन्स सिस्टम) / स्वचालित दैनिक निगरानी प्रणाली (ADMS) / प्रेरणा MDM मॉड्यूल",
+        "प्रत्येक 10 वर्ष में वार्षिक जनगणना",
         "वर्ष में एक बार भेजा जाने वाला मैन्युअल पोस्टकार्ड"
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "UP uses daily IVRS calls / Prerna MDM portal reporting where Headmasters report exact students fed daily for real-time reconciliation.",
       "explanation_hindi": "यूपी दैनिक IVRS कॉल / प्रेरणा MDM पोर्टल रिपोर्टिंग का उपयोग करता है जहां प्रधानाध्यापक वास्तविक समय मिलान हेतु प्रतिदिन भोजन करने वाले सटीक छात्रों की संख्या दर्ज करते हैं।"
     },
@@ -3180,17 +3180,17 @@
       "question_hindi": "एकतरफा विद्यालय घोषणाओं के विपरीत PTA संचालन में 'दो-तरफा संवाद' (Two-Way Communication) क्या है?",
       "options_english": [
         "Muting parents during meetings",
-        "Refusing parent feedback forms",
+        "Actively listening to parent observations about child health, commute, home challenges, and study habits—not merely lecturing parents about rules and fees",
         "Sending only one-way SMS fines",
-        "Actively listening to parent observations about child health, commute, home challenges, and study habits—not merely lecturing parents about rules and fees"
+        "Refusing parent feedback forms"
       ],
       "options_hindi": [
         "बैठकों में अभिभावकों को चुप कराना",
-        "अभिभावक फीडबैक फॉर्म अस्वीकार करना",
+        "केवल नियमों और शुल्क पर व्याख्यान देने के बजाय बच्चे के स्वास्थ्य, आवागमन, घरेलू चुनौतियों और अध्ययन आदतों पर अभिभावकों की बातों को सक्रियता से सुनना",
         "केवल एकतरफा SMS जुर्माना भेजना",
-        "केवल नियमों और शुल्क पर व्याख्यान देने के बजाय बच्चे के स्वास्थ्य, आवागमन, घरेलू चुनौतियों और अध्ययन आदतों पर अभिभावकों की बातों को सक्रियता से सुनना"
+        "अभिभावक फीडबैक फॉर्म अस्वीकार करना"
       ],
-      "correct_answer": "d",
+      "correct_answer": "b",
       "explanation_english": "Listening reveals critical home-context factors (e.g., vision issues, sibling care, anxiety) behind classroom struggles.",
       "explanation_hindi": "सक्रिय श्रवण कक्षा संघर्षों के पीछे के महत्वपूर्ण घरेलू कारणों (जैसे दृष्टि समस्या, घरेलू जिम्मेदारी, चिंता) को उजागर करता है।"
     },
@@ -3249,18 +3249,18 @@
         "D"
       ],
       "options_english": [
-        "Correct example of passive voice",
         "Incorrect example of passive voice",
+        "Correct example of passive voice",
         "Active voice example",
         "Not applicable"
       ],
       "options_hindi": [
-        "कर्मवाच्य का सही उदाहरण",
         "कर्मवाच्य का गलत उदाहरण",
+        "कर्मवाच्य का सही उदाहरण",
         "कर्मवाच्य का सक्रिय उदाहरण",
         "लागू नहीं"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "The correct option is 'Correct example of passive voice' because the sentence clearly demonstrates the structure of passive voice, where the action is performed on the subject. The other options are incorrect as they do not accurately describe the nature of the sentence.",
       "explanation_hindi": "सही विकल्प 'कर्मवाच्य का सही उदाहरण' है क्योंकि वाक्य स्पष्ट रूप से कर्मवाच्य की संरचना को दर्शाता है, जहाँ क्रिया का प्रभाव कर्ता पर होता है। अन्य विकल्प गलत हैं क्योंकि वे वाक्य की प्रकृति का सही वर्णन नहीं करते।",
       "difficulty": "medium",
@@ -3342,7 +3342,7 @@
     {
       "id": "774cd51f-9496-4652-b0ae-3fd4b52fc43b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "35. भारत में धात्विक खनिजों के संबंध में निम्नलिखित बयानों पर विचार करें:\nA. ओडिशा भारत में बॉक्साइट और क्रोमाइट का प्रमुख उत्पादक है। \nB. राजस्थान में खेत्रि बेल्ट तांबा खनन के लिए प्रसिद्ध है। \nC. कोलार और हुत्ती सोने के क्षेत्र कर्नाटका में स्थित हैं। \nD. उदयपुर जिले के ज़ावर खदानें, राजस्थान, सीसा और जस्ता के भंडार के लिए प्रसिद्ध हैं। \nउपरोक्त में से कौन से बयान सही हैं?",
+      "question_hindi": "भारत में धात्विक खनिजों के संबंध में निम्नलिखित बयानों पर विचार करें:\nA. ओडिशा भारत में बॉक्साइट और क्रोमाइट का प्रमुख उत्पादक है। \nB. राजस्थान में खेत्रि बेल्ट तांबा खनन के लिए प्रसिद्ध है। \nC. कोलार और हुत्ती सोने के क्षेत्र कर्नाटका में स्थित हैं। \nD. उदयपुर जिले के ज़ावर खदानें, राजस्थान, सीसा और जस्ता के भंडार के लिए प्रसिद्ध हैं। \nउपरोक्त में से कौन से बयान सही हैं?",
       "options_hindi": [
         "केवल A, B और C",
         "केवल B, C और D",
@@ -3358,7 +3358,7 @@
       "source": "AI-generated from supplied reference material; Physical and Political Geography of India",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "35. Consider the following statements regarding Metallic Minerals in India:\nA. Odisha is the leading producer of Bauxite and Chromite in India.\nB. The Khetri belt in Rajasthan is famous for Copper mining.\nC. Kolar and Hutti gold fields are located in Karnataka.\nD. The Zawar mines in Udaipur district, Rajasthan, are famous for Lead and Zinc reserves.\nWhich of the statements given above are correct?",
+      "question_english": "Consider the following statements regarding Metallic Minerals in India:\nA. Odisha is the leading producer of Bauxite and Chromite in India.\nB. The Khetri belt in Rajasthan is famous for Copper mining.\nC. Kolar and Hutti gold fields are located in Karnataka.\nD. The Zawar mines in Udaipur district, Rajasthan, are famous for Lead and Zinc reserves.\nWhich of the statements given above are correct?",
       "options_english": [
         "A, B and C only",
         "B, C and D only",
@@ -3393,17 +3393,17 @@
       "question_hindi": "जब किसी सहायता प्राप्त कॉलेज के प्रधानाचार्य को प्रबंध समिति से कोई अवैध निर्देश मिले (जैसे अनुपस्थित पसंदीदा शिक्षक को उपस्थित दर्ज करना), तो प्रधानाचार्य का उचित मार्ग क्या है?",
       "options_english": [
         "Obey the illegal order silently",
-        "Falsify the attendance register",
+        "Politely decline in writing citing statutory rules/Regulations, record the facts, and immediately report/seek guidance from the DIOS",
         "Lock the school and resign immediately",
-        "Politely decline in writing citing statutory rules/Regulations, record the facts, and immediately report/seek guidance from the DIOS"
+        "Falsify the attendance register"
       ],
       "options_hindi": [
         "चुपचाप अवैध आदेश का पालन करना",
-        "उपस्थिति पंजिका में हेरफेर करना",
+        "वैधानिक नियमों/विनियमों का हवाला देते हुए लिखित में विनम्रतापूर्वक अस्वीकार करना, तथ्य दर्ज करना और तुरंत DIOS को सूचित कर मार्गदर्शन मांगना",
         "स्कूल बंद कर तुरंत इस्तीफा दे देना",
-        "वैधानिक नियमों/विनियमों का हवाला देते हुए लिखित में विनम्रतापूर्वक अस्वीकार करना, तथ्य दर्ज करना और तुरंत DIOS को सूचित कर मार्गदर्शन मांगना"
+        "उपस्थिति पंजिका में हेरफेर करना"
       ],
-      "correct_answer": "d",
+      "correct_answer": "b",
       "explanation_english": "Statutory accountability runs to the Act/Regulations and DIOS—illegal directives offer no legal shield to a Principal.",
       "explanation_hindi": "वैधानिक जवाबदेही अधिनियम/विनियमों और DIOS के प्रति होती है—अवैध निर्देश प्रधानाचार्य को कोई विधिक सुरक्षा नहीं देते।"
     },
@@ -3453,17 +3453,17 @@
       "question_hindi": "विद्यालय अवलोकन में 'हॉथोर्न प्रभाव' (Hawthorne Effect) क्या है, और किम मार्शल के नियमित मिनी-ऑब्जर्वेशन इसे कैसे दूर करते हैं?",
       "options_english": [
         "Students become invisible",
-        "Teachers alter behaviour artificially when they know they are being formally watched on a pre-announced day",
         "Computers stop working during visits",
+        "Teachers alter behaviour artificially when they know they are being formally watched on a pre-announced day",
         "Teachers fall asleep during observation"
       ],
       "options_hindi": [
         "छात्र अदृश्य हो जाते हैं",
-        "पूर्व-सूचित औपचारिक निरीक्षण के दिन शिक्षक कृत्रिम रूप से व्यवहार बदल लेते हैं",
         "भ्रमण के दौरान कंप्यूटर काम करना बंद कर देते हैं",
+        "पूर्व-सूचित औपचारिक निरीक्षण के दिन शिक्षक कृत्रिम रूप से व्यवहार बदल लेते हैं",
         "अवलोकन के दौरान शिक्षक सो जाते हैं"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "Normalization of classroom visits reduces anxiety and captures authentic pedagogy.",
       "explanation_hindi": "कक्षा भ्रमण का सामान्यीकरण चिंता कम करता है और वास्तविक शिक्षण-शास्त्र को सामने लाता है।"
     },
@@ -3482,18 +3482,18 @@
       "question_english": "In organizing 'School Committees' (e.g., Examination, Timetable, Library, Discipline, Purchase, Eco-Club), what principle ensures fairness and staff buy-in?",
       "question_hindi": "'विद्यालय समितियों' (जैसे परीक्षा, समय-सारणी, पुस्तकालय, अनुशासन, क्रय, इको-क्लब) के गठन में कौन-सा सिद्धांत निष्पक्षता और स्टाफ सहभागिता सुनिश्चित करता है?",
       "options_english": [
-        "Rotating responsibilities across teachers matching their strengths/interests, defining clear Terms of Reference (ToR), and avoiding overloading the same 2–3 teachers",
+        "Keeping committees secret with zero written duties",
         "Forming committees purely on personal favouritism",
         "Giving all 15 committees to one junior teacher",
-        "Keeping committees secret with zero written duties"
+        "Rotating responsibilities across teachers matching their strengths/interests, defining clear Terms of Reference (ToR), and avoiding overloading the same 2–3 teachers"
       ],
       "options_hindi": [
-        "शिक्षकों की क्षमताओं/रुचियों के अनुरूप जिम्मेदारियों का चक्रीय वितरण, स्पष्ट कार्य-क्षेत्र (ToR) तय करना और केवल 2–3 शिक्षकों पर सारा बोझ न डालना",
+        "बिना लिखित कर्तव्यों के समितियों को गुप्त रखना",
         "केवल व्यक्तिगत पक्षपात के आधार पर समितियाँ बनाना",
         "सभी 15 समितियाँ एक कनिष्ठ शिक्षक को सौंप देना",
-        "बिना लिखित कर्तव्यों के समितियों को गुप्त रखना"
+        "शिक्षकों की क्षमताओं/रुचियों के अनुरूप जिम्मेदारियों का चक्रीय वितरण, स्पष्ट कार्य-क्षेत्र (ToR) तय करना और केवल 2–3 शिक्षकों पर सारा बोझ न डालना"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Fair workload distribution prevents burnout and builds shared institutional ownership.",
       "explanation_hindi": "निष्पक्ष कार्यभार वितरण थकान (Burnout) रोकता है और साझा संस्थागत अपनत्व विकसित करता है।"
     },
@@ -3541,17 +3541,17 @@
       "question_hindi": "वरिष्ठ समूह 'क' पदों के लिए DPC में 'बेंचमार्क ग्रेडिंग' क्या है?",
       "options_english": [
         "Measuring bench height in classrooms",
-        "A minimum overall ACR rating threshold (e.g., 'Very Good' across 5 years) required to qualify for promotion to higher selection-grade posts",
         "No ACR is ever checked for Group A",
+        "A minimum overall ACR rating threshold (e.g., 'Very Good' across 5 years) required to qualify for promotion to higher selection-grade posts",
         "Minimum 10% attendance"
       ],
       "options_hindi": [
         "कक्षाओं में बेंच की ऊँचाई मापना",
-        "उच्च चयन-श्रेणी पदों पर पदोन्नति हेतु पात्र होने के लिए आवश्यक न्यूनतम समग्र ACR रेटिंग सीमा",
         "समूह 'क' के लिए कभी ACR नहीं देखी जाती",
+        "उच्च चयन-श्रेणी पदों पर पदोन्नति हेतु पात्र होने के लिए आवश्यक न्यूनतम समग्र ACR रेटिंग सीमा",
         "न्यूनतम 10% उपस्थिति"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "Higher administrative posts demand consistent high performance.",
       "explanation_hindi": "उच्च प्रशासनिक पदों के लिए निरंतर उच्च प्रदर्शन आवश्यक होता है।"
     },
@@ -3570,18 +3570,18 @@
       "question_english": "How many working days and what examination/evaluation reforms did the Radhakrishnan Commission (1948–49) propose for Indian Universities?",
       "question_hindi": "राधाकृष्णन आयोग (1948–49) ने भारतीय विश्वविद्यालयों के लिए कितने कार्य-दिवस और कौन-से परीक्षा/मूल्यांकन सुधार प्रस्तावित किए?",
       "options_english": [
-        "At least 180 working days (excluding examination days)",
         "Eliminate all examinations and award degrees by seniority",
+        "At least 180 working days (excluding examination days)",
         "Increase grace marks to 50%",
         "90 working days with 100% weightage to a single final essay exam"
       ],
       "options_hindi": [
-        "कम से कम 180 कार्य-दिवस (परीक्षा दिवस छोड़कर)",
         "सभी परीक्षाएँ समाप्त कर वरिष्ठता से डिग्री देना",
+        "कम से कम 180 कार्य-दिवस (परीक्षा दिवस छोड़कर)",
         "ग्रेस अंकों को 50% तक बढ़ाना",
         "90 कार्य-दिवस और एकल अंतिम निबंध परीक्षा को 100% महत्व"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Radhakrishnan famously remarked that if he were asked to suggest a single reform in university education, it would be Examination Reform.",
       "explanation_hindi": "राधाकृष्णन आयोग ने प्रसिद्ध रूप से कहा था कि यदि विश्वविद्यालय शिक्षा में एकल सुधार सुझाना हो, तो वह 'परीक्षा सुधार' होगा।"
     },
@@ -3602,16 +3602,16 @@
       "options_english": [
         "Uniform Committee and Fee Hike Committee",
         "Election Committee and Disciplinary Tribunal",
-        "School Building Committee (for civil works/repairs) and Academic Committee",
-        "Canteen Committee and Transport Committee only"
+        "Canteen Committee and Transport Committee only",
+        "School Building Committee (for civil works/repairs) and Academic Committee"
       ],
       "options_hindi": [
         "यूनिफॉर्म समिति और शुल्क वृद्धि समिति",
         "निर्वाचन समिति और अनुशासनात्मक अधिकरण",
-        "विद्यालय भवन समिति (निर्माण/मरम्मत हेतु) और शैक्षणिक समिति",
-        "केवल कैंटीन समिति और परिवहन समिति"
+        "केवल कैंटीन समिति और परिवहन समिति",
+        "विद्यालय भवन समिति (निर्माण/मरम्मत हेतु) और शैक्षणिक समिति"
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "Dedicated Building and Academic sub-committees ensure transparent civil works and focused pedagogical monitoring.",
       "explanation_hindi": "समर्पित भवन और शैक्षणिक उप-समितियाँ पारदर्शी निर्माण कार्य और केंद्रित शैक्षणिक अनुश्रवण सुनिश्चित करती हैं।"
     },
@@ -3657,8 +3657,8 @@
       "question_hindi": "एक स्कूल प्रधानाध्यापक ने देखा कि वरिष्ठ शिक्षकों के बीच एक नई पाठ्यक्रम को लागू करने के दबाव के कारण बर्नआउट की बढ़ती प्रवृत्ति है। प्रधानाध्यापक ने मानसिक स्वास्थ्य पेशेवरों की एक बाहरी टीम को गोपनीय एक-एक सत्र और तनाव प्रबंधन कार्यशालाएँ आयोजित करने के लिए व्यवस्था की। यह कार्रवाई सबसे निकटता से किससे मिलती-जुलती है:",
       "options_hindi": [
         "शिक्षण स्टाफ के लिए एक आंतरिक वैधानिक शारीरिक कल्याण उपाय",
-        "प्रबंधन द्वारा एक दंडात्मक सुधारात्मक प्रशासनिक पर्यवेक्षण रणनीति",
         "कर्मचारी सहायता कार्यक्रम (EAP) का कार्यान्वयन",
+        "प्रबंधन द्वारा एक दंडात्मक सुधारात्मक प्रशासनिक पर्यवेक्षण रणनीति",
         "शैक्षणिक प्रदर्शन के लिए पुरस्कारित एक मौद्रिक समूह प्रोत्साहन योजना"
       ],
       "option_labels": [
@@ -3673,17 +3673,17 @@
       "question_english": "A school Principal notices a growing trend of burnout among senior teachers due to the pressures of implementing a new curriculum. The Principal arranges for an external team of mental health professionals to conduct confidential one-on-one sessions and stress management workshops over the weekend. This action most closely resembles:",
       "options_english": [
         "An intra-mural statutory physical welfare measure for teaching staff",
-        "A punitive corrective administrative supervision tactic by management",
         "Implementation of an Employee Assistance Program (EAP)",
+        "A punitive corrective administrative supervision tactic by management",
         "A monetary group incentive scheme awarded for academic performance"
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "Arranging confidential professional counseling and stress management workshops for faculty experiencing severe workplace burnout constitutes an Employee Assistance Program (EAP) intervention. This targeted initiative addresses psychological stress, provides professional support strategies, and protects overall staff well-being, demonstrating how organizational assistance programs effectively maintain employee health and sustained workplace performance.",
-      "explanation_hindi": "सही उत्तर (c) है। गंभीर कार्यस्थल बर्नआउट का अनुभव कर रहे शिक्षकों के लिए गोपनीय पेशेवर परामर्श और तनाव प्रबंधन कार्यशालाओं की व्यवस्था करना एक कर्मचारी सहायता कार्यक्रम (EAP) का हस्तक्षेप है। यह लक्षित पहल मनोवैज्ञानिक तनाव को संबोधित करती है, पेशेवर समर्थन रणनीतियाँ प्रदान करती है, और समग्र स्टाफ कल्याण की रक्षा करती है, यह दर्शाते हुए कि संगठनात्मक सहायता कार्यक्रम प्रभावी रूप से कर्मचारी स्वास्थ्य और निरंतर कार्यस्थल प्रदर्शन को बनाए रखते हैं।",
+      "explanation_hindi": "सही उत्तर (b) है। गंभीर कार्यस्थल बर्नआउट का अनुभव कर रहे शिक्षकों के लिए गोपनीय पेशेवर परामर्श और तनाव प्रबंधन कार्यशालाओं की व्यवस्था करना एक कर्मचारी सहायता कार्यक्रम (EAP) का हस्तक्षेप है। यह लक्षित पहल मनोवैज्ञानिक तनाव को संबोधित करती है, पेशेवर समर्थन रणनीतियाँ प्रदान करती है, और समग्र स्टाफ कल्याण की रक्षा करती है, यह दर्शाते हुए कि संगठनात्मक सहायता कार्यक्रम प्रभावी रूप से कर्मचारी स्वास्थ्य और निरंतर कार्यस्थल प्रदर्शन को बनाए रखते हैं।",
       "topic": "Rewards and Employee Welfare",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (C) Implementation of an Employee Assistance Program (EAP)",
+        "Printed answer key: (B) Implementation of an Employee Assistance Program (EAP)",
         "Answer explanation extracted from supplied reference material: Arranging confidential professional counseling and stress management workshops for faculty experiencing severe workplace burnout constitutes an Employee Assistance Program (EAP) intervention."
       ],
       "ai_processed": true,
@@ -3847,18 +3847,18 @@
       "question_english": "Which prestigious role does SCERT UP perform in 'Educational Technology and Digital Content' (e.g., DIKSHA / e-Pathshala / QR Codes)?",
       "question_hindi": "'शैक्षिक प्रौद्योगिकी और डिजिटल सामग्री' (जैसे DIKSHA / ई-पाठशाला / QR कोड) में SCERT UP कौन-सी प्रमुख भूमिका निभाता है?",
       "options_english": [
-        "Manufacturing smartphones for sale",
-        "Banning projectors in DIETs",
         "Creating and curating state-specific e-content, interactive videos, and Energized Textbooks",
+        "Banning projectors in DIETs",
+        "Manufacturing smartphones for sale",
         "Regulating telecom spectrum auctions"
       ],
       "options_hindi": [
-        "बिक्री के लिए स्मार्टफोन बनाना",
-        "DIETs में प्रोजेक्टर पर प्रतिबंध लगाना",
         "राज्य-विशिष्ट ई-सामग्री, संवादात्मक वीडियो और एनर्जाइज्ड पाठ्यपुस्तकें (प्रत्येक अध्याय पर DIKSHA वीडियो/क्विज़ से जुड़े QR कोड सहित) तैयार व क्यूरेट करना",
+        "DIETs में प्रोजेक्टर पर प्रतिबंध लगाना",
+        "बिक्री के लिए स्मार्टफोन बनाना",
         "टेलीकॉम स्पेक्ट्रम नीलामी विनियमित करना"
       ],
-      "correct_answer": "c",
+      "correct_answer": "a",
       "explanation_english": "Energized Textbooks (ETBs) allow any teacher or parent with a smartphone to scan a chapter QR code and access SCERT-verified digital lessons.",
       "explanation_hindi": "एनर्जाइज्ड पाठ्यपुस्तकें (ETBs) किसी भी शिक्षक या अभिभावक को QR कोड स्कैन कर SCERT-सत्यापित डिजिटल पाठ देखने की सुविधा देती हैं।"
     },
@@ -3878,17 +3878,17 @@
       "question_hindi": "सैडलर के साथ सैडलर आयोग में किन प्रमुख ब्रिटिश/अंतर्राष्ट्रीय विद्वानों ने कार्य किया?",
       "options_english": [
         "John Dewey and Maria Montessori",
-        "Prof. Ramsay Muir, Sir Philip Hartog, Dr. Gregory, and Prof. W. W. Hornell",
+        "T. B. Macaulay and Charles Wood",
         "Lord Ripon and W. W. Hunter",
-        "T. B. Macaulay and Charles Wood"
+        "Prof. Ramsay Muir, Sir Philip Hartog, Dr. Gregory, and Prof. W. W. Hornell"
       ],
       "options_hindi": [
         "जॉन डेवी और मारिया मोंटेसरी",
-        "प्रो. रैमसे म्योर, सर फ़िलिप हर्टोग, डॉ. ग्रेगरी और प्रो. डब्ल्यू. डब्ल्यू. हॉर्नेल",
+        "टी. बी. मैकाले और चार्ल्स वुड",
         "लॉर्ड रिपन और डब्ल्यू. डब्ल्यू. हंटर",
-        "टी. बी. मैकाले और चार्ल्स वुड"
+        "प्रो. रैमसे म्योर, सर फ़िलिप हर्टोग, डॉ. ग्रेगरी और प्रो. डब्ल्यू. डब्ल्यू. हॉर्नेल"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Sir Philip Hartog (who later chaired the 1929 Hartog Committee!), Ramsay Muir, J. W. Gregory, and W. W. Hornell served alongside Sadler, Ashutosh Mukherjee, and Ziauddin Ahmad.",
       "explanation_hindi": "सर फ़िलिप हर्टोग (जिन्होंने बाद में 1929 की हर्टोग समिति की अध्यक्षता की!), रैमसे म्योर, जे. डब्ल्यू. ग्रेगरी और डब्ल्यू. डब्ल्यू. हॉर्नेल सदस्य थे।"
     },
@@ -3938,17 +3938,17 @@
       ],
       "options_english": [
         "Two component words; Simple Avyayibhava Samas",
-        "Three component words; Multipaditya Tatpurusha Samas",
+        "Two component words; Samanadhikarana Karmadharay Samas",
         "Four component words; Samahaar Dvandva Samas",
-        "Two component words; Samanadhikarana Karmadharay Samas"
+        "Three component words; Multipaditya Tatpurusha Samas"
       ],
       "options_hindi": [
         "दो घटक पद; साधारण अव्ययीभाव समास",
-        "तीन घटक पद; बहुपदीय तत्पुरुष समास",
+        "दो घटक पद; समानाधिकरण कर्मधारय समास",
         "चार घटक पद; समाहार द्वंद्व समास",
-        "दो घटक पद; समानाधिकरण कर्मधारय समास"
+        "तीन घटक पद; बहुपदीय तत्पुरुष समास"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Three component words; Multipaditya Tatpurusha Samas: 'पर्यावरण-संरक्षण-अधिनियम' is a compound term from administrative vocabulary that consists of three component words—'पर्यावरण', 'संरक्षण', and 'अधिनियम'. Its compound expansion is 'पर्यावरण के संरक्षण का अधिनियम'. The term employs the sequential use of case relations, making it a Multipaditya Tatpurusha Samas due to the presence of three components and the omission of sequential case relations.",
       "explanation_hindi": "तीन घटक पद; बहुपदीय तत्पुरुष समास: 'पर्यावरण-संरक्षण-अधिनियम' प्रशासनिक शब्दावली का एक बहुपदीय सामासिक पद है, जिसमें तीन घटक पद—'पर्यावरण', 'संरक्षण' और 'अधिनियम' सम्मिलित हैं। इसका सामासिक विग्रह 'पर्यावरण के संरक्षण का अधिनियम' होता है। इसमें 'पर्यावरण के संरक्षण' और फिर 'संरक्षण का अधिनियम' के रूप में संबंध कारक की विभक्तियों का उत्तरोत्तर प्रयोग हुआ है। तीन घटकों तथा उत्तरोत्तर संबंध कारक के लोप के कारण यह तीन घटक पदों वाला बहुपदीय तत्पुरुष समास है।",
       "difficulty": "medium",
@@ -4015,18 +4015,18 @@
         "D"
       ],
       "options_english": [
-        "Both A and R are true and R is the correct explanation of A.",
         "Both A and R are true, but R is not the correct explanation of A.",
+        "Both A and R are true and R is the correct explanation of A.",
         "A is true, but R is false.",
         "A is false, but R is true."
       ],
       "options_hindi": [
-        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है।",
         "A और R दोनों सत्य हैं, किन्तु R, A की सही व्याख्या नहीं है।",
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है।",
         "A सत्य है, किन्तु R असत्य है।",
         "A असत्य है, किन्तु R सत्य है।"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Both A and R are true, and R is the correct explanation of A. 'Gold', 'Silver', and 'Oil' are substances that can be measured or weighed, thus they are material nouns. On the other hand, 'Army' and 'Assembly' denote organized groups of individuals, making them collective nouns. The definitions provided in the reason accurately explain the examples given in the statement.",
       "explanation_hindi": "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है। 'सोना', 'चाँदी' और 'तेल' ऐसी वस्तुएँ एवं धातुएँ हैं जिन्हें मापा या तोला जाता है, अतः ये द्रव्यवाचक संज्ञाएँ हैं। जबकि 'सेना' और 'सभा' व्यक्तियों के संगठित समूह का बोध कराती हैं, इसलिए ये समूहवाचक संज्ञाएँ हैं। कारण में दी गई दोनों संज्ञाओं की परिभाषाएँ पूर्णतः सत्य हैं तथा वे अभिकथन के उदाहरणों की सटीक एवं तार्किक व्याख्या प्रस्तुत करती हैं।",
       "difficulty": "medium",

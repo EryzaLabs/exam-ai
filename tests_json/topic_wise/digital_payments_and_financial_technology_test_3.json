@@ -11,8 +11,8 @@
       "question_hindi": "सार्वजनिक ओपन वाई-फाई नेटवर्क का उपयोग करते समय ऑनलाइन नेट बैंकिंग लेनदेन करने से संबंधित मुख्य सुरक्षा जोखिम क्या है?",
       "options_hindi": [
         "सभी लेनदेन मूल्यों पर आयकर अधिभार का स्वचालित लेवी और कटौती।",
-        "पूर्ण नेटवर्क विफलता जो बैंकों को तात्कालिक एसएमएस सत्यापन अलर्ट भेजने से रोकती है।",
         "मैन-इन-द-मिडल (MitM) ईव्सड्रॉपिंग, पैकेट स्निफिंग, और डेटा इंटरसेप्शन।",
+        "पूर्ण नेटवर्क विफलता जो बैंकों को तात्कालिक एसएमएस सत्यापन अलर्ट भेजने से रोकती है।",
         "जुड़ने वाले मोबाइल उपकरण के स्क्रीन डिस्प्ले को स्थायी हार्डवेयर क्षति।"
       ],
       "option_labels": [
@@ -27,20 +27,20 @@
       "question_english": "What is the main security risk associated with utilizing public open Wi-Fi networks for performing online net banking transactions?",
       "options_english": [
         "Automatic levy and deduction of income tax surcharges on all transaction values.",
-        "Complete network failure preventing banks from sending instant SMS verification alerts.",
         "Man-in-the-Middle (MitM) eavesdropping, packet sniffing, and data interception.",
+        "Complete network failure preventing banks from sending instant SMS verification alerts.",
         "Permanent hardware damage caused to the screen display of the connecting mobile device."
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "Utilizing open public wireless networks for internet banking poses severe cyber risks due to lack of encryption and weak access controls. Cyber criminals can deploy packet sniffing tools or execute man-in-the-middle attacks on public networks, intercepting sensitive data streams, login credentials, card numbers, and session tokens transmitted between the user device and financial portal servers.",
-      "explanation_hindi": "सही उत्तर (c) है। सार्वजनिक ओपन वाई-फाई नेटवर्क का उपयोग करते समय ऑनलाइन नेट बैंकिंग में गंभीर साइबर जोखिम होते हैं क्योंकि इसमें एन्क्रिप्शन और कमजोर पहुँच नियंत्रण की कमी होती है। साइबर अपराधी पैकेट स्निफिंग उपकरणों का उपयोग कर सकते हैं या सार्वजनिक नेटवर्क पर मैन-इन-द-मिडल हमले कर सकते हैं, जिससे संवेदनशील डेटा स्ट्रीम, लॉगिन क्रेडेंशियल, कार्ड नंबर और उपयोगकर्ता उपकरण और वित्तीय पोर्टल सर्वर के बीच भेजे गए सत्र टोकन को इंटरसेप्ट किया जा सकता है।",
+      "explanation_hindi": "सही उत्तर (b) है। सार्वजनिक ओपन वाई-फाई नेटवर्क का उपयोग करते समय ऑनलाइन नेट बैंकिंग में गंभीर साइबर जोखिम होते हैं क्योंकि इसमें एन्क्रिप्शन और कमजोर पहुँच नियंत्रण की कमी होती है। साइबर अपराधी पैकेट स्निफिंग उपकरणों का उपयोग कर सकते हैं या सार्वजनिक नेटवर्क पर मैन-इन-द-मिडल हमले कर सकते हैं, जिससे संवेदनशील डेटा स्ट्रीम, लॉगिन क्रेडेंशियल, कार्ड नंबर और उपयोगकर्ता उपकरण और वित्तीय पोर्टल सर्वर के बीच भेजे गए सत्र टोकन को इंटरसेप्ट किया जा सकता है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
         "Public Wi-Fi networks are often unsecured and lack encryption.",
         "Man-in-the-Middle attacks can intercept sensitive information.",
         "Packet sniffing tools can capture data transmitted over networks.",
-        "Printed answer key: (C) Man-in-the-Middle (MitM) eavesdropping, packet sniffing, and data interception."
+        "Printed answer key: (B) Man-in-the-Middle (MitM) eavesdropping, packet sniffing, and data interception."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -48,7 +48,7 @@
     {
       "id": "5e8ac0a1-fb54-4ff3-a62a-211932ab91c1",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "7.\n\nयूपीआई लाइट के लिए प्रति लेनदेन अधिकतम सीमा क्या है, जिसे बिना यूपीआई पिन का उपयोग किए छोटे-मूल्य के ऑफ़लाइन/ऑनलाइन डिजिटल लेनदेन को सुविधाजनक बनाने के लिए पेश किया गया है?",
+      "question_hindi": "यूपीआई लाइट के लिए प्रति लेनदेन अधिकतम सीमा क्या है, जिसे बिना यूपीआई पिन का उपयोग किए छोटे-मूल्य के ऑफ़लाइन/ऑनलाइन डिजिटल लेनदेन को सुविधाजनक बनाने के लिए पेश किया गया है?",
       "options_hindi": [
         "₹100",
         "₹500",
@@ -91,8 +91,8 @@
       "question_hindi": "भारत इंटरफेस फॉर मनी (BHIM) एप्लिकेशन की कौन सी विशेषता उपयोगकर्ताओं को उन व्यक्तियों को धन हस्तांतरित करने की अनुमति देती है जिनके पास वर्चुअल पेमेंट एड्रेस (VPA) या स्मार्टफोन नहीं है?",
       "options_hindi": [
         "संपर्क रहित निकट क्षेत्र संचार भुगतान",
-        "एन्क्रिप्टेड ब्लूटूथ पीयर-टू-पीयर डेटा ट्रांसफर",
         "मानक बैंक खाता संख्या और IFSC ट्रांसफर",
+        "एन्क्रिप्टेड ब्लूटूथ पीयर-टू-पीयर डेटा ट्रांसफर",
         "फीचर फोन USSD कोड *99# नेटवर्क प्रणाली"
       ],
       "option_labels": [
@@ -107,18 +107,18 @@
       "question_english": "Which feature of the Bharat Interface for Money (BHIM) application allows users to transfer funds to individuals who do not possess a Virtual Payment Address (VPA) or smartphone?",
       "options_english": [
         "Contactless Near Field Communication payment",
-        "Encrypted Bluetooth peer-to-peer data transfer",
         "Standard bank account number and IFSC transfer",
+        "Encrypted Bluetooth peer-to-peer data transfer",
         "Feature phone USSD code *99# network system"
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "The Bharat Interface for Money application provides multiple transfer options to accommodate diverse user needs. For beneficiaries who do not possess a Virtual Payment Address or a smartphone, the system allows direct transfers using the recipient’s standard account number and Indian Financial System Code. This ensures broad accessibility, enabling seamless electronic fund distribution across all registered banking accounts.",
-      "explanation_hindi": "सही उत्तर (c) है। भारत इंटरफेस फॉर मनी एप्लिकेशन विभिन्न उपयोगकर्ता आवश्यकताओं को पूरा करने के लिए कई ट्रांसफर विकल्प प्रदान करता है। उन लाभार्थियों के लिए जिनके पास वर्चुअल पेमेंट एड्रेस या स्मार्टफोन नहीं है, यह प्रणाली प्राप्तकर्ता के मानक खाता संख्या और भारतीय वित्तीय प्रणाली कोड का उपयोग करके सीधे ट्रांसफर की अनुमति देती है। यह व्यापक पहुंच सुनिश्चित करता है, जिससे सभी पंजीकृत बैंक खातों के बीच निर्बाध इलेक्ट्रॉनिक धन वितरण संभव होता है।",
+      "explanation_hindi": "सही उत्तर (b) है। भारत इंटरफेस फॉर मनी एप्लिकेशन विभिन्न उपयोगकर्ता आवश्यकताओं को पूरा करने के लिए कई ट्रांसफर विकल्प प्रदान करता है। उन लाभार्थियों के लिए जिनके पास वर्चुअल पेमेंट एड्रेस या स्मार्टफोन नहीं है, यह प्रणाली प्राप्तकर्ता के मानक खाता संख्या और भारतीय वित्तीय प्रणाली कोड का उपयोग करके सीधे ट्रांसफर की अनुमति देती है। यह व्यापक पहुंच सुनिश्चित करता है, जिससे सभी पंजीकृत बैंक खातों के बीच निर्बाध इलेक्ट्रॉनिक धन वितरण संभव होता है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
         "BHIM एप्लिकेशन उपयोगकर्ताओं को सीधे बैंक खाता संख्या और IFSC का उपयोग करके धन हस्तांतरित करने की अनुमति देता है।",
-        "Printed answer key: (C) Standard bank account number and IFSC",
+        "Printed answer key: (B) Standard bank account number and IFSC",
         "यह प्रणाली उन उपयोगकर्ताओं के लिए डिज़ाइन की गई है जिनके पास स्मार्टफोन या VPA नहीं है।",
         "यह भारतीय वित्तीय प्रणाली के तहत कार्य करता है।"
       ],
@@ -130,10 +130,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "सूची I को सूची II के साथ मिलाएं:\nसूची I: (डिजिटल वित्तीय तंत्र)\nP. व्यापारी छूट दर (MDR)\nQ. दो-कारक प्रमाणीकरण (2FA)\nR. टोकनाइजेशन\nS. केंद्रीय बैंक डिजिटल मुद्रा (CBDC)\nसूची II: (मुख्य नियामक / तकनीकी अवधारणा)\nI. डेबिट/क्रेडिट कार्ड लेनदेन को संसाधित करने के लिए व्यापारी से लिया गया शुल्क\nII. पहचान प्रमाणों के दो अलग-अलग रूपों की आवश्यकता वाली सुरक्षा प्रक्रिया\nIII. वास्तविक संवेदनशील कार्ड विवरणों को एक अद्वितीय टोकन कोड के साथ प्रतिस्थापित करने की प्रक्रिया\nIV. केंद्रीय बैंक द्वारा जारी और समर्थित फिएट मुद्रा का डिजिटल रूप\nसही उत्तर चुनें:",
       "options_hindi": [
-        "P-I, Q-II, R-III, S-IV",
+        "P-IV, Q-II, R-III, S-I",
         "P-II, Q-I, R-IV, S-III",
         "P-I, Q-III, R-II, S-IV",
-        "P-IV, Q-II, R-III, S-I"
+        "P-I, Q-II, R-III, S-IV"
       ],
       "option_labels": [
         "A",
@@ -146,20 +146,20 @@
       "language": "bilingual",
       "question_english": "Match List I with List II:\nList I: (Digital Financial Mechanism)\nP. Merchant Discount Rate (MDR)\nQ. Two-Factor Authentication (2FA)\nR. Tokenization\nS. Central Bank Digital Currency (CBDC)\nList II: (Core Regulatory / Technical Concept)\nI. Fee charged to a merchant for processing debit/credit card transactions\nII. Security process requiring two distinct forms of identification credentials\nIII. Process of substituting actual sensitive card details with a unique token code\nIV. Digital form of fiat currency issued and backed by the central bank\nChoose the correct answer from the options given below:",
       "options_english": [
-        "P-I, Q-II, R-III, S-IV",
+        "P-IV, Q-II, R-III, S-I",
         "P-II, Q-I, R-IV, S-III",
         "P-I, Q-III, R-II, S-IV",
-        "P-IV, Q-II, R-III, S-I"
+        "P-I, Q-II, R-III, S-IV"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "The Merchant Discount Rate is the processing fee charged to merchants by acquirers for card payments. Two-Factor Authentication requires two distinct credential sources to verify identity. Tokenization substitutes sensitive card details with dynamic non-sensitive surrogate codes. Central Bank Digital Currency is an official digital representation of sovereign fiat currency issued and backed directly by the central monetary authority.",
-      "explanation_hindi": "सही उत्तर (a) है। व्यापारी छूट दर (MDR) वह शुल्क है जो व्यापारी से कार्ड भुगतान के लिए लिया जाता है। दो-कारक प्रमाणीकरण में पहचान की पुष्टि के लिए दो अलग-अलग प्रमाणों की आवश्यकता होती है। टोकनाइजेशन संवेदनशील कार्ड विवरणों को गतिशील गैर-संवेदनशील प्रतिनिधि कोड के साथ प्रतिस्थापित करता है। केंद्रीय बैंक डिजिटल मुद्रा एक आधिकारिक डिजिटल प्रतिनिधित्व है जो सीधे केंद्रीय मौद्रिक प्राधिकरण द्वारा जारी और समर्थित फिएट मुद्रा है।",
+      "explanation_hindi": "सही उत्तर (d) है। व्यापारी छूट दर (MDR) वह शुल्क है जो व्यापारी से कार्ड भुगतान के लिए लिया जाता है। दो-कारक प्रमाणीकरण में पहचान की पुष्टि के लिए दो अलग-अलग प्रमाणों की आवश्यकता होती है। टोकनाइजेशन संवेदनशील कार्ड विवरणों को गतिशील गैर-संवेदनशील प्रतिनिधि कोड के साथ प्रतिस्थापित करता है। केंद्रीय बैंक डिजिटल मुद्रा एक आधिकारिक डिजिटल प्रतिनिधित्व है जो सीधे केंद्रीय मौद्रिक प्राधिकरण द्वारा जारी और समर्थित फिएट मुद्रा है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
         "MDR is the fee charged to merchants for card transactions.",
         "2FA enhances security by requiring two forms of identification.",
-        "Printed answer key: (A) P-I, Q-II, R-III, S-IV"
+        "Printed answer key: (D) P-I, Q-II, R-III, S-IV"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -207,11 +207,11 @@
     {
       "id": "5ea0c084-58da-46d6-9161-7a98f606424d",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "29. मोबाइल बैंकिंग और डिजिटल लेनदेन में, \"OTP\" संक्षेप का क्या अर्थ है?",
+      "question_hindi": "मोबाइल बैंकिंग और डिजिटल लेनदेन में, \"OTP\" संक्षेप का क्या अर्थ है?",
       "options_hindi": [
-        "ऑनलाइन लेनदेन प्रोटोकॉल",
-        "ऑपरेशनल भुगतान ट्रांसफर",
         "एक बार का पासवर्ड",
+        "ऑपरेशनल भुगतान ट्रांसफर",
+        "ऑनलाइन लेनदेन प्रोटोकॉल",
         "ऑप्टिमल ट्रस्ट पासवर्ड"
       ],
       "option_labels": [
@@ -225,20 +225,20 @@
       "language": "bilingual",
       "question_english": "In mobile banking and digital transactions, what does the abbreviation “OTP” stand for?",
       "options_english": [
-        "Online Transaction Protocol",
-        "Operational Payment Transfer",
         "One-Time Password",
+        "Operational Payment Transfer",
+        "Online Transaction Protocol",
         "Optimal Trust Password"
       ],
-      "correct_answer": "c",
+      "correct_answer": "a",
       "explanation_english": "In digital banking and mobile payment applications, the standard abbreviation OTP stands for One-Time Password. It is a dynamically generated numeric or alphanumeric passcode valid for only a single transaction or session during a limited timeframe. Implementing this dynamic factor provides enhanced authentication security, safeguarding accounts against unauthorized access and credential reuse attacks.",
-      "explanation_hindi": "सही उत्तर (c) है। डिजिटल बैंकिंग और मोबाइल भुगतान अनुप्रयोगों में, \"OTP\" संक्षेप का अर्थ एक बार का पासवर्ड है। यह एक गतिशील रूप से उत्पन्न संख्यात्मक या अल्फ़ान्यूमेरिक पासकोड है जो केवल एकल लेनदेन या सत्र के लिए सीमित समयावधि के दौरान मान्य होता है। इस गतिशील कारक को लागू करने से प्रमाणीकरण सुरक्षा में वृद्धि होती है, जो खातों को अनधिकृत पहुंच और प्रमाण पत्र पुन: उपयोग हमलों से सुरक्षित रखती है।",
+      "explanation_hindi": "सही उत्तर (a) है। डिजिटल बैंकिंग और मोबाइल भुगतान अनुप्रयोगों में, \"OTP\" संक्षेप का अर्थ एक बार का पासवर्ड है। यह एक गतिशील रूप से उत्पन्न संख्यात्मक या अल्फ़ान्यूमेरिक पासकोड है जो केवल एकल लेनदेन या सत्र के लिए सीमित समयावधि के दौरान मान्य होता है। इस गतिशील कारक को लागू करने से प्रमाणीकरण सुरक्षा में वृद्धि होती है, जो खातों को अनधिकृत पहुंच और प्रमाण पत्र पुन: उपयोग हमलों से सुरक्षित रखती है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "easy",
       "key_facts": [
         "OTP stands for One-Time Password, enhancing security in transactions.",
         "It is valid for a single transaction or session.",
-        "Printed answer key: (C) One-Time Password"
+        "Printed answer key: (A) One-Time Password"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -249,9 +249,9 @@
       "question_hindi": "भारत में कौन सा संगठन भुगतान और निपटान प्रणाली अधिनियम, 2007 के प्रावधानों के तहत स्थापित किया गया था, जो खुदरा भुगतान और निपटान प्रणालियों के संचालन के लिए एक छाता संगठन के रूप में कार्य करता है?",
       "options_hindi": [
         "भारतीय रिजर्व बैंक (RBI)",
-        "भारत का राष्ट्रीय भुगतान निगम (NPCI)",
+        "भारतीय बैंकों का संघ (IBA)",
         "सिक्योरिटीज और एक्सचेंज बोर्ड ऑफ इंडिया (SEBI)",
-        "भारतीय बैंकों का संघ (IBA)"
+        "भारत का राष्ट्रीय भुगतान निगम (NPCI)"
       ],
       "option_labels": [
         "A",
@@ -265,19 +265,19 @@
       "question_english": "Which organization in India was established under the provisions of the Payment and Settlement Systems Act, 2007, to act as an umbrella organization for operating retail payments and settlement systems?",
       "options_english": [
         "Reserve Bank of India (RBI)",
-        "National Payments Corporation of India (NPCI)",
+        "Indian Banks’ Association (IBA)",
         "Securities and Exchange Board of India (SEBI)",
-        "Indian Banks’ Association (IBA)"
+        "National Payments Corporation of India (NPCI)"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "The National Payments Corporation of India was created as an umbrella organization for operating retail payment and settlement systems across India. Established under the provisions of the Payment and Settlement Systems Act of 2007, it operates as an initiative of the Reserve Bank of India and the Indian Banks’ Association. It facilitates robust, secure, and accessible digital payment infrastructure throughout the nation.",
-      "explanation_hindi": "सही उत्तर (b) है। भारत का राष्ट्रीय भुगतान निगम खुदरा भुगतान और निपटान प्रणालियों के संचालन के लिए एक छाता संगठन के रूप में कार्य करने के लिए भुगतान और निपटान प्रणाली अधिनियम, 2007 के प्रावधानों के तहत स्थापित किया गया था। यह भारतीय रिजर्व बैंक और भारतीय बैंकों के संघ की पहल के रूप में कार्य करता है। यह देश भर में मजबूत, सुरक्षित और सुलभ डिजिटल भुगतान अवसंरचना को सक्षम करता है।",
+      "explanation_hindi": "सही उत्तर (d) है। भारत का राष्ट्रीय भुगतान निगम खुदरा भुगतान और निपटान प्रणालियों के संचालन के लिए एक छाता संगठन के रूप में कार्य करने के लिए भुगतान और निपटान प्रणाली अधिनियम, 2007 के प्रावधानों के तहत स्थापित किया गया था। यह भारतीय रिजर्व बैंक और भारतीय बैंकों के संघ की पहल के रूप में कार्य करता है। यह देश भर में मजबूत, सुरक्षित और सुलभ डिजिटल भुगतान अवसंरचना को सक्षम करता है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
         "राष्ट्रीय भुगतान निगम (NPCI) खुदरा भुगतान प्रणालियों का संचालन करता है।",
         "यह भुगतान और निपटान प्रणाली अधिनियम, 2007 के तहत स्थापित किया गया था।",
-        "Printed answer key: (B) भारत का राष्ट्रीय भुगतान निगम (NPCI)"
+        "Printed answer key: (D) भारत का राष्ट्रीय भुगतान निगम (NPCI)"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -285,7 +285,7 @@
     {
       "id": "29e43b7f-eca0-41db-8b7e-870e3f8039e5",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "85. EMV चिप डेबिट/क्रेडिट कार्ड में \"EMV\" का क्या अर्थ है?",
+      "question_hindi": "EMV चिप डेबिट/क्रेडिट कार्ड में \"EMV\" का क्या अर्थ है?",
       "options_hindi": [
         "इलेक्ट्रॉनिक मनी वेरिफिकेशन",
         "एन्क्रिप्टेड मोबाइल वेरिफिकेशन",
@@ -325,12 +325,12 @@
     {
       "id": "42db31dd-051a-48dc-b2de-7a913759752d",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "91. राष्ट्रीय इलेक्ट्रॉनिक फंड ट्रांसफर (NEFT) में “बैच प्रोसेसिंग” का प्राथमिक कार्य क्या है?",
+      "question_hindi": "राष्ट्रीय इलेक्ट्रॉनिक फंड ट्रांसफर (NEFT) में “बैच प्रोसेसिंग” का प्राथमिक कार्य क्या है?",
       "options_hindi": [
         "सभी धन हस्तांतरण अनुरोधों को 24 घंटे के लिए एकत्रित किया जाता है और एकल अंत-दिन बैच में एक साथ निपटाया जाता है।",
         "लेनदेन अस्थायी कतारों में रखे जाते हैं जब तक कि शाखा संचालन प्रबंधकों द्वारा मैनुअल प्राधिकरण पूरा नहीं हो जाता।",
-        "विशिष्ट थ्रेशोल्ड से अधिक उच्च-मूल्य के हस्तांतरण अनुरोधों को विशेष रूप से साप्ताहिक निपटान बैचों में संसाधित किया जाता है।",
-        "लेनदेन आधे घंटे के नेट निपटान बैचों में एकत्रित और निपटाए जाते हैं, न कि निरंतर।"
+        "लेनदेन आधे घंटे के नेट निपटान बैचों में एकत्रित और निपटाए जाते हैं, न कि निरंतर।",
+        "विशिष्ट थ्रेशोल्ड से अधिक उच्च-मूल्य के हस्तांतरण अनुरोधों को विशेष रूप से साप्ताहिक निपटान बैचों में संसाधित किया जाता है।"
       ],
       "option_labels": [
         "A",
@@ -345,19 +345,19 @@
       "options_english": [
         "All fund transfer requests are accumulated for 24 hours and settled together in a single end-of-day batch.",
         "Transactions are held in temporary queues until manual authorization is completed by branch operation managers.",
-        "High-value transfer requests exceeding specified thresholds are processed exclusively in weekly clearing batches.",
-        "Transactions are pooled and cleared in half-hourly net settlement batches rather than continuously."
+        "Transactions are pooled and cleared in half-hourly net settlement batches rather than continuously.",
+        "High-value transfer requests exceeding specified thresholds are processed exclusively in weekly clearing batches."
       ],
-      "correct_answer": "d",
+      "correct_answer": "c",
       "explanation_english": "Batch processing in National Electronic Funds Transfer operates by accumulating fund transfer requests over fixed intervals and clearing them in scheduled half-hourly net settlement batches throughout twenty-four hours. Instead of processing transactions individually in real time, the central clearing system calculates net balances across participating financial institutions for each batch, ensuring organized and efficient bulk payment processing.",
-      "explanation_hindi": "सही उत्तर (d) है। राष्ट्रीय इलेक्ट्रॉनिक फंड ट्रांसफर में बैच प्रोसेसिंग निश्चित अंतराल पर धन हस्तांतरण अनुरोधों को एकत्रित करने और उन्हें चौबीस घंटे के दौरान निर्धारित आधे घंटे के नेट निपटान बैचों में निपटाने का कार्य करती है। लेनदेन को व्यक्तिगत रूप से वास्तविक समय में संसाधित करने के बजाय, केंद्रीय निपटान प्रणाली प्रत्येक बैच के लिए भाग लेने वाले वित्तीय संस्थानों के बीच नेट संतुलन की गणना करती है, जिससे संगठित और कुशल बल्क भुगतान प्रोसेसिंग सुनिश्चित होती है।",
+      "explanation_hindi": "सही उत्तर (c) है। राष्ट्रीय इलेक्ट्रॉनिक फंड ट्रांसफर में बैच प्रोसेसिंग निश्चित अंतराल पर धन हस्तांतरण अनुरोधों को एकत्रित करने और उन्हें चौबीस घंटे के दौरान निर्धारित आधे घंटे के नेट निपटान बैचों में निपटाने का कार्य करती है। लेनदेन को व्यक्तिगत रूप से वास्तविक समय में संसाधित करने के बजाय, केंद्रीय निपटान प्रणाली प्रत्येक बैच के लिए भाग लेने वाले वित्तीय संस्थानों के बीच नेट संतुलन की गणना करती है, जिससे संगठित और कुशल बल्क भुगतान प्रोसेसिंग सुनिश्चित होती है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
         "बैच प्रोसेसिंग निश्चित अंतराल पर धन हस्तांतरण अनुरोधों को एकत्रित करती है।",
         "यह आधे घंटे के नेट निपटान बैचों में निपटान करती है।",
         "यह व्यक्तिगत लेनदेन को वास्तविक समय में संसाधित नहीं करती है।",
-        "Printed answer key: (D) Transactions are pooled and cleared in half-hourly net settlement batches rather than continuously."
+        "Printed answer key: (C) Transactions are pooled and cleared in half-hourly net settlement batches rather than continuously."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -365,11 +365,11 @@
     {
       "id": "54b9b977-a88f-4d05-a5d7-fe3e3357ba35",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "39. (1) कॉर्पोरेट इंटरनेट बैंकिंग (CINB) के संदर्भ में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "(1) कॉर्पोरेट इंटरनेट बैंकिंग (CINB) के संदर्भ में, निम्नलिखित में से कौन सा सही है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और मानक विशेषताएँ (1) कॉर्पोरेट इंटरनेट बैंकिंग (CINB) की",
-        "सामान्य सिद्धांत",
         "संचालनात्मक मानदंड",
+        "सामान्य सिद्धांत",
+        "प्राथमिक परिभाषा और मानक विशेषताएँ (1) कॉर्पोरेट इंटरनेट बैंकिंग (CINB) की",
         "रणनीतिक दिशानिर्देश"
       ],
       "option_labels": [
@@ -383,21 +383,21 @@
       "language": "bilingual",
       "question_english": "Regarding (1) Corporate Internet Banking (CINB), which of the following is correct?",
       "options_english": [
-        "Primary definition and standard features of (1) Corporate Internet Banking (CINB)",
-        "General principles",
         "Operational criteria",
+        "General principles",
+        "Primary definition and standard features of (1) Corporate Internet Banking (CINB)",
         "Strategic guidelines"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Corporate Internet Banking provides specialized multi-user digital portal facilities designed for commercial, educational, and public sector organizations. This financial platform enables institutional administrators to manage multiple sub-accounts, execute high-volume vendor disbursements, conduct automated bulk salary payments, and establish customized workflow authorization hierarchies, ensuring comprehensive operational efficiency and control over corporate funds.",
-      "explanation_hindi": "सही उत्तर (a) है। कॉर्पोरेट इंटरनेट बैंकिंग विशेषीकृत बहु-उपयोगकर्ता डिजिटल पोर्टल सुविधाएँ प्रदान करती है जो वाणिज्यिक, शैक्षणिक और सार्वजनिक क्षेत्र के संगठनों के लिए डिज़ाइन की गई हैं। यह वित्तीय मंच संस्थागत प्रशासकों को कई उप-खातों का प्रबंधन करने, उच्च मात्रा में विक्रेता भुगतान करने, स्वचालित बड़े वेतन भुगतान करने और अनुकूलित कार्यप्रवाह प्राधिकरण पदानुक्रम स्थापित करने में सक्षम बनाता है, जिससे कॉर्पोरेट फंड पर व्यापक संचालनात्मक दक्षता और नियंत्रण सुनिश्चित होता है।",
+      "explanation_hindi": "सही उत्तर (c) है। कॉर्पोरेट इंटरनेट बैंकिंग विशेषीकृत बहु-उपयोगकर्ता डिजिटल पोर्टल सुविधाएँ प्रदान करती है जो वाणिज्यिक, शैक्षणिक और सार्वजनिक क्षेत्र के संगठनों के लिए डिज़ाइन की गई हैं। यह वित्तीय मंच संस्थागत प्रशासकों को कई उप-खातों का प्रबंधन करने, उच्च मात्रा में विक्रेता भुगतान करने, स्वचालित बड़े वेतन भुगतान करने और अनुकूलित कार्यप्रवाह प्राधिकरण पदानुक्रम स्थापित करने में सक्षम बनाता है, जिससे कॉर्पोरेट फंड पर व्यापक संचालनात्मक दक्षता और नियंत्रण सुनिश्चित होता है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
         "Corporate Internet Banking is designed for multi-user access.",
         "It supports high-volume vendor disbursements and bulk salary payments.",
         "Custom workflow authorization hierarchies enhance operational control.",
-        "Printed answer key: (A) Primary definition and standard features of (1) Corporate Internet Banking (CINB)"
+        "Printed answer key: (C) Primary definition and standard features of (1) Corporate Internet Banking (CINB)"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -407,10 +407,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "“विषिंग” क्या है?",
       "options_hindi": [
-        "वीडियो फ़िशिंग: सार्वजनिक स्ट्रीमिंग चैनलों पर धोखाधड़ी प्रचार वीडियो विज्ञापनों का स्ट्रीमिंग।",
+        "वॉयस फ़िशिंग: धोखाधड़ी फोन कॉल जो पीड़ितों को गोपनीय बैंकिंग विवरण प्रकट करने के लिए धोखा देती हैं।",
         "विज़ुअल स्किमिंग: एटीएम पर पासवर्ड प्रविष्टियों को देख कर उपयोगकर्ता की पहुँच प्रमाणपत्र चुराना।",
         "वायरस अंतर्ग्रहण: अव्यक्त दुर्भावनापूर्ण ईमेल अटैचमेंट के माध्यम से केंद्रीय बैंकिंग सर्वरों में संक्रमण।",
-        "वॉयस फ़िशिंग: धोखाधड़ी फोन कॉल जो पीड़ितों को गोपनीय बैंकिंग विवरण प्रकट करने के लिए धोखा देती हैं।"
+        "वीडियो फ़िशिंग: सार्वजनिक स्ट्रीमिंग चैनलों पर धोखाधड़ी प्रचार वीडियो विज्ञापनों का स्ट्रीमिंग।"
       ],
       "option_labels": [
         "A",
@@ -423,20 +423,20 @@
       "language": "bilingual",
       "question_english": "What is “Vishing”?",
       "options_english": [
-        "Video Phishing: Streaming fraudulent promotional video advertisements on public streaming channels.",
+        "Voice Phishing: Deceptive phone calls tricking victims into revealing confidential banking details.",
         "Visual Skimming: Stealing user access credentials by observing password entries over shoulders at ATMs.",
         "Virus Infiltration: Infecting internal central banking servers via undetected malicious email attachments.",
-        "Voice Phishing: Deceptive phone calls tricking victims into revealing confidential banking details."
+        "Video Phishing: Streaming fraudulent promotional video advertisements on public streaming channels."
       ],
-      "correct_answer": "d",
+      "correct_answer": "a",
       "explanation_english": "Vishing, or voice phishing, is a social engineering attack where fraudsters initiate deceptive telephone calls while impersonating bank representatives, regulatory officials, or service providers. The attacker uses urgency or technical jargon to manipulate victims into revealing confidential banking information, such as login credentials, card verification numbers, or One-Time Passwords, leading to unauthorized account access and financial loss.",
-      "explanation_hindi": "सही उत्तर (d) है। विषिंग, या वॉयस फ़िशिंग, एक सामाजिक इंजीनियरिंग हमला है जहाँ धोखेबाज़ बैंक प्रतिनिधियों, नियामक अधिकारियों, या सेवा प्रदाताओं की नकल करते हुए धोखाधड़ी फोन कॉल शुरू करते हैं। हमलावर पीड़ितों को गोपनीय बैंकिंग जानकारी प्रकट करने के लिए मजबूर करने के लिए तात्कालिकता या तकनीकी शब्दावली का उपयोग करता है, जैसे कि लॉगिन प्रमाणपत्र, कार्ड सत्यापन नंबर, या एक बार के पासवर्ड, जिससे अनधिकृत खाता पहुंच और वित्तीय हानि होती है।",
+      "explanation_hindi": "सही उत्तर (a) है। विषिंग, या वॉयस फ़िशिंग, एक सामाजिक इंजीनियरिंग हमला है जहाँ धोखेबाज़ बैंक प्रतिनिधियों, नियामक अधिकारियों, या सेवा प्रदाताओं की नकल करते हुए धोखाधड़ी फोन कॉल शुरू करते हैं। हमलावर पीड़ितों को गोपनीय बैंकिंग जानकारी प्रकट करने के लिए मजबूर करने के लिए तात्कालिकता या तकनीकी शब्दावली का उपयोग करता है, जैसे कि लॉगिन प्रमाणपत्र, कार्ड सत्यापन नंबर, या एक बार के पासवर्ड, जिससे अनधिकृत खाता पहुंच और वित्तीय हानि होती है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
         "Vishing is a form of phishing that uses voice communication.",
         "Fraudsters often impersonate trusted entities to gain sensitive information.",
-        "Printed answer key: (D) Voice Phishing: Deceptive phone calls tricking victims into revealing confidential banking details."
+        "Printed answer key: (A) Voice Phishing: Deceptive phone calls tricking victims into revealing confidential banking details."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -444,11 +444,11 @@
     {
       "id": "678ce219-3899-4cec-aad1-2810d349302d",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "78. पहले बार मोबाइल एप्लिकेशन पर UPI प्रोफ़ाइल सेट करने में शामिल चरणों का सही क्रम चुनें:\nA. UPI एप्लिकेशन डाउनलोड करें और एसएमएस के माध्यम से मोबाइल नंबर की पुष्टि करें।",
+      "question_hindi": "पहले बार मोबाइल एप्लिकेशन पर UPI प्रोफ़ाइल सेट करने में शामिल चरणों का सही क्रम चुनें:\nA. UPI एप्लिकेशन डाउनलोड करें और एसएमएस के माध्यम से मोबाइल नंबर की पुष्टि करें।",
       "options_hindi": [
-        "UPI एप्लिकेशन डाउनलोड करें और मोबाइल नंबर की पुष्टि करें",
-        "बैंक खाता लिंक करें।",
         "डेबिट कार्ड क्रेडेंशियल्स का उपयोग करके व्यक्तिगत पहचान संख्या सेट करें।",
+        "बैंक खाता लिंक करें।",
+        "UPI एप्लिकेशन डाउनलोड करें और मोबाइल नंबर की पुष्टि करें",
         "एक अद्वितीय वर्चुअल पेमेंट पता बनाएं।"
       ],
       "option_labels": [
@@ -462,21 +462,21 @@
       "language": "bilingual",
       "question_english": "Select the correct sequence of steps involved in setting up a UPI profile on a mobile application for the first time:\nA. Download UPI application and verify mobile number via SMS.",
       "options_english": [
-        "Download UPI application and verify mobile number via SMS.",
-        "Link bank account.",
         "Configure personal identification number using debit card credentials.",
+        "Link bank account.",
+        "Download UPI application and verify mobile number via SMS.",
         "Create a unique Virtual Payment Address."
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Setting up a mobile payment profile requires downloading the application and verifying the registered mobile number via short message service. Next, the user selects their bank to link the corresponding account. A personal identification number is then configured using debit card credentials, followed by creating a unique Virtual Payment Address to initiate electronic transactions securely.",
-      "explanation_hindi": "सही उत्तर (a) है। मोबाइल भुगतान प्रोफ़ाइल सेट करने के लिए एप्लिकेशन डाउनलोड करना और पंजीकृत मोबाइल नंबर की पुष्टि करना आवश्यक है। इसके बाद, उपयोगकर्ता अपने बैंक का चयन करता है ताकि संबंधित खाते को लिंक किया जा सके। फिर, डेबिट कार्ड क्रेडेंशियल्स का उपयोग करके व्यक्तिगत पहचान संख्या सेट की जाती है, इसके बाद एक अद्वितीय वर्चुअल पेमेंट पता बनाया जाता है ताकि इलेक्ट्रॉनिक लेनदेन को सुरक्षित रूप से शुरू किया जा सके।",
+      "explanation_hindi": "सही उत्तर (c) है। मोबाइल भुगतान प्रोफ़ाइल सेट करने के लिए एप्लिकेशन डाउनलोड करना और पंजीकृत मोबाइल नंबर की पुष्टि करना आवश्यक है। इसके बाद, उपयोगकर्ता अपने बैंक का चयन करता है ताकि संबंधित खाते को लिंक किया जा सके। फिर, डेबिट कार्ड क्रेडेंशियल्स का उपयोग करके व्यक्तिगत पहचान संख्या सेट की जाती है, इसके बाद एक अद्वितीय वर्चुअल पेमेंट पता बनाया जाता है ताकि इलेक्ट्रॉनिक लेनदेन को सुरक्षित रूप से शुरू किया जा सके।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
         "UPI प्रोफ़ाइल सेट करने के लिए मोबाइल नंबर की पुष्टि आवश्यक है।",
         "बैंक खाता लिंक करना आवश्यक है।",
         "व्यक्तिगत पहचान संख्या डेबिट कार्ड से सेट की जाती है।",
-        "Printed answer key: (A) UPI एप्लिकेशन डाउनलोड करें और मोबाइल नंबर की पुष्टि करें।"
+        "Printed answer key: (C) UPI एप्लिकेशन डाउनलोड करें और मोबाइल नंबर की पुष्टि करें।"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -487,9 +487,9 @@
       "question_hindi": "कौन सा तंत्र एक खाता धारक को बैंक को एक निश्चित राशि को आवधिक रूप से डेबिट करने के लिए स्थायी निर्देश देने की अनुमति देता है, जैसे कि उपयोगिता बिल या स्कूल की फीस?\n(1) तात्कालिक भुगतान सेवा (IMPS) प्रणाली",
       "options_hindi": [
         "तात्कालिक भुगतान सेवा (IMPS)",
-        "राष्ट्रीय स्वचालित समाशोधन गृह (NACH)",
+        "राष्ट्रीय इलेक्ट्रॉनिक निधि अंतरण (NEFT)",
         "रियल टाइम ग्रॉस सेटलमेंट (RTGS)",
-        "राष्ट्रीय इलेक्ट्रॉनिक निधि अंतरण (NEFT)"
+        "राष्ट्रीय स्वचालित समाशोधन गृह (NACH)"
       ],
       "option_labels": [
         "A",
@@ -503,20 +503,20 @@
       "question_english": "Which mechanism allows an account holder to give a standing instruction to a bank to debit a specific amount periodically for recurring payments like utility bills or school fees?\n(1) Immediate Payment Service (IMPS) System",
       "options_english": [
         "Immediate Payment Service (IMPS)",
-        "National Automated Clearing House (NACH)",
+        "National Electronic Funds Transfer (NEFT)",
         "Real Time Gross Settlement (RTGS)",
-        "National Electronic Funds Transfer (NEFT)"
+        "National Automated Clearing House (NACH)"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "The National Automated Clearing House is a centralized electronic clearing system developed by the National Payments Corporation of India to facilitate high-volume, recurring periodic payments. It allows account holders to register standing debit mandates, enabling institutions to collect regular payments, such as utility bills, insurance premiums, and educational fees, directly from parents’ bank accounts automatically on scheduled dates.",
-      "explanation_hindi": "सही उत्तर (b) है। राष्ट्रीय स्वचालित निपटान गृह एक केंद्रीकृत इलेक्ट्रॉनिक निपटान प्रणाली है जिसे भारत के राष्ट्रीय भुगतान निगम द्वारा विकसित किया गया है ताकि उच्च मात्रा में आवधिक भुगतान को सुविधाजनक बनाया जा सके। यह खाता धारकों को स्थायी डेबिट आदेश पंजीकृत करने की अनुमति देता है, जिससे संस्थाएं नियमित भुगतान, जैसे कि उपयोगिता बिल, बीमा प्रीमियम और शैक्षिक फीस, स्वचालित रूप से निर्धारित तिथियों पर माता-पिता के बैंक खातों से एकत्र कर सकें।",
+      "explanation_hindi": "सही उत्तर (d) है। राष्ट्रीय स्वचालित निपटान गृह एक केंद्रीकृत इलेक्ट्रॉनिक निपटान प्रणाली है जिसे भारत के राष्ट्रीय भुगतान निगम द्वारा विकसित किया गया है ताकि उच्च मात्रा में आवधिक भुगतान को सुविधाजनक बनाया जा सके। यह खाता धारकों को स्थायी डेबिट आदेश पंजीकृत करने की अनुमति देता है, जिससे संस्थाएं नियमित भुगतान, जैसे कि उपयोगिता बिल, बीमा प्रीमियम और शैक्षिक फीस, स्वचालित रूप से निर्धारित तिथियों पर माता-पिता के बैंक खातों से एकत्र कर सकें।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
         "The National Automated Clearing House facilitates recurring payments.",
         "It allows standing debit mandates for regular payments.",
         "Developed by the National Payments Corporation of India.",
-        "Printed answer key: (B) National Automated Clearing House"
+        "Printed answer key: (D) National Automated Clearing House"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -527,9 +527,9 @@
       "question_hindi": "नीचे दिए गए दो कथन हैं: एक को असर्शन A और दूसरे को कारण R के रूप में लेबल किया गया है। \nअसर्शन A: एकीकृत भुगतान इंटरफेस (UPI) बैंक खातों के बीच तत्काल धन हस्तांतरण की अनुमति देता है। \nकारण R: UPI तत्काल भुगतान सेवा (IMPS) अवसंरचना पर कार्य करता है। \nउपरोक्त कथनों के प्रकाश में, नीचे दिए गए विकल्पों में से सही उत्तर चुनें:",
       "options_hindi": [
         "दोनों A और R सत्य हैं और R A का सही स्पष्टीकरण है।",
-        "दोनों A और R सत्य हैं लेकिन R A का सही स्पष्टीकरण नहीं है",
+        "A असत्य है लेकिन R सत्य है।",
         "A सत्य है लेकिन R असत्य है।",
-        "A असत्य है लेकिन R सत्य है।"
+        "दोनों A और R सत्य हैं लेकिन R A का सही स्पष्टीकरण नहीं है"
       ],
       "option_labels": [
         "A",
@@ -543,19 +543,19 @@
       "question_english": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R. \nAssertion A: The Unified Payments Interface (UPI) permits instant round-the-clock money transfers directly between bank accounts using a Virtual Payment Address (VPA). \nReason R: UPI operates on the Immediate Payment Service (IMPS) infrastructure developed by the National Payments Corporation of India (NPCI). \nIn the light of the above statements, choose the correct answer from the options given below:",
       "options_english": [
         "Both A and R are true and R is the correct explanation of A.",
-        "Both A and R are true but R is not the correct explanation of A.",
+        "A is false but R is true.",
         "A is true but R is false.",
-        "A is false but R is true."
+        "Both A and R are true but R is not the correct explanation of A."
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "The Aadhaar Enabled Payment System allows financial transactions at point-of-sale terminals and Micro ATMs by leveraging the unique twelve-digit Aadhaar identification number alongside biometric authentication, such as fingerprint or iris scans. This dual-verification mechanism confirms the identity of the account holder directly against the national central database, facilitating secure basic banking operations in financial inclusion settings without debit cards.",
-      "explanation_hindi": "सही उत्तर (b) है। आधार सक्षम भुगतान प्रणाली वित्तीय लेनदेन की अनुमति देती है। यह अद्वितीय बारह अंकों के आधार पहचान संख्या के साथ बायोमेट्रिक प्रमाणीकरण का उपयोग करती है। यह दोहरी प्रमाणीकरण तंत्र खाता धारक की पहचान को राष्ट्रीय केंद्रीय डेटाबेस के खिलाफ सीधे पुष्टि करता है।",
+      "explanation_hindi": "सही उत्तर (d) है। आधार सक्षम भुगतान प्रणाली वित्तीय लेनदेन की अनुमति देती है। यह अद्वितीय बारह अंकों के आधार पहचान संख्या के साथ बायोमेट्रिक प्रमाणीकरण का उपयोग करती है। यह दोहरी प्रमाणीकरण तंत्र खाता धारक की पहचान को राष्ट्रीय केंद्रीय डेटाबेस के खिलाफ सीधे पुष्टि करता है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
         "UPI allows instant money transfers using a Virtual Payment Address.",
         "UPI operates on the IMPS infrastructure.",
-        "Printed answer key: (B) Both A and R are true but R is not the correct explanation of A."
+        "Printed answer key: (D) Both A and R are true but R is not the correct explanation of A."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -566,8 +566,8 @@
       "question_hindi": "नीचे दो कथन दिए गए हैं: एक को\nअसर्शन A के रूप में लेबल किया गया है और दूसरे को\nकारण R के रूप में लेबल किया गया है।\nअसर्शन A: इलेक्ट्रॉनिक राष्ट्रीय स्वचालित\nक्लियरिंग हाउस (e-NACH) शैक्षणिक\nसंस्थानों को माता-पिता के बैंक खातों से\nस्वचालित रूप से आवर्ती शुल्क एकत्र करने की\nअनुमति देता है।\nकारण R: e-NACH प्रत्येक व्यक्तिगत लेन-देन\nडेबिट के लिए NPCI कार्यालय में भौतिक\nकागजी कार्रवाई जमा करने की आवश्यकता है।\nउपरोक्त कथनों के प्रकाश में, नीचे दिए गए विकल्पों\nमें से सही उत्तर चुनें:\n(3) A सत्य है लेकिन R असत्य है।",
       "options_hindi": [
         "A और R दोनों सत्य हैं, और R, A की सही व्याख्या है।",
-        "A और R दोनों सत्य हैं, लेकिन R, A की सही व्याख्या नहीं है।",
         "A सत्य है, लेकिन R असत्य है।",
+        "A और R दोनों सत्य हैं, लेकिन R, A की सही व्याख्या नहीं है।",
         "A असत्य है, लेकिन R सत्य है।"
       ],
       "option_labels": [
@@ -582,13 +582,13 @@
       "question_english": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R. Assertion A: Electronic National Automated Clearing House (e-NACH) enables educational institutions to collect recurring fees automatically from parents’ bank accounts. Reason R: e-NACH mandates physical paperwork submission to the NPCI office for every individual transaction debit. In the light of the above statements, choose the correct answer from the options given below: (3) A is true but R is false.",
       "options_english": [
         "Both A and R are true, and R is the correct explanation of A.",
-        "Both A and R are true, but R is NOT the correct explanation of A.",
         "A is true, but R is false.",
+        "Both A and R are true, but R is NOT the correct explanation of A.",
         "A is false, but R is true."
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "Electronic National Automated Clearing House simplifies recurring financial disbursements and collections, allowing institutions to process periodic fee debits efficiently through digital mandates. The system operates entirely through electronic file processing and digital mandate registration, removing the necessity of submitting physical documentation or paper forms to central clearinghouses for individual recurring transaction executions.",
-      "explanation_hindi": "सही उत्तर (c) है। इलेक्ट्रॉनिक राष्ट्रीय स्वचालित क्लियरिंग हाउस आवर्ती वित्तीय वितरण और संग्रह को सरल बनाता है, जिससे संस्थाएँ डिजिटल जनादेशों के माध्यम से आवर्ती शुल्क डेबिट को कुशलतापूर्वक संसाधित कर सकती हैं। यह प्रणाली पूरी तरह से इलेक्ट्रॉनिक फ़ाइल प्रसंस्करण और डिजिटल जनादेश पंजीकरण के माध्यम से संचालित होती है, जिससे व्यक्तिगत आवर्ती लेन-देन निष्पादन के लिए भौतिक दस्तावेज़ या कागज़ के फॉर्म जमा करने की आवश्यकता समाप्त हो जाती है।",
+      "explanation_hindi": "सही उत्तर (b) है। इलेक्ट्रॉनिक राष्ट्रीय स्वचालित क्लियरिंग हाउस आवर्ती वित्तीय वितरण और संग्रह को सरल बनाता है, जिससे संस्थाएँ डिजिटल जनादेशों के माध्यम से आवर्ती शुल्क डेबिट को कुशलतापूर्वक संसाधित कर सकती हैं। यह प्रणाली पूरी तरह से इलेक्ट्रॉनिक फ़ाइल प्रसंस्करण और डिजिटल जनादेश पंजीकरण के माध्यम से संचालित होती है, जिससे व्यक्तिगत आवर्ती लेन-देन निष्पादन के लिए भौतिक दस्तावेज़ या कागज़ के फॉर्म जमा करने की आवश्यकता समाप्त हो जाती है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
@@ -642,7 +642,7 @@
     {
       "id": "95b41d36-a01d-4ca1-8cd9-2444f70475ab",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "89. डिजिटल भुगतान में “वर्चुअल पेमेंट एड्रेस” (VPA) क्या है?\n(1) वह भौतिक सड़क स्थान और डाक कोड\nजो वाणिज्यिक बैंक शाखा का है जहाँ एक\nU",
+      "question_hindi": "डिजिटल भुगतान में “वर्चुअल पेमेंट एड्रेस” (VPA) क्या है?\n(1) वह भौतिक सड़क स्थान और डाक कोड\nजो वाणिज्यिक बैंक शाखा का है जहाँ एक\nU",
       "options_hindi": [
         "वाणिज्यिक बैंक शाखा का भौतिक पता और डाक कोड जहाँ एक UPI उपयोगकर्ता का खाता है",
         "एक बार के डेबिट कार्ड खरीद को अधिकृत करने के लिए SMS के माध्यम से भेजा गया एक अस्थायी छह-अंकीय संख्यात्मक पासवर्ड",
@@ -658,7 +658,7 @@
       "source": "AI-generated from supplied reference material; Digital Payments and Financial Technology",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "89. In digital payments, what is a “Virtual Payment Address” (VPA)?\n(1) The physical street location and postal code of the commercial bank branch where a U",
+      "question_english": "In digital payments, what is a “Virtual Payment Address” (VPA)?\n(1) The physical street location and postal code of the commercial bank branch where a U",
       "options_english": [
         "The physical street location and postal code of the commercial bank branch where a UPI user holds an account",
         "A temporary six-digit numerical password sent via SMS to authorize a one-time debit card purchase",
@@ -685,8 +685,8 @@
       "question_hindi": "रुपे किस प्रकार की भुगतान संरचना है?",
       "options_hindi": [
         "अंतर्राष्ट्रीय मुद्रा कोष द्वारा संचालित विदेशी मुद्रा विनिमय नेटवर्क।",
-        "क्रिप्टो-करेंसी लेनदेन के लिए विशेष रूप से उपयोग किया जाने वाला एक स्वामित्व सॉफ़्टवेयर।",
         "एनपीसीआई द्वारा लॉन्च किया गया एक स्वदेशी घरेलू कार्ड भुगतान नेटवर्क।",
+        "क्रिप्टो-करेंसी लेनदेन के लिए विशेष रूप से उपयोग किया जाने वाला एक स्वामित्व सॉफ़्टवेयर।",
         "विदेशी वाणिज्यिक बैंकों द्वारा उपयोग किया जाने वाला एक निजी नेट बैंकिंग सॉफ़्टवेयर।"
       ],
       "option_labels": [
@@ -701,19 +701,19 @@
       "question_english": "Which type of payment architecture is RuPay?",
       "options_english": [
         "A foreign currency exchange network operated by the International Monetary Fund.",
-        "A proprietary software used exclusively for crypto-currency transactions.",
         "An indigenous domestic card payment network launched by NPCI.",
+        "A proprietary software used exclusively for crypto-currency transactions.",
         "A private net banking software used by foreign commercial banks."
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "RuPay is an indigenous card payment network developed and launched by the National Payments Corporation of India to provide a domestic, low-cost, and secure card payment solution. Fulfilling regulatory objectives for financial inclusion, it facilitates electronic card transactions within India. RuPay aims to reduce dependence on international card networks and promote digital payments in the country.",
-      "explanation_hindi": "सही उत्तर (c) है। रुपे एक स्वदेशी कार्ड भुगतान नेटवर्क है जिसे राष्ट्रीय भुगतान निगम भारत द्वारा विकसित और लॉन्च किया गया है। यह एक घरेलू, कम लागत और सुरक्षित कार्ड भुगतान समाधान प्रदान करता है। यह वित्तीय समावेशन के लिए नियामक उद्देश्यों को पूरा करता है और भारत में इलेक्ट्रॉनिक कार्ड लेनदेन को सुविधाजनक बनाता है।",
+      "explanation_hindi": "सही उत्तर (b) है। रुपे एक स्वदेशी कार्ड भुगतान नेटवर्क है जिसे राष्ट्रीय भुगतान निगम भारत द्वारा विकसित और लॉन्च किया गया है। यह एक घरेलू, कम लागत और सुरक्षित कार्ड भुगतान समाधान प्रदान करता है। यह वित्तीय समावेशन के लिए नियामक उद्देश्यों को पूरा करता है और भारत में इलेक्ट्रॉनिक कार्ड लेनदेन को सुविधाजनक बनाता है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "easy",
       "key_facts": [
         "RuPay is developed by NPCI.",
         "It aims to promote digital payments in India.",
-        "Printed answer key: (C) An indigenous domestic card payment network launched by NPCI."
+        "Printed answer key: (B) An indigenous domestic card payment network launched by NPCI."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -725,8 +725,8 @@
       "options_hindi": [
         "एस्क्रो खाता",
         "डिमैट खाता",
-        "डिजिटल वॉलेट",
-        "नॉस्ट्रो खाता"
+        "नॉस्ट्रो खाता",
+        "डिजिटल वॉलेट"
       ],
       "option_labels": [
         "A",
@@ -741,18 +741,18 @@
       "options_english": [
         "Escrow Account",
         "Demat Account",
-        "Digital Wallet",
-        "Nostro Account"
+        "Nostro Account",
+        "Digital Wallet"
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "A digital wallet is a virtual pre-paid payment instrument that stores funds electronically, allowing users to make rapid online purchases, service payments, and fund transfers. By holding pre-stored monetary balances or linked card details, it simplifies small-value transactions, eliminates the repetitive entry of banking credentials, and offers a secure, convenient medium for day-to-day electronic commerce.",
-      "explanation_hindi": "सही उत्तर (c) है। डिजिटल वॉलेट एक आभासी प्री-पेड भुगतान उपकरण है जो इलेक्ट्रॉनिक रूप से धन को संग्रहीत करता है, जिससे उपयोगकर्ताओं को त्वरित ऑनलाइन खरीदारी, सेवा भुगतान और धन हस्तांतरण करने की अनुमति मिलती है। पूर्व-स्टोर किए गए मौद्रिक संतुलनों या जुड़े कार्ड विवरणों को धारण करके, यह छोटे मूल्य के लेनदेन को सरल बनाता है, बैंकिंग प्रमाणपत्रों के दोहराए जाने वाले प्रवेश को समाप्त करता है, और दिन-प्रतिदिन की इलेक्ट्रॉनिक वाणिज्य के लिए एक सुरक्षित, सुविधाजनक माध्यम प्रदान करता है।",
+      "explanation_hindi": "सही उत्तर (d) है। डिजिटल वॉलेट एक आभासी प्री-पेड भुगतान उपकरण है जो इलेक्ट्रॉनिक रूप से धन को संग्रहीत करता है, जिससे उपयोगकर्ताओं को त्वरित ऑनलाइन खरीदारी, सेवा भुगतान और धन हस्तांतरण करने की अनुमति मिलती है। पूर्व-स्टोर किए गए मौद्रिक संतुलनों या जुड़े कार्ड विवरणों को धारण करके, यह छोटे मूल्य के लेनदेन को सरल बनाता है, बैंकिंग प्रमाणपत्रों के दोहराए जाने वाले प्रवेश को समाप्त करता है, और दिन-प्रतिदिन की इलेक्ट्रॉनिक वाणिज्य के लिए एक सुरक्षित, सुविधाजनक माध्यम प्रदान करता है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "easy",
       "key_facts": [
         "डिजिटल वॉलेट एक प्री-पेड भुगतान उपकरण है।",
         "यह छोटे मूल्य के ऑनलाइन लेनदेन के लिए उपयोग किया जाता है।",
-        "Printed answer key: (c) Digital Wallet"
+        "Printed answer key: (D) Digital Wallet"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

@@ -47,11 +47,11 @@
     {
       "id": "5e8fcc90-5b55-4e2d-afd2-389cb132ed41",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "89. कौन सा सुरक्षा प्रोटोकॉल उपयोगकर्ता के वेब ब्राउज़र और UDISE+ वेब पोर्टल के बीच एन्क्रिप्टेड संचार सुनिश्चित करता है?",
+      "question_hindi": "कौन सा सुरक्षा प्रोटोकॉल उपयोगकर्ता के वेब ब्राउज़र और UDISE+ वेब पोर्टल के बीच एन्क्रिप्टेड संचार सुनिश्चित करता है?",
       "options_hindi": [
         "सरल मेल ट्रांसफर प्रोटोकॉल (SMTP)",
-        "फाइल ट्रांसफर प्रोटोकॉल (FTP) विरासत\nअनएन्क्रिप्टेड",
         "HTTPS (हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल\nसुरक्षित)",
+        "फाइल ट्रांसफर प्रोटोकॉल (FTP) विरासत\nअनएन्क्रिप्टेड",
         "उपयोगकर्ता डाटाग्राम प्रोटोकॉल (UDP) अनएन्क्रिप्टेड"
       ],
       "option_labels": [
@@ -66,19 +66,19 @@
       "question_english": "Which security protocol ensures encrypted communication between a user’s web browser and the UDISE+ web portal?",
       "options_english": [
         "Simple Mail Transfer Protocol (SMTP)",
-        "File Transfer Protocol (FTP) legacy unencrypted",
         "HTTPS (Hypertext Transfer Protocol Secure)",
+        "File Transfer Protocol (FTP) legacy unencrypted",
         "User Datagram Protocol (UDP) unencrypted"
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "Hypertext Transfer Protocol Secure provides encrypted communication and secure data transfer between client web browsers and the UDISE+ portal. HTTPS incorporates SSL and TLS encryption protocols to protect sensitive user credentials, personal student details, and administrative inputs from network eavesdropping, packet interception, and data tampering, preserving web communication security and user privacy during online portal interactions.",
-      "explanation_hindi": "सही उत्तर (c) है। हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल सुरक्षित उपयोगकर्ता के वेब ब्राउज़र और UDISE+ पोर्टल के बीच एन्क्रिप्टेड संचार और सुरक्षित डेटा ट्रांसफर प्रदान करता है। HTTPS संवेदनशील उपयोगकर्ता क्रेडेंशियल, व्यक्तिगत छात्र विवरण और प्रशासनिक इनपुट को नेटवर्क ईव्सड्रॉपिंग, पैकेट इंटरसेप्शन और डेटा छेड़छाड़ से सुरक्षित करने के लिए SSL और TLS एन्क्रिप्शन प्रोटोकॉल को शामिल करता है, ऑनलाइन पोर्टल इंटरैक्शन के दौरान वेब संचार सुरक्षा और उपयोगकर्ता गोपनीयता को बनाए रखता है।",
+      "explanation_hindi": "सही उत्तर (b) है। हाइपरटेक्स्ट ट्रांसफर प्रोटोकॉल सुरक्षित उपयोगकर्ता के वेब ब्राउज़र और UDISE+ पोर्टल के बीच एन्क्रिप्टेड संचार और सुरक्षित डेटा ट्रांसफर प्रदान करता है। HTTPS संवेदनशील उपयोगकर्ता क्रेडेंशियल, व्यक्तिगत छात्र विवरण और प्रशासनिक इनपुट को नेटवर्क ईव्सड्रॉपिंग, पैकेट इंटरसेप्शन और डेटा छेड़छाड़ से सुरक्षित करने के लिए SSL और TLS एन्क्रिप्शन प्रोटोकॉल को शामिल करता है, ऑनलाइन पोर्टल इंटरैक्शन के दौरान वेब संचार सुरक्षा और उपयोगकर्ता गोपनीयता को बनाए रखता है।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
       "key_facts": [
         "HTTPS is essential for secure web communication.",
         "It uses SSL and TLS encryption protocols.",
-        "Printed answer key: (C) HTTPS (Hypertext Transfer Protocol Secure)"
+        "Printed answer key: (B) HTTPS (Hypertext Transfer Protocol Secure)"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -86,7 +86,7 @@
     {
       "id": "c34623a1-6f82-4fd7-b436-f65ad893614d",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "30. संस्थागत रिकॉर्ड के लिए डेटा बैकअप और आपदा पुनर्प्राप्ति रणनीतियों के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. ऑफ-साइट क्लाउड बैकअप स्थानीय भौतिक हार्डवेयर विफलताओं के दौरान डेटा उपलब्धता सुनिश्चित करता है।\nB. दैनिक वृद्धि बैकअप के साथ-साथ समय-समय पर पूर्ण बैकअप डेटा हानि के खिलाफ सुरक्षा प्रदान करते हैं।\nC. आपदा पुनर्प्राप्ति योजनाएँ रिकवरी पॉइंट ऑब्जेक्टिव्स (RPO) और रिकवरी टाइम ऑब्जेक्टिव्स (RTO) को निर्दिष्ट करती हैं।\nD. स्कूल कार्यालय में एकल भौतिक फ्लैश ड्राइव पर डेटा संग्रहीत करना एक पूर्ण आपदा पुनर्प्राप्ति योजना के रूप में पर्याप्त है।\nउपरोक्त में से कौन से कथन सही हैं?",
+      "question_hindi": "संस्थागत रिकॉर्ड के लिए डेटा बैकअप और आपदा पुनर्प्राप्ति रणनीतियों के संबंध में निम्नलिखित कथनों पर विचार करें:\nA. ऑफ-साइट क्लाउड बैकअप स्थानीय भौतिक हार्डवेयर विफलताओं के दौरान डेटा उपलब्धता सुनिश्चित करता है।\nB. दैनिक वृद्धि बैकअप के साथ-साथ समय-समय पर पूर्ण बैकअप डेटा हानि के खिलाफ सुरक्षा प्रदान करते हैं।\nC. आपदा पुनर्प्राप्ति योजनाएँ रिकवरी पॉइंट ऑब्जेक्टिव्स (RPO) और रिकवरी टाइम ऑब्जेक्टिव्स (RTO) को निर्दिष्ट करती हैं।\nD. स्कूल कार्यालय में एकल भौतिक फ्लैश ड्राइव पर डेटा संग्रहीत करना एक पूर्ण आपदा पुनर्प्राप्ति योजना के रूप में पर्याप्त है।\nउपरोक्त में से कौन से कथन सही हैं?",
       "options_hindi": [
         "केवल A, B और C",
         "केवल B, C और D",
@@ -126,7 +126,7 @@
     {
       "id": "b970cf20-4fae-408a-b52e-db1c11dad60a",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "57. एक शैक्षणिक कैलेंडर प्रबंधन उपकरण की कौन सी विशेषता शिक्षकों को पाठ योजनाओं को निर्धारित स्कूल कार्य दिवसों के साथ संरेखित करने में मदद करती है?",
+      "question_hindi": "एक शैक्षणिक कैलेंडर प्रबंधन उपकरण की कौन सी विशेषता शिक्षकों को पाठ योजनाओं को निर्धारित स्कूल कार्य दिवसों के साथ संरेखित करने में मदद करती है?",
       "options_hindi": [
         "दैनिक भौतिक प्रतिस्थापन शिक्षक असाइनमेंट लॉगबुक का स्वचालित उत्पादन",
         "मासिक कर्मचारी भविष्य निधि ब्याज दरों और पेंशन संचय की गणना करना",
@@ -166,10 +166,10 @@
     {
       "id": "61cef65f-974a-468b-a2b8-d73bd21e36dc",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "1. ब्राउज़र फ़ॉर्म में क्लाइंट-साइड इनपुट सत्यापन",
+      "question_hindi": "ब्राउज़र फ़ॉर्म में क्लाइंट-साइड इनपुट सत्यापन",
       "options_hindi": [
-        "विकल्प ए",
         "विकल्प बी",
+        "विकल्प ए",
         "विकल्प सी",
         "विकल्प डी"
       ],
@@ -184,21 +184,21 @@
       "language": "bilingual",
       "question_english": "Client-Side Input Validation in browser form",
       "options_english": [
-        "विकल्प ए",
         "Unified District Information System for",
+        "विकल्प ए",
         "विकल्प सी",
         "विकल्प डी"
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "The acronym UDISE+ stands for Unified District Information System for Education Plus. Initiated by the Ministry of Education in India, this comprehensive platform collects detailed operational data from all recognized schools across the nation. It serves as a vital database for analyzing infrastructure, student enrollment, teacher availability, and academic metrics, thereby facilitating evidence-based educational planning, policy formulation, and efficient resource distribution across states.",
-      "explanation_hindi": "सही उत्तर (b) है। UDISE+ का संक्षिप्त नाम यूनिफाइड डिस्ट्रिक्ट इंफॉर्मेशन सिस्टम फॉर एजुकेशन प्लस है। इसे भारत के शिक्षा मंत्रालय द्वारा शुरू किया गया था, यह व्यापक प्लेटफ़ॉर्म सभी मान्यता प्राप्त स्कूलों से विस्तृत संचालन डेटा एकत्र करता है। यह बुनियादी ढांचे, छात्र नामांकन, शिक्षक उपलब्धता और शैक्षणिक मैट्रिक्स का विश्लेषण करने के लिए एक महत्वपूर्ण डेटाबेस के रूप में कार्य करता है, जिससे साक्ष्य-आधारित शैक्षणिक योजना, नीति निर्माण और राज्यों के बीच संसाधनों का कुशल वितरण संभव होता है।",
+      "explanation_hindi": "सही उत्तर (a) है। UDISE+ का संक्षिप्त नाम यूनिफाइड डिस्ट्रिक्ट इंफॉर्मेशन सिस्टम फॉर एजुकेशन प्लस है। इसे भारत के शिक्षा मंत्रालय द्वारा शुरू किया गया था, यह व्यापक प्लेटफ़ॉर्म सभी मान्यता प्राप्त स्कूलों से विस्तृत संचालन डेटा एकत्र करता है। यह बुनियादी ढांचे, छात्र नामांकन, शिक्षक उपलब्धता और शैक्षणिक मैट्रिक्स का विश्लेषण करने के लिए एक महत्वपूर्ण डेटाबेस के रूप में कार्य करता है, जिससे साक्ष्य-आधारित शैक्षणिक योजना, नीति निर्माण और राज्यों के बीच संसाधनों का कुशल वितरण संभव होता है।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
       "key_facts": [
         "UDISE+ is a comprehensive platform for educational data management.",
         "It collects data from all recognized schools in India.",
         "It aids in evidence-based educational planning and policy formulation.",
-        "Printed answer key: (B) Unified District Information System for"
+        "Printed answer key: (A) Unified District Information System for"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -208,10 +208,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दो कथन दिए गए हैं: एक को\nअसर्शन (A) और दूसरे को\nकारण (R) के रूप में लेबल किया गया है।\nअसर्शन (A): वास्तविक समय के बायोमेट्रिक उपस्थिति\nप्रणालियाँ दूरस्थ स्कूलों में\nशिक्षक की अनुपस्थिति को कम करने में मदद करती हैं।\nकारण (R): बायोमेट्रिक प्रणालियाँ भौतिक\nबायोमेट्रिक लक्षणों को सटीक समय के साथ\nपंजीकृत करती हैं, जिससे सत्यापित और\nछेड़छाड़-प्रूफ उपस्थिति रिकॉर्ड बनते हैं।\nनिम्नलिखित में से कौन सा विकल्प सही है?",
       "options_hindi": [
-        "दोनों A और R सत्य हैं और R A का सही\nव्याख्या है।",
+        "A असत्य है लेकिन R सत्य है।",
         "दोनों A और R सत्य हैं लेकिन R A का\nसही व्याख्या नहीं है।",
         "A सत्य है लेकिन R असत्य है।",
-        "A असत्य है लेकिन R सत्य है।"
+        "दोनों A और R सत्य हैं और R A का सही\nव्याख्या है।"
       ],
       "option_labels": [
         "A",
@@ -224,20 +224,20 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): Real-time biometric attendance systems help reduce chronic teacher absenteeism in remote schools. Reason (R): Biometric systems register physical biometric traits along with exact timestamps, creating verifiable and tamper-proof attendance records. Which of the following options is correct?",
       "options_english": [
-        "Both A and R are true and R is the correct explanation of A.",
+        "A is false but R is true.",
         "Both A and R are true but R is not the correct explanation of A.",
         "A is true but R is false.",
-        "A is false but R is true."
+        "Both A and R are true and R is the correct explanation of A."
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Real-time biometric attendance tracking effectively reduces chronic staff absenteeism in remote educational institutions. Biometric devices capture unique physical traits alongside immutable timestamps upon arrival and departure, generating tamper-proof attendance logs. Eliminating manual register manipulation creates transparent verification, encourages accountability, and ensures that attendance records are accurate and reliable.",
-      "explanation_hindi": "सही उत्तर (a) है। वास्तविक समय के बायोमेट्रिक उपस्थिति ट्रैकिंग दूरस्थ शैक्षणिक संस्थानों में दीर्घकालिक स्टाफ अनुपस्थिति को प्रभावी ढंग से कम करती है। बायोमेट्रिक उपकरण आगमन और प्रस्थान पर अद्वितीय भौतिक लक्षणों के साथ अपरिवर्तनीय समय चिह्नों को कैप्चर करते हैं, जिससे छेड़छाड़-प्रूफ उपस्थिति लॉग उत्पन्न होते हैं। मैनुअल रजिस्टर हेरफेर को समाप्त करना पारदर्शी सत्यापन, जवाबदेही को प्रोत्साहित करता है, और यह सुनिश्चित करता है कि उपस्थिति रिकॉर्ड सटीक और विश्वसनीय हैं।",
+      "explanation_hindi": "सही उत्तर (d) है। वास्तविक समय के बायोमेट्रिक उपस्थिति ट्रैकिंग दूरस्थ शैक्षणिक संस्थानों में दीर्घकालिक स्टाफ अनुपस्थिति को प्रभावी ढंग से कम करती है। बायोमेट्रिक उपकरण आगमन और प्रस्थान पर अद्वितीय भौतिक लक्षणों के साथ अपरिवर्तनीय समय चिह्नों को कैप्चर करते हैं, जिससे छेड़छाड़-प्रूफ उपस्थिति लॉग उत्पन्न होते हैं। मैनुअल रजिस्टर हेरफेर को समाप्त करना पारदर्शी सत्यापन, जवाबदेही को प्रोत्साहित करता है, और यह सुनिश्चित करता है कि उपस्थिति रिकॉर्ड सटीक और विश्वसनीय हैं।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
       "key_facts": [
         "Real-time biometric systems enhance attendance accuracy.",
         "Biometric traits and timestamps ensure tamper-proof records.",
-        "Printed answer key: (A) Both A and R are true and R is the correct explanation of A.",
+        "Printed answer key: (D) Both A and R are true and R is the correct explanation of A.",
         "Chronic absenteeism can be mitigated through technology."
       ],
       "ai_processed": true,
@@ -248,8 +248,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "सूची I को सूची II से मिलाएँ:\nसूची I: (डेटा सुरक्षा तंत्र)\nP. भूमिका-आधारित पहुँच नियंत्रण\nQ. एन्क्रिप्शन\nR. आवधिक डेटा ऑडिट\nS. ऑडिट ट्रेल लॉग\nसूची II: (संचालनात्मक उद्देश्य)\nI. संवेदनशील डेटा को अनधिकृत दृश्यता से सुरक्षित करना\nII. संस्थागत पदानुक्रम के आधार पर उपयोगकर्ता अनुमतियों को परिभाषित करना\nIII. उपयोगकर्ता टाइमस्टैम्प के साथ हर डेटा सम्मिलन, संशोधन और विलोपन को रिकॉर्ड करना\nIV. डेटा की अखंडता और नीतियों के अनुपालन की नियमित जांच करना",
       "options_hindi": [
-        "P-II, Q-I, R-IV, S-III",
         "P-I, Q-II, R-III, S-IV",
+        "P-II, Q-I, R-IV, S-III",
         "P-III, Q-IV, R-II, S-I",
         "P-IV, Q-III, R-I, S-II"
       ],
@@ -264,12 +264,12 @@
       "language": "bilingual",
       "question_english": "Match List I with List II:\nList I: (Data Security Mechanism)\nP. Role-Based Access Control\nQ. Encryption\nR. Periodic Data Audit\nS. Audit Trail Log\nList II: (Operational Purpose)\nI. Protecting sensitive data at rest and in transit from unauthorized viewing\nII. Defining user permissions based on institutional hierarchy\nIII. Recording every data insertion, modification, and deletion with user timestamp\nIV. Regularly checking data integrity and compliance with policies",
       "options_english": [
-        "P-II, Q-I, R-IV, S-III",
         "P-I, Q-II, R-III, S-IV",
+        "P-II, Q-I, R-IV, S-III",
         "P-III, Q-IV, R-II, S-I",
         "P-IV, Q-III, R-I, S-II"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Securing educational databases requires multiple technical mechanisms. Role-Based Access Control defines user permissions based on institutional hierarchy. Encryption protects sensitive data at rest and during transit against unauthorized intercept. Periodic data audits systematically verify digital entries against physical source documents. Finally, audit trail logs record every record creation, edit, or deletion with user timestamps, maintaining full accountability across operations.",
       "explanation_hindi": "शैक्षिक डेटाबेस को सुरक्षित करने के लिए कई तकनीकी तंत्रों की आवश्यकता होती है। भूमिका-आधारित पहुँच नियंत्रण संस्थागत पदानुक्रम के आधार पर उपयोगकर्ता अनुमतियों को परिभाषित करता है। एन्क्रिप्शन संवेदनशील डेटा को अनधिकृत इंटरसेप्ट से सुरक्षित करता है। आवधिक डेटा ऑडिट डिजिटल प्रविष्टियों को भौतिक स्रोत दस्तावेजों के खिलाफ व्यवस्थित रूप से सत्यापित करता है। अंततः, ऑडिट ट्रेल लॉग हर रिकॉर्ड निर्माण, संपादन या विलोपन को उपयोगकर्ता टाइमस्टैम्प के साथ रिकॉर्ड करता है, जिससे संचालन में पूर्ण जवाबदेही बनी रहती है।",
       "topic": "School Data Management and Information Systems",
@@ -278,7 +278,7 @@
         "Role-Based Access Control defines user permissions based on institutional hierarchy.",
         "Encryption protects sensitive data at rest and in transit.",
         "Periodic data audits verify digital entries against physical documents.",
-        "Printed answer key: (A) P-II, Q-I, R-IV, S-III"
+        "Printed answer key: (B) P-II, Q-I, R-IV, S-III"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -289,9 +289,9 @@
       "question_hindi": "यह बडी पंचिंग को रोकता है और सत्यापित करता है, निम्नलिखित में से कौन सा सही है?",
       "options_hindi": [
         "यह बडी पंचिंग को रोकता है और सत्यापित करने की प्राथमिक परिभाषा और मानक विशेषताएँ",
-        "सामान्य सिद्धांत",
+        "रणनीतिक दिशानिर्देश",
         "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "सामान्य सिद्धांत"
       ],
       "option_labels": [
         "A",
@@ -305,19 +305,19 @@
       "question_english": "Regarding It prevents buddy punching and verifies, which of the following is correct?",
       "options_english": [
         "Primary definition and standard features of It prevents buddy punching and verifies",
-        "General principles",
+        "Strategic guidelines",
         "Operational criteria",
-        "Strategic guidelines"
+        "General principles"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Biometric attendance systems record unique physiological traits, such as fingerprints or facial scans, along with exact time logs upon entry and exit. This technology eliminates proxy marking and buddy punching, which frequently occur in traditional manual register tracking. By ensuring authentic physical presence on school premises, biometric verification enhances staff discipline, accurate payroll generation, and transparent reporting for educational administration.",
-      "explanation_hindi": "सही उत्तर (b) है। बायोमेट्रिक उपस्थिति प्रणाली अद्वितीय शारीरिक लक्षणों, जैसे कि फिंगरप्रिंट या चेहरे की स्कैनिंग, के साथ-साथ प्रवेश और निकासी के समय लॉग को रिकॉर्ड करती है। यह तकनीक प्रॉक्सी मार्किंग और बडी पंचिंग को समाप्त करती है, जो पारंपरिक मैनुअल रजिस्टर ट्रैकिंग में अक्सर होती है। स्कूल परिसर में वास्तविक शारीरिक उपस्थिति सुनिश्चित करके, बायोमेट्रिक सत्यापन स्टाफ अनुशासन, सटीक वेतन उत्पादन, और शैक्षणिक प्रशासन के लिए पारदर्शी रिपोर्टिंग को बढ़ाता है।",
+      "explanation_hindi": "सही उत्तर (d) है। बायोमेट्रिक उपस्थिति प्रणाली अद्वितीय शारीरिक लक्षणों, जैसे कि फिंगरप्रिंट या चेहरे की स्कैनिंग, के साथ-साथ प्रवेश और निकासी के समय लॉग को रिकॉर्ड करती है। यह तकनीक प्रॉक्सी मार्किंग और बडी पंचिंग को समाप्त करती है, जो पारंपरिक मैनुअल रजिस्टर ट्रैकिंग में अक्सर होती है। स्कूल परिसर में वास्तविक शारीरिक उपस्थिति सुनिश्चित करके, बायोमेट्रिक सत्यापन स्टाफ अनुशासन, सटीक वेतन उत्पादन, और शैक्षणिक प्रशासन के लिए पारदर्शी रिपोर्टिंग को बढ़ाता है।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
       "key_facts": [
         "Biometric systems enhance attendance accuracy and discipline.",
         "Eliminates proxy marking and buddy punching.",
-        "Printed answer key: (B) यह बडी पंचिंग को रोकता है और सत्यापित करने की प्राथमिक परिभाषा और मानक विशेषताएँ"
+        "Printed answer key: (D) यह बडी पंचिंग को रोकता है और सत्यापित करने की प्राथमिक परिभाषा और मानक विशेषताएँ"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -327,8 +327,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दो कथन दिए गए हैं: एक को\nअसर्शन (A) और दूसरे को\nकारण (R) के रूप में लेबल किया गया है।\nअसर्शन (A): स्कूल से बाहर के बच्चों (OOSC) का डेटा कैप्चर करना\nऔर राज्य शिक्षा पोर्टलों में मुख्यधारा की प्रगति\nको ट्रैक करना सार्वभौमिक शिक्षा लक्ष्यों को\nप्राप्त करने के लिए महत्वपूर्ण है।\nकारण (R): व्यक्तिगत बच्चे की आईडी को ट्रैक करना\nडुप्लिकेट नामांकन को रोकता है और\nस्कूलों के बीच प्रवासी और कमजोर बच्चों का\nनिरंतर ट्रैकिंग सक्षम करता है।\nनिम्नलिखित में से कौन सा विकल्प सही है?",
       "options_hindi": [
-        "दोनों A और R सत्य हैं और R A का सही\nव्याख्या है।",
         "दोनों A और R सत्य हैं लेकिन R A का\nसही व्याख्या नहीं है।",
+        "दोनों A और R सत्य हैं और R A का सही\nव्याख्या है।",
         "A सत्य है लेकिन R गलत है।",
         "A गलत है लेकिन R सत्य है।"
       ],
@@ -343,21 +343,21 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): Data capture of out-of-school children (OOSC) and mainstreaming progress in state education portals is vital for achieving universal education goals. Reason (R): Tracking individual child IDs prevents double enrollment and enables continuous tracking of migrant and vulnerable children across schools. Which of the following options is correct?",
       "options_english": [
-        "Both A and R are true and R is the correct explanation of A.",
         "Both A and R are true but R is not the correct explanation of A.",
+        "Both A and R are true and R is the correct explanation of A.",
         "A is true but R is false.",
         "A is false but R is true."
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Documenting out-of-school children and tracking mainstreaming progress in state portals is vital for achieving universal education goals. Assigning unique tracking IDs to students prevents duplicate registrations and enables continuous tracking of migrant and vulnerable children during school transfers. System tracking guarantees uninterrupted access to social welfare benefits, supports continuous monitoring, and aids retention efforts across public schools.",
-      "explanation_hindi": "सही उत्तर (a) है। स्कूल से बाहर के बच्चों का डेटा कैप्चर करना और राज्य शिक्षा पोर्टलों में मुख्यधारा की प्रगति को ट्रैक करना सार्वभौमिक शिक्षा लक्ष्यों को प्राप्त करने के लिए महत्वपूर्ण है। छात्रों को अद्वितीय ट्रैकिंग आईडी असाइन करना डुप्लिकेट नामांकन को रोकता है और स्कूलों के बीच प्रवासी और कमजोर बच्चों की निरंतर ट्रैकिंग को सक्षम करता है। सिस्टम ट्रैकिंग सामाजिक कल्याण लाभों तक निरंतर पहुंच की गारंटी देती है, निरंतर निगरानी का समर्थन करती है, और सार्वजनिक स्कूलों में रिटेंशन प्रयासों में सहायता करती है।",
+      "explanation_hindi": "सही उत्तर (b) है। स्कूल से बाहर के बच्चों का डेटा कैप्चर करना और राज्य शिक्षा पोर्टलों में मुख्यधारा की प्रगति को ट्रैक करना सार्वभौमिक शिक्षा लक्ष्यों को प्राप्त करने के लिए महत्वपूर्ण है। छात्रों को अद्वितीय ट्रैकिंग आईडी असाइन करना डुप्लिकेट नामांकन को रोकता है और स्कूलों के बीच प्रवासी और कमजोर बच्चों की निरंतर ट्रैकिंग को सक्षम करता है। सिस्टम ट्रैकिंग सामाजिक कल्याण लाभों तक निरंतर पहुंच की गारंटी देती है, निरंतर निगरानी का समर्थन करती है, और सार्वजनिक स्कूलों में रिटेंशन प्रयासों में सहायता करती है।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
       "key_facts": [
         "Documenting out-of-school children is essential for universal education.",
         "Unique child IDs prevent double enrollment.",
         "Tracking supports migrant and vulnerable children's education.",
-        "Printed answer key: (A) Both A and R are true and R is the correct explanation of A."
+        "Printed answer key: (B) Both A and R are true and R is the correct explanation of A."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -367,8 +367,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "एक ERP इन्वेंटरी मॉड्यूल में, \"पुनःआदेश स्तर\" शब्द का क्या अर्थ है?\n(1) अधिकतम वैधानिक मूल्य सीमा जो एक स्कूल\nकंप्यूटर पेपर खरीदते समय कानूनी रूप से\nभुगतान करने की अनुमति है। \n(2) न्यूनतम स्टॉक सीमा जिस पर एक\nपुनःपूर्ति आदेश सक्रिय होता है।",
       "options_hindi": [
-        "अधिकतम वैधानिक मूल्य सीमा जो एक स्कूल कंप्यूटर पेपर खरीदते समय कानूनी रूप से भुगतान करने की अनुमति है।",
         "न्यूनतम स्टॉक सीमा जिस पर एक पुनःपूर्ति आदेश सक्रिय होता है।",
+        "अधिकतम वैधानिक मूल्य सीमा जो एक स्कूल कंप्यूटर पेपर खरीदते समय कानूनी रूप से भुगतान करने की अनुमति है।",
         "वार्षिक स्टेशनरी आपूर्ति रखने के लिए उपलब्ध कुल गोदाम भंडारण क्षमता।",
         "वित्तीय लेखापरीक्षा तिथि जिस पर पुरानी इन्वेंटरी संपत्तियों का मूल्यह्रास कर उन्हें बट्टे खाते में डाला जाता है।"
       ],
@@ -383,20 +383,20 @@
       "language": "bilingual",
       "question_english": "In an ERP Inventory Module, what does the term 'Reorder Level' refer to? The maximum statutory price limit a school is legally permitted to pay when procuring computer paper. The minimum stock threshold at which a replenishment order is triggered.",
       "options_english": [
-        "The maximum statutory price limit a school is legally permitted to pay when procuring computer paper.",
         "The minimum stock threshold at which a replenishment order is triggered.",
+        "The maximum statutory price limit a school is legally permitted to pay when procuring computer paper.",
         "The total warehouse storage capacity available for keeping annual stationery supplies.",
         "The financial audit date on which old inventory assets are depreciated and written off."
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "In an ERP Inventory Module, the reorder level represents a predetermined minimum stock threshold for consumable materials or institutional assets. When inventory drops to this specific quantity, the system automatically triggers a replenishment alert or purchase requisition. Automated tracking prevents stockouts of essential items like laboratory supplies and classroom paper, ensuring continuous administrative operations without overstocking unnecessary inventory.",
-      "explanation_hindi": "सही उत्तर (b) है। एक ERP इन्वेंटरी मॉड्यूल में, पुनःआदेश स्तर उपभोग्य सामग्रियों या संस्थागत संपत्तियों के लिए एक पूर्व निर्धारित न्यूनतम स्टॉक सीमा का प्रतिनिधित्व करता है। जब इन्वेंटरी इस विशिष्ट मात्रा तक गिरती है, तो प्रणाली स्वचालित रूप से एक पुनःपूर्ति अलर्ट या खरीद अनुरोध सक्रिय करती है। स्वचालित ट्रैकिंग आवश्यक वस्तुओं जैसे प्रयोगशाला आपूर्ति और कक्षा के कागज की स्टॉकआउट को रोकती है, जिससे निरंतर प्रशासनिक संचालन सुनिश्चित होता है।",
+      "explanation_hindi": "सही उत्तर (a) है। एक ERP इन्वेंटरी मॉड्यूल में, पुनःआदेश स्तर उपभोग्य सामग्रियों या संस्थागत संपत्तियों के लिए एक पूर्व निर्धारित न्यूनतम स्टॉक सीमा का प्रतिनिधित्व करता है। जब इन्वेंटरी इस विशिष्ट मात्रा तक गिरती है, तो प्रणाली स्वचालित रूप से एक पुनःपूर्ति अलर्ट या खरीद अनुरोध सक्रिय करती है। स्वचालित ट्रैकिंग आवश्यक वस्तुओं जैसे प्रयोगशाला आपूर्ति और कक्षा के कागज की स्टॉकआउट को रोकती है, जिससे निरंतर प्रशासनिक संचालन सुनिश्चित होता है।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "easy",
       "key_facts": [
         "Reorder level is crucial for inventory management.",
         "Triggers replenishment orders to avoid stockouts.",
-        "Printed answer key: (B) The minimum stock threshold at which a replenishment order is triggered.",
+        "Printed answer key: (A) The minimum stock threshold at which a replenishment order is triggered.",
         "Automated systems enhance operational efficiency."
       ],
       "ai_processed": true,
@@ -407,10 +407,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "राष्ट्रीय और राज्य स्तर पर तैनात 'विद्या समीक्षा केंद्र' (VSK) का प्राथमिक ध्यान क्या है?",
       "options_hindi": [
-        "सीखने के परिणामों, उपस्थिति, और प्रशासनिक दक्षता की निगरानी के लिए डेटा एनालिटिक्स और डैशबोर्ड का उपयोग करना",
+        "वरिष्ठ विश्वविद्यालय प्रोफेसरों की सीधी भर्ती, साक्षात्कार, और प्लेसमेंट प्रक्रिया का प्रबंधन करना",
         "सभी जिला स्तरों पर वार्षिक शारीरिक खेल प्रतियोगिताओं और एथलेटिक मीट का आयोजन और संचालन करना",
         "प्राथमिक शैक्षणिक संस्थानों के लिए निर्धारित भौतिक पाठ्यपुस्तकों का संपादन, प्रिंटिंग, और प्रकाशन करना",
-        "वरिष्ठ विश्वविद्यालय प्रोफेसरों की सीधी भर्ती, साक्षात्कार, और प्लेसमेंट प्रक्रिया का प्रबंधन करना"
+        "सीखने के परिणामों, उपस्थिति, और प्रशासनिक दक्षता की निगरानी के लिए डेटा एनालिटिक्स और डैशबोर्ड का उपयोग करना"
       ],
       "option_labels": [
         "A",
@@ -423,21 +423,21 @@
       "language": "bilingual",
       "question_english": "What is the primary focus of the “Vidya Samiksha Kendra” (VSK) deployed at national and state levels?",
       "options_english": [
-        "Using data analytics and dashboards to monitor learning outcomes, attendance, and administrative efficiency",
+        "Managing the direct recruitment, interviewing, and placement process of senior university professors",
         "Organizing and conducting annual physical sports tournaments and athletic meets across all district levels",
         "Editing, printing, and publishing physical paper textbooks designated for primary educational institutions",
-        "Managing the direct recruitment, interviewing, and placement process of senior university professors"
+        "Using data analytics and dashboards to monitor learning outcomes, attendance, and administrative efficiency"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Vidya Samiksha Kendras serve as central data intelligence and monitoring hubs at national and state levels. These centers aggregate live educational data streams using advanced analytics and visual dashboards. Education leaders monitor key performance indicators, including student learning outcomes, daily attendance, and scheme implementation efficiency, using real-time insights to drive systemic administrative reforms and improve overall educational delivery.",
-      "explanation_hindi": "सही उत्तर (a) है। विद्या समीक्षा केंद्र राष्ट्रीय और राज्य स्तर पर केंद्रीय डेटा बुद्धिमत्ता और निगरानी केंद्र के रूप में कार्य करते हैं। ये केंद्र उन्नत विश्लेषण और दृश्य डैशबोर्ड का उपयोग करके लाइव शैक्षणिक डेटा धाराओं को एकत्र करते हैं। शिक्षा के नेता प्रमुख प्रदर्शन संकेतकों की निगरानी करते हैं, जिसमें छात्र सीखने के परिणाम, दैनिक उपस्थिति, और योजना कार्यान्वयन दक्षता शामिल हैं, वास्तविक समय की अंतर्दृष्टियों का उपयोग करके प्रणालीगत प्रशासनिक सुधारों को प्रेरित करते हैं और समग्र शैक्षणिक वितरण में सुधार करते हैं।",
+      "explanation_hindi": "सही उत्तर (d) है। विद्या समीक्षा केंद्र राष्ट्रीय और राज्य स्तर पर केंद्रीय डेटा बुद्धिमत्ता और निगरानी केंद्र के रूप में कार्य करते हैं। ये केंद्र उन्नत विश्लेषण और दृश्य डैशबोर्ड का उपयोग करके लाइव शैक्षणिक डेटा धाराओं को एकत्र करते हैं। शिक्षा के नेता प्रमुख प्रदर्शन संकेतकों की निगरानी करते हैं, जिसमें छात्र सीखने के परिणाम, दैनिक उपस्थिति, और योजना कार्यान्वयन दक्षता शामिल हैं, वास्तविक समय की अंतर्दृष्टियों का उपयोग करके प्रणालीगत प्रशासनिक सुधारों को प्रेरित करते हैं और समग्र शैक्षणिक वितरण में सुधार करते हैं।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
       "key_facts": [
         "डेटा एनालिटिक्स और डैशबोर्ड का उपयोग",
         "छात्र सीखने के परिणामों और उपस्थिति की निगरानी",
         "प्रशासनिक दक्षता में सुधार",
-        "Printed answer key: (A) Using data analytics and dashboards to"
+        "Printed answer key: (D) Using data analytics and dashboards to"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -445,7 +445,7 @@
     {
       "id": "21a1d4c1-c976-494e-8208-9f2d6dad2c49",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "48. कौन सा राज्य-स्तरीय पहल/प्लेटफ़ॉर्म स्कूल डेटाबेस के साथ एकीकृत होता है ताकि तेलंगाना में छात्र नामांकन, बाल जानकारी और शैक्षिक प्रोत्साहन कार्यान्वयन को ट्रैक किया जा सके?",
+      "question_hindi": "कौन सा राज्य-स्तरीय पहल/प्लेटफ़ॉर्म स्कूल डेटाबेस के साथ एकीकृत होता है ताकि तेलंगाना में छात्र नामांकन, बाल जानकारी और शैक्षिक प्रोत्साहन कार्यान्वयन को ट्रैक किया जा सके?",
       "options_hindi": [
         "टीएस-आईपास औद्योगिक पोर्टल",
         "तेलंगाना चाइल्ड इंफो / समग्र शिक्षा एमआईएस पोर्टल",
@@ -566,8 +566,8 @@
       "question_hindi": "संस्थानिक डेटा आर्किटेक्चर में \"सिंगल सोर्स ऑफ ट्रुथ\" (SSOT) शब्द का क्या अर्थ है?",
       "options_hindi": [
         "प्रत्येक कार्यात्मक विभाग को विरोधाभासी स्वतंत्र कागजी डेटा रजिस्टर बनाए रखने की अनुमति देना",
-        "आवश्यक संस्थागत डेटा को केवल एक केंद्रीय प्रशासनिक कार्यालय में बंद भौतिक कागजी फ़ाइलों पर संग्रहीत करना",
         "डेटा को केंद्रीय रूप से संग्रहीत करना ताकि सभी अनुप्रयोग एक समान, विरोधाभासी जानकारी प्राप्त कर सकें",
+        "आवश्यक संस्थागत डेटा को केवल एक केंद्रीय प्रशासनिक कार्यालय में बंद भौतिक कागजी फ़ाइलों पर संग्रहीत करना",
         "राज्य और जिला शिक्षा कार्यालयों में सभी उपयोगकर्ता रिकॉर्ड संपादन विशेषाधिकार पूरी तरह से अक्षम करना"
       ],
       "option_labels": [
@@ -582,20 +582,20 @@
       "question_english": "What does the term “Single Source of Truth” (SSOT) signify in institutional data architecture?",
       "options_english": [
         "Permitting every functional department to maintain conflicting independent paper data registers",
-        "Storing essential institutional data solely on physical paper files locked in a central administrative office",
         "Storing data centrally so all applications retrieve uniform, non-conflicting information",
+        "Storing essential institutional data solely on physical paper files locked in a central administrative office",
         "Completely disabling all user record editing privileges across all state and district education offices"
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "The Single Source of Truth architecture ensures that essential institutional data is centrally stored and managed within a single database system. By establishing a central repository, all integrated applications and user interfaces retrieve standardized, synchronized information. This design eliminates conflicting duplicate records across departments, improves overall data integrity, and provides consistent analytics for administrative planning and policy execution.",
-      "explanation_hindi": "सही उत्तर (c) है। सिंगल सोर्स ऑफ ट्रुथ आर्किटेक्चर यह सुनिश्चित करता है कि आवश्यक संस्थागत डेटा एकल डेटाबेस प्रणाली में केंद्रीय रूप से संग्रहीत और प्रबंधित किया जाए। एक केंद्रीय भंडार स्थापित करके, सभी एकीकृत अनुप्रयोग और उपयोगकर्ता इंटरफेस मानकीकृत, समन्वित जानकारी प्राप्त करते हैं। यह डिज़ाइन विभागों के बीच विरोधाभासी डुप्लिकेट रिकॉर्ड को समाप्त करता है, समग्र डेटा अखंडता में सुधार करता है, और प्रशासनिक योजना और नीति कार्यान्वयन के लिए सुसंगत विश्लेषण प्रदान करता है।",
+      "explanation_hindi": "सही उत्तर (b) है। सिंगल सोर्स ऑफ ट्रुथ आर्किटेक्चर यह सुनिश्चित करता है कि आवश्यक संस्थागत डेटा एकल डेटाबेस प्रणाली में केंद्रीय रूप से संग्रहीत और प्रबंधित किया जाए। एक केंद्रीय भंडार स्थापित करके, सभी एकीकृत अनुप्रयोग और उपयोगकर्ता इंटरफेस मानकीकृत, समन्वित जानकारी प्राप्त करते हैं। यह डिज़ाइन विभागों के बीच विरोधाभासी डुप्लिकेट रिकॉर्ड को समाप्त करता है, समग्र डेटा अखंडता में सुधार करता है, और प्रशासनिक योजना और नीति कार्यान्वयन के लिए सुसंगत विश्लेषण प्रदान करता है।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
       "key_facts": [
         "Single Source of Truth (SSOT) ensures centralized data management.",
         "Eliminates conflicting duplicate records across departments.",
         "Improves data integrity and provides consistent analytics.",
-        "Printed answer key: (C) Storing data centrally so all applications retrieve uniform, non-conflicting information."
+        "Printed answer key: (B) Storing data centrally so all applications retrieve uniform, non-conflicting information."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -605,10 +605,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "विद्यालय रिकॉर्ड प्रबंधन प्रणालियों में आवधिक डेटा ऑडिट करने का एक प्रमुख उद्देश्य क्या है?",
       "options_hindi": [
-        "असंगतियों का पता लगाना, धोखाधड़ी प्रविष्टियों की पहचान करना, और अनुपालन को लागू करना",
+        "बाहरी तकनीकी विक्रेताओं द्वारा चार्ज किए गए वार्षिक सॉफ़्टवेयर लाइसेंसिंग लागत को कृत्रिम रूप से बढ़ाना",
         "एक शैक्षणिक वर्ष से पुरानी सभी ऐतिहासिक विद्यालय डेटाबेस रिकॉर्ड को स्थायी रूप से हटाना",
         "संस्थानात्मक प्रणाली हार्डवेयर क्षमताओं और नेटवर्क बैंडविड्थ आवंटनों को जानबूझकर कम करना",
-        "बाहरी तकनीकी विक्रेताओं द्वारा चार्ज किए गए वार्षिक सॉफ़्टवेयर लाइसेंसिंग लागत को कृत्रिम रूप से बढ़ाना"
+        "असंगतियों का पता लगाना, धोखाधड़ी प्रविष्टियों की पहचान करना, और अनुपालन को लागू करना"
       ],
       "option_labels": [
         "A",
@@ -621,21 +621,21 @@
       "language": "bilingual",
       "question_english": "What is a key objective of conducting periodic data audits in school record management systems?",
       "options_english": [
-        "Detecting inaccuracies, identifying fraudulent entries, and enforcing compliance",
+        "Artificially increasing annual software licensing costs charged by external technology vendors",
         "Permanently deleting all historical school database records that are older than one academic year",
         "Intentionally downgrading institutional system hardware capabilities and network bandwidth allocations",
-        "Artificially increasing annual software licensing costs charged by external technology vendors"
+        "Detecting inaccuracies, identifying fraudulent entries, and enforcing compliance"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Conducting periodic data audits is essential for maintaining the quality and security of school management databases. Data audits systematically examine recorded online statistics against physical registers, original receipts, and physical infrastructure. This verification process identifies reporting errors, detects duplicate or fraudulent entries, enforces regulatory compliance, and ensures that official decision-making relies on verified, high-quality institutional data.",
-      "explanation_hindi": "सही उत्तर (a) है। आवधिक डेटा ऑडिट करना विद्यालय प्रबंधन डेटाबेस की गुणवत्ता और सुरक्षा बनाए रखने के लिए आवश्यक है। डेटा ऑडिट व्यवस्थित रूप से रिकॉर्ड की गई ऑनलाइन सांख्यिकी की तुलना भौतिक रजिस्टर, मूल रसीदों और भौतिक बुनियादी ढाँचे से करते हैं। यह सत्यापन प्रक्रिया रिपोर्टिंग त्रुटियों की पहचान करती है, डुप्लिकेट या धोखाधड़ी प्रविष्टियों का पता लगाती है, नियामक अनुपालन को लागू करती है, और सुनिश्चित करती है कि आधिकारिक निर्णय लेने में सत्यापित, उच्च गुणवत्ता वाले संस्थागत डेटा पर निर्भर किया जाए।",
+      "explanation_hindi": "सही उत्तर (d) है। आवधिक डेटा ऑडिट करना विद्यालय प्रबंधन डेटाबेस की गुणवत्ता और सुरक्षा बनाए रखने के लिए आवश्यक है। डेटा ऑडिट व्यवस्थित रूप से रिकॉर्ड की गई ऑनलाइन सांख्यिकी की तुलना भौतिक रजिस्टर, मूल रसीदों और भौतिक बुनियादी ढाँचे से करते हैं। यह सत्यापन प्रक्रिया रिपोर्टिंग त्रुटियों की पहचान करती है, डुप्लिकेट या धोखाधड़ी प्रविष्टियों का पता लगाती है, नियामक अनुपालन को लागू करती है, और सुनिश्चित करती है कि आधिकारिक निर्णय लेने में सत्यापित, उच्च गुणवत्ता वाले संस्थागत डेटा पर निर्भर किया जाए।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
       "key_facts": [
         "Periodic data audits maintain the quality and security of school management databases.",
         "Data audits examine recorded online statistics against physical documents.",
         "Verification identifies reporting errors and enforces regulatory compliance.",
-        "Printed answer key: (A) Detecting inaccuracies, identifying fraudulent entries, and enforcing compliance"
+        "Printed answer key: (D) Detecting inaccuracies, identifying fraudulent entries, and enforcing compliance"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -647,8 +647,8 @@
       "options_hindi": [
         "प्रवेश प्रबंधन मॉड्यूल की प्राथमिक परिभाषा और मानक विशेषताएँ",
         "सामान्य सिद्धांत",
-        "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "रणनीतिक दिशानिर्देश",
+        "संचालनात्मक मानदंड"
       ],
       "option_labels": [
         "A",
@@ -663,18 +663,18 @@
       "options_english": [
         "Primary definition and standard features of Admission Management Module",
         "General principles",
-        "Operational criteria",
-        "Strategic guidelines"
+        "Strategic guidelines",
+        "Operational criteria"
       ],
-      "correct_answer": "d",
+      "correct_answer": "c",
       "explanation_english": "The Admission Management Module in a school ERP system explicitly oversees the entire prospective student intake lifecycle. It processes digital application submissions, manages document verification workflows, tracks entrance examination scores, and automates seat allocation according to institutional criteria. By centralizing applicant interactions, this module eliminates manual paperwork, minimizes administrative errors, and ensures transparent admission procedures before transferring enrolled profiles into student records.",
-      "explanation_hindi": "सही उत्तर (d) है। प्रवेश प्रबंधन मॉड्यूल एक स्कूल ERP प्रणाली में संभावित छात्र भर्ती जीवनचक्र का पूरी तरह से प्रबंधन करता है। यह डिजिटल आवेदन प्रस्तुतियों को संसाधित करता है, दस्तावेज़ सत्यापन कार्यप्रवाह का प्रबंधन करता है, प्रवेश परीक्षा के स्कोर को ट्रैक करता है, और संस्थागत मानदंडों के अनुसार सीट आवंटन को स्वचालित करता है। आवेदक इंटरैक्शन को केंद्रीकृत करके, यह मॉड्यूल मैनुअल कागजी कार्रवाई को समाप्त करता है, प्रशासनिक त्रुटियों को कम करता है, और नामांकित प्रोफाइल को छात्र रिकॉर्ड में स्थानांतरित करने से पहले पारदर्शी प्रवेश प्रक्रियाओं को सुनिश्चित करता है।",
+      "explanation_hindi": "सही उत्तर (c) है। प्रवेश प्रबंधन मॉड्यूल एक स्कूल ERP प्रणाली में संभावित छात्र भर्ती जीवनचक्र का पूरी तरह से प्रबंधन करता है। यह डिजिटल आवेदन प्रस्तुतियों को संसाधित करता है, दस्तावेज़ सत्यापन कार्यप्रवाह का प्रबंधन करता है, प्रवेश परीक्षा के स्कोर को ट्रैक करता है, और संस्थागत मानदंडों के अनुसार सीट आवंटन को स्वचालित करता है। आवेदक इंटरैक्शन को केंद्रीकृत करके, यह मॉड्यूल मैनुअल कागजी कार्रवाई को समाप्त करता है, प्रशासनिक त्रुटियों को कम करता है, और नामांकित प्रोफाइल को छात्र रिकॉर्ड में स्थानांतरित करने से पहले पारदर्शी प्रवेश प्रक्रियाओं को सुनिश्चित करता है।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
       "key_facts": [
         "The module manages the entire prospective student intake lifecycle.",
         "It automates seat allocation according to institutional criteria.",
-        "Printed answer key: (D) Admission Management Module",
+        "Printed answer key: (C) Admission Management Module",
         "Centralizes applicant interactions to minimize errors."
       ],
       "ai_processed": true,
@@ -685,9 +685,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "सूची I को सूची II से मिलाएं:\nसूची I: (MIS विशेषता/उपकरण)\nP. स्वचालित SMS गेटवे\nQ. OPAC प्रणाली\nR. भू-सीमाबद्ध मोबाइल ऐप\nS. स्वचालित ग्रेडबुक\nसूची II: (मुख्य प्रशासनिक कार्य)\nI. पुस्तकालय संसाधनों की ऑनलाइन खोज और आरक्षण\nII. क्षेत्रीय कर्मचारियों के लिए स्थान-प्रमाणित उपस्थिति ट्रैकिंग\nIII. माता-पिता को सूचनाओं/बकाया की प्रत्यक्ष बहु-चैनल संचार\nIV. GPA, टर्म प्रतिशत, और ग्रेड शीट्स की गणना\nनीचे दिए गए कोड का उपयोग करके सही उत्तर चुनें:",
       "options_hindi": [
-        "P-III, Q-I, R-II, S-IV",
-        "P-I, Q-III, R-II, S-IV",
         "P-III, Q-II, R-I, S-IV",
+        "P-I, Q-III, R-II, S-IV",
+        "P-III, Q-I, R-II, S-IV",
         "P-II, Q-I, R-IV, S-III"
       ],
       "option_labels": [
@@ -701,21 +701,21 @@
       "language": "bilingual",
       "question_english": "Match List I with List II:\nList I: (MIS Feature/Tool)\nP. Automated SMS Gateway\nQ. OPAC System\nR. Geo-fenced Mobile App\nS. Automated Gradebook\nList II: (Core Administrative Function)\nI. Online search and reservation of library resources\nII. Location-verified attendance tracking for field staff\nIII. Direct multi-channel communication of notices/dues to parents\nIV. Computation of GPA, term percentages, and grade sheets\nSelect the correct answer using the code given below:",
       "options_english": [
-        "P-III, Q-I, R-II, S-IV",
-        "P-I, Q-III, R-II, S-IV",
         "P-III, Q-II, R-I, S-IV",
+        "P-I, Q-III, R-II, S-IV",
+        "P-III, Q-I, R-II, S-IV",
         "P-II, Q-I, R-IV, S-III"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Modern educational management relies on specialized tools to streamline school administration. Automated SMS gateways enable direct multi-channel communication of notices and fee dues to parents. OPAC systems allow online searching and reservation of library resources. Geo-fenced mobile applications track location-verified attendance for field staff. Finally, automated gradebooks process assessment scores to compute term percentages, grade point averages, and official report cards.",
-      "explanation_hindi": "सही उत्तर (a) है। आधुनिक शैक्षिक प्रबंधन विशेष उपकरणों पर निर्भर करता है जो स्कूल प्रशासन को सुव्यवस्थित करते हैं। स्वचालित SMS गेटवे माता-पिता को सूचनाओं और शुल्क बकाया की प्रत्यक्ष बहु-चैनल संचार की अनुमति देते हैं। OPAC प्रणाली पुस्तकालय संसाधनों की ऑनलाइन खोज और आरक्षण की अनुमति देती है। भू-सीमाबद्ध मोबाइल ऐप क्षेत्रीय कर्मचारियों के लिए स्थान-प्रमाणित उपस्थिति को ट्रैक करते हैं। अंततः, स्वचालित ग्रेडबुक मूल्यांकन स्कोर को प्रोसेस करती है ताकि टर्म प्रतिशत, ग्रेड प्वाइंट औसत और आधिकारिक रिपोर्ट कार्ड की गणना की जा सके।",
+      "explanation_hindi": "सही उत्तर (c) है। आधुनिक शैक्षिक प्रबंधन विशेष उपकरणों पर निर्भर करता है जो स्कूल प्रशासन को सुव्यवस्थित करते हैं। स्वचालित SMS गेटवे माता-पिता को सूचनाओं और शुल्क बकाया की प्रत्यक्ष बहु-चैनल संचार की अनुमति देते हैं। OPAC प्रणाली पुस्तकालय संसाधनों की ऑनलाइन खोज और आरक्षण की अनुमति देती है। भू-सीमाबद्ध मोबाइल ऐप क्षेत्रीय कर्मचारियों के लिए स्थान-प्रमाणित उपस्थिति को ट्रैक करते हैं। अंततः, स्वचालित ग्रेडबुक मूल्यांकन स्कोर को प्रोसेस करती है ताकि टर्म प्रतिशत, ग्रेड प्वाइंट औसत और आधिकारिक रिपोर्ट कार्ड की गणना की जा सके।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
       "key_facts": [
         "Automated SMS gateways facilitate communication with parents.",
         "OPAC systems enhance library resource management.",
         "Geo-fenced apps improve attendance tracking.",
-        "Printed answer key: (A) P-III, Q-I, R-II, S-IV"
+        "Printed answer key: (C) P-III, Q-I, R-II, S-IV"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -725,9 +725,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दो कथन दिए गए हैं: एक को\nअसर्शन (A) के रूप में लेबल किया गया है\nऔर दूसरे को कारण (R) के रूप में लेबल किया गया है।\nअसर्शन (A): क्लाउड-आधारित स्कूल ERP समाधान\nपरंपरागत स्थानीय सर्वर इंस्टॉलेशन की तुलना में\nबढ़ती हुई प्राथमिकता प्राप्त कर रहे हैं।\nकारण (R): क्लाउड समाधान स्कूलों को महंगे\nस्थानीय सर्वर हार्डवेयर को बनाए रखने की\nआवश्यकता को समाप्त करते हैं और\nस्वचालित दूरस्थ बैकअप के साथ कहीं से भी\nपहुँच प्रदान करते हैं।\nनिम्नलिखित में से कौन सा विकल्प सही है?",
       "options_hindi": [
-        "दोनों A और R सत्य हैं और R A का सही\nव्याख्या है।",
-        "दोनों A और R सत्य हैं लेकिन R A का\nसही व्याख्या नहीं है।",
         "A सत्य है लेकिन R गलत है।",
+        "दोनों A और R सत्य हैं लेकिन R A का\nसही व्याख्या नहीं है।",
+        "दोनों A और R सत्य हैं और R A का सही\nव्याख्या है।",
         "A गलत है लेकिन R सत्य है।"
       ],
       "option_labels": [
@@ -741,20 +741,20 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): Cloud-based School ERP solutions are increasingly preferred over traditional on-premise local server installations. Reason (R): Cloud solutions eliminate the need for schools to maintain expensive local server hardware and offer anywhere access with automated remote backups. Which of the following options is correct?",
       "options_english": [
-        "Both A and R are true and R is the correct explanation of A.",
-        "Both A and R are true but R is not the correct explanation of A.",
         "A is true but R is false.",
+        "Both A and R are true but R is not the correct explanation of A.",
+        "Both A and R are true and R is the correct explanation of A.",
         "A is false but R is true."
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Cloud-based ERP solutions are widely preferred over local server installations in educational management. Cloud platforms remove the requirement for schools to purchase and maintain expensive physical servers locally. They provide continuous remote access for staff and parents while delivering automated data backups, high scalability, robust security patches, and reduced operational costs compared to maintaining localized hardware infrastructure.",
-      "explanation_hindi": "सही उत्तर (a) है। क्लाउड-आधारित ERP समाधान शैक्षणिक प्रबंधन में स्थानीय सर्वर इंस्टॉलेशन की तुलना में व्यापक रूप से प्राथमिकता प्राप्त कर रहे हैं। क्लाउड प्लेटफार्म स्कूलों को महंगे भौतिक सर्वरों को खरीदने और बनाए रखने की आवश्यकता को समाप्त करते हैं। ये स्टाफ और माता-पिता के लिए निरंतर दूरस्थ पहुँच प्रदान करते हैं, जबकि स्वचालित डेटा बैकअप, उच्च स्केलेबिलिटी, मजबूत सुरक्षा पैच और स्थानीयकृत हार्डवेयर अवसंरचना बनाए रखने की तुलना में कम परिचालन लागत प्रदान करते हैं।",
+      "explanation_hindi": "सही उत्तर (c) है। क्लाउड-आधारित ERP समाधान शैक्षणिक प्रबंधन में स्थानीय सर्वर इंस्टॉलेशन की तुलना में व्यापक रूप से प्राथमिकता प्राप्त कर रहे हैं। क्लाउड प्लेटफार्म स्कूलों को महंगे भौतिक सर्वरों को खरीदने और बनाए रखने की आवश्यकता को समाप्त करते हैं। ये स्टाफ और माता-पिता के लिए निरंतर दूरस्थ पहुँच प्रदान करते हैं, जबकि स्वचालित डेटा बैकअप, उच्च स्केलेबिलिटी, मजबूत सुरक्षा पैच और स्थानीयकृत हार्डवेयर अवसंरचना बनाए रखने की तुलना में कम परिचालन लागत प्रदान करते हैं।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
       "key_facts": [
         "Cloud-based ERP solutions reduce the need for expensive local server maintenance.",
         "They provide automated backups and remote access.",
-        "Printed answer key: (A) Both A and R are true and R is the correct explanation of A."
+        "Printed answer key: (C) Both A and R are true and R is the correct explanation of A."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -764,10 +764,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "P-II, Q-III, R-I, S-IV के संबंध में, निम्नलिखित में से कौन सा सही है?",
       "options_hindi": [
-        "P-II, Q-III, R-I, S-IV की प्राथमिक परिभाषा और मानक विशेषताएँ",
+        "रणनीतिक दिशानिर्देश",
         "सामान्य सिद्धांत",
         "संचालनात्मक मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "P-II, Q-III, R-I, S-IV की प्राथमिक परिभाषा और मानक विशेषताएँ"
       ],
       "option_labels": [
         "A",
@@ -780,20 +780,20 @@
       "language": "bilingual",
       "question_english": "Regarding P-II, Q-III, R-I, S-IV, which of the following is correct?",
       "options_english": [
-        "Primary definition and standard features of P-II, Q-III, R-I, S-IV",
+        "Strategic guidelines",
         "General principles",
         "Operational criteria",
-        "Strategic guidelines"
+        "Primary definition and standard features of P-II, Q-III, R-I, S-IV"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "Different ERP modules manage specific institutional operations. The HR module oversees leave tracking, payroll calculation, and teacher service records. The Timetable module automates conflict-free scheduling for subjects, classrooms, and proxy staff. The Inventory module manages stock registers, asset allocation, and consumable items. Finally, the Library module handles book cataloguing using standard library classification systems, barcode circulation, and online catalog searches.",
-      "explanation_hindi": "सही उत्तर (a) है। विभिन्न ईआरपी मॉड्यूल विशिष्ट संस्थागत संचालन का प्रबंधन करते हैं। एचआर मॉड्यूल छुट्टी ट्रैकिंग, वेतन गणना, और शिक्षक सेवा रिकॉर्ड की देखरेख करता है। टाइमटेबल मॉड्यूल विषयों, कक्षाओं, और प्रॉक्सी स्टाफ के लिए संघर्ष-मुक्त अनुसूची को स्वचालित करता है। इन्वेंटरी मॉड्यूल स्टॉक रजिस्टर, संपत्ति आवंटन, और उपभोग्य वस्तुओं का प्रबंधन करता है। अंत में, पुस्तकालय मॉड्यूल मानक पुस्तकालय वर्गीकरण प्रणालियों, बारकोड परिसंचरण, और ऑनलाइन कैटलॉग खोजों का उपयोग करके पुस्तक सूचीकरण को संभालता है।",
+      "explanation_hindi": "सही उत्तर (d) है। विभिन्न ईआरपी मॉड्यूल विशिष्ट संस्थागत संचालन का प्रबंधन करते हैं। एचआर मॉड्यूल छुट्टी ट्रैकिंग, वेतन गणना, और शिक्षक सेवा रिकॉर्ड की देखरेख करता है। टाइमटेबल मॉड्यूल विषयों, कक्षाओं, और प्रॉक्सी स्टाफ के लिए संघर्ष-मुक्त अनुसूची को स्वचालित करता है। इन्वेंटरी मॉड्यूल स्टॉक रजिस्टर, संपत्ति आवंटन, और उपभोग्य वस्तुओं का प्रबंधन करता है। अंत में, पुस्तकालय मॉड्यूल मानक पुस्तकालय वर्गीकरण प्रणालियों, बारकोड परिसंचरण, और ऑनलाइन कैटलॉग खोजों का उपयोग करके पुस्तक सूचीकरण को संभालता है।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
       "key_facts": [
         "ईआरपी मॉड्यूल संस्थागत संचालन का प्रबंधन करते हैं।",
         "एचआर मॉड्यूल छुट्टी ट्रैकिंग और वेतन गणना करता है।",
-        "Printed answer key: (A) P-II, Q-III, R-I, S-IV"
+        "Printed answer key: (D) P-II, Q-III, R-I, S-IV"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

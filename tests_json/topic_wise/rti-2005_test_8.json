@@ -125,9 +125,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दो कथन दिए गए हैं, एक को असर्शन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है। \nअसर्शन (A): सूचना का अधिकार अधिनियम के तहत किसी भी अपील की कार्यवाही में, अनुरोध के अस्वीकृति का औचित्य साबित करने का बोझ पूरी तरह से उस जन सूचना अधिकारी पर है जिसने अनुरोध को अस्वीकृत किया। \nकारण (R): सूचना का अधिकार अधिनियम की धारा 19(5) स्पष्ट रूप से जन सूचना अधिकारी पर प्रमाण का बोझ डालती है ताकि पारदर्शिता और उत्तरदायित्व को बनाए रखा जा सके।",
       "options_hindi": [
-        "A और R दोनों सत्य हैं और R, A का सही स्पष्टीकरण है",
-        "A और R दोनों सत्य हैं लेकिन R, A का सही स्पष्टीकरण नहीं है",
         "A सत्य है लेकिन R असत्य है",
+        "A और R दोनों सत्य हैं लेकिन R, A का सही स्पष्टीकरण नहीं है",
+        "A और R दोनों सत्य हैं और R, A का सही स्पष्टीकरण है",
         "A असत्य है लेकिन R सत्य है"
       ],
       "option_labels": [
@@ -141,19 +141,19 @@
       "language": "bilingual",
       "question_english": "Given below are two statements, one labeled as Assertion (A) and the other as Reason (R). \nAssertion (A): In any appeal proceedings under the RTI Act, the burden of proving that a denial of a request was justified lies squarely on the Public Information Officer who denied the request. \nReason (R): Section 19(5) of the RTI Act explicitly shifts the burden of proof to the PIO to uphold transparency and accountability.",
       "options_english": [
-        "Both A and R are true and R is the correct explanation of A",
-        "Both A and R are true but R is not the correct explanation of A",
         "A is true but R is false",
+        "Both A and R are true but R is not the correct explanation of A",
+        "Both A and R are true and R is the correct explanation of A",
         "A is false but R is true"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Section 19(5) of the Right to Information Act explicitly places the onus of proof on the Public Information Officer. In any appeal proceedings, the officer who denied access to information must prove that the refusal was legally justified under statutory exemptions. This requirement enforces accountability and ensures that transparency remains the governing operational principle.",
-      "explanation_hindi": "सही उत्तर (a) है। सूचना का अधिकार अधिनियम की धारा 19(5) स्पष्ट रूप से जन सूचना अधिकारी पर प्रमाण का बोझ डालती है। किसी भी अपील की कार्यवाही में, उस अधिकारी को जो सूचना के लिए पहुँच को अस्वीकृत करता है, यह साबित करना होगा कि अस्वीकृति कानूनी रूप से वैध थी। यह आवश्यकता उत्तरदायित्व को लागू करती है और सुनिश्चित करती है कि पारदर्शिता संचालन का मुख्य सिद्धांत बना रहे।",
+      "explanation_hindi": "सही उत्तर (c) है। सूचना का अधिकार अधिनियम की धारा 19(5) स्पष्ट रूप से जन सूचना अधिकारी पर प्रमाण का बोझ डालती है। किसी भी अपील की कार्यवाही में, उस अधिकारी को जो सूचना के लिए पहुँच को अस्वीकृत करता है, यह साबित करना होगा कि अस्वीकृति कानूनी रूप से वैध थी। यह आवश्यकता उत्तरदायित्व को लागू करती है और सुनिश्चित करती है कि पारदर्शिता संचालन का मुख्य सिद्धांत बना रहे।",
       "topic": "Right to Information Act 2005",
       "difficulty": "medium",
       "key_facts": [
         "Section 19(5) shifts the burden of proof to the PIO.",
-        "Printed answer key: (a) Both A and R are true and R is the correct explanation of A"
+        "Printed answer key: (C) Both A and R are true and R is the correct explanation of A"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -203,8 +203,8 @@
       "question_hindi": "विद्यालय प्रशासन के संदर्भ में,\nनिम्नलिखित में से कौन सा रिकॉर्ड\nधारा 8(1)(j) के तहत प्रकटीकरण से\nछूट प्राप्त माना जाता है क्योंकि यह\nव्यक्तिगत जानकारी से संबंधित है जिसमें\nकोई सार्वजनिक हित नहीं है?",
       "options_hindi": [
         "विद्यालय के लिए छोटे\nसंरचनात्मक मरम्मत के लिए आवंटित\nसार्वजनिक धन का व्यापक विवरण",
-        "शिक्षकों के PAN विवरण, व्यक्तिगत संपर्क\nनंबर और GPF खाते",
         "वर्तमान शैक्षणिक वर्ष के दौरान\nनियुक्त सभी शिक्षण कर्मियों की आधिकारिक\nसूची",
+        "शिक्षकों के PAN विवरण, व्यक्तिगत संपर्क\nनंबर और GPF खाते",
         "संस्थान द्वारा अनुसरण की जाने वाली\nप्रकाशित शैक्षणिक कैलेंडर और परीक्षा\nका कार्यक्रम"
       ],
       "option_labels": [
@@ -219,18 +219,18 @@
       "question_english": "In the context of school administration, which\nof the following records is typically considered\nexempt from disclosure under Section 8(1)(j) as\nit involves personal information with no public\ninterest?",
       "options_english": [
         "Comprehensive details of public funds\nallocated to the school for minor\ninfrastructure repairs",
-        "PAN details, personal contact numbers, and\nGPF accounts of teachers",
         "Official roster listing all teaching personnel\nappointed during the current academic year",
+        "PAN details, personal contact numbers, and\nGPF accounts of teachers",
         "The published academic calendar and\nschedule of examinations followed by the\ninstitution"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "Personal identifiers like Permanent Account\nNumbers, residential contact details, bank\naccounts, and General Provident Fund numbers\nof individual school staff constitute personal\ninformation under Section 8(1)(j). Disclosing such\nprivate operational data to third parties without\npublic interest constitutes an unwarranted\ninvasion of privacy and is strictly exempt from\ndisclosure.",
-      "explanation_hindi": "सही उत्तर (b) है। व्यक्तिगत पहचानकर्ता जैसे\nस्थायी खाता संख्या, आवासीय संपर्क विवरण,\nबैंक खाते, और व्यक्तिगत स्कूल स्टाफ के\nसामान्य भविष्य निधि संख्या धारा 8(1)(j)\nके तहत व्यक्तिगत जानकारी के रूप में माने\nजाते हैं। बिना सार्वजनिक हित के तीसरे पक्षों\nको ऐसे निजी परिचालन डेटा का प्रकटीकरण\nगोपनीयता का अनधिकृत उल्लंघन है और इसे\nप्रकटीकरण से सख्ती से छूट प्राप्त है।",
+      "explanation_hindi": "सही उत्तर (c) है। व्यक्तिगत पहचानकर्ता जैसे\nस्थायी खाता संख्या, आवासीय संपर्क विवरण,\nबैंक खाते, और व्यक्तिगत स्कूल स्टाफ के\nसामान्य भविष्य निधि संख्या धारा 8(1)(j)\nके तहत व्यक्तिगत जानकारी के रूप में माने\nजाते हैं। बिना सार्वजनिक हित के तीसरे पक्षों\nको ऐसे निजी परिचालन डेटा का प्रकटीकरण\nगोपनीयता का अनधिकृत उल्लंघन है और इसे\nप्रकटीकरण से सख्ती से छूट प्राप्त है।",
       "topic": "Right to Information Act 2005",
       "difficulty": "medium",
       "key_facts": [
         "धारा 8(1)(j) के तहत व्यक्तिगत जानकारी का\nप्रकटीकरण सार्वजनिक हित के बिना नहीं किया\nजा सकता।",
-        "Printed answer key: (b) PAN details, personal contact numbers, and GPF accounts of teachers"
+        "Printed answer key: (C) PAN details, personal contact numbers, and GPF accounts of teachers"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -241,9 +241,9 @@
       "question_hindi": "आरटीआई अधिनियम की धारा 19(6) के तहत पहले अपीलों के निपटान के लिए समय सीमाओं के संबंध में निम्नलिखित कथनों पर विचार करें:\nI. पहले अपीलीय प्राधिकरण को सामान्यतः इसकी प्राप्ति के 30 दिनों के भीतर अपील का निपटान करना चाहिए। \nII. असाधारण मामलों में, समय सीमा को 45 दिनों तक बढ़ाया जा सकता है। \nIII. यदि विस्तार लिया जाता है, तो पहले अपीलीय प्राधिकरण को देरी के कारणों को लिखित में दर्ज करना चाहिए। \nउपरोक्त में से कौन सा कथन सही है?",
       "options_hindi": [
         "केवल I और II",
-        "केवल II और III",
+        "I, II, और III",
         "केवल I और III",
-        "I, II, और III"
+        "केवल II और III"
       ],
       "option_labels": [
         "A",
@@ -257,19 +257,19 @@
       "question_english": "Consider the following statements regarding the time limits for disposal of first appeals under Section 19(6) of the RTI Act:\nI. The First Appellate Authority must normally dispose of the appeal within 30 days of its receipt.\nII. In exceptional cases, the time limit can be extended to 45 days.\nIII. If an extension is taken, the First Appellate Authority must record the reasons for the delay in writing.\nWhich of the above statement(s) is/are correct?",
       "options_english": [
         "I and II only",
-        "II and III only",
+        "I, II, and III",
         "I and III only",
-        "I, II, and III"
+        "II and III only"
       ],
-      "correct_answer": "d",
+      "correct_answer": "b",
       "explanation_english": "Section 19(6) mandates that the First Appellate Authority must normally decide an appeal within thirty days of receipt. In exceptional circumstances, the disposal timeline can be extended up to forty-five days, provided written reasons are recorded for the delay, ensuring procedural accountability and timely appellate review.",
-      "explanation_hindi": "सही उत्तर (d) है। धारा 19(6) के अनुसार, पहले अपीलीय प्राधिकरण को सामान्यतः अपील का निपटान प्राप्ति के तीस दिनों के भीतर करना चाहिए। असाधारण परिस्थितियों में, निपटान की समय सीमा को चालीस-पांच दिनों तक बढ़ाया जा सकता है, बशर्ते देरी के लिए लिखित कारण दर्ज किए जाएं, जो प्रक्रियात्मक जवाबदेही और समय पर अपीलीय समीक्षा सुनिश्चित करता है।",
+      "explanation_hindi": "सही उत्तर (b) है। धारा 19(6) के अनुसार, पहले अपीलीय प्राधिकरण को सामान्यतः अपील का निपटान प्राप्ति के तीस दिनों के भीतर करना चाहिए। असाधारण परिस्थितियों में, निपटान की समय सीमा को चालीस-पांच दिनों तक बढ़ाया जा सकता है, बशर्ते देरी के लिए लिखित कारण दर्ज किए जाएं, जो प्रक्रियात्मक जवाबदेही और समय पर अपीलीय समीक्षा सुनिश्चित करता है।",
       "topic": "Right to Information Act 2005",
       "difficulty": "medium",
       "key_facts": [
         "पहले अपीलों के लिए सामान्य समय सीमा 30 दिन है।",
         "असाधारण मामलों में, समय सीमा 45 दिन तक बढ़ाई जा सकती है।",
-        "Printed answer key: (d) I, II, और III"
+        "Printed answer key: (B) I, II, और III"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -280,9 +280,9 @@
       "question_hindi": "निम्नलिखित में से कौन सी जानकारी PM\nPOSHAN (मिड-डे मील) योजना के संबंध में\nएक स्कूल में RTI अधिनियम के तहत\nप्रवृत्त रूप से प्रकट करने के लिए आवश्यक\nनहीं है?",
       "options_hindi": [
         "मिड-डे मील का लाभ उठाने वाले छात्रों की\nदैनिक उपस्थिति का रिकॉर्ड",
-        "कुक-कम-हेल्पर्स के व्यक्तिगत बैंक खाता\nविवरण",
+        "खाद्य अनाज की मात्रा जो भोजन के लिए\nप्राप्त, संग्रहीत और उपयोग की गई",
         "स्कूल परिसर में प्रदर्शित साप्ताहिक मेनू\nकार्यक्रम",
-        "खाद्य अनाज की मात्रा जो भोजन के लिए\nप्राप्त, संग्रहीत और उपयोग की गई"
+        "कुक-कम-हेल्पर्स के व्यक्तिगत बैंक खाता\nविवरण"
       ],
       "option_labels": [
         "A",
@@ -296,19 +296,19 @@
       "question_english": "Which of the following information regarding PM\nPOSHAN (Mid-Day Meal) scheme in a school is\nNOT required to be proactively disclosed under\nthe RTI Act?",
       "options_english": [
         "The daily record of student attendance\navailing mid-day meals",
-        "Personal bank account details of cook-cumhelpers",
+        "The quantity of meal food grains received,\nstored, and utilized",
         "The weekly menu schedule displayed across\nthe school premises",
-        "The quantity of meal food grains received,\nstored, and utilized"
+        "Personal bank account details of cook-cumhelpers"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Proactive disclosure under Section 4 focuses on\nschemes, implementation metrics, daily meal\nmenus, student counts, and material utilization.\nPersonal bank account details of staff and cookcum-helpers constitute personal private data\nprotected under Section 8(1)(j) and are excluded\nfrom mandatory proactive public disclosure on\ninstitutional portals or notice boards.",
-      "explanation_hindi": "सही उत्तर (b) है। प्रवृत्त प्रकट करने के तहत धारा 4\nयोजनाओं, कार्यान्वयन मैट्रिक्स, दैनिक भोजन\nमेनू, छात्र संख्याओं और सामग्री के उपयोग पर\nकेंद्रित है। स्टाफ और कुक-कम-हेल्पर्स के\nव्यक्तिगत बैंक खाता विवरण व्यक्तिगत निजी\nडेटा हैं जो धारा 8(1)(ज) के तहत संरक्षित हैं और\nसंस्थानिक पोर्टलों या सूचना पट्टियों पर\nअनिवार्य प्रवृत्त सार्वजनिक प्रकट करने से\nबाहर हैं।",
+      "explanation_hindi": "सही उत्तर (d) है। प्रवृत्त प्रकट करने के तहत धारा 4\nयोजनाओं, कार्यान्वयन मैट्रिक्स, दैनिक भोजन\nमेनू, छात्र संख्याओं और सामग्री के उपयोग पर\nकेंद्रित है। स्टाफ और कुक-कम-हेल्पर्स के\nव्यक्तिगत बैंक खाता विवरण व्यक्तिगत निजी\nडेटा हैं जो धारा 8(1)(ज) के तहत संरक्षित हैं और\nसंस्थानिक पोर्टलों या सूचना पट्टियों पर\nअनिवार्य प्रवृत्त सार्वजनिक प्रकट करने से\nबाहर हैं।",
       "topic": "Right to Information Act 2005",
       "difficulty": "medium",
       "key_facts": [
         "Section 4 mandates proactive disclosure of specific information.",
         "Section 8(1)(j) protects personal data from public disclosure.",
-        "Printed answer key: (b) Personal bank account details of cook-cumhelpers."
+        "Printed answer key: (D) Personal bank account details of cook-cumhelpers."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -320,8 +320,8 @@
       "options_hindi": [
         "भारत के प्रधानमंत्री द्वारा कार्यकारी प्रमुख प्राधिकरण का प्रयोग करते हुए",
         "गृह मंत्रालय के प्रमुख केंद्रीय गृह मंत्री",
-        "निर्धारित केंद्रीय सूचना आयोग",
-        "भारत के सर्वोच्च न्यायालय की पूर्ण न्यायिक पीठ"
+        "भारत के सर्वोच्च न्यायालय की पूर्ण न्यायिक पीठ",
+        "निर्धारित केंद्रीय सूचना आयोग"
       ],
       "option_labels": [
         "A",
@@ -336,18 +336,18 @@
       "options_english": [
         "The Prime Minister of India exercising executive head authority",
         "The Union Home Minister heading the Ministry of Home Affairs",
-        "The designated Central Information Commission",
-        "The Supreme Court of India sitting in full judicial bench"
+        "The Supreme Court of India sitting in full judicial bench",
+        "The designated Central Information Commission"
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "According to the proviso to Section 24(1), when an RTI request submitted to an exempted security organization involves allegations of human rights violations, information shall only be provided after obtaining approval from the designated Information Commission. The Commission must independently evaluate the request prior to authorizing information release.",
-      "explanation_hindi": "सही उत्तर (c) है। धारा 24(1) के उपबंध के अनुसार, जब एक RTI अनुरोध एक छूट प्राप्त सुरक्षा संगठन को मानवाधिकार उल्लंघनों के आरोपों से संबंधित होता है, तो जानकारी केवल निर्धारित सूचना आयोग की स्वीकृति प्राप्त करने के बाद ही प्रदान की जाएगी। आयोग को जानकारी जारी करने की अनुमति देने से पहले अनुरोध का स्वतंत्र रूप से मूल्यांकन करना चाहिए।",
+      "explanation_hindi": "सही उत्तर (d) है। धारा 24(1) के उपबंध के अनुसार, जब एक RTI अनुरोध एक छूट प्राप्त सुरक्षा संगठन को मानवाधिकार उल्लंघनों के आरोपों से संबंधित होता है, तो जानकारी केवल निर्धारित सूचना आयोग की स्वीकृति प्राप्त करने के बाद ही प्रदान की जाएगी। आयोग को जानकारी जारी करने की अनुमति देने से पहले अनुरोध का स्वतंत्र रूप से मूल्यांकन करना चाहिए।",
       "topic": "Right to Information Act 2005",
       "difficulty": "medium",
       "key_facts": [
         "Section 24(1) provides exemptions for certain organizations.",
         "Approval from the designated Information Commission is mandatory for human rights violations.",
-        "Printed answer key: (C) The designated Central Information Commission"
+        "Printed answer key: (D) The designated Central Information Commission"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -358,9 +358,9 @@
       "question_hindi": "6।\n\nRTI अधिनियम की धारा 2(j) के तहत शामिल अधिकारों के संबंध में निम्नलिखित कथन पर विचार करें:\nI. कार्यों, दस्तावेजों और रिकॉर्ड्स का निरीक्षण करें\nII. दस्तावेजों की नोट्स, अंश या प्रमाणित प्रतियां लें\nIII. सामग्री के प्रमाणित नमूने लें\nIV. एक गलती करने वाले सार्वजनिक सेवक के खिलाफ अनुशासनात्मक कार्रवाई की मांग करें\nउपरोक्त में से कौन सा कथन सही है?",
       "options_hindi": [
         "केवल I और II",
-        "केवल I, II, और III",
+        "I, II, III, और IV",
         "केवल II, III, और IV",
-        "I, II, III, और IV"
+        "केवल I, II, और III"
       ],
       "option_labels": [
         "A",
@@ -374,19 +374,19 @@
       "question_english": "Consider the following statement(s) regarding\nthe rights included under Section 2(j) of the RTI\nAct:\nI. Inspect works, documents, and records\nII. Take notes, extracts, or certified copies of\ndocuments\nIII. Take certified samples of material\nIV. Demand disciplinary action against an erring\npublic servant\nWhich of the above statement(s) is/are correct?",
       "options_english": [
         "I and II only",
-        "I, II, and III only",
+        "I, II, III, and IV",
         "II, III, and IV only",
-        "I, II, III, and IV"
+        "I, II, and III only"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Section 2(j) defines the right to information held by or under the control of any public authority. It explicitly encompasses inspecting works, documents, and records; taking notes, extracts, or certified copies; and taking certified samples of material. Demanding disciplinary proceedings against individual public servants is not part of this definition, as it constitutes administrative action.",
-      "explanation_hindi": "सही उत्तर (b) है। धारा 2(j) किसी भी सार्वजनिक प्राधिकरण द्वारा या उसके नियंत्रण में रखी गई जानकारी के अधिकार को परिभाषित करती है। इसमें कार्यों, दस्तावेजों और रिकॉर्ड्स का निरीक्षण करना; दस्तावेजों की नोट्स, अंश, या प्रमाणित प्रतियां लेना; और सामग्री के प्रमाणित नमूने लेना शामिल है। व्यक्तिगत सार्वजनिक सेवकों के खिलाफ अनुशासनात्मक कार्रवाई की मांग करना इस परिभाषा का हिस्सा नहीं है, क्योंकि यह प्रशासनिक कार्रवाई का गठन करता है।",
+      "explanation_hindi": "सही उत्तर (d) है। धारा 2(j) किसी भी सार्वजनिक प्राधिकरण द्वारा या उसके नियंत्रण में रखी गई जानकारी के अधिकार को परिभाषित करती है। इसमें कार्यों, दस्तावेजों और रिकॉर्ड्स का निरीक्षण करना; दस्तावेजों की नोट्स, अंश, या प्रमाणित प्रतियां लेना; और सामग्री के प्रमाणित नमूने लेना शामिल है। व्यक्तिगत सार्वजनिक सेवकों के खिलाफ अनुशासनात्मक कार्रवाई की मांग करना इस परिभाषा का हिस्सा नहीं है, क्योंकि यह प्रशासनिक कार्रवाई का गठन करता है।",
       "topic": "Right to Information Act 2005",
       "difficulty": "medium",
       "key_facts": [
         "Section 2(j) defines the right to information.",
         "It includes inspecting works, documents, and records.",
-        "Printed answer key: (B) I, II, and III only."
+        "Printed answer key: (D) I, II, and III only."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -397,9 +397,9 @@
       "question_hindi": "सूचना आयोगों के अधिकारों के संबंध में निम्नलिखित कथनों पर विचार करें\nधारा 18:",
       "options_hindi": [
         "I and II only",
-        "I and III only",
+        "I, II and III",
         "II and III only",
-        "I, II and III"
+        "I and III only"
       ],
       "option_labels": [
         "A",
@@ -413,19 +413,19 @@
       "question_english": "Consider the following statements regarding the powers of Information Commissions under Section 18:",
       "options_english": [
         "I and II only",
-        "I and III only",
+        "I, II and III",
         "II and III only",
-        "I, II and III"
+        "I and III only"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Section 18 empowers Information Commissions to receive and inquire into complaints from individuals unable to submit RTI applications due to unappointed officers or improper rejections. Commissions can initiate inquiries on reasonable grounds. However, Commissions cannot directly issue administrative suspension orders against Public Information Officers upon initial complaint. This ensures that the process remains fair and just, allowing for proper investigation before any punitive measures are taken.",
-      "explanation_hindi": "सही उत्तर (b) है। धारा 18 सूचना आयोगों को उन व्यक्तियों से शिकायतें प्राप्त करने और उनकी जांच करने का अधिकार देती है जो आरटीआई आवेदन प्रस्तुत करने में असमर्थ हैं, जैसे कि अनियुक्त अधिकारियों या अनुचित अस्वीकृतियों के कारण। आयोग उचित कारणों पर जांच शुरू कर सकते हैं। हालाँकि, आयोग प्रारंभिक शिकायत पर सार्वजनिक सूचना अधिकारियों के खिलाफ सीधे प्रशासनिक निलंबन आदेश जारी नहीं कर सकते। यह सुनिश्चित करता है कि प्रक्रिया निष्पक्ष और न्यायपूर्ण बनी रहे, जिससे किसी भी दंडात्मक उपायों को उठाने से पहले उचित जांच की अनुमति मिलती है।",
+      "explanation_hindi": "सही उत्तर (d) है। धारा 18 सूचना आयोगों को उन व्यक्तियों से शिकायतें प्राप्त करने और उनकी जांच करने का अधिकार देती है जो आरटीआई आवेदन प्रस्तुत करने में असमर्थ हैं, जैसे कि अनियुक्त अधिकारियों या अनुचित अस्वीकृतियों के कारण। आयोग उचित कारणों पर जांच शुरू कर सकते हैं। हालाँकि, आयोग प्रारंभिक शिकायत पर सार्वजनिक सूचना अधिकारियों के खिलाफ सीधे प्रशासनिक निलंबन आदेश जारी नहीं कर सकते। यह सुनिश्चित करता है कि प्रक्रिया निष्पक्ष और न्यायपूर्ण बनी रहे, जिससे किसी भी दंडात्मक उपायों को उठाने से पहले उचित जांच की अनुमति मिलती है।",
       "topic": "Right to Information Act 2005",
       "difficulty": "medium",
       "key_facts": [
         "Section 18 empowers Information Commissions to inquire into complaints.",
         "Commissions cannot directly suspend Public Information Officers.",
-        "Printed answer key: (B) I and III only"
+        "Printed answer key: (D) I and III only"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -437,8 +437,8 @@
       "options_hindi": [
         "आंतरिक विभागीय स्थानांतरण के खिलाफ सुरक्षा",
         "सीसीएस (सीसीए) नियमों के तहत जीवन भर किसी भी अनुशासनात्मक कार्रवाई से छूट",
-        "1,000 आरटीआई आवेदन प्रक्रिया करने पर पदोन्नति की गारंटी",
-        "अधिनियम के तहत अच्छे विश्वास में किए गए कार्यों की सुरक्षा"
+        "अधिनियम के तहत अच्छे विश्वास में किए गए कार्यों की सुरक्षा",
+        "1,000 आरटीआई आवेदन प्रक्रिया करने पर पदोन्नति की गारंटी"
       ],
       "option_labels": [
         "A",
@@ -453,17 +453,17 @@
       "options_english": [
         "Protection against internal departmental transfers",
         "Immunity from any disciplinary action under CCS (CCA) Rules for life",
-        "Guaranteed promotion upon processing 1,000 RTI applications",
-        "Protection of action taken in good faith under the Act"
+        "Protection of action taken in good faith under the Act",
+        "Guaranteed promotion upon processing 1,000 RTI applications"
       ],
-      "correct_answer": "d",
+      "correct_answer": "c",
       "explanation_english": "Section 21 provides statutory immunity to officers performing duties under the legislation. It protects Public Information Officers, Appellate Authorities, and other officials from legal suits, prosecution, or other administrative proceedings for anything done or intended to be done in good faith pursuant to the Act or rules made under it.",
-      "explanation_hindi": "सही उत्तर (d) है। धारा 21 उन अधिकारियों को वैधानिक सुरक्षा प्रदान करती है जो अधिनियम के तहत अपने कर्तव्यों का पालन कर रहे हैं। यह सार्वजनिक सूचना अधिकारियों, अपीलीय प्राधिकरणों और अन्य अधिकारियों को किसी भी कानूनी मुकदमे, अभियोजन या अन्य प्रशासनिक कार्यवाही से सुरक्षा प्रदान करती है, जो अधिनियम या इसके तहत बनाए गए नियमों के अनुसार अच्छे विश्वास में किए गए कार्यों के लिए होती है।",
+      "explanation_hindi": "सही उत्तर (c) है। धारा 21 उन अधिकारियों को वैधानिक सुरक्षा प्रदान करती है जो अधिनियम के तहत अपने कर्तव्यों का पालन कर रहे हैं। यह सार्वजनिक सूचना अधिकारियों, अपीलीय प्राधिकरणों और अन्य अधिकारियों को किसी भी कानूनी मुकदमे, अभियोजन या अन्य प्रशासनिक कार्यवाही से सुरक्षा प्रदान करती है, जो अधिनियम या इसके तहत बनाए गए नियमों के अनुसार अच्छे विश्वास में किए गए कार्यों के लिए होती है।",
       "topic": "Right to Information Act 2005",
       "difficulty": "medium",
       "key_facts": [
         "Section 21 provides immunity to PIOs for actions taken in good faith.",
-        "Printed answer key: (d) Protection of action taken in good faith"
+        "Printed answer key: (C) Protection of action taken in good faith"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -513,8 +513,8 @@
       "question_hindi": "सूचना के अधिकार अधिनियम की धारा 4(3) के अनुसार,\nसूचना का स्वेच्छिक प्रसार करते समय,\nएक सार्वजनिक प्राधिकरण को निम्नलिखित बातों पर\nध्यान देना चाहिए:\n(A) सूचना का खुलासा करने की कुल वित्तीय\nलाभप्रदता और व्यावसायिक व्यवहार्यता\n(B) लागत प्रभावशीलता, स्थानीय भाषा, और\nप्रभावी संचार विधियाँ",
       "options_hindi": [
         "सूचना का खुलासा करने की कुल वित्तीय लाभप्रदता और व्यावसायिक व्यवहार्यता",
-        "लागत प्रभावशीलता, स्थानीय भाषा, और प्रभावी संचार विधियाँ",
         "विभिन्न क्षेत्रों में नागरिकों के लिए अधिकतम पहुंच सुनिश्चित करना",
+        "लागत प्रभावशीलता, स्थानीय भाषा, और प्रभावी संचार विधियाँ",
         "प्रशासनिक बाधाओं के बिना सूचना का प्रसार"
       ],
       "option_labels": [
@@ -529,18 +529,18 @@
       "question_english": "As per Section 4(3) of the RTI Act, while disseminating information suo motu, a public authority should take into consideration the:\n(A) The overall financial profitability and commercial viability of disclosing the information\n(B) Cost effectiveness, local language, and effective communication methods",
       "options_english": [
         "The overall financial profitability and commercial viability of disclosing the information",
-        "Cost effectiveness, local language, and effective communication methods",
         "Ensuring maximum accessibility for citizens across diverse regions",
+        "Cost effectiveness, local language, and effective communication methods",
         "Dissemination of information without administrative barriers"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "Section 4(3) guides public authorities in disseminating official information to the public. It specifies that disclosures must be cost-effective, made in the local language of the area, and communicated using the most effective local methods, ensuring maximum accessibility for citizens across diverse regions without administrative barriers.",
-      "explanation_hindi": "सही उत्तर (b) है। धारा 4(3) सार्वजनिक प्राधिकरणों को आधिकारिक जानकारी के प्रसार में मार्गदर्शन करती है। यह निर्दिष्ट करती है कि खुलासे लागत प्रभावी होने चाहिए, क्षेत्र की स्थानीय भाषा में किए जाने चाहिए, और सबसे प्रभावी स्थानीय विधियों का उपयोग करके संप्रेषित किए जाने चाहिए, जिससे विभिन्न क्षेत्रों में नागरिकों के लिए अधिकतम पहुंच सुनिश्चित हो सके।",
+      "explanation_hindi": "सही उत्तर (c) है। धारा 4(3) सार्वजनिक प्राधिकरणों को आधिकारिक जानकारी के प्रसार में मार्गदर्शन करती है। यह निर्दिष्ट करती है कि खुलासे लागत प्रभावी होने चाहिए, क्षेत्र की स्थानीय भाषा में किए जाने चाहिए, और सबसे प्रभावी स्थानीय विधियों का उपयोग करके संप्रेषित किए जाने चाहिए, जिससे विभिन्न क्षेत्रों में नागरिकों के लिए अधिकतम पहुंच सुनिश्चित हो सके।",
       "topic": "Right to Information Act 2005",
       "difficulty": "medium",
       "key_facts": [
         "Section 4(3) emphasizes cost-effectiveness and local language in information dissemination.",
-        "Printed answer key: (B) Cost effectiveness, local language, and effective communication methods"
+        "Printed answer key: (C) Cost effectiveness, local language, and effective communication methods"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -588,8 +588,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दो कथन दिए गए हैं, एक को\nअसर्शन (A) और दूसरे को कारण (R) के रूप में\nलेबल किया गया है।\nअसर्शन (A): सूचना का अधिकार अधिनियम,\n2005 का आधिकारिक रहस्य अधिनियम, 1923 पर\nअधिकार है।\nकारण (R): सूचना का अधिकार अधिनियम के\nधारा 22 में स्पष्ट रूप से कहा गया है कि\nअधिनियम के प्रावधान आधिकारिक रहस्य अधिनियम,\n1923 में निहित असंगत किसी भी बात के\nबावजूद प्रभावी होंगे।",
       "options_hindi": [
-        "दोनों A और R सत्य हैं और R A का सही\nव्याख्या है",
         "दोनों A और R सत्य हैं लेकिन R A का\nसही व्याख्या नहीं है",
+        "दोनों A और R सत्य हैं और R A का सही\nव्याख्या है",
         "A सत्य है लेकिन R असत्य है",
         "A असत्य है लेकिन R सत्य है"
       ],
@@ -604,19 +604,19 @@
       "language": "bilingual",
       "question_english": "Given below are two statements, one labeled as\nAssertion (A) and the other as Reason (R).\nAssertion (A): The Right to Information Act,\n2005 has overriding effect over the Official\nSecrets Act, 1923.\nReason (R): Section 22 of the RTI Act explicitly\nstates that the provisions of the Act shall have\neffect notwithstanding anything inconsistent\ntherewith contained in the Official Secrets Act,\n1923.",
       "options_english": [
-        "Both A and R are true and R is the correct\nexplanation of A",
         "Both A and R are true but R is not the\ncorrect explanation of A",
+        "Both A and R are true and R is the correct\nexplanation of A",
         "A is true but R is false",
         "A is false but R is true"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Section 22 contains an overriding provision\ngiving the Right to Information Act non-obstante\npriority over conflicting laws. It explicitly\nstates that the Act’s provisions take effect\nnotwithstanding anything inconsistent contained\nin the Official Secrets Act, 1923 or any other\nstatutory instrument, ensuring transparency\nprevails over official secrecy provisions unless\nexplicit exemptions apply.",
-      "explanation_hindi": "सही उत्तर (a) है।\nधारा 22 में एक अधिरोहण प्रावधान है जो\nसूचना का अधिकार अधिनियम को संघर्षरत\nकानूनों पर प्राथमिकता देता है। यह स्पष्ट\nरूप से कहता है कि अधिनियम के प्रावधान\nअधिकारिक रहस्य अधिनियम, 1923 या किसी\nअन्य वैधानिक उपकरण में निहित असंगत\nकिसी भी बात के बावजूद प्रभावी होंगे,\nयह सुनिश्चित करते हुए कि पारदर्शिता\nअधिकारिक रहस्य प्रावधानों पर हावी है जब\nतक कि स्पष्ट अपवाद लागू न हों।",
+      "explanation_hindi": "सही उत्तर (b) है।\nधारा 22 में एक अधिरोहण प्रावधान है जो\nसूचना का अधिकार अधिनियम को संघर्षरत\nकानूनों पर प्राथमिकता देता है। यह स्पष्ट\nरूप से कहता है कि अधिनियम के प्रावधान\nअधिकारिक रहस्य अधिनियम, 1923 या किसी\nअन्य वैधानिक उपकरण में निहित असंगत\nकिसी भी बात के बावजूद प्रभावी होंगे,\nयह सुनिश्चित करते हुए कि पारदर्शिता\nअधिकारिक रहस्य प्रावधानों पर हावी है जब\nतक कि स्पष्ट अपवाद लागू न हों।",
       "topic": "Right to Information Act 2005",
       "difficulty": "medium",
       "key_facts": [
         "Section 22 of the RTI Act provides overriding effect over conflicting laws.",
-        "Printed answer key: (A) Both A and R are true and R is the correct explanation of A."
+        "Printed answer key: (B) Both A and R are true and R is the correct explanation of A."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -627,9 +627,9 @@
       "question_hindi": "3।\n\nसूचना के अधिकार अधिनियम, 2005 की धारा 2(h) के अंतर्गत शामिल प्राधिकरणों या निकायों के संबंध में निम्नलिखित कथनों पर विचार करें:\nI. संविधान द्वारा या उसके अंतर्गत\nII. संसद द्वारा बनाए गए किसी अन्य कानून द्वारा\nIII. उचित सरकार द्वारा जारी अधिसूचना या आदेश द्वारा\nIV. एक अनुदानित विद्यालय प्रबंधन समिति के निजी प्रस्ताव द्वारा\nउपरोक्त में से कौन सा कथन सही है?",
       "options_hindi": [
         "केवल I और II",
-        "केवल I, II और III",
+        "I, II, III और IV",
         "केवल II, III और IV",
-        "I, II, III और IV"
+        "केवल I, II और III"
       ],
       "option_labels": [
         "A",
@@ -643,19 +643,19 @@
       "question_english": "Consider the following statements regarding the authorities or bodies included under Section 2(h) of the RTI Act, 2005:\nI. By or under the Constitution\nII. By any other law made by Parliament\nIII. By notification issued or order made by the appropriate Government\nIV. By a private resolution of an unaided school management committee\nWhich of the above statement(s) is/are correct?",
       "options_english": [
         "I and II only",
-        "I, II, and III only",
+        "I, II, III, and IV",
         "II, III, and IV only",
-        "I, II, III, and IV"
+        "I, II, and III only"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Section 2(h) of the Right to Information Act defines a public authority as any authority, body, or institution of self-government established by or under the Constitution, by parliamentary or state law, or by government notification. It also includes non-governmental organizations substantially financed by government funds. Private resolution management of unaided schools does not constitute a public authority.",
-      "explanation_hindi": "सही उत्तर (b) है। सूचना के अधिकार अधिनियम की धारा 2(h) के अनुसार, सार्वजनिक प्राधिकरण को संविधान द्वारा या उसके अंतर्गत, संसद या राज्य कानून द्वारा, या सरकारी अधिसूचना द्वारा स्थापित किसी भी प्राधिकरण, निकाय या स्व-सरकार की संस्था के रूप में परिभाषित किया गया है। इसमें उन गैर-सरकारी संगठनों को भी शामिल किया गया है जो सरकारी धन से महत्वपूर्ण रूप से वित्त पोषित होते हैं। अनुदानित विद्यालयों के निजी प्रस्ताव प्राधिकरण नहीं बनाते हैं।",
+      "explanation_hindi": "सही उत्तर (d) है। सूचना के अधिकार अधिनियम की धारा 2(h) के अनुसार, सार्वजनिक प्राधिकरण को संविधान द्वारा या उसके अंतर्गत, संसद या राज्य कानून द्वारा, या सरकारी अधिसूचना द्वारा स्थापित किसी भी प्राधिकरण, निकाय या स्व-सरकार की संस्था के रूप में परिभाषित किया गया है। इसमें उन गैर-सरकारी संगठनों को भी शामिल किया गया है जो सरकारी धन से महत्वपूर्ण रूप से वित्त पोषित होते हैं। अनुदानित विद्यालयों के निजी प्रस्ताव प्राधिकरण नहीं बनाते हैं।",
       "topic": "Right to Information Act 2005",
       "difficulty": "medium",
       "key_facts": [
         "Section 2(h) defines public authority.",
         "Private unaided schools are not public authorities.",
-        "Printed answer key: (B) I, II, and III only"
+        "Printed answer key: (D) I, II, and III only"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

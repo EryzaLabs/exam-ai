@@ -353,8 +353,8 @@
       "question_hindi": "वस्तु एवं सेवा कर (जीएसटी) के संदर्भ में \"इनपुट टैक्स क्रेडिट\" (ITC) का क्या अर्थ है?",
       "options_hindi": [
         "किसी शैक्षणिक संस्थान द्वारा अपने विद्यार्थियों से वसूला जाने वाला अप्रत्यक्ष कर",
-        "आईटी उपकरण खरीदने के लिए सरकार द्वारा संस्थानों को प्रदान की जाने वाली प्रत्यक्ष पूंजीगत सब्सिडी",
         "आउटपुट कर देनदारी के विरुद्ध आवक खरीद/इनपुट पर चुकाए गए कर को समायोजित (सेट-ऑफ) करना",
+        "आईटी उपकरण खरीदने के लिए सरकार द्वारा संस्थानों को प्रदान की जाने वाली प्रत्यक्ष पूंजीगत सब्सिडी",
         "सरकारी विभागों के साथ कार्य करने वाले ठेकेदारों को दी जाने वाली कर छूट"
       ],
       "option_labels": [
@@ -369,17 +369,17 @@
       "question_english": "What is \"Input Tax Credit\" (ITC) in the context of the Goods and Services Tax (GST)?",
       "options_english": [
         "The indirect tax collected by an educational institution from its students",
-        "A direct capital subsidy provided by the government to institutions for purchasing IT equipment",
         "Setting off tax paid on inward purchases/inputs against output tax liability",
+        "A direct capital subsidy provided by the government to institutions for purchasing IT equipment",
         "A tax exemption granted to contractors dealing with government departments"
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "Under Section 2(63) and Section 16 of the Central Goods and Services Tax (CGST) Act, 2017, 'Input Tax Credit' (ITC) is the mechanism that allows a registered taxable person to claim credit for GST paid on purchases of goods and services (inputs, input services, and capital goods) used in the course or furtherance of business, and deduct that credit from their output tax liability payable on outward supplies. This mechanism prevents the cascading effect ('tax on tax') and ensures that GST is levied strictly on the incremental value addition at each stage of supply.",
       "explanation_hindi": "केंद्रीय वस्तु एवं सेवा कर (CGST) अधिनियम, 2017 की धारा 2(63) और धारा 16 के तहत, 'इनपुट टैक्स क्रेडिट' (ITC) एक ऐसी कानूनी व्यवस्था है जिसके तहत एक पंजीकृत करदाता अपने व्यवसाय में उपयोग किए गए सामान या सेवाओं की खरीद (इनपुट) पर चुकाए गए जीएसटी का क्रेडिट ले सकता है और इसे अपनी बिक्री/आउटपुट पर देय कर देनदारी से समायोजित (घटा) कर सकता है। यह व्यवस्था कर पर कर (कैस्केडिंग प्रभाव) को समाप्त करती है और यह सुनिश्चित करती है कि कर केवल मूल्यवर्धन पर ही लगे।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (c) Setting off tax paid on inputs against output tax liability.",
+        "Printed answer key: (B) Setting off tax paid on inputs against output tax liability.",
         "Answer explanation extracted from supplied reference material: tax liability. Input Tax Credit under Goods and Services Tax allows a registered business entity or supplier to reduce the tax paid on input goods or services from the tax payable on outward taxable supplies. This mechanism avoids cascading effects of taxes by ensuring that tax is charged only on value addition."
       ],
       "ai_processed": true,
@@ -656,10 +656,10 @@
       "created_at": "2026-10-20T16:50:00.000+00:00",
       "question_hindi": "वेतन आय पर स्रोत पर कर कटौती (TDS) करने तथा उसे सरकारी खजाने में जमा करने का प्राथमिक विधिक दायित्व निम्नलिखित में से किस पर होता है?",
       "options_hindi": [
-        "वेतन प्राप्त करने वाला व्यक्तिगत कर्मचारी",
+        "आहरण एवं संवितरण अधिकारी (DDO) अथवा नियोक्ता",
         "आयकर निर्धारण अधिकारी (असेसिंग ऑफिसर)",
         "वह बैंक जिसके माध्यम से वेतन खाते में जमा किया जाता है",
-        "आहरण एवं संवितरण अधिकारी (DDO) अथवा नियोक्ता"
+        "वेतन प्राप्त करने वाला व्यक्तिगत कर्मचारी"
       ],
       "option_labels": [
         "A",
@@ -672,18 +672,18 @@
       "language": "bilingual",
       "question_english": "The legal obligation to deduct Tax Deducted at Source (TDS) on salary income and deposit it into the government treasury rests primarily on which of the following authorities?",
       "options_english": [
-        "The individual employee receiving the salary",
+        "The Drawing and Disbursing Officer (DDO) or Employer",
         "The Income Tax Assessing Officer",
         "The bank through which the salary is credited",
-        "The Drawing and Disbursing Officer (DDO) or Employer"
+        "The individual employee receiving the salary"
       ],
-      "correct_answer": "d",
+      "correct_answer": "a",
       "explanation_english": "Under Section 192 of the Income Tax Act, 1961, read with Section 200 and relevant treasury rules, the statutory responsibility to deduct tax at source (TDS) on salary payments and credit it to the Central Government account rests squarely upon the employer or the designated Drawing and Disbursing Officer (DDO). The DDO is obligated to estimate the employee's annual taxable income, compute the tax at applicable average rates, deduct TDS in regular monthly installments, deposit the deducted tax into the government account within prescribed time limits, file quarterly returns (Form 24Q), and issue Form 16.",
       "explanation_hindi": "आयकर अधिनियम, 1961 की धारा 192 एवं धारा 200 के अनुसार, वेतन भुगतान पर स्रोत पर कर (TDS) काटने और उसे निर्धारित समय सीमा के भीतर सरकारी खजाने में जमा करने का वैधानिक दायित्व नियोक्ता अथवा संबंधित कार्यालय के आहरण एवं संवितरण अधिकारी (DDO) का होता है। DDO का कर्तव्य है कि वह वित्तीय वर्ष के दौरान कर्मचारी की अनुमानित कुल आय की गणना करे, लागू स्लैब दरों पर कर कटौती करे, तिमाही रिटर्न (फॉर्म 24Q) दाखिल करे तथा कर्मचारी को फॉर्म 16 जारी करे।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (D) The Drawing and Disbursing Officer (DDO) or Employer",
+        "Printed answer key: (A) The Drawing and Disbursing Officer (DDO) or Employer",
         "Answer explanation extracted from supplied reference material: or Employer The statutory responsibility to deduct tax at source on salary payments and deposit it into the government revenue account rests on the employer or designated Drawing and Disbursing Officer. Under Section 192 of the Income Tax Act, this authority must accurately estimate taxable income and fulfill all compliance duties regarding tax deductions."
       ],
       "ai_processed": true,
@@ -695,9 +695,9 @@
       "question_hindi": "यदि कोई कर्मचारी (जैसे कोई नव-नियुक्त शिक्षक) वित्तीय वर्ष 2023-24 की शुरुआत में आहरण एवं संवितरण अधिकारी (DDO) को कर व्यवस्था के अपने चयन की सूचना देने में विफल रहता है, तो टीडीएस कटौती के संबंध में DDO के लिए अनिवार्य कार्रवाई क्या है?",
       "options_hindi": [
         "औपचारिक घोषणा प्रस्तुत किए जाने तक वेतन संवितरण को पूरी तरह रोक देना",
-        "डिफ़ॉल्ट विकल्प के रूप में नई कर व्यवस्था का उपयोग करके टीडीएस काटना",
+        "30% की एकसमान (फ्लैट) दंडात्मक दर से कर काटना",
         "पुरानी कर व्यवस्था को मानकर टीडीएस काटना",
-        "30% की एकसमान (फ्लैट) दंडात्मक दर से कर काटना"
+        "डिफ़ॉल्ट विकल्प के रूप में नई कर व्यवस्था का उपयोग करके टीडीएस काटना"
       ],
       "option_labels": [
         "A",
@@ -711,17 +711,17 @@
       "question_english": "If an employee (such as a newly appointed teacher) fails to intimate their choice of tax regime to the Drawing and Disbursing Officer (DDO) at the beginning of the Financial Year 2023-24, what is the mandatory course of action for the DDO regarding TDS deduction?",
       "options_english": [
         "Stop salary disbursements entirely until the formal declaration is submitted",
-        "Deduct TDS using the New Tax Regime as the default option",
+        "Deduct tax at a flat punitive rate of 30%",
         "Deduct TDS considering the Old Tax Regime",
-        "Deduct tax at a flat punitive rate of 30%"
+        "Deduct TDS using the New Tax Regime as the default option"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Effective from Financial Year 2023-24 (Assessment Year 2024-25), the Finance Act, 2023 amended Section 115BAC to make the New Tax Regime the default tax regime for all individual taxpayers. As clarified by the Central Board of Direct Taxes (CBDT) in Circular No. 04/2023 dated April 5, 2023:\n1. The employer (DDO) is required to seek an intimation from each employee regarding their preferred tax regime for TDS under Section 192.\n2. If an employee does not provide such intimation, it is mandatory for the DDO to presume that the employee is under the default New Tax Regime and compute and deduct TDS under Section 115BAC.\n3. The employee retains the legal right to choose the Old Tax Regime at the time of filing their return of income under Section 139(1).\nHence, the DDO must deduct TDS under the New Tax Regime as the default option.",
       "explanation_hindi": "वित्त अधिनियम, 2023 द्वारा किए गए संशोधनों के अनुसार वित्तीय वर्ष 2023-24 (निर्धारण वर्ष 2024-25) से आयकर अधिनियम की धारा 115BAC के तहत नई कर व्यवस्था को सभी व्यष्टि करदाताओं के लिए 'डिफ़ॉल्ट' (स्वतः प्रभावी) कर व्यवस्था बना दिया गया है।\nकेंद्रीय प्रत्यक्ष कर बोर्ड (CBDT) के परिपत्र सं. 04/2023 (दिनांक 5 अप्रैल 2023) के अनुसार:\n1. आहरण एवं संवितरण अधिकारी (DDO) को प्रत्येक कर्मचारी से धारा 192 के तहत टीडीएस कटौती हेतु पसंदीदा कर व्यवस्था की सूचना मांगनी होगी।\n2. यदि कर्मचारी कोई सूचना नहीं देता है, तो DDO के लिए यह अनिवार्य है कि वह डिफ़ॉल्ट रूप से नई कर व्यवस्था (धारा 115BAC) के तहत ही टीडीएस की गणना और कटौती करे।\n3. कर्मचारी आयकर रिटर्न (ITR) दाखिल करते समय धारा 139(1) के अंतर्गत अपनी पसंद बदलने के लिए स्वतंत्र होता है।\nअतः DDO डिफ़ॉल्ट विकल्प के रूप में नई कर व्यवस्था के तहत टीडीएस काटेगा।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (B) Deduct TDS using the New Tax Regime as the default option.",
+        "Printed answer key: (D) Deduct TDS using the New Tax Regime as the default option.",
         "Answer explanation extracted from supplied reference material: the default option. According to circulars issued by the Central Board of Direct Taxes, if an employee does not intimate their choice between tax regimes to the employer, the Drawing and Disbursing Officer must compute and deduct Tax Deducted at Source using the New Tax Regime as the default framework for that financial year."
       ],
       "ai_processed": true,
@@ -733,9 +733,9 @@
       "question_hindi": "आयकर अधिनियम की धारा 139A के तहत आयकर विभाग द्वारा जारी स्थायी खाता संख्या (PAN) एक विशिष्ट अल्फ़ान्यूमेरिक पहचानकर्ता है। एक मानक पैन (PAN) में कितने वर्ण (अक्षर व अंक) होते हैं?",
       "options_hindi": [
         "8",
-        "10",
+        "16",
         "12",
-        "16"
+        "10"
       ],
       "option_labels": [
         "A",
@@ -749,17 +749,17 @@
       "question_english": "The Permanent Account Number (PAN) issued by the Income Tax Department under Section 139A of the Income Tax Act is a unique alphanumeric identifier. How many characters does a standard PAN contain?",
       "options_english": [
         "8",
-        "10",
+        "16",
         "12",
-        "16"
+        "10"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "A Permanent Account Number (PAN) issued under Section 139A of the Income Tax Act, 1961 is a 10-character alphanumeric code structured as follows:\n- Characters 1 to 3: Alphabetic series running from AAA to ZZZ.\n- Character 4: Status of the PAN holder (e.g., 'P' for Individual/Person, 'C' for Company, 'F' for Firm, 'T' for Trust, 'G' for Government).\n- Character 5: First character of the surname/last name of an individual, or first character of the entity's registered name.\n- Characters 6 to 9: Sequential four-digit numerical sequence running from 0001 to 9999.\n- Character 10: Alphabetic check digit.\nThus, every PAN consists of exactly 10 characters.",
       "explanation_hindi": "आयकर अधिनियम, 1961 की धारा 139A के अंतर्गत जारी स्थायी खाता संख्या (PAN) 10-वर्णों (10-digit alphanumeric) का एक विशिष्ट कोड होता है। इसकी संरचना निम्न प्रकार होती है:\n- पहले 3 वर्ण: AAA से ZZZ तक वर्णमाला की श्रृंखला।\n- चौथा वर्ण: पैन धारक का दर्जा/प्रस्थिति (जैसे व्यष्टि/व्यक्ति के लिए 'P', कंपनी के लिए 'C', ट्रस्ट के लिए 'T', फर्म के लिए 'F', सरकार के लिए 'G')।\n- 5वाँ वर्ण: किसी व्यक्ति के उपनाम (सरनेम) का पहला अक्षर अथवा किसी संस्था के नाम का पहला अक्षर।\n- अगले 4 वर्ण (6 से 9): 0001 से 9999 तक अनुक्रमिक चार अंक।\n- 10वाँ वर्ण: एक वर्णमाला चेक डिजिट (alphabetic check digit)।\nअतः प्रत्येक मानक पैन में कुल 10 वर्ण होते हैं।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (B) 10",
+        "Printed answer key: (D) 10",
         "Answer explanation extracted from supplied reference material: The Permanent Account Number issued by the Income Tax Department is a unique ten-character alphanumeric identifier. It is structured with five alphabets, followed by four numerical digits, and ends with a single alphabetic check digit, serving as a primary tax identification number for individuals and entities across India."
       ],
       "ai_processed": true,

@@ -48,9 +48,9 @@
       "created_at": "2026-10-21T19:00:00.000+00:00",
       "question_hindi": "एक शिक्षक पूरे महीने में अप्रत्याशित समय पर अघोषित संक्षिप्त परीक्षा (पॉप क्विज़) लेता है। यह शैक्षणिक मूल्यांकन रणनीति पुनर्बलन की किस अनुसूची पर कार्य करती है?",
       "options_hindi": [
-        "चर-अंतराल (परिवर्ती-अंतराल) अनुसूची",
-        "नियत-अनुपात (स्थिर-अनुपात) अनुसूची",
         "चर-अनुपात (परिवर्ती-अनुपात) अनुसूची",
+        "नियत-अनुपात (स्थिर-अनुपात) अनुसूची",
+        "चर-अंतराल (परिवर्ती-अंतराल) अनुसूची",
         "नियत-अंतराल (स्थिर-अंतराल) अनुसूची"
       ],
       "option_labels": [
@@ -64,18 +64,18 @@
       "language": "bilingual",
       "question_english": "A classroom teacher conducts unannounced pop quizzes at unpredictable intervals throughout the academic month. This pedagogical assessment strategy operates on which schedule of reinforcement?",
       "options_english": [
-        "Variable-interval schedule",
-        "Fixed-ratio schedule",
         "Variable-ratio schedule",
+        "Fixed-ratio schedule",
+        "Variable-interval schedule",
         "Fixed-interval schedule"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "A variable-interval (VI) schedule delivers reinforcement for the first target response made after an unpredictable, varying amount of elapsed time. Because students do not know when the next unannounced quiz will occur, they cannot afford to cram or slack off; instead, they maintain a steady, uniform rate of daily study and preparation. In contrast, a fixed-interval (FI) schedule produces a 'scallop' pattern where students study only right before known exam dates. Therefore, pop quizzes are a classic operational example of a variable-interval schedule.",
       "explanation_hindi": "चर-अंतराल (Variable-Interval / VI) अनुसूची में समय की एक अप्रत्याशित और परिवर्तनशील अवधि बीत जाने के बाद पहली सही अनुक्रिया पर पुनर्बलन दिया जाता है। चूंकि छात्र यह अनुमान नहीं लगा सकते कि अगली अघोषित परीक्षा (पॉप क्विज़) किस दिन या किस समय होगी, इसलिए वे केवल परीक्षा से पूर्व रटने के बजाय प्रतिदिन नियमित और निरंतर रूप से अध्ययन करते हैं। यह अनुसूची धीमी लेकिन अत्यधिक सुसंगत और स्थिर अध्ययन दर उत्पन्न करती है। इसके विपरीत, नियत-अंतराल (Fixed-Interval) अनुसूची में छात्र केवल निर्धारित परीक्षा तिथि के निकट ही अध्ययन करते हैं। अतः अघोषित प्रश्नोत्तरी चर-अंतराल अनुसूची का उत्कृष्ट उदाहरण है।",
       "topic": "Learning Theories",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (A) Variable-interval",
+        "Printed answer key: (C) Variable-interval",
         "Answer explanation extracted from supplied reference material: A variable-interval reinforcement schedule provides reinforcement for the first target response after unpredictable, varying time intervals. Administering assessments at unannounced, fluctuating time points operates on a variable-interval schedule, encouraging consistent daily preparation and steady study habits because learners cannot predict precisely when the next evaluated opportunity or reinforcement event will occur."
       ],
       "ai_processed": true,
@@ -468,8 +468,8 @@
       "options_hindi": [
         "चर-अनुपात अनुसूची",
         "नियत-अंतराल अनुसूची",
-        "चर-अंतराल अनुसूची",
-        "नियत-अनुपात अनुसूची"
+        "नियत-अनुपात अनुसूची",
+        "चर-अंतराल अनुसूची"
       ],
       "option_labels": [
         "A",
@@ -484,16 +484,16 @@
       "options_english": [
         "Variable-ratio schedule",
         "Fixed-interval schedule",
-        "Variable-interval schedule",
-        "Fixed-ratio schedule"
+        "Fixed-ratio schedule",
+        "Variable-interval schedule"
       ],
-      "correct_answer": "d",
+      "correct_answer": "c",
       "explanation_english": "A fixed-ratio (FR) schedule delivers reinforcement after a predetermined, constant number of target responses. In this case, reinforcement (verbal praise) occurs systematically after every FR-5 (five completed correct math problems). Fixed-ratio schedules are characterized by high rates of response up until reinforcement, typically followed by a brief post-reinforcement pause before the learner begins the next required quota.",
       "explanation_hindi": "नियत-अनुपात (Fixed-Ratio / FR) अनुसूची में पुनर्बलन एक पूर्वनिर्धारित और स्थिर संख्या में सही अनुक्रियाओं के पूरा होने के बाद ही दिया जाता है। प्रस्तुत परिदृश्य में शिक्षक छात्र द्वारा प्रत्येक 5 सही प्रश्नों को हल करने पर (FR-5) प्रशंसा रूपी पुनर्बलन देता है। यह नियत-अनुपात अनुसूची का प्रत्यक्ष उदाहरण है। इस प्रकार की अनुसूची में कार्य करने की गति अत्यंत तीव्र होती है, हालांकि पुनर्बलन प्राप्त होने के तुरंत बाद एक संक्षिप्त विराम (Post-reinforcement pause) देखने को मिलता है।",
       "topic": "Learning Theories",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (D) Fixed-ratio schedule",
+        "Printed answer key: (C) Fixed-ratio schedule",
         "Answer explanation extracted from supplied reference material: A fixed-ratio reinforcement schedule delivers positive reinforcement only after a constant, predetermined number of target responses are completed. Rewarding a learner precisely after every five successfully completed tasks exemplifies a fixed-ratio schedule, which typically produces rapid work output interrupted by a brief post-reinforcement pause before performance resumes for the next required response count."
       ],
       "ai_processed": true,
@@ -543,9 +543,9 @@
       "question_hindi": "पियाजे के विकासात्मक ढांचे के अनुसार, मूर्त संक्रियात्मक अवस्था (Concrete Operational stage) में सामान्यतः किस आयु वर्ग के बच्चे शामिल होते हैं?",
       "options_hindi": [
         "3 से 6 वर्ष",
-        "7 से 11 वर्ष",
+        "15 से 18 वर्ष",
         "12 से 14 वर्ष",
-        "15 से 18 वर्ष"
+        "7 से 11 वर्ष"
       ],
       "option_labels": [
         "A",
@@ -559,17 +559,17 @@
       "question_english": "According to Piaget's developmental framework, the Concrete Operational stage typically encompasses children in which of the following age ranges?",
       "options_english": [
         "3 to 6 years",
-        "7 to 11 years",
+        "15 to 18 years",
         "12 to 14 years",
-        "15 to 18 years"
+        "7 to 11 years"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Jean Piaget delineated four invariant, sequential stages of cognitive development: (1) Sensorimotor stage (birth to 2 years), (2) Preoperational stage (2 to 7 years), (3) Concrete Operational stage (approximately 7 to 11 years), and (4) Formal Operational stage (11-12 years and beyond). The Concrete Operational stage roughly coincides with the primary and upper primary school years (Grades 2 to 6). During this period, children experience a major cognitive transformation: egocentrism decreases dramatically, and they acquire internalized, reversible mental actions (operations). They can think logically about concrete, tangible events and real-world objects, master conservation, classify hierarchies, and perform seriation. However, their reasoning remains tethered to empirical reality and physical manifestations, meaning they still struggle with purely abstract, hypothetical, and counterfactual reasoning.",
       "explanation_hindi": "जीन पियाजे ने बालकों के संज्ञानात्मक विकास को चार क्रमिक और सार्वभौमिक अवस्थाओं में विभाजित किया है: (1) संवेदी-गामक अवस्था (जन्म से 2 वर्ष), (2) पूर्व-संक्रियात्मक अवस्था (2 से 7 वर्ष), (3) मूर्त संक्रियात्मक अवस्था (7 से 11 वर्ष), और (4) औपचारिक संक्रियात्मक अवस्था (11 वर्ष से आगे/वयस्कता तक)। मूर्त संक्रियात्मक अवस्था (7 से 11 वर्ष) प्राथमिक और उच्च प्राथमिक विद्यालयी आयु वर्ग से मेल खाती है। इस अवस्था में बालक अंतःप्रज्ञ (intuitive) चिंतन से आगे बढ़कर तार्किक मानसिक संक्रियाएँ करने में सक्षम हो जाते हैं। वे संरक्षण (conservation), वर्गीकरण (classification), श्रेणीकरण (seriation) और उत्क्रमणीयता (reversibility) जैसी क्षमताओं को विकसित करते हैं। हालाँकि, उनके तार्किक विचार अभी भी 'मूर्त' (concrete) यानी प्रत्यक्ष और भौतिक रूप से उपस्थित वस्तुओं तक ही सीमित होते हैं; वे अभी भी अमूर्त और काल्पनिक परिकल्पनाओं पर स्वतंत्र रूप से विचार करने में कठिनाई महसूस करते हैं।",
       "topic": "Learning Theories",
       "difficulty": "easy",
       "key_facts": [
-        "Printed answer key: (B) 7 to 11 years",
+        "Printed answer key: (D) 7 to 11 years",
         "Answer explanation extracted from supplied reference material: The concrete operational stage spans approximately ages seven through eleven. During this stage, children acquire logical mental operations, enabling them to reason systematically about concrete, tangible objects and real-world experiences while continuing to struggle with purely abstract hypotheses."
       ],
       "ai_processed": true,
@@ -732,9 +732,9 @@
       "created_at": "2026-10-21T19:00:00.000+00:00",
       "question_hindi": "यदि कोई पाठ योजना पूर्णतः 'प्रत्यक्ष अनुदेशन' (Direct Instruction) पर आधारित है, जिसमें स्पष्ट रूप से परिभाषित व्यवहारात्मक उद्देश्य, शिक्षक द्वारा मॉडलिंग, निर्देशित अभ्यास (guided practice), स्वतंत्र अभ्यास और त्वरित निपुणता जांच शामिल हैं, तो यह किस सिद्धांतकार से सर्वाधिक प्रभावित है?",
       "options_hindi": [
-        "बी. एफ. स्किनर (B. F. Skinner)",
-        "जीन पियाजे (Jean Piaget)",
         "लेव वाइगोत्स्की (Lev Vygotsky)",
+        "जीन पियाजे (Jean Piaget)",
+        "बी. एफ. स्किनर (B. F. Skinner)",
         "जेरोम ब्रूनर (Jerome Bruner)"
       ],
       "option_labels": [
@@ -748,18 +748,18 @@
       "language": "bilingual",
       "question_english": "If an instructional lesson plan is structured entirely around 'Direct Instruction' featuring explicit behavioral objectives, teacher modeling, guided practice, independent practice, and immediate mastery checks, it is most heavily influenced by which theorist?",
       "options_english": [
-        "Skinner",
-        "Piaget",
         "Vygotsky",
+        "Piaget",
+        "Skinner",
         "Bruner"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Direct Instruction (DI), developed by Siegfried Engelmann and rooted in B.F. Skinner's Behavioral Operant Conditioning and Programmed Instruction, emphasizes structured, teacher-led, step-by-step mastery. It breaks complex skills into small sub-skills, utilizes explicit behavioral objectives, provides immediate positive reinforcement and error correction, and incorporates structured guided and independent practice until criteria for behavioral mastery are achieved. In contrast, Piaget and Bruner advocated discovery learning and cognitive constructivism, while Vygotsky emphasized social negotiation.",
       "explanation_hindi": "प्रत्यक्ष अनुदेशन (Direct Instruction) मॉडल बी. एफ. स्किनर के व्यवहारवादी 'क्रियाप्रसूत अनुबंधन' (Operant Conditioning) और 'अभिक्रमित अनुदेशन' (Programmed Instruction) के सिद्धांतों पर आधारित है। इसमें जटिल अधिगम को छोटे-छोटे व्यवहारात्मक चरणों में तोड़ा जाता है, शिक्षक द्वारा स्पष्ट प्रदर्शन (modeling) किया जाता है, अभ्यास के दौरान शिक्षार्थियों को तत्काल प्रतिपुष्टि (immediate feedback) और पुनर्बलन दिया जाता है, तथा जब तक वे व्यवहार में पूर्ण निपुणता (mastery) हासिल न कर लें तब तक अभ्यास कराया जाता है। इसके विपरीत, पियाजे और ब्रूनर खोजपूर्ण व संज्ञानात्मक अधिगम का, तथा वाइगोत्स्की सामाजिक संवाद का समर्थन करते हैं।",
       "topic": "Learning Theories",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (A) Skinner",
+        "Printed answer key: (C) Skinner",
         "Answer explanation extracted from supplied reference material: Direct instruction frameworks emphasizing behavioral objectives, guided practice, and immediate mastery checks trace directly to Skinner’s behaviorist operant conditioning and programmed instruction model."
       ],
       "ai_processed": true,

@@ -50,8 +50,8 @@
       "question_hindi": "यदि कक्षा के प्रत्येक छात्र को परीक्षा में 5 ग्रेस अंक दिए जाते हैं, तो नए स्कोर का मानक डेविएशन:",
       "options_hindi": [
         "5 से बढ़ जाएगा",
-        "5 से घट जाएगा",
         "बिना बदले रहेगा",
+        "5 से घट जाएगा",
         "5 से गुणा किया जाएगा"
       ],
       "option_labels": [
@@ -66,19 +66,19 @@
       "question_english": "If every student in a class is awarded 5 grace marks in an examination, the standard deviation of the new scores will:",
       "options_english": [
         "Increase by 5",
-        "Decrease by 5",
         "Remain unchanged",
+        "Decrease by 5",
         "Be multiplied by 5"
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "Adding a constant value to every score in a distribution shifts the entire dataset along the scale, increasing the arithmetic mean by that exact constant. However, because every individual score changes by the same amount, the relative distance between scores remains identical. Consequently, measures of dispersion, including standard deviation and variance, remain completely unchanged.",
-      "explanation_hindi": "सही उत्तर (c) है। वितरण में प्रत्येक स्कोर में एक स्थिर मान जोड़ने से संपूर्ण डेटा सेट को स्केल के साथ स्थानांतरित किया जाता है, जिससे अंकगणितीय औसत उसी स्थिर मान से बढ़ जाता है। हालाँकि, क्योंकि प्रत्येक व्यक्तिगत स्कोर समान मात्रा में बदलता है, स्कोर के बीच का सापेक्ष दूरी समान रहता है। परिणामस्वरूप, फैलाव के माप, जिसमें मानक डेविएशन और वैरिएंस शामिल हैं, पूरी तरह से अपरिवर्तित रहते हैं।",
+      "explanation_hindi": "सही उत्तर (b) है। वितरण में प्रत्येक स्कोर में एक स्थिर मान जोड़ने से संपूर्ण डेटा सेट को स्केल के साथ स्थानांतरित किया जाता है, जिससे अंकगणितीय औसत उसी स्थिर मान से बढ़ जाता है। हालाँकि, क्योंकि प्रत्येक व्यक्तिगत स्कोर समान मात्रा में बदलता है, स्कोर के बीच का सापेक्ष दूरी समान रहता है। परिणामस्वरूप, फैलाव के माप, जिसमें मानक डेविएशन और वैरिएंस शामिल हैं, पूरी तरह से अपरिवर्तित रहते हैं।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Adding a constant to all scores shifts the mean but not the standard deviation.",
         "Standard deviation measures the spread of scores around the mean.",
-        "Printed answer key: (C) Remain unchanged"
+        "Printed answer key: (B) Remain unchanged"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -88,9 +88,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "Z-स्कोर का सूत्र क्या है:",
       "options_hindi": [
-        "(स्कोर - औसत) / मानक विचलन",
-        "(स्कोर - औसत) / विविधता",
         "(औसत - स्कोर) / सीमा",
+        "(स्कोर - औसत) / विविधता",
+        "(स्कोर - औसत) / मानक विचलन",
         "(स्कोर * औसत) / मानक विचलन"
       ],
       "option_labels": [
@@ -104,20 +104,20 @@
       "language": "bilingual",
       "question_english": "The formula for the Z-score is:",
       "options_english": [
-        "(Score - Mean) / Standard Deviation",
-        "(Score - Mean) / Variance",
         "(Mean - Score) / Range",
+        "(Score - Mean) / Variance",
+        "(Score - Mean) / Standard Deviation",
         "(Score * Mean) / Standard Deviation"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "The formula for calculating a standard Z-score requires subtracting the group mean from an individual's raw score and dividing that difference by the group standard deviation. This mathematical transformation converts raw scores into standard deviation units, indicating precisely how far and in what direction an individual score deviates from the distribution average. Understanding Z-scores is crucial for interpreting data in educational assessments.",
-      "explanation_hindi": "सही उत्तर (a) है। Z-स्कोर की गणना के लिए सूत्र में समूह के औसत से किसी व्यक्ति के कच्चे स्कोर को घटाना और उस अंतर को समूह के मानक विचलन से विभाजित करना आवश्यक है। यह गणितीय परिवर्तन कच्चे स्कोर को मानक विचलन इकाइयों में परिवर्तित करता है, यह दर्शाते हुए कि एक व्यक्ति का स्कोर वितरण के औसत से कितनी दूर और किस दिशा में भिन्न होता है। शैक्षिक आकलनों में डेटा की व्याख्या के लिए Z-स्कोर को समझना महत्वपूर्ण है।",
+      "explanation_hindi": "सही उत्तर (c) है। Z-स्कोर की गणना के लिए सूत्र में समूह के औसत से किसी व्यक्ति के कच्चे स्कोर को घटाना और उस अंतर को समूह के मानक विचलन से विभाजित करना आवश्यक है। यह गणितीय परिवर्तन कच्चे स्कोर को मानक विचलन इकाइयों में परिवर्तित करता है, यह दर्शाते हुए कि एक व्यक्ति का स्कोर वितरण के औसत से कितनी दूर और किस दिशा में भिन्न होता है। शैक्षिक आकलनों में डेटा की व्याख्या के लिए Z-स्कोर को समझना महत्वपूर्ण है।",
       "topic": "Statistics in Education",
       "difficulty": "easy",
       "key_facts": [
         "Z-स्कोर का सूत्र (स्कोर - औसत) / मानक विचलन है।",
         "यह कच्चे स्कोर को मानक विचलन इकाइयों में परिवर्तित करता है।",
-        "Printed answer key: (A) (Score - Mean) / Standard Deviation"
+        "Printed answer key: (C) (Score - Mean) / Standard Deviation"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -127,9 +127,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "एक प्रधानाध्यापक बोर्ड परिणामों का विश्लेषण कर रहा है। स्कूल A का औसत स्कोर 75 है और मानक विचलन 5 है। स्कूल B का औसत स्कोर 75 है और मानक विचलन 15 है। प्रधानाध्यापक कौन सा वैध निष्कर्ष निकाल सकते हैं?",
       "options_hindi": [
-        "स्कूल A ने स्कूल B की तुलना में काफी अधिक कुल उपलब्धि प्रदर्शित की।",
-        "स्कूल B सभी छात्रों के बीच अधिक सुसंगत शैक्षणिक प्रदर्शन प्रदर्शित करता है।",
         "स्कूल A के स्कोर औसत के चारों ओर अधिक समान हैं।",
+        "स्कूल B सभी छात्रों के बीच अधिक सुसंगत शैक्षणिक प्रदर्शन प्रदर्शित करता है।",
+        "स्कूल A ने स्कूल B की तुलना में काफी अधिक कुल उपलब्धि प्रदर्शित की।",
         "दोनों स्कूलों में प्रशासित मानकीकृत परीक्षणों की कठिनाइयाँ भिन्न थीं।"
       ],
       "option_labels": [
@@ -143,19 +143,19 @@
       "language": "bilingual",
       "question_english": "A Principal is analyzing board results. School A has a mean score of 75 with a standard deviation of 5. School B has a mean score of 75 with a standard deviation of 15. What valid conclusion can the Principal draw?",
       "options_english": [
-        "School A demonstrated significantly higher overall achievement than School B.",
-        "School B exhibits far more consistent academic performance across all students.",
         "School A's scores are more uniform around the mean.",
+        "School B exhibits far more consistent academic performance across all students.",
+        "School A demonstrated significantly higher overall achievement than School B.",
         "The standardized tests administered to both schools possessed different difficulties."
       ],
-      "correct_answer": "c",
+      "correct_answer": "a",
       "explanation_english": "Both schools share an identical mean score of 75, but School A has a smaller standard deviation of 5 compared to School B's 15. A smaller standard deviation indicates that student scores cluster tightly around the mean, demonstrating higher academic consistency and lower internal performance variance in School A.",
-      "explanation_hindi": "सही उत्तर (c) है। दोनों स्कूलों का औसत स्कोर 75 है, लेकिन स्कूल A का मानक विचलन 5 है जबकि स्कूल B का 15 है। छोटा मानक विचलन यह दर्शाता है कि छात्रों के स्कोर औसत के चारों ओर कसकर समूहित होते हैं, जो स्कूल A में उच्च शैक्षणिक स्थिरता और कम आंतरिक प्रदर्शन भिन्नता को दर्शाता है।",
+      "explanation_hindi": "सही उत्तर (a) है। दोनों स्कूलों का औसत स्कोर 75 है, लेकिन स्कूल A का मानक विचलन 5 है जबकि स्कूल B का 15 है। छोटा मानक विचलन यह दर्शाता है कि छात्रों के स्कोर औसत के चारों ओर कसकर समूहित होते हैं, जो स्कूल A में उच्च शैक्षणिक स्थिरता और कम आंतरिक प्रदर्शन भिन्नता को दर्शाता है।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Standard deviation indicates score consistency.",
-        "Printed answer key: (C) School A's scores are more uniform around the mean.",
+        "Printed answer key: (A) School A's scores are more uniform around the mean.",
         "Identical mean scores can have different variances."
       ],
       "ai_processed": true,
@@ -166,8 +166,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "एक सामान्य संभावना वक्र में, +1 एसडी और -1 एसडी के बीच का क्षेत्र कुल मामलों का लगभग कितना अंश कवर करता है?",
       "options_hindi": [
-        "दो-तिहाई",
         "आधा",
+        "दो-तिहाई",
         "एक-तिहाई",
         "तीन-चौथाई"
       ],
@@ -182,19 +182,19 @@
       "language": "bilingual",
       "question_english": "In a Normal Probability Curve, the area between +1 SD and -1 SD covers approximately what fraction of the total cases?",
       "options_english": [
-        "Two-thirds",
         "One-half",
+        "Two-thirds",
         "One-third",
         "Three-quarters"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "In a standard Normal Probability Curve, approximately 68.26 percent of the total area lies within one standard deviation above and below the arithmetic mean. Statistically, this value of roughly 68 percent corresponds closely to two-thirds of the total case population falling within the -1 SD to +1 SD range.",
-      "explanation_hindi": "सही उत्तर (a) है। एक मानक सामान्य संभावना वक्र में, कुल क्षेत्र का लगभग 68.26 प्रतिशत एक मानक विचलन के भीतर होता है जो गणितीय माध्य के ऊपर और नीचे होता है। सांख्यिकीय रूप से, यह लगभग 68 प्रतिशत का मान -1 एसडी से +1 एसडी सीमा के भीतर कुल मामले की जनसंख्या के दो-तिहाई के करीब होता है।",
+      "explanation_hindi": "सही उत्तर (b) है। एक मानक सामान्य संभावना वक्र में, कुल क्षेत्र का लगभग 68.26 प्रतिशत एक मानक विचलन के भीतर होता है जो गणितीय माध्य के ऊपर और नीचे होता है। सांख्यिकीय रूप से, यह लगभग 68 प्रतिशत का मान -1 एसडी से +1 एसडी सीमा के भीतर कुल मामले की जनसंख्या के दो-तिहाई के करीब होता है।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Approximately 68% of cases fall within one standard deviation.",
-        "Printed answer key: (A) Two-thirds"
+        "Printed answer key: (B) Two-thirds"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -243,9 +243,9 @@
       "question_hindi": "\"प्रतिशत रैंक\" का अर्थ है:",
       "options_hindi": [
         "एक व्यक्तिगत छात्र की सटीक संख्यात्मक रैंक 100 स्कूल साथियों में",
-        "उन परीक्षार्थियों का प्रतिशत जो कच्चे स्कोर पर या उससे नीचे स्कोर करते हैं",
+        "नमूना औसत के अनुरूप मानक प्रतिशत रैंक मान",
         "सटीक कुल प्रतिशत आइटम जो एक छात्र ने सही उत्तर दिए",
-        "नमूना औसत के अनुरूप मानक प्रतिशत रैंक मान"
+        "उन परीक्षार्थियों का प्रतिशत जो कच्चे स्कोर पर या उससे नीचे स्कोर करते हैं"
       ],
       "option_labels": [
         "A",
@@ -259,18 +259,18 @@
       "question_english": "\"Percentile Rank\" indicates:",
       "options_english": [
         "An individual student's exact numerical rank out of 100 school peers",
-        "The percentage of examinees scoring at or below a raw score",
+        "The standard percentile rank value corresponding to the sample mean",
         "The exact total percentage of items a student answered correctly",
-        "The standard percentile rank value corresponding to the sample mean"
+        "The percentage of examinees scoring at or below a raw score"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Percentile rank expresses an individual's relative performance by indicating the exact percentage of test-takers within a reference group who achieved scores equal to or lower than a specific raw score. This normative metric allows educators to evaluate relative student standing independently of absolute test length or raw scoring scales.",
-      "explanation_hindi": "सही उत्तर (b) है। प्रतिशत रैंक एक व्यक्ति के सापेक्ष प्रदर्शन को व्यक्त करता है, जो यह दर्शाता है कि एक विशिष्ट कच्चे स्कोर के लिए संदर्भ समूह में कितने प्रतिशत परीक्षार्थियों ने समान या उससे कम स्कोर प्राप्त किया। यह मानक मेट्रिक शिक्षकों को छात्रों की सापेक्ष स्थिति का मूल्यांकन करने की अनुमति देता है, जो कि कुल परीक्षा की लंबाई या कच्चे स्कोरिंग स्केल से स्वतंत्र है।",
+      "explanation_hindi": "सही उत्तर (d) है। प्रतिशत रैंक एक व्यक्ति के सापेक्ष प्रदर्शन को व्यक्त करता है, जो यह दर्शाता है कि एक विशिष्ट कच्चे स्कोर के लिए संदर्भ समूह में कितने प्रतिशत परीक्षार्थियों ने समान या उससे कम स्कोर प्राप्त किया। यह मानक मेट्रिक शिक्षकों को छात्रों की सापेक्ष स्थिति का मूल्यांकन करने की अनुमति देता है, जो कि कुल परीक्षा की लंबाई या कच्चे स्कोरिंग स्केल से स्वतंत्र है।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Percentile rank indicates relative performance among peers.",
-        "Printed answer key: (B) The percentage of examinees scoring at or",
+        "Printed answer key: (D) The percentage of examinees scoring at or",
         "It allows for evaluation independent of absolute scoring."
       ],
       "ai_processed": true,
@@ -281,9 +281,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "एक बार आरेख किस प्रकार के शैक्षिक डेटा का प्रतिनिधित्व करने के लिए सबसे उपयुक्त है?",
       "options_hindi": [
-        "विशिष्ट धाराओं में विवेचनात्मक श्रेणीबद्ध डेटा",
-        "लगातार मात्रात्मक चर जैसे कि छात्रों की ऊँचाई और वजन",
         "मानकीकृत परीक्षण स्कोर से व्युत्पन्न संचयी आवृत्ति वितरण",
+        "लगातार मात्रात्मक चर जैसे कि छात्रों की ऊँचाई और वजन",
+        "विशिष्ट धाराओं में विवेचनात्मक श्रेणीबद्ध डेटा",
         "दो लगातार चर के बीच रैखिक सहसंबंध की डिग्री"
       ],
       "option_labels": [
@@ -297,20 +297,20 @@
       "language": "bilingual",
       "question_english": "A Bar Diagram is most appropriate for representing which type of educational data?",
       "options_english": [
-        "Discrete categorical data across distinct streams",
-        "Continuous quantitative variables such as student heights and weights",
         "Cumulative frequency distributions derived from standardized test scores",
+        "Continuous quantitative variables such as student heights and weights",
+        "Discrete categorical data across distinct streams",
         "The degree of linear correlation between two continuous variables"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Bar diagrams use discrete, non-touching rectangular bars to represent categorical or discrete data. Spacing between bars emphasizes that categories represent distinct, non-continuous classifications. This formatting distinguishes bar diagrams from other types of charts, making them ideal for displaying discrete categorical data across different streams.",
-      "explanation_hindi": "सही उत्तर (a) है। बार आरेख विवेचनात्मक या विवेचनात्मक डेटा का प्रतिनिधित्व करने के लिए उपयोग किया जाता है। बार के बीच की दूरी यह दर्शाती है कि श्रेणियाँ विशिष्ट, गैर-निरंतर वर्गीकरण का प्रतिनिधित्व करती हैं। यह प्रारूप बार आरेखों को अन्य प्रकार के आरेखों से अलग करता है, जिससे वे विभिन्न धाराओं में विवेचनात्मक श्रेणीबद्ध डेटा को प्रदर्शित करने के लिए आदर्श बन जाते हैं।",
+      "explanation_hindi": "सही उत्तर (c) है। बार आरेख विवेचनात्मक या विवेचनात्मक डेटा का प्रतिनिधित्व करने के लिए उपयोग किया जाता है। बार के बीच की दूरी यह दर्शाती है कि श्रेणियाँ विशिष्ट, गैर-निरंतर वर्गीकरण का प्रतिनिधित्व करती हैं। यह प्रारूप बार आरेखों को अन्य प्रकार के आरेखों से अलग करता है, जिससे वे विभिन्न धाराओं में विवेचनात्मक श्रेणीबद्ध डेटा को प्रदर्शित करने के लिए आदर्श बन जाते हैं।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Bar diagrams are used for categorical data.",
         "They emphasize distinct classifications.",
-        "Printed answer key: (A) Discrete categorical data across distinct streams"
+        "Printed answer key: (C) Discrete categorical data across distinct streams"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -320,10 +320,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नकारात्मक रूप से झुके हुए वितरण के बारे में निम्नलिखित कथनों पर विचार करें:\nI. वक्र की पूंछ बाईं ओर (कम अंकों) की ओर लंबी होती है।\nII. औसत, माध्य से कम होता है।\nIII. यह प्रकार का वितरण तब होता है जब परीक्षा बहुत आसान होती है।\nIV. मोड, माध्य से अधिक होता है।\nकौन सा संयोजन सही है?",
       "options_hindi": [
-        "केवल I और II",
+        "I, II, III और IV",
         "केवल III और IV",
         "केवल I, II और III",
-        "I, II, III और IV"
+        "केवल I और II"
       ],
       "option_labels": [
         "A",
@@ -336,19 +336,19 @@
       "language": "bilingual",
       "question_english": "Consider the following statements about a negatively skewed distribution:\nI. The tail of the curve is elongated towards the left (lower scores).\nII. The Mean is less than the Median.\nIII. This type of distribution typically occurs when a test is very easy.\nIV. The Mode is greater than the Median.\nWhich combination of statements is correct?",
       "options_english": [
-        "I and II only",
+        "I, II, III, and IV",
         "III and IV only",
         "I, II, and III only",
-        "I, II, III, and IV"
+        "I and II only"
       ],
-      "correct_answer": "d",
+      "correct_answer": "a",
       "explanation_english": "A negatively skewed distribution occurs when an examination is easy, causing most students to achieve high scores. The tail of the distribution elongates toward lower scores on the left. In this asymmetrical distribution, low score values pull the arithmetic mean below the positional median, which in turn lies below the peak modal score.",
-      "explanation_hindi": "सही उत्तर (d) है। नकारात्मक रूप से झुका हुआ वितरण तब होता है जब परीक्षा आसान होती है, जिससे अधिकांश छात्र उच्च अंक प्राप्त करते हैं। वितरण की पूंछ बाईं ओर कम अंकों की ओर लंबी होती है। इस विषम वितरण में, कम अंक वाले मान अंकगणितीय औसत को स्थिति माध्य से नीचे खींचते हैं, जो कि शिखर मोड के अंक से नीचे होता है।",
+      "explanation_hindi": "सही उत्तर (a) है। नकारात्मक रूप से झुका हुआ वितरण तब होता है जब परीक्षा आसान होती है, जिससे अधिकांश छात्र उच्च अंक प्राप्त करते हैं। वितरण की पूंछ बाईं ओर कम अंकों की ओर लंबी होती है। इस विषम वितरण में, कम अंक वाले मान अंकगणितीय औसत को स्थिति माध्य से नीचे खींचते हैं, जो कि शिखर मोड के अंक से नीचे होता है।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "नकारात्मक रूप से झुका हुआ वितरण तब होता है जब अधिकांश छात्र उच्च अंक प्राप्त करते हैं।",
-        "Printed answer key: (D) I, II, III और IV"
+        "Printed answer key: (A) I, II, III और IV"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -475,8 +475,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "5।\nकारण (R): निरंतर चर के लिए निरंतरता सुनिश्चित करने के लिए निम्नलिखित सीमाओं से 0.5 घटाकर और ऊपरी सीमाओं में 0.5 जोड़कर सटीक सीमाएँ स्थापित की जाती हैं।",
       "options_hindi": [
-        "A और R दोनों सत्य हैं और R A का सही स्पष्टीकरण है",
         "A और R दोनों सत्य हैं लेकिन R A का सही स्पष्टीकरण नहीं है",
+        "A और R दोनों सत्य हैं और R A का सही स्पष्टीकरण है",
         "A सत्य है लेकिन R असत्य है",
         "A असत्य है लेकिन R सत्य है"
       ],
@@ -489,22 +489,22 @@
       "source": "AI-generated from supplied reference material; Statistics in Education",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
-      "question_english": "5. Reason (R): Exact limits are established by subtracting 0.5 from the lower stated limit and adding 0.5 to the upper stated limit to ensure continuity for continuous variables.",
+      "question_english": "Reason (R): Exact limits are established by subtracting 0.5 from the lower stated limit and adding 0.5 to the upper stated limit to ensure continuity for continuous variables.",
       "options_english": [
-        "Both A and R are true and R is the correct explanation of A",
         "Both A and R are true but R is not the correct explanation of A",
+        "Both A and R are true and R is the correct explanation of A",
         "A is true but R is false",
         "A is false but R is true"
       ],
-      "correct_answer": "a",
-      "explanation_english": "The correct answer is (a). The reason provided explains the concept of establishing exact limits for continuous variables, which is crucial for accurate statistical analysis. By adjusting the stated limits, we ensure that the data is treated appropriately, allowing for a more precise interpretation of the results. This method is particularly important in educational statistics where accurate data representation is essential for valid conclusions.",
-      "explanation_hindi": "सही उत्तर (a) है। यह कारण निरंतर चर के लिए सटीक सीमाएँ स्थापित करने की अवधारणा को स्पष्ट करता है, जो सांख्यिकीय विश्लेषण के लिए महत्वपूर्ण है। निर्धारित सीमाओं को समायोजित करके, हम सुनिश्चित करते हैं कि डेटा को उचित रूप से संभाला जाए, जिससे परिणामों की अधिक सटीक व्याख्या संभव हो सके। यह विधि शैक्षिक सांख्यिकी में विशेष रूप से महत्वपूर्ण है जहाँ सटीक डेटा प्रतिनिधित्व वैध निष्कर्षों के लिए आवश्यक है।",
+      "correct_answer": "b",
+      "explanation_english": "The correct answer is (b). The reason provided explains the concept of establishing exact limits for continuous variables, which is crucial for accurate statistical analysis. By adjusting the stated limits, we ensure that the data is treated appropriately, allowing for a more precise interpretation of the results. This method is particularly important in educational statistics where accurate data representation is essential for valid conclusions.",
+      "explanation_hindi": "सही उत्तर (b) है। यह कारण निरंतर चर के लिए सटीक सीमाएँ स्थापित करने की अवधारणा को स्पष्ट करता है, जो सांख्यिकीय विश्लेषण के लिए महत्वपूर्ण है। निर्धारित सीमाओं को समायोजित करके, हम सुनिश्चित करते हैं कि डेटा को उचित रूप से संभाला जाए, जिससे परिणामों की अधिक सटीक व्याख्या संभव हो सके। यह विधि शैक्षिक सांख्यिकी में विशेष रूप से महत्वपूर्ण है जहाँ सटीक डेटा प्रतिनिधित्व वैध निष्कर्षों के लिए आवश्यक है।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Exact limits are crucial for continuous variables.",
         "Adjusting limits ensures accurate data representation.",
-        "Printed answer key: (A) Both A and R are true and R is the correct explanation of A."
+        "Printed answer key: (B) Both A and R are true and R is the correct explanation of A."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -555,8 +555,8 @@
       "options_hindi": [
         "यह जटिल और थकाऊ बीजगणितीय गणना चरणों में शामिल है",
         "यह वितरण में हर स्कोर का व्यवस्थित रूप से ध्यान रखता है",
-        "यह डेटा सेट के दो चरम स्कोर पर पूरी तरह निर्भर करता है",
-        "यह निरंतर मात्रात्मक डेटा पर अर्थपूर्ण रूप से लागू नहीं किया जा सकता"
+        "यह निरंतर मात्रात्मक डेटा पर अर्थपूर्ण रूप से लागू नहीं किया जा सकता",
+        "यह डेटा सेट के दो चरम स्कोर पर पूरी तरह निर्भर करता है"
       ],
       "option_labels": [
         "A",
@@ -571,18 +571,18 @@
       "options_english": [
         "It involves complex and tedious algebraic calculation steps",
         "It systematically accounts for every score in the distribution",
-        "It relies entirely on the two extreme scores of the dataset",
-        "It cannot be meaningfully applied to continuous quantitative data"
+        "It cannot be meaningfully applied to continuous quantitative data",
+        "It relies entirely on the two extreme scores of the dataset"
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "Relying on the range to evaluate score variability presents a major statistical drawback because its calculation depends exclusively on the two extreme values in a dataset. Consequently, a single unusually high or low score can drastically inflate the range, giving a misleading impression of overall group dispersion while ignoring how intermediate scores are distributed.",
-      "explanation_hindi": "सही उत्तर (c) है। सीमा का उपयोग करके स्कोर परिवर्तनशीलता का मूल्यांकन करने पर एक प्रमुख सांख्यिकीय कमी यह है कि इसकी गणना पूरी तरह से डेटा सेट के दो चरम मानों पर निर्भर करती है। परिणामस्वरूप, एक असामान्य रूप से उच्च या निम्न स्कोर सीमा को नाटकीय रूप से बढ़ा सकता है, जिससे समग्र समूह फैलाव का एक भ्रामक प्रभाव उत्पन्न होता है, जबकि मध्यवर्ती स्कोर के वितरण की अनदेखी की जाती है।",
+      "explanation_hindi": "सही उत्तर (d) है। सीमा का उपयोग करके स्कोर परिवर्तनशीलता का मूल्यांकन करने पर एक प्रमुख सांख्यिकीय कमी यह है कि इसकी गणना पूरी तरह से डेटा सेट के दो चरम मानों पर निर्भर करती है। परिणामस्वरूप, एक असामान्य रूप से उच्च या निम्न स्कोर सीमा को नाटकीय रूप से बढ़ा सकता है, जिससे समग्र समूह फैलाव का एक भ्रामक प्रभाव उत्पन्न होता है, जबकि मध्यवर्ती स्कोर के वितरण की अनदेखी की जाती है।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "The range depends solely on the two extreme scores.",
         "A single extreme score can distort the range significantly.",
-        "Printed answer key: (C) It relies entirely on the two extreme scores of the dataset."
+        "Printed answer key: (D) It relies entirely on the two extreme scores of the dataset."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -592,10 +592,10 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "निम्नलिखित में से कौन से चर के जोड़े में सबसे अधिक संभावना है कि नकारात्मक सहसंबंध प्रदर्शित करें?",
       "options_hindi": [
-        "छात्र अनुपस्थिति की दर और शैक्षणिक प्रदर्शन",
+        "शिक्षकों के अनुभव के वर्ष और उनके विषय ज्ञान",
         "बुद्धिमत्ता गुणांक और शैक्षणिक उपलब्धि",
         "अध्ययन में बिताए गए घंटे और परीक्षण स्कोर",
-        "शिक्षकों के अनुभव के वर्ष और उनके विषय ज्ञान"
+        "छात्र अनुपस्थिति की दर और शैक्षणिक प्रदर्शन"
       ],
       "option_labels": [
         "A",
@@ -608,20 +608,20 @@
       "language": "bilingual",
       "question_english": "Which of the following pairs of variables is most\nlikely to exhibit a negative correlation?",
       "options_english": [
-        "Rate of student absenteeism and academic performance",
+        "Teachers' years of experience and their subject knowledge",
         "Intelligence quotient and academic achievement",
         "Number of hours spent studying and test scores",
-        "Teachers' years of experience and their subject knowledge"
+        "Rate of student absenteeism and academic performance"
       ],
-      "correct_answer": "a",
+      "correct_answer": "d",
       "explanation_english": "A negative correlation occurs when high values\nof one variable systematically associate with\nlow values of another. Student absenteeism and\nacademic performance typically demonstrate an\ninverse relationship; as unexcused class absences\nincrease, overall academic performance tends to\ndecrease. This pattern exemplifies a negative\nlinear correlation between two educational\nmeasures.",
-      "explanation_hindi": "सही उत्तर (a) है। नकारात्मक सहसंबंध तब होता है जब एक चर के उच्च मान व्यवस्थित रूप से दूसरे के निम्न मानों के साथ जुड़े होते हैं। छात्र अनुपस्थिति और शैक्षणिक प्रदर्शन आमतौर पर एक विपरीत संबंध प्रदर्शित करते हैं; जैसे-जैसे बिना अनुमति की कक्षाओं की अनुपस्थिति बढ़ती है, समग्र शैक्षणिक प्रदर्शन घटता है। यह पैटर्न दो शैक्षणिक मापों के बीच नकारात्मक रेखीय सहसंबंध को दर्शाता है।",
+      "explanation_hindi": "सही उत्तर (d) है। नकारात्मक सहसंबंध तब होता है जब एक चर के उच्च मान व्यवस्थित रूप से दूसरे के निम्न मानों के साथ जुड़े होते हैं। छात्र अनुपस्थिति और शैक्षणिक प्रदर्शन आमतौर पर एक विपरीत संबंध प्रदर्शित करते हैं; जैसे-जैसे बिना अनुमति की कक्षाओं की अनुपस्थिति बढ़ती है, समग्र शैक्षणिक प्रदर्शन घटता है। यह पैटर्न दो शैक्षणिक मापों के बीच नकारात्मक रेखीय सहसंबंध को दर्शाता है।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "Negative correlation indicates an inverse relationship.",
         "High absenteeism correlates with lower academic performance.",
-        "Printed answer key: (A) Rate of student absenteeism and academic performance"
+        "Printed answer key: (D) Rate of student absenteeism and academic performance"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -631,9 +631,9 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "एक प्रधानाचार्य विद्यालय की कक्षा X के गणित परिणामों की समीक्षा कर रहे हैं। स्कोर का वितरण 15 का क्वारटाइल डेविएशन दिखाता है। पहला क्वारटाइल (Q1) 40 है। तीसरे क्वारटाइल (Q3) का मान क्या है?",
       "options_hindi": [
-        "70",
-        "55",
         "60",
+        "55",
+        "70",
         "80"
       ],
       "option_labels": [
@@ -647,20 +647,20 @@
       "language": "bilingual",
       "question_english": "A Principal is reviewing the school's Class X mathematics results. The distribution of scores shows a Quartile Deviation of 15. The first quartile (Q1) is 40. What is the value of the third quartile (Q3)?",
       "options_english": [
-        "70",
-        "55",
         "60",
+        "55",
+        "70",
         "80"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "Quartile deviation is mathematically defined as half the difference between the third quartile and the first quartile. Given a quartile deviation of 15 and a first quartile of 40, multiplying the quartile deviation by two gives an interquartile range of 30. Adding 30 to the first quartile yields 70 for the third quartile.",
-      "explanation_hindi": "सही उत्तर (a) है। क्वारटाइल डेविएशन को तीसरे क्वारटाइल और पहले क्वारटाइल के बीच के अंतर का आधा माना जाता है। 15 के क्वारटाइल डेविएशन और 40 के पहले क्वारटाइल को देखते हुए, क्वारटाइल डेविएशन को दो से गुणा करने पर 30 का इंटरक्वारटाइल रेंज मिलता है। पहले क्वारटाइल में 30 जोड़ने पर तीसरे क्वारटाइल का मान 70 प्राप्त होता है।",
+      "explanation_hindi": "सही उत्तर (c) है। क्वारटाइल डेविएशन को तीसरे क्वारटाइल और पहले क्वारटाइल के बीच के अंतर का आधा माना जाता है। 15 के क्वारटाइल डेविएशन और 40 के पहले क्वारटाइल को देखते हुए, क्वारटाइल डेविएशन को दो से गुणा करने पर 30 का इंटरक्वारटाइल रेंज मिलता है। पहले क्वारटाइल में 30 जोड़ने पर तीसरे क्वारटाइल का मान 70 प्राप्त होता है।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "क्वारटाइल डेविएशन तीसरे और पहले क्वारटाइल के बीच का आधा अंतर है।",
         "पहला क्वारटाइल (Q1) 40 है और क्वारटाइल डेविएशन 15 है।",
-        "Printed answer key: (A) 70"
+        "Printed answer key: (C) 70"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -670,8 +670,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "नीचे दो कथन दिए गए हैं: एक को\nअसर्शन (A) के रूप में लेबल किया गया है\nऔर दूसरे को कारण (R) के रूप में लेबल किया गया है।\nअसर्शन (A): जब एक हिस्टोग्राम का निर्माण किया जाता है,\nयदि वर्ग अंतराल असमान हैं, तो आवृत्तियों को\nचित्रण से पहले आवृत्ति घनत्व में समायोजित किया जाना चाहिए।\nकारण (R): हिस्टोग्राम में प्रत्येक आयत का क्षेत्र\nउस आवृत्ति के समानुपाती होना चाहिए जिसे यह दर्शाता है।",
       "options_hindi": [
-        "दोनों A और R सत्य हैं और R A का सही स्पष्टीकरण है",
         "दोनों A और R सत्य हैं लेकिन R A का सही स्पष्टीकरण नहीं है",
+        "दोनों A और R सत्य हैं और R A का सही स्पष्टीकरण है",
         "A सत्य है लेकिन R असत्य है",
         "A असत्य है लेकिन R सत्य है"
       ],
@@ -686,19 +686,19 @@
       "language": "bilingual",
       "question_english": "Given below are two statements: one is labelled\nas Assertion (A) and the other is labelled as\nReason (R).\nAssertion (A): While constructing a histogram,\nif the class intervals are unequal, frequencies\nmust be adjusted into frequency densities before\nplotting.\nReason (R): The area of each rectangle in a\nhistogram must be proportional to the frequency\nit represents.",
       "options_english": [
-        "Both A and R are true and R is the correct explanation of A",
         "Both A and R are true but R is not the correct explanation of A",
+        "Both A and R are true and R is the correct explanation of A",
         "A is true but R is false",
         "A is false but R is true"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "When constructing histograms with unequal class intervals, plotting raw frequencies directly distorts visual area proportions. Because bar areas must represent relative frequencies accurately, raw frequencies are converted to frequency densities by dividing frequency by interval width, maintaining proper mathematical proportions across variable bar widths in the chart.",
-      "explanation_hindi": "सही उत्तर (a) है। जब असमान वर्ग अंतराल के साथ हिस्टोग्राम का निर्माण किया जाता है, तो कच्ची आवृत्तियों को सीधे चित्रित करना दृश्य क्षेत्र अनुपातों को विकृत करता है। क्योंकि बार क्षेत्रों को सटीक रूप से सापेक्ष आवृत्तियों का प्रतिनिधित्व करना चाहिए, कच्ची आवृत्तियों को आवृत्ति घनत्व में परिवर्तित किया जाता है, जिससे आवृत्ति को अंतराल की चौड़ाई से विभाजित किया जाता है, चार्ट में भिन्न बार चौड़ाई के बीच उचित गणितीय अनुपात बनाए रखा जाता है।",
+      "explanation_hindi": "सही उत्तर (b) है। जब असमान वर्ग अंतराल के साथ हिस्टोग्राम का निर्माण किया जाता है, तो कच्ची आवृत्तियों को सीधे चित्रित करना दृश्य क्षेत्र अनुपातों को विकृत करता है। क्योंकि बार क्षेत्रों को सटीक रूप से सापेक्ष आवृत्तियों का प्रतिनिधित्व करना चाहिए, कच्ची आवृत्तियों को आवृत्ति घनत्व में परिवर्तित किया जाता है, जिससे आवृत्ति को अंतराल की चौड़ाई से विभाजित किया जाता है, चार्ट में भिन्न बार चौड़ाई के बीच उचित गणितीय अनुपात बनाए रखा जाता है।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "The area of each rectangle in a histogram must be proportional to the frequency it represents.",
-        "Printed answer key: (A) Both A and R are true and R is the correct explanation of A"
+        "Printed answer key: (B) Both A and R are true and R is the correct explanation of A"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -708,8 +708,8 @@
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "सहसंबंध गुणांक के व्याख्या के संबंध में निम्नलिखित पर विचार करें:\nI. +0.90 का r -0.90 के r की तुलना में एक मजबूत संबंध को दर्शाता है। \nII. चिह्न (+ या -) संबंध की दिशा को दर्शाता है, न कि इसकी ताकत। \nIII. परिमाण संबंध की ताकत को दर्शाता है। \nकौन सा कथन सही है?",
       "options_hindi": [
-        "केवल I और II",
         "केवल II और III",
+        "केवल I और II",
         "केवल I और III",
         "I, II और III"
       ],
@@ -724,20 +724,20 @@
       "language": "bilingual",
       "question_english": "Consider the following regarding the interpretation of correlation coefficients:\nI. An r of +0.90 indicates a stronger relationship than an r of -0.90.\nII. The sign (+ or -) indicates the direction of the relationship, not its strength.\nIII. The magnitude indicates the strength of the relationship.\nWhich statement(s) is/are correct?",
       "options_english": [
-        "I and II only",
         "II and III only",
+        "I and II only",
         "I and III only",
         "I, II, and III"
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "The mathematical sign of a correlation coefficient indicates direction, whereas its absolute numerical magnitude reflects relationship strength. Consequently, an r-value of -0.90 reflects the exact same relationship strength as +0.90, differing only in direction. Evaluating relationship magnitude requires examining absolute value regardless of whether the sign is positive or negative.",
-      "explanation_hindi": "सही उत्तर (b) है। सहसंबंध गुणांक का गणितीय चिह्न दिशा को दर्शाता है, जबकि इसका पूर्णांकात्मक परिमाण संबंध की ताकत को दर्शाता है। इसलिए, -0.90 का r मूल्य +0.90 के समान संबंध की ताकत को दर्शाता है, केवल दिशा में भिन्नता होती है। संबंध की ताकत का मूल्यांकन करने के लिए पूर्णांक मूल्य की जांच करना आवश्यक है, चाहे चिह्न सकारात्मक हो या नकारात्मक।",
+      "explanation_hindi": "सही उत्तर (a) है। सहसंबंध गुणांक का गणितीय चिह्न दिशा को दर्शाता है, जबकि इसका पूर्णांकात्मक परिमाण संबंध की ताकत को दर्शाता है। इसलिए, -0.90 का r मूल्य +0.90 के समान संबंध की ताकत को दर्शाता है, केवल दिशा में भिन्नता होती है। संबंध की ताकत का मूल्यांकन करने के लिए पूर्णांक मूल्य की जांच करना आवश्यक है, चाहे चिह्न सकारात्मक हो या नकारात्मक।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "The sign indicates direction, not strength.",
         "Magnitude reflects relationship strength.",
-        "Printed answer key: (B) II and III only"
+        "Printed answer key: (A) II and III only"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -748,9 +748,9 @@
       "question_hindi": "यदि छात्र उपस्थिति और शैक्षणिक उपलब्धि के बीच सहसंबंध +0.75 है, तो निर्धारण गुणांक क्या है, और इसका क्या अर्थ है?",
       "options_hindi": [
         "0.7500; यह इंगित करता है कि कुल शैक्षणिक उपलब्धि का 75% सीधे उपस्थिति द्वारा कारण है।",
-        "1.5000; यह इंगित करता है कि एक असाधारण उच्च और सांख्यिकीय रूप से महत्वपूर्ण रैखिक संबंध है।",
+        "0.5625; यह इंगित करता है कि उपलब्धि का 56% भिन्नता उपस्थिति द्वारा समझाया गया है।",
         "0.8660; यह प्राथमिक सहसंबंध गुणांक के गणितीय वर्गमूल को इंगित करता है।",
-        "0.5625; यह इंगित करता है कि उपलब्धि का 56% भिन्नता उपस्थिति द्वारा समझाया गया है।"
+        "1.5000; यह इंगित करता है कि एक असाधारण उच्च और सांख्यिकीय रूप से महत्वपूर्ण रैखिक संबंध है।"
       ],
       "option_labels": [
         "A",
@@ -764,19 +764,19 @@
       "question_english": "If the correlation between student attendance and academic achievement is +0.75, what is the coefficient of determination, and what does it signify?",
       "options_english": [
         "0.7500; indicating that exactly 75% of overall academic achievement is caused directly by attendance.",
-        "1.5000; indicating an exceptionally high and statistically significant linear relationship magnitude.",
+        "0.5625; indicating 56% of achievement variance is explained by attendance.",
         "0.8660; indicating the exact mathematical square root of the primary correlation coefficient value.",
-        "0.5625; indicating 56% of achievement variance is explained by attendance."
+        "1.5000; indicating an exceptionally high and statistically significant linear relationship magnitude."
       ],
-      "correct_answer": "d",
+      "correct_answer": "b",
       "explanation_english": "The coefficient of determination is calculated by squaring the correlation coefficient. Squaring +0.75 yields 0.5625, meaning that 56.25 percent of the variance in academic achievement is explained by student attendance. The remaining variance stems from other unmeasured factors influencing student achievement.",
-      "explanation_hindi": "सही उत्तर (d) है। निर्धारण गुणांक को सहसंबंध गुणांक के वर्ग द्वारा गणना की जाती है। +0.75 का वर्ग 0.5625 देता है, जिसका अर्थ है कि शैक्षणिक उपलब्धि में 56.25 प्रतिशत भिन्नता छात्र उपस्थिति द्वारा समझाई जाती है। शेष भिन्नता अन्य अव्यवस्थित कारकों से उत्पन्न होती है जो छात्र उपलब्धि को प्रभावित करते हैं।",
+      "explanation_hindi": "सही उत्तर (b) है। निर्धारण गुणांक को सहसंबंध गुणांक के वर्ग द्वारा गणना की जाती है। +0.75 का वर्ग 0.5625 देता है, जिसका अर्थ है कि शैक्षणिक उपलब्धि में 56.25 प्रतिशत भिन्नता छात्र उपस्थिति द्वारा समझाई जाती है। शेष भिन्नता अन्य अव्यवस्थित कारकों से उत्पन्न होती है जो छात्र उपलब्धि को प्रभावित करते हैं।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
         "निर्धारण गुणांक सहसंबंध का वर्ग है।",
         "56.25% भिन्नता उपस्थिति द्वारा समझाई जाती है।",
-        "Printed answer key: (D) 0.5625; indicating 56% of achievement"
+        "Printed answer key: (B) 0.5625; indicating 56% of achievement"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

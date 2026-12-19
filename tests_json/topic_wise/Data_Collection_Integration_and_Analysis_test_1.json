@@ -19,18 +19,18 @@
       "question_english": "What does 'UDISE+' stand for, and what is the unique identifier assigned to every recognized school in India?",
       "question_hindi": "'UDISE+' का पूर्ण रूप क्या है, और भारत में प्रत्येक मान्यता प्राप्त विद्यालय को कौन-सा विशिष्ट पहचान कोड आवंटित किया जाता है?",
       "options_english": [
-        "Unified District Information System for Education Plus",
-        "Unified Data for Industrial Sector; 16-digit PAN",
         "Universal Digital Indian School Exam; 5-digit PIN",
+        "Unified Data for Industrial Sector; 16-digit PAN",
+        "Unified District Information System for Education Plus",
         "Uttar Pradesh District Information System; 4-digit code"
       ],
       "options_hindi": [
-        "Unified District Information System for Education Plus",
-        "Unified Data for Industrial Sector; 16-अंकीय पैन",
         "Universal Digital Indian School Exam; 5-अंकीय पिन",
+        "Unified Data for Industrial Sector; 16-अंकीय पैन",
+        "Unified District Information System for Education Plus",
         "Uttar Pradesh District Information System; 4-अंकीय कोड"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "UDISE+ (MoE) collects annual real-time school, teacher, and student-wise (SDMS) data across 14+ lakh schools in India.",
       "explanation_hindi": "UDISE+ (शिक्षा मंत्रालय) भारत के 14+ लाख विद्यालयों से वार्षिक विद्यालय, शिक्षक और छात्र-वार (SDMS) डेटा एकत्र करता है।"
     },
@@ -48,18 +48,18 @@
       "question_english": "What are the THREE core modules in UDISE+ that every School Principal must verify annually?",
       "question_hindi": "UDISE+ में कौन-से तीन मुख्य मॉड्यूल हैं जिनका सत्यापन प्रत्येक विद्यालय प्रधानाचार्य को वार्षिक रूप से करना होता है?",
       "options_english": [
-        "Canteen, Bus, and Uniform Modules only",
+        "School Profile & Facilities Module, Teacher Profile Module, and Student Profile Module",
         "Income Tax, GST, and Customs Modules",
         "Only Principal's Personal Bio",
-        "School Profile & Facilities Module, Teacher Profile Module, and Student Profile Module"
+        "Canteen, Bus, and Uniform Modules only"
       ],
       "options_hindi": [
-        "केवल कैंटीन, बस और यूनिफॉर्म मॉड्यूल",
+        "स्कूल प्रोफाइल एवं सुविधाएँ मॉड्यूल, शिक्षक प्रोफाइल मॉड्यूल, और छात्र प्रोफाइल मॉड्यूल",
         "आयकर, GST और सीमा शुल्क मॉड्यूल",
         "केवल प्रधानाचार्य का व्यक्तिगत विवरण",
-        "स्कूल प्रोफाइल एवं सुविधाएँ मॉड्यूल, शिक्षक प्रोफाइल मॉड्यूल, और छात्र प्रोफाइल मॉड्यूल"
+        "केवल कैंटीन, बस और यूनिफॉर्म मॉड्यूल"
       ],
-      "correct_answer": "d",
+      "correct_answer": "a",
       "explanation_english": "Student-wise tracking via SDMS and APAAR ID eliminates duplicate/ghost enrolments across schools.",
       "explanation_hindi": "SDMS और APAAR ID के माध्यम से छात्र-वार ट्रैकिंग विद्यालयों में दोहरे/फर्जी नामांकन को समाप्त करती है।"
     },
@@ -77,18 +77,18 @@
       "question_english": "What is 'APAAR ID' (Automated Permanent Academic Account Registry) integrated with UDISE+ and DigiLocker under NEP 2020?",
       "question_hindi": "NEP 2020 के अंतर्गत UDISE+ और डिजिलॉकर से एकीकृत 'APAAR ID' (Automated Permanent Academic Account Registry) क्या है?",
       "options_english": [
-        "A unique lifelong 12-digit 'One Nation, One Student ID' tracking every student's academic credits, degrees, scholarships, and co-curricular achievements seamlessly across transfers",
         "A school electricity meter ID",
+        "A unique lifelong 12-digit 'One Nation, One Student ID' tracking every student's academic credits, degrees, scholarships, and co-curricular achievements seamlessly across transfers",
         "A teacher pension account number",
         "A temporary 1-day exam pass"
       ],
       "options_hindi": [
-        "प्रत्येक छात्र के शैक्षणिक क्रेडिट, डिग्रियाँ, छात्रवृत्तियाँ और सह-पाठ्यचर्या उपलब्धियों को स्थानांतरणों के दौरान निर्बाध रूप से ट्रैक करने वाली अद्वितीय आजीवन 12-अंकीय 'एक राष्ट्र, एक छात्र ID'",
         "स्कूल बिजली मीटर ID",
+        "प्रत्येक छात्र के शैक्षणिक क्रेडिट, डिग्रियाँ, छात्रवृत्तियाँ और सह-पाठ्यचर्या उपलब्धियों को स्थानांतरणों के दौरान निर्बाध रूप से ट्रैक करने वाली अद्वितीय आजीवन 12-अंकीय 'एक राष्ट्र, एक छात्र ID'",
         "शिक्षक पेंशन खाता संख्या",
         "अस्थायी 1-दिवसीय परीक्षा पास"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Parental consent and UDISE+ student verification anchor APAAR ID generation.",
       "explanation_hindi": "अभिभावक सहमति और UDISE+ छात्र सत्यापन APAAR ID निर्माण का आधार हैं।"
     },
@@ -107,17 +107,17 @@
       "question_hindi": "उच्च शिक्षा डेटा संग्रह में 'AISHE' का पूर्ण रूप क्या है, और इसका प्रमुख आउटपुट क्या है?",
       "options_english": [
         "Association of Indian Science & History Educators",
-        "All India Survey on Higher Education (conducted by MoE)",
+        "Automated Income System for Higher Employees",
         "All India School Health Evaluation",
-        "Automated Income System for Higher Employees"
+        "All India Survey on Higher Education (conducted by MoE)"
       ],
       "options_hindi": [
         "एसोसिएशन ऑफ इंडियन साइंस एंड हिस्ट्री एजुकेटर्स",
-        "अखिल भारतीय उच्च शिक्षा सर्वेक्षण (शिक्षा मंत्रालय द्वारा संचालित)",
+        "उच्च कर्मचारियों हेतु स्वचालित आय प्रणाली",
         "अखिल भारतीय विद्यालय स्वास्थ्य मूल्यांकन",
-        "उच्च कर्मचारियों हेतु स्वचालित आय प्रणाली"
+        "अखिल भारतीय उच्च शिक्षा सर्वेक्षण (शिक्षा मंत्रालय द्वारा संचालित)"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Every degree college and university must appoint an AISHE Nodal Officer to upload accurate annual DCF data.",
       "explanation_hindi": "प्रत्येक डिग्री कॉलेज और विश्वविद्यालय को सटीक वार्षिक DCF डेटा अपलोड करने हेतु एक AISHE नोडल अधिकारी नियुक्त करना होता है।"
     },
@@ -137,16 +137,16 @@
       "options_english": [
         "GER never exceeds 50%; NER can reach 200%",
         "GER counts only teachers",
-        "Both formulas are identical",
-        "GER = (Total enrolment in a stage regardless of age / Total population in official age-group for that stage) × 100 (can exceed 100%)"
+        "GER = (Total enrolment in a stage regardless of age / Total population in official age-group for that stage) × 100 (can exceed 100%)",
+        "Both formulas are identical"
       ],
       "options_hindi": [
         "GER कभी 50% से अधिक नहीं होता; NER 200% तक जा सकता है",
         "GER केवल शिक्षकों की गिनती करता है",
-        "दोनों सूत्र एक ही हैं",
-        "GER = (आयु की परवाह किए बिना किसी स्तर पर कुल नामांकन / उस स्तर के आधिकारिक आयु-वर्ग की जनसंख्या) × 100 (100% से अधिक हो सकता है)"
+        "GER = (आयु की परवाह किए बिना किसी स्तर पर कुल नामांकन / उस स्तर के आधिकारिक आयु-वर्ग की जनसंख्या) × 100 (100% से अधिक हो सकता है)",
+        "दोनों सूत्र एक ही हैं"
       ],
-      "correct_answer": "d",
+      "correct_answer": "c",
       "explanation_english": "GER > 100% indicates presence of over-age or under-age learners in that grade.",
       "explanation_hindi": "100% से अधिक GER उस कक्षा में अधिक-आयु या कम-आयु के शिक्षार्थियों की उपस्थिति को दर्शाता है।"
     },
@@ -164,18 +164,18 @@
       "question_english": "What is 'Gender Parity Index (GPI)' in UDISE+ and AISHE reports?",
       "question_hindi": "UDISE+ और AISHE रिपोर्टों में 'लैंगिक समता सूचकांक (GPI)' क्या है?",
       "options_english": [
-        "Ratio of Female GER (or enrolment indicator) to Male GER",
         "Ratio of Principal's salary to teacher salary",
+        "Ratio of Female GER (or enrolment indicator) to Male GER",
         "Total number of male teachers",
         "Percentage of schools with boundary walls"
       ],
       "options_hindi": [
-        "महिला GER का पुरुष GER से अनुपात",
         "प्रधानाचार्य वेतन और शिक्षक वेतन का अनुपात",
+        "महिला GER का पुरुष GER से अनुपात",
         "पुरुष शिक्षकों की कुल संख्या",
         "चहारदीवारी वाले विद्यालयों का प्रतिशत"
       ],
-      "correct_answer": "a",
+      "correct_answer": "b",
       "explanation_english": "Normally GPI between 0.97 and 1.03 is considered achieved gender parity by UNESCO.",
       "explanation_hindi": "सामान्यतः यूनेस्को द्वारा 0.97 से 1.03 के बीच GPI को प्राप्त लैंगिक समता माना जाता है।"
     },
@@ -222,18 +222,18 @@
       "question_english": "What is 'Data Triangulation' in school/office administration?",
       "question_hindi": "विद्यालय/कार्यालय प्रशासन में 'डेटा त्रिभुजन' (Data Triangulation) क्या है?",
       "options_english": [
-        "Accepting unverified verbal numbers",
-        "Deleting two out of three records",
         "Cross-verifying figures across multiple independent sources (e.g., matching UDISE+ enrolment against Scholar Register, MDM/DBT attendance, and Exam LOC) to detect discrepancies or ghost entries",
+        "Deleting two out of three records",
+        "Accepting unverified verbal numbers",
         "Drawing triangles on attendance sheets"
       ],
       "options_hindi": [
-        "असत्यापित मौखिक संख्याएँ स्वीकार करना",
-        "तीन में से दो अभिलेख हटा देना",
         "विसंगतियों या फर्जी प्रविष्टियों का पता लगाने हेतु कई स्वतंत्र स्रोतों (जैसे UDISE+ नामांकन का छात्र पंजिका, MDM/DBT उपस्थिति और परीक्षा LOC से मिलान) के बीच आंकड़ों का क्रॉस-सत्यापन",
+        "तीन में से दो अभिलेख हटा देना",
+        "असत्यापित मौखिक संख्याएँ स्वीकार करना",
         "उपस्थिति पत्रक पर त्रिभुज बनाना"
       ],
-      "correct_answer": "c",
+      "correct_answer": "a",
       "explanation_english": "Triangulation prevents audit objections and ensures high-integrity planning.",
       "explanation_hindi": "त्रिभुजन ऑडिट आपत्तियों को रोकता है और उच्च-शुचिता वाला नियोजन सुनिश्चित करता है।"
     },
@@ -251,18 +251,18 @@
       "question_english": "What is 'Vidya Samiksha Kendra (VSK)' as a national/state data integration hub?",
       "question_hindi": "राष्ट्रीय/राज्य डेटा एकीकरण केंद्र के रूप में 'विद्या समीक्षा केंद्र (VSK)' क्या है?",
       "options_english": [
-        "An integrated command & analytics dashboard unifying UDISE+, PM POSHAN, DIKSHA, NAS/NIPUN, and attendance data to provide real-time actionable alerts to districts and schools",
-        "A student hostel building",
         "A printing press for question papers",
+        "A student hostel building",
+        "An integrated command & analytics dashboard unifying UDISE+, PM POSHAN, DIKSHA, NAS/NIPUN, and attendance data to provide real-time actionable alerts to districts and schools",
         "A teacher union office"
       ],
       "options_hindi": [
-        "UDISE+, PM पोषण, DIKSHA, NAS/निपुण और उपस्थिति डेटा को एकीकृत करने वाला कमांड एवं एनालिटिक्स डैशबोर्ड जो जिलों व विद्यालयों को वास्तविक समय में अलर्ट देता है",
-        "एक छात्र छात्रावास भवन",
         "प्रश्नपत्रों का मुद्रणालय",
+        "एक छात्र छात्रावास भवन",
+        "UDISE+, PM पोषण, DIKSHA, NAS/निपुण और उपस्थिति डेटा को एकीकृत करने वाला कमांड एवं एनालिटिक्स डैशबोर्ड जो जिलों व विद्यालयों को वास्तविक समय में अलर्ट देता है",
         "एक शिक्षक संघ कार्यालय"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "VSK shifts education governance from delayed post-hoc paper reports to proactive real-time insights.",
       "explanation_hindi": "VSK शिक्षा प्रशासन को विलंबित कागजी रिपोर्टों से हटाकर सक्रिय वास्तविक समय अंतर्दृष्टि की ओर ले जाता है।"
     },
@@ -280,18 +280,18 @@
       "question_english": "Which ethical & legal principle governs 'Student & Teacher Data Privacy' when integrating digital portals?",
       "question_hindi": "डिजिटल पोर्टलों को एकीकृत करते समय 'छात्र और शिक्षक डेटा गोपनीयता' को कौन-सा नैतिक एवं विधिक सिद्धांत नियंत्रित करता है?",
       "options_english": [
-        "Uploading student Aadhaar and bank details onto public WhatsApp groups",
         "Protecting Aadhaar, bank details, medical/disability records, and phone numbers via role-based access, consent, and India's Digital Personal Data Protection (DPDP) Act, 2023 principles—never posting raw PII publicly",
+        "Uploading student Aadhaar and bank details onto public WhatsApp groups",
         "Selling student data to private coaching marketers",
         "Sharing portal passwords with unauthorized outsiders"
       ],
       "options_hindi": [
-        "छात्र आधार व बैंक विवरण सार्वजनिक व्हाट्सएप समूहों पर डालना",
         "रोल-आधारित पहुँच, सहमति और भारत के डिजिटल व्यक्तिगत डेटा संरक्षण (DPDP) अधिनियम, 2023 के सिद्धांतों द्वारा आधार, बैंक विवरण, चिकित्सा/दिव्यांगता अभिलेखों की रक्षा करना—कभी कच्चा व्यक्तिगत डेटा सार्वजनिक न करना",
+        "छात्र आधार व बैंक विवरण सार्वजनिक व्हाट्सएप समूहों पर डालना",
         "निजी कोचिंग विक्रेताओं को छात्र डेटा बेचना",
         "अनधिकृत बाहरी लोगों के साथ पोर्टल पासवर्ड साझा करना"
       ],
-      "correct_answer": "b",
+      "correct_answer": "a",
       "explanation_english": "Principals are data fiduciaries responsible for safeguarding sensitive personal information.",
       "explanation_hindi": "प्रधानाचार्य संवेदनशील व्यक्तिगत जानकारी की सुरक्षा के लिए उत्तरदायी डेटा न्यासी होते हैं।"
     },
@@ -310,17 +310,17 @@
       "question_hindi": "UDISE+ या AISHE फॉर्म लॉक करने से पहले 'डेटा क्लीनिंग / सत्यापन' क्या है?",
       "options_english": [
         "Entering zero for every field",
-        "Deleting all student names",
         "Checking for missing fields, impossible outliers (e.g., 400 students in 1 room, wrong DOB/age-grade mismatch, blank teacher qualifications), and resolving them against physical registers",
+        "Deleting all student names",
         "Guessing numbers quickly"
       ],
       "options_hindi": [
         "प्रत्येक खाने में शून्य भरना",
-        "सभी छात्र नाम हटा देना",
         "भौतिक पंजिकाओं के विरुद्ध गुम प्रविष्टियों, असंभव त्रुटियों (जैसे 1 कमरे में 400 छात्र, गलत जन्मतिथि/आयु-कक्षा बेमेल, रिक्त शिक्षक अर्हता) की जांच कर उन्हें सुधारना",
+        "सभी छात्र नाम हटा देना",
         "जल्दी से संख्याओं का अनुमान लगाना"
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "Garbage-in, garbage-out: clean school-level validation ensures accurate state and national education budgets.",
       "explanation_hindi": "सटीक विद्यालय-स्तरीय सत्यापन सटीक राज्य और राष्ट्रीय शिक्षा बजट सुनिश्चित करता है।"
     },
@@ -338,18 +338,18 @@
       "question_english": "In UDISE+ analysis, what does 'PTR (Pupil-Teacher Ratio)' vs 'SCR (Student-Classroom Ratio)' measure?",
       "question_hindi": "UDISE+ विश्लेषण में 'PTR (छात्र-शिक्षक अनुपात)' बनाम 'SCR (छात्र-कक्षा अनुपात)' क्या मापते हैं?",
       "options_english": [
-        "PTR measures Total Students / Total Regular Teachers (staffing adequacy), whereas SCR measures Total Students / Total Instructional Classrooms (space adequacy)",
-        "Both measure teacher salaries",
         "SCR measures school bus capacity",
+        "Both measure teacher salaries",
+        "PTR measures Total Students / Total Regular Teachers (staffing adequacy), whereas SCR measures Total Students / Total Instructional Classrooms (space adequacy)",
         "PTR measures library books per student"
       ],
       "options_hindi": [
-        "PTR कुल छात्र / कुल नियमित शिक्षक (स्टाफ पर्याप्तता) मापता है, जबकि SCR कुल छात्र / कुल शिक्षण कक्षाएँ (स्थान पर्याप्तता) मापता है",
-        "दोनों शिक्षक वेतन मापते हैं",
         "SCR स्कूल बस क्षमता मापता है",
+        "दोनों शिक्षक वेतन मापते हैं",
+        "PTR कुल छात्र / कुल नियमित शिक्षक (स्टाफ पर्याप्तता) मापता है, जबकि SCR कुल छात्र / कुल शिक्षण कक्षाएँ (स्थान पर्याप्तता) मापता है",
         "PTR प्रति छात्र पुस्तकालय पुस्तकें मापता है"
       ],
-      "correct_answer": "a",
+      "correct_answer": "c",
       "explanation_english": "High PTR triggers teacher rationalization/hiring; high SCR triggers additional classroom construction grants.",
       "explanation_hindi": "उच्च PTR शिक्षक समायोजन/भर्ती की मांग करता है; उच्च SCR अतिरिक्त कक्षा निर्माण अनुदान को दिशा देता है।"
     },
@@ -368,17 +368,17 @@
       "question_hindi": "एकीकृत छात्र डेटाबेस में 'कोहॉर्ट ट्रैकिंग' (Cohort Tracking) ड्रॉपआउट रोकने में कैसे मदद करती है?",
       "options_english": [
         "Deleting records of failed students",
-        "Counting only Class XII toppers",
         "Following a specific batch (e.g., Class I entrants of 2020) year after year through Classes V, VIII, X, and XII to spot exact grades where students disappear",
+        "Counting only Class XII toppers",
         "Tracking only school furniture"
       ],
       "options_hindi": [
         "अनुत्तीर्ण छात्रों के अभिलेख हटाना",
-        "केवल कक्षा XII के टॉपर्स की गिनती करना",
         "किसी विशिष्ट बैच (जैसे 2020 में कक्षा I प्रवेशित) को वर्ष-दर-वर्ष कक्षा V, VIII, X और XII तक ट्रैक करना ताकि ठीक उन कक्षाओं की पहचान हो जहाँ छात्र विद्यालय छोड़ते हैं",
+        "केवल कक्षा XII के टॉपर्स की गिनती करना",
         "केवल स्कूल फर्नीचर ट्रैक करना"
       ],
-      "correct_answer": "c",
+      "correct_answer": "b",
       "explanation_english": "Cohort analysis pinpoints transition bottlenecks (especially Class V->VI and VIII->IX).",
       "explanation_hindi": "कोहॉर्ट विश्लेषण संक्रमण बाधाओं (विशेषकर कक्षा V->VI और VIII->IX) की सटीक पहचान करता है।"
     },
@@ -396,18 +396,18 @@
       "question_english": "What is 'PGI (Performance Grading Index)' released by the Ministry of Education for States/UTs and Districts (PGI-D)?",
       "question_hindi": "राज्यों/केंद्र शासित प्रदेशों और जिलों (PGI-D) के लिए शिक्षा मंत्रालय द्वारा जारी 'PGI (प्रदर्शन ग्रेडिंग सूचकांक)' क्या है?",
       "options_english": [
-        "A private school fee index",
+        "A 1,000-point (73-indicator / PGI 2.0) evidence-based index evaluating Learning Outcomes, Access, Infrastructure, Equity, and Governance Processes using UDISE+, NAS, and VSK data",
         "A student handwriting grade",
         "A university sports ranking",
-        "A 1,000-point (73-indicator / PGI 2.0) evidence-based index evaluating Learning Outcomes, Access, Infrastructure, Equity, and Governance Processes using UDISE+, NAS, and VSK data"
+        "A private school fee index"
       ],
       "options_hindi": [
-        "निजी स्कूल शुल्क सूचकांक",
+        "UDISE+, NAS और VSK डेटा का उपयोग कर अधिगम-प्रतिफल, पहुँच, अवसंरचना, समता और प्रशासन प्रक्रियाओं का मूल्यांकन करने वाला 1,000-अंकीय साक्ष्य-आधारित सूचकांक",
         "छात्र हस्तलेखन ग्रेड",
         "विश्वविद्यालय खेल रैंकिंग",
-        "UDISE+, NAS और VSK डेटा का उपयोग कर अधिगम-प्रतिफल, पहुँच, अवसंरचना, समता और प्रशासन प्रक्रियाओं का मूल्यांकन करने वाला 1,000-अंकीय साक्ष्य-आधारित सूचकांक"
+        "निजी स्कूल शुल्क सूचकांक"
       ],
-      "correct_answer": "d",
+      "correct_answer": "a",
       "explanation_english": "PGI encourages healthy data-driven competition among states and districts.",
       "explanation_hindi": "PGI राज्यों और जिलों के बीच स्वस्थ डेटा-आधारित प्रतिस्पर्धा को प्रोत्साहित करता है।"
     },
@@ -425,18 +425,18 @@
       "question_english": "In Office Administration, what is the difference between 'Raw Data' and 'Actionable Information'?",
       "question_hindi": "कार्यालय प्रशासन में 'कच्चे डेटा' (Raw Data) और 'कार्रवाई योग्य सूचना' (Actionable Information) में क्या अंतर है?",
       "options_english": [
-        "They are identical",
-        "Actionable information means hiding numbers",
         "Raw data is an unprocessed list of scores/attendance logs, whereas Actionable Information organizes, disaggregates (by gender/class/subject), and highlights trends requiring Principal action",
+        "Actionable information means hiding numbers",
+        "They are identical",
         "Raw data is always superior to analyzed reports"
       ],
       "options_hindi": [
-        "दोनों एक ही हैं",
-        "कार्रवाई योग्य सूचना का अर्थ संख्याएँ छिपाना है",
         "कच्चा डेटा अंकों/उपस्थिति की असंसाधित सूची है, जबकि कार्रवाई योग्य सूचना डेटा को व्यवस्थित, वर्गीकृत (लिंग/कक्षा/विषयवार) कर प्रधानाचार्य की कार्रवाई हेतु स्पष्ट प्रवृत्तियाँ दिखाती है",
+        "कार्रवाई योग्य सूचना का अर्थ संख्याएँ छिपाना है",
+        "दोनों एक ही हैं",
         "कच्चा डेटा सदैव विश्लेषित रिपोर्ट से श्रेष्ठ होता है"
       ],
-      "correct_answer": "c",
+      "correct_answer": "a",
       "explanation_english": "Disaggregated dashboards (e.g., Girls vs Boys pass %, Section-wise attendance) drive targeted decisions.",
       "explanation_hindi": "वर्गीकृत डैशबोर्ड (जैसे बालिका बनाम बालक उत्तीर्ण %, अनुभागवार उपस्थिति) लक्षित निर्णयों को दिशा देते हैं।"
     },
@@ -484,17 +484,17 @@
       "question_hindi": "कार्यालय प्रशासन में 'इंटरऑपरेबिलिटी' (UDISE+, PFMS, मानव संपदा, UPMSP, छात्रवृत्ति पोर्टल के बीच डेटा एकीकरण) क्यों महत्वपूर्ण है?",
       "options_english": [
         "Increases paperwork by 500%",
-        "Eliminates repetitive manual re-entry of the same student/teacher data across 5 portals, reduces human error, and enables automated cross-verification",
         "Forces clerks to type the same data 10 times",
+        "Eliminates repetitive manual re-entry of the same student/teacher data across 5 portals, reduces human error, and enables automated cross-verification",
         "Makes portals incompatible with each other"
       ],
       "options_hindi": [
         "कागजी कार्रवाई 500% बढ़ाता है",
-        "5 अलग-अलग पोर्टलों पर एक ही छात्र/शिक्षक डेटा की बार-बार मैन्युअल प्रविष्टि समाप्त करता है, मानवीय त्रुटियाँ घटाता है और स्वचालित क्रॉस-सत्यापन सक्षम बनाता है",
         "लिपिकों को एक ही डेटा 10 बार टाइप करने हेतु बाध्य करता है",
+        "5 अलग-अलग पोर्टलों पर एक ही छात्र/शिक्षक डेटा की बार-बार मैन्युअल प्रविष्टि समाप्त करता है, मानवीय त्रुटियाँ घटाता है और स्वचालित क्रॉस-सत्यापन सक्षम बनाता है",
         "पोर्टलों को आपस में असंगत बनाता है"
       ],
-      "correct_answer": "b",
+      "correct_answer": "c",
       "explanation_english": "Single-source-of-truth integration dramatically cuts clerical burden on Principals and teachers.",
       "explanation_hindi": "एकल-स्रोत एकीकरण प्रधानाचार्यों और शिक्षकों पर लिपिकीय बोझ को काफी कम करता है।"
     },
@@ -514,16 +514,16 @@
       "options_english": [
         "Because Mean Score is always wrong",
         "Statistics has no use in schools",
-        "Because a high overall mean can mask extreme inequality (a few 98% toppers hiding 30% failing students) or a single bottleneck subject",
-        "Only to confuse teachers"
+        "Only to confuse teachers",
+        "Because a high overall mean can mask extreme inequality (a few 98% toppers hiding 30% failing students) or a single bottleneck subject"
       ],
       "options_hindi": [
         "क्योंकि औसत अंक सदैव गलत होता है",
         "विद्यालयों में सांख्यिकी का कोई उपयोग नहीं है",
-        "क्योंकि उच्च समग्र औसत अत्यधिक असमानता (कुछ 98% टॉपर्स के पीछे छिपे 30% अनुत्तीर्ण छात्र) या किसी एक कठिन विषय की समस्या को छिपा सकता है",
-        "केवल शिक्षकों को भ्रमित करने हेतु"
+        "केवल शिक्षकों को भ्रमित करने हेतु",
+        "क्योंकि उच्च समग्र औसत अत्यधिक असमानता (कुछ 98% टॉपर्स के पीछे छिपे 30% अनुत्तीर्ण छात्र) या किसी एक कठिन विषय की समस्या को छिपा सकता है"
       ],
-      "correct_answer": "c",
+      "correct_answer": "d",
       "explanation_english": "Looking at distribution (median, pass %, bottom quartile) ensures no group of learners is left behind.",
       "explanation_hindi": "वितरण (माध्यिका, उत्तीर्ण %, निचला चतुर्थक) देखने से सुनिश्चित होता है कि कोई भी छात्र समूह पीछे न छूटे।"
     },
@@ -571,17 +571,17 @@
       "question_hindi": "अभिकथन (A): UDISE+ डेटा केवल अकादमिक जिज्ञासा के लिए एकत्र किया जाता है और इसका विद्यालय अनुदान या शिक्षक पदों पर कोई प्रभाव नहीं पड़ता।\nकारण (R): राज्य की वार्षिक कार्य योजना (AWP&B), समग्र शिक्षा कंपोजिट अनुदान, शिक्षक समायोजन और स्कूल ग्रेडिंग सभी सीधे सत्यापित UDISE+ डेटा पर निर्भर करते हैं।",
       "options_english": [
         "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)",
-        "(A) is false but (R) is true",
+        "Both (A) and (R) are true and (R) is the correct explanation of (A)",
         "(A) is true but (R) is false",
-        "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+        "(A) is false but (R) is true"
       ],
       "options_hindi": [
         "(A) और (R) दोनों सत्य हैं किंतु (R), (A) की सही व्याख्या नहीं है",
-        "(A) असत्य है किंतु (R) सत्य है",
+        "(A) और (R) दोनों सत्य हैं और (R), (A) की सही व्याख्या है",
         "(A) सत्य है किंतु (R) असत्य है",
-        "(A) और (R) दोनों सत्य हैं और (R), (A) की सही व्याख्या है"
+        "(A) असत्य है किंतु (R) सत्य है"
       ],
-      "correct_answer": "b",
+      "correct_answer": "d",
       "explanation_english": "Accurate UDISE+ reporting directly secures rightful grants and teaching posts for the school.",
       "explanation_hindi": "सटीक UDISE+ रिपोर्टिंग सीधे विद्यालय के लिए उचित अनुदान और शिक्षण पद सुरक्षित करती है।"
     }
