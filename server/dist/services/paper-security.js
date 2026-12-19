@@ -114,7 +114,23 @@ function getQuarantinedKeys() {
 function isMalformedEmptyStem(q) {
     const en = String(q?.en?.value || q?.question_english || q?.question || '').trim();
     const hi = String(q?.hn?.value || q?.question_hindi || '').trim();
-    return !en && !hi;
+    if (en.length < 10 && hi.length < 10)
+        return true;
+    if (/^(q\.?\s*\d+|\d+\.?)$/i.test(en) && hi.length < 10)
+        return true;
+    if (/^(q\.?\s*\d+|\d+\.?)$/i.test(hi) && en.length < 10)
+        return true;
+    const opts = Array.isArray(q?.options_english)
+        ? q.options_english
+        : Array.isArray(q?.options_hindi)
+            ? q.options_hindi
+            : Array.isArray(q?.options)
+                ? q.options
+                : null;
+    if (opts && (opts.length < 4 || opts.some((o) => !String(o ?? '').trim()))) {
+        return true;
+    }
+    return false;
 }
 function normalizeAndFilterQuestions(questions, filename, seenIds = new Set()) {
     const quarantined = getQuarantinedKeys();
