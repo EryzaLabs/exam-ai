@@ -215,16 +215,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day6_notes_en",
         "label": "Day 6 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day6_delhi_school_education_english.pdf",
-        "pages": 9,
+        "filename": "day6_delhi_school_education_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day6_notes_hi",
         "label": "Day 6 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day6_delhi_school_education_hindi.pdf",
-        "pages": 9,
+        "filename": "day6_delhi_school_education_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
@@ -248,16 +248,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day7_notes_en",
         "label": "Day 7 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day7_review_days_1_6_english.pdf",
-        "pages": 9,
+        "filename": "day7_review_days_1_6_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day7_notes_hi",
         "label": "Day 7 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day7_review_days_1_6_hindi.pdf",
-        "pages": 9,
+        "filename": "day7_review_days_1_6_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
@@ -281,16 +281,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day8_notes_en",
         "label": "Day 8 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day8_constitution_english.pdf",
-        "pages": 8,
+        "filename": "day8_constitution_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day8_notes_hi",
         "label": "Day 8 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day8_constitution_hindi.pdf",
-        "pages": 8,
+        "filename": "day8_constitution_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
@@ -314,16 +314,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day9_notes_en",
         "label": "Day 9 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day9_fr_leave_english.pdf",
-        "pages": 8,
+        "filename": "day9_fr_leave_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day9_notes_hi",
         "label": "Day 9 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day9_fr_leave_hindi.pdf",
-        "pages": 8,
+        "filename": "day9_fr_leave_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
@@ -347,16 +347,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day10_notes_en",
         "label": "Day 10 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day10_rti_english.pdf",
-        "pages": 8,
+        "filename": "day10_rti_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day10_notes_hi",
         "label": "Day 10 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day10_rti_hindi.pdf",
-        "pages": 8,
+        "filename": "day10_rti_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
@@ -380,16 +380,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day11_notes_en",
         "label": "Day 11 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day11_gfr_english.pdf",
-        "pages": 8,
+        "filename": "day11_gfr_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day11_notes_hi",
         "label": "Day 11 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day11_gfr_hindi.pdf",
-        "pages": 8,
+        "filename": "day11_gfr_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
@@ -413,16 +413,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day12_notes_en",
         "label": "Day 12 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day12_inclusion_english.pdf",
-        "pages": 8,
+        "filename": "day12_inclusion_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day12_notes_hi",
         "label": "Day 12 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day12_inclusion_hindi.pdf",
-        "pages": 8,
+        "filename": "day12_inclusion_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
@@ -446,16 +446,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day13_notes_en",
         "label": "Day 13 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day13_ncf_samagra_english.pdf",
-        "pages": 8,
+        "filename": "day13_ncf_samagra_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day13_notes_hi",
         "label": "Day 13 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day13_ncf_samagra_hindi.pdf",
-        "pages": 8,
+        "filename": "day13_ncf_samagra_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
@@ -479,16 +479,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day14_notes_en",
         "label": "Day 14 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day14_review_8_13_english.pdf",
-        "pages": 11,
+        "filename": "day14_review_8_13_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day14_notes_hi",
         "label": "Day 14 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day14_review_8_13_hindi.pdf",
-        "pages": 11,
+        "filename": "day14_review_8_13_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
@@ -512,16 +512,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day15_notes_en",
         "label": "Day 15 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day15_development_english.pdf",
-        "pages": 8,
+        "filename": "day15_development_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day15_notes_hi",
         "label": "Day 15 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day15_development_hindi.pdf",
-        "pages": 8,
+        "filename": "day15_development_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
@@ -545,16 +545,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day16_notes_en",
         "label": "Day 16 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day16_pedagogy_english.pdf",
-        "pages": 8,
+        "filename": "day16_pedagogy_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day16_notes_hi",
         "label": "Day 16 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day16_pedagogy_hindi.pdf",
-        "pages": 8,
+        "filename": "day16_pedagogy_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
@@ -578,16 +578,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day17_notes_en",
         "label": "Day 17 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day17_assessment_english.pdf",
-        "pages": 8,
+        "filename": "day17_assessment_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day17_notes_hi",
         "label": "Day 17 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day17_assessment_hindi.pdf",
-        "pages": 8,
+        "filename": "day17_assessment_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
@@ -611,16 +611,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day18_notes_en",
         "label": "Day 18 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day18_leadership_english.pdf",
-        "pages": 8,
+        "filename": "day18_leadership_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day18_notes_hi",
         "label": "Day 18 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day18_leadership_hindi.pdf",
-        "pages": 8,
+        "filename": "day18_leadership_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
@@ -644,16 +644,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day19_notes_en",
         "label": "Day 19 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day19_teacher_education_english.pdf",
-        "pages": 8,
+        "filename": "day19_teacher_education_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day19_notes_hi",
         "label": "Day 19 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day19_teacher_education_hindi.pdf",
-        "pages": 8,
+        "filename": "day19_teacher_education_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
@@ -677,16 +677,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day20_notes_en",
         "label": "Day 20 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day20_ccs_pension_english.pdf",
-        "pages": 8,
+        "filename": "day20_ccs_pension_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day20_notes_hi",
         "label": "Day 20 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day20_ccs_pension_hindi.pdf",
-        "pages": 8,
+        "filename": "day20_ccs_pension_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
@@ -710,16 +710,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day21_notes_en",
         "label": "Day 21 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day21_review_15_20_english.pdf",
-        "pages": 11,
+        "filename": "day21_review_15_20_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day21_notes_hi",
         "label": "Day 21 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day21_review_15_20_hindi.pdf",
-        "pages": 11,
+        "filename": "day21_review_15_20_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
@@ -743,16 +743,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day22_notes_en",
         "label": "Day 22 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day22_education_policy_english.pdf",
-        "pages": 14,
+        "filename": "day22_education_policy_notes_english.pdf",
+        "pages": 16,
         "kind": "notes"
       },
       {
         "id": "day22_notes_hi",
         "label": "Day 22 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day22_education_policy_hindi.pdf",
-        "pages": 14,
+        "filename": "day22_education_policy_notes_hindi.pdf",
+        "pages": 16,
         "kind": "notes"
       }
     ],
@@ -776,16 +776,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day23_notes_en",
         "label": "Day 23 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day23_service_matters_english.pdf",
-        "pages": 14,
+        "filename": "day23_service_matters_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day23_notes_hi",
         "label": "Day 23 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day23_service_matters_hindi.pdf",
-        "pages": 14,
+        "filename": "day23_service_matters_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
@@ -809,16 +809,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day24_notes_en",
         "label": "Day 24 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day24_full_mock_1_english.pdf",
-        "pages": 26,
+        "filename": "day24_full_mock_1_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day24_notes_hi",
         "label": "Day 24 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day24_full_mock_1_hindi.pdf",
-        "pages": 26,
+        "filename": "day24_full_mock_1_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
@@ -842,16 +842,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day25_notes_en",
         "label": "Day 25 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day25_full_mock_2_english.pdf",
-        "pages": 27,
+        "filename": "day25_full_mock_2_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day25_notes_hi",
         "label": "Day 25 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day25_full_mock_2_hindi.pdf",
-        "pages": 26,
+        "filename": "day25_full_mock_2_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
@@ -875,16 +875,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day26_notes_en",
         "label": "Day 26 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day26_full_mock_3_english.pdf",
-        "pages": 27,
+        "filename": "day26_full_mock_3_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day26_notes_hi",
         "label": "Day 26 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day26_full_mock_3_hindi.pdf",
-        "pages": 26,
+        "filename": "day26_full_mock_3_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
@@ -908,16 +908,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day27_notes_en",
         "label": "Day 27 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day27_full_mock_4_english.pdf",
-        "pages": 26,
+        "filename": "day27_full_mock_4_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day27_notes_hi",
         "label": "Day 27 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day27_full_mock_4_hindi.pdf",
-        "pages": 26,
+        "filename": "day27_full_mock_4_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
@@ -941,16 +941,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day28_notes_en",
         "label": "Day 28 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day28_full_mock_5_english.pdf",
-        "pages": 27,
+        "filename": "day28_full_mock_5_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day28_notes_hi",
         "label": "Day 28 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day28_full_mock_5_hindi.pdf",
-        "pages": 27,
+        "filename": "day28_full_mock_5_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
@@ -974,16 +974,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day29_notes_en",
         "label": "Day 29 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day29_full_mock_6_english.pdf",
-        "pages": 27,
+        "filename": "day29_full_mock_6_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day29_notes_hi",
         "label": "Day 29 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day29_full_mock_6_hindi.pdf",
-        "pages": 26,
+        "filename": "day29_full_mock_6_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
@@ -1007,16 +1007,16 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
         "id": "day30_notes_en",
         "label": "Day 30 Study Notes (English PDF)",
         "language": "English",
-        "filename": "day30_final_review_english.pdf",
-        "pages": 7,
+        "filename": "day30_final_review_notes_english.pdf",
+        "pages": 12,
         "kind": "notes"
       },
       {
         "id": "day30_notes_hi",
         "label": "Day 30 Study Notes (Hindi PDF)",
         "language": "Hindi",
-        "filename": "day30_final_review_hindi.pdf",
-        "pages": 7,
+        "filename": "day30_final_review_notes_hindi.pdf",
+        "pages": 12,
         "kind": "notes"
       }
     ],
