@@ -1027,6 +1027,39 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
       "questionCount": 24,
       "durationMinutes": 26
     }
+  },
+  {
+    "id": "day31_statistics_school_heads",
+    "day": 31,
+    "title": "Day 31: Statistics for School Heads (Educational Measurement & Aptitude)",
+    "chapter": "Statistics in Education (M, SD, p & D, r & SEM)",
+    "description": "Bilingual 15-page study notes (English & Hindi PDFs) covering Mean, SD, Item Analysis (p & D), Reliability & SEM, plus 20-question practice mock.",
+    "isFreePreview": false,
+    "pdfs": [
+      {
+        "id": "day31_notes_en",
+        "label": "Day 31 Study Notes (English PDF)",
+        "language": "English",
+        "filename": "day31_statistics_notes_english.pdf",
+        "pages": 15,
+        "kind": "notes"
+      },
+      {
+        "id": "day31_notes_hi",
+        "label": "Day 31 Study Notes (Hindi PDF)",
+        "language": "Hindi",
+        "filename": "day31_statistics_notes_hindi.pdf",
+        "pages": 15,
+        "kind": "notes"
+      }
+    ],
+    "mockTest": {
+      "testId": "statistics_in_education_test_1",
+      "filename": "topic_wise/statistics_in_education_test_1.json",
+      "title": "Day 31: Statistics in Education • Practice Mock (20 Qs)",
+      "questionCount": 20,
+      "durationMinutes": 24
+    }
   }
 ];
 
