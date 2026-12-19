@@ -441,11 +441,11 @@
     {
       "id": "9335c27e-b12b-4c99-88cd-f4b7ab42ffbf",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "संयोजित करने के लिए व्यक्तिगत पीडीएफ फ़ाइलों का चयन करें और अपलोड करें।",
+      "question_hindi": "डिजिटल फ़ॉर्म/सर्वेक्षण टूल (जैसे Google Forms) में कौन-सा प्रश्न-प्रकार उत्तरदाता को एक साथ एक से अधिक विकल्प चुनने की अनुमति देता है?",
       "options_hindi": [
-        "रैखिक पैमाना",
-        "बहुविकल्पीय",
-        "चेकबॉक्स",
+        "लीनियर स्केल",
+        "मल्टीपल चॉइस (रेडियो बटन)",
+        "चेकबॉक्स (Checkboxes)",
         "ड्रॉपडाउन"
       ],
       "option_labels": [
@@ -454,25 +454,25 @@
         "C",
         "D"
       ],
-      "source": "Google Forms Help: Question types overview.",
+      "source": "Digital Forms & Documentation Standards",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Select and upload the individual PDF files to be combined.",
+      "question_english": "In Google Forms / digital survey tools, which question type allows respondents to select MULTIPLE options simultaneously from a predefined list?",
       "options_english": [
         "Linear Scale",
         "Multiple Choice",
         "Checkboxes",
         "Dropdown"
       ],
-      "correct_answer": "a",
-      "explanation_english": "Option (a) is correct. A Linear Scale field in Google Forms allows respondents to select a single numeric value along a defined continuum (e.g., 1 to 5), making it ideal for rating questions. The other options (Multiple Choice, Checkboxes, Dropdown) are categorical selection types, not designed for continuous numeric rating input.",
-      "explanation_hindi": "विकल्प (a) सही है। Google Forms में एक रैखिक पैमाना फ़ील्ड उत्तरदाताओं को एक परिभाषित सातत्य (जैसे 1 से 5) के साथ एकल संख्यात्मक मान चुनने की अनुमति देता है, जो इसे रेटिंग प्रश्नों के लिए आदर्श बनाता है। अन्य विकल्प (बहुविकल्पीय, चेकबॉक्स, ड्रॉपडाउन) श्रेणीबद्ध चयन प्रकार हैं, निरंतर संख्यात्मक रेटिंग इनपुट के लिए डिज़ाइन नहीं किए गए हैं। सही उत्तर (a) है।",
+      "correct_answer": "c",
+      "explanation_english": "Checkboxes permit multiple selections from a list, whereas Multiple Choice and Dropdown restrict respondents to a single option. Option (C) is correct.",
+      "explanation_hindi": "चेकबॉक्स के माध्यम से उपयोगकर्ता सूची में से एक से अधिक विकल्प चुन सकते हैं। सही उत्तर (c) है।",
       "topic": "Presentations, Digital Forms, and Documentation Tools",
       "difficulty": "medium",
-      "key_facts": "Printed answer key: (A) — Linear Scale is a specific Google Forms question type for numeric rating continuums.",
+      "key_facts": "Printed answer key: (C) — Checkboxes allow multi-select responses.",
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00",
-      "repair_type": "repaired_in_place",
+      "repair_type": "practice_replacement",
       "repair_reasons": [
         "placeholder_option"
       ]

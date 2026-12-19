@@ -2754,12 +2754,12 @@
     {
       "id": "1cd913aa-dcfc-4f5d-97ac-50e730ac2ed7",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "फ्लिप्ड कक्षा शिक्षण चक्र को निष्पादित करने में शामिल चरणों का सही अनुक्रम चुनें:",
+      "question_hindi": "फ़्लिप्ड क्लासरूम (Flipped Classroom) शिक्षण चक्र के चरणों का सही क्रम कौन-सा है?",
       "options_hindi": [
-        "2 → 3 → 4 → 1",
-        "1 → 2 → 3 → 4",
-        "4 → 1 → 2 → 3",
-        "3 → 4 → 1 → 2"
+        "कक्षा अभ्यास → पूर्व-कक्षा वीडियो → मूल्यांकन → चिंतन",
+        "पूर्व-कक्षा वीडियो → कक्षा अभ्यास → मूल्यांकन → चिंतन",
+        "मूल्यांकन → चिंतन → पूर्व-कक्षा वीडियो → कक्षा अभ्यास",
+        "चिंतन → कक्षा अभ्यास → मूल्यांकन → पूर्व-कक्षा वीडियो"
       ],
       "option_labels": [
         "A",
@@ -2767,25 +2767,25 @@
         "C",
         "D"
       ],
-      "source": "Pedagogy of Digital Learning / NCERT ICT Curriculum",
+      "source": "NEP 2020 Blended Learning Pedagogy",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Select the correct sequence of steps involved in executing a Flipped Classroom instructional cycle:",
+      "question_english": "Which option gives the correct sequence of stages in a Flipped Classroom instructional cycle?",
       "options_english": [
-        "2 → 3 → 4 → 1",
-        "1 → 2 → 3 → 4",
-        "4 → 1 → 2 → 3",
-        "3 → 4 → 1 → 2"
+        "In-class practice → Pre-class video → Assess → Reflect",
+        "Pre-class video → In-class practice → Assess → Reflect",
+        "Assess → Reflect → Pre-class video → In-class practice",
+        "Reflect → In-class practice → Assess → Pre-class video"
       ],
       "correct_answer": "b",
-      "explanation_english": "Executing a flipped classroom cycle follows a distinct four-stage instructional sequence. First (1), the instructor authors or curates concise instructional videos and digital reading materials. Next (2), students engage with these digital resources independently out of class to build baseline knowledge. In the third phase (3), class time is utilized for active learning, collaborative problem-solving, and concept application under teacher guidance. Finally (4), assessment and feedback close the loop. Thus, the correct sequence is 1 → 2 → 3 → 4 (Option B).",
-      "explanation_hindi": "फ्लिप्ड कक्षा चक्र एक विशिष्ट चार-चरणीय शिक्षण अनुक्रम का पालन करता है। पहले (1), प्रशिक्षक संक्षिप्त अनुदेशात्मक वीडियो और डिजिटल पठन सामग्री तैयार या संकलित करता है। अगले (2), छात्र कक्षा से बाहर स्वतंत्र रूप से इन डिजिटल संसाधनों से जुड़कर आधारभूत ज्ञान प्राप्त करते हैं। तीसरे चरण (3) में, कक्षा का समय सक्रिय अधिगम, सहयोगात्मक समस्या-समाधान और शिक्षक के मार्गदर्शन में अवधारणा अनुप्रयोग के लिए उपयोग किया जाता है। अंत में (4), मूल्यांकन और फीडबैक चक्र को पूरा करते हैं। इस प्रकार, सही अनुक्रम 1 → 2 → 3 → 4 (विकल्प बी) है। सही उत्तर (b) है।",
+      "explanation_english": "In a Flipped Classroom, learners first engage with short content videos before class, then apply concepts actively in class, followed by assessment and reflection. Option (B) is correct.",
+      "explanation_hindi": "फ़्लिप्ड क्लासरूम में छात्र पहले कक्षा-पूर्व वीडियो/सामग्री से परिचित होते हैं, फिर कक्षा में सक्रिय अभ्यास, मूल्यांकन और चिंतन करते हैं। सही उत्तर (b) है।",
       "topic": "Digital Classrooms, LMS, and Online Assessment",
       "difficulty": "medium",
-      "key_facts": "Printed answer key: (B) — Flipped Classroom sequence: 1. Content Creation/Curation → 2. Pre-class Student Engagement → 3. In-class Active Learning → 4. Assessment/Feedback.",
+      "key_facts": "Printed answer key: (B) — Pre-class video → In-class practice → Assess → Reflect.",
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00",
-      "repair_type": "repaired_in_place",
+      "repair_type": "practice_replacement",
       "repair_reasons": [
         "placeholder_option"
       ]

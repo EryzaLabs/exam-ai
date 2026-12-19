@@ -629,12 +629,12 @@
     {
       "id": "d3be74aa-1650-48b2-b6ae-eeb8901ac744",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "एक परीक्षण किस हद तक एक सैद्धांतिक गुण (जैसे, तर्कशक्ति) को मापता है?",
+      "question_hindi": "वह गुण जिससे यह जाँचा जाता है कि कोई परीक्षण तर्कशक्ति या चिंता जैसी सैद्धांतिक विशेषता को कितनी सटीकता से मापता है, क्या कहलाता है?",
       "options_hindi": [
-        "छात्र प्रदर्शन को वर्गीकृत करना",
-        "प्रशासनिक दक्षता का आकलन करना",
-        "शैक्षिक सामग्री का मूल्यांकन करना",
-        "नमूना व्यवहार को व्यवस्थित रूप से मापना"
+        "प्रत्यक्ष वैधता (Face validity)",
+        "संरचना वैधता (Construct validity)",
+        "आंतरिक संगतता",
+        "मानक-संदर्भित अंकन"
       ],
       "option_labels": [
         "A",
@@ -642,25 +642,25 @@
         "C",
         "D"
       ],
-      "source": "Educational Psychology / Measurement standard texts (Anastasi & Urbina; AERA/APA/NCME Standards); UGC NET/UPSC Education syllabus.",
+      "source": "Educational Measurement & Evaluation (Cronbach & Meehl)",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
-      "question_english": "Extent to which a test measures a theoretical trait (e.g., reasoning ability)",
+      "question_english": "What term describes the extent to which a psychological or educational test measures a theoretical trait such as reasoning ability or anxiety?",
       "options_english": [
-        "To categorize student performance",
-        "To assess administrative efficiency",
-        "To evaluate instructional materials",
-        "To systematically measure sample behavior"
+        "Face validity",
+        "Construct validity",
+        "Internal consistency",
+        "Norm-referenced scoring"
       ],
-      "correct_answer": "d",
-      "explanation_english": "Option (d) is correct because the fundamental purpose of an educational test is to systematically observe and measure a representative sample of student behavior under controlled conditions. This sampled behavior allows inferences about the underlying theoretical construct (construct validity). Options (a), (b), and (c) describe potential uses or by-products of test results, not the core definitional purpose of testing a theoretical trait.",
-      "explanation_hindi": "विकल्प (d) सही है क्योंकि शैक्षिक परीक्षण का मूल उद्देश्य नियंत्रित परिस्थितियों में छात्र व्यवहार के एक प्रतिनिधि नमूने को व्यवस्थित रूप से देखना और मापना है। यह नमूना व्यवहार अंतर्निहित सैद्धांतिक संरचना (रचनात्मक वैधता) के बारे में निष्कर्ष निकालने की अनुमति देता है। विकल्प (a), (b), और (c) परीक्षा परिणामों के संभावित उपयोग या उप-उत्पादों का वर्णन करते हैं, सैद्धांतिक गुण का परीक्षण करने के मूल परिभाषात्मक उद्देश्य का नहीं। सही उत्तर (d) है।",
+      "correct_answer": "b",
+      "explanation_english": "Construct validity evaluates how well a test measures an underlying theoretical construct or trait (like intelligence, reasoning, or anxiety). Option (B) is correct.",
+      "explanation_hindi": "संरचना वैधता (Construct validity) किसी अमूर्त सैद्धांतिक विशेषता के मापन की सटीकता को दर्शाती है। सही उत्तर (b) है।",
       "topic": "Types of Tests",
       "difficulty": "medium",
-      "key_facts": "Printed answer key: (D) — Purpose of testing: systematic measurement of sample behavior to infer constructs (construct validity); Cronbach & Meehl (1955); Standards for Educational and Psychological Testing.",
+      "key_facts": "Printed answer key: (B) — Construct validity assesses measurement of a theoretical trait.",
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00",
-      "repair_type": "repaired_in_place",
+      "repair_type": "practice_replacement",
       "repair_reasons": [
         "placeholder_option"
       ]

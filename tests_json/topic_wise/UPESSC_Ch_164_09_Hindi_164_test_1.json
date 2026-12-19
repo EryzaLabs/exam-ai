@@ -277,25 +277,25 @@
         "C",
         "D"
       ],
-      "question_english": "Identify the type of 'Vritti' (mood/function) in the following sentence: 'Please tell me the way to the railway station.'",
-      "question_hindi": "निम्नलिखित वाक्य में वृत्ति का भेद पहचानिए: 'कृपया मुझे रेलवे स्टेशन जाने का रास्ता बताइए।'",
+      "question_english": "In the sentence 'Please tell me the way to the station,' which mood/type of sentence is used?",
+      "question_hindi": "'कृपया मुझे स्टेशन का रास्ता बता दीजिए।' — इस वाक्य में कौन-सा वाक्य-प्रकार/भाव प्रयुक्त हुआ है?",
       "options_english": [
-        "Indicative (संकेतार्थ)",
-        "Imperative (विध्यर्थ)",
-        "Optative (इच्छार्थ)",
-        "Potential (सामर्थ्यार्थ)"
+        "Declarative (विध्यर्थक)",
+        "Imperative (आज्ञार्थक/निवेदन)",
+        "Interrogative (प्रश्नवाचक)",
+        "Exclamatory (विस्मयादिबोधक)"
       ],
       "options_hindi": [
-        "संकेतार्थ",
-        "विध्यर्थ",
-        "इच्छार्थ",
-        "सामर्थ्यार्थ"
+        "विध्यर्थक वाक्य",
+        "आज्ञार्थक / निवेदनसूचक वाक्य",
+        "प्रश्नवाचक वाक्य",
+        "विस्मयादिबोधक वाक्य"
       ],
-      "correct_answer": "a",
-      "explanation_english": "The sentence 'Please tell me the way to the railway station' is a request for information (direction). In Hindi grammar, a sentence that conveys a fact, question, or information falls under 'Sanketarth' (Indicative/Declarative mood), even if framed politely. It is not a command (Vidhyarth), a wish (Iccharth), or an expression of capacity (Samarthyarth). Option (a) is correct.",
-      "explanation_hindi": "वाक्य 'कृपया मुझे रेलवे स्टेशन जाने का रास्ता बताइए' सूचना (दिशा) प्राप्त करने का अनुरोध है। हिंदी व्याकरण में, तथ्य, प्रश्न या सूचना व्यक्त करने वाला वाक्य 'संकेतार्थ' (विधानार्थ/सूचनार्थ) के अंतर्गत आता है, भले ही वह विनम्रता से कहा गया हो। यह आज्ञा (विध्यर्थ), इच्छा (इच्छार्थ) या सामर्थ्य (सामर्थ्यार्थ) व्यक्त नहीं करता। विकल्प (a) सही है। सही उत्तर (a) है।",
-      "key_facts": "Printed answer key: (A) — Sanketarth (Indicative) covers statements, questions, and requests for information; Vidhyarth is for commands/orders.",
-      "source": "NCERT Hindi Vyakaran (Grammar) Class 9/10; Standard Hindi Grammar texts (Vritti Prakar)",
+      "correct_answer": "b",
+      "explanation_english": "A polite request such as 'Please tell me the way...' uses the imperative mood (आज्ञार्थक/निवेदनसूचक). Option (B) is correct.",
+      "explanation_hindi": "विनम्र अनुरोध/आदेश प्रकट करने वाला वाक्य आज्ञार्थक या निवेदनसूचक (Imperative) कहलाता है। सही उत्तर (b) है।",
+      "key_facts": "Printed answer key: (B) — Polite requests use the imperative mood.",
+      "source": "Standard Hindi/English Grammar — Sentence Types",
       "repair_type": "practice_replacement",
       "repair_reasons": [
         "dup_stem_in_file"

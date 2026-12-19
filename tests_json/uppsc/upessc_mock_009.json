@@ -2810,12 +2810,12 @@
     {
       "id": "upessc_m9_q91",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सामान्य वित्तीय नियम (GFR) 2017 के तहत, गवर्नमेंट ई-मार्केटप्लेस (GeM) पोर्टल पर अनुपलब्धता प्रमाणपत्र (Certificate of Non-Availability) किस विशिष्ट मानदंड के आधार पर जारी किया जाता है?",
+      "question_hindi": "GFR 2017 के नियम 149 के अंतर्गत, यदि कोई आवश्यक वस्तु या सेवा GeM पोर्टल पर उपलब्ध नहीं है, तो बाहर से खरीद करने से पूर्व खरीद इकाई को क्या करना आवश्यक है?",
       "options_hindi": [
-        "वित्तीय मानदंड",
-        "तकनीकी मानदंड",
-        "परिचालन मानदंड",
-        "प्रशासनिक मानदंड"
+        "प्रधानमंत्री कार्यालय से लिखित अनुमोदन लेना",
+        "GeM अनुपलब्धता रिपोर्ट एवं पूर्व लेनदेन सारांश (GARPTS) बनाना",
+        "बिना खरीद के अनिवार्यतः 180 दिन प्रतीक्षा करना",
+        "उस वित्तीय वर्ष के बजट आवंटन को रद्द करना"
       ],
       "option_labels": [
         "A",
@@ -2823,22 +2823,22 @@
         "C",
         "D"
       ],
-      "source": "General Financial Rules (GFR) 2017, Ministry of Finance; GeM Portal Operational Guidelines.",
+      "source": "GFR 2017 Rule 149 / DoE GeM Guidelines",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Under the General Financial Rules (GFR) 2017, a Certificate of Non-Availability on the Government e-Marketplace (GeM) portal is generated based on which specific criterion?",
+      "question_english": "Under Rule 149 of GFR 2017, if a required good or service is NOT available on the Government e-Marketplace (GeM), what must a procuring entity do before purchasing outside GeM?",
       "options_english": [
-        "Financial criteria",
-        "Technical criteria",
-        "Operational criteria",
-        "Administrative criteria"
+        "Obtain written approval from the Prime Minister Office",
+        "Generate a GeM Availability Report & Past Transaction Summary",
+        "Wait mandatorily for 180 days without procurement",
+        "Cancel the budget allocation for that financial year"
       ],
-      "correct_answer": "c",
-      "explanation_english": "Option (c) is correct. As per GFR 2017 provisions regarding GeM procurement, a Certificate of Non-Availability is generated when the required goods or services are not available on the portal based on operational criteria (such as category, specifications, or serviceability), allowing the procuring entity to purchase through alternative modes. Options (a), (b), and (d) do not define the specific trigger for non-availability certification on GeM.",
-      "explanation_hindi": "विकल्प (c) सही है। GFR 2017 के GeM खरीद प्रावधानों के अनुसार, जब आवश्यक वस्तुएं या सेवाएं परिचालन मानदंडों (जैसे श्रेणी, विशिष्टताएं, या सेवा योग्यता) के आधार पर पोर्टल पर उपलब्ध नहीं होती हैं, तो अनुपलब्धता प्रमाणपत्र जारी किया जाता है, जिससे खरीद इकाई को वैकल्पिक माध्यमों से खरीद की अनुमति मिलती है। विकल्प (a), (b), और (d) GeM पर अनुपलब्धता प्रमाणन के विशिष्ट ट्रिगर को परिभाषित नहीं करते। सही उत्तर (c) है।",
+      "correct_answer": "b",
+      "explanation_english": "Before procuring goods/services outside GeM when unavailable, GFR 2017 / GeM guidelines require generating a GeM Availability Report and Past Transaction Summary (GARPTS) confirming non-availability. Option (B) is correct.",
+      "explanation_hindi": "GeM पर वस्तु उपलब्ध न होने की स्थिति में बाहर से खरीद से पूर्व GeM Availability Report and Past Transaction Summary (GARPTS) जनरेट करना आवश्यक है। सही उत्तर (b) है।",
       "topic": "General Financial Rules GFR 2017",
       "difficulty": "medium",
-      "key_facts": "Printed answer key: (C) — GFR 2017, GeM Procurement Rules; Certificate of Non-Availability triggered by operational non-availability of specified goods/services.",
+      "key_facts": "Printed answer key: (B) — GARPTS certifies non-availability before outside-GeM purchase.",
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00",
       "repair_type": "practice_replacement",

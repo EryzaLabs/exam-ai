@@ -2006,12 +2006,12 @@
     {
       "id": "a60ca83f-98bc-41df-8a86-fa17e92a5752",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "स्कूल-व्यापी डिजिटल नागरिकता हस्तक्षेप कार्यक्रम स्थापित करने के चरणों का सही क्रम चुनें:",
+      "question_hindi": "विद्यालय-व्यापी डिजिटल नागरिकता कार्यक्रम लागू करने के चरणों का सही तार्किक क्रम कौन-सा है?",
       "options_hindi": [
-        "चरण 4, 3, 2, 1",
-        "चरण 2, 1, 4, 3",
-        "चरण 3, 4, 1, 2",
-        "चरण 1, 2, 3, 4"
+        "आवश्यकता ऑडिट → नीति निर्माण → प्रशिक्षण → समीक्षा",
+        "समीक्षा → प्रशिक्षण → नीति निर्माण → ऑडिट",
+        "प्रशिक्षण → समीक्षा → ऑडिट → नीति निर्माण",
+        "नीति निर्माण → समीक्षा → प्रशिक्षण → ऑडिट"
       ],
       "option_labels": [
         "A",
@@ -2019,25 +2019,25 @@
         "C",
         "D"
       ],
-      "source": "ISTE Standards for Digital Citizenship; CBSE Cyber Safety Guidelines; Implementation Science Frameworks (e.g., NIRN)",
+      "source": "UNESCO / NCERT Digital Citizenship Framework",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Select the correct order of phases in establishing a school-wide digital citizenship intervention program:",
+      "question_english": "Which sequence represents the logical order of phases in implementing a school-wide digital citizenship program?",
       "options_english": [
-        "4, 3, 2, 1",
-        "2, 1, 4, 3",
-        "3, 4, 1, 2",
-        "1, 2, 3, 4"
+        "Audit needs → Draft policy → Train users → Review",
+        "Review → Train users → Draft policy → Audit needs",
+        "Train users → Review → Audit needs → Draft policy",
+        "Draft policy → Review → Train users → Audit needs"
       ],
-      "correct_answer": "d",
-      "explanation_english": "Establishing a school-wide digital citizenship intervention program follows a logical sequential process: Phase 1 involves conducting a baseline assessment (needs analysis) to understand current digital behaviors and gaps. Phase 2 is the design and planning of curriculum and policy based on assessment data. Phase 3 is the implementation and deployment of the program across the school. Phase 4 is the evaluation and continuous improvement based on feedback and outcomes. Option (d) represents this correct sequential order 1-2-3-4.",
-      "explanation_hindi": "स्कूल-व्यापी डिजिटल नागरिकता हस्तक्षेप कार्यक्रम स्थापित करना एक तार्किक क्रमिक प्रक्रिया का पालन करता है: चरण 1 में वर्तमान डिजिटल व्यवहारों और अंतराल को समझने के लिए बेसलाइन मूल्यांकन (आवश्यकता विश्लेषण) करना शामिल है। चरण 2 मूल्यांकन डेटा के आधार पर पाठ्यक्रम और नीति का डिजाइन और योजना है। चरण 3 पूरे स्कूल में कार्यक्रम का कार्यान्वयन और तैनाती है। चरण 4 फीडबैक और परिणामों के आधार पर मूल्यांकन और निरंतर सुधार है। विकल्प (डी) इस सही क्रमिक क्रम 1-2-3-4 को दर्शाता है। सही उत्तर (d) है।",
+      "correct_answer": "a",
+      "explanation_english": "Effective implementation begins with assessing needs, drafting clear policies, training staff and students, and periodically reviewing outcomes. Option (A) is correct.",
+      "explanation_hindi": "सही क्रम है: आवश्यकता का ऑडिट → नीति निर्माण → उपयोगकर्ताओं का प्रशिक्षण → समय-समय पर समीक्षा। सही उत्तर (a) है।",
       "topic": "Digital Ethics, Online Safety, and Responsible Use",
       "difficulty": "medium",
-      "key_facts": "Printed answer key: (D) — Standard implementation science framework for school interventions: 1. Needs Assessment, 2. Planning/Design, 3. Implementation, 4. Evaluation/Sustainability.",
+      "key_facts": "Printed answer key: (A) — Audit needs → Draft policy → Train users → Review.",
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00",
-      "repair_type": "repaired_in_place",
+      "repair_type": "practice_replacement",
       "repair_reasons": [
         "placeholder_option"
       ]
