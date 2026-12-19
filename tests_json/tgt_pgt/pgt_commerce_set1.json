@@ -1199,7 +1199,11 @@
             "PGT Series"
           ]
         }
-      }
+      },
+      "needs_repair": true,
+      "repair_reasons": [
+        "legacy_mojibake"
+      ]
     },
     {
       "id": "pgt_commerce_q21",
@@ -2084,7 +2088,11 @@
             "PGT Series"
           ]
         }
-      }
+      },
+      "needs_repair": true,
+      "repair_reasons": [
+        "legacy_mojibake"
+      ]
     },
     {
       "id": "pgt_commerce_q36",
@@ -3979,7 +3987,11 @@
             "PGT Series"
           ]
         }
-      }
+      },
+      "needs_repair": true,
+      "repair_reasons": [
+        "control_chars"
+      ]
     },
     {
       "id": "pgt_commerce_q68",

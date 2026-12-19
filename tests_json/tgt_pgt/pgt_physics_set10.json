@@ -897,7 +897,11 @@
             "PGT Series"
           ]
         }
-      }
+      },
+      "needs_repair": true,
+      "repair_reasons": [
+        "legacy_mojibake"
+      ]
     },
     {
       "id": "pgt_physics_q916",
@@ -2136,7 +2140,11 @@
             "PGT Series"
           ]
         }
-      }
+      },
+      "needs_repair": true,
+      "repair_reasons": [
+        "control_chars"
+      ]
     },
     {
       "id": "pgt_physics_q937",

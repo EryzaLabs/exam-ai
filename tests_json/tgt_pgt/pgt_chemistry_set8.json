@@ -543,7 +543,11 @@
             "PGT Series"
           ]
         }
-      }
+      },
+      "needs_repair": true,
+      "repair_reasons": [
+        "legacy_mojibake"
+      ]
     },
     {
       "id": "pgt_chemistry_q710",
@@ -1841,7 +1845,11 @@
             "PGT Series"
           ]
         }
-      }
+      },
+      "needs_repair": true,
+      "repair_reasons": [
+        "legacy_mojibake"
+      ]
     },
     {
       "id": "pgt_chemistry_q732",
@@ -5735,7 +5743,11 @@
             "PGT Series"
           ]
         }
-      }
+      },
+      "needs_repair": true,
+      "repair_reasons": [
+        "control_chars"
+      ]
     },
     {
       "id": "pgt_chemistry_q798",

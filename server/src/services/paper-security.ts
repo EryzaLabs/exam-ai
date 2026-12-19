@@ -141,6 +141,7 @@ function normalizeAndFilterQuestions(questions: any[], filename?: string, seenId
   questions.forEach((q: any, idx: number) => {
     const rawId = String(q?._id || q?.question_id || q?.id || `q_${idx + 1}`);
     if (filename && quarantined.has(`${filename}::${rawId}`)) return;
+    if (q?.needs_repair === true) return;
     if (isMalformedEmptyStem(q)) return;
 
     let uniqueId = rawId;
