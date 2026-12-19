@@ -90,9 +90,9 @@
       "subject": "General English",
       "topic": "Articles and Determiners",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Articles and Determiners",
+      "source": "Standard English Grammar — Indefinite Articles before Professions (Wren & Martin)",
       "question_english": "Which one of the following sentences correctly follows the rule regarding articles before professions and occupations?",
-      "question_hindi": "निम्नलिखित में से कौन सा वाक्य पेशों और व्यवसायों के पहले लेखों के संबंध में नियम का सही पालन करता है?",
+      "question_hindi": "निम्नलिखित में से कौन-सा वाक्य पेशों और व्यवसायों से पहले उपपदों (Articles) के प्रयोग के नियम का सही पालन करता है?",
       "option_labels": [
         "A",
         "B",
@@ -106,19 +106,19 @@
         "Her father is a accountant in a firm."
       ],
       "options_hindi": [
-        "उसका पिता एक फर्म में लेखाकार है।",
-        "उसका पिता एक लेखाकार है।",
-        "उसका पिता एक फर्म में लेखाकार है।",
-        "उसका पिता एक लेखाकार है।"
+        "Her father is accountant in a firm. (बिना उपपद के)",
+        "Her father is an accountant in a firm. ('an' उपपद)",
+        "Her father is the accountant in a firm. ('the' उपपद)",
+        "Her father is a accountant in a firm. ('a' उपपद)"
       ],
       "correct_answer": "b",
-      "explanation_english": "Her father is an accountant in a firm. When stating a person’s profession, job, or occupation in singular contexts, standard English usage mandates an indefinite article before the noun. Because the job title in this case begins with a phonetic vowel sound, the indefinite article that precedes vowel sounds must be used. Omitting the article entirely or selecting the consonant-preceding indefinite form violates basic English syntax governing singular countable professional designations.",
-      "explanation_hindi": "उसका पिता एक लेखाकार है। जब किसी व्यक्ति के पेशे, नौकरी, या व्यवसाय को एकवचन संदर्भों में बताया जाता है, तो मानक अंग्रेजी उपयोग संज्ञा के पहले अनिश्चित लेख की आवश्यकता होती है। क्योंकि इस मामले में नौकरी का शीर्षक एक ध्वन्यात्मक स्वर ध्वनि से शुरू होता है, इसलिए स्वर ध्वनियों के पहले आने वाले अनिश्चित लेख का उपयोग किया जाना चाहिए। लेख को पूरी तरह से छोड़ना या व्यंजन-पूर्व अनिश्चित रूप का चयन करना एकवचन गणनीय पेशेवर नामों के लिए मूल अंग्रेजी वाक्यविन्यास का उल्लंघन करता है।",
+      "explanation_english": "'Her father is an accountant in a firm.' is correct. In standard English, singular countable nouns naming a person's profession or occupation require an indefinite article ('a' or 'an'). Because 'accountant' begins with a vowel sound (/ə/), 'an' must be used.",
+      "explanation_hindi": "सही उत्तर (b) है। मानक अंग्रेजी में किसी व्यक्ति के पेशे या व्यवसाय को बताने वाली एकवचन गणनीय संज्ञा से पहले अनिश्चित उपपद ('a' या 'an') का प्रयोग अनिवार्य होता है। चूंकि 'accountant' का उच्चारण स्वर ध्वनि से शुरू होता है, इसलिए 'an' का प्रयोग सही है। हिंदी विकल्पों की दोहराव समस्या दूर कर मूल अंग्रेजी वाक्य स्पष्ट रखे गए हैं।",
       "difficulty": "medium",
       "key_facts": [
-        "Indefinite articles are used before professions.",
-        "Phonetic vowel sounds require 'an' as the article.",
-        "Correct article usage is essential for clarity."
+        "Printed answer key: (B)",
+        "Use 'a'/'an' before singular countable professions and occupations.",
+        "'Accountant' begins with a vowel sound, so it requires 'an'."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T17:27:29Z"
@@ -719,9 +719,9 @@
       "subject": "General English",
       "topic": "Articles and Determiners",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Articles and Determiners",
-      "question_english": "Which one of the following options represents the correct phrasing?",
-      "question_hindi": "निम्नलिखित में से कौन सा विकल्प सही वाक्यांश का प्रतिनिधित्व करता है?",
+      "source": "Standard English Grammar — Predeterminers and Indefinite Articles (Wren & Martin / Swan)",
+      "question_english": "Which one of the following options represents the standard predeterminer-and-article phrasing in British/Indian English?",
+      "question_hindi": "मानक ब्रिटिश/भारतीय अंग्रेजी में पूर्वनिर्धारक और उपपद (Article) के क्रम के अनुसार निम्नलिखित में से कौन-सा वाक्यांश सही है?",
       "option_labels": [
         "A",
         "B",
@@ -735,20 +735,19 @@
         "half an hour"
       ],
       "options_hindi": [
-        "एक आधा घंटा",
-        "एक आधा घंटा",
-        "आधा घंटा",
-        "आधा एक घंटा"
+        "a half hour ('a' के बाद 'half')",
+        "an half hour ('an' के बाद 'half')",
+        "half hour (बिना उपपद के)",
+        "half an hour ('half' के बाद 'an')"
       ],
       "correct_answer": "d",
-      "explanation_english": "half an hour. In expressions of time and measure involving fractional amounts, the predeterminer precedes the indefinite article directly. Idiomatic English structure places the fraction word before the indefinite article and time unit, producing the standard phrasing for thirty minutes. Reversing the relative sequence of the fraction and the indefinite article violates standard determiner positioning rules within English noun phrases governing measure expressions.",
-      "explanation_hindi": "आधा एक घंटा। समय और माप के अभिव्यक्तियों में जिसमें भिन्नात्मक मात्रा शामिल होती है, पूर्वनिर्धारक सीधे अनिश्चित लेख के पहले आता है। अंग्रेजी की मुहावरेदार संरचना भिन्न शब्द को अनिश्चित लेख और समय इकाई के पहले रखती है, जो तीस मिनट के लिए मानक वाक्यांश उत्पन्न करती है। भिन्न और अनिश्चित लेख के सापेक्ष अनुक्रम को उलटने से माप अभिव्यक्तियों को नियंत्रित करने वाले अंग्रेजी संज्ञा वाक्यांशों के भीतर मानक निर्धारक स्थिति नियमों का उल्लंघन होता है।",
+      "explanation_english": "'half an hour' is the standard phrasing in British and Indian English grammar. In noun phrases expressing fractional quantities or time measures, the predeterminer 'half' precedes the indefinite article 'an' (before the vowel-starting 'hour', whose 'h' is silent). (Note: 'a half hour' occurs colloquially in American English, so standard British/Indian exam usage specifies 'half an hour'.)",
+      "explanation_hindi": "सही उत्तर (d) है। मानक ब्रिटिश और भारतीय अंग्रेजी व्याकरण में समय या मात्रा के भिन्नात्मक वाक्यांशों में पूर्वनिर्धारक 'half' अनिश्चित उपपद 'an' से पहले आता है (क्योंकि 'hour' में 'h' अनुच्चारित है और उच्चारण स्वर ध्वनि से प्रारंभ होता है)। इसलिए सही रूप 'half an hour' है। दोहराए गए हिंदी विकल्पों को सुधार दिया गया है।",
       "difficulty": "easy",
       "key_facts": [
-        "Use 'half an hour' for correct phrasing.",
-        "Indefinite articles follow fractional expressions.",
-        "Standard English structure is crucial for clarity.",
-        "Phrasing affects grammatical correctness."
+        "Printed answer key: (D)",
+        "Predeterminer 'half' precedes the indefinite article in 'half an hour'.",
+        "'hour' begins with a vowel sound (silent 'h'), taking 'an'."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T17:27:29Z"

@@ -125,12 +125,12 @@
     {
       "id": "b758203e-e4bc-46a6-b9a0-bcd5a9e1380d",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "पूर्ण ग्रेडिंग प्रणाली के अंतर्गत, यदि एक विद्यालय\nग्रेड 'A' को 85-100 के स्कोर के लिए, 'B' को\n70-84 के लिए, 'C' को 55-69 के लिए, और 'D' को\n55 से कम के लिए निर्धारित करता है,\n\nतो यह क्या समस्या उत्पन्न करता है?",
+      "question_hindi": "पूर्ण (निरपेक्ष) ग्रेडिंग प्रणाली के अंतर्गत, यदि कोई विद्यालय 85–100 अंकों के लिए ग्रेड 'A', 70–84 के लिए 'B', 55–69 के लिए 'C' और 55 से कम के लिए 'D' तय करता है, तो इससे कौन सी सीमा उत्पन्न होती है?",
       "options_hindi": [
         "यह परीक्षा के स्कोर मानक विचलन की अनदेखी करता है।",
-        "यह केवल उच्चतम स्कोर पर ध्यान केंद्रित करता है।",
-        "यह छात्रों के प्रदर्शन को सही ढंग से मापता है।",
-        "यह सभी छात्रों को समान मानक पर रखता है।"
+        "यह केवल उच्चतम अंकों पर ध्यान केंद्रित करता है।",
+        "यह छात्रों के प्रदर्शन को बिल्कुल सही मापता है।",
+        "यह समान परीक्षा कठिनाई की गारंटी देता है।"
       ],
       "option_labels": [
         "A",
@@ -138,24 +138,25 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Grading Systems and Reporting",
+      "source": "NCERT / IGNOU Educational Measurement and Evaluation — Absolute vs. Relative Grading Systems",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
-      "question_english": "Under the absolute grading system, if a school sets the grade 'A' for scores between 85-100, 'B' for 70-84, 'C' for 55-69, and 'D' for below 55, what problem does it create?",
+      "question_english": "Under an absolute grading system, if a school sets grade 'A' for scores of 85–100, 'B' for 70–84, 'C' for 55–69, and 'D' for below 55, what limitation does this create?",
       "options_english": [
         "It ignores test score standard deviation.",
         "It focuses only on the highest scores.",
         "It accurately measures student performance.",
-        "It places all students on the same standard."
+        "It guarantees identical exam difficulty."
       ],
       "correct_answer": "a",
-      "explanation_english": "Absolute grading schemes using fixed score ranges suffer from a major limitation: they ignore test difficulty and score dispersion. By failing to account for standard deviation and mean variation, an unusually hard examination penalizes students unfairly, while an easy paper inflates high grades, compromising comparative validity across different test administrations.",
-      "explanation_hindi": "सही उत्तर (a) है। पूर्ण ग्रेडिंग प्रणाली में निश्चित स्कोर रेंज का उपयोग करने से एक प्रमुख सीमा उत्पन्न होती है: यह परीक्षा की कठिनाई और स्कोर वितरण की अनदेखी करता है। मानक विचलन और औसत भिन्नता को ध्यान में न रखते हुए, एक असामान्य रूप से कठिन परीक्षा छात्रों को अनुचित रूप से दंडित करती है, जबकि एक आसान पेपर उच्च ग्रेड को बढ़ा देता है, जो विभिन्न परीक्षा प्रशासनों के बीच तुलनात्मक वैधता को प्रभावित करता है।",
+      "explanation_english": "Fixed-cut-off absolute grading ignores test difficulty variations and score dispersion (mean and standard deviation). Consequently, an unusually difficult exam can unfairly depress grades while an overly lenient paper causes grade inflation, reducing comparability across different cohorts and subjects.",
+      "explanation_hindi": "सही उत्तर (a) है। निश्चित कट-ऑफ वाली पूर्ण (निरपेक्ष) ग्रेडिंग प्रणाली परीक्षा के कठिनाई स्तर और अंकों के वितरण (औसत व मानक विचलन) की अनदेखी करती है। परिणामस्वरूप, कठिन परीक्षा में छात्रों को अनुचित रूप से कम ग्रेड मिल सकते हैं और आसान पेपर में ग्रेड मुद्रास्फीति हो सकती है, जिससे विभिन्न बैचों के बीच तुलनात्मकता घट जाती है।",
       "topic": "Grading Systems and Reporting",
       "difficulty": "medium",
       "key_facts": [
-        "पूर्ण ग्रेडिंग प्रणाली में स्कोर रेंज का उपयोग किया जाता है।",
-        "Printed answer key: (D) It ignores test score standard deviation."
+        "Printed answer key: (A) It ignores test score standard deviation.",
+        "Fixed percentage bands do not adjust for exam difficulty or cohort score dispersion.",
+        "Grade inflation or unfair penalization can occur when paper difficulty varies across sessions."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

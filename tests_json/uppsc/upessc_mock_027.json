@@ -3472,9 +3472,9 @@
       "subject": "General English",
       "topic": "Active and Passive Voice",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Active and Passive Voice",
-      "question_english": "Which one of the following is the correct passive voice equivalent of: “The police had caught the burglar before he could escape.”?",
-      "question_hindi": "निम्नलिखित में से कौन सा सही निष्क्रिय स्वरूप है: “पुलिस ने चोर को पकड़ लिया था इससे पहले कि वह भाग सके।”?",
+      "source": "Wren & Martin, High School English Grammar & Composition (Active and Passive Voice)",
+      "question_english": "Which one of the following is the correct passive voice equivalent of: \"The police had caught the burglar before he could escape.\"?",
+      "question_hindi": "निम्नलिखित में से \"The police had caught the burglar before he could escape.\" का सही कर्मवाच्य रूप कौन-सा है?",
       "option_labels": [
         "A",
         "B",
@@ -3488,18 +3488,19 @@
         "The burglar has currently been caught by the police before he could escape."
       ],
       "options_hindi": [
-        "चोर को पुलिस द्वारा पकड़ा गया था इससे पहले कि वह भाग सके।",
-        "चोर को पुलिस द्वारा पकड़ा गया था इससे पहले कि वह भाग सके।",
-        "चोर को पुलिस द्वारा पकड़ा जा रहा था इससे पहले कि वह भाग सके।",
-        "चोर को पुलिस द्वारा वर्तमान में पकड़ा गया है इससे पहले कि वह भाग सके।"
+        "चोर के भाग सकने से पहले पुलिस द्वारा उसे पकड़ा गया (was caught)।",
+        "चोर के भाग सकने से पहले पुलिस द्वारा उसे पकड़ा जा चुका था (had been caught)।",
+        "चोर के भाग सकने से पहले पुलिस द्वारा उसे पकड़ा जा रहा था (was being caught)।",
+        "चोर के भाग सकने से पहले वर्तमान में पुलिस द्वारा उसे पकड़ा गया है (has currently been caught)।"
       ],
       "correct_answer": "b",
-      "explanation_english": "The correct passive voice equivalent is 'The burglar had been caught by the police before he could escape.' This option accurately reflects the past perfect tense used in the active voice. The other options either misrepresent the tense or do not convey the same meaning.",
-      "explanation_hindi": "सही निष्क्रिय स्वरूप है 'चोर को पुलिस द्वारा पकड़ा गया था इससे पहले कि वह भाग सके।' यह विकल्प सक्रिय स्वरूप में प्रयुक्त अतीत पूर्ण काल को सही ढंग से दर्शाता है। अन्य विकल्प या तो काल को गलत तरीके से प्रस्तुत करते हैं या समान अर्थ नहीं व्यक्त करते।",
+      "explanation_english": "The active clause uses past perfect tense ('had caught'). Its passive transformation must keep the past perfect aspect: 'had been + past participle' ('had been caught'). Option (a) shifts to simple past, (c) to past continuous, and (d) to present perfect with an added adverb 'currently'. Therefore, option (b) is correct.",
+      "explanation_hindi": "सक्रिय उपवाक्य पूर्ण भूतकाल ('had caught') में है, अतः इसका कर्मवाच्य रूप 'had been + V3' ('had been caught') होगा। विकल्प (a) सामान्य भूतकाल, (c) अपूर्ण भूतकाल और (d) वर्तमान पूर्ण काल का प्रयोग करने के कारण गलत हैं। इसलिए सही उत्तर (b) है।",
       "difficulty": "medium",
       "key_facts": [
-        "Passive voice must maintain the same tense as the active voice.",
-        "Understanding tense is crucial for accurate voice conversion."
+        "Past perfect passive formula: Object + had been + V3 + by + agent.",
+        "Keep subordinate clause ('before he could escape') unchanged.",
+        "Printed answer key: (B)"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-30T05:40:29Z"

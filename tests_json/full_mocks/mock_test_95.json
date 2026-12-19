@@ -280,12 +280,12 @@
     {
       "id": "998b012c-a00e-453a-a010-b582eca87f81",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "34. मानव श्वसन के दौरान वायु द्वारा लिए गए मार्ग का सही क्रम चुनें:",
+      "question_hindi": "मानव श्वसन (अंतःश्वसन) के दौरान वायु द्वारा लिए गए मार्ग का सही क्रम चुनें:",
       "options_hindi": [
-        "नासिका → कंठ → गले → श्वासनली → ब्रोंकाई → अल्वेओली",
-        "नासिका → कंठ → गले → श्वासनली → ब्रोंकाई → अल्वेओली",
-        "नासिका → गले → श्वासनली → कंठ → ब्रोंकाई → अल्वेओली",
-        "नासिका → श्वासनली → गले → कंठ → अल्वेओली → ब्रोंकाई"
+        "नासिका → ग्रसनी → स्वरयंत्र → श्वासनली → ब्रोंकाई → अल्वेओली",
+        "नासिका → स्वरयंत्र → ग्रसनी → श्वासनली → ब्रोंकाई → अल्वेओली",
+        "नासिका → ग्रसनी → श्वासनली → स्वरयंत्र → ब्रोंकाई → अल्वेओली",
+        "नासिका → श्वासनली → ग्रसनी → स्वरयंत्र → अल्वेओली → ब्रोंकाई"
       ],
       "option_labels": [
         "A",
@@ -296,7 +296,7 @@
       "source": "AI-generated from supplied reference material; General Science Awareness",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "34. Select the correct sequence of the path taken by air during human inhalation:",
+      "question_english": "Select the correct sequence of the path taken by air during human inhalation:",
       "options_english": [
         "Nostrils → Pharynx → Larynx → Trachea → Bronchi → Alveoli",
         "Nostrils → Larynx → Pharynx → Trachea → Bronchi → Alveoli",
@@ -1363,9 +1363,9 @@
       "subject": "General English",
       "topic": "Narration Direct and Indirect Speech",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Narration Direct and Indirect Speech",
-      "question_english": "You are requested to submit the requisition form before five o’clock. When converting an imperative request containing explicit polite markers into the passive voice, the conventional polite word is replaced by a formal introductory clause. The passive structure converts the politeness marker into a second-person present passive formula expressing a formal request, which is then directly followed by a full infinitive verb phrase that preserves the original predicate and temporal restrictions.",
-      "question_hindi": "आपसे अनुरोध किया जाता है कि आप पांच बजे से पहले अनुरोध पत्र प्रस्तुत करें। जब एक आदेशात्मक अनुरोध जिसमें स्पष्ट विनम्रता के संकेत होते हैं, को निष्क्रिय वाक्य में परिवर्तित किया जाता है, तो पारंपरिक विनम्रता का शब्द एक औपचारिक प्रारंभिक खंड से बदल दिया जाता है। निष्क्रिय संरचना विनम्रता के संकेत को एक दूसरे व्यक्ति के वर्तमान निष्क्रिय सूत्र में बदल देती है जो एक औपचारिक अनुरोध व्यक्त करता है, जिसे फिर एक पूर्ण अनंत क्रिया वाक्यांश द्वारा सीधे अनुसरण किया जाता है जो मूल कथन और काल संबंधों को बनाए रखता है।",
+      "source": "Wren & Martin — High School English Grammar & Composition (Direct and Indirect Speech)",
+      "question_english": "Choose the correct indirect speech form of the sentence: The candidate said to the interviewer, \"Please grant me another opportunity.\"",
+      "question_hindi": "निम्नलिखित वाक्य का सही अप्रत्यक्ष कथन (Indirect Speech) चुनिए: The candidate said to the interviewer, \"Please grant me another opportunity.\"",
       "option_labels": [
         "A",
         "B",
@@ -1374,25 +1374,24 @@
       ],
       "options_english": [
         "The candidate requested the interviewer to grant him another opportunity.",
-        "The interviewer was requested by the candidate to grant him another opportunity.",
-        "The candidate asked the interviewer to grant him another opportunity.",
-        "The interviewer was asked by the candidate to grant him another opportunity."
+        "The candidate requested to the interviewer to grant him another opportunity.",
+        "The candidate requested the interviewer that grant him another opportunity.",
+        "The candidate requested the interviewer to grant me another opportunity."
       ],
       "options_hindi": [
-        "उम्मीदवार ने साक्षात्कारकर्ता से उसे एक और अवसर देने का अनुरोध किया।",
-        "उम्मीदवार द्वारा साक्षात्कारकर्ता से उसे एक और अवसर देने का अनुरोध किया गया।",
-        "उम्मीदवार ने साक्षात्कारकर्ता से उसे एक और अवसर देने के लिए कहा।",
-        "उम्मीदवार द्वारा साक्षात्कारकर्ता से उसे एक और अवसर देने के लिए कहा गया।"
+        "The candidate requested the interviewer to grant him another opportunity.",
+        "The candidate requested to the interviewer to grant him another opportunity.",
+        "The candidate requested the interviewer that grant him another opportunity.",
+        "The candidate requested the interviewer to grant me another opportunity."
       ],
-      "correct_answer": "d",
-      "explanation_english": "The candidate requested the interviewer to grant him another opportunity. In reporting imperative requests, politeness markers such as ‘please’ are removed, and the reporting verb is changed to ‘requested’. The verb ‘request’ is transitive and takes a direct object without requiring a preposition like ‘to’. The reported action is expressed through a to-infinitive clause, while first-person pronouns are changed to third-person pronouns to reflect the original speaker correctly.",
-      "explanation_hindi": "उम्मीदवार ने साक्षात्कारकर्ता से उसे एक और अवसर देने का अनुरोध किया। आदेशात्मक अनुरोधों की रिपोर्ट करते समय, विनम्रता के संकेत जैसे 'कृपया' हटा दिए जाते हैं, और रिपोर्टिंग क्रिया को 'requested' में बदल दिया जाता है। 'request' क्रिया पारगम्य है और यह प्रत्यक्ष वस्तु लेती है बिना 'to' जैसे पूर्वसर्ग की आवश्यकता के। रिपोर्ट की गई क्रिया को 'to-infinitive' खंड के माध्यम से व्यक्त किया जाता है, जबकि पहले व्यक्ति के सर्वनामों को तीसरे व्यक्ति के सर्वनामों में बदल दिया जाता है ताकि मूल वक्ता को सही ढंग से दर्शाया जा सके।",
+      "correct_answer": "a",
+      "explanation_english": "In converting an imperative request into indirect speech, the polite marker 'please' is dropped and the reporting verb 'said to' changes to 'requested'. Because 'request' is a transitive verb, it takes the object ('the interviewer') directly without 'to'. The imperative verb takes a to-infinitive ('to grant'), and the first-person pronoun 'me' shifts to third-person 'him' to match the subject 'The candidate'.",
+      "explanation_hindi": "सही उत्तर (a) है। आदेशात्मक अनुरोध (imperative request) को अप्रत्यक्ष कथन (indirect speech) में बदलते समय 'please' हटा दिया जाता है और 'said to' को 'requested' में बदल दिया जाता है। 'request' एक सकर्मक क्रिया (transitive verb) है, इसलिए इसके बाद 'to' पूर्वसर्ग नहीं लगता। मूल क्रिया को to-infinitive ('to grant') के रूप में रखा जाता है और सर्वनाम 'me' कर्ता 'The candidate' के अनुसार 'him' में बदल जाता है।",
       "difficulty": "medium",
       "key_facts": [
-        "Politeness markers are often omitted in reported speech.",
-        "The verb 'request' does not require a preposition for its object.",
-        "Imperative requests can be transformed into passive voice.",
-        "Maintaining the original speaker's perspective is essential."
+        "Polite marker 'please' is omitted when 'requested' is used as the reporting verb.",
+        "The transitive verb 'request' takes a direct object without 'to'.",
+        "Printed answer key: (A) The candidate requested the interviewer to grant him another opportunity."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-30T05:42:20Z"
@@ -2350,10 +2349,10 @@
         "presented a detailed statistical report findings to the director"
       ],
       "options_hindi": [
-        "एक रिपोर्ट प्रस्तुत की जिसमें विस्तृत सांख्यिकीय निष्कर्ष शामिल थे निदेशक को",
-        "निदेशक को एक रिपोर्ट प्रस्तुत की, जिसमें विस्तृत सांख्यिकीय निष्कर्ष शामिल थे",
-        "निदेशक को एक रिपोर्ट प्रस्तुत की जिसमें विस्तृत सांख्यिकीय निष्कर्ष शामिल थे",
-        "एक विस्तृत सांख्यिकीय रिपोर्ट प्रस्तुत की निदेशक को"
+        "presented a report which contained detailed statistical findings to the director",
+        "presented to the director a report, containing detailed statistical findings",
+        "presented to the director a report which contained detailed statistical findings",
+        "presented a detailed statistical report findings to the director"
       ],
       "correct_answer": "c",
       "explanation_english": "The correct option is 'presented to the director a report which contained detailed statistical findings'. Relative clauses must be placed immediately adjacent to the noun they modify to prevent misplaced modifier errors. In the original phrasing, placing 'which' after 'director' incorrectly suggests the director contained statistical findings. Rearranging the clause so that 'a report' directly precedes 'which contained detailed statistical findings' clarifies that the relative clause modifies the report, ensuring logical sense and correct syntax.",
@@ -2758,12 +2757,12 @@
     {
       "id": "b9a823e1-f083-48e7-819a-dc768b56f293",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "एक अधिकारी को एक ऐसे स्थान पर स्थानांतरित किया गया है जो 15 किलोमीटर की दूरी पर है, और वे अपने निवास को नहीं बदलते हैं। Composite Transfer Grant (CTG) के लिए क्या हकदार हैं?",
+      "question_hindi": "एक अधिकारी को 15 किलोमीटर की दूरी पर स्थित स्थान पर स्थानांतरित किया गया है, और वे अपना निवास स्थान नहीं बदलते हैं। समग्र स्थानांतरण अनुदान (Composite Transfer Grant - CTG) की पात्रता क्या है?",
       "options_hindi": [
-        "कोई CTG नहीं",
-        "पूर्ण CTG",
-        "आंशिक CTG",
-        "अन्य भत्ते"
+        "कोई CTG देय नहीं है",
+        "पूर्ण CTG दिया जाता है",
+        "आधा CTG दिया जाता है",
+        "एक-तिहाई CTG देय है"
       ],
       "option_labels": [
         "A",
@@ -2771,26 +2770,25 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Travelling Allowance TA Rules",
+      "source": "Supplementary Rule (SR) 116 & Ministry of Finance (DoE) OM dated 13.07.2017 (7th CPC Travelling Allowance Rules)",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
       "question_english": "An official is transferred to a station located at a distance of 15 kilometres, and they do NOT change their residence. What is the entitlement for Composite Transfer Grant (CTG)?",
       "options_english": [
-        "Nil CTG",
-        "Full CTG",
-        "Partial CTG",
-        "Other allowances"
+        "No CTG is admissible",
+        "Full CTG is provided",
+        "Half CTG is provided",
+        "One-third of the CTG"
       ],
       "correct_answer": "a",
-      "explanation_english": "Composite Transfer Grant requires either a station distance exceeding twenty kilometres or an actual change of residence for shorter transfers. When an official is transferred within fifteen kilometres and does not shift residence, no Composite Transfer Grant is admissible under Central Civil Services transfer travel rules.",
-      "explanation_hindi": "सही उत्तर (a) है। Composite Transfer Grant के लिए आवश्यक है कि या तो स्थानांतरण की दूरी बीस किलोमीटर से अधिक हो या छोटे स्थानांतरण के लिए निवास का वास्तविक परिवर्तन हो। जब एक अधिकारी पंद्रह किलोमीटर के भीतर स्थानांतरित होता है और निवास नहीं बदलता है, तो केंद्रीय सिविल सेवा स्थानांतरण यात्रा नियमों के तहत कोई Composite Transfer Grant स्वीकार्य नहीं है।",
+      "explanation_english": "Under SR 116 and Ministry of Finance (Department of Expenditure) TA rules (7th CPC OM dated 13 July 2017), Composite Transfer Grant (CTG) for transfers within the same station or to a station not exceeding 20 kilometres is admissible (at one-third rate) only when a change of residence is actually involved. If an official is transferred 15 kilometres away and does not change residence, no CTG is admissible.",
+      "explanation_hindi": "सही उत्तर (a) है। SR 116 और वित्त मंत्रालय (व्यय विभाग) के यात्रा भत्ता नियमों (7वें वेतन आयोग का कार्यालय ज्ञापन, दिनांक 13 जुलाई 2017) के अनुसार, एक ही स्टेशन पर या 20 किलोमीटर तक की दूरी वाले स्थानांतरण के लिए एक-तिहाई समग्र स्थानांतरण अनुदान (CTG) तभी देय होता है जब निवास का वास्तविक परिवर्तन हो। चूँकि अधिकारी 15 किमी दूर स्थानांतरित हुए हैं और निवास नहीं बदलते हैं, इसलिए कोई CTG देय नहीं है।",
       "topic": "Travelling Allowance TA Rules",
       "difficulty": "medium",
       "key_facts": [
-        "Composite Transfer Grant के लिए 20 किलोमीटर की दूरी आवश्यक है।",
-        "निवास परिवर्तन की आवश्यकता होती है।",
-        "केंद्रीय सिविल सेवा स्थानांतरण यात्रा नियमों के तहत नियम।",
-        "Printed answer key: (c) Nil CTG"
+        "No CTG is admissible for transfers up to 20 km without a change of residence.",
+        "One-third CTG applies for transfers up to 20 km if residence is actually changed.",
+        "Printed answer key: (A) No CTG is admissible"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

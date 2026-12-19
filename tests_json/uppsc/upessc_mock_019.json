@@ -3352,23 +3352,29 @@
         "C",
         "D"
       ],
-      "question_english": "दिए गए वाक्य में किस प्रकार के विराम चिह्नों का उपयोग किया जाएगा, उनकी पहचान कीजिए।\nवह कौन सी पुस्तक है जो आपको बहुत पसंद है",
-      "question_hindi": "दिए गए वाक्य में किस प्रकार के विराम चिह्नों का उपयोग किया जाएगा, उनकी पहचान कीजिए।\nवह कौन सी पुस्तक है जो आपको बहुत पसंद है",
+      "question_english": "Identify the punctuation marks appropriately used in the Hindi sentence: \"वह कौन-सी पुस्तक है जो आपको बहुत पसंद है\"",
+      "question_hindi": "दिए गए वाक्य में उपयुक्त विराम चिह्नों का चयन कीजिए: \"वह कौन-सी पुस्तक है जो आपको बहुत पसंद है\"",
       "options_english": [
-        ", और ।",
-        "; और ।",
-        "\" \" और ।",
-        ":- और ?"
+        "Comma (,) and full stop (।)",
+        "Semicolon (;) and full stop (।)",
+        "Quotation marks and full stop (।)",
+        "Hyphen (-) and question mark (?)"
       ],
       "options_hindi": [
-        ", और ।",
-        "; और ।",
-        "\" \" और ।",
-        ":- और ?"
+        "अल्प विराम (,) और पूर्ण विराम (।)",
+        "अर्ध विराम (;) और पूर्ण विराम (।)",
+        "उद्धरण चिह्न (\" \") और पूर्ण विराम (।)",
+        "योजक चिह्न (-) और प्रश्नवाचक चिह्न (?)"
       ],
       "correct_answer": "d",
-      "explanation_english": "The sentence requires a colon and a question mark to indicate a question.",
-      "explanation_hindi": "इस वाक्य में प्रश्न पूछने के लिए :- और ? का प्रयोग किया जाएगा।"
+      "explanation_english": "The phrase 'कौन-सी' in standard Hindi takes a hyphen (योजक चिह्न, -) between the interrogative pronoun and the comparative particle 'सी', and because the sentence asks a direct question, it concludes with a question mark (प्रश्नवाचक चिह्न, ?). The original item erroneously listed a colon-dash (:-) instead of a hyphen. Therefore, option (d) is correct.",
+      "explanation_hindi": "मानक हिंदी व्याकरण के अनुसार तुलनावाचक अव्यय 'सी' से पहले 'कौन-सी' में योजक चिह्न (-) लगाया जाता है और प्रत्यक्ष प्रश्नवाचक वाक्य के अंत में प्रश्नवाचक चिह्न (?) आता है (मूल प्रश्न में :- विवरण चिह्न अशुद्ध था)। अतः शुद्ध रूप \"वह कौन-सी पुस्तक है जो आपको बहुत पसंद है?\" होगा। इसलिए सही उत्तर (d) है।",
+      "key_facts": [
+        "In standard Hindi, 'सा/सी/से' takes a hyphen (योजक चिह्न -), e.g., कौन-सी.",
+        "Direct interrogative sentences end with a question mark (?).",
+        "Printed answer key: (D)"
+      ],
+      "source": "Central Hindi Directorate (CHD), Devanagari Lipi tatha Hindi Vartani ka Manakikaran; Kamta Prasad Guru"
     },
     {
       "id": "upessc_m19_q108",

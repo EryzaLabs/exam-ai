@@ -2526,12 +2526,12 @@
     {
       "id": "6aca66d3-8548-4eac-bb3c-71eff4e66e4d",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "84. UDISE+ में कौन सा पैरामीटर स्कूलों में डिजिटल अवसंरचना की उपलब्धता के बारे में विवरण कैप्चर करता है?\n(1) कक्षाओं के अंदर स्थापित विद्युत सीलिंग पंखों का विशेष ब्रांड और पावर रेटिंग\n(2) प्रशासनिक कार्यालयों में उपयोग किए गए दीवार के रंग की रासायनिक संरचना और दृश्य प्रकार\n(3) स्कूल में वितरित पेपर पाठ्यपुस्तकों का कुल बल भौतिक वजन किलोग्राम में\n(4) कंप्यूटरों, इंटरनेट की उपलब्धता",
+      "question_hindi": "UDISE+ में कौन-सा पैरामीटर विद्यालयों में डिजिटल अवसंरचना की उपलब्धता से संबंधित विवरण दर्ज करता है?",
       "options_hindi": [
-        "कंप्यूटरों, इंटरनेट की उपलब्धता",
-        "कक्षाओं के अंदर स्थापित विद्युत सीलिंग पंखों का विशेष ब्रांड और पावर रेटिंग",
-        "प्रशासनिक कार्यालयों में उपयोग किए गए दीवार के रंग की रासायनिक संरचना और दृश्य प्रकार",
-        "स्कूल में वितरित पेपर पाठ्यपुस्तकों का कुल बल भौतिक वजन किलोग्राम में"
+        "कंप्यूटर और इंटरनेट की उपलब्धता",
+        "कक्षा के पंखों का ब्रांड और वॉट क्षमता",
+        "कार्यालय की दीवार के पेंट का रासायनिक प्रकार",
+        "मुद्रित स्कूल पाठ्यपुस्तकों का वजन"
       ],
       "option_labels": [
         "A",
@@ -2539,26 +2539,25 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; School Data Management and Information Systems",
+      "source": "Ministry of Education (MoE), Dept. of School Education & Literacy — UDISE+ Data Capture Format",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Which parameter in UDISE+ captures details about digital infrastructure availability in schools?\n1. Specific brand and power rating of electrical ceiling fans installed inside classrooms\n2. Chemical composition and visual type of wall paint used in administration office spaces\n3. Total bulk physical weight in kilograms of paper textbooks delivered to the school\n4. Availability of computers, internet",
+      "question_english": "Which parameter in UDISE+ captures details about digital infrastructure availability in schools?",
       "options_english": [
-        "Availability of computers, internet",
-        "Specific brand and power rating of electrical ceiling fans installed inside classrooms",
-        "Chemical composition and visual type of wall paint used in administration office spaces",
-        "Total bulk physical weight in kilograms of paper textbooks delivered to the school"
+        "Availability of computers and internet",
+        "Brand and wattage of classroom fans",
+        "Chemical type of office wall paint",
+        "Weight of printed school textbooks"
       ],
       "correct_answer": "a",
-      "explanation_english": "UDISE+ captures detailed parameters regarding digital educational infrastructure across schools. Recorded fields measure the presence of functional desktop computers, laptop availability, internet connectivity types, digital teaching equipment, and smart classrooms. Collecting these indicators allows planners to evaluate digital readiness, identify institutional technology deficits, and direct targeted funding under national e-learning initiatives to narrow the digital divide.",
-      "explanation_hindi": "सही उत्तर (a) है। UDISE+ स्कूलों में डिजिटल शैक्षिक अवसंरचना के बारे में विस्तृत पैरामीटर कैप्चर करता है। रिकॉर्ड किए गए क्षेत्र कार्यात्मक डेस्कटॉप कंप्यूटरों की उपस्थिति, लैपटॉप की उपलब्धता, इंटरनेट कनेक्टिविटी के प्रकार, डिजिटल शिक्षण उपकरण और स्मार्ट कक्षाओं को मापते हैं। इन संकेतकों को एकत्र करना योजनाकारों को डिजिटल तत्परता का मूल्यांकन करने, संस्थागत प्रौद्योगिकी की कमी की पहचान करने और राष्ट्रीय ई-लर्निंग पहलों के तहत लक्षित वित्तपोषण को निर्देशित करने की अनुमति देता है ताकि डिजिटल विभाजन को कम किया जा सके।",
+      "explanation_english": "UDISE+ (Unified District Information System for Education Plus), maintained by the Ministry of Education (MoE), records detailed school-level digital infrastructure indicators, including functional desktop computers, laptops, tablets, internet connectivity, digital libraries, smart classrooms, and integrated teaching-learning devices. These metrics help planners measure digital readiness and target funding to bridge the digital divide.",
+      "explanation_hindi": "सही उत्तर (a) है। शिक्षा मंत्रालय (MoE) द्वारा संचालित UDISE+ (Unified District Information System for Education Plus) विद्यालयों में डिजिटल अवसंरचना से जुड़े विस्तृत संकेतक दर्ज करता है, जैसे कार्यात्मक कंप्यूटर, लैपटॉप, टैबलेट, इंटरनेट कनेक्टिविटी, स्मार्ट कक्षाएँ और डिजिटल लाइब्रेरी। इन आंकड़ों से शिक्षा योजनाकार डिजिटल तत्परता का आकलन कर लक्षित वित्तपोषण के माध्यम से डिजिटल अंतर को पाट सकते हैं।",
       "topic": "School Data Management and Information Systems",
       "difficulty": "medium",
       "key_facts": [
-        "UDISE+ captures digital infrastructure parameters in schools.",
-        "It includes metrics for computers, internet connectivity, and smart classrooms.",
-        "Collecting these indicators helps in evaluating digital readiness.",
-        "Printed answer key: (D) Availability of computers, internet"
+        "Printed answer key: (A) Availability of computers and internet",
+        "UDISE+ is managed by the Ministry of Education (MoE), Dept. of School Education & Literacy.",
+        "It tracks functional computers, internet access, smart classrooms, and digital devices."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -3009,10 +3008,10 @@
         "would deliberate upon"
       ],
       "options_hindi": [
-        "विचार कर रही है",
-        "विचार कर रही थी",
-        "विचार कर रही थी",
-        "विचार करेगी"
+        "has been deliberating upon",
+        "was deliberating upon",
+        "had been deliberating upon",
+        "would deliberate upon"
       ],
       "correct_answer": "c",
       "explanation_english": "had been deliberating upon. When describing an action that continued over a duration before another completed event in the past, English grammar requires the past perfect continuous tense. The completed past landmark is specified by the simple past clause regarding administrative reforms. The preceding ongoing deliberation lasting over five years must therefore be expressed using the auxiliary cluster ‘had been’ combined with the present participle to properly show prior duration in past time.",

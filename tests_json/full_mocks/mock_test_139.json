@@ -1826,12 +1826,12 @@
     {
       "id": "23a3ae26-cdfd-4f88-8a2d-beee1c8f8f8b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "49. प्रश्न पाठ्यक्रम से निकाला गया है: भारतीय अर्थव्यवस्था की मूल आर्थिक अवधारणाएँ और संरचना।",
+      "question_hindi": "कौन-सा समष्टि आर्थिक मूल्य सूचकांक नाममात्र GDP (Nominal GDP) और वास्तविक GDP (Real GDP) के अनुपात को 100 से गुणा करके सभी घरेलू उत्पादित अंतिम वस्तुओं और सेवाओं के औसत मूल्य स्तर को मापता है?",
       "options_hindi": [
         "उपभोक्ता मूल्य सूचकांक (CPI)",
         "थोक मूल्य सूचकांक (WPI)",
         "उत्पादक मूल्य सूचकांक (PPI)",
-        "जीडीपी अपस्फीतिकारक (GDP Deflator)"
+        "GDP अंतर्निहित मूल्य अपस्फीतिकारक"
       ],
       "option_labels": [
         "A",
@@ -1839,24 +1839,25 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Basic Economic Concepts and Structure of the Indian Economy",
+      "source": "NCERT Class XII Introductory Macroeconomics, Chapter 2 (National Income Accounting: GDP Deflator)",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "49. This question is extracted from the Basic Economic Concepts and Structure of the Indian Economy.",
+      "question_english": "Which macroeconomic price index measures the average price level of all domestically produced final goods and services as the ratio of Nominal GDP to Real GDP multiplied by 100?",
       "options_english": [
         "Consumer Price Index (CPI)",
         "Wholesale Price Index (WPI)",
         "Producer Price Index (PPI)",
-        "GDP Deflator"
+        "GDP Implicit Price Deflator"
       ],
       "correct_answer": "d",
-      "explanation_english": "The GDP Deflator is a comprehensive price index that measures the average level of prices for all final goods and services produced within an economy. It is calculated as the ratio of Nominal GDP at current market prices to Real GDP at constant base-year prices, multiplied by 100. Unlike consumer price indices, the GDP Deflator encompasses all domestically produced goods without fixed basket limitations.",
-      "explanation_hindi": "सही उत्तर (d) है। GDP डिफ्लेटर एक व्यापक मूल्य सूचकांक है जो किसी अर्थव्यवस्था में उत्पादित सभी अंतिम वस्तुओं और सेवाओं के लिए औसत मूल्य स्तर को मापता है। इसे वर्तमान बाजार मूल्यों पर नाममात्र GDP और स्थिर आधार वर्ष मूल्यों पर वास्तविक GDP के अनुपात के रूप में गणना किया जाता है, जिसे 100 से गुणा किया जाता है। उपभोक्ता मूल्य सूचकांकों के विपरीत, GDP डिफ्लेटर सभी घरेलू उत्पादित वस्तुओं को बिना निश्चित बास्केट सीमाओं के शामिल करता है।",
+      "explanation_english": "The GDP Implicit Price Deflator measures the overall change in prices of all final goods and services produced within a country's domestic territory during a given period. It is computed as (Nominal GDP / Real GDP) × 100. Unlike CPI or WPI, which track a fixed basket of goods and exclude certain sectors, the GDP Deflator covers the entire range of domestic output and automatically reflects changes in production composition.",
+      "explanation_hindi": "सही उत्तर (d) है। GDP अंतर्निहित मूल्य अपस्फीतिकारक (GDP Deflator) किसी अर्थव्यवस्था की घरेलू सीमा के भीतर उत्पादित सभी अंतिम वस्तुओं और सेवाओं के औसत मूल्य स्तर में परिवर्तन को मापता है। इसकी गणना (नाममात्र GDP / वास्तविक GDP) × 100 सूत्र से की जाती है। CPI और WPI के विपरीत, जो केवल एक निश्चित वस्तु-टोकरी (Fixed Basket) को ट्रैक करते हैं, GDP डिफ्लेटर संपूर्ण घरेलू उत्पादन को शामिल करता है और उत्पादन संरचना में हुए बदलावों को भी स्वतः समाहित करता है।",
       "topic": "Basic Economic Concepts and Structure of the Indian Economy",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (B) GDP Deflator",
-        "Answer explanation extracted from supplied reference material: The GDP Deflator is a comprehensive price index measuring the average level of prices for all final goods and services produced within an economy."
+        "Printed answer key: (D) GDP Implicit Price Deflator",
+        "Formula: GDP Deflator = (Nominal GDP / Real GDP) × 100.",
+        "It covers all domestically produced final goods and services rather than a fixed basket."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

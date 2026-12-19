@@ -4268,8 +4268,8 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "In the given question, there is a sentence of which some parts have been jumbled up. Rearrange these parts which are labelled P, Q, R and S to produce the correct sentence . Choose the proper sequence. She has to P : it and she will call back later Q : know when she will be here R : this morning to let me S : talk to her father about",
-      "question_hindi": "In the given question, there is a sentence of which some parts have been jumbled up. Rearrange these parts which are labelled P, Q, R and S to produce the correct sentence . Choose the proper sequence. She has to P : it and she will call back later Q : know when she will be here R : this morning to let me S : talk to her father about",
+      "question_english": "In the given question, there is a sentence of which some parts have been jumbled up. Rearrange the parts labelled P, Q, R, and S to produce the correct sentence. Choose the proper sequence.\nShe has to\nP: it and she will call back later\nQ: know when she will be here\nR: this morning to let me\nS: talk to her father about",
+      "question_hindi": "दिए गए प्रश्न में एक वाक्य के कुछ भाग अव्यवस्थित क्रम में हैं। सही अर्थपूर्ण वाक्य बनाने के लिए P, Q, R और S भागों को सही क्रम में व्यवस्थित कीजिए।\nShe has to\nP: it and she will call back later\nQ: know when she will be here\nR: this morning to let me\nS: talk to her father about",
       "options_english": [
         "PRSQ",
         "SPRQ",
@@ -4283,11 +4283,11 @@
         "QRPS"
       ],
       "correct_answer": "b",
-      "explanation_english": "The proper sequence of the given parts of sentence, to produce the correct sentence, would be SPRQ. The sentence would be – she has to talk to her father about it and she will call back later this morning to let me know when she will be here. Hence, the correct answer is option (d).",
-      "explanation_hindi": "The proper sequence of the given parts of sentence, to produce the correct sentence, would be SPRQ. The sentence would be – she has to talk to her father about it and she will call back later this morning to let me know when she will be here. Hence, the correct answer is option (d).",
+      "explanation_english": "The proper sequence is SPRQ. Following 'She has to', part S ('talk to her father about') completes the verb phrase; P ('it and she will call back later') provides the object of 'about' and introduces the next clause; R ('this morning to let me') specifies time and leads into Q ('know when she will be here'). The full sentence reads: 'She has to talk to her father about it and she will call back later this morning to let me know when she will be here.' Hence, option (b) is correct.",
+      "explanation_hindi": "सही उत्तर (b) है। सही क्रम SPRQ है। 'She has to' के बाद S ('talk to her father about') क्रिया-वाक्यांश पूरा करता है, P ('it and she will call back later') उसका कर्म व अगला उपवाक्य जोड़ता है, R ('this morning to let me') समय बताता है और Q ('know when she will be here') वाक्य पूर्ण करता है। पूरा वाक्य है: 'She has to talk to her father about it and she will call back later this morning to let me know when she will be here.'",
       "topic": "English",
       "subject": "English",
-      "language": "en",
+      "language": "bilingual",
       "en": {
         "value": "In the given question, there is a sentence of which some parts have been jumbled up. Rearrange these parts which are labelled P, Q, R and S to produce the correct sentence . Choose the proper sequence. She has to P : it and she will call back later Q : know when she will be here R : this morning to let me S : talk to her father about",
         "options": [
@@ -4319,7 +4319,12 @@
             "TGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "Complete sentence: She has to talk to her father about it and she will call back later this morning to let me know when she will be here.",
+        "Printed answer key: (B) SPRQ"
+      ],
+      "source": "DSSSB TGT English — Sentence Rearrangement (Parajumbles); Standard English Syntax"
     },
     {
       "id": "tgt_english_q74",

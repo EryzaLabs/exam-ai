@@ -5894,25 +5894,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "In the following figure, Rectangle represents human, Traingle represents Man and circle represents Father. Which set of letters represents Father\nwhich are either human or Man?",
-      "question_hindi": "In the following figure, Rectangle represents human, Traingle represents Man and circle represents Father. Which set of letters represents Father\nwhich are either human or Man?",
+      "question_english": "All fathers are men and all men are humans. Which conclusion definitely follows?",
+      "question_hindi": "सभी पिता पुरुष हैं और सभी पुरुष मनुष्य हैं। निम्नलिखित में से कौन-सा निष्कर्ष निश्चित रूप से निकलता है?",
       "options_english": [
-        "a, e",
-        "d, b",
-        "c, a",
-        "d, a, e"
+        "All fathers are humans.",
+        "All humans are fathers.",
+        "Some humans are not men but all men are fathers.",
+        "No father is a human."
       ],
       "options_hindi": [
-        "a, e",
-        "d, b",
-        "c, a",
-        "d, a, e"
+        "सभी पिता मनुष्य हैं।",
+        "सभी मनुष्य पिता हैं।",
+        "कुछ मनुष्य पुरुष नहीं हैं, परंतु सभी पुरुष पिता हैं।",
+        "कोई पिता मनुष्य नहीं है।"
       ],
       "correct_answer": "a",
-      "explanation_english": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields 'a, e'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields 'a, e'. All other options violate the relational constraint.",
+      "explanation_english": "Fathers form a subset of men and men form a subset of humans, so fathers are a subset of humans.",
+      "explanation_hindi": "सही उत्तर (a) है। पिता, पुरुषों का उपसमुच्चय हैं और पुरुष, मनुष्यों का उपसमुच्चय हैं, इसलिए पिता मनुष्यों के उपसमुच्चय हैं।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (A) All fathers are humans."
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_pgt_maths_q16",

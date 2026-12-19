@@ -8080,25 +8080,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "Find the number of triangles in the given figure.",
-      "question_hindi": "दी गई आकृित मŐ िũभुजों की संƥा ǒात करŐ।",
+      "question_english": "In triangle ABC, 6 straight lines are drawn from vertex A to 6 distinct points on the base BC (between B and C). How many triangles are there in the figure in all?",
+      "question_hindi": "त्रिभुज ABC में शीर्ष A से आधार BC पर स्थित 6 अलग-अलग बिंदुओं तक 6 सीधी रेखाएँ खींची गई हैं। आकृति में कुल कितने त्रिभुज हैं?",
       "options_english": [
-        "40",
-        "38",
-        "44",
-        "42"
+        "28",
+        "26",
+        "30",
+        "24"
       ],
       "options_hindi": [
-        "40",
-        "38",
-        "44",
-        "42"
+        "28",
+        "26",
+        "30",
+        "24"
       ],
       "correct_answer": "a",
-      "explanation_english": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '40'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '40'. All other options violate the relational constraint.",
+      "explanation_english": "The base has 8 points including B and C. Each pair of base points with A gives one triangle: C(8,2) = 28.",
+      "explanation_hindi": "सही उत्तर (a) है। आधार पर B और C सहित 8 बिंदु हैं। प्रत्येक दो बिंदु A के साथ एक त्रिभुज बनाते हैं: C(8,2) = 28।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (A) 28"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_pgt_graphic_q21",

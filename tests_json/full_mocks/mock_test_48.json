@@ -708,7 +708,7 @@
     {
       "id": "5250961d-d1e8-438e-991e-2a6ea8844887",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "आरटीआई अधिनियम की धारा 8(3) के तहत,\nकुछ अपवादों के अधीन, किसी भी घटना,\nघटनाक्रम या मामले की जानकारी किसी भी\nव्यक्ति को प्रदान की जाएगी, बशर्ते कि घटना\nकितने वर्षों पहले हुई हो?",
+      "question_hindi": "सूचना का अधिकार (RTI) अधिनियम, 2005 की धारा 8(3) के अंतर्गत, निर्दिष्ट अपवादों के अधीन, किसी भी घटना, घटनाक्रम या मामले से संबंधित सूचना अनुरोध करने वाले किसी भी व्यक्ति को प्रदान की जाएगी, बशर्ते वह घटना अनुरोध की तिथि से कितने वर्ष पूर्व घटित हुई हो?",
       "options_hindi": [
         "20 वर्ष",
         "15 वर्ष",
@@ -721,10 +721,10 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Right to Information Act 2005",
+      "source": "Right to Information Act, 2005, Section 8(3) (extended to J&K post-2019)",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Under Section 8(3) of the RTI Act, subject to certain exceptions, information of any event, occurrence or matter shall be provided to any person making a request, provided the event occurred how many years before the date on which the request is made?",
+      "question_english": "Under Section 8(3) of the Right to Information (RTI) Act, 2005, subject to specified exceptions, information relating to any event, occurrence, or matter shall be provided to any person making a request if it occurred how many years before the date of the request?",
       "options_english": [
         "20 years",
         "15 years",
@@ -732,13 +732,14 @@
         "5 years"
       ],
       "correct_answer": "a",
-      "explanation_english": "Section 8(3) of the Right to Information Act contains a long-term disclosure mandate. Subject to specific exceptions regarding national security, parliamentary privilege, and cabinet papers, any information relating to an event, occurrence, or matter that took place twenty years prior to the request date must be made available to any requesting citizen. This provision promotes transparency and accountability in governance.",
-      "explanation_hindi": "सही उत्तर (a) है। आरटीआई अधिनियम की धारा 8(3) दीर्घकालिक खुलासे के लिए एक अनिवार्यता प्रदान करती है। राष्ट्रीय सुरक्षा, संसदीय विशेषाधिकार और कैबिनेट पत्रों से संबंधित विशिष्ट अपवादों के अधीन, किसी भी घटना, घटनाक्रम या मामले की जानकारी जो अनुरोध की तिथि से बीस वर्ष पहले हुई थी, किसी भी अनुरोध करने वाले नागरिक को उपलब्ध कराई जानी चाहिए। यह प्रावधान शासन में पारदर्शिता और जवाबदेही को बढ़ावा देता है।",
+      "explanation_english": "Section 8(3) of the Right to Information Act, 2005 (applicable across India, including Jammu and Kashmir post-2019) mandates that subject to the exemptions in clauses (a), (c), and (i) of Section 8(1)—covering sovereignty/security, parliamentary privilege, and Cabinet papers—any information relating to an occurrence, event, or matter that took place 20 years before the date of request shall be disclosed to the applicant. This balances confidentiality with long-term public transparency.",
+      "explanation_hindi": "सही उत्तर (a) है। सूचना का अधिकार अधिनियम, 2005 (2019 के पश्चात जम्मू और कश्मीर सहित संपूर्ण भारत में लागू) की धारा 8(3) यह अनिवार्य करती है कि धारा 8(1) के खंड (a), (c) और (i) के अपवादों (संप्रभुता/सुरक्षा, संसदीय विशेषाधिकार एवं कैबिनेट प्रपत्र) के अधीन, किसी भी ऐसी घटना या मामले की सूचना जो अनुरोध की तिथि से 20 वर्ष पूर्व घटित हुई हो, आवेदक को प्रदान की जाएगी।",
       "topic": "Right to Information Act 2005",
       "difficulty": "medium",
       "key_facts": [
-        "Section 8(3) mandates disclosure of information after 20 years.",
-        "Printed answer key: (C) 20 years"
+        "Printed answer key: (A) 20 years",
+        "Section 8(3) exceptions: clauses (a), (c), and (i) of Section 8(1) only.",
+        "RTI Act, 2005 extends to all of India including Jammu & Kashmir since 31 October 2019."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -1149,10 +1150,10 @@
         "Had the manager or his assistants been informed, the error would have been rectified."
       ],
       "options_hindi": [
-        "यदि प्रबंधक या उसके सहायक को सूचित किया गया होता, तो त्रुटि को सुधार लिया गया होता।",
-        "यदि प्रबंधक या उसके सहायक को सूचित किया जाता, तो त्रुटि को सुधार लिया गया होता।",
-        "यदि प्रबंधक या उसके सहायक को सूचित किया गया होता, तो त्रुटि को सुधार लिया गया होता।",
-        "यदि प्रबंधक या उसके सहायक को सूचित किया गया होता, तो त्रुटि को सुधार लिया गया होता।"
+        "Had the manager or his assistants was informed, the error would have been rectified.",
+        "Had the manager or his assistants is informed, the error would have been rectified.",
+        "Had the manager or his assistants has been informed, the error would have been rectified.",
+        "Had the manager or his assistants been informed, the error would have been rectified."
       ],
       "correct_answer": "d",
       "explanation_english": "Had the manager or his assistants been informed, the error would have been rectified. In an inverted conditional clause, the past perfect auxiliary verb had introduces the sentence and applies to a compound subject joined by or. When subjects are connected by or, agreement follows proximity, but the past perfect auxiliary had remains invariant for both singular and plural subjects. The past participle been completes the passive verb structure correctly. Therefore, option four represents the grammatically flawless inverted conditional sentence, excluding forms with inappropriate present or singular auxiliary verbs.",
@@ -1647,10 +1648,10 @@
         "Her father is a accountant in a firm."
       ],
       "options_hindi": [
-        "उसका पिता एक फर्म में लेखाकार है।",
-        "उसका पिता एक लेखाकार है।",
-        "उसका पिता एक फर्म में लेखाकार है।",
-        "उसका पिता एक लेखाकार है।"
+        "Her father is accountant in a firm.",
+        "Her father is an accountant in a firm.",
+        "Her father is the accountant in a firm.",
+        "Her father is a accountant in a firm."
       ],
       "correct_answer": "b",
       "explanation_english": "Her father is an accountant in a firm. When stating a person’s profession, job, or occupation in singular contexts, standard English usage mandates an indefinite article before the noun. Because the job title in this case begins with a phonetic vowel sound, the indefinite article that precedes vowel sounds must be used. Omitting the article entirely or selecting the consonant-preceding indefinite form violates basic English syntax governing singular countable professional designations.",

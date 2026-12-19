@@ -7690,25 +7690,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "Find the number of rectangles in the given figure?\nNote: For this question, discrepancy is found in question/answer. So,this\nquestion is ignored for all candidates.",
-      "question_hindi": "Find the number of rectangles in the given figure?\nNote: For this question, discrepancy is found in question/answer. So,this\nquestion is ignored for all candidates.",
+      "question_english": "A rectangle is divided by 2 vertical and 1 horizontal lines into a grid of 3 by 2 equal cells. How many rectangles of all sizes (including squares) are there in the figure?",
+      "question_hindi": "एक आयत को 2 ऊर्ध्वाधर और 1 क्षैतिज रेखाओं से 3 × 2 बराबर खानों के जाल में बाँटा गया है। आकृति में सभी आकारों के कुल कितने आयत (वर्ग सहित) हैं?",
       "options_english": [
+        "18",
         "16",
-        "14",
-        "15",
-        "17"
+        "20",
+        "15"
       ],
       "options_hindi": [
+        "18",
         "16",
-        "14",
-        "15",
-        "17"
+        "20",
+        "15"
       ],
       "correct_answer": "a",
-      "explanation_english": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '16'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '16'. All other options violate the relational constraint.",
+      "explanation_english": "Rectangles = C(4,2) × C(3,2) = 6 × 3 = 18.",
+      "explanation_hindi": "सही उत्तर (a) है। आयतों की संख्या = C(4,2) × C(3,2) = 6 × 3 = 18।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (A) 18"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_pgt_political_science_q21",

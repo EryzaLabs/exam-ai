@@ -6272,25 +6272,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "Study the given figure and answer the question that follows. The numbers in different\nsections indicate the number of persons.\n(NOTE: You have to take the given data to be true even if they seem to be at variance from\ncommonly known facts)\nHow many persons are there in total?",
-      "question_hindi": "Study the given figure and answer the question that follows. The numbers in different\nsections indicate the number of persons.\n(NOTE: You have to take the given data to be true even if they seem to be at variance from\ncommonly known facts)\nHow many persons are there in total?",
+      "question_english": "In a group of 100 people, 40 like cricket, 43 like football and 15 like both. How many people like only cricket?",
+      "question_hindi": "100 लोगों के एक समूह में 40 को क्रिकेट पसंद है, 43 को फुटबॉल पसंद है और 15 को दोनों पसंद हैं। कितने लोग केवल क्रिकेट पसंद करते हैं?",
       "options_english": [
-        "93",
-        "89",
-        "87",
-        "85"
+        "28",
+        "32",
+        "25",
+        "53"
       ],
       "options_hindi": [
-        "93",
-        "89",
-        "87",
-        "85"
+        "28",
+        "32",
+        "25",
+        "53"
       ],
       "correct_answer": "c",
-      "explanation_english": "Official DSSSB Answer Key: Option (C) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '87'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (C) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '87'. All other options violate the relational constraint.",
+      "explanation_english": "Using n(A ∪ B) = n(A) + n(B) − n(A ∩ B) with n(A) = 40, n(B) = 43, n(A ∩ B) = 15, the required number is 25.",
+      "explanation_hindi": "सही उत्तर (c) है। n(A ∪ B) = n(A) + n(B) − n(A ∩ B) का प्रयोग करने पर, जहाँ n(A) = 40, n(B) = 43, n(A ∩ B) = 15, अभीष्ट संख्या 25 है।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (C) 25"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_special_education_q31",

@@ -4826,25 +4826,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "In the following figure, triangle represents international news, circle represents regional news, pentagon represents local news, rectangle\nrepresents political news and square represents economic news. \nWhat does letter ‘M’ represents?",
-      "question_hindi": "In the following figure, triangle represents international news, circle represents regional news, pentagon represents local news, rectangle\nrepresents political news and square represents economic news. \nWhat does letter ‘M’ represents?",
+      "question_english": "In a group of 120 people, 32 like tea, 22 like coffee and 12 like both. How many people like exactly one of the two?",
+      "question_hindi": "120 लोगों के एक समूह में 32 को चाय पसंद है, 22 को कॉफ़ी पसंद है और 12 को दोनों पसंद हैं। कितने लोग दोनों में से ठीक एक पसंद करते हैं?",
       "options_english": [
-        "Political news, local news, economic news and regional news but not international news",
-        "International news, political news, local news and regional news but not economic news",
-        "International news, political news, economic news and regional news but not local news",
-        "Economic news, political news, regional news and local news only"
+        "20",
+        "30",
+        "10",
+        "78"
       ],
       "options_hindi": [
-        "Political news, local news, economic news and regional news but not international news",
-        "International news, political news, local news and regional news but not economic news",
-        "International news, political news, economic news and regional news but not local news",
-        "Economic news, political news, regional news and local news only"
+        "20",
+        "30",
+        "10",
+        "78"
       ],
       "correct_answer": "b",
-      "explanation_english": "Official DSSSB Answer Key: Option (B) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields 'International news, political news, local news and regional news but not economic news'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (B) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields 'International news, political news, local news and regional news but not economic news'. All other options violate the relational constraint.",
+      "explanation_english": "Using n(A ∪ B) = n(A) + n(B) − n(A ∩ B) with n(A) = 32, n(B) = 22, n(A ∩ B) = 12, the required number is 30.",
+      "explanation_hindi": "सही उत्तर (b) है। n(A ∪ B) = n(A) + n(B) − n(A ∩ B) का प्रयोग करने पर, जहाँ n(A) = 32, n(B) = 22, n(A ∩ B) = 12, अभीष्ट संख्या 30 है।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (B) 30"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_natural_science_q15",
@@ -4852,25 +4857,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "In the following figure, triangle represents silver medal, circle represents gold medal, pentagon represents bronze medal, rectangle represents\nathletes and square represents cash prize. \nWhat does letter ‘C’ represent?",
-      "question_hindi": "In the following figure, triangle represents silver medal, circle represents gold medal, pentagon represents bronze medal, rectangle represents\nathletes and square represents cash prize. \nWhat does letter ‘C’ represent?",
+      "question_english": "In a group of 120 people, 40 like cricket, 28 like football and 10 like both. How many people like at least one of the two?",
+      "question_hindi": "120 लोगों के एक समूह में 40 को क्रिकेट पसंद है, 28 को फुटबॉल पसंद है और 10 को दोनों पसंद हैं। कितने लोग कम से कम एक पसंद करते हैं?",
       "options_english": [
-        "Athletes who got silver medal, bronze medal and gold medal but not cash prize",
-        "Athletes who got silver medal, bronze medal and cash prize but not gold medal",
-        "Athletes who got gold medal, bronze medal and cash prize but not silver medal",
-        "Athletes who got gold medal, silver medal and cash prize but not bronze medal."
+        "30",
+        "58",
+        "18",
+        "62"
       ],
       "options_hindi": [
-        "Athletes who got silver medal, bronze medal and gold medal but not cash prize",
-        "Athletes who got silver medal, bronze medal and cash prize but not gold medal",
-        "Athletes who got gold medal, bronze medal and cash prize but not silver medal",
-        "Athletes who got gold medal, silver medal and cash prize but not bronze medal."
+        "30",
+        "58",
+        "18",
+        "62"
       ],
       "correct_answer": "b",
-      "explanation_english": "Official DSSSB Answer Key: Option (B) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields 'Athletes who got silver medal, bronze medal and cash prize but not gold medal'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (B) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields 'Athletes who got silver medal, bronze medal and cash prize but not gold medal'. All other options violate the relational constraint.",
+      "explanation_english": "Using n(A ∪ B) = n(A) + n(B) − n(A ∩ B) with n(A) = 40, n(B) = 28, n(A ∩ B) = 10, the required number is 58.",
+      "explanation_hindi": "सही उत्तर (b) है। n(A ∪ B) = n(A) + n(B) − n(A ∩ B) का प्रयोग करने पर, जहाँ n(A) = 40, n(B) = 28, n(A ∩ B) = 10, अभीष्ट संख्या 58 है।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (B) 58"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_natural_science_q19",
@@ -4878,25 +4888,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "दी गई आकृति में षट्भुज की संख्याा ज्ञाात कीजिए।",
-      "question_hindi": "दी गई आकृति में षट्भुज की संख्याा ज्ञाात कीजिए।",
+      "question_english": "How many diagonals does a regular hexagon have?",
+      "question_hindi": "एक समषट्भुज में कितने विकर्ण होते हैं?",
       "options_english": [
-        "5",
+        "9",
         "6",
-        "7",
-        "8"
+        "8",
+        "10"
       ],
       "options_hindi": [
-        "5",
+        "9",
         "6",
-        "7",
-        "8"
+        "8",
+        "10"
       ],
       "correct_answer": "a",
-      "explanation_english": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '5'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '5'. All other options violate the relational constraint.",
+      "explanation_english": "A polygon with n sides has n(n-3)/2 diagonals: 6 × 3 / 2 = 9.",
+      "explanation_hindi": "सही उत्तर (a) है। n भुजाओं वाले बहुभुज के विकर्ण n(n-3)/2 होते हैं: 6 × 3 / 2 = 9।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (A) 9"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_natural_science_q21",

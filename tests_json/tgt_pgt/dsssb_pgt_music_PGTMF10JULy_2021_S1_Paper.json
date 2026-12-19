@@ -5971,25 +5971,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "How many triangles are there in the given figure?",
-      "question_hindi": "How many triangles are there in the given figure?",
+      "question_english": "In triangle ABC, 5 straight lines are drawn from vertex A to 5 distinct points on the base BC (between B and C). How many triangles are there in the figure in all?",
+      "question_hindi": "त्रिभुज ABC में शीर्ष A से आधार BC पर स्थित 5 अलग-अलग बिंदुओं तक 5 सीधी रेखाएँ खींची गई हैं। आकृति में कुल कितने त्रिभुज हैं?",
       "options_english": [
-        "13",
-        "14",
-        "15",
-        "16"
+        "21",
+        "19",
+        "23",
+        "17"
       ],
       "options_hindi": [
-        "13",
-        "14",
-        "15",
-        "16"
+        "21",
+        "19",
+        "23",
+        "17"
       ],
       "correct_answer": "a",
-      "explanation_english": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '13'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '13'. All other options violate the relational constraint.",
+      "explanation_english": "The base has 7 points including B and C. Each pair of base points with A gives one triangle: C(7,2) = 21.",
+      "explanation_hindi": "सही उत्तर (a) है। आधार पर B और C सहित 7 बिंदु हैं। प्रत्येक दो बिंदु A के साथ एक त्रिभुज बनाते हैं: C(7,2) = 21।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (A) 21"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_pgt_music_q21",

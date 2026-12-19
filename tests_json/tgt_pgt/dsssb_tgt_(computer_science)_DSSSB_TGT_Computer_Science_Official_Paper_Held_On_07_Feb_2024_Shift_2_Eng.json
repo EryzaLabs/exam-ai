@@ -9486,25 +9486,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "Which of the following logic gate is shown in the given Graphic Symbol? (where, A and\nB = inputs, x = output)",
-      "question_hindi": "Which of the following logic gate is shown in the given Graphic Symbol? (where, A and\nB = inputs, x = output)",
+      "question_english": "Which logic gate gives an output of 1 only when its two inputs are different?",
+      "question_hindi": "कौन-सा लॉजिक गेट केवल तभी 1 आउटपुट देता है जब उसके दोनों इनपुट भिन्न हों?",
       "options_english": [
         "OR gate",
         "NAND gate",
         "NOR gate",
-        "Exclusive – OR (XOR) gate"
+        "Exclusive-OR (XOR) gate"
       ],
       "options_hindi": [
-        "OR gate",
-        "NAND gate",
-        "NOR gate",
-        "Exclusive – OR (XOR) gate"
+        "OR गेट",
+        "NAND गेट",
+        "NOR गेट",
+        "एक्सक्लूसिव-OR (XOR) गेट"
       ],
       "correct_answer": "d",
-      "explanation_english": "Official DSSSB Answer Key: Option (D) is correct: 'Exclusive – OR (XOR) gate'.\nPedagogical / Discipline Analysis ((Computer Science)):\nUnder the (Computer Science) syllabus, 'Exclusive – OR (XOR) gate' correctly addresses the core theoretical and instructional principle tested in this official question.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (D) is correct: 'Exclusive – OR (XOR) gate'.\nPedagogical / Discipline Analysis ((Computer Science)):\nUnder the (Computer Science) syllabus, 'Exclusive – OR (XOR) gate' correctly addresses the core theoretical and instructional principle tested in this official question.",
+      "explanation_english": "An XOR gate outputs 1 only when exactly one of its inputs is 1.",
+      "explanation_hindi": "सही उत्तर (d) है। XOR गेट तभी 1 आउटपुट देता है जब उसका ठीक एक इनपुट 1 हो।",
       "section": "Discipline 4",
-      "topic": "Discipline 4"
+      "topic": "Discipline 4",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (D) Exclusive-OR (XOR) gate"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_(computer_science)_q165",

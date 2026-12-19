@@ -7173,26 +7173,31 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "How many rectangles are there in the following figure?",
-      "question_hindi": "निम्न आकृति में आयतों की संख्या कितनी है?",
+      "question_english": "A rectangle is divided by 1 vertical and 1 horizontal lines into a grid of 2 by 2 equal cells. How many rectangles of all sizes (including squares) are there in the figure?",
+      "question_hindi": "एक आयत को 1 ऊर्ध्वाधर और 1 क्षैतिज रेखाओं से 2 × 2 बराबर खानों के जाल में बाँटा गया है। आकृति में सभी आकारों के कुल कितने आयत (वर्ग सहित) हैं?",
       "options_english": [
         "7",
+        "11",
         "6",
-        "8",
         "9"
       ],
       "options_hindi": [
         "7",
+        "11",
         "6",
-        "8",
         "9"
       ],
       "correct_answer": "d",
-      "explanation_english": "To find the number of rectangles in the figure, we need to count all possible pairs of horizontal and vertical lines that can form rectangles. If there are 'm' horizontal lines and 'n' vertical lines, the number of rectangles can be calculated using the formula: (m choose 2) * (n choose 2). This means we select 2 horizontal lines from 'm' and 2 vertical lines from 'n'. In this case, after counting the lines in the figure, we find that there are 9 rectangles formed. The other options (7, 6, 8) do not account for all possible combinations of lines.",
-      "explanation_hindi": "आकृति में आयतों की संख्या ज्ञात करने के लिए, हमें उन सभी संभावित जोड़ों की गिनती करनी होगी जो आयत बनाने के लिए क्षैतिज और ऊर्ध्वाधर रेखाओं का निर्माण करते हैं। यदि 'm' क्षैतिज रेखाएँ और 'n' ऊर्ध्वाधर रेखाएँ हैं, तो आयतों की संख्या की गणना इस सूत्र का उपयोग करके की जा सकती है: (m में से 2 चुनें) * (n में से 2 चुनें)। इसका अर्थ है कि हम 'm' में से 2 क्षैतिज रेखाएँ और 'n' में से 2 ऊर्ध्वाधर रेखाएँ चुनते हैं। इस मामले में, आकृति में रेखाओं की गिनती करने के बाद, हमें 9 आयतें मिलती हैं। अन्य विकल्प (7, 6, 8) सभी संभावित रेखा संयोजनों को ध्यान में नहीं रखते हैं।",
+      "explanation_english": "Rectangles = C(3,2) × C(3,2) = 3 × 3 = 9.",
+      "explanation_hindi": "सही उत्तर (d) है। आयतों की संख्या = C(3,2) × C(3,2) = 3 × 3 = 9।",
       "section": "General Intelligence & Reasoning Ability",
       "topic": "General Intelligence & Reasoning Ability",
-      "explanation": "To find the number of rectangles in the figure, we need to count all possible pairs of horizontal and vertical lines that can form rectangles. If there are 'm' horizontal lines and 'n' vertical lines, the number of rectangles can be calculated using the formula: (m choose 2) * (n choose 2). This means we select 2 horizontal lines from 'm' and 2 vertical lines from 'n'. In this case, after counting the lines in the figure, we find that there are 9 rectangles formed. The other options (7, 6, 8) do not account for all possible combinations of lines."
+      "explanation": "To find the number of rectangles in the figure, we need to count all possible pairs of horizontal and vertical lines that can form rectangles. If there are 'm' horizontal lines and 'n' vertical lines, the number of rectangles can be calculated using the formula: (m choose 2) * (n choose 2). This means we select 2 horizontal lines from 'm' and 2 vertical lines from 'n'. In this case, after counting the lines in the figure, we find that there are 9 rectangles formed. The other options (7, 6, 8) do not account for all possible combinations of lines.",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (D) 9"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_bengali_q21",

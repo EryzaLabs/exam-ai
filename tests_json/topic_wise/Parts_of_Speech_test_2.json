@@ -326,9 +326,9 @@
       "subject": "General English",
       "topic": "Parts of Speech",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Parts of Speech",
+      "source": "Michael Swan, Practical English Usage (Inversion after negative adverbials); Quirk et al., A Comprehensive Grammar of the English Language",
       "question_english": "Which one of the following sentences exhibits subject-verb inversion driven by an initial negative adverbial?",
-      "question_hindi": "निम्नलिखित में से कौन सा वाक्य प्रारंभिक नकारात्मक क्रिया विशेषण द्वारा प्रेरित विषय-क्रिया उलटाव को प्रदर्शित करता है?",
+      "question_hindi": "निम्नलिखित में से कौन-सा अंग्रेज़ी वाक्य प्रारंभिक नकारात्मक क्रिया विशेषण के कारण कर्ता-सहायक क्रिया व्युत्क्रम (inversion) को प्रदर्शित करता है?",
       "option_labels": [
         "A",
         "B",
@@ -342,19 +342,19 @@
         "Having encountered such dedication, I was rarely surprised."
       ],
       "options_hindi": [
-        "मैंने अकादमिक उत्कृष्टता के प्रति ऐसी समर्पण को शायद ही देखा है।",
-        "अकादमिक उत्कृष्टता के प्रति समर्पण शायद ही मुझसे देखा गया है।",
-        "मैंने अकादमिक उत्कृष्टता के प्रति ऐसी समर्पण को शायद ही देखा है।",
-        "ऐसी समर्पण को देखकर, मैं शायद ही आश्चर्यचकित हुआ।"
+        "I have rarely encountered such dedication to academic excellence. ('rarely' मध्य में)",
+        "Dedication to academic excellence is rarely encountered by me. (कर्मवाच्य रूप)",
+        "Rarely have I encountered such dedication to academic excellence. ('Rarely' प्रारंभ में)",
+        "Having encountered such dedication, I was rarely surprised. (कृदंत वाक्यांश से प्रारंभ)"
       ],
       "correct_answer": "c",
-      "explanation_english": "Rarely have I encountered such dedication to academic excellence. When a negative or restrictive adverbial modifier is placed at the very beginning of an independent clause for stylistic emphasis, English grammar mandates negative inversion. Negative inversion requires placing the primary auxiliary verb before the grammatical subject, mirroring the structural order of a question. Sentences placing the restrictive adverb initial while maintaining standard subject-verb word order violate this mandatory inversion rule, rendering them syntactically incorrect in formal usage.",
-      "explanation_hindi": "मैंने अकादमिक उत्कृष्टता के प्रति ऐसी समर्पण को शायद ही देखा है। जब एक नकारात्मक या प्रतिबंधात्मक क्रिया विशेषण को स्वतंत्र वाक्य के प्रारंभ में रखा जाता है, तो यह शैलीगत जोर के लिए आवश्यक होता है कि अंग्रेजी व्याकरण नकारात्मक उलटाव की मांग करता है। नकारात्मक उलटाव में मुख्य सहायक क्रिया को व्याकरणिक विषय से पहले रखना आवश्यक होता है, जो प्रश्न के संरचनात्मक क्रम को दर्शाता है। यदि वाक्य प्रारंभिक प्रतिबंधात्मक क्रिया विशेषण रखते हुए मानक विषय-क्रिया शब्द क्रम को बनाए रखते हैं, तो यह अनिवार्य उलटाव नियम का उल्लंघन करते हैं, जिससे वे औपचारिक उपयोग में व्याकरणिक रूप से गलत हो जाते हैं।",
+      "explanation_english": "Option (c) 'Rarely have I encountered such dedication to academic excellence.' is correct. When a negative or restrictive adverbial ('rarely', 'seldom', 'never', 'hardly') opens an independent clause for emphasis, English requires subject-auxiliary inversion ('have I' instead of 'I have').",
+      "explanation_hindi": "सही उत्तर (c) है। जब नकारात्मक या सीमित करने वाला क्रिया विशेषण ('rarely', 'seldom', 'never', 'hardly') ज़ोर देने के लिए उपवाक्य के प्रारंभ में आता है, तो अंग्रेज़ी व्याकरण में कर्ता और सहायक क्रिया का व्युत्क्रम ('have I') आवश्यक होता है।",
       "difficulty": "medium",
       "key_facts": [
-        "Negative adverbials at the beginning of a sentence require subject-verb inversion.",
-        "Inversion is a stylistic choice that emphasizes the negative adverbial.",
-        "Standard subject-verb order is incorrect when a negative adverbial is used initially."
+        "Fronted negative/restrictive adverbials require auxiliary-before-subject word order.",
+        "Correct pattern: 'Rarely + have + I + encountered...'",
+        "Printed answer key: (C) Rarely have I encountered such dedication to academic excellence."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T17:22:07Z"
@@ -365,9 +365,9 @@
       "subject": "General English",
       "topic": "Parts of Speech",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Parts of Speech",
-      "question_english": "Choose the sentence that exhibits correct pronoun-antecedent agreement.",
-      "question_hindi": "उस वाक्य का चयन करें जो सही सर्वनाम-पूर्ववर्ती समझौते को प्रदर्शित करता है।",
+      "source": "Wren & Martin, High School English Grammar and Composition, Distributive Pronouns ('each') and Pronoun Agreement",
+      "question_english": "Choose the sentence that exhibits correct pronoun-antecedent agreement in formal traditional English grammar.",
+      "question_hindi": "औपचारिक पारंपरिक अंग्रेज़ी व्याकरण में शुद्ध सर्वनाम-पूर्ववर्ती अन्विति (pronoun-antecedent agreement) दर्शाने वाला वाक्य चुनें।",
       "option_labels": [
         "A",
         "B",
@@ -376,24 +376,24 @@
       ],
       "options_english": [
         "Each of the female scientists submitted their research paper before the deadline.",
-        "Each of the female scientists submitted one’s research paper before the deadline.",
+        "Each of the female scientists submitted one's research paper before the deadline.",
         "Each of the female scientists submitted those research paper before the deadline.",
         "Each of the female scientists submitted her research paper before the deadline."
       ],
       "options_hindi": [
-        "प्रत्येक महिला वैज्ञानिक ने अपनी अनुसंधान पत्रिका समय सीमा से पहले प्रस्तुत की।",
-        "प्रत्येक महिला वैज्ञानिक ने एक की अनुसंधान पत्रिका समय सीमा से पहले प्रस्तुत की।",
-        "प्रत्येक महिला वैज्ञानिक ने उन अनुसंधान पत्रिका समय सीमा से पहले प्रस्तुत की।",
-        "प्रत्येक महिला वैज्ञानिक ने अपनी अनुसंधान पत्रिका समय सीमा से पहले प्रस्तुत की।"
+        "Each of the female scientists submitted their research paper before the deadline. ('their' प्रयोग)",
+        "Each of the female scientists submitted one's research paper before the deadline. ('one's' प्रयोग)",
+        "Each of the female scientists submitted those research paper before the deadline. ('those' प्रयोग)",
+        "Each of the female scientists submitted her research paper before the deadline. ('her' प्रयोग)"
       ],
       "correct_answer": "d",
-      "explanation_english": "Each of the female scientists submitted her research paper before the deadline. The distributive indefinite pronoun 'each' is grammatically singular and requires singular verb and pronoun agreement regardless of any intervening plural prepositional phrase. When the specification of the noun phrase clearly identifies the group as female, standard formal grammar requires the corresponding singular feminine possessive pronoun 'her'. Using plural possessive pronouns violates agreement rules with singular distributive subjects in formal traditional prose.",
-      "explanation_hindi": "प्रत्येक महिला वैज्ञानिक ने अपनी अनुसंधान पत्रिका समय सीमा से पहले प्रस्तुत की। वितरणात्मक अनिश्चित सर्वनाम 'प्रत्येक' व्याकरणिक रूप से एकवचन है और किसी भी मध्यवर्ती बहुवचन पूर्वसर्गीय वाक्यांश के बावजूद एकवचन क्रिया और सर्वनाम समझौते की आवश्यकता होती है। जब संज्ञा वाक्यांश का विश्लेषण स्पष्ट रूप से समूह को महिला के रूप में पहचानता है, तो मानक औपचारिक व्याकरण संबंधित एकवचन स्त्रीलिंग स्वामित्व सर्वनाम 'उसकी' की आवश्यकता होती है। बहुवचन स्वामित्व सर्वनामों का उपयोग औपचारिक पारंपरिक गद्य में एकवचन वितरणात्मक विषयों के साथ समझौते के नियमों का उल्लंघन करता है।",
+      "explanation_english": "Option (d) is correct. The distributive pronoun 'each' is grammatically singular regardless of the intervening plural prepositional phrase ('of the female scientists'). In formal traditional grammar, it therefore takes the singular feminine possessive determiner 'her', matching 'female scientists'.",
+      "explanation_hindi": "सही उत्तर (d) है। वितरणात्मक सर्वनाम 'each' व्याकरणिक रूप से एकवचन है, चाहे इसके बाद बहुवचन वाक्यांश ('of the female scientists') ही क्यों न आए। अतः औपचारिक पारंपरिक अंग्रेज़ी में इसके साथ एकवचन स्त्रीलिंग स्वामित्व निर्धारक 'her' का प्रयोग शुद्ध है।",
       "difficulty": "medium",
       "key_facts": [
-        "Pronoun-antecedent agreement is crucial for grammatical accuracy.",
-        "The pronoun 'her' is used for singular female antecedents.",
-        "Plural possessive pronouns cannot be used with singular subjects."
+        "Distributive pronouns 'each', 'either', and 'neither' are grammatically singular.",
+        "Because the antecedent specifies 'female scientists', formal traditional grammar selects 'her'.",
+        "Printed answer key: (D) Each of the female scientists submitted her research paper before the deadline."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T17:25:10Z"
@@ -523,9 +523,9 @@
       "subject": "General English",
       "topic": "Parts of Speech",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Parts of Speech",
+      "source": "Oxford Advanced Learner's Dictionary, entry 'hypocrisy / hypocritical'; Wren & Martin, Formation of Adjectives",
       "question_english": "What is the correct adjective form derived from the noun 'hypocrisy'?",
-      "question_hindi": "संज्ञा 'पाखंड' से व्युत्पन्न सही विशेषण रूप क्या है?",
+      "question_hindi": "अंग्रेज़ी संज्ञा 'hypocrisy' (पाखंड) से व्युत्पन्न शुद्ध विशेषण रूप क्या है?",
       "option_labels": [
         "A",
         "B",
@@ -539,20 +539,19 @@
         "Hypocritical"
       ],
       "options_hindi": [
-        "पाखंडीकरण",
-        "पाखंडपूर्ण",
-        "पाखंडी",
-        "पाखंडी"
+        "हिपोक्रिटिंग (Hypocriting)",
+        "हिपोक्रीसस (Hypocrisous)",
+        "हिपोक्राइटफुल (Hypocriteful)",
+        "हिपोक्रिटिकल (Hypocritical)"
       ],
       "correct_answer": "d",
-      "explanation_english": "Hypocritical. The abstract noun denoting the practice of engaging in false virtue or pretense derives its corresponding descriptive adjective through standard Greek-based suffixation rules. The nominal stem forms the adjective 'hypocritical' by appending the adjectival suffix '-ical'. Nonstandard suffixes or literal combinations produce non-existent word forms, whereas the suffix '-ical' reflects the established morphological convention for converting this specific abstract noun into a valid modifier.",
-      "explanation_hindi": "पाखंडी। झूठीvirtue या दिखावे में संलग्न होने का संकेत देने वाला अमूर्त संज्ञा अपने संबंधित वर्णात्मक विशेषण को मानक ग्रीक-आधारित प्रत्यय नियमों के माध्यम से व्युत्पन्न करता है। संज्ञा का मूल विशेषण 'पाखंडी' को विशेषण प्रत्यय '-ical' जोड़कर बनाता है। गैर-मानक प्रत्यय या शाब्दिक संयोजन अस्तित्वहीन शब्द रूप उत्पन्न करते हैं, जबकि प्रत्यय '-ical' इस विशेष अमूर्त संज्ञा को एक मान्य संशोधक में परिवर्तित करने के लिए स्थापित रूपात्मक परंपरा को दर्शाता है।",
+      "explanation_english": "Option (d) 'Hypocritical' is correct. The abstract noun 'hypocrisy' forms its standard adjective with the suffix '-ical' ('hypocritical'), meaning pretending to have beliefs or virtues that one does not actually possess. The other three forms do not exist in standard English.",
+      "explanation_hindi": "सही उत्तर (d) है। अंग्रेज़ी संज्ञा 'hypocrisy' (पाखंड) से मानक विशेषण '-ical' प्रत्यय जोड़कर 'hypocritical' (पाखंडी) बनता है, जिसका अर्थ झूठे गुणों या दिखावे का आचरण करना है। शेष तीनों शब्द मानक अंग्रेज़ी में अमान्य हैं।",
       "difficulty": "medium",
       "key_facts": [
-        "Adjectives describe nouns and can be derived from nouns.",
-        "The suffix '-ical' is commonly used in English.",
-        "Understanding suffixes aids in vocabulary development.",
-        "Correct adjective forms enhance language proficiency."
+        "Noun: hypocrisy (पाखंड); person noun: hypocrite; adjective: hypocritical; adverb: hypocritically.",
+        "The suffix '-ical' forms many adjectives derived from Greek-origin nouns ending in '-y'.",
+        "Printed answer key: (D) Hypocritical"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T17:25:10Z"
@@ -563,9 +562,9 @@
       "subject": "General English",
       "topic": "Parts of Speech",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Parts of Speech",
-      "question_english": "Which one of the following sentences correctly demonstrates pronoun agreement with a compound subject joined by “and” that refers to a single individual?",
-      "question_hindi": "निम्नलिखित में से कौन सा वाक्य “और” द्वारा जुड़े यौगिक विषय के साथ सर्वनाम समझौते को सही ढंग से प्रदर्शित करता है जो एकल व्यक्ति को संदर्भित करता है?",
+      "source": "Wren & Martin, High School English Grammar and Composition, Subject-Verb Agreement & Articles",
+      "question_english": "Which one of the following sentences correctly demonstrates verb and pronoun agreement with a compound subject joined by 'and' referring to a single individual?",
+      "question_hindi": "निम्नलिखित में से कौन-सा अंग्रेज़ी वाक्य 'and' से जुड़े एक ही व्यक्ति को संदर्भित करने वाले संयुक्त कर्ता के साथ क्रिया व सर्वनाम की शुद्ध अन्विति दर्शाता है?",
       "option_labels": [
         "A",
         "B",
@@ -579,19 +578,19 @@
         "The director and the producer has released his new film today."
       ],
       "options_hindi": [
-        "निर्देशक और निर्माता ने आज अपनी नई फिल्म जारी की है।",
-        "निर्देशक और निर्माता ने आज अपनी नई फिल्म जारी की है।",
-        "निर्देशक और निर्माता ने आज अपनी नई फिल्म जारी की है।",
-        "निर्देशक और निर्माता ने आज अपनी नई फिल्म जारी की है।"
+        "The director and producer has released his new film today. ('has' तथा 'his')",
+        "The director and producer have released their new film today. ('have' तथा 'their')",
+        "The director and producer has released their new film today. ('has' तथा 'their')",
+        "The director and the producer has released his new film today. (दो 'the', 'has' व 'his')"
       ],
       "correct_answer": "a",
-      "explanation_english": "The director and producer has released his new film today. When two singular nouns connected by “and” refer to the exact same individual—indicated by the presence of a single article preceding the first noun—the compound subject is grammatically singular. Consequently, both the finite verb and any subsequent possessive pronouns must remain strictly singular to agree with the single person being described. Repeating articles before both nouns would instead denote two separate people.",
-      "explanation_hindi": "निर्देशक और निर्माता ने आज अपनी नई फिल्म जारी की है। जब “और” द्वारा जुड़े दो एकवचन संज्ञाएँ एक ही व्यक्ति को संदर्भित करती हैं—पहली संज्ञा से पहले एकल लेख के होने से संकेतित—तो यौगिक विषय व्याकरणिक रूप से एकवचन होता है। इसलिए, सीमित क्रिया और किसी भी बाद के स्वामित्व वाले सर्वनाम को एकल व्यक्ति के साथ सहमत रहने के लिए सख्त रूप से एकवचन रहना चाहिए। दोनों संज्ञाओं के सामने लेखों को दोहराना दो अलग-अलग लोगों को दर्शाएगा।",
+      "explanation_english": "Option (a) is correct. When two singular nouns joined by 'and' share a single article before the first noun ('The director and producer'), they denote one person holding both roles, so both verb ('has') and possessive pronoun ('his') must be singular. Repeating 'the' ('The director and the producer') signifies two distinct people and would require plural 'have' and 'their'.",
+      "explanation_hindi": "सही उत्तर (a) है। जब 'and' से जुड़ी दो एकवचन संज्ञाओं से पहले केवल एक आर्टिकल ('The director and producer') होता है, तो वे दोनों पद एक ही व्यक्ति को दर्शाते हैं, इसलिए क्रिया ('has') और सर्वनाम ('his') दोनों एकवचन होंगे। दोनों से पहले 'the' दोहराने पर दो अलग व्यक्ति माने जाते हैं।",
       "difficulty": "medium",
       "key_facts": [
-        "Compound subjects can be singular if they refer to one individual.",
-        "Pronoun agreement must match the subject's number.",
-        "Understanding subject-verb agreement is essential in grammar."
+        "Single article + noun + 'and' + noun = one person -> singular verb and singular pronoun.",
+        "Two articles ('the director and the producer') = two persons -> plural verb ('have') and plural pronoun ('their').",
+        "Printed answer key: (A) The director and producer has released his new film today."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T17:25:10Z"

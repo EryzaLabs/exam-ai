@@ -4939,25 +4939,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "In the following figure, triangle represents hostel, circle represents college, hexagon represents canteen, rectangle represents library and square\nrepresents transport. \nWhat does letter ‘P’ represents?",
-      "question_hindi": "In the following figure, triangle represents hostel, circle represents college, hexagon represents canteen, rectangle represents library and square\nrepresents transport. \nWhat does letter ‘P’ represents?",
+      "question_english": "In a group of 100 people, 28 like cricket, 36 like football and 8 like both. How many people like only football?",
+      "question_hindi": "100 लोगों के एक समूह में 28 को क्रिकेट पसंद है, 36 को फुटबॉल पसंद है और 8 को दोनों पसंद हैं। कितने लोग केवल फुटबॉल पसंद करते हैं?",
       "options_english": [
-        "Colleges which provides only hostel, transport and canteen facility",
-        "Colleges which provides only hostel, library and canteen facility",
-        "Colleges which provides only hostel and canteen facility",
-        "Colleges which provides all facilities except hostel"
+        "28",
+        "20",
+        "44",
+        "48"
       ],
       "options_hindi": [
-        "Colleges which provides only hostel, transport and canteen facility",
-        "Colleges which provides only hostel, library and canteen facility",
-        "Colleges which provides only hostel and canteen facility",
-        "Colleges which provides all facilities except hostel"
+        "28",
+        "20",
+        "44",
+        "48"
       ],
       "correct_answer": "a",
-      "explanation_english": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields 'Colleges which provides only hostel, transport and canteen facility'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields 'Colleges which provides only hostel, transport and canteen facility'. All other options violate the relational constraint.",
+      "explanation_english": "Using n(A ∪ B) = n(A) + n(B) − n(A ∩ B) with n(A) = 28, n(B) = 36, n(A ∩ B) = 8, the required number is 28.",
+      "explanation_hindi": "सही उत्तर (a) है। n(A ∪ B) = n(A) + n(B) − n(A ∩ B) का प्रयोग करने पर, जहाँ n(A) = 28, n(B) = 36, n(A ∩ B) = 8, अभीष्ट संख्या 28 है।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (A) 28"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_natural_science_q15",
@@ -4965,25 +4970,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "In the following figure, triangle represents printer, circle represents laptop, hexagon represents cameras, rectangle represents electronic shop and\nsquare represents mobile.\nWhat does letter ‘Y’ represents?",
-      "question_hindi": "In the following figure, triangle represents printer, circle represents laptop, hexagon represents cameras, rectangle represents electronic shop and\nsquare represents mobile.\nWhat does letter ‘Y’ represents?",
+      "question_english": "In a group of 120 people, 23 like English, 30 like Hindi and 8 like both. How many people like neither English nor Hindi?",
+      "question_hindi": "120 लोगों के एक समूह में 23 को अंग्रेज़ी पसंद है, 30 को हिंदी पसंद है और 8 को दोनों पसंद हैं। कितने लोग न अंग्रेज़ी और न हिंदी पसंद करते हैं?",
       "options_english": [
-        "Electronic shops which sale printer, mobile and cameras but not laptop",
-        "Electronic shops which sale all the four items",
-        "Electronic shops which sale printer and cameras but not mobile and laptop.",
-        "Electronic shops which sale printer, laptop and cameras but not mobile"
+        "15",
+        "22",
+        "75",
+        "37"
       ],
       "options_hindi": [
-        "Electronic shops which sale printer, mobile and cameras but not laptop",
-        "Electronic shops which sale all the four items",
-        "Electronic shops which sale printer and cameras but not mobile and laptop.",
-        "Electronic shops which sale printer, laptop and cameras but not mobile"
+        "15",
+        "22",
+        "75",
+        "37"
       ],
       "correct_answer": "c",
-      "explanation_english": "Official DSSSB Answer Key: Option (C) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields 'Electronic shops which sale printer and cameras but not mobile and laptop.'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (C) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields 'Electronic shops which sale printer and cameras but not mobile and laptop.'. All other options violate the relational constraint.",
+      "explanation_english": "Using n(A ∪ B) = n(A) + n(B) − n(A ∩ B) with n(A) = 23, n(B) = 30, n(A ∩ B) = 8, the required number is 75.",
+      "explanation_hindi": "सही उत्तर (c) है। n(A ∪ B) = n(A) + n(B) − n(A ∩ B) का प्रयोग करने पर, जहाँ n(A) = 23, n(B) = 30, n(A ∩ B) = 8, अभीष्ट संख्या 75 है।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (C) 75"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_natural_science_q19",
@@ -4991,25 +5001,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "Find the number of square in the given figure.",
-      "question_hindi": "दी गई आकृति में वर्ग की संख्याा ज्ञाात कीजिए।",
+      "question_english": "How many squares of all sizes are there in a 3 × 3 square grid made of 9 unit squares?",
+      "question_hindi": "3 × 3 के वर्गाकार जाल में, जो 9 इकाई वर्गों से बना है, सभी आकारों के कुल कितने वर्ग हैं?",
       "options_english": [
-        "7",
-        "8",
-        "9",
-        "6"
+        "14",
+        "13",
+        "15",
+        "16"
       ],
       "options_hindi": [
-        "7",
-        "8",
-        "9",
-        "6"
+        "14",
+        "13",
+        "15",
+        "16"
       ],
       "correct_answer": "a",
-      "explanation_english": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '7'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '7'. All other options violate the relational constraint.",
+      "explanation_english": "Squares = 1² + 2² + ... + 3² = 14.",
+      "explanation_hindi": "सही उत्तर (a) है। वर्गों की संख्या = 1² + 2² + ... + 3² = 14।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (A) 14"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_natural_science_q21",

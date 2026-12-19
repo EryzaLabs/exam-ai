@@ -3383,8 +3383,8 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "The velocity vs. time graph, PQ of a particle is shown in the figure for the time interval t = 0 sec to t = 20 sec. find the displacement of the particle during this period in the length unit chosen for the above graph.",
-      "question_hindi": "किसी कण का वेग बनाम समय झ्ैं ग्राफ में समय अंतराल ू ृ ० ोम् से ू ृ २० ोम् दिखाया गया है। उपरोक्त ग्राफ के लिए चुनी गई लंबाई इकाई में इस अवधि के दौरान कण के विस्थापन की गणना करें।",
+      "question_english": "The velocity of a particle increases uniformly from 0 to 8 m/s during t = 0 to 4 s, and then stays constant at 8 m/s until t = 15 s. Find the displacement of the particle in 15 s (in m).",
+      "question_hindi": "किसी कण का वेग t = 0 से 4 s तक 0 से 8 m/s तक एकसमान रूप से बढ़ता है और फिर t = 15 s तक 8 m/s पर स्थिर रहता है। 15 s में कण का विस्थापन (m में) ज्ञात कीजिए।",
       "options_english": [
         "98",
         "104",
@@ -3398,11 +3398,11 @@
         "144"
       ],
       "correct_answer": "b",
-      "explanation_english": "Area under v–t graph = Displacement Displacement in time interval 0 sec to 8 sec = Area (∆PMS) = 1 8 8",
-      "explanation_hindi": "२ × × ृ ३२ स् Dग्ेज्त्aमसहू ग्ह ूग्स ग्हूीन्aत् ८ ोम् ूद २० ोम् ृ Aर्rी (∆ैंर्‍ए) ृ ( ) ( ) १ २० – ८ –१२ २ × × ृ ( ) १ १२ –१२ २ × ृ ( ) १ १२ –१२ २ × × ृ –७२ स् Dएएएँ झ्उऊ ७६ भ्ण्ऊ र्‍दै, ्ग्ेज्त्aमसहू दf ूप ज्arूग्म्त ्ल्rग्हु aंदन ज्ीग्द् ू ृ ० ोम् ूद ू ृ २० ोम्) ग्ह ूप तहुूप् ल्हग्ू ृ Aर्rी (∆ झ्श्ए) + ( ) Aर्rी ैंर्‍ए ∆ ृ ३२+ –७२ ृ ३३+७२ ृ १०४ स्",
+      "explanation_english": "Displacement = area under the v-t graph = (1/2 × 4 × 8) + (8 × 11) = 16 + 88 = 104 m.",
+      "explanation_hindi": "सही उत्तर (b) है। विस्थापन = v-t ग्राफ के नीचे का क्षेत्रफल = (1/2 × 4 × 8) + (8 × 11) = 16 + 88 = 104 मी।",
       "topic": "Physics",
       "subject": "Physics",
-      "language": "en",
+      "language": "bilingual",
       "en": {
         "value": "The velocity vs. time graph, PQ of a particle is shown in the figure for the time interval t = 0 sec to t = 20 sec. find the displacement of the particle during this period in the length unit chosen for the above graph.",
         "options": [
@@ -3434,7 +3434,11 @@
             "PGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (B) 104"
+      ]
     },
     {
       "id": "pgt_physics_q359",

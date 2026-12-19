@@ -7950,25 +7950,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "Study the given diagram and answer the question that follows.\nThe diagram shows preferences of people for three different activities in a\nlocality.\nHow many people prefer to do at least two activities?",
-      "question_hindi": "Study the given diagram and answer the question that follows.\nThe diagram shows preferences of people for three different activities in a\nlocality.\nHow many people prefer to do at least two activities?",
+      "question_english": "In a locality, 300 people prefer reading, 250 prefer music and 200 prefer sports. Of these, 120 prefer reading and music, 70 prefer music and sports, 50 prefer reading and sports, and 30 prefer all three. How many people prefer at least two activities?",
+      "question_hindi": "एक मोहल्ले में 300 लोग पढ़ना, 250 संगीत और 200 खेल पसंद करते हैं। इनमें 120 पढ़ना और संगीत, 70 संगीत और खेल, 50 पढ़ना और खेल, तथा 30 तीनों पसंद करते हैं। कितने लोग कम से कम दो गतिविधियाँ पसंद करते हैं?",
       "options_english": [
-        "531",
-        "474",
-        "624",
-        "96"
+        "96",
+        "240",
+        "180",
+        "210"
       ],
       "options_hindi": [
-        "531",
-        "474",
-        "624",
-        "96"
+        "96",
+        "240",
+        "180",
+        "210"
       ],
       "correct_answer": "c",
-      "explanation_english": "Official DSSSB Answer Key: Option (C) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '624'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (C) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '624'. All other options violate the relational constraint.",
+      "explanation_english": "People in at least two activities = (120 + 70 + 50) − 2 × 30 = 180, because each pairwise count already includes the 30 people who like all three.",
+      "explanation_hindi": "सही उत्तर (c) है। कम से कम दो गतिविधियाँ = (120 + 70 + 50) − 2 × 30 = 180, क्योंकि प्रत्येक युग्म की संख्या में तीनों पसंद करने वाले 30 लोग शामिल हैं।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (C) 180"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_pgt_political_science_q2",

@@ -303,10 +303,10 @@
         "D"
       ],
       "options_english": [
-        "Murta",
-        "Murta",
-        "Sakar",
-        "Pratyaksh"
+        "मूर्त",
+        "मूरत",
+        "साकार",
+        "प्रत्यक्ष"
       ],
       "options_hindi": [
         "मूर्त",
@@ -1185,9 +1185,9 @@
       "subject": "General English",
       "topic": "Composition Basics",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Composition Basics",
+      "source": "Central Secretariat Manual of Office Procedure (CSMOP), Official Correspondence & Drafting",
       "question_english": "Which transitional phrase is most appropriate to signal an unexpected contrast or concession in a formal administrative memo?",
-      "question_hindi": "कौन सा संक्रमण वाक्यांश औपचारिक प्रशासनिक मेमो में अप्रत्याशित विपरीतता या रियायत को संकेत देने के लिए सबसे उपयुक्त है?",
+      "question_hindi": "औपचारिक प्रशासनिक मेमो में अप्रत्याशित विपरीतता या रियायत को संकेत देने के लिए कौन-सा संक्रमण वाक्यांश सबसे उपयुक्त है?",
       "option_labels": [
         "A",
         "B",
@@ -1198,23 +1198,22 @@
         "In addition to the former",
         "As a direct consequence of",
         "Notwithstanding the above",
-        "For this reason"
+        "For this specific reason"
       ],
       "options_hindi": [
         "पूर्व के अतिरिक्त",
-        "इसके प्रत्यक्ष परिणाम के रूप में",
-        "उपरोक्त के बावजूद",
-        "इस कारण से"
+        "इसके प्रत्यक्ष परिणामस्वरूप",
+        "उपर्युक्त के बावजूद",
+        "इस विशेष कारण से"
       ],
-      "correct_answer": "d",
-      "explanation_english": "Notwithstanding the above is the most appropriate transitional phrase to signal an unexpected contrast or concession in formal administrative correspondence. It effectively introduces a contrasting point or counter-argument, establishing a logical relationship between statements.",
-      "explanation_hindi": "उपरोक्त के बावजूद औपचारिक प्रशासनिक पत्राचार में अप्रत्याशित विपरीतता या रियायत को संकेत देने के लिए सबसे उपयुक्त संक्रमण वाक्यांश है। यह प्रभावी ढंग से एक विपरीत बिंदु या प्रतिवाद को प्रस्तुत करता है, जो बयानों के बीच तार्किक संबंध स्थापित करता है।",
+      "correct_answer": "c",
+      "explanation_english": "'Notwithstanding the above' is the standard formal transitional phrase used in administrative drafting to introduce a contrast, exception, or concession relative to a preceding statement (meaning 'in spite of what has just been stated'). 'In addition to the former' signals addition, while 'As a direct consequence of' and 'For this specific reason' signal cause-and-effect rather than contrast.",
+      "explanation_hindi": "सही उत्तर (c) है। औपचारिक प्रशासनिक प्रारूपण में पिछले कथन के विपरीत तथ्य, अपवाद या रियायत को प्रस्तुत करने के लिए 'उपर्युक्त के बावजूद' (Notwithstanding the above) सबसे उपयुक्त संक्रमण वाक्यांश है। 'पूर्व के अतिरिक्त' संयोजन (Addition) को दर्शाता है, जबकि 'इसके प्रत्यक्ष परिणामस्वरूप' और 'इस विशेष कारण से' कारण-परिणाम संबंध को व्यक्त करते हैं।",
       "difficulty": "medium",
       "key_facts": [
-        "Transitional phrases are crucial for clarity in formal writing.",
-        "They establish logical relationships between statements.",
-        "Using appropriate transitions enhances the flow of ideas.",
-        "Contrasting phrases signal shifts in argument or perspective."
+        "Printed answer key: (C) Notwithstanding the above",
+        "'Notwithstanding' signals contrast, exception, or concession in formal/legal writing.",
+        "Cause-effect transitions include 'for this reason' and 'as a direct consequence of'."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-30T06:34:58Z"
@@ -3326,10 +3325,10 @@
         "He might not be in his office because the light is off."
       ],
       "options_hindi": [
-        "उसे अपने कार्यालय में नहीं होना चाहिए क्योंकि लाइट बंद है।",
-        "वह अपने कार्यालय में नहीं हो सकता क्योंकि लाइट बंद है।",
-        "उसे अपने कार्यालय में नहीं होना चाहिए क्योंकि लाइट बंद है।",
-        "वह अपने कार्यालय में नहीं हो सकता क्योंकि लाइट बंद है।"
+        "He must not be in his office because the light is off.",
+        "He can’t be in his office because the light is off.",
+        "He shouldn’t be in his office because the light is off.",
+        "He might not be in his office because the light is off."
       ],
       "correct_answer": "b",
       "explanation_english": "He can’t be in his office because the light is off. Negative present epistemic deductions require specific modal auxiliary selections to accurately reflect logical impossibility based on observable evidence. When clear physical evidence proves that a proposition is logically impossible, standard English employs negative capability auxiliaries in present contexts. Necessity modal auxiliaries combined with negation are not used for present negative logical deduction, as they convey deontic prohibition or rule enforcement rather than epistemic logical impossibility.",

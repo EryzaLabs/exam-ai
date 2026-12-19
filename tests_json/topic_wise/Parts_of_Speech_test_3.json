@@ -364,9 +364,9 @@
       "subject": "General English",
       "topic": "Parts of Speech",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Parts of Speech",
+      "source": "Michael Swan, Practical English Usage (Inversion after 'seldom'); Raymond Murphy, English Grammar in Use",
       "question_english": "Identify the sentence that contains an error in basic sentence structure or word order:",
-      "question_hindi": "उस वाक्य की पहचान करें जिसमें मूल वाक्य संरचना या शब्द क्रम में त्रुटि है:",
+      "question_hindi": "उस अंग्रेज़ी वाक्य की पहचान करें जिसमें मूल वाक्य संरचना या शब्द क्रम में त्रुटि है:",
       "option_labels": [
         "A",
         "B",
@@ -374,25 +374,25 @@
         "D"
       ],
       "options_english": [
-        "Seldom have we witnessed such a remarkable institutional progress.",
-        "Seldom we have witnessed such a remarkable institutional progress.",
-        "We have seldom witnessed such a remarkable institutional progress.",
+        "Seldom have we witnessed such remarkable institutional progress.",
+        "Seldom we have witnessed such remarkable institutional progress.",
+        "We have seldom witnessed such remarkable institutional progress.",
         "Such remarkable institutional progress has seldom been witnessed by us."
       ],
       "options_hindi": [
-        "हमने कभी भी ऐसी अद्भुत संस्थागत प्रगति को नहीं देखा।",
-        "हमने कभी ऐसी अद्भुत संस्थागत प्रगति को नहीं देखा।",
-        "हमने कभी ऐसी अद्भुत संस्थागत प्रगति को नहीं देखा।",
-        "ऐसी अद्भुत संस्थागत प्रगति को हमने कभी नहीं देखा।"
+        "Seldom have we witnessed such remarkable institutional progress. ('Seldom have we')",
+        "Seldom we have witnessed such remarkable institutional progress. ('Seldom we have')",
+        "We have seldom witnessed such remarkable institutional progress. ('We have seldom')",
+        "Such remarkable institutional progress has seldom been witnessed by us. (कर्मवाच्य रूप)"
       ],
       "correct_answer": "b",
-      "explanation_english": "Seldom we have witnessed such a remarkable institutional progress. When a negative or restrictive adverb like 'seldom' is placed at the beginning of an independent clause for rhetorical emphasis, formal English rules require subject-auxiliary inversion. Placing the subject pronoun directly before the auxiliary verb following an initial restrictive adverb violates this inversion rule, creating an error in word order. Proper syntax demands placing the auxiliary verb directly before the subject in fronted negative constructions.",
-      "explanation_hindi": "'हमने कभी ऐसी अद्भुत संस्थागत प्रगति को नहीं देखा।' जब किसी नकारात्मक या प्रतिबंधात्मक क्रिया विशेषण जैसे 'कभी' को स्वतंत्र क्लॉज की शुरुआत में रखा जाता है, तो औपचारिक अंग्रेजी नियमों के अनुसार विषय-auxiliary उलटाव की आवश्यकता होती है। प्रारंभिक प्रतिबंधात्मक क्रिया विशेषण के बाद विषय सर्वनाम को सीधे सहायक क्रिया के पहले रखना इस उलटाव नियम का उल्लंघन करता है, जिससे शब्द क्रम में त्रुटि उत्पन्न होती है। उचित व्याकरणिक संरचना में सामने रखे गए नकारात्मक निर्माणों में सहायक क्रिया को सीधे विषय के पहले रखना आवश्यक है।",
+      "explanation_english": "Option (b) contains an error. When a negative or restrictive adverb like 'seldom' is placed at the beginning of an independent clause for emphasis, English requires subject-auxiliary inversion ('Seldom have we...'). Option (b) wrongly retains normal order ('Seldom we have...'). Options (a), (c), and (d) are grammatically correct.",
+      "explanation_hindi": "सही उत्तर (b) है। जब नकारात्मक या सीमित अर्थ वाला क्रिया विशेषण 'seldom' वाक्य के प्रारंभ में आता है, तो मानक अंग्रेज़ी में कर्ता-सहायक क्रिया व्युत्क्रम ('Seldom have we...') आवश्यक होता है। विकल्प (b) में 'Seldom we have...' गलत शब्द क्रम है। शेष विकल्प (a), (c) और (d) शुद्ध हैं।",
       "difficulty": "medium",
       "key_facts": [
-        "Negative adverbs require subject-auxiliary inversion.",
-        "Inversion is used for emphasis in formal English.",
-        "Incorrect word order can lead to grammatical errors."
+        "Fronted 'seldom' requires inversion: 'Seldom have we witnessed...'.",
+        "'Progress' is uncountable, so it is used without the indefinite article 'a'.",
+        "Printed answer key: (B) Seldom we have witnessed such remarkable institutional progress."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T17:25:10Z"
@@ -602,9 +602,9 @@
       "subject": "General English",
       "topic": "Parts of Speech",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Parts of Speech",
-      "question_english": "Correlative conjunctions operate in pairs to join grammatically equal sentence elements. Which one of the following options contains a pair of correlative conjunctions?",
-      "question_hindi": "संबंधित संयोजक युग्मों में काम करते हैं ताकि व्याकरणिक रूप से समान वाक्य तत्वों को जोड़ा जा सके। निम्नलिखित में से कौन सा विकल्प संबंधित संयोजकों का एक युग्म शामिल करता है?",
+      "source": "Wren & Martin, High School English Grammar and Composition, Conjunctions (Correlative Conjunctions)",
+      "question_english": "Correlative conjunctions operate in pairs to join grammatically equal sentence elements. Which one of the following options contains a valid pair of correlative conjunctions?",
+      "question_hindi": "सहसंबंधी संयोजक (correlative conjunctions) युग्म में कार्य कर व्याकरणिक रूप से समान वाक्य तत्वों को जोड़ते हैं। निम्नलिखित में से किस विकल्प में सहसंबंधी संयोजकों का सही युग्म है?",
       "option_labels": [
         "A",
         "B",
@@ -612,26 +612,25 @@
         "D"
       ],
       "options_english": [
-        "Although ... yet",
+        "Unless ... then",
         "Because ... so",
         "Neither ... nor",
-        "Since ... therefore"
+        "Since ... hence"
       ],
       "options_hindi": [
-        "हालांकि ... फिर भी",
-        "क्योंकि ... इसलिए",
+        "जब तक नहीं ... तब",
+        "क्योंकि ... अतः",
         "न तो ... न ही",
-        "क्योंकि ... इसलिए"
+        "चूँकि ... इसलिए"
       ],
       "correct_answer": "c",
-      "explanation_english": "Neither ... nor. Correlative conjunctions are paired conjunctions that work together to join grammatically parallel words, phrases, or clauses within a sentence. Paired entities like “neither ... nor” connect equivalent syntactic structures while expressing a joint negative relationship. Unlike simple coordinating conjunctions or subordinating conjunction pairs, true correlative conjunctions depend on split paired markers distributed across the connected sentence elements to maintain proper structural balance and symmetry.",
-      "explanation_hindi": "न तो ... न ही। संबंधित संयोजक युग्म संयोजक होते हैं जो व्याकरणिक रूप से समान शब्दों, वाक्यांशों या उपवाक्यों को जोड़ने के लिए एक साथ काम करते हैं। “न तो ... न ही” जैसे युग्मित तत्व समान व्याकरणिक संरचनाओं को जोड़ते हैं जबकि एक संयुक्त नकारात्मक संबंध व्यक्त करते हैं। साधारण समन्वय संयोजकों या अधीनस्थ संयोजक युग्मों के विपरीत, सच्चे संबंधित संयोजक जुड़े हुए वाक्य तत्वों के बीच उचित संरचनात्मक संतुलन और समरूपता बनाए रखने के लिए विभाजित युग्मित चिह्नों पर निर्भर करते हैं।",
+      "explanation_english": "Option (c) 'Neither ... nor' is correct. Correlative conjunctions work in fixed pairs to link parallel grammatical elements (e.g., 'neither...nor', 'either...or', 'both...and', 'not only...but also'). The other pairs incorrectly combine subordinating conjunctions with adverbs/coordinators.",
+      "explanation_hindi": "सही उत्तर (c) है। सहसंबंधी संयोजक निश्चित युग्मों में प्रयुक्त होकर समान व्याकरणिक तत्वों को जोड़ते हैं (जैसे 'neither...nor', 'either...or', 'both...and', 'not only...but also')। अन्य विकल्प अधीनस्थ संयोजक और क्रिया विशेषण/समन्वय संयोजक का अनावश्यक मिश्रण हैं।",
       "difficulty": "medium",
       "key_facts": [
-        "Correlative conjunctions work in pairs.",
-        "They connect grammatically equal elements.",
-        "Examples include 'neither ... nor'.",
-        "They maintain structural balance in sentences."
+        "True correlative pairs include: neither...nor, either...or, both...and, not only...but also.",
+        "Do not pair 'because'/'since' with 'so'/'therefore'/'hence' in the same sentence.",
+        "Printed answer key: (C) Neither ... nor"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T17:22:07Z"

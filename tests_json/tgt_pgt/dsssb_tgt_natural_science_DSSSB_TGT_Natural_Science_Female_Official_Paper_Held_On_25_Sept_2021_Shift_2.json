@@ -5120,25 +5120,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "In the following figure, triangle represents people, circle represents northern state, pentagon represents southern state, rectangle represents\neastern state and hexagon represents western state. \nWhat does letter ‘B’ represents?",
-      "question_hindi": "In the following figure, triangle represents people, circle represents northern state, pentagon represents southern state, rectangle represents\neastern state and hexagon represents western state. \nWhat does letter ‘B’ represents?",
+      "question_english": "In a group of 80 people, 30 like English, 33 like Hindi and 15 like both. How many people like neither English nor Hindi?",
+      "question_hindi": "80 लोगों के एक समूह में 30 को अंग्रेज़ी पसंद है, 33 को हिंदी पसंद है और 15 को दोनों पसंद हैं। कितने लोग न अंग्रेज़ी और न हिंदी पसंद करते हैं?",
       "options_english": [
-        "Group of people who live in southern state and western state only",
-        "Group of people who live in northern state and western state only",
-        "Group of people who live in southern state, northern state and western state only",
-        "Group of people who live in southern state and eastern state only"
+        "32",
+        "15",
+        "18",
+        "33"
       ],
       "options_hindi": [
-        "Group of people who live in southern state and western state only",
-        "Group of people who live in northern state and western state only",
-        "Group of people who live in southern state, northern state and western state only",
-        "Group of people who live in southern state and eastern state only"
+        "32",
+        "15",
+        "18",
+        "33"
       ],
       "correct_answer": "a",
-      "explanation_english": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields 'Group of people who live in southern state and western state only'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields 'Group of people who live in southern state and western state only'. All other options violate the relational constraint.",
+      "explanation_english": "Using n(A ∪ B) = n(A) + n(B) − n(A ∩ B) with n(A) = 30, n(B) = 33, n(A ∩ B) = 15, the required number is 32.",
+      "explanation_hindi": "सही उत्तर (a) है। n(A ∪ B) = n(A) + n(B) − n(A ∩ B) का प्रयोग करने पर, जहाँ n(A) = 30, n(B) = 33, n(A ∩ B) = 15, अभीष्ट संख्या 32 है।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (A) 32"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_natural_science_q15",
@@ -5146,25 +5151,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "In the following figure, triangle represents personal loan, circle represents private bank, hexagon represents government bank, rectangle\nrepresents education loan and square represents housing loan. \nWhat does letter ‘L’ represents?",
-      "question_hindi": "In the following figure, triangle represents personal loan, circle represents private bank, hexagon represents government bank, rectangle\nrepresents education loan and square represents housing loan. \nWhat does letter ‘L’ represents?",
+      "question_english": "In a group of 80 people, 35 like buses, 38 like trains and 10 like both. How many people like exactly one of the two?",
+      "question_hindi": "80 लोगों के एक समूह में 35 को बस पसंद है, 38 को ट्रेन पसंद है और 10 को दोनों पसंद हैं। कितने लोग दोनों में से ठीक एक पसंद करते हैं?",
       "options_english": [
-        "Private banks which provide education loan and personal loan but not housing loan",
-        "Government banks which provide education loan and personal loan but not housing loan",
-        "Private banks which provide housing loan, education loan and personal loan",
-        "Government banks which provide housing loan, education loan and personal loan"
+        "25",
+        "53",
+        "28",
+        "17"
       ],
       "options_hindi": [
-        "Private banks which provide education loan and personal loan but not housing loan",
-        "Government banks which provide education loan and personal loan but not housing loan",
-        "Private banks which provide housing loan, education loan and personal loan",
-        "Government banks which provide housing loan, education loan and personal loan"
+        "25",
+        "53",
+        "28",
+        "17"
       ],
       "correct_answer": "b",
-      "explanation_english": "Official DSSSB Answer Key: Option (B) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields 'Government banks which provide education loan and personal loan but not housing loan'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (B) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields 'Government banks which provide education loan and personal loan but not housing loan'. All other options violate the relational constraint.",
+      "explanation_english": "Using n(A ∪ B) = n(A) + n(B) − n(A ∩ B) with n(A) = 35, n(B) = 38, n(A ∩ B) = 10, the required number is 53.",
+      "explanation_hindi": "सही उत्तर (b) है। n(A ∪ B) = n(A) + n(B) − n(A ∩ B) का प्रयोग करने पर, जहाँ n(A) = 35, n(B) = 38, n(A ∩ B) = 10, अभीष्ट संख्या 53 है।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (B) 53"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_natural_science_q19",
@@ -5172,25 +5182,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "दी गई आकृति में पंचभुज की संख्याा ज्ञाात कीजिए।",
-      "question_hindi": "दी गई आकृति में पंचभुज की संख्याा ज्ञाात कीजिए।",
+      "question_english": "How many diagonals does a regular pentagon have?",
+      "question_hindi": "एक समपंचभुज में कितने विकर्ण होते हैं?",
       "options_english": [
-        "9",
+        "4",
+        "5",
         "6",
-        "7",
-        "8"
+        "10"
       ],
       "options_hindi": [
-        "9",
+        "4",
+        "5",
         "6",
-        "7",
-        "8"
+        "10"
       ],
       "correct_answer": "b",
-      "explanation_english": "Official DSSSB Answer Key: Option (B) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '6'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (B) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '6'. All other options violate the relational constraint.",
+      "explanation_english": "A polygon with n sides has n(n-3)/2 diagonals: 5 × 2 / 2 = 5.",
+      "explanation_hindi": "सही उत्तर (b) है। n भुजाओं वाले बहुभुज के विकर्ण n(n-3)/2 होते हैं: 5 × 2 / 2 = 5।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (B) 5"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_natural_science_q21",

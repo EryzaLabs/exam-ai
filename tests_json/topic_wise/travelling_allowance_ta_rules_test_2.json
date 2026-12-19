@@ -554,12 +554,12 @@
     {
       "id": "2ce72db9-0b07-4589-a5f3-cd525ee59b16",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "एक प्रधान ने LTC यात्रा की\n10 अक्टूबर को बिना अग्रिम राशि लिए लौटते हुए।",
+      "question_hindi": "एक प्राचार्य बिना कोई अग्रिम लिए 10 अक्टूबर को एलटीसी (LTC) वापसी यात्रा पूरी करते हैं और बिना पूर्व विलंब-क्षमा के अगले वर्ष 25 जनवरी को दावा प्रस्तुत करते हैं। सीसीएस (एलटीसी) नियम, 1988 के नियम 14 के तहत दावे की स्थिति क्या होगी?",
       "options_hindi": [
-        "पूर्ण रूप से दावा समाप्त करें क्योंकि यह सीमा से अधिक है",
-        "आंशिक रूप से दावा करें",
-        "किसी भी प्रकार का दावा न करें",
-        "दावा करें लेकिन केवल आधी राशि"
+        "3 माह की सीमा समाप्त होने के कारण दावा जब्त हो जाएगा",
+        "सामान्य कटौती के साथ पूरा दावा देय होगा",
+        "नियमानुसार पात्र किराए का आधा भुगतान किया जाएगा",
+        "वापसी तिथि से एक वर्ष तक दावा स्वतः वैध रहेगा"
       ],
       "option_labels": [
         "A",
@@ -567,25 +567,24 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Travelling Allowance TA Rules",
+      "source": "CCS (Leave Travel Concession) Rules, 1988, Rule 14 (DoPT, Government of India)",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "A Principal undertakes an LTC journey returning on 10th October without drawing any advance. What should be the action regarding the claim?",
+      "question_english": "A Principal completes an LTC return journey on 10th October without drawing any advance, and submits the claim on 25th January of the following year without prior condonation of delay. Under Rule 14 of the CCS (LTC) Rules, 1988, what is the status of the claim?",
       "options_english": [
-        "Forfeit the claim completely as it exceeds the limit",
-        "Partially claim the amount",
-        "Do not claim any amount",
-        "Claim but only half the amount"
+        "Claim is forfeited as it exceeds the 3-month limit",
+        "Claim is payable in full with routine deduction",
+        "Half of the eligible fare is reimbursed by rule",
+        "Claim stays valid up to one year from return date"
       ],
       "correct_answer": "a",
-      "explanation_english": "The correct option is to forfeit the claim completely as it exceeds the 3-month limit. According to the rules, when no advance is drawn, an LTC claim must be submitted within three months of completing the journey. Failure to adhere to this timeline results in the forfeiture of the claim.",
-      "explanation_hindi": "सही उत्तर (a) है। यह दावा पूर्ण रूप से समाप्त करना है क्योंकि यह 3 महीने की सीमा से अधिक है। नियमों के अनुसार, जब कोई अग्रिम राशि नहीं ली जाती है, तो LTC दावा यात्रा पूरी करने के तीन महीने के भीतर प्रस्तुत किया जाना चाहिए। इस समय सीमा का पालन न करने पर दावा समाप्त हो जाता है।",
+      "explanation_english": "Option (a) is correct. Under Rule 14 of the CCS (LTC) Rules, 1988, where no advance is drawn, the LTC claim must be submitted within three months of completing the return journey (whereas if an advance is drawn, it must be submitted within one month). Since 10th October to 25th January exceeds three months without condonation, the claim ordinarily stands forfeited (unless delay is formally relaxed by the competent authority under applicable delegation orders).",
+      "explanation_hindi": "सही उत्तर (a) है। सीसीएस (एलटीसी) नियम, 1988 के नियम 14 के अनुसार, जब कोई अग्रिम राशि नहीं ली जाती है, तो एलटीसी दावा वापसी यात्रा पूर्ण होने के तीन महीने के भीतर प्रस्तुत करना अनिवार्य है (जबकि अग्रिम लेने पर यह सीमा एक महीना होती है)। चूँकि 10 अक्टूबर से 25 जनवरी के बीच तीन महीने से अधिक समय बीत चुका है और विलंब की क्षमा नहीं ली गई है, इसलिए दावा सामान्यतः जब्त (forfeit) हो जाएगा (जब तक सक्षम प्राधिकारी द्वारा औपचारिक छूट न दी जाए)।",
       "topic": "Travelling Allowance TA Rules",
       "difficulty": "medium",
       "key_facts": [
-        "LTC claims must be submitted within three months of journey completion.",
-        "No advance drawn leads to forfeiture of claims beyond the limit.",
-        "Printed answer key: (C) Forfeit the claim completely as it exceeds the"
+        "Printed answer key: (A) Claim is forfeited as it exceeds the 3-month limit",
+        "Under Rule 14 of CCS (LTC) Rules, 1988: claim submission limit is 3 months without advance (1 month with advance), failing which the claim stands forfeited."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

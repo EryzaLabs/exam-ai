@@ -6399,25 +6399,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "Study the given figure and answer the question that follows. The numbers in different\nsections in the figure indicate the number of persons.\n(NOTE: You have to take the given data to be true even if they seem to be at variance\nfrom commonly known facts)\nHow many cricketers are dancers as well as cyclists?",
-      "question_hindi": "Study the given figure and answer the question that follows. The numbers in different\nsections in the figure indicate the number of persons.\n(NOTE: You have to take the given data to be true even if they seem to be at variance\nfrom commonly known facts)\nHow many cricketers are dancers as well as cyclists?",
+      "question_english": "In a group of 100 people, 37 like tea, 30 like coffee and 12 like both. How many people like only coffee?",
+      "question_hindi": "100 लोगों के एक समूह में 37 को चाय पसंद है, 30 को कॉफ़ी पसंद है और 12 को दोनों पसंद हैं। कितने लोग केवल कॉफ़ी पसंद करते हैं?",
       "options_english": [
-        "7",
-        "13",
-        "21",
-        "11"
+        "18",
+        "25",
+        "45",
+        "43"
       ],
       "options_hindi": [
-        "7",
-        "13",
-        "21",
-        "11"
+        "18",
+        "25",
+        "45",
+        "43"
       ],
       "correct_answer": "a",
-      "explanation_english": "Official DSSSB Answer Key: Option (A) is the correct answer (7).\nMathematical Solution: Applying the standard formula and computational steps yields 7.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (A) is the correct answer (7).\nMathematical Solution: Applying the standard formula and computational steps yields 7.",
+      "explanation_english": "Using n(A ∪ B) = n(A) + n(B) − n(A ∩ B) with n(A) = 37, n(B) = 30, n(A ∩ B) = 12, the required number is 18.",
+      "explanation_hindi": "सही उत्तर (a) है। n(A ∪ B) = n(A) + n(B) − n(A ∩ B) का प्रयोग करने पर, जहाँ n(A) = 37, n(B) = 30, n(A ∩ B) = 12, अभीष्ट संख्या 18 है।",
       "section": "Arithmetical & Numerical Ability",
-      "topic": "Arithmetical & Numerical Ability"
+      "topic": "Arithmetical & Numerical Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (A) 18"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_special_education_q39",

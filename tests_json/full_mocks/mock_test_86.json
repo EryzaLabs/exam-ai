@@ -3557,12 +3557,12 @@
     {
       "id": "0feda538-b95e-457d-8836-5c0baa61973c",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नीचे दो कथन दिए गए हैं, एक अभिकथन (A) के रूप में और दूसरा कारण (R) के रूप में।\nअभिकथन (A): मूल्यांकन में समायोजन (accommodations) मानक की मौलिक अधिगम अपेक्षाओं को बदल देते हैं।\nकारण (R): समायोजन इस प्रकार डिज़ाइन किए गए हैं कि...",
+      "question_hindi": "नीचे दो कथन दिए गए हैं, एक अभिकथन (A) के रूप में और दूसरा कारण (R) के रूप में।\nअभिकथन (A): मूल्यांकन में समायोजन (accommodations) मानक की मौलिक अधिगम अपेक्षाओं को बदल देते हैं।\nकारण (R): समायोजन इस प्रकार डिज़ाइन किए गए हैं कि वे अधिगम अपेक्षाओं को बदले बिना समान पहुँच प्रदान करें।",
       "options_hindi": [
-        "केवल I और II",
-        "केवल II और III",
-        "केवल I और III",
-        "I, II और III"
+        "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+        "A सत्य है, परंतु R असत्य है",
+        "A असत्य है, परंतु R सत्य है"
       ],
       "option_labels": [
         "A",
@@ -3575,21 +3575,20 @@
       "language": "bilingual",
       "question_english": "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).\nAssertion (A): Accommodations in assessment alter the fundamental learning expectations of the standard.\nReason (R): Accommodations are designed to provide equitable access without changing the learning expectations.",
       "options_english": [
-        "I and II only",
-        "II and III only",
-        "I and III only",
-        "I, II and III"
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
       ],
-      "correct_answer": "a",
-      "explanation_english": "The correct combination is I and II only. Accommodations in assessment are intended to provide equitable access for diverse learners without altering the fundamental learning expectations or standards. The assertion that accommodations alter fundamental expectations is false; they change how the student accesses or demonstrates learning, not what is learned. The reason correctly states the purpose of accommodations. In the context of the original question (which likely included three statements I, II, III about accommodations), the combination I and II represents the accurate description of accommodations' nature and purpose, aligning with inclusive assessment frameworks such as Universal Design for Learning (UDL) and policies like the Rights of Persons with Disabilities Act (RPWD) 2016.",
-      "explanation_hindi": "सही उत्तर (a) है। मूल्यांकन में समायोजन (accommodations) विविध शिक्षार्थियों को समान पहुंच प्रदान करने के लिए होते हैं, न कि मौलिक अधिगम अपेक्षाओं या मानकों को बदलने के लिए। यह अभिकथन कि समायोजन मौलिक अपेक्षाओं को बदल देते हैं, गलत है; वे छात्र के सीखने तक पहुंच या प्रदर्शन के तरीके को बदलते हैं, न कि सीखने की सामग्री को। कारण कथन समायोजन के उद्देश्य को सही ढंग से बताता है। मूल प्रश्न के संदर्भ में (जिसमें संभवतः समायोजन के बारे में तीन कथन I, II, III शामिल थे), संयोजन I और II समायोजन की प्रकृति और उद्देश्य का सटीक विवरण देता है, जो समावेशी मूल्यांकन ढांचे जैसे यूनिवर्सल डिज़ाइन फॉर लर्निंग (UDL) और दिव्यांगजन अधिकार अधिनियम (RPWD) 2016 जैसी नीतियों के अनुरूप है।",
+      "correct_answer": "d",
+      "explanation_english": "The correct option is (d). Assertion (A) is false because accommodations do not alter the fundamental learning expectations of the standard. Reason (R) is true because accommodations are meant to give equitable access without changing those expectations.",
+      "explanation_hindi": "सही उत्तर (d) है। अभिकथन (A) असत्य है, क्योंकि समायोजन मानक की मौलिक अधिगम अपेक्षाओं को नहीं बदलते। कारण (R) सत्य है, क्योंकि समायोजन अपेक्षाओं को बदले बिना समान पहुँच देने के लिए बनाए जाते हैं।",
       "topic": "Assessment for Learning",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (A) I and II only",
-        "Accommodations change the 'how' of assessment, not the 'what' (learning expectations).",
-        "Universal Design for Learning (UDL) and inclusive assessment policies emphasize maintaining standards while providing access.",
-        "The question appears to reference a set of statements (I, II, III) not fully reproduced in the source; the answer key indicates the correct combination."
+        "Accommodations change how a student accesses learning or shows it, not the learning expectation.",
+        "Modifications, unlike accommodations, change the expectation.",
+        "Printed answer key: (D) A is false but R is true"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

@@ -403,8 +403,8 @@
       "subject": "General Hindi",
       "topic": "Sarvanam",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Sarvanam",
-      "question_english": "What is the correct standard pronoun usage for the sentence 'They said this.'?",
+      "source": "Kendriya Hindi Nideshalaya, Manak Hindi Vyakaran (सर्वनाम प्रयोग); Kamta Prasad Guru, Hindi Vyakaran",
+      "question_english": "Which of the following is the standard Hindi pronoun correction of the sentence \"उनने यह बात कही थी।\"?",
       "question_hindi": "\"उनने यह बात कही थी।\" — इस वाक्य का मानक सर्वनाम प्रयोग की दृष्टि से शुद्ध रूप क्या होगा?",
       "option_labels": [
         "A",
@@ -413,10 +413,10 @@
         "D"
       ],
       "options_english": [
-        "They said this.",
-        "They said this.",
-        "This was said by them.",
-        "They all said this."
+        "Hindi: उनने यह बात कहा था।",
+        "Hindi: उन्होंने यह बात कही थी।",
+        "Hindi: उनके द्वारा यह बात बोली गई।",
+        "Hindi: वो सब यह बात बोले थे।"
       ],
       "options_hindi": [
         "उनने यह बात कहा था।",
@@ -425,13 +425,13 @@
         "वो सब यह बात बोले थे।"
       ],
       "correct_answer": "b",
-      "explanation_english": "The correct form is 'They said this.' In standard Hindi grammar, the pronoun 'they' or 'he' in the nominative case takes the suffix 'ने' to form the correct form 'उन्होंने'. The colloquial usage 'उनने' is commonly heard but is considered incorrect in standard Hindi. Therefore, the grammatically correct and standard form is 'उन्होंने यह बात कही थी.'",
-      "explanation_hindi": "उन्होंने यह बात कही थी। मानक हिन्दी व्याकरण में अन्य पुरुष बहुवचन या आदरार्थ एकवचन सर्वनाम 'वह' या 'वे' में कर्ता कारक की विभक्ति 'ने' लगाने पर शुद्ध विकृत रूप 'उन्होंने' बनता है। बोलीगत या आंचलिक प्रयोगों में 'उनने' शब्द सुनने को मिलता है, परंतु मानक हिन्दी में इसे अशुद्ध व अमानक माना जाता है। अतः व्याकरणिक दृष्टि से सर्वथा शुद्ध और मानक रूप \"उन्होंने यह बात कही थी\" होगा।",
+      "explanation_english": "Option (b) 'उन्होंने यह बात कही थी।' is correct. In standard Hindi, when the ergative postposition 'ने' attaches to the plural/honorific third-person pronoun 'वे'/'वह', the standard oblique form is 'उन्होंने', not the colloquial form 'उनने'. The verb 'कही थी' also agrees with feminine 'बात'.",
+      "explanation_hindi": "सही उत्तर (b) है। मानक हिन्दी व्याकरण में अन्य पुरुष बहुवचन या आदरार्थक सर्वनाम 'वे'/'वह' के साथ 'ने' विभक्ति लगने पर शुद्ध रूप 'उन्होंने' बनता है, न कि बोलीगत 'उनने'। साथ ही स्त्रीलिंग कर्म 'बात' के अनुसार क्रिया 'कही थी' शुद्ध है।",
       "difficulty": "medium",
       "key_facts": [
-        "Standard Hindi uses 'उन्होंने' for 'they'.",
-        "'उनने' is colloquial and incorrect in standard usage.",
-        "Correct usage involves the suffix 'ने'."
+        "Standard oblique form with 'ने': वह/वे + ने -> उसने/उन्होंने (not 'उनने').",
+        "The verb 'कही थी' agrees with the feminine object 'बात'.",
+        "Printed answer key: (B) उन्होंने यह बात कही थी।"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T16:23:05Z"

@@ -128,9 +128,9 @@
       "subject": "General Hindi",
       "topic": "Kaal",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Kaal",
-      "question_english": "Which sentence is grammatically correct when using an intransitive verb in the simple past tense?",
-      "question_hindi": "अकर्मक क्रिया का सामान्य भूतकाल में प्रयोग होने पर कौनसा वाक्य व्याकरणिक दृष्टि से शुद्ध है?",
+      "source": "Kamta Prasad Guru, Hindi Vyakaran (काल तथा कर्ता कारक 'ने' प्रयोग नियम)",
+      "question_english": "Which Hindi sentence is grammatically correct when using an intransitive verb (अकर्मक क्रिया) in the simple past tense (सामान्य भूतकाल)?",
+      "question_hindi": "अकर्मक क्रिया का सामान्य भूतकाल में प्रयोग होने पर कौन-सा वाक्य व्याकरणिक दृष्टि से शुद्ध है?",
       "option_labels": [
         "A",
         "B",
@@ -138,10 +138,10 @@
         "D"
       ],
       "options_english": [
-        "He laughed.",
-        "He was laughed at.",
-        "He has laughed.",
-        "He laughed."
+        "Hindi sentence: उसने हँसा।",
+        "Hindi sentence: उससे हँसा गया था।",
+        "Hindi sentence: वह हँस चुका है।",
+        "Hindi sentence: वह हँसा।"
       ],
       "options_hindi": [
         "उसने हँसा।",
@@ -150,13 +150,13 @@
         "वह हँसा।"
       ],
       "correct_answer": "d",
-      "explanation_english": "He laughed. When using an intransitive verb (like 'to laugh') in the simple past tense, the subject does not take the postposition 'ne'. The subject remains without a postposition, and the verb's gender and number are determined directly according to the subject. Therefore, 'He laughed' is used in a grammatically correct and appropriate manner.",
-      "explanation_hindi": "वह हँसा। अकर्मक क्रिया (जैसे 'हँसना') का प्रयोग जब सामान्य भूतकाल में किया जाता है, तो कर्ता के साथ 'ने' परसर्ग का प्रयोग नहीं होता है। कर्ता बिना परसर्ग के रहता है तथा क्रिया का लिं ग और वचन सीधे कर्ता के अनुसार ही निर्धारित होता है। अतः \"वह हँसा\" वाक्य व्याकरणिक नियमों के पूर्णतः अनुकूल एवं शुद्ध रूप में प्रयुक्त हुआ है।",
+      "explanation_english": "Option (d) 'वह हँसा।' is correct. In Hindi, when an intransitive verb like 'हँसना' (to laugh) is used in the simple past tense, the subject does not take the ergative postposition 'ने'. The verb agrees directly with the subject's gender and number. Option (a) wrongly adds 'ने', (b) is passive/impersonal past perfect, and (c) is present perfect.",
+      "explanation_hindi": "सही उत्तर (d) है। अकर्मक क्रिया (जैसे 'हँसना') का सामान्य भूतकाल में प्रयोग होने पर कर्ता के साथ 'ने' परसर्ग नहीं लगता, और क्रिया का लिंग व वचन सीधे कर्ता के अनुसार रहता है। अतः 'वह हँसा।' शुद्ध वाक्य है।",
       "difficulty": "medium",
       "key_facts": [
-        "Intransitive verbs do not use the postposition 'ne' in the past tense.",
-        "The subject's gender and number directly determine the verb form.",
-        "Correct usage reflects adherence to grammatical rules."
+        "Intransitive verbs normally do not take the postposition 'ने' in the simple past tense.",
+        "In 'वह हँसा।', the verb agrees directly with the subject in gender and number.",
+        "Printed answer key: (D) वह हँसा।"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T16:31:02Z"

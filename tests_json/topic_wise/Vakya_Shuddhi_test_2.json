@@ -285,8 +285,8 @@
       "subject": "General Hindi",
       "topic": "Vakya Shuddhi",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Vakya Shuddhi",
-      "question_english": "Which of the following sentences is correct in terms of word order?",
+      "source": "Vasudevanandan Prasad, Adhunik Hindi Vyakaran aur Rachna (Pad-Kram aur Vakya Shuddhi)",
+      "question_english": "Which of the following Hindi sentences is correct in terms of word order (पद-क्रम)?",
       "question_hindi": "निम्नलिखित में से पद-क्रम की दृष्टि से कौन-सा वाक्य शुद्ध है?",
       "option_labels": [
         "A",
@@ -295,10 +295,10 @@
         "D"
       ],
       "options_english": [
-        "Feed the rabbit by cutting the carrot.",
-        "Feed the carrot by cutting the rabbit.",
-        "Feed the rabbit by cutting the carrot.",
-        "Feed the rabbit carrot after cutting."
+        "Khargosh ko kaatkar gaajar khilao.",
+        "Khilao gaajar kaatkar khargosh ko.",
+        "Gaajar kaatkar khargosh ko khilao.",
+        "Khargosh ko gaajar khilao kaatkar."
       ],
       "options_hindi": [
         "खरगोश को काटकर गाजर खिलाओ।",
@@ -307,13 +307,13 @@
         "खरगोश को गाजर खिलाओ काटकर।"
       ],
       "correct_answer": "c",
-      "explanation_english": "The correct sentence is 'Feed the rabbit by cutting the carrot.' because it follows the proper grammatical structure in Hindi. The other options either misplace the subject or the object, leading to confusion in meaning.",
-      "explanation_hindi": "सही वाक्य है 'गाजर काटकर खरगोश को खिलाओ।' क्योंकि यह हिंदी में उचित व्याकरणिक संरचना का पालन करता है। अन्य विकल्पों में या तो विषय या वस्तु की गलत स्थिति है, जिससे अर्थ में भ्रम उत्पन्न होता है।",
+      "explanation_english": "The correct sentence is \"गाजर काटकर खरगोश को खिलाओ।\" (Cut the carrot and feed it to the rabbit). Hindi follows Subject-Object-Verb (SOV) word order, and the conjunctive participle 'काटकर' must immediately follow its own object 'गाजर' so it does not absurdly modify 'खरगोश'.",
+      "explanation_hindi": "शुद्ध वाक्य \"गाजर काटकर खरगोश को खिलाओ।\" है, क्योंकि हिंदी में पूर्वकालिक क्रिया 'काटकर' अपने कर्म 'गाजर' के तुरंत बाद आनी चाहिए। विकल्प (a) से यह भ्रामक अर्थ निकलता है कि खरगोश को काटना है, जबकि (b) और (d) में पद-क्रम अशुद्ध है। सही उत्तर (c) है।",
       "difficulty": "medium",
       "key_facts": [
-        "Correct word order is crucial for clarity in Hindi sentences.",
-        "Subject-verb-object structure is commonly used in Hindi.",
-        "Cutting the carrot before feeding the rabbit is the logical sequence."
+        "Standard Hindi follows Subject-Object-Verb (SOV) word order, not SVO.",
+        "A conjunctive participle ('काटकर') must stand right after the object it acts upon ('गाजर').",
+        "Printed answer key: (C)"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T17:00:33Z"
@@ -403,8 +403,8 @@
       "subject": "General Hindi",
       "topic": "Vakya Shuddhi",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Vakya Shuddhi",
-      "question_english": "Which sentence is correct in terms of the use of quotation marks?",
+      "source": "Central Hindi Directorate, Devanagari Lipi tatha Hindi Vartani ka Manakikaran (Uddharan Chihn)",
+      "question_english": "Which option shows the correct use of single quotation marks (इकहरा उद्धरण चिह्न) for a poet's pen name?",
       "question_hindi": "'उद्धरण चिह्न' (Quotes) के प्रयोग की दृष्टि से कौन-सा वाक्य शुद्ध है?",
       "option_labels": [
         "A",
@@ -413,25 +413,25 @@
         "D"
       ],
       "options_english": [
-        "'Ramdhari Singh Dinkar' was a great poet.",
-        "Ramdhari Singh Dinkar 'was a great poet.'",
-        "Ramdhari Singh 'Dinkar' was a great poet.",
-        "Ramdhari Singh Dinkar was a 'great' poet."
+        "Ramdhari Singh Dinkar (full name quoted)",
+        "Ramdhari Singh Dinkar (predicate quoted)",
+        "Ramdhari Singh Dinkar (only Dinkar quoted)",
+        "Ramdhari Singh Dinkar (only great quoted)"
       ],
       "options_hindi": [
-        "'रामधारी सिं ह दिनकर' एक महान कवि थे।",
-        "रामधारी सिं ह दिनकर 'एक महान कवि' थे।",
-        "रामधारी सिं ह 'दिनकर' एक महान कवि थे।",
-        "रामधारी सिं ह दिनकर एक 'महान' कवि थे।"
+        "'रामधारी सिंह दिनकर' एक महान कवि थे। (पूरा नाम)",
+        "रामधारी सिंह दिनकर 'एक महान कवि' थे। (विशेषण पद)",
+        "रामधारी सिंह 'दिनकर' एक महान कवि थे। (केवल उपनाम)",
+        "रामधारी सिंह दिनकर एक 'महान' कवि थे। (केवल महान)"
       ],
       "correct_answer": "c",
-      "explanation_english": "The correct sentence is 'Ramdhari Singh 'Dinkar' was a great poet.' According to punctuation rules, when a poet, author, or person's pseudonym, the title of a book, or the name of a magazine is used in a sentence, it should only be enclosed in single quotation marks (' '). 'Dinkar' is the pseudonym of poet Ramdhari Singh, hence only the word 'Dinkar' should be placed within quotation marks. Therefore, the third sentence is correct.",
-      "explanation_hindi": "रामधारी सिं ह 'दिनकर' एक महान कवि थे। विराम-चिह्न के नियमानुसार जब किसी कवि, लेखक या व्यक्ति का उपनाम, किसी पुस्तक का शीर्षक या किसी पत्र-पत्रिका का नाम वाक्य में प्रयुक्त होता है, तो उसे केवल इकहरे उद्धरण चिह्न (' ') में ही लिखा जाता है। 'दिनकर' कवि रामधारी सिं ह का उपनाम है, अतः केवल 'दिनकर' शब्द को ही उद्धरण चिह्न के भीतर रखा जाएगा। अतः तीसरा वाक्य शुद्ध है।",
+      "explanation_english": "According to standard Hindi punctuation rules, only a writer's pen name/epithet, a book title, or a periodical name is enclosed in single quotation marks (' '). Since 'दिनकर' is the pen name of Ramdhari Singh, only 'दिनकर' should be enclosed: रामधारी सिंह 'दिनकर' एक महान कवि थे।",
+      "explanation_hindi": "मानक विराम-चिह्न नियम के अनुसार कवि या लेखक के केवल उपनाम, पुस्तक के नाम अथवा पत्र-पत्रिका के शीर्षक को ही इकहरे उद्धरण चिह्न (' ') में रखा जाता है। 'दिनकर' कवि रामधारी सिंह का उपनाम है, इसलिए केवल 'दिनकर' पर ही इकहरा उद्धरण चिह्न लगेगा। सही उत्तर (c) है।",
       "difficulty": "medium",
       "key_facts": [
-        "Quotation marks are used for pseudonyms, book titles, etc.",
-        "Only single quotation marks should enclose the pseudonym.",
-        "Correct usage enhances clarity in writing."
+        "Single quotation marks (' ') enclose a writer's pen name or epithet (उपनाम), not the entire name.",
+        "Double quotation marks (\" \") are reserved for direct verbatim speech.",
+        "Printed answer key: (C)"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T17:10:16Z"

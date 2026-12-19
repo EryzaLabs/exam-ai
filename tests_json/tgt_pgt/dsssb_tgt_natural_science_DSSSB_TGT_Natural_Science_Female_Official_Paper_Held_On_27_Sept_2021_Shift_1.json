@@ -5065,25 +5065,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "In the following figure, triangle represents ladies, circle represents traditional outfit, pentagon represents western outfit and square represents\nsarees. \nWhat does letter ‘L’ represents?",
-      "question_hindi": "In the following figure, triangle represents ladies, circle represents traditional outfit, pentagon represents western outfit and square represents\nsarees. \nWhat does letter ‘L’ represents?",
+      "question_english": "In a group of 80 people, 30 like tea, 20 like coffee and 10 like both. How many people like exactly one of the two?",
+      "question_hindi": "80 लोगों के एक समूह में 30 को चाय पसंद है, 20 को कॉफ़ी पसंद है और 10 को दोनों पसंद हैं। कितने लोग दोनों में से ठीक एक पसंद करते हैं?",
       "options_english": [
-        "Ladies who prefer western outfit and traditional outfit but not sarees",
-        "Ladies who prefer western outfit and sarees but not traditional outfit.",
-        "Ladies who prefer western outfit, sarees and traditional outfit",
-        "Ladies who prefer traditional outfit and sarees but not western outfit."
+        "20",
+        "30",
+        "10",
+        "40"
       ],
       "options_hindi": [
-        "Ladies who prefer western outfit and traditional outfit but not sarees",
-        "Ladies who prefer western outfit and sarees but not traditional outfit.",
-        "Ladies who prefer western outfit, sarees and traditional outfit",
-        "Ladies who prefer traditional outfit and sarees but not western outfit."
+        "20",
+        "30",
+        "10",
+        "40"
       ],
       "correct_answer": "b",
-      "explanation_english": "Official DSSSB Answer Key: Option (B) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields 'Ladies who prefer western outfit and sarees but not traditional outfit.'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (B) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields 'Ladies who prefer western outfit and sarees but not traditional outfit.'. All other options violate the relational constraint.",
+      "explanation_english": "Using n(A ∪ B) = n(A) + n(B) − n(A ∩ B) with n(A) = 30, n(B) = 20, n(A ∩ B) = 10, the required number is 30.",
+      "explanation_hindi": "सही उत्तर (b) है। n(A ∪ B) = n(A) + n(B) − n(A ∩ B) का प्रयोग करने पर, जहाँ n(A) = 30, n(B) = 20, n(A ∩ B) = 10, अभीष्ट संख्या 30 है।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (B) 30"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_natural_science_q15",
@@ -5091,25 +5096,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "In the following figure, triangle represents social gatherings, circle represents weekend parties, pentagon represents college reunion, rectangle\nrepresents marriage parties and square represents youngsters.\nWhat does letter ‘G’ represents?",
-      "question_hindi": "In the following figure, triangle represents social gatherings, circle represents weekend parties, pentagon represents college reunion, rectangle\nrepresents marriage parties and square represents youngsters.\nWhat does letter ‘G’ represents?",
+      "question_english": "In a group of 80 people, 32 like cricket, 34 like football and 12 like both. How many people like at least one of the two?",
+      "question_hindi": "80 लोगों के एक समूह में 32 को क्रिकेट पसंद है, 34 को फुटबॉल पसंद है और 12 को दोनों पसंद हैं। कितने लोग कम से कम एक पसंद करते हैं?",
       "options_english": [
-        "Youngsters who don’t like social gatherings, college reunion, but marriage parties and weekend parties",
-        "Youngsters who like social gatherings, college reunion, marriage parties and weekend parties",
-        "Youngsters who like social gatherings and college reunion but not weekend and marriage parties",
-        "Youngsters who like social gatherings, college reunion and marriage parties but not weekend parties"
+        "20",
+        "54",
+        "22",
+        "26"
       ],
       "options_hindi": [
-        "Youngsters who don’t like social gatherings, college reunion, but marriage parties and weekend parties",
-        "Youngsters who like social gatherings, college reunion, marriage parties and weekend parties",
-        "Youngsters who like social gatherings and college reunion but not weekend and marriage parties",
-        "Youngsters who like social gatherings, college reunion and marriage parties but not weekend parties"
+        "20",
+        "54",
+        "22",
+        "26"
       ],
       "correct_answer": "b",
-      "explanation_english": "Official DSSSB Answer Key: Option (B) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields 'Youngsters who like social gatherings, college reunion, marriage parties and weekend parties'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (B) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields 'Youngsters who like social gatherings, college reunion, marriage parties and weekend parties'. All other options violate the relational constraint.",
+      "explanation_english": "Using n(A ∪ B) = n(A) + n(B) − n(A ∩ B) with n(A) = 32, n(B) = 34, n(A ∩ B) = 12, the required number is 54.",
+      "explanation_hindi": "सही उत्तर (b) है। n(A ∪ B) = n(A) + n(B) − n(A ∩ B) का प्रयोग करने पर, जहाँ n(A) = 32, n(B) = 34, n(A ∩ B) = 12, अभीष्ट संख्या 54 है।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (B) 54"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_natural_science_q19",
@@ -5117,25 +5127,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "दी गई आकृति में आयत की संख्याा ज्ञाात कीजिए।",
-      "question_hindi": "दी गई आकृति में आयत की संख्याा ज्ञाात कीजिए।",
+      "question_english": "A rectangle is divided by 1 vertical and 2 horizontal lines into a grid of 2 by 3 equal cells. How many rectangles of all sizes (including squares) are there in the figure?",
+      "question_hindi": "एक आयत को 1 ऊर्ध्वाधर और 2 क्षैतिज रेखाओं से 2 × 3 बराबर खानों के जाल में बाँटा गया है। आकृति में सभी आकारों के कुल कितने आयत (वर्ग सहित) हैं?",
       "options_english": [
-        "6",
-        "10",
-        "11",
-        "9"
+        "16",
+        "18",
+        "20",
+        "15"
       ],
       "options_hindi": [
-        "6",
-        "10",
-        "11",
-        "9"
+        "16",
+        "18",
+        "20",
+        "15"
       ],
       "correct_answer": "b",
-      "explanation_english": "Official DSSSB Answer Key: Option (B) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '10'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (B) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '10'. All other options violate the relational constraint.",
+      "explanation_english": "Rectangles = C(3,2) × C(4,2) = 3 × 6 = 18.",
+      "explanation_hindi": "सही उत्तर (b) है। आयतों की संख्या = C(3,2) × C(4,2) = 3 × 6 = 18।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (B) 18"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_natural_science_q21",

@@ -124,10 +124,10 @@
         "You are requested to close the main archive gate immediately."
       ],
       "options_hindi": [
-        "मुख्य अभिलेखागार का गेट तुरंत बंद किया जाए।",
-        "मुख्य अभिलेखागार का गेट तुरंत बंद किया जाए।",
-        "मुख्य अभिलेखागार का गेट तुरंत आपके द्वारा बंद किया जाना चाहिए।",
-        "आपसे अनुरोध है कि मुख्य अभिलेखागार का गेट तुरंत बंद करें।"
+        "Let the main archive gate closed immediately.",
+        "Let the main archive gate be closed immediately.",
+        "The main archive gate should be closed by you immediately.",
+        "You are requested to close the main archive gate immediately."
       ],
       "correct_answer": "b",
       "explanation_english": "The correct passive conversion is 'Let the main archive gate be closed immediately.' This option correctly uses the passive voice to convey the command. The other options either misuse the structure or do not convey the command effectively.",
@@ -858,10 +858,10 @@
         "Unless you do not pay the fee on time, your membership will be cancelled."
       ],
       "options_hindi": [
-        "यदि आप समय पर शुल्क का भुगतान नहीं करते हैं, तो आपकी सदस्यता रद्द कर दी जाएगी।",
-        "यदि आप समय पर शुल्क का भुगतान नहीं करते हैं, तो आपकी सदस्यता रद्द नहीं होगी।",
-        "यदि आप समय पर शुल्क का भुगतान करेंगे, तो आपकी सदस्यता रद्द कर दी जाएगी।",
-        "यदि आप समय पर शुल्क का भुगतान नहीं करते हैं, तो आपकी सदस्यता रद्द कर दी जाएगी।"
+        "Unless you pay the fee on time, your membership will be cancelled.",
+        "Unless you pay the fee on time, your membership will not be cancelled.",
+        "Unless you will pay the fee on time, your membership will be cancelled.",
+        "Unless you do not pay the fee on time, your membership will be cancelled."
       ],
       "correct_answer": "a",
       "explanation_english": "Unless you pay the fee on time, your membership will be cancelled. The negative conditional conjunction ‘unless’ means ‘if... not’. Converting a negative conditional clause introduced by ‘if’ into a clause governed by ‘unless’ requires removing the auxiliary negation ‘do not’ while retaining the affirmative verb form. This structural shift preserves the original meaning without creating a double negative, ensuring that failure to pay on time results in the specified membership cancellation.",
@@ -1538,16 +1538,16 @@
     {
       "id": "2655460b-612b-49bd-adee-b09bd4fa11f7",
       "created_at": "2026-10-20T19:00:00.000+00:00",
-      "question_english": "Under Rule 8 of the Central Civil Services (Pension) Rules, 2021 [formerly Rule 9 of CCS (Pension) Rules, 1972], what statutory action can be taken regarding the pension of a retired Government servant if they are found guilty of grave misconduct or negligence in departmental proceedings instituted prior to retirement?",
-      "question_hindi": "केंद्रीय सिविल सेवा (पेंशन) नियम, 2021 के नियम 8 [पूर्व में सीसीएस (पेंशन) नियम, 1972 का नियम 9] के तहत, यदि किसी सेवानिवृत्त सरकारी कर्मचारी को सेवानिवृत्ति से पूर्व शुरू की गई विभागीय कार्यवाही में गंभीर कदाचार या घोर लापरवाही का दोषी पाया जाता है, तो उसकी पेंशन के संबंध में क्या वैधानिक कार्रवाई की जा सकती है?",
+      "question_english": "Under Rule 8 of the Central Civil Services (Pension) Rules, 2021, what statutory action can be taken regarding the pension of a retired Government servant found guilty of grave misconduct or negligence in departmental proceedings instituted prior to retirement?",
+      "question_hindi": "केंद्रीय सिविल सेवा (पेंशन) नियम, 2021 के नियम 8 के अंतर्गत, यदि किसी सेवानिवृत्त सरकारी कर्मचारी को सेवानिवृत्ति से पूर्व शुरू की गई विभागीय कार्यवाही में गंभीर कदाचार या घोर लापरवाही का दोषी पाया जाता है, तो उसकी पेंशन के संबंध में क्या वैधानिक कार्रवाई की जा सकती है?",
       "options_english": [
-        "President may withhold pension fully or partly, permanently or specified term",
+        "President may withhold or withdraw pension fully or partly, permanently or temporarily",
         "Pension entitlement remains completely unaffected regardless of departmental inquiry findings",
         "Accumulated GPF balance alone is withheld while full monthly pension is disbursed regularly",
         "Monthly pension payments are automatically transferred to the legal spouse of the retiree"
       ],
       "options_hindi": [
-        "राष्ट्रपति पेंशन को स्थायी रूप से अथवा निर्दिष्ट अवधि के लिए पूर्णतः या आंशिक रूप से रोक सकते हैं",
+        "राष्ट्रपति पेंशन को स्थायी रूप से या निर्दिष्ट अवधि के लिए पूर्णतः या आंशिक रूप से रोक या वापस ले सकते हैं",
         "विभागीय जांच के निष्कर्षों की परवाह किए बिना पेंशन पात्रता पूरी तरह अप्रभावित रहती है",
         "केवल संचित जीपीएफ (GPF) शेष रोका जाता है जबकि पूर्ण मासिक पेंशन नियमित रूप से दी जाती है",
         "मासिक पेंशन भुगतान स्वतः ही सेवानिवृत्त कर्मचारी के कानूनी जीवनसाथी को स्थानांतरित कर दिया जाता है"
@@ -1559,16 +1559,18 @@
         "D"
       ],
       "correct_answer": "a",
-      "explanation_english": "Under Rule 8 of CCS (Pension) Rules, 2021 (corresponding to erstwhile Rule 9 of CCS Pension Rules, 1972):\n\n1. Presidential Prerogative: The President reserves the right of withholding a pension or gratuity, or both, either in full or in part, or withdrawing a pension in full or in part, whether permanently or for a specified period, and of ordering recovery from a pension or gratuity of the whole or part of any pecuniary loss caused to the Government.\n2. Condition Precedent: This power is exercised if, in any departmental or judicial proceedings, the pensioner is found guilty of 'grave misconduct' or 'negligence' committed during the period of service (including service rendered upon re-employment).\n3. Departmental Proceedings Before Retirement: If departmental proceedings were already instituted under Rule 14 of CCS (CCA) Rules before retirement, they are deemed to be proceedings under Rule 8 and continue before the inquiry authority as if the employee had remained in service.\n4. Consultation with UPSC: In all such cases where the President exercises this power, consultation with the Union Public Service Commission (UPSC) is statutorily mandatory before the final order withholding or withdrawing the pension is issued.",
-      "explanation_hindi": "केंद्रीय सिविल सेवा (पेंशन) नियम, 2021 के नियम 8 (पूर्ववर्ती 1972 के नियम 9) के अनुसार:\n\n1. राष्ट्रपति का वैधानिक अधिकार: यदि किसी विभागीय या न्यायिक कार्यवाही में सेवानिवृत्त सरकारी कर्मचारी को उसकी सेवाकाल के दौरान किए गए 'गंभीर कदाचार' (Grave Misconduct) अथवा 'घोर लापरवाही' (Negligence) का दोषी पाया जाता है, तो राष्ट्रपति को उसकी पेंशन या ग्रेच्युटी अथवा दोनों को पूर्णतः या आंशिक रूप से, स्थायी रूप से अथवा किसी निश्चित अवधि के लिए रोकने (withhold) या वापस लेने (withdraw) का तथा सरकारी वित्तीय नुकसान की वसूली का आदेश देने का वैधानिक अधिकार है।\n2. सेवानिवृत्ति पूर्व शुरू की गई कार्यवाही: यदि अनुशासनात्मक कार्यवाही कर्मचारी की सेवानिवृत्ति से पूर्व नियम 14 के तहत प्रारंभ की जा चुकी थी, तो वह नियम 8 के तहत स्वतः जारी मानी जाएगी।\n3. संघ लोक सेवा आयोग (UPSC) से परामर्श: पेंशन रोकने अथवा रद्द करने का अंतिम आदेश पारित करने से पूर्व संघ लोक सेवा आयोग (UPSC) से अनिवार्य परामर्श किया जाना आवश्यक है।\n4. पेंशन की सुरक्षा: पेंशन कोई दान या कृपा नहीं है, लेकिन गंभीर कदाचार सिद्ध होने पर यह अधिकार सीमित हो जाता है।",
+      "explanation_english": "Under Rule 8 of the Central Civil Services (Pension) Rules, 2021, the President reserves the right to withhold a pension or gratuity (or both), or withdraw a pension in full or in part—permanently or for a specified period—and to order recovery of pecuniary loss caused to the Government, if the pensioner is found guilty of grave misconduct or negligence during service in departmental or judicial proceedings. Departmental proceedings initiated before retirement under Rule 14 of the CCS (CCA) Rules, 1965 continue under Rule 8, and consultation with UPSC is mandatory before passing the final order.",
+      "explanation_hindi": "सही उत्तर (a) है। केंद्रीय सिविल सेवा (पेंशन) नियम, 2021 के नियम 8 के अनुसार यदि किसी विभागीय या न्यायिक कार्यवाही में सेवानिवृत्त सरकारी कर्मचारी को सेवाकाल के गंभीर कदाचार या लापरवाही का दोषी पाया जाता है, तो राष्ट्रपति पेंशन या ग्रेच्युटी (अथवा दोनों) को पूर्णतः या आंशिक रूप से, स्थायी रूप से या निश्चित अवधि के लिए रोक अथवा वापस ले सकते हैं और सरकारी वित्तीय हानि की वसूली का आदेश दे सकते हैं। सेवानिवृत्ति से पूर्व शुरू की गई विभागीय कार्यवाही नियम 8 के तहत जारी मानी जाती है तथा अंतिम आदेश से पहले UPSC से परामर्श अनिवार्य है।",
       "topic": "DoE Directorate of Education, Delhi: Circulars and Guidelines",
       "difficulty": "medium",
-      "source": "AI-generated from supplied reference material; DoE Directorate of Education, Delhi: Circulars and Guidelines",
+      "source": "Central Civil Services (Pension) Rules, 2021, Rule 8",
       "subject": "UPSC Principal Paper",
       "language": "bilingual",
       "key_facts": [
-        "Printed answer key: (A) President may withhold pension fully or partly, permanently or specified term",
-        "Answer explanation extracted from supplied reference material: partly, permanently or specified term Under Central Civil Services (Pension) Rules, if a retired government servant is found guilty of grave misconduct or negligence in departmental proceedings initiated before retirement, the President of India holds statutory power to withhold or withdraw pension, either fully or partially, permanently or for a specified duration, based on findings."
+        "Printed answer key: (A)",
+        "Rule 8 of CCS (Pension) Rules, 2021 empowers the President to withhold or withdraw pension.",
+        "Pre-retirement Rule 14 departmental proceedings continue under Rule 8.",
+        "Consultation with UPSC is mandatory before issuing the final order."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-20T19:00:00.000+00:00"
@@ -3170,7 +3172,7 @@
         "District Disaster Management Authority D (DDMA)"
       ],
       "correct_answer": "d",
-      "explanation_english": "District Disaster Management Authority (DDMA) The District Disaster Management Authority, chaired by the District Magistrate or District Collector, oversees district-level disaster planning, school safety compliance, and emergency responses. The DDMA reviews institutional disaster management plans, coordinates local response resources, orders safety inspections, and ensures compliance with statutory disaster guidelines. District oversight integrates individual schools into broaderPinepage regional emergency management networks.",
+      "explanation_english": "District Disaster Management Authority (DDMA) The District Disaster Management Authority, chaired by the District Magistrate or District Collector, oversees district-level disaster planning, school safety compliance, and emergency responses. The DDMA reviews institutional disaster management plans, coordinates local response resources, orders safety inspections, and ensures compliance with statutory disaster guidelines. District oversight integrates individual schools into broader regional emergency management networks.",
       "explanation_hindi": "सही उत्तर (D) है: जिला आपदा प्रबंधन प्राधिकरण (DDMA)। इस उपाय से पहचाने गए जोखिमों को कम करने, आपात स्थिति के लिए तैयारी बढ़ाने और विद्यार्थियों तथा कर्मचारियों की सुरक्षित निकासी/सुरक्षा में मदद मिलती है।",
       "topic": "MoE, NCPCR, and NDMA Guidelines for School Safety and Security",
       "difficulty": "medium",
@@ -3994,10 +3996,10 @@
         "Programme"
       ],
       "options_hindi": [
-        "प्रोग्राम",
-        "प्रोग्रामिंग",
-        "प्रोग्राम्म",
-        "प्रोग्राम"
+        "Program",
+        "Programing",
+        "Programm",
+        "Programme"
       ],
       "correct_answer": "d",
       "explanation_english": "The correct option is 'Programme', which is the British English spelling for an official plan or schedule of work. 'Program' is the American English variant, while 'Programing' and 'Programm' are incorrect spellings.",

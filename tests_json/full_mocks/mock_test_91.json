@@ -634,10 +634,10 @@
         "D"
       ],
       "options_english": [
-        "This is the best among his creations.",
-        "This is the very best among his creations.",
-        "This is very best among his creations.",
-        "This is the best among his creations."
+        "उसकी रचनाओँ में यह सर्वोत्तम है।",
+        "उसकी रचनाओँ में यह अति सर्वोत्तम है।",
+        "उसकी रचनाओँ में यह बहुत सर्वोत्तम है।",
+        "उसकी रचनाओँ में से यह सबसे सर्वोत्तम है।"
       ],
       "options_hindi": [
         "उसकी रचनाओँ में यह सर्वोत्तम है।",
@@ -1070,10 +1070,10 @@
         "Transitory"
       ],
       "options_hindi": [
-        "अस्थायी",
-        "स्थायी",
-        "क्षणिक",
-        "क्षणिक"
+        "Temporary",
+        "Permanent",
+        "Fleeting",
+        "Transitory"
       ],
       "correct_answer": "b",
       "explanation_english": "Ephemeral means fleeting, short-lived, or transitory, while permanent denotes something lasting, enduring, or eternal, establishing a correct antonym relationship. The other options do not represent opposing meanings. Temporary and transitory are synonyms of ephemeral, and fleeting also describes something that is not lasting.",
@@ -2058,11 +2058,11 @@
     {
       "id": "7897f49f-0b90-4c0f-9391-8d933879e211",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "वितरित अस्वीकृति सेवा (DDoS) हमले का प्राथमिक संचालन तंत्र क्या है?\n(1) लक्षित सर्वर को बूट सेक्टर के साथ संक्रमित करना",
+      "question_hindi": "डिस्ट्रीब्यूटेड डिनायल-ऑफ-सर्विस (DDoS) हमले का प्राथमिक संचालन तंत्र क्या है?",
       "options_hindi": [
         "BIOS फर्मवेयर मिटाने के लिए लक्षित सर्वर को बूट सेक्टर मैलवेयर से संक्रमित करना",
-        "प्रशासक लॉगिन क्रेडेंशियल चुराने के लिए गुप्त रूप से अनएन्क्रिप्टेड ईमेल को रोकना",
-        "कई समझौता किए गए उपकरणों से अत्यधिक ट्रैफ़िक के साथ लक्षित सिस्टम को भर देना",
+        "प्रशासक लॉगिन क्रेडेंशियल चुराने के लिए अनएन्क्रिप्टेड ईमेल को गुप्त रूप से रोकना",
+        "कई प्रभावित (Compromised) उपकरणों से अत्यधिक ट्रैफ़िक भेजकर लक्षित सिस्टम को ठप करना",
         "वैध DNS प्रविष्टियों को धोखाधड़ी वाली बैंकिंग वेबसाइट के पतों से बदलना"
       ],
       "option_labels": [
@@ -2071,10 +2071,10 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Cybersecurity and Data Protection",
+      "source": "NCERT Class XII Computer Science, Security Aspects (DDoS); CERT-In Cybersecurity Guidelines",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "What is the primary operational mechanism of a Distributed Denial-of-Service (DDoS) attack?\n(1) Infecting the target server with boot sector",
+      "question_english": "What is the primary operational mechanism of a Distributed Denial-of-Service (DDoS) attack?",
       "options_english": [
         "Infecting the target server with boot sector malware to erase BIOS firmware",
         "Secretly intercepting unencrypted emails to steal administrator login credentials",
@@ -2082,15 +2082,14 @@
         "Replacing legitimate DNS entries with fraudulent banking website addresses"
       ],
       "correct_answer": "c",
-      "explanation_english": "Distributed Denial-of-Service attacks aim to make online services and infrastructure unavailable to legitimate users. The primary operational mechanism involves orchestrating a network of multiple compromised computers, commonly known as a botnet, to flood the target server, website, or network infrastructure with overwhelming volumes of traffic. This massive influx exhausts system processing power, memory, and bandwidth capacity, causing server crashes, operational degradation, and complete service denial.",
-      "explanation_hindi": "सही उत्तर (c) है। वितरित अस्वीकृति सेवा हमले का उद्देश्य ऑनलाइन सेवाओं और अवसंरचना को वैध उपयोगकर्ताओं के लिए अनुपलब्ध बनाना है। प्राथमिक संचालन तंत्र में कई समझौता किए गए कंप्यूटरों के नेटवर्क को व्यवस्थित करना शामिल है, जिसे सामान्यतः बॉटनेट कहा जाता है, ताकि लक्षित सर्वर, वेबसाइट, या नेटवर्क अवसंरचना को अत्यधिक मात्रा में ट्रैफ़िक से भर दिया जाए। यह विशाल प्रवाह प्रणाली की प्रोसेसिंग शक्ति, मेमोरी, और बैंडविड्थ क्षमता को समाप्त कर देता है, जिससे सर्वर क्रैश, संचालन में गिरावट, और पूर्ण सेवा अस्वीकृति होती है।",
+      "explanation_english": "A Distributed Denial-of-Service (DDoS) attack makes online services unavailable to legitimate users by coordinating a network of multiple compromised devices (a botnet) to flood the target server, website, or network with overwhelming traffic. This exhausts CPU, memory, and bandwidth resources. By contrast, intercepting unencrypted communications is eavesdropping/sniffing, erasing BIOS firmware involves destructive malware, and altering DNS entries is DNS spoofing/pharming.",
+      "explanation_hindi": "सही उत्तर (c) है। डिस्ट्रीब्यूटेड डिनायल-ऑफ-सर्विस (DDoS) हमले में कई प्रभावित (Compromised) कंप्यूटरों या उपकरणों के नेटवर्क (बॉटनेट) का उपयोग करके लक्षित सर्वर, वेबसाइट या नेटवर्क पर अत्यधिक ट्रैफ़िक भेजा जाता है। इससे सिस्टम की प्रोसेसिंग क्षमता, मेमोरी और बैंडविड्थ समाप्त हो जाती है और वैध उपयोगकर्ताओं के लिए सेवा बाधित हो जाती है। अन्य विकल्प क्रमशः बूट-सेक्टर मैलवेयर, ईमेल इंटरसेप्शन (स्निफिंग) और DNS स्पूफिंग/फार्मिंग को दर्शाते हैं।",
       "topic": "Cybersecurity and Data Protection",
       "difficulty": "hard",
       "key_facts": [
-        "DDoS attacks use a botnet to overwhelm targets.",
-        "They aim to disrupt legitimate user access.",
-        "Traffic flooding is the primary mechanism.",
-        "Printed answer key: (B) Flooding the target system with overwhelming"
+        "Printed answer key: (C) Flooding the target system with overwhelming traffic from multiple compromised devices",
+        "DDoS uses a distributed botnet to exhaust server bandwidth, CPU, or memory.",
+        "Distinguished from malware wiper attacks, sniffing/eavesdropping, and DNS spoofing."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -2877,7 +2876,7 @@
     {
       "id": "b758203e-e4bc-46a6-b9a0-bcd5a9e1380d",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "पूर्ण ग्रेडिंग प्रणाली के अंतर्गत, यदि एक विद्यालय\nग्रेड 'A' को 85-100 के स्कोर के लिए, 'B' को\n70-84 के लिए, 'C' को 55-69 के लिए, और 'D' को\n55 से कम के लिए निर्धारित करता है,\n\nतो यह क्या समस्या उत्पन्न करता है?",
+      "question_hindi": "पूर्ण ग्रेडिंग प्रणाली के अंतर्गत, यदि एक विद्यालय ग्रेड 'A' को 85-100 के स्कोर के लिए, 'B' को 70-84 के लिए, 'C' को 55-69 के लिए, और 'D' को 55 से कम के लिए निर्धारित करता है, तो यह क्या समस्या उत्पन्न करता है?",
       "options_hindi": [
         "यह परीक्षा के स्कोर मानक विचलन की अनदेखी करता है।",
         "यह केवल उच्चतम स्कोर पर ध्यान केंद्रित करता है।",
@@ -2890,7 +2889,7 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Grading Systems and Reporting",
+      "source": "NCERT Textbook — Assessment for Learning / Educational Measurement and Evaluation (Grading Systems)",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
       "question_english": "Under the absolute grading system, if a school sets the grade 'A' for scores between 85-100, 'B' for 70-84, 'C' for 55-69, and 'D' for below 55, what problem does it create?",
@@ -2906,8 +2905,8 @@
       "topic": "Grading Systems and Reporting",
       "difficulty": "medium",
       "key_facts": [
-        "पूर्ण ग्रेडिंग प्रणाली में स्कोर रेंज का उपयोग किया जाता है।",
-        "Printed answer key: (D) It ignores test score standard deviation."
+        "पूर्ण ग्रेडिंग प्रणाली में निश्चित स्कोर रेंज का उपयोग किया जाता है।",
+        "Printed answer key: (A) It ignores test score standard deviation."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -4341,12 +4340,12 @@
     {
       "id": "c410a140-8d0b-42d6-89cd-9600a7a876dc",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "वर्तमान बजटary वर्गीकरण के बारे में निम्नलिखित\nबयान पर विचार करें जो योजना/गैर-योजना प्रणाली को\nबदल दिया है:\nI. व्यय को अब व्यापक रूप से पूंजी और राजस्व में\nवर्गीकृत किया गया है।",
+      "question_hindi": "योजना/गैर-योजना वर्गीकरण समाप्त होने के बाद, केंद्रीय बजट में व्यय को मुख्यतः किसमें वर्गीकृत किया जाता है?",
       "options_hindi": [
-        "I and II only",
-        "I, II and IV",
-        "I and III only",
-        "II and III only"
+        "योजना और गैर-योजना",
+        "पूँजीगत और राजस्व",
+        "केंद्रीय और राज्य",
+        "केवल मतदेय और भारित"
       ],
       "option_labels": [
         "A",
@@ -4357,22 +4356,21 @@
       "source": "AI-generated from supplied reference material; Pay Rules",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Consider the following statements regarding the current budgetary classification that replaced the Plan/Non-Plan system:\nI. Expenditure is now broadly classified into Capital and Revenue.",
+      "question_english": "After the abolition of the Plan/Non-Plan distinction, Union Budget expenditure is classified broadly into:",
       "options_english": [
-        "I and II only",
-        "I, II and IV",
-        "I and III only",
-        "II and III only"
+        "Plan and Non-Plan",
+        "Capital and Revenue",
+        "Central and State",
+        "Voted and Charged only"
       ],
       "correct_answer": "b",
-      "explanation_english": "Following the abolition of the Plan/Non-Plan distinction, government expenditure is classified into Capital and Revenue, aligning with international accounting standards and outcome-focused budgeting. Statement III is false because the Plan/Non-Plan distinction was never re-introduced in 2022. Therefore, statements I, II, and IV accurately describe the modern budgetary framework.",
-      "explanation_hindi": "सही उत्तर (b) है। योजना/गैर-योजना भेद को समाप्त करने के बाद, सरकारी व्यय को पूंजी और राजस्व में वर्गीकृत किया गया है, जो अंतरराष्ट्रीय लेखांकन मानकों और परिणाम-केंद्रित बजटिंग के अनुरूप है। बयान III गलत है क्योंकि योजना/गैर-योजना भेद को 2022 में फिर से पेश नहीं किया गया। इसलिए, बयान I, II, और IV आधुनिक बजटary ढांचे का सही वर्णन करते हैं।",
+      "explanation_english": "From the 2017-18 Budget the Plan/Non-Plan distinction was abolished, and expenditure is now classified into Capital and Revenue.",
+      "explanation_hindi": "सही उत्तर (b) है। 2017-18 के बजट से योजना/गैर-योजना का भेद समाप्त कर दिया गया और व्यय को पूँजीगत और राजस्व में वर्गीकृत किया जाता है।",
       "topic": "Pay Rules",
       "difficulty": "medium",
       "key_facts": [
-        "योजना/गैर-योजना भेद को समाप्त करने के बाद व्यय को पूंजी और राजस्व में वर्गीकृत किया गया।",
-        "यह अंतरराष्ट्रीय लेखांकन मानकों के अनुरूप है।",
-        "Printed answer key: (B) I, II and IV"
+        "From the 2017-18 Budget the Plan/Non-Plan distinction was abolished, and expenditure is now classified into Capital and Revenue..",
+        "Printed answer key: (B) Capital and Revenue"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

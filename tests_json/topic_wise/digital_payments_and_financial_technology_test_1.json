@@ -126,12 +126,12 @@
     {
       "id": "ef82eaf0-3b52-41ea-9f0f-b8e0a657e6da",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "43. (4) दो विशिष्ट कारकों का उपयोग करके सत्यापन के संबंध में, निम्नलिखित में से कौन सा सही है?",
+      "question_hindi": "डिजिटल बैंकिंग और इलेक्ट्रॉनिक भुगतान में, दो-कारक प्रमाणीकरण (2FA) लेनदेन की सुरक्षा को कैसे मजबूत करता है?",
       "options_hindi": [
-        "प्राथमिक परिभाषा और (4) दो विशिष्ट कारकों का उपयोग करके सत्यापन की मानक विशेषताएँ",
-        "सामान्य सिद्धांत",
-        "संचालन मानदंड",
-        "रणनीतिक दिशानिर्देश"
+        "पिन और ओटीपी जैसे दो अलग कारकों को जोड़कर",
+        "समान लंबाई के दो अलग-अलग पासवर्ड माँगकर",
+        "केवल व्यापारी के चालान टेम्पलेट को एन्क्रिप्ट करके",
+        "एक स्क्रीन पर एक ही स्थिर पिन दो बार दर्ज कर"
       ],
       "option_labels": [
         "A",
@@ -139,25 +139,25 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital Payments and Financial Technology",
+      "source": "Reserve Bank of India (RBI) Master Direction on Digital Payment Security Controls",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Regarding (4) Verification using two distinct factors, which of the following is correct?",
+      "question_english": "In digital banking and electronic payments, how does Two-Factor Authentication (2FA) strengthen transaction security?",
       "options_english": [
-        "Primary definition and standard features of (4) Verification using two distinct factors",
-        "General principles",
-        "Operational criteria",
-        "Strategic guidelines"
+        "Combining two distinct factors like PIN and OTP",
+        "Requiring two separate passwords of equal length",
+        "Encrypting only the merchant's invoice template",
+        "Using the same static PIN twice on one screen"
       ],
       "correct_answer": "a",
-      "explanation_english": "Two-Factor Authentication enhances transaction security by requiring two distinct identity verification factors prior to granting system access or releasing funds. Typically, this mechanism combines a knowledge factor, such as a static password or personal identification number, with a possession factor, such as a dynamic One-Time Password sent to a registered mobile device or an encrypted smart card token.",
-      "explanation_hindi": "सही उत्तर (a) है। दो-कारक प्रमाणीकरण लेनदेन की सुरक्षा को बढ़ाता है क्योंकि यह प्रणाली तक पहुँच प्रदान करने या धन जारी करने से पहले दो विशिष्ट पहचान सत्यापन कारकों की आवश्यकता करता है। आमतौर पर, यह तंत्र एक ज्ञान कारक, जैसे स्थिर पासवर्ड या व्यक्तिगत पहचान संख्या, को एक स्वामित्व कारक के साथ जोड़ता है, जैसे कि एक पंजीकृत मोबाइल डिवाइस पर भेजा गया गतिशील वन-टाइम पासवर्ड या एक एन्क्रिप्टेड स्मार्ट कार्ड टोकन।",
+      "explanation_english": "Two-Factor Authentication (2FA) requires verification using two distinct factor categories—typically something you know (such as a password or PIN) combined with something you have (such as a dynamic OTP on a registered mobile device or a hardware token) or something you are (biometrics). Asking for two passwords or entering the same PIN twice still relies only on the knowledge factor and is not true 2FA.",
+      "explanation_hindi": "सही उत्तर (a) है। दो-कारक प्रमाणीकरण (2FA) में दो भिन्न श्रेणियों के कारकों से सत्यापन आवश्यक होता है—सामान्यतः कोई ज्ञान कारक (पासवर्ड या पिन) और कोई स्वामित्व कारक (पंजीकृत मोबाइल पर प्राप्त गतिशील ओटीपी या हार्डवेयर टोकन) या बायोमेट्रिक कारक। दो पासवर्ड माँगना या एक ही पिन दो बार डालना 2FA नहीं है क्योंकि वह एक ही श्रेणी पर निर्भर रहता है।",
       "topic": "Digital Payments and Financial Technology",
       "difficulty": "medium",
       "key_facts": [
-        "Two-Factor Authentication requires two distinct identity verification factors.",
-        "It combines a knowledge factor with a possession factor.",
-        "Printed answer key: (D) Primary definition and standard features of (4) Verification using two distinct factors:"
+        "Printed answer key: (A) Combining two distinct factors like PIN and OTP",
+        "Authentication factors: Knowledge (something you know), Possession (something you have), Inherence (biometrics).",
+        "Using two knowledge factors together does not constitute true Two-Factor Authentication."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

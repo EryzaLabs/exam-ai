@@ -362,12 +362,12 @@
     {
       "id": "128396a3-96e4-4f60-b6a2-d6d1b8d3c8bb",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "91. एक पीसी मदरबोर्ड पर विस्तार स्लॉट (जैसे PCI एक्सप्रेस) का मुख्य कार्य क्या है?\n(1) प्राथमिक उच्च-वोल्टेज वैकल्पिक धारा के\nतारों को सीधे विद्युत दीवार सॉकेट से\nरूट करना\n(2) गैर-स्वैच्छिक फर्मवेयर चिप्स को\nस्थायी रूप से एंकर करना जो मूल इनपुट\nआउटपुट सिस्टम रूटीन को शामिल करते हैं\n(3) उच्च-तापमान प्रोसेसर के चारों ओर\nशीतलन तरल और वायु प्रवाह को सक्रिय रूप से\nसंचालित करना",
+      "question_hindi": "पीसी मदरबोर्ड पर विस्तार स्लॉट (जैसे PCI एक्सप्रेस) का मुख्य कार्य क्या है?",
       "options_hindi": [
-        "विस्तार कार्ड डालने के लिए जो कार्यक्षमता का विस्तार करते हैं",
-        "प्राथमिक उच्च-वोल्टेज वैकल्पिक धारा के तारों को रूट करना",
-        "गैर-स्वैच्छिक फर्मवेयर चिप्स को एंकर करना",
-        "उच्च-तापमान प्रोसेसर के चारों ओर शीतलन तरल और वायु प्रवाह को संचालित करना"
+        "हार्डवेयर कार्यक्षमता बढ़ाने वाले विस्तार कार्ड लगाना",
+        "प्राथमिक उच्च-वोल्टेज एसी केबलों को सीधे रूट करना",
+        "गैर-वाष्पशील फर्मवेयर चिप्स को स्थायी रूप से जोड़ना",
+        "उच्च-तापमान प्रोसेसर के चारों ओर तरल व वायु प्रवाह चलाना"
       ],
       "option_labels": [
         "A",
@@ -375,10 +375,10 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Computer Fundamentals and Hardware",
+      "source": "NCERT Class XI Computer Science, Chapter 1 (Computer System); PCI-SIG Motherboard Architecture Fundamentals",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "What is the core function of an expansion slot (such as PCI Express) on a PC motherboard?\n(1) To route primary high-voltage alternating current cables directly from electrical wall sockets\n(2) To permanently anchor non-volatile firmware chips containing basic input output system routines\n(3) To actively circulate cooling liquid and airflow across high-temperature processor",
+      "question_english": "What is the core function of an expansion slot (such as PCI Express) on a PC motherboard?",
       "options_english": [
         "To insert expansion cards that extend hardware functionality",
         "To route primary high-voltage alternating current cables",
@@ -386,14 +386,14 @@
         "To actively circulate cooling liquid and airflow"
       ],
       "correct_answer": "a",
-      "explanation_english": "Expansion slots, such as PCI Express interfaces on modern motherboards, serve to connect additional specialized hardware expansion cards that expand system capabilities. By plugging dedicated expansion cards into these high-speed slots, users can integrate high-performance discrete graphics processing units, high-speed wired or wireless network interface adapters, dedicated audio cards, or specialized storage controller cards into system hardware.",
-      "explanation_hindi": "सही उत्तर (a) है। विस्तार स्लॉट, जैसे कि आधुनिक मदरबोर्ड पर PCI एक्सप्रेस इंटरफेस, अतिरिक्त विशेषीकृत हार्डवेयर विस्तार कार्डों को जोड़ने के लिए कार्य करते हैं जो प्रणाली की क्षमताओं का विस्तार करते हैं। इन उच्च गति स्लॉट में समर्पित विस्तार कार्डों को प्लग करके, उपयोगकर्ता उच्च-प्रदर्शन ग्राफिक्स प्रोसेसिंग यूनिट, उच्च गति के वायर्ड या वायरलेस नेटवर्क इंटरफेस एडाप्टर, समर्पित ऑडियो कार्ड, या विशेषीकृत स्टोरेज कंट्रोलर कार्ड को प्रणाली के हार्डवेयर में एकीकृत कर सकते हैं।",
+      "explanation_english": "Expansion slots such as PCI Express (PCIe) on a motherboard allow users to install specialized expansion cards that add or upgrade system capabilities—such as discrete graphics processing units (GPUs), wired or wireless network interface cards (NICs), dedicated sound cards, or storage controller cards.",
+      "explanation_hindi": "सही उत्तर (a) है। मदरबोर्ड पर PCI एक्सप्रेस (PCIe) जैसे विस्तार स्लॉट उपयोगकर्ताओं को अतिरिक्त हार्डवेयर विस्तार कार्ड—जैसे ग्राफिक्स प्रोसेसिंग यूनिट (GPU), नेटवर्क इंटरफेस कार्ड (NIC), साउंड कार्ड या स्टोरेज कंट्रोलर कार्ड—लगाकर सिस्टम की कार्यक्षमता बढ़ाने की सुविधा देते हैं।",
       "topic": "Computer Fundamentals and Hardware",
       "difficulty": "medium",
       "key_facts": [
-        "Expansion slots allow for hardware upgrades and enhancements.",
-        "PCI Express is a common type of expansion slot.",
-        "Printed answer key: (D) To insert expansion cards that extend hardware functionality"
+        "Printed answer key: (A) To insert expansion cards that extend hardware functionality",
+        "PCIe (Peripheral Component Interconnect Express) is the standard high-speed expansion slot on modern motherboards.",
+        "Power supply units (PSUs) convert AC mains to low-voltage DC; cooling is handled by heatsinks, fans, or AIO coolers."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

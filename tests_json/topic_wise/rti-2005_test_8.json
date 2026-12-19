@@ -548,12 +548,12 @@
     {
       "id": "200c7984-d953-4fc9-8ad5-724adb745a66",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सूचना के अधिकार अधिनियम की धारा 10 के तहत \"सेवरबिलिटी\" खंड के संबंध में निम्नलिखित कथनों पर विचार करें:\nI. यह एक सार्वजनिक प्राधिकरण को उस रिकॉर्ड के उस भाग तक पहुँच प्रदान करने की अनुमति देता है जिसमें कोई जानकारी नहीं है जो प्रकटीकरण से छूट प्राप्त है।\nII. जब एक भाग को अलग किया जाता है और प्रदान किया जाता है, तो पीआईओ को रिकॉर्ड को अलग करने के निर्णय के लिए कारण बताना चाहिए।",
+      "question_hindi": "सूचना का अधिकार अधिनियम, 2005 की धारा 10 (पृथक्करणीयता) के अंतर्गत, जब अनुरोध में छूट प्राप्त और छूट-रहित दोनों सूचनाएँ हों, तब PIO:",
       "options_hindi": [
-        "I, II, और III केवल",
-        "I और II केवल",
-        "II और III केवल",
-        "I, II, III और IV केवल"
+        "छूट प्राप्त भाग को अलग कर शेष भाग तक पहुँच दे सकता है और अलग करने के कारण बताता है",
+        "पूरा अनुरोध अस्वीकार कर सकता है",
+        "पहुँच तभी दे सकता है जब छूट प्राप्त भाग भी प्रकट किया जाए",
+        "अनुरोध सूचना आयोग को अंतरित कर सकता है"
       ],
       "option_labels": [
         "A",
@@ -564,23 +564,21 @@
       "source": "AI-generated from supplied reference material; Right to Information Act 2005",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Consider the following statements regarding the\n“severability” clause under Section 10 of the RTI Act:\nI. It allows a public authority to provide access to that part of the record which does not contain any information which is exempt from disclosure.\nII. When a part is severed and provided, the PIO must give the reasons for the decision to sever the record.",
+      "question_english": "Under Section 10 (severability) of the RTI Act, 2005, when a request covers both exempt and non-exempt information, the PIO may:",
       "options_english": [
-        "I, II, and III only",
-        "I and II only",
-        "II and III only",
-        "I, II, III and IV only"
+        "Give access to the non-exempt part after severing the exempt part, with reasons for severing",
+        "Reject the whole request",
+        "Give access only if the exempt part is also disclosed",
+        "Transfer the request to the Information Commission"
       ],
       "correct_answer": "a",
-      "explanation_english": "Section 10 of the Right to Information Act establishes the principle of severability. When an information request covers exempt and non-exempt data, access may be given to parts that do not contain exempt material. The Public Information Officer must supply reasons and disclose the decision-maker’s details. Severability applies broadly to all official records, not merely electronic media.",
-      "explanation_hindi": "सही उत्तर (a) है। धारा 10 सूचना के अधिकार अधिनियम के तहत सेवरबिलिटी के सिद्धांत को स्थापित करती है। जब सूचना अनुरोध में छूट प्राप्त और गैर-छूट प्राप्त डेटा शामिल होता है, तो ऐसे भागों तक पहुँच दी जा सकती है जिनमें छूट प्राप्त सामग्री नहीं होती है। जन सूचना अधिकारी को कारण बताना चाहिए और निर्णय लेने वाले के विवरण को प्रकट करना चाहिए। सेवरबिलिटी सभी आधिकारिक रिकॉर्ड पर लागू होती है, केवल इलेक्ट्रॉनिक मीडिया पर नहीं।",
+      "explanation_english": "Section 10 allows access to the part of a record that is not exempt, after severing the exempt part. The PIO must give reasons for the decision to sever.",
+      "explanation_hindi": "सही उत्तर (a) है। धारा 10 के अनुसार छूट प्राप्त भाग को अलग कर शेष भाग तक पहुँच दी जा सकती है। PIO को अलग करने के निर्णय के कारण बताने होते हैं।",
       "topic": "Right to Information Act 2005",
       "difficulty": "medium",
       "key_facts": [
-        "Section 10 establishes the principle of severability.",
-        "Public Information Officer must provide reasons for severing.",
-        "Severability applies to all official records.",
-        "Printed answer key: (a) I, II, and III only"
+        "Section 10 allows access to the part of a record that is not exempt, after severing the exempt part.",
+        "Printed answer key: (A) Give access to the non-exempt part after severing the exempt part, with reasons for severing"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -665,7 +663,7 @@
     {
       "id": "5250961d-d1e8-438e-991e-2a6ea8844887",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "आरटीआई अधिनियम की धारा 8(3) के तहत,\nकुछ अपवादों के अधीन, किसी भी घटना,\nघटनाक्रम या मामले की जानकारी किसी भी\nव्यक्ति को प्रदान की जाएगी, बशर्ते कि घटना\nकितने वर्षों पहले हुई हो?",
+      "question_hindi": "सूचना का अधिकार (RTI) अधिनियम, 2005 की धारा 8(3) के तहत, निर्धारित अपवादों के अधीन, किसी भी घटना, घटनाक्रम या मामले की जानकारी आवेदक को प्रदान की जाएगी बशर्ते वह अनुरोध की तिथि से कितने वर्ष पूर्व घटित हुई हो?",
       "options_hindi": [
         "20 वर्ष",
         "15 वर्ष",
@@ -678,10 +676,10 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Right to Information Act 2005",
+      "source": "Right to Information Act, 2005, Section 8(3) read with Section 8(1)(a), (c) & (i)",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Under Section 8(3) of the RTI Act, subject to certain exceptions, information of any event, occurrence or matter shall be provided to any person making a request, provided the event occurred how many years before the date on which the request is made?",
+      "question_english": "Under Section 8(3) of the Right to Information (RTI) Act, 2005, subject to specified exemptions, information relating to any occurrence, event or matter shall be provided to a requester if it took place how many years before the date of the request?",
       "options_english": [
         "20 years",
         "15 years",
@@ -689,13 +687,14 @@
         "5 years"
       ],
       "correct_answer": "a",
-      "explanation_english": "Section 8(3) of the Right to Information Act contains a long-term disclosure mandate. Subject to specific exceptions regarding national security, parliamentary privilege, and cabinet papers, any information relating to an event, occurrence, or matter that took place twenty years prior to the request date must be made available to any requesting citizen. This provision promotes transparency and accountability in governance.",
-      "explanation_hindi": "सही उत्तर (a) है। आरटीआई अधिनियम की धारा 8(3) दीर्घकालिक खुलासे के लिए एक अनिवार्यता प्रदान करती है। राष्ट्रीय सुरक्षा, संसदीय विशेषाधिकार और कैबिनेट पत्रों से संबंधित विशिष्ट अपवादों के अधीन, किसी भी घटना, घटनाक्रम या मामले की जानकारी जो अनुरोध की तिथि से बीस वर्ष पहले हुई थी, किसी भी अनुरोध करने वाले नागरिक को उपलब्ध कराई जानी चाहिए। यह प्रावधान शासन में पारदर्शिता और जवाबदेही को बढ़ावा देता है।",
+      "explanation_english": "Option (a) is correct. Section 8(3) of the RTI Act, 2005 (extended to the whole of India, including Jammu and Kashmir, following the Jammu and Kashmir Reorganisation Act, 2019) mandates that subject to the provisions of clauses (a), (c), and (i) of Section 8(1)—covering sovereignty/security/foreign relations, parliamentary or legislative privilege, and Cabinet papers—any information relating to an occurrence, event, or matter that took place twenty years before the date of request under Section 6 must be disclosed.",
+      "explanation_hindi": "सही उत्तर (a) है। आरटीआई अधिनियम, 2005 की धारा 8(3) (जो जम्मू और कश्मीर पुनर्गठन अधिनियम, 2019 के बाद जम्मू और कश्मीर सहित संपूर्ण भारत में लागू है) के अनुसार धारा 8(1) के खंड (a), (c) और (i)—अर्थात संप्रभुता/सुरक्षा/विदेशी संबंध, संसदीय या विधायी विशेषाधिकार तथा कैबिनेट पत्र—के अपवादों के अधीन, अनुरोध की तिथि से बीस वर्ष पूर्व हुई किसी भी घटना या मामले की जानकारी प्रदान की जानी आवश्यक है।",
       "topic": "Right to Information Act 2005",
       "difficulty": "medium",
       "key_facts": [
-        "Section 8(3) mandates disclosure of information after 20 years.",
-        "Printed answer key: (C) 20 years"
+        "Printed answer key: (A) 20 years",
+        "Section 8(3) of the RTI Act, 2005 mandates disclosure after 20 years, subject only to Sections 8(1)(a), (c), and (i).",
+        "Post-2019, the RTI Act, 2005 extends to the whole of India including the Union Territory of Jammu and Kashmir."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

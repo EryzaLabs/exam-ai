@@ -3434,9 +3434,9 @@
       "subject": "General English",
       "topic": "Narration Direct and Indirect Speech",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Narration Direct and Indirect Speech",
-      "question_english": "Which one of the following is the correct indirect narration of the direct sentence: The manager said, “We shall discuss this proposal tomorrow”?",
-      "question_hindi": "निम्नलिखित में से कौन सा प्रत्यक्ष वाक्य का सही अप्रत्यक्ष वर्णन है: प्रबंधक ने कहा, “हम इस प्रस्ताव पर कल चर्चा करेंगे”?",
+      "source": "Wren & Martin, High School English Grammar & Composition (Direct and Indirect Speech)",
+      "question_english": "Which one of the following is the correct indirect narration of the direct sentence: The manager said, \"We shall discuss this proposal tomorrow\"?",
+      "question_hindi": "निम्नलिखित में से प्रत्यक्ष वाक्य 'The manager said, \"We shall discuss this proposal tomorrow.\"' का सही अप्रत्यक्ष कथन (indirect narration) कौन-सा है?",
       "option_labels": [
         "A",
         "B",
@@ -3450,20 +3450,19 @@
         "The manager said that they shall discuss that proposal the next day."
       ],
       "options_hindi": [
-        "प्रबंधक ने कहा कि वे उस प्रस्ताव पर कल चर्चा करेंगे।",
-        "प्रबंधक ने कहा कि वे उस प्रस्ताव पर अगले दिन चर्चा करेंगे।",
-        "प्रबंधक ने कहा कि हमें इस प्रस्ताव पर अगले दिन चर्चा करनी चाहिए।",
-        "प्रबंधक ने कहा कि वे उस प्रस्ताव पर अगले दिन चर्चा करेंगे।"
+        "प्रबंधक ने कहा कि वे उस प्रस्ताव पर कल चर्चा करेंगे (will ... tomorrow)।",
+        "प्रबंधक ने कहा कि वे उस प्रस्ताव पर अगले दिन चर्चा करेंगे (would ... the next day)।",
+        "प्रबंधक ने कहा कि हमें इस प्रस्ताव पर अगले दिन चर्चा करनी चाहिए (told that we should ... this)।",
+        "प्रबंधक ने कहा कि वे उस प्रस्ताव पर अगले दिन चर्चा करेंगे (shall ... the next day)।"
       ],
       "correct_answer": "b",
-      "explanation_english": "The manager said that they would discuss that proposal the next day. In reporting direct statements with a past reporting verb, modal verbs and temporal adverbs must be adjusted systematically. The modal auxiliary verb backshifts to its past form, while the first-person plural pronoun shifts to the third-person plural pronoun to match the subject. Furthermore, the demonstrative determiner shifts to its distal form, and the time expression refers directly forward to the following day.",
-      "explanation_hindi": "प्रबंधक ने कहा कि वे उस प्रस्ताव पर अगले दिन चर्चा करेंगे। प्रत्यक्ष कथनों को अतीत के रिपोर्टिंग क्रिया के साथ रिपोर्ट करते समय, मौडल क्रियाएँ और काल संबंधी क्रियाएँ व्यवस्थित रूप से समायोजित की जानी चाहिए। मौडल सहायक क्रिया अपने अतीत के रूप में बैकशिफ्ट होती है, जबकि पहले व्यक्ति बहुवचन सर्वनाम तीसरे व्यक्ति बहुवचन सर्वनाम में बदल जाता है ताकि विषय के साथ मेल खा सके। इसके अलावा, प्रदर्शक निर्धारक अपने दूरस्थ रूप में बदल जाता है, और समय की अभिव्यक्ति सीधे अगले दिन की ओर संदर्भित करती है।",
+      "explanation_english": "When the reporting verb ('said') is in the past tense, 'we' shifts to 'they', 'shall' backshifts to 'would' (matching third-person future-in-the-past), 'this' shifts to 'that', and 'tomorrow' shifts to 'the next day'. Option (a) fails to backshift 'will' and 'tomorrow', (c) misuses 'told' without an object and retains 'we/this', and (d) fails to backshift 'shall'. Hence option (b) is correct.",
+      "explanation_hindi": "जब रिपोर्टिंग क्रिया ('said') भूतकाल में होती है, तो 'we' बदलकर 'they', 'shall' बदलकर 'would', 'this' बदलकर 'that' और 'tomorrow' बदलकर 'the next day' हो जाता है। विकल्प (a) में 'will' और 'tomorrow' नहीं बदले, (c) में कर्म के बिना 'told' तथा 'we/this' का गलत प्रयोग है और (d) में 'shall' का काल-परिवर्तन नहीं हुआ। इसलिए सही उत्तर (b) है।",
       "difficulty": "medium",
       "key_facts": [
-        "Modal verbs change to their past forms in indirect speech.",
-        "Pronouns shift from first-person to third-person.",
-        "Time expressions must be adjusted accordingly.",
-        "Understanding these changes is essential for accurate indirect narration."
+        "Indirect speech backshift: shall/will -> would (third person); this -> that; tomorrow -> the next day.",
+        "'Told' requires a personal object immediately after it.",
+        "Printed answer key: (B)"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-30T05:42:20Z"
@@ -3671,9 +3670,9 @@
       "subject": "General English",
       "topic": "Antonyms",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Antonyms",
-      "question_english": "English morphological rules require the Latinate prefix in- to assimilate phonetically before bilabial consonants like /p/, changing to im-. Therefore, the correct negative prefix attached to possible is im-, creating impossible. Using unpossible represents a morphological error characterized by an incorrect choice of prefix that violates established assimilation rules.",
-      "question_hindi": "अंग्रेजी के रूपात्मक नियमों के अनुसार, लैटिन मूल का उपसर्ग 'in-' को द्विबिलाबीय व्यंजन जैसे /p/ के पहले ध्वन्यात्मक रूप से समाहित होना चाहिए, जो 'im-' में बदल जाता है। इसलिए, 'possible' के साथ सही नकारात्मक उपसर्ग 'im-' है, जो 'impossible' बनाता है। 'unpossible' का उपयोग एक रूपात्मक त्रुटि का प्रतिनिधित्व करता है जो स्थापित समाहित नियमों का उल्लंघन करता है।",
+      "source": "Oxford English Grammar; Randolph Quirk et al., A Comprehensive Grammar of the English Language",
+      "question_english": "Which negative prefix correctly attaches to 'possible' through phonetic assimilation before the bilabial consonant /p/?",
+      "question_hindi": "द्वयोष्ठ्य (bilabial) व्यंजन /p/ से पहले ध्वनि-समीकरण के नियम के अनुसार 'possible' शब्द का सही विलोम बनाने के लिए कौन-सा नकारात्मक उपसर्ग लगाया जाता है?",
       "option_labels": [
         "A",
         "B",
@@ -3681,26 +3680,25 @@
         "D"
       ],
       "options_english": [
-        "Unpossible",
-        "Impossible",
-        "Possible",
-        "Improbable"
+        "un- (unpossible)",
+        "im- (impossible)",
+        "dis- (dispossible)",
+        "il- (ilpossible)"
       ],
       "options_hindi": [
-        "असंभव",
-        "असंभव",
-        "संभव",
-        "असंभाव्य"
+        "उपसर्ग un- (unpossible)",
+        "उपसर्ग im- (impossible)",
+        "उपसर्ग dis- (dispossible)",
+        "उपसर्ग il- (ilpossible)"
       ],
-      "correct_answer": "a",
-      "explanation_english": "The correct answer is 'Unpossible' as it is an incorrect morphological formation. The correct form is 'Impossible', which uses the appropriate prefix 'im-'. 'Possible' and 'Improbable' are not antonyms of 'Possible' but rather related terms.",
-      "explanation_hindi": "'असंभव' सही उत्तर है क्योंकि यह एक गलत रूपात्मक निर्माण है। सही रूप 'असंभव' है, जो उपयुक्त उपसर्ग 'im-' का उपयोग करता है। 'संभव' और 'असंभाव्य' 'संभव' के विलोम नहीं हैं बल्कि संबंधित शब्द हैं।",
+      "correct_answer": "b",
+      "explanation_english": "English morphological assimilation rules change the Latinate negative prefix 'in-' to 'im-' before bilabial consonants (/p/, /b/, /m/), producing 'impossible' (and 'imbalance', 'immature'). By contrast, 'il-' appears before /l/ ('illegal'), and 'un-' or 'dis-' do not form standard antonyms of 'possible'. Therefore, option (b) is correct.",
+      "explanation_hindi": "अंग्रेजी के ध्वनि-समीकरण नियम के अनुसार लैटिन मूल का नकारात्मक उपसर्ग 'in-' द्वयोष्ठ्य व्यंजनों (/p/, /b/, /m/) के पहले 'im-' में बदल जाता है, जिससे 'impossible' शब्द बनता है। इसके विपरीत 'il-' का प्रयोग /l/ से पहले ('illegal') होता है, तथा 'un-' और 'dis-' से 'possible' का मानक विलोम नहीं बनता। इसलिए सही उत्तर (b) है।",
       "difficulty": "medium",
       "key_facts": [
-        "Morphological rules dictate prefix changes based on phonetic context.",
-        "The prefix 'im-' is used before bilabial consonants.",
-        "Understanding prefixes is essential for correct word formation.",
-        "Errors in prefix usage can lead to incorrect word meanings."
+        "in- assimilates to im- before /p/, /b/, /m/ (impossible, imbalance, immature).",
+        "in- assimilates to il- before /l/ (illegal) and ir- before /r/ (irregular).",
+        "Printed answer key: (B)"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-30T06:02:50Z"

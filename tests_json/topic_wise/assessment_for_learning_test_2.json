@@ -484,12 +484,12 @@
     {
       "id": "44e91d68-6e8b-473b-ad8a-1e05347cc968",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नीचे दो कथन दिए गए हैं, एक को अभिकथन (A) और दूसरे को कारण (R) के रूप में चिह्नित किया गया है।\nअभिकथन (A): पोर्टफोलियो, अधिगम के लिए आकलन (Assessment as Learning) के लिए अत्यधिक प्रभावी उपकरण हैं।\nकारण (R): पोर्टफोलियो के लिए कार्य का चयन और उस पर चिंतन करने की प्रक्रिया में छात्र की गहन उपज्ञान (मेटाकॉग्निशन) की आवश्यकता होती है।\nनीचे दिए गए कूट से सही विकल्प चुनें:",
+      "question_hindi": "नीचे दो कथन दिए गए हैं, एक को अभिकथन (A) और दूसरे को कारण (R) के रूप में चिह्नित किया गया है।\nअभिकथन (A): पोर्टफोलियो, अधिगम के रूप में आकलन (Assessment as Learning) के लिए अत्यधिक प्रभावी उपकरण हैं।\nकारण (R): पोर्टफोलियो के लिए कार्य का चयन और उस पर चिंतन करने की प्रक्रिया में छात्र की गहन परासंज्ञान (मेटाकॉग्निशन) की आवश्यकता होती है।\nनीचे दिए गए कूट से सही विकल्प चुनें:",
       "options_hindi": [
-        "A और R दोनों सत्य हैं और R, A की सही व्याख्या करता है",
-        "A और R दोनों सत्य हैं लेकिन R, A की सही व्याख्या नहीं करता है",
-        "A सत्य है लेकिन R असत्य है",
-        "A असत्य है लेकिन R सत्य है"
+        "A और R दोनों सत्य हैं, और R, A की सही व्याख्या करता है",
+        "A और R दोनों सत्य हैं, लेकिन R, A की व्याख्या नहीं करता है",
+        "अभिकथन A सत्य है, जबकि कारण R असत्य है",
+        "अभिकथन A असत्य है, जबकि कारण R सत्य है"
       ],
       "option_labels": [
         "A",
@@ -502,21 +502,18 @@
       "language": "bilingual",
       "question_english": "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).\nAssertion (A): Portfolios are highly effective tools for Assessment as Learning.\nReason (R): The process of selecting and reflecting on work for a portfolio requires deep student metacognition.\nSelect the correct option from the codes given below:",
       "options_english": [
-        "Both A and R are true and R is the correct explanation of A",
-        "Both A and R are true but R is not the correct explanation of A",
-        "A is true but R is false",
-        "A is false but R is true"
+        "Both A and R are true, and R correctly explains A",
+        "Both A and R are true, but R does not explain A",
+        "Assertion A is true, whereas Reason R is false",
+        "Assertion A is false, whereas Reason R is true"
       ],
-      "correct_answer": "c",
-      "explanation_english": "Portfolios are a quintessential tool for Assessment as Learning, a paradigm where students become active agents in monitoring and regulating their own learning. The very act of curating a portfolio—selecting specific artifacts, justifying choices, and writing reflective commentaries—demands metacognition: the ability to plan, monitor, and evaluate one's own cognitive processes. This metacognitive engagement is precisely what makes portfolios effective for Assessment as Learning; therefore, the Reason correctly and fully explains the Assertion. This aligns with the frameworks of Black & Wiliam (1998) and Lorna Earl (2003), who position student self-assessment and metacognition at the heart of Assessment as Learning.",
-      "explanation_hindi": "सही उत्तर (a) है। पोर्टफोलियो 'अधिगम के लिए आकलन' (Assessment as Learning) का एक प्रतिमान उपकरण है, जहां छात्र अपने अधिगम की निगरानी और नियमन में सक्रिय अभिकर्ता बनते हैं। पोर्टफोलियो तैयार करने की प्रक्रिया—कलाकृतियों का चयन करना, विकल्पों को न्यायसंगत ठहराना और चिंतनशील टिप्पणियाँ लिखना—उपज्ञान (मेटाकॉग्निशन) की मांग करती है: अपनी संज्ञानात्मक प्रक्रियाओं की योजना बनाने, निगरानी करने और मूल्यांकन करने की क्षमता। यह उपज्ञानात्मक जुड़ाव ही पोर्टफोलियो को 'अधिगम के लिए आकलन' के लिए प्रभावी बनाता है; इसलिए, कारण (R) अभिकथन (A) की सही और पूर्ण व्याख्या करता है। यह ब्लैक और विलियम (1998) तथा लॉर्ना अर्ल (2003) के ढांचे के अनुरूप है, जो छात्र स्व-मूल्यांकन और मेटाकॉग्निशन को 'अधिगम के लिए आकलन' के केंद्र में रखते हैं।",
+      "correct_answer": "a",
+      "explanation_english": "The correct answer is (a). Portfolios are a quintessential tool for Assessment as Learning, a paradigm in which students become active agents in monitoring and regulating their own learning. Curating a portfolio—selecting specific artifacts, justifying choices, and writing reflective commentaries—demands metacognition, which is the ability to plan, monitor, and evaluate one's own cognitive processes. This metacognitive engagement is precisely why portfolios are effective for Assessment as Learning, so Reason (R) correctly explains Assertion (A). This aligns with the frameworks of Black and Wiliam (1998) and Lorna Earl (2003).",
+      "explanation_hindi": "सही उत्तर (a) है। पोर्टफोलियो 'अधिगम के रूप में आकलन' (Assessment as Learning) का एक प्रमुख उपकरण है, जहां छात्र अपने अधिगम की निगरानी और नियमन में सक्रिय अभिकर्ता बनते हैं। पोर्टफोलियो तैयार करने की प्रक्रिया—कार्य के नमूनों का चयन करना, विकल्पों को न्यायसंगत ठहराना और चिंतनशील टिप्पणियां लिखना—परासंज्ञान (मेटाकॉग्निशन) की मांग करती है, जो अपनी संज्ञानात्मक प्रक्रियाओं की योजना बनाने, निगरानी करने और मूल्यांकन करने की क्षमता है। यही परासंज्ञानात्मक जुड़ाव पोर्टफोलियो को प्रभावी बनाता है; इसलिए कारण (R) अभिकथन (A) की सही व्याख्या करता है। यह ब्लैक और विलियम (1998) तथा लॉर्ना अर्ल (2003) के ढांचे के अनुरूप है।",
       "topic": "Assessment for Learning",
       "difficulty": "medium",
       "key_facts": [
-        "Portfolios operationalize Assessment as Learning by making student metacognition visible and assessable.",
-        "Metacognition (planning, monitoring, evaluating) is the cognitive mechanism linking portfolio work to self-regulated learning.",
-        "Key theorists: Black & Wiliam (formative assessment), Earl (Assessment as Learning), Vygotsky (self-regulation).",
-        "Printed answer key: (C) A is true but R is false"
+        "Printed answer key: (A) Both A and R are true, and R correctly explains A. Portfolios operationalize Assessment as Learning by making student metacognition visible and assessable. Metacognition (planning, monitoring, evaluating) links portfolio work to self-regulated learning as emphasized by Black & Wiliam (1998) and Lorna Earl (2003)."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

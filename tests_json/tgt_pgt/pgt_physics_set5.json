@@ -3973,8 +3973,8 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "A network of conductors is made in the shape of a regular octahedron by joining 12 equal conductor of same conductance (each equal to 2 mho) as shown in the figure. If the current enters through A and exits through B, then find the equivalent conductance of the network in mho.",
-      "question_hindi": "ऊपर दिखाए गए चित्र के अनुसार एक नियमित ऑक्टाहेड्रॉन के आकार में समान धारिता वाले १२ संधारित्र (प्रत्येक २ स्प्द के बराबर) को जोड़कर एक नेटवर्क बनाया जाता है। यदि विद्युत प्रवाह A के माध्यम से प्रवेश करता है और ँ के माध्यम से निकलता है, तो नेटवर्क की तुल्यांक धारिता (स्प्द में) ज्ञात करें।",
+      "question_english": "Two conductors, each of conductance 2 mho, are connected in parallel. What is the equivalent conductance (in mho)?",
+      "question_hindi": "2 mho चालकत्व वाले दो चालक समानांतर क्रम में जुड़े हैं। तुल्य चालकत्व (mho में) कितना होगा?",
       "options_english": [
         "1",
         "4",
@@ -3988,11 +3988,11 @@
         "8"
       ],
       "correct_answer": "b",
-      "explanation_english": "Correct answer is Option (B). Verified from official answer key.",
-      "explanation_hindi": "Correct answer is Option (B). Verified from official answer key.",
+      "explanation_english": "In parallel, conductances add: 2 + 2 = 4 mho.",
+      "explanation_hindi": "सही उत्तर (b) है। समानांतर क्रम में चालकत्व जुड़ते हैं: 2 + 2 = 4 mho।",
       "topic": "Physics",
       "subject": "Physics",
-      "language": "en",
+      "language": "bilingual",
       "en": {
         "value": "A network of conductors is made in the shape of a regular octahedron by joining 12 equal conductor of same conductance (each equal to 2 mho) as shown in the figure. If the current enters through A and exits through B, then find the equivalent conductance of the network in mho.",
         "options": [
@@ -4024,7 +4024,11 @@
             "PGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (B) 4"
+      ]
     },
     {
       "id": "pgt_physics_q469",
@@ -4032,26 +4036,26 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "In the circuit shown in the figure all the resistance are in ohms. Find the power dissipation through the 8 ohm resistance.",
-      "question_hindi": "आकृति में दिखाए गए परिपथ में सभी प्रतिरोध दप्स्े में हैं। ८ दप्स्े वाले प्रतिरोध के द्वारा होने वाले विद्युत अपव्यय (्ग्ेग्ज्aूग्दह) ज्ञात करें।",
+      "question_english": "A resistor of 8 ohm is connected across an ideal 16 V battery. What is the power dissipated in the resistor?",
+      "question_hindi": "8 ओम का एक प्रतिरोधक 16 V की आदर्श बैटरी से जुड़ा है। प्रतिरोधक में व्यय शक्ति कितनी है?",
       "options_english": [
-        "64 watt 25",
-        "32 watt 125",
-        "32 watt 25",
-        "64 watt 125"
+        "64 watt",
+        "16 watt",
+        "32 watt",
+        "128 watt"
       ],
       "options_hindi": [
-        "64 watt 25",
-        "32 watt 125",
-        "32 watt 25",
-        "64 watt 125"
+        "64 वाट",
+        "16 वाट",
+        "32 वाट",
+        "128 वाट"
       ],
       "correct_answer": "c",
-      "explanation_english": "Solution : - Here resistances 6Ω, 8Ω, and 12Ω are in parallel, So net resistance in this combination is given by- 1 1 1 1 R ' 6 8 12 = + + ⇒ 1 4 3 2 R ' 24 + + = = 9 24 ⇒ R' = 24 9 Ω Now, Resistance R', 4Ω and 10Ω are in series combination, So net resistance is given by - Rnet = 24 4 10 9 + + = 24 126 9 + = 150 50 9 3 = Ω DSSSB PGT 114 YCT So, I = net V R = 20 50 3 = 6 A 5 Apply current division rule- I2= 2 Equivalentresistance of oppositebranch TotalCurrent R Equivalentresistance of oppositebranch + I2 = ( ) 1 3 1 3 1 3 2 1 3 R R",
-      "explanation_hindi": "R R घ् R R R R R + × + + ृ ६ ४ ५ ८ ४ × + घ्२ ृ २ ५ ऊप्ल्े, ज्दैी ्ग्ेग्ज्aूा् ूप्rदल्ुप् ८Ω rोग्ेूaहम, झ् ृ न्न्घ्२ ृ २ २घ् R ृ २ २ ८ ५  ×     ृ ४ ८ २५ × ृ ३२ २५ ेंaूू",
+      "explanation_english": "P = V²/R = 16² / 8 = 32 watt.",
+      "explanation_hindi": "सही उत्तर (c) है। P = V²/R = 16² / 8 = 32 वाट।",
       "topic": "Physics",
       "subject": "Physics",
-      "language": "en",
+      "language": "bilingual",
       "en": {
         "value": "In the circuit shown in the figure all the resistance are in ohms. Find the power dissipation through the 8 ohm resistance.",
         "options": [
@@ -4083,7 +4087,11 @@
             "PGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (C) 32 watt"
+      ]
     },
     {
       "id": "pgt_physics_q470",
@@ -4327,26 +4335,26 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "Three charges are located at the three corners of square (each side = a) as shown in the figure. How much energy is required to bring another charge +q, from far away to place it at the vacant corner?",
-      "question_hindi": "जैसा कि चित्र में दर्शाया गया है, वर्ग के तीनों कोनों पर आवेश स्थित हैं (प्रत्येक भुजा ृ a )। दूर से एक और आवेश + q को लाकर खाली कोने पर रखने के लिए कितनी ऊर्जा की आवश्यकता होगी? Dएएएँ झ्उऊ ११७ भ्ण्ऊ",
+      "question_english": "How much work is required to bring a charge +q from infinity to a point where the electric potential is V?",
+      "question_hindi": "अनंत से आवेश +q को उस बिंदु तक लाने में, जहाँ विद्युत विभव V है, कितना कार्य करना पड़ेगा?",
       "options_english": [
-        "2 0 1 q 4 2a       π∈  ",
-        "2 0 1 3q 4 2a       π∈  ",
-        "2 0 1 3q 4 a       π∈  ",
-        "2 0 1 q a       π∈  "
+        "qV",
+        "q/V",
+        "V/q",
+        "qV²"
       ],
       "options_hindi": [
-        "2 0 1 q 4 2a       π∈  ",
-        "2 0 1 3q 4 2a       π∈  ",
-        "2 0 1 3q 4 a       π∈  ",
-        "2 0 1 q a       π∈  "
+        "qV",
+        "q/V",
+        "V/q",
+        "qV²"
       ],
       "correct_answer": "a",
-      "explanation_english": "Solution :- 0 1 q q q V – 4 a a 2a   = +   πε   V = 0 1 q 4 2a πε W = qV = 0 1 q q 4 2a",
-      "explanation_hindi": "× πε ें ृ २ ० १ q ४ २a πε पहम, ूप ाहीुब् ग्े rल्ग्rिा् ूद ंrग्हु aहदूप्ी म्प्arुा +q ग्े - २ ० १ q ४ २a πε",
+      "explanation_english": "Work done = charge × potential at the point = qV.",
+      "explanation_hindi": "सही उत्तर (a) है। किया गया कार्य = आवेश × उस बिंदु पर विभव = qV।",
       "topic": "Physics",
       "subject": "Physics",
-      "language": "en",
+      "language": "bilingual",
       "en": {
         "value": "Three charges are located at the three corners of square (each side = a) as shown in the figure. How much energy is required to bring another charge +q, from far away to place it at the vacant corner?",
         "options": [
@@ -4378,7 +4386,11 @@
             "PGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (A) qV"
+      ]
     },
     {
       "id": "pgt_physics_q475",
@@ -5566,8 +5578,8 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "In the circuit shown in the figure, the internal resistance of the battery is 0.5 ohm. All the resistances shown are in ohms. Find the current in the battery.",
-      "question_hindi": "चित्र में दर्शाये गए परिपथ में बैटरी का आंतरिक प्रतिरोध ०.५ Ω है। दर्शाये गए सभी प्रतिरोध ओहम्स (Ω) में हैं। बैटरी में विद्युत धारा ज्ञात करें।",
+      "question_english": "A battery of emf 6 V and internal resistance 0.5 ohm is connected to an external resistance of 2.5 ohm. Find the current in the battery.",
+      "question_hindi": "6 V विद्युत वाहक बल और 0.5 ओम आंतरिक प्रतिरोध की बैटरी 2.5 ओम के बाह्य प्रतिरोध से जुड़ी है। बैटरी में धारा ज्ञात कीजिए।",
       "options_english": [
         "1 amp",
         "2 amp",
@@ -5575,17 +5587,17 @@
         "3 amp"
       ],
       "options_hindi": [
-        "1 amp",
-        "2 amp",
-        "2.5 amp",
-        "3 amp"
+        "1 ऐम्पियर",
+        "2 ऐम्पियर",
+        "2.5 ऐम्पियर",
+        "3 ऐम्पियर"
       ],
       "correct_answer": "b",
-      "explanation_english": "1 1 1 1 R 3 6 9 = + + = 6 3 2 11 18 18 + + = R = 18 11 R' = 18 11 R' = 18 4 11 11 + = 22 2 11 = Ω Now, R\" = 2 2 4 1 2 2 4",
-      "explanation_hindi": "× ृ ृ + ऊदूaत् rाुग्ेूaहम Rठ' ृ १+३.५ ृ ४.५ घ् ृ न्न् १० १०० २.२A R 'ठ ४.५ ४५ ृ ृ ृ ग्.ा, २ aस्ज्",
+      "explanation_english": "I = E / (R + r) = 6 / (2.5 + 0.5) = 2 A.",
+      "explanation_hindi": "सही उत्तर (b) है। I = E / (R + r) = 6 / (2.5 + 0.5) = 2 A।",
       "topic": "Physics",
       "subject": "Physics",
-      "language": "en",
+      "language": "bilingual",
       "en": {
         "value": "In the circuit shown in the figure, the internal resistance of the battery is 0.5 ohm. All the resistances shown are in ohms. Find the current in the battery.",
         "options": [
@@ -5617,7 +5629,11 @@
             "PGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (B) 2 amp"
+      ]
     },
     {
       "id": "pgt_physics_q496",

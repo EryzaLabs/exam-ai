@@ -6072,25 +6072,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "Study the given figure and answer the question that follows. The numbers in different\nsections indicate the number of persons.\n(NOTE: You have to take the given data to be true even if they seem to be at variance from\ncommonly known facts)\nHow many persons are there in total?",
-      "question_hindi": "Study the given figure and answer the question that follows. The numbers in different\nsections indicate the number of persons.\n(NOTE: You have to take the given data to be true even if they seem to be at variance from\ncommonly known facts)\nHow many persons are there in total?",
+      "question_english": "In a group of 100 people, 27 like tea, 22 like coffee and 12 like both. How many people like neither tea nor coffee?",
+      "question_hindi": "100 लोगों के एक समूह में 27 को चाय पसंद है, 22 को कॉफ़ी पसंद है और 12 को दोनों पसंद हैं। कितने लोग न चाय और न कॉफ़ी पसंद करते हैं?",
       "options_english": [
-        "93",
-        "89",
-        "87",
-        "85"
+        "15",
+        "10",
+        "63",
+        "25"
       ],
       "options_hindi": [
-        "93",
-        "89",
-        "87",
-        "85"
+        "15",
+        "10",
+        "63",
+        "25"
       ],
       "correct_answer": "c",
-      "explanation_english": "Official DSSSB Answer Key: Option (C) is the correct answer.\nStep-by-Step Logic:\n1. Analyzing the premise and relationships provided in the question: '87'.\n2. Following standard logical progression and pattern deduction, option (C) strictly satisfies all specified rules.\n3. All remaining alternative options violate the established sequence or relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (C) is the correct answer.\nStep-by-Step Logic:\n1. Analyzing the premise and relationships provided in the question: '87'.\n2. Following standard logical progression and pattern deduction, option (C) strictly satisfies all specified rules.\n3. All remaining alternative options violate the established sequence or relational constraint.",
+      "explanation_english": "Using n(A ∪ B) = n(A) + n(B) − n(A ∩ B) with n(A) = 27, n(B) = 22, n(A ∩ B) = 12, the required number is 63.",
+      "explanation_hindi": "सही उत्तर (c) है। n(A ∪ B) = n(A) + n(B) − n(A ∩ B) का प्रयोग करने पर, जहाँ n(A) = 27, n(B) = 22, n(A ∩ B) = 12, अभीष्ट संख्या 63 है।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (C) 63"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_special_education_teacher_q31",

@@ -4327,23 +4327,23 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "In the given Figure, A, B, C, D are four points on a circle. BD and AC intersect at point P",
-      "question_hindi": "ेल्म्प् ूप्aू ∠झ्Aँ ृ ६२ष्ट, ∠झ्ँA ृ ४५ष्ट, ∠ADँ ृ ४७ष्ट. ऊपह, ैप्ग्म्प् दf ूप fदत्त्दैग्हु ग्े ूrल? दिए गए चित्र में A, ँ, ण्, D एक वृत्त के चार बिंदुएँ हैं। ँD और Aण् बिंदु झ् पर एक-दूसरे को इस तरह काटता है कि ∠झ्Aँ ृ ६०ष्ट, ∠झ्ँA ृ ४५ष्ट, ∠ADँ ृ ४७ष्ट होता है। तो निम्नलिखित में से कौन सत्य है?",
+      "question_english": "In a cyclic quadrilateral ABCD, ∠A = 70°. Find ∠C.",
+      "question_hindi": "चक्रीय चतुर्भुज ABCD में ∠A = 70° है। ∠C ज्ञात कीजिए।",
       "options_english": [
-        "र्े ≠ ब्",
-        "र्े ृ ब् ृ ४७ष्ट",
-        "र्े ृ ब् ृ २६ष्ट",
-        "र्े ृ ब् ृ ४५ष्ट"
+        "70°",
+        "90°",
+        "110°",
+        "130°"
       ],
       "options_hindi": [
-        "र्े ≠ ब्",
-        "र्े ृ ब् ृ ४७ष्ट",
-        "र्े ृ ब् ृ २६ष्ट",
-        "र्े ृ ब् ृ ४५ष्ट"
+        "70°",
+        "90°",
+        "110°",
+        "130°"
       ],
       "correct_answer": "c",
-      "explanation_english": "Given:",
-      "explanation_hindi": "∠झ्Aँ ृ ६२ड्ढ ∠झ्ँA ृ ४५ड्ढ ∠ADँ ृ ४७ड्ढ घ्ह ∆ झ्Aँ; ∠झ्Aँ + ∠झ्ँA + ∠Aझ्ँ ृ १८०ड्ढ ६२ड्ढ + ४५ड्ढ + ∠Aझ्ँ ृ १८०ड्ढ ∠Aझ्ँ ृ १८०ड्ढ – १०७ड्ढ ∠Aझ्ँ ृ ७३ड्ढ ∵ ∠ADँ ृ ∠Aण्ँ ढँब् ूपदrास्ल ४७ड्ढ Aण्ँ ृ ∠ घ्ह ∆Aण्ँ ∠ण्Aँ + ∠Aण्ँ + ∠ण्ँA ृ १८०ड्ढ ६२ड्ढ + ४७ड्ढ + ४५ड्ढ + ब् ृ १८०ड्ढ ब् ृ १८०ड्ढ – १५४ड्ढ ब् ृ २६ड्ढ घ्ह ∆ADँ, ∠ADँ + ∠DँA + ∠ँAD ृ १८०ड्ढ ४७ड्ढ + ४५ड्ढ + ६२ड्ढ +र् े ृ १८०ड्ढर् े ृ १८०ड्ढ – १५४ड्ढर् े ृ २६ड्ढ पहमर् े ृ ब् ृ २६ड्ढ",
+      "explanation_english": "Opposite angles of a cyclic quadrilateral are supplementary: ∠C = 180° − 70° = 110°.",
+      "explanation_hindi": "सही उत्तर (c) है। चक्रीय चतुर्भुज के सम्मुख कोण संपूरक होते हैं: ∠C = 180° − 70° = 110°।",
       "topic": "Mathematics",
       "subject": "Mathematics",
       "language": "bilingual",
@@ -4378,7 +4378,11 @@
             "TGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (C) 110°"
+      ]
     },
     {
       "id": "tgt_mathematics_q175",

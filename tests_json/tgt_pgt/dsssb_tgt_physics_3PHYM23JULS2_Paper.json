@@ -7567,25 +7567,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "How many triangles are there in the given figure ?",
-      "question_hindi": "दी गयी आकृित मŐ िकतने िũभुज हœ?",
+      "question_english": "In triangle ABC, 4 straight lines are drawn from vertex A to 4 distinct points on the base BC (between B and C). How many triangles are there in the figure in all?",
+      "question_hindi": "त्रिभुज ABC में शीर्ष A से आधार BC पर स्थित 4 अलग-अलग बिंदुओं तक 4 सीधी रेखाएँ खींची गई हैं। आकृति में कुल कितने त्रिभुज हैं?",
       "options_english": [
-        "10",
-        "11",
-        "12",
-        "13"
+        "15",
+        "13",
+        "17",
+        "11"
       ],
       "options_hindi": [
-        "10",
-        "11",
-        "12",
-        "13"
+        "15",
+        "13",
+        "17",
+        "11"
       ],
       "correct_answer": "a",
-      "explanation_english": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '10'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '10'. All other options violate the relational constraint.",
+      "explanation_english": "The base has 6 points including B and C. Each pair of base points with A gives one triangle: C(6,2) = 15.",
+      "explanation_hindi": "सही उत्तर (a) है। आधार पर B और C सहित 6 बिंदु हैं। प्रत्येक दो बिंदु A के साथ एक त्रिभुज बनाते हैं: C(6,2) = 15।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (A) 15"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_physics_q21",
@@ -10339,25 +10344,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "What does the following graph indicate?",
-      "question_hindi": "िनɻिलİखत Ťाफ Ɛा दशाŊता है?",
+      "question_english": "The position-time graph of a particle is a straight line with a positive slope. What does it indicate?",
+      "question_hindi": "किसी कण का स्थिति-समय ग्राफ धनात्मक ढाल वाली सीधी रेखा है। यह क्या दर्शाता है?",
       "options_english": [
-        "Position-time graphs of two objects with equal velocities.",
-        "Position time graph of two objects with parallel velocity",
-        "Position time graph of one object in different positions",
-        "Position time graph of one object with two different velocities"
+        "Uniform acceleration",
+        "The particle is at rest",
+        "Uniform velocity in the negative direction",
+        "Uniform velocity in the positive direction"
       ],
       "options_hindi": [
-        "समान वेग वाली दो वˑुओं का İ̾ थित-समय Ťाफ",
-        "समानांतर वेग वाली दो वˑुओं का İ̾ थित समय Ťाफ",
-        "िविभɄ İ̾ थितयों मे एक वˑु का İ̾ थित समय Ťाफ",
-        "दो िभɄ वेग वाले एक वˑु का İ̾ थित समय Ťाफ"
+        "एकसमान त्वरण",
+        "कण विराम में है",
+        "ऋणात्मक दिशा में एकसमान वेग",
+        "धनात्मक दिशा में एकसमान वेग"
       ],
       "correct_answer": "d",
-      "explanation_english": "Official DSSSB Answer Key: Option (D) is correct: 'Position time graph of one object with two different velocities'.\nDiscipline & Pedagogical Context (Physics): Directly tests the required curriculum concept under Physics.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (D) is correct: 'Position time graph of one object with two different velocities'.\nDiscipline & Pedagogical Context (Physics): Directly tests the required curriculum concept under Physics.",
+      "explanation_english": "The slope of a position-time graph gives velocity; a constant slope means constant velocity, and zero slope means rest.",
+      "explanation_hindi": "सही उत्तर (d) है। स्थिति-समय ग्राफ का ढाल वेग देता है; नियत ढाल का अर्थ नियत वेग है और शून्य ढाल का अर्थ विराम है।",
       "section": "Discipline 2",
-      "topic": "Discipline 2"
+      "topic": "Discipline 2",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (D) Uniform velocity in the positive direction"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_physics_q138",

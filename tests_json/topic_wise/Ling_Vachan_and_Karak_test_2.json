@@ -288,9 +288,9 @@
       "subject": "General Hindi",
       "topic": "Ling Vachan and Karak",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Ling Vachan and Karak",
-      "question_english": "What is the correct plural form of the sentence 'The horse ran' from the perspective of 'Ling-Vachan-Karak'?",
-      "question_hindi": "\"घोड़े ने दौड़ लगाई।\" वाक्य का बहुवचन रूप 'लिं ग-वचनकारक' की दृष्टि से शुद्ध रूप क्या होगा?",
+      "source": "Kamta Prasad Guru, Hindi Vyakaran (लिंग-वचन-कारक एवं कर्मणि प्रयोग नियम); Vasudev Nandan Prasad, Adhunik Hindi Vyakaran aur Rachna",
+      "question_english": "According to Hindi gender-number-case rules (लिंग-वचन-कारक), what is the correct plural transformation of the sentence \"घोड़े ने दौड़ लगाई।\"?",
+      "question_hindi": "\"घोड़े ने दौड़ लगाई।\" वाक्य का बहुवचन रूप 'लिंग-वचन-कारक' की दृष्टि से शुद्ध रूप क्या होगा?",
       "option_labels": [
         "A",
         "B",
@@ -298,10 +298,10 @@
         "D"
       ],
       "options_english": [
-        "The horses ran.",
-        "The horses ran.",
-        "The horses ran.",
-        "The horses ran."
+        "Hindi form: घोड़े ने दौड़े लगाई।",
+        "Hindi form: घोड़ों ने दौड़े लगाए।",
+        "Hindi form: घोड़ों ने दौड़ लगाए।",
+        "Hindi form: घोड़ों ने दौड़ लगाई।"
       ],
       "options_hindi": [
         "घोड़े ने दौड़े लगाई।",
@@ -310,13 +310,13 @@
         "घोड़ों ने दौड़ लगाई।"
       ],
       "correct_answer": "d",
-      "explanation_english": "The correct answer is 'The horses ran.' When a masculine noun in singular form is used with a case inflection, its plural form is created according to the rules of pluralization. In this sentence, 'दौड़' is a feminine noun, so when used with the subject 'ने', the verb 'लगाई' remains in singular feminine form. Therefore, 'घोड़ों ने दौड़ लगाई' is the grammatically correct plural form.",
-      "explanation_hindi": "घोड़ों ने दौड़ लगाई।\nजब किसी आकारान्त पुल्लिंग संज्ञा पद के साथ कारक विभक्ति जुड़ी होती है, तो उसका बहुवचन रूप तिर्यक बहुवचन नियम के अनुसार 'घोड़ों' बनता है। वाक्य में 'दौड़' स्त्रीलिंग संज्ञा है, इसलिए कर्ता के साथ 'ने' परसर्ग होने पर क्रिया 'लगाई' कर्म के लिं ग-वचन के अनुसार एकवचन स्त्रीलिंग ही रहेगी। अतः 'घोड़ों ने दौड़ लगाई' व्याकरणिक दृष्टि से शुद्ध रूप है।",
+      "explanation_english": "Option (d) 'घोड़ों ने दौड़ लगाई।' is correct. When the masculine '-ā' noun 'घोड़ा' is pluralized with the postposition 'ने', it takes the oblique plural form 'घोड़ों'. Because the subject carries 'ने' and the object 'दौड़' is a feminine singular noun, the verb 'लगाई' agrees with the object ('दौड़') and remains feminine singular.",
+      "explanation_hindi": "सही उत्तर (d) है। आकारान्त पुल्लिंग संज्ञा 'घोड़ा' के साथ कारक चिह्न 'ने' जुड़े होने पर इसका तिर्यक बहुवचन रूप 'घोड़ों' बनता है। कर्ता के साथ 'ने' परसर्ग होने से क्रिया ('लगाई') कर्म 'दौड़' (स्त्रीलिंग एकवचन) के अनुसार एकवचन स्त्रीलिंग ही रहती है। अतः 'घोड़ों ने दौड़ लगाई।' शुद्ध रूप है।",
       "difficulty": "medium",
       "key_facts": [
-        "Pluralization rules depend on noun gender.",
-        "The verb form must agree with the subject in number and gender.",
-        "Understanding Ling-Vachan-Karak is essential for grammatical accuracy."
+        "Oblique plural of 'घोड़ा' before postpositions ('ने', 'को', 'से') is 'घोड़ों'.",
+        "With 'ने' marking the subject, the verb agrees with the unmarked object ('दौड़', feminine singular), not the subject.",
+        "Printed answer key: (D) घोड़ों ने दौड़ लगाई।"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T16:18:50Z"

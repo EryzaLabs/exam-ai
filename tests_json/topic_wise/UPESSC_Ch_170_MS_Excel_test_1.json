@@ -277,23 +277,29 @@
         "C",
         "D"
       ],
-      "question_english": "A formula in Excel starts with :",
-      "question_hindi": "एक्सेल में एक सूत्र शुरू होता है:",
+      "question_english": "In Microsoft Excel, every formula must begin with which symbol?",
+      "question_hindi": "माइक्रोसॉफ्ट एक्सेल (MS Excel) में प्रत्येक सूत्र (Formula) किस चिह्न से शुरू होता है?",
       "options_english": [
-        ":",
-        ";",
-        "=",
-        "_"
+        "Colon sign (:)",
+        "Semicolon (;)",
+        "Equal sign (=)",
+        "Underscore (_)"
       ],
       "options_hindi": [
-        ":",
-        ";",
-        "=",
-        "_"
+        "कोलन चिह्न (:)",
+        "अर्धविराम (;)",
+        "बराबर चिह्न (=)",
+        "अंडरस्कोर (_)"
       ],
       "correct_answer": "c",
-      "explanation_english": "A formula in Excel starts with the equal sign '='.",
-      "explanation_hindi": "Excel में एक फार्मूला बराबर चिह्न '=' से शुरू होता है।"
+      "explanation_english": "In Microsoft Excel, every formula starts with an equal sign (=), which tells Excel to evaluate the following expression rather than treat it as plain text. The colon (:) is used as a range operator, such as A1:A10.",
+      "explanation_hindi": "माइक्रोसॉफ्ट एक्सेल में हर सूत्र बराबर के चिह्न (=) से शुरू होता है, जिससे एक्सेल समझता है कि आगे दिया गया व्यंजक गणना करने के लिए है, न कि सामान्य पाठ। कोलन (:) का उपयोग सेल रेंज (जैसे A1:A10) दर्शाने में होता है। सही उत्तर (c) है।",
+      "key_facts": [
+        "Every Excel formula begins with the equal sign (=).",
+        "The colon (:) acts as the range operator in Excel cell references.",
+        "Printed answer key: (C)"
+      ],
+      "source": "Microsoft Support, Overview of formulas in Excel"
     }
   ]
 }

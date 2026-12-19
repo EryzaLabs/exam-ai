@@ -728,10 +728,10 @@
         "Unadvertent"
       ],
       "options_hindi": [
-        "एनएडवर्टेंट",
-        "इनएडवर्टेंट",
-        "इनएडवर्टेंट",
-        "अनएडवर्टेंट"
+        "Enadvertent",
+        "Inadvertant",
+        "Inadvertent",
+        "Unadvertent"
       ],
       "correct_answer": "c",
       "explanation_english": "The correct option is 'Inadvertent', which is the proper spelling of the word with the prefix 'in-'. 'Enadvertent' and 'Unadvertent' are incorrect forms, while 'Inadvertant' is a common misspelling.",
@@ -883,10 +883,10 @@
         "were receiving"
       ],
       "options_hindi": [
-        "प्राप्त किया है",
-        "प्राप्त कर रहे हैं",
-        "प्राप्त किया है",
-        "प्राप्त कर रहे थे"
+        "have received",
+        "are receiving",
+        "has received",
+        "were receiving"
       ],
       "correct_answer": "c",
       "explanation_english": "has received. Intervening prepositional phrases or additive expressions like 'as well as' do not alter the grammatical number of the primary subject. The true subject of the sentence is the singular noun 'novel', while 'published short stories in the anthology' is part of a parenthetical modifier. Because the head subject remains singular, the verb must also be singular. Therefore, the singular present perfect verb form 'has received' is correct, excluding plural verb forms.",
@@ -1058,12 +1058,12 @@
     {
       "id": "cefd93e5-887f-46dc-9d5f-0e3a65ad33e3",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "कब एक कर्मचारी को एक अन्य सरकारी विभाग में\nडिप्यूटेशन पर भेजा जाता है जिसमें एक\nस्थानांतरण यात्रा भत्ता खर्चों का वहन\nकिया जाता है?",
+      "question_hindi": "जब किसी सरकारी कर्मचारी को स्टेशन परिवर्तन सहित किसी अन्य सरकारी विभाग में प्रतिनियुक्ति (Deputation) पर भेजा जाता है, तो स्थानांतरण यात्रा भत्ता (Transfer TA) का व्यय सामान्यतः कौन-सा विभाग वहन करता है?",
       "options_hindi": [
-        "उधार लेने वाला विभाग",
-        "उधार देने वाला विभाग",
-        "कर्मचारी का मूल विभाग",
-        "कर्मचारी का निजी विभाग"
+        "उधार लेने वाला (ग्राहक) विभाग",
+        "उधार देने वाला (मूल) विभाग",
+        "कर्मचारी स्वयं व्यक्तिगत रूप से",
+        "केवल वित्त मंत्रालय"
       ],
       "option_labels": [
         "A",
@@ -1071,25 +1071,24 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Travelling Allowance TA Rules",
+      "source": "FRSR Part II — Travelling Allowance Rules (SR 114) & Fundamental Rules on Deputation",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "When an employee is sent on deputation to another government department involving a change of station, which department bears the Transfer Travelling Allowance expenses?",
+      "question_english": "When a government employee is sent on deputation to another government department involving a change of station, which department normally bears the Transfer Travelling Allowance expenses?",
       "options_english": [
         "The borrowing department",
         "The lending department",
-        "The employee's original department",
-        "The employee's private department"
+        "The employee personally",
+        "Ministry of Finance alone"
       ],
       "correct_answer": "a",
-      "explanation_english": "When a government servant is transferred on deputation to another department involving a change of station, Transfer Travelling Allowance expenses are borne by the borrowing department, as the transfer serves the administrative requirements of the receiving organization responsible for the post during deputation tenure.",
-      "explanation_hindi": "सही उत्तर (a) है। जब एक सरकारी कर्मचारी को एक अन्य विभाग में डिप्यूटेशन पर भेजा जाता है जिसमें स्थानांतरण होता है, तो यात्रा भत्ता खर्च उधार लेने वाले विभाग द्वारा वहन किया जाता है, क्योंकि यह स्थानांतरण उस संगठन की प्रशासनिक आवश्यकताओं को पूरा करता है जो डिप्यूटेशन के दौरान पद के लिए जिम्मेदार होता है।",
+      "explanation_english": "When a government servant is transferred on deputation or foreign service involving a change of station, Transfer Travelling Allowance (joining time pay and TA, and normally reversion TA as well) is borne by the borrowing department (or foreign employer), since the deputation primarily serves the administrative requirement of the receiving organisation.",
+      "explanation_hindi": "सही उत्तर (a) है। जब किसी सरकारी कर्मचारी को स्टेशन परिवर्तन सहित किसी अन्य सरकारी विभाग या बाह्य सेवा में प्रतिनियुक्ति (Deputation) पर भेजा जाता है, तो स्थानांतरण यात्रा भत्ता (Transfer TA) का व्यय सामान्यतः उधार लेने वाले (प्राप्तकर्ता/Borrowing) विभाग द्वारा वहन किया जाता है, क्योंकि यह प्रतिनियुक्ति उसकी प्रशासनिक आवश्यकता की पूर्ति करती है।",
       "topic": "Travelling Allowance TA Rules",
       "difficulty": "medium",
       "key_facts": [
-        "Transfer Travelling Allowance is borne by the borrowing department.",
-        "The transfer serves the administrative needs of the receiving organization.",
-        "Printed answer key: (C) The borrowing department"
+        "Printed answer key: (A) The borrowing department",
+        "Transfer TA on deputation (joining and ordinarily reversion) is borne by the borrowing department."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -1382,10 +1381,10 @@
         "She plays the tennis and studies mathematics."
       ],
       "options_hindi": [
-        "वह टेनिस खेलती है और गणित पढ़ती है।",
-        "वह एक टेनिस खेलती है और एक गणित पढ़ती है।",
-        "वह टेनिस खेलती है और गणित पढ़ती है।",
-        "वह टेनिस खेलती है और गणित पढ़ती है।"
+        "She plays the tennis and studies the mathematics.",
+        "She plays a tennis and studies a mathematics.",
+        "She plays tennis and studies mathematics.",
+        "She plays the tennis and studies mathematics."
       ],
       "correct_answer": "c",
       "explanation_english": "She plays tennis and studies mathematics. In standard English, zero article is required before names of general sports, games, academic subjects, and disciplines when mentioned in a generic context. Articles are omitted before nouns representing sports activities like tennis as well as academic branches of study like mathematics. Introducing articles before these categories creates redundancy and violates standard stylistic rules unless these terms are specifically modified by restrictive relative clauses.",

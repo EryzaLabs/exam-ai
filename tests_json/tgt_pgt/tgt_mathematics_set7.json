@@ -669,23 +669,23 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "For a metric d on a non empty set X, the metric space is represented as...",
-      "question_hindi": "For a metric d on a non empty set X, the metric space is represented as...",
+      "question_english": "For a non-empty set X and a metric d on X, the metric space is denoted by:",
+      "question_hindi": "अरिक्त समुच्चय X और उस पर मीट्रिक d के लिए मीट्रिक समष्टि को किस रूप में लिखा जाता है?",
       "options_english": [
-        "र्डें, ्)",
-        "र्(ें, ़्",
-        "र्(ें, ्)",
-        "र्डें, ़्"
+        "(d, X)",
+        "X × d",
+        "(X, d)",
+        "d(X)"
       ],
       "options_hindi": [
-        "र्डें, ्)",
-        "र्(ें, ़्",
-        "र्(ें, ्)",
-        "र्डें, ़्"
+        "(d, X)",
+        "X × d",
+        "(X, d)",
+        "d(X)"
       ],
       "correct_answer": "c",
-      "explanation_english": "Definition :- Given a nonempty set X, a",
-      "explanation_hindi": "fल्हम्ूग्दह ् :र् ें ×र् ें → ℝ ग्े a सूrग्म् दहर् ें ग्f fदr aर्त्त् े, ब् ∈र् ें : (ग्) ् र्(े, ब्) ≥ ० ैग्ूर्प् ्(े, ब्) ृ ० ग्f aह् दहत्ब् ग्fर् े ृ ब् (ग्ग्) ् र्(े, ब्) ृ ्(ब्,र् े) aह् (ग्ग्ग्) fदr aर्त्त् ै ∈र् ें,र् ्(े, ब्) ≤र् ्(े,र् ै) +र् ्(ै, ब्). A सूrग्म् ेज्aम ग्े a ोूर् ें ूदुाूप्ी ैग्ूप् a सूrग्म् ् rाज्rोाहूा् aे र्(ें, ्).",
+      "explanation_english": "A metric space is an ordered pair (X, d) of a non-empty set X and a metric d on X.",
+      "explanation_hindi": "सही उत्तर (c) है। मीट्रिक समष्टि, अरिक्त समुच्चय X और उस पर मीट्रिक d का क्रमित युग्म (X, d) होती है।",
       "topic": "Mathematics",
       "subject": "Mathematics",
       "language": "bilingual",
@@ -720,7 +720,11 @@
             "TGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "A metric space is an ordered pair (X, d) of a non-empty set X and a metric d on X..",
+        "Printed answer key: (C) (X, d)"
+      ]
     },
     {
       "id": "tgt_mathematics_q613",
@@ -728,23 +732,23 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "Let D ⊆ R; f:D to R be sequence of bounded function and series f is uniformly continuous to some function g, then...",
-      "question_hindi": "Let D ⊆ R; f:D to R be sequence of bounded function and series f is uniformly continuous to some function g, then...",
+      "question_english": "If a sequence of continuous functions on D converges uniformly to a function g, then g is:",
+      "question_hindi": "यदि D पर संतत फलनों का एक अनुक्रम किसी फलन g की ओर एकसमान अभिसरित हो, तो g होगा:",
       "options_english": [
-        "ु ग्े ंदल्ह्",
-        "ु ग्े fग्हग्ूा",
-        "ु ग्े ग्हfग्हग्ूा",
-        "ु ग्े ल्हंदल्ह्"
+        "Continuous on D",
+        "Discontinuous at every point",
+        "Always differentiable",
+        "Unbounded"
       ],
       "options_hindi": [
-        "ु ग्े ंदल्ह्",
-        "ु ग्े fग्हग्ूा",
-        "ु ग्े ग्हfग्हग्ूा",
-        "ु ग्े ल्हंदल्ह्"
+        "D पर संतत",
+        "प्रत्येक बिंदु पर असंतत",
+        "सदैव अवकलनीय",
+        "अपरिबद्ध"
       ],
       "correct_answer": "a",
-      "explanation_english": "For each n∈ℕ. Let fn be a sequence of bounded functions defined on D ⊆ℝand assume n n 1 f ∞ =∑ converges uniformly on D to a function g. Then, sequence m n n 1 f =∑ ; m ∈{1, 2, ...} of partial sums converges uniformly to g on D. So, we get ∀ε > 0 ∃an n ∈ℕ such that ∀n ≥ N ∈ ℕ we must have m n n 1 f g : x D − − <ε ∀ ∈ ∑ or m m n n n 1 n 1 f g f : x D = = −ε + < < ε+ ∀∈ ∑ ∑ Because, m n n 1 f =∑ is bounded, that gives us that g is bounded as well.",
-      "explanation_hindi": "For each n∈ℕ. Let fn be a sequence of bounded functions defined on D ⊆ℝand assume n n 1 f ∞ =∑ converges uniformly on D to a function g. Then, sequence m n n 1 f =∑ ; m ∈{1, 2, ...} of partial sums converges uniformly to g on D. So, we get ∀ε > 0 ∃an n ∈ℕ such that ∀n ≥ N ∈ ℕ we must have m n n 1 f g : x D − − <ε ∀ ∈ ∑ or m m n n n 1 n 1 f g f : x D = = −ε + < < ε+ ∀∈ ∑ ∑ Because, m n n 1 f =∑ is bounded, that gives us that g is bounded as well.",
+      "explanation_english": "The uniform limit of a sequence of continuous functions is continuous.",
+      "explanation_hindi": "सही उत्तर (a) है। संतत फलनों के अनुक्रम की एकसमान सीमा संतत होती है।",
       "topic": "Mathematics",
       "subject": "Mathematics",
       "language": "bilingual",
@@ -779,7 +783,11 @@
             "TGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "The uniform limit of a sequence of continuous functions is continuous..",
+        "Printed answer key: (A) Continuous on D"
+      ]
     },
     {
       "id": "tgt_mathematics_q614",
@@ -964,23 +972,23 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "Aह aल्ूदस्दrज्प्ग्ेस् ग्े ्ग्हिा् ग्f ग्ू ग्े...",
-      "question_hindi": "Aह aल्ूदस्दrज्प्ग्ेस् ग्े ्ग्हिा् ग्f ग्ू ग्े...",
+      "question_english": "An automorphism of an algebraic structure is:",
+      "question_hindi": "किसी बीजीय संरचना का स्वाकारिता (automorphism) क्या होता है?",
       "options_english": [
-        "ग्ेदस्दrज्प्ग्ेस्, दहा दहा, दहूद",
-        "ग्ेदस्दrज्प्ग्ेस् दहत्ब्",
-        "दहा दहा , दहूद",
-        "ग्ेदस्दrज्प्ग्ेस् ंल्ू हदू दहा दहा aह् दहूद"
+        "An isomorphism from the structure to itself",
+        "A homomorphism that is not bijective",
+        "A map from the structure to its subset only",
+        "A constant map"
       ],
       "options_hindi": [
-        "ग्ेदस्दrज्प्ग्ेस्, दहा दहा, दहूद",
-        "ग्ेदस्दrज्प्ग्ेस् दहत्ब्",
-        "दहा दहा , दहूद",
-        "ग्ेदस्दrज्प्ग्ेस् ंल्ू हदू दहा दहा aह् दहूद"
+        "संरचना से स्वयं पर एक समाकारिता",
+        "एक समाकारिता जो एकैकी-आच्छादक न हो",
+        "संरचना से केवल उसके उपसमुच्चय पर प्रतिचित्रण",
+        "एक अचर प्रतिचित्रण"
       ],
       "correct_answer": "a",
-      "explanation_english": "Automorphism:– An automorphism is an isomorphism from an algebraic structure to itself. An automorphism is a bijective homomorphism of an algebraic structure with itself. YEP DSSSB (TGT-Math) 2021 (2.9.2021, Shift-I-Male) 113 YCT",
-      "explanation_hindi": "Automorphism:– An automorphism is an isomorphism from an algebraic structure to itself. An automorphism is a bijective homomorphism of an algebraic structure with itself. YEP DSSSB (TGT-Math) 2021 (2.9.2021, Shift-I-Male) 113 YCT",
+      "explanation_english": "An automorphism is a bijective homomorphism (an isomorphism) of an algebraic structure onto itself.",
+      "explanation_hindi": "सही उत्तर (a) है। स्वाकारिता किसी बीजीय संरचना का स्वयं पर एकैकी-आच्छादक समाकारिता (isomorphism) होती है।",
       "topic": "Mathematics",
       "subject": "Mathematics",
       "language": "bilingual",
@@ -1015,7 +1023,11 @@
             "TGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "An automorphism is a bijective homomorphism (an isomorphism) of an algebraic structure onto itself..",
+        "Printed answer key: (A) An isomorphism from the structure to itself"
+      ]
     },
     {
       "id": "tgt_mathematics_q618",
@@ -1141,23 +1153,23 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "The set S = {(0, y) : – 1 ≤ y ≤ 1}, U = {(x, sin (1",
-      "question_hindi": "x)): x > 0} is...",
+      "question_english": "The set S = {(0, y) : −1 ≤ y ≤ 1} ∪ {(x, sin(1/x)) : x > 0} is:",
+      "question_hindi": "समुच्चय S = {(0, y) : −1 ≤ y ≤ 1} ∪ {(x, sin(1/x)) : x > 0} है:",
       "options_english": [
-        "ग्हfग्हग्ूा",
-        "म्दहहाम्ूा्",
-        "म्त्दो्",
-        "≤"
+        "Path-connected",
+        "Connected but not path-connected",
+        "Disconnected",
+        "Compact"
       ],
       "options_hindi": [
-        "ग्हfग्हग्ूा",
-        "म्दहहाम्ूा्",
-        "म्त्दो्",
-        "≤"
+        "पथ-संबद्ध",
+        "संबद्ध किंतु पथ-संबद्ध नहीं",
+        "असंबद्ध",
+        "संहत"
       ],
       "correct_answer": "b",
-      "explanation_english": "Let B = {(x, sin1",
-      "explanation_hindi": "x) : x > 0} and x1, x2 be points in B. Consider f: [x1, x2] →ℝdefined by f(x) = sin 1 x       : x ∀ ∈[x1, x2]. f is well-defined and continuous map. Now, g: [x1, y1] → 2 ℝdefined by g(x) = (x, f(x)) gives a continuous path connecting 1 1 1 x ,sin x               and 2 2 1 x ,sin x               . ∴ B is path connected which implies B is connected. Now, closure of B i.e. B ={(0, g) : – 1 ≤ y ≤ 1} ∪ 1 x,sin : x 0 x     >         and because B is connected, we have that closure of B, B is connected as well.",
+      "explanation_english": "This is the topologist's sine curve. It is connected but not path-connected, and it is not compact because it is unbounded in x.",
+      "explanation_hindi": "सही उत्तर (b) है। यह टोपोलॉजिस्ट का sine वक्र है। यह संबद्ध है पर पथ-संबद्ध नहीं है, और x में अपरिबद्ध होने से संहत नहीं है।",
       "topic": "Mathematics",
       "subject": "Mathematics",
       "language": "bilingual",
@@ -1192,7 +1204,11 @@
             "TGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "This is the topologist's sine curve.",
+        "Printed answer key: (B) Connected but not path-connected"
+      ]
     },
     {
       "id": "tgt_mathematics_q621",

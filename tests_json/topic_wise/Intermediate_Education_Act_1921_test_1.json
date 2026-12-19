@@ -166,23 +166,23 @@
       "difficulty": "medium",
       "q_type": "single_correct",
       "language": "bilingual",
-      "question_english": "Under section 14-A, a Superintendent of a Centre and an invigilator are deemed public servants under section 21 of the Indian Penal Code, 1860 for which period?",
-      "question_hindi": "धारा 14-क के अन्तर्गत केन्द्र-अधीक्षक एवं अन्तरीक्षक भारतीय दण्ड संहिता, 1860 की धारा 21 के अधीन किस अवधि में लोक-सेवक माने जाते हैं?",
+      "question_english": "Under Section 14-A of the U.P. Intermediate Education Act, 1921, a Superintendent of a Centre and an invigilator are deemed public servants under Section 2(28) of the Bharatiya Nyaya Sanhita, 2023 (formerly Section 21 of the IPC, 1860) for which period?",
+      "question_hindi": "उ.प्र. इंटरमीडिएट शिक्षा अधिनियम, 1921 की धारा 14-क के अंतर्गत केन्द्र-अधीक्षक एवं अंतरीक्षक, भारतीय न्याय संहिता, 2023 की धारा 2(28) (पूर्ववर्ती IPC धारा 21) के अधीन किस अवधि तक लोक-सेवक माने जाते हैं?",
       "options_english": [
-        "Only on the days when examination papers are actually held",
-        "From the commencement of the examination until one month after it ends",
-        "From one month before the commencement of the examination until two months immediately following it",
-        "From two months before the commencement of the examination until one month immediately following it"
+        "Only on the specific days when examination papers are actually conducted",
+        "From the start of the examination until one month after its completion",
+        "From one month before the examination until two months after it ends",
+        "From two months before the examination until one month after it ends"
       ],
       "options_hindi": [
         "केवल उन दिनों जब परीक्षा के प्रश्नपत्र वास्तव में आयोजित हों",
-        "परीक्षा प्रारम्भ होने से परीक्षा समाप्ति के एक माह बाद तक",
-        "परीक्षा प्रारम्भ होने के एक माह पूर्व से उसके तुरन्त बाद दो माह तक",
-        "परीक्षा प्रारम्भ होने के दो माह पूर्व से उसके तुरन्त बाद एक माह तक"
+        "परीक्षा प्रारंभ होने से परीक्षा समाप्ति के एक माह बाद तक",
+        "परीक्षा प्रारंभ होने के एक माह पूर्व से उसके तुरंत बाद दो माह तक",
+        "परीक्षा प्रारंभ होने के दो माह पूर्व से उसके तुरंत बाद एक माह तक"
       ],
       "correct_answer": "c",
-      "explanation_english": "Section 14-A(1) (inserted by U.P. Act 6 of 1959): during the examination, one month before its commencement and two months immediately after. Under 14-A(2), assault or criminal force on them in this period is deemed voluntary obstruction of a public servant and is a cognizable offence.",
-      "explanation_hindi": "धारा 14-क(1) (1959 में अन्तःस्थापित): परीक्षा अवधि, उसके प्रारम्भ के एक माह पूर्व तथा तुरन्त बाद के दो माह तक। धारा 14-क(2): इस अवधि में उन पर हमला या आपराधिक बल प्रयोग लोक-सेवक के कार्य में स्वेच्छया बाधा माना जाएगा और यह असंज्ञेय नहीं, संज्ञेय अपराध है।",
+      "explanation_english": "Under Section 14-A(1) of the U.P. Intermediate Education Act, 1921 (inserted by U.P. Act 6 of 1959), Centre Superintendents and invigilators are deemed public servants during the examination, one month before its commencement, and two months immediately following it. By virtue of statutory construction replacing repealed IPC Section 21, 'public servant' is now defined under Section 2(28) of the Bharatiya Nyaya Sanhita, 2023 (effective 1 July 2024). Under Section 14-A(2), assault or criminal force on them during this period is deemed voluntary obstruction of a public servant and is a cognizable offence.",
+      "explanation_hindi": "सही उत्तर (c) है। उ.प्र. इंटरमीडिएट शिक्षा अधिनियम, 1921 की धारा 14-क(1) (उ.प्र. अधिनियम 6, 1959 द्वारा अंतःस्थापित) के अनुसार, केन्द्र-अधीक्षक एवं अंतरीक्षक परीक्षा अवधि, उसके प्रारंभ के एक माह पूर्व तथा तुरंत बाद दो माह तक लोक-सेवक माने जाते हैं। निरस्त IPC धारा 21 के स्थान पर अब भारतीय न्याय संहिता, 2023 की धारा 2(28) (1 जुलाई 2024 से प्रभावी) लोक-सेवक को परिभाषित करती है। धारा 14-क(2) के अनुसार इस अवधि में उन पर हमला या आपराधिक बल प्रयोग संज्ञेय अपराध माना जाता है।",
       "posMarks": 3,
       "negMarks": 1,
       "marks": {
@@ -195,7 +195,13 @@
         "B",
         "C",
         "D"
-      ]
+      ],
+      "key_facts": [
+        "Section 14-A(1): 1 month before examination + examination period + 2 months after.",
+        "BNS 2023 Section 2(28) replaced IPC 1860 Section 21 effective 1 July 2024.",
+        "Printed answer key: (C) From one month before the examination until two months after it ends"
+      ],
+      "source": "U.P. Intermediate Education Act, 1921, Section 14-A; Bharatiya Nyaya Sanhita, 2023, Section 2(28)"
     },
     {
       "id": "iea_q6",

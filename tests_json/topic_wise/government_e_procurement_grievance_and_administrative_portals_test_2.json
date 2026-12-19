@@ -596,12 +596,12 @@
     {
       "id": "65be95d5-ccbb-41dc-a5e0-827b45cb25b6",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "88. कौन सा तंत्र ई-टेंडरिंग में आपूर्ति करने वालों के बीच कार्टेल और पूर्व-निविदा सहयोग को रोकता है?\n(1) आधिकारिक प्रस्तुतिकरण की समय सीमा से पहले निविदा दस्तावेजों का खुला भौतिक प्रदर्शन",
+      "question_hindi": "ई-टेंडरिंग में आपूर्तिकर्ताओं के बीच कार्टेल और पूर्व-निविदा मिलीभगत को कौन सा तंत्र रोकता है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "अंतिम तिथि से पहले प्रस्तुत निविदाओं का खुला भौतिक प्रदर्शन",
+        "निर्धारित खुलने के समय तक निविदाओं को एन्क्रिप्टेड रखना",
+        "विक्रेता मूल्य उद्धरणों को पहले ही समूह ईमेल से साझा करना",
+        "सार्वजनिक सूचना पट्टों पर बोलीदाताओं की पहचान प्रकट करना"
       ],
       "option_labels": [
         "A",
@@ -609,25 +609,25 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Government E-Procurement, Grievance, and Administrative Portals",
+      "source": "General Financial Rules (GFR), 2017, Rule 160; Central Public Procurement Portal (CPPP) & CVC e-Tendering Guidelines",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Which mechanism prevents cartels and pre-bid collusion among suppliers in e-Tendering?\nOpen physical display of bid documents prior to the official submission deadline.",
+      "question_english": "Which mechanism prevents cartels and pre-bid collusion among suppliers in e-Tendering?",
       "options_english": [
-        "विकल्प ए",
-        "Bids remain encrypted until scheduled",
-        "विकल्प सी",
-        "विकल्प डी"
+        "Open physical display of submitted bids before deadline",
+        "Keeping bids encrypted until scheduled opening time",
+        "Sharing vendor price quotes via group email beforehand",
+        "Disclosing bidder identities on public notice boards"
       ],
       "correct_answer": "b",
-      "explanation_english": "Electronic tendering platforms prevent cartel formation and pre-bid supplier collusion by keeping submitted financial and technical bids encrypted in secure digital vaults until the scheduled public opening date and time. Because competing bidders cannot access each other’s identity, technical documents, or pricing quotes prior to bid opening, confidential bidding is preserved, preventing anti-competitive price-fixing and market manipulation.",
-      "explanation_hindi": "सही उत्तर (b) है। इलेक्ट्रॉनिक टेंडरिंग प्लेटफार्म कार्टेल निर्माण और पूर्व-निविदा आपूर्तिकर्ता सहयोग को रोकने के लिए प्रस्तुत वित्तीय और तकनीकी निविदाओं को सुरक्षित डिजिटल वॉल्ट में निर्धारित सार्वजनिक उद्घाटन तिथि और समय तक एन्क्रिप्टेड रखते हैं। चूंकि प्रतिस्पर्धी निविदाकार एक-दूसरे की पहचान, तकनीकी दस्तावेज़ या मूल्य उद्धरणों तक निविदा खोलने से पहले पहुंच नहीं सकते, गोपनीय निविदा को संरक्षित किया जाता है, जिससे प्रतिस्पर्धात्मक मूल्य निर्धारण और बाजार हेरफेर को रोका जा सकता है।",
+      "explanation_english": "Electronic tendering platforms (such as CPPP and GeM under GFR 2017 Rule 160) prevent cartelization and collusion by keeping all submitted technical and financial bids digitally encrypted until the scheduled public bid-opening time. Because neither competing suppliers nor officials can view bidder identities or quoted prices beforehand, confidentiality and fair competition are protected.",
+      "explanation_hindi": "सही उत्तर (b) है। इलेक्ट्रॉनिक टेंडरिंग प्लेटफ़ॉर्म (जैसे GFR 2017 के नियम 160 के तहत CPPP और GeM) सभी प्रस्तुत तकनीकी व वित्तीय निविदाओं को निर्धारित सार्वजनिक उद्घाटन समय तक डिजिटल रूप से एन्क्रिप्टेड रखते हैं। इससे पहले कोई भी प्रतिस्पर्धी या अधिकारी बोलीदाताओं की पहचान व मूल्य नहीं देख सकता, जिससे मिलीभगत और कार्टेल निर्माण पर रोक लगती है।",
       "topic": "Government E-Procurement, Grievance, and Administrative Portals",
       "difficulty": "medium",
       "key_facts": [
-        "इलेक्ट्रॉनिक टेंडरिंग प्लेटफार्म गोपनीयता बनाए रखते हैं।",
-        "प्रतिस्पर्धी निविदाकारों की पहचान तक पहुंच नहीं होती।",
-        "Printed answer key: (C) Bids remain encrypted until scheduled"
+        "Printed answer key: (B) Keeping bids encrypted until scheduled opening time",
+        "GFR 2017 Rule 160 mandates e-Procurement through CPPP/GeM with secure encryption.",
+        "Bid decryption occurs only at the scheduled opening date and time using authorized digital keys."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

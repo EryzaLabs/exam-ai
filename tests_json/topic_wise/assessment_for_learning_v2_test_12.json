@@ -478,12 +478,12 @@
     {
       "id": "45c8646f-430d-4261-b882-088725ce10b5",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नीचे दो कथन दिए गए हैं, एक को\nAssertion (A) और दूसरे को Reason (R) के रूप में लेबल किया गया है।\n\nकक्षा के लिए मूल्यांकन उपकरण क्या हैं?",
+      "question_hindi": "नीचे दो कथन दिए गए हैं, एक अभिकथन (A) के रूप में और दूसरा कारण (R) के रूप में।\nअभिकथन (A): सीखने के लिए आकलन (Assessment for Learning) तब विद्यार्थियों की अभिप्रेरणा बढ़ाता है जब प्रतिपुष्टि रचनात्मक और क्रियान्वित करने योग्य हो।\nकारण (R): यह ध्यान संख्यात्मक असफलता अंकित करने से हटाकर सुधार का मार्गदर्शन करने पर केंद्रित करता है।",
       "options_hindi": [
-        "केवल I और II",
-        "केवल I, II और III",
-        "केवल II, III और IV",
-        "I, II, III और IV"
+        "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+        "A सत्य है, परंतु R असत्य है",
+        "A असत्य है, परंतु R सत्य है"
       ],
       "option_labels": [
         "A",
@@ -494,23 +494,21 @@
       "source": "AI-generated from supplied reference material; Assessment for Learning",
       "subject": "Pedagogy in Education",
       "language": "bilingual",
-      "question_english": "Given below are two statements, one labelled as\nAssertion (A) and the other as Reason (R).\n\nWhat are the assessment tools for a classroom?",
+      "question_english": "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).\nAssertion (A): Assessment for Learning improves student motivation when feedback is constructive and actionable.\nReason (R): It shifts the focus from marking numerical failure to guiding improvement.",
       "options_english": [
-        "I and II only",
-        "I, II and III only",
-        "II, III and IV only",
-        "I, II, III and IV"
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
       ],
       "correct_answer": "a",
-      "explanation_english": "The correct answer is that both Assertion (A) and Reason (R) are true, and R provides the correct explanation for A. Assessment for Learning enhances student motivation and self-esteem by shifting focus from numerical failure toward constructive, actionable steps for improvement. When feedback emphasizes individual growth, effort, and clear pathways to achieve success, learners feel empowered and capable. Recognizing progress over static ranking preserves self-esteem, rendering the provided reason a correct explanation for the assertion.",
-      "explanation_hindi": "सही उत्तर (a) है। दोनों A और R सत्य हैं और R A के लिए सही व्याख्या प्रदान करता है। सीखने के लिए मूल्यांकन छात्रों की प्रेरणा और आत्म-सम्मान को बढ़ाता है, क्योंकि यह संख्यात्मक विफलता से रचनात्मक, क्रियाशील सुधार के कदमों की ओर ध्यान केंद्रित करता है। जब फीडबैक व्यक्तिगत विकास, प्रयास और सफलता प्राप्त करने के स्पष्ट मार्गों पर जोर देता है, तो शिक्षार्थी सशक्त और सक्षम महसूस करते हैं। प्रगति को स्थिर रैंकिंग के बजाय पहचानना आत्म-सम्मान को बनाए रखता है, जिससे प्रदान की गई व्याख्या सही होती है।",
+      "explanation_english": "Both statements are true. Constructive, actionable feedback that guides improvement rather than only recording failure raises motivation, so R explains A.",
+      "explanation_hindi": "सही उत्तर (a) है। दोनों कथन सत्य हैं। रचनात्मक और क्रियान्वित करने योग्य प्रतिपुष्टि, जो केवल असफलता दर्ज करने के बजाय सुधार का मार्ग दिखाती है, अभिप्रेरणा बढ़ाती है, अतः R, A की सही व्याख्या है।",
       "topic": "Assessment for Learning",
       "difficulty": "medium",
       "key_facts": [
-        "Assessment for Learning enhances student motivation.",
-        "Printed answer key: (A) Both A and R are true and R is the correct.",
-        "Focus on constructive feedback rather than numerical grading.",
-        "Empowers learners by recognizing individual growth."
+        "Assessment for Learning uses constructive feedback.",
+        "Printed answer key: (A) Both A and R are true and R is the correct explanation of A"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

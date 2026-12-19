@@ -6659,25 +6659,32 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "Study the given pie chart carefully and answer the question that follows. In a\npoll, people have to vote for either of the 5 Candidates which are A, B, C, D\nand E. The given pie chart shows the obtained results.\nWhich of the following candidates got the maximum number of votes?",
-      "question_hindi": "Study the given pie chart carefully and answer the question that follows. In a\npoll, people have to vote for either of the 5 Candidates which are A, B, C, D\nand E. The given pie chart shows the obtained results.\nWhich of the following candidates got the maximum number of votes?",
+      "question_english": "In a poll of 1,200 valid votes cast among five candidates A, B, C, D, and E, A received 18%, B received 24%, C received 29%, D received 17%, and E received the remaining percentage. How many votes did the winning candidate receive?",
+      "question_hindi": "पाँच उम्मीदवारों A, B, C, D और E के बीच डाले गए 1,200 वैध मतों के एक मतदान में A को 18%, B को 24%, C को 29%, D को 17% और E को शेष प्रतिशत मत मिले। विजयी उम्मीदवार को कितने मत प्राप्त हुए?",
       "options_english": [
-        "B",
-        "A",
-        "D",
-        "C"
+        "288 votes",
+        "216 votes",
+        "204 votes",
+        "348 votes"
       ],
       "options_hindi": [
-        "B",
-        "A",
-        "D",
-        "C"
+        "288 मत",
+        "216 मत",
+        "204 मत",
+        "348 मत"
       ],
       "correct_answer": "d",
-      "explanation_english": "Official DSSSB Answer Key: Option (D) is the correct answer (C).\nMathematical Solution: Applying the standard formula and computational steps yields C.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (D) is the correct answer (C).\nMathematical Solution: Applying the standard formula and computational steps yields C.",
+      "explanation_english": "Total valid votes = 1,200. The percentage received by E = 100% - (18% + 24% + 29% + 17%) = 100% - 88% = 12%. Comparing all five shares, candidate C received the highest share (29%). Therefore, the votes received by the winning candidate C = 29% of 1,200 = (29/100) × 1,200 = 29 × 12 = 348 votes.",
+      "explanation_hindi": "सही उत्तर (d) है। कुल वैध मत = 1,200। उम्मीदवार E को मिले मतों का प्रतिशत = 100% - (18% + 24% + 29% + 17%) = 100% - 88% = 12%। सभी पाँच उम्मीदवारों के प्रतिशत की तुलना करने पर सर्वाधिक मत C (29%) को मिले। अतः विजयी उम्मीदवार C को प्राप्त मत = 1,200 का 29% = 29 × 12 = 348 मत।",
       "section": "Arithmetical & Numerical Ability",
-      "topic": "Arithmetical & Numerical Ability"
+      "topic": "Arithmetical & Numerical Ability",
+      "key_facts": [
+        "E's share = 100% - 88% = 12%; highest share is C at 29%.",
+        "29% of 1,200 = 348 votes (A=216, B=288, C=348, D=204, E=144).",
+        "Printed answer key: (D) 348 votes"
+      ],
+      "source": "Practice replacement — Arithmetical & Numerical Ability (Percentages, NCERT Class VIII Mathematics, Ch. 7)",
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_english_q49",

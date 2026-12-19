@@ -247,8 +247,8 @@
       "subject": "General Hindi",
       "topic": "Vakya Shuddhi",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Vakya Shuddhi",
-      "question_english": "Which sentence is incorrect due to improper use or absence of punctuation marks?",
+      "source": "Kamta Prasad Guru, Hindi Vyakaran (Viram Chihn evam Vakya Shuddhi)",
+      "question_english": "Which Hindi sentence is incorrect due to improper use or absence of punctuation marks?",
       "question_hindi": "विराम-चिह्न के अनुचित प्रयोग या अभाव के कारण अशुद्ध वाक्य कौन-सा है?",
       "option_labels": [
         "A",
@@ -257,26 +257,25 @@
         "D"
       ],
       "options_english": [
-        "Stop, do not let go.",
-        "Do not let go.",
-        "Yes, I will go tomorrow.",
-        "Will you go to Delhi?"
+        "Roko, mat jaane do. (with comma)",
+        "Roko mat jaane do. (without comma)",
+        "Haan, main kal jaaunga. (with comma)",
+        "Kya aap Dilli jaaenge? (question)"
       ],
       "options_hindi": [
-        "रोको, मत जाने दो।",
-        "रोको मत जाने दो।",
-        "हाँ, मैं कल जाऊँ गा।",
-        "क्या आप दिल्ली जाएँ गे?"
+        "रोको, मत जाने दो। (अल्पविराम सहित)",
+        "रोको मत जाने दो। (अल्पविराम रहित)",
+        "हाँ, मैं कल जाऊँगा। (अल्पविराम सहित)",
+        "क्या आप दिल्ली जाएँगे? (प्रश्नवाचक सहित)"
       ],
       "correct_answer": "b",
-      "explanation_english": "The sentence 'Do not let go.' is incorrect due to the absence of punctuation, which is crucial for determining meaning. The placement of a comma after 'Stop' changes the meaning to imply stopping, while placing it after 'do not' implies allowing to go. Without punctuation, the meaning remains ambiguous.",
-      "explanation_hindi": "वाक्य 'रोको मत जाने दो।' विराम-चिह्न के अभाव के कारण अशुद्ध है। विराम-चिह्न का स्थान अर्थ के निर्धारण में अत्यंत महत्त्वपूर्ण होता है। अल्पविराम का प्रयोग न होने से वाक्य का अर्थ द्विअर्थी और अस्पष्ट हो जाता है। यदि 'रोको' के बाद अल्पविराम लगाया जाए ('रोको, मत जाने दो'), तो अर्थ रुकने का होता है; और यदि 'मत' के बाद लगाया जाए, तो जाने का। बिना विराम-चिह्न अर्थ अस्पष्ट ही बना रहता है।",
+      "explanation_english": "The sentence \"रोको मत जाने दो।\" is incorrect and ambiguous because it omits the comma. Placing the comma after 'रोको' means 'Stop, do not let go', whereas placing it after 'मत' means 'Do not stop, let go'. The other three sentences use punctuation accurately.",
+      "explanation_hindi": "\"रोको मत जाने दो।\" वाक्य में अल्पविराम न होने के कारण अर्थ अस्पष्ट और द्विअर्थी हो जाता है। 'रोको' के बाद अल्पविराम लगाने से अर्थ 'रोकने' का और 'मत' के बाद लगाने से अर्थ 'जाने देने' का होता है। अन्य तीनों वाक्यों में विराम-चिह्न शुद्ध हैं। सही उत्तर (b) है।",
       "difficulty": "medium",
       "key_facts": [
-        "Punctuation is essential for clarity in sentences.",
-        "The placement of punctuation can change the meaning.",
-        "Ambiguity arises from the absence of punctuation.",
-        "Understanding punctuation rules is crucial for sentence correctness."
+        "Comma placement completely flips the meaning of 'रोको मत जाने दो।'.",
+        "Proper punctuation prevents structural ambiguity in written Hindi.",
+        "Printed answer key: (B)"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T16:59:32Z"

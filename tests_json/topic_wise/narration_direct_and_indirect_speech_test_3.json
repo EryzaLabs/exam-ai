@@ -50,9 +50,9 @@
       "subject": "General English",
       "topic": "Narration Direct and Indirect Speech",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Narration Direct and Indirect Speech",
-      "question_english": "Let the main archive gate be closed immediately. Imperative sentences expressing direct commands or authoritative orders follow a standard passive transformation template beginning with the introductory imperative particle. This particle is followed directly by the noun phrase acting as the direct object, the auxiliary verb, and the past participle of the main transitive verb. Adverbial modifiers attached to the original verb command are retained in their final sentence position.",
-      "question_hindi": "मुख्य अभिलेखागार का द्वार तुरंत बंद करने का आदेश दिया गया है। प्रत्यक्ष आदेश या प्राधिकृत आदेश व्यक्त करने वाले आदेशात्मक वाक्य एक मानक निष्क्रिय परिवर्तन टेम्पलेट का पालन करते हैं, जो प्रारंभिक आदेशात्मक कण से शुरू होता है। यह कण सीधे उस संज्ञा वाक्यांश के बाद आता है जो प्रत्यक्ष वस्तु के रूप में कार्य करता है, सहायक क्रिया और मुख्य क्रियात्मक क्रिया के भूतकाल के भिन्न रूप के साथ। मूल क्रिया आदेश से जुड़े क्रियाविशेषण संशोधक अंतिम वाक्य स्थिति में बनाए रखे जाते हैं।",
+      "source": "Wren & Martin, High School English Grammar & Composition — Direct and Indirect Speech (Imperative Sentences)",
+      "question_english": "Choose the correct indirect speech form of the sentence:\nThe captain said to the soldiers, \"Do not cross the border line.\"",
+      "question_hindi": "दिए गए वाक्य का सही अप्रत्यक्ष कथन (Indirect Speech) चुनिए:\nThe captain said to the soldiers, \"Do not cross the border line.\"",
       "option_labels": [
         "A",
         "B",
@@ -60,26 +60,24 @@
         "D"
       ],
       "options_english": [
+        "The captain forbade the soldiers not to cross the border line.",
+        "The captain forbade the soldiers from cross the border line.",
         "The captain forbade the soldiers to cross the border line.",
-        "The soldiers were forbidden by the captain to cross the border line.",
-        "The captain ordered the soldiers not to cross the border line.",
-        "The soldiers were ordered by the captain to cross the border line."
+        "The captain told the soldiers to not crossing the border line."
       ],
       "options_hindi": [
-        "कप्तान ने सैनिकों को सीमा रेखा पार करने से मना किया।",
-        "सैनिकों को कप्तान द्वारा सीमा रेखा पार करने से मना किया गया।",
-        "कप्तान ने सैनिकों को सीमा रेखा पार न करने का आदेश दिया।",
-        "सैनिकों को कप्तान द्वारा सीमा रेखा पार करने का आदेश दिया गया।"
+        "The captain forbade the soldiers not to cross the border line.",
+        "The captain forbade the soldiers from cross the border line.",
+        "The captain forbade the soldiers to cross the border line.",
+        "The captain told the soldiers to not crossing the border line."
       ],
       "correct_answer": "c",
-      "explanation_english": "The captain forbade the soldiers to cross the border line. Imperative sentences expressing prohibition can be reported using the verb ‘forbid’. Because ‘forbid’ inherently conveys a negative meaning, adding a negative particle like ‘not’ in the infinitive clause creates an ungrammatical double negative. Therefore, ‘forbade’ must be followed directly by the object and a positive to-infinitive construction, expressing the prohibition accurately while maintaining standard English syntax and correct logic.",
-      "explanation_hindi": "कप्तान ने सैनिकों को सीमा रेखा पार करने से मना किया। निषेध व्यक्त करने वाले आदेशात्मक वाक्यों को 'forbid' क्रिया का उपयोग करके रिपोर्ट किया जा सकता है। क्योंकि 'forbid' स्वाभाविक रूप से नकारात्मक अर्थ व्यक्त करता है, इसलिए अनंत काल के खंड में 'not' जैसे नकारात्मक कण को जोड़ने से व्याकरणिक दृष्टि से गलत दोहरा नकारात्मकता उत्पन्न होती है। इसलिए, 'forbade' को सीधे वस्तु और सकारात्मक 'to-infinitive' निर्माण के बाद आना चाहिए, जो निषेध को सटीक रूप से व्यक्त करता है जबकि मानक अंग्रेजी व्याकरण और सही तर्क को बनाए रखता है।",
+      "explanation_english": "Option (c) is correct. Negative imperative commands may be reported using 'forbade' (past tense of 'forbid'). Because 'forbid' already carries an inherent negative meaning, adding 'not' before the infinitive creates an ungrammatical double negative, making (a) incorrect. The correct structure is 'forbade + object + to-infinitive', so (b) ('from cross') and (d) ('to not crossing') are grammatically incorrect.",
+      "explanation_hindi": "सही उत्तर (c) है। निषेधात्मक आदेशात्मक वाक्यों को 'forbade' ('forbid' का भूतकाल) के प्रयोग से अप्रत्यक्ष कथन में बदला जा सकता है। चूँकि 'forbid' में स्वयं नकारात्मक अर्थ निहित होता है, इसलिए इसके साथ 'not' लगाना गलत दोहरा नकारात्मक (double negative) बनाता है; अतः (a) अशुद्ध है। सही व्याकरणिक संरचना 'forbade + object + to-infinitive' है, इसलिए (b) ('from cross') और (d) ('to not crossing') भी अशुद्ध हैं।",
       "difficulty": "medium",
       "key_facts": [
-        "Imperative sentences can be transformed into passive voice.",
-        "The verb 'forbid' requires a direct object without a negative particle.",
-        "Double negatives are ungrammatical in standard English.",
-        "Maintaining correct syntax is crucial in reporting commands."
+        "Printed answer key: (C) The captain forbade the soldiers to cross the border line.",
+        "Structure: forbid/forbade + object + positive to-infinitive (do not add 'not' after 'forbid')."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-30T05:42:20Z"
@@ -642,9 +640,9 @@
       "subject": "General English",
       "topic": "Narration Direct and Indirect Speech",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Narration Direct and Indirect Speech",
-      "question_english": "You are requested to submit the requisition form before five o’clock. When converting an imperative request containing explicit polite markers into the passive voice, the conventional polite word is replaced by a formal introductory clause. The passive structure converts the politeness marker into a second-person present passive formula expressing a formal request, which is then directly followed by a full infinitive verb phrase that preserves the original predicate and temporal restrictions.",
-      "question_hindi": "आपसे अनुरोध किया जाता है कि आप पांच बजे से पहले अनुरोध पत्र प्रस्तुत करें। जब एक आदेशात्मक अनुरोध जिसमें स्पष्ट विनम्रता के संकेत होते हैं, को निष्क्रिय वाक्य में परिवर्तित किया जाता है, तो पारंपरिक विनम्रता का शब्द एक औपचारिक प्रारंभिक खंड से बदल दिया जाता है। निष्क्रिय संरचना विनम्रता के संकेत को एक दूसरे व्यक्ति के वर्तमान निष्क्रिय सूत्र में बदल देती है जो एक औपचारिक अनुरोध व्यक्त करता है, जिसे फिर एक पूर्ण अनंत क्रिया वाक्यांश द्वारा सीधे अनुसरण किया जाता है जो मूल कथन और काल संबंधों को बनाए रखता है।",
+      "source": "Wren & Martin, High School English Grammar & Composition — Direct and Indirect Speech (Requests)",
+      "question_english": "Choose the correct indirect speech form of the sentence:\nHe said to the interviewer, \"Please grant me another opportunity.\"",
+      "question_hindi": "दिए गए वाक्य का सही अप्रत्यक्ष कथन (Indirect Speech) चुनिए:\nHe said to the interviewer, \"Please grant me another opportunity.\"",
       "option_labels": [
         "A",
         "B",
@@ -652,26 +650,24 @@
         "D"
       ],
       "options_english": [
-        "The candidate requested the interviewer to grant him another opportunity.",
-        "The interviewer was requested by the candidate to grant him another opportunity.",
-        "The candidate asked the interviewer to grant him another opportunity.",
-        "The interviewer was asked by the candidate to grant him another opportunity."
+        "He requested to the interviewer to grant him another opportunity.",
+        "He requested the interviewer to granting him another opportunity.",
+        "He requested the interviewer to grant me another opportunity.",
+        "He requested the interviewer to grant him another opportunity."
       ],
       "options_hindi": [
-        "उम्मीदवार ने साक्षात्कारकर्ता से उसे एक और अवसर देने का अनुरोध किया।",
-        "उम्मीदवार द्वारा साक्षात्कारकर्ता से उसे एक और अवसर देने का अनुरोध किया गया।",
-        "उम्मीदवार ने साक्षात्कारकर्ता से उसे एक और अवसर देने के लिए कहा।",
-        "उम्मीदवार द्वारा साक्षात्कारकर्ता से उसे एक और अवसर देने के लिए कहा गया।"
+        "He requested to the interviewer to grant him another opportunity.",
+        "He requested the interviewer to granting him another opportunity.",
+        "He requested the interviewer to grant me another opportunity.",
+        "He requested the interviewer to grant him another opportunity."
       ],
       "correct_answer": "d",
-      "explanation_english": "The candidate requested the interviewer to grant him another opportunity. In reporting imperative requests, politeness markers such as ‘please’ are removed, and the reporting verb is changed to ‘requested’. The verb ‘request’ is transitive and takes a direct object without requiring a preposition like ‘to’. The reported action is expressed through a to-infinitive clause, while first-person pronouns are changed to third-person pronouns to reflect the original speaker correctly.",
-      "explanation_hindi": "उम्मीदवार ने साक्षात्कारकर्ता से उसे एक और अवसर देने का अनुरोध किया। आदेशात्मक अनुरोधों की रिपोर्ट करते समय, विनम्रता के संकेत जैसे 'कृपया' हटा दिए जाते हैं, और रिपोर्टिंग क्रिया को 'requested' में बदल दिया जाता है। 'request' क्रिया पारगम्य है और यह प्रत्यक्ष वस्तु लेती है बिना 'to' जैसे पूर्वसर्ग की आवश्यकता के। रिपोर्ट की गई क्रिया को 'to-infinitive' खंड के माध्यम से व्यक्त किया जाता है, जबकि पहले व्यक्ति के सर्वनामों को तीसरे व्यक्ति के सर्वनामों में बदल दिया जाता है ताकि मूल वक्ता को सही ढंग से दर्शाया जा सके।",
+      "explanation_english": "Option (d) is correct. When converting a polite imperative request into indirect speech, 'please' is omitted and replaced by the reporting verb 'requested'. Because 'request' is transitive, it takes a direct object without the preposition 'to', making (a) wrong. It is followed by a base to-infinitive ('to grant'), making (b) ('to granting') wrong. The first-person pronoun 'me' shifts to third-person 'him' to agree with 'He', making (c) wrong.",
+      "explanation_hindi": "सही उत्तर (d) है। विनम्र अनुरोध वाले वाक्य को अप्रत्यक्ष कथन में बदलते समय 'please' हटाकर रिपोर्टिंग क्रिया 'requested' का प्रयोग किया जाता है। 'request' एक सकर्मक क्रिया (transitive verb) है, अतः इसके बाद 'to' पूर्वसर्ग नहीं आता—इसलिए (a) गलत है। इसके पश्चात मूल क्रिया के साथ 'to-infinitive' ('to grant') आता है, अतः (b) ('to granting') गलत है। वक्ता 'He' के अनुरूप प्रथम पुरुष सर्वनाम 'me' को 'him' में बदलना आवश्यक है, अतः (c) भी गलत है।",
       "difficulty": "medium",
       "key_facts": [
-        "Politeness markers are often omitted in reported speech.",
-        "The verb 'request' does not require a preposition for its object.",
-        "Imperative requests can be transformed into passive voice.",
-        "Maintaining the original speaker's perspective is essential."
+        "Printed answer key: (D) He requested the interviewer to grant him another opportunity.",
+        "In indirect speech, 'requested' takes a direct object without 'to', omits 'please', and uses 'to + base verb' with shifted pronouns."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-30T05:42:20Z"

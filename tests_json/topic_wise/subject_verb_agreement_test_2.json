@@ -27,20 +27,20 @@
         "The Poet and Scholar were buried yesterday."
       ],
       "options_hindi": [
-        "कवि और विद्वान शांति से गुजर गए हैं।",
-        "कवि और विद्वान अब नहीं रहे।",
-        "कवि और विद्वान शांति से गुजर गए हैं।",
-        "कवि और विद्वान को कल दफनाया गया।"
+        "The Poet and Scholar have passed away peacefully.",
+        "The Poet and Scholar are no more.",
+        "The Poet and Scholar has passed away peacefully.",
+        "The Poet and Scholar were buried yesterday."
       ],
       "correct_answer": "c",
       "explanation_english": "The Poet and Scholar has passed away peacefully. When two singular nouns joined by the conjunction and refer to the exact same person, only one article is placed before the first noun. In this sentence, the single article the preceding poet and scholar indicates that both titles belong to one individual. Because the subject represents a single person, it takes a singular verb. Therefore, the singular verb form has passed away is correct, excluding plural verbs like have, are, or were.",
       "explanation_hindi": "कवि और विद्वान शांति से गुजर गए हैं। जब दो एकवचन संज्ञाएँ 'और' संयोजक द्वारा जुड़ी होती हैं और एक ही व्यक्ति को संदर्भित करती हैं, तो पहले संज्ञा के पहले केवल एक लेख रखा जाता है। इस वाक्य में, कवि और विद्वान के पूर्ववर्ती एकल लेख यह दर्शाता है कि दोनों शीर्षक एक व्यक्ति के हैं। चूंकि विषय एक व्यक्ति का प्रतिनिधित्व करता है, इसलिए इसे एकवचन क्रिया लेनी चाहिए। इसलिए, एकवचन क्रिया रूप 'गुजर गए हैं' सही है, जबकि बहुवचन क्रियाएँ जैसे 'गए हैं', 'हैं', या 'थे' को छोड़कर।",
       "difficulty": "medium",
       "key_facts": [
-        "A compound subject with 'and' can denote a single entity if it refers to the same person.",
-        "Use a singular verb when a compound subject refers to one individual.",
-        "The article before the compound subject indicates singularity.",
-        "Avoid plural verbs when the subject is singular."
+        "The phrase 'the only one of' takes a singular verb.",
+        "The antecedent 'one' is singular, thus the verb must be singular.",
+        "Relative pronouns must agree with their antecedents in number.",
+        "Incorrect verb forms can lead to grammatical errors."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-30T05:38:37Z"
@@ -184,10 +184,10 @@
         "One of my best friend is moving to London next month."
       ],
       "options_hindi": [
-        "मेरे सबसे अच्छे दोस्तों में से एक लंदन अगले महीने जा रहा है।",
-        "मेरे सबसे अच्छे दोस्तों में से एक लंदन अगले महीने जा रहा है।",
-        "मेरे सबसे अच्छे दोस्तों में से एक लंदन अगले महीने चले गए हैं।",
-        "मेरे सबसे अच्छे दोस्त लंदन अगले महीने जा रहे हैं।"
+        "One of my best friends are moving to London next month.",
+        "One of my best friends is moving to London next month.",
+        "One of my best friends have moved to London next month.",
+        "One of my best friend is moving to London next month."
       ],
       "correct_answer": "b",
       "explanation_english": "One of my best friends is moving to London next month. In the phrase one of followed by a plural noun, the true subject of the clause is the singular pronoun one. The plural noun friends is merely the object of the preposition of. Because the grammatical subject is singular, the main verb must also be singular. Consequently, the singular verb form is moving is correct, whereas using plural verbs like are or have moved incorrectly attempts to agree with the prepositional object.",
@@ -224,10 +224,10 @@
         "were receiving"
       ],
       "options_hindi": [
-        "प्राप्त किया है",
-        "प्राप्त कर रहे हैं",
-        "प्राप्त किया है",
-        "प्राप्त कर रहे थे"
+        "have received",
+        "are receiving",
+        "has received",
+        "were receiving"
       ],
       "correct_answer": "c",
       "explanation_english": "has received. Intervening prepositional phrases or additive expressions like 'as well as' do not alter the grammatical number of the primary subject. The true subject of the sentence is the singular noun 'novel', while 'published short stories in the anthology' is part of a parenthetical modifier. Because the head subject remains singular, the verb must also be singular. Therefore, the singular present perfect verb form 'has received' is correct, excluding plural verb forms.",
@@ -541,10 +541,10 @@
         "Neither the headmaster nor the assistant teachers were present at the seminar."
       ],
       "options_hindi": [
-        "न तो प्रधानाचार्य और न ही सहायक शिक्षक सेमिनार में उपस्थित थे।",
-        "न तो सहायक शिक्षक और न ही प्रधानाचार्य सेमिनार में उपस्थित थे।",
-        "न तो प्रधानाचार्य और न ही सहायक शिक्षक सेमिनार में उपस्थित रहे हैं।",
-        "न तो प्रधानाचार्य और न ही सहायक शिक्षक सेमिनार में उपस्थित थे।"
+        "Neither the headmaster nor the assistant teachers was present at the seminar.",
+        "Neither the assistant teachers nor the headmaster were present at the seminar.",
+        "Neither the headmaster nor the assistant teachers has been present at the seminar.",
+        "Neither the headmaster nor the assistant teachers were present at the seminar."
       ],
       "correct_answer": "d",
       "explanation_english": "Neither the headmaster nor the assistant teachers were present at the seminar. When subject nouns are connected by the correlative conjunctions neither and nor, the principle of proximity dictates that the verb must agree in person and number with the subject closest to it. Here, the plural noun assistant teachers is situated directly adjacent to the verb position. Therefore, the plural past verb form were present is required to ensure proper subject-verb agreement, rendering singular choices like was or has present grammatically incorrect.",
@@ -659,10 +659,10 @@
         "have"
       ],
       "options_hindi": [
-        "है",
-        "हैं",
-        "था",
-        "है"
+        "is",
+        "are",
+        "was",
+        "have"
       ],
       "correct_answer": "a",
       "explanation_english": "The correct verb form is 'are' because 'majority' is followed by the plural noun 'research papers', which requires a plural verb. Therefore, the assertion is true, and the reason accurately explains the rule governing why the plural verb 'are' is correct in this context.",

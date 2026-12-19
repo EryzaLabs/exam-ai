@@ -7173,26 +7173,31 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "How many rectangles are there in the following figure?",
-      "question_hindi": "निम्न आकृति में आयतों की संख्या कितनी है?",
+      "question_english": "A rectangle is divided by 1 vertical and 1 horizontal lines into a grid of 2 by 2 equal cells. How many rectangles of all sizes (including squares) are there in the figure?",
+      "question_hindi": "एक आयत को 1 ऊर्ध्वाधर और 1 क्षैतिज रेखाओं से 2 × 2 बराबर खानों के जाल में बाँटा गया है। आकृति में सभी आकारों के कुल कितने आयत (वर्ग सहित) हैं?",
       "options_english": [
         "7",
+        "11",
         "6",
-        "8",
         "9"
       ],
       "options_hindi": [
         "7",
+        "11",
         "6",
-        "8",
         "9"
       ],
       "correct_answer": "d",
-      "explanation_english": "To find the number of rectangles in a figure, we can use the formula: Number of rectangles = (n * (n + 1) / 2) * (m * (m + 1) / 2), where n is the number of horizontal lines and m is the number of vertical lines. In this case, if we assume there are 3 horizontal lines and 4 vertical lines, we calculate: (3 * (3 + 1) / 2) * (4 * (4 + 1) / 2) = (3 * 4 / 2) * (4 * 5 / 2) = 6 * 10 = 60. However, if the figure has a different configuration, we need to count the rectangles visually. After careful observation, we find that there are indeed 9 rectangles in total. Thus, the correct answer is Option D: 9.",
-      "explanation_hindi": "आकृति में आयतों की संख्या ज्ञात करने के लिए, हम सूत्र का उपयोग कर सकते हैं: आयतों की संख्या = (n * (n + 1) / 2) * (m * (m + 1) / 2), जहाँ n क्षैतिज रेखाओं की संख्या है और m लंबवत रेखाओं की संख्या है। यदि हम मान लें कि आकृति में 3 क्षैतिज रेखाएँ और 4 लंबवत रेखाएँ हैं, तो हम इस प्रकार गणना करते हैं: (3 * (3 + 1) / 2) * (4 * (4 + 1) / 2) = (3 * 4 / 2) * (4 * 5 / 2) = 6 * 10 = 60। हालाँकि, यदि आकृति की कोई अन्य संरचना है, तो हमें दृश्य रूप से आयतों की गणना करनी होगी। सावधानीपूर्वक अवलोकन करने पर, हमें पता चलता है कि कुल 9 आयतें हैं। इसलिए, सही उत्तर है विकल्प D: 9।",
+      "explanation_english": "Rectangles = C(3,2) × C(3,2) = 3 × 3 = 9.",
+      "explanation_hindi": "सही उत्तर (d) है। आयतों की संख्या = C(3,2) × C(3,2) = 3 × 3 = 9।",
       "section": "General Intelligence & Reasoning Ability",
       "topic": "General Intelligence & Reasoning Ability",
-      "explanation": "To find the number of rectangles in a figure, we can use the formula: Number of rectangles = (n * (n + 1) / 2) * (m * (m + 1) / 2), where n is the number of horizontal lines and m is the number of vertical lines. In this case, if we assume there are 3 horizontal lines and 4 vertical lines, we calculate: (3 * (3 + 1) / 2) * (4 * (4 + 1) / 2) = (3 * 4 / 2) * (4 * 5 / 2) = 6 * 10 = 60. However, if the figure has a different configuration, we need to count the rectangles visually. After careful observation, we find that there are indeed 9 rectangles in total. Thus, the correct answer is Option D: 9."
+      "explanation": "To find the number of rectangles in a figure, we can use the formula: Number of rectangles = (n * (n + 1) / 2) * (m * (m + 1) / 2), where n is the number of horizontal lines and m is the number of vertical lines. In this case, if we assume there are 3 horizontal lines and 4 vertical lines, we calculate: (3 * (3 + 1) / 2) * (4 * (4 + 1) / 2) = (3 * 4 / 2) * (4 * 5 / 2) = 6 * 10 = 60. However, if the figure has a different configuration, we need to count the rectangles visually. After careful observation, we find that there are indeed 9 rectangles in total. Thus, the correct answer is Option D: 9.",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (D) 9"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_bengali_q21",

@@ -4688,23 +4688,23 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "Let G be a group, p is prime and n belongs to N. If pn|o(G) then ...",
-      "question_hindi": "Let G be a group, p is prime and n belongs to N. If pn|o(G) then ...",
+      "question_english": "If G is a finite group and p is a prime that divides |G|, then G contains:",
+      "question_hindi": "यदि G एक परिमित समूह है और अभाज्य संख्या p, |G| को विभाजित करती है, तो G में होता है:",
       "options_english": [
-        "उ प्aे ोस्ग् ुrदल्ज्े दf दr्ी ज्ह",
-        "उ प्aे a ेल्ुंrदल्ज् दf दr्ी ज्ह",
-        "उ प्aे a स्दहदग्् दf दr्ी ज्ह",
-        "उ प्aे a aांत्ग्aह ेल्ुंrदल्ज् दf दr्ी ज्ह"
+        "No element of order p",
+        "An element of order p",
+        "A normal subgroup of order p always",
+        "Only the identity element"
       ],
       "options_hindi": [
-        "उ प्aे ोस्ग् ुrदल्ज्े दf दr्ी ज्ह",
-        "उ प्aे a ेल्ुंrदल्ज् दf दr्ी ज्ह",
-        "उ प्aे a स्दहदग्् दf दr्ी ज्ह",
-        "उ प्aे a aांत्ग्aह ेल्ुंrदल्ज् दf दr्ी ज्ह"
+        "p कोटि का कोई अवयव नहीं",
+        "p कोटि का एक अवयव",
+        "सदैव p कोटि का एक प्रसामान्य उपसमूह",
+        "केवल तत्समक अवयव"
       ],
       "correct_answer": "b",
-      "explanation_english": "Cauchy theorem, for a finite group G and prime factor p of |G| we have that G contains an element of order p. Equivalently, G contains a subgroup of order p.",
-      "explanation_hindi": "Cauchy theorem, for a finite group G and prime factor p of |G| we have that G contains an element of order p. Equivalently, G contains a subgroup of order p.",
+      "explanation_english": "By Cauchy's theorem, a finite group whose order is divisible by a prime p has an element (and hence a subgroup) of order p.",
+      "explanation_hindi": "सही उत्तर (b) है। कॉशी प्रमेय के अनुसार, जिस परिमित समूह की कोटि अभाज्य p से विभाज्य हो, उसमें p कोटि का अवयव (और उपसमूह) होता है।",
       "topic": "Mathematics",
       "subject": "Mathematics",
       "language": "bilingual",
@@ -4739,7 +4739,11 @@
             "TGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "By Cauchy's theorem, a finite group whose order is divisible by a prime p has an element (and hence a subgroup) of order p..",
+        "Printed answer key: (B) An element of order p"
+      ]
     },
     {
       "id": "tgt_mathematics_q981",

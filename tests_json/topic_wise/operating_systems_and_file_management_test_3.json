@@ -243,12 +243,12 @@
     {
       "id": "ac75c8a8-01aa-4802-95be-c888c619c4f6",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "विंडोज ऑपरेटिंग सिस्टम में डिवाइस प्रबंधक का मुख्य कार्य क्या है?\n(1) जुड़े हार्डवेयर उपकरणों और ड्राइवरों का निरीक्षण, कॉन्फ़िगर और अपडेट करना।\n(2) स्थानीय इंट्रानेट वेब का पता लगाना और नेविगेट करना।",
+      "question_hindi": "विंडोज ऑपरेटिंग सिस्टम में डिवाइस प्रबंधक (Device Manager) का मुख्य कार्य क्या है?",
       "options_hindi": [
-        "जुड़े हार्डवेयर उपकरणों और ड्राइवरों का निरीक्षण, कॉन्फ़िगर और अपडेट करना",
+        "जुड़े हार्डवेयर उपकरणों और ड्राइवरों का निरीक्षण, कॉन्फ़िगर और अपडेट करना।",
         "स्थानीय इंट्रानेट वेब का पता लगाना और नेविगेट करना।",
-        "अन्य विकल्प",
-        "अन्य विकल्प"
+        "हार्ड डिस्क पर संग्रहीत फ़ाइलों को संपीड़ित और संग्रहित करना।",
+        "उपयोगकर्ता के दस्तावेज़ों का स्वचालित बैकअप निर्धारित करना।"
       ],
       "option_labels": [
         "A",
@@ -259,12 +259,12 @@
       "source": "AI-generated from supplied reference material; Operating Systems and File Management",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "What is the key function of Device Manager in Windows operating systems?\nTo inspect, configure, and update connected hardware devices and drivers.",
+      "question_english": "What is the key function of Device Manager in Windows operating systems?",
       "options_english": [
         "To inspect, configure, and update connected hardware devices and drivers.",
-        "To discover and navigate local intranet web.",
-        "अन्य विकल्प",
-        "अन्य विकल्प"
+        "To discover and navigate the local intranet web.",
+        "To compress and archive files stored on the hard disk.",
+        "To schedule automatic backups of user documents."
       ],
       "correct_answer": "a",
       "explanation_english": "Device Manager functions as a central system administration utility within Windows operating systems. It offers a graphical representation of all hardware components installed within or connected to the computer, including processors, display adapters, storage drives, and network controllers. System administrators utilize Device Manager to inspect hardware operational statuses, resolve device conflicts, update device drivers, adjust hardware properties, and disable or enable specific physical device controllers.",

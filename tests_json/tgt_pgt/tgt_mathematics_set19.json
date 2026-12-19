@@ -2557,23 +2557,23 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "The area indicated by the shaded portion in the following figure is represented by:",
-      "question_hindi": "The area indicated by the shaded portion in the following figure is represented by:",
+      "question_english": "Which of the following points satisfies the constraints 2x + 3y ≥ 6, x ≥ 0 and y ≥ 0?",
+      "question_hindi": "निम्नलिखित में से कौन-सा बिंदु प्रतिबंधों 2x + 3y ≥ 6, x ≥ 0 और y ≥ 0 को संतुष्ट करता है?",
       "options_english": [
-        "र्े ≤ २, ब् ≤ २, र्२े + ३ब् ≥ ६,र् े, ब् ≥ ०",
-        "र्े ≤ २, ब् ≥ २, र्२े + ३ब् ≥६ ,र् े, ब् ≥ ०",
-        "र्े ≤ २, ब् ≥ २, र्२े + ३ब् ≤ ६,र् े, ब् ≥ ०",
-        "र्े ≥ २, ब् ≥ २, र्२े + ३ब् ≥ ६,र् े, ब् ≥ ०"
+        "(3, 1)",
+        "(0, 1)",
+        "(1, 1)",
+        "(-1, 3)"
       ],
       "options_hindi": [
-        "र्े ≤ २, ब् ≤ २, र्२े + ३ब् ≥ ६,र् े, ब् ≥ ०",
-        "र्े ≤ २, ब् ≥ २, र्२े + ३ब् ≥६ ,र् े, ब् ≥ ०",
-        "र्े ≤ २, ब् ≥ २, र्२े + ३ब् ≤ ६,र् े, ब् ≥ ०",
-        "र्े ≥ २, ब् ≥ २, र्२े + ३ब् ≥ ६,र् े, ब् ≥ ०"
+        "(3, 1)",
+        "(0, 1)",
+        "(1, 1)",
+        "(-1, 3)"
       ],
       "correct_answer": "a",
-      "explanation_english": "र्े ≤ २ ; ब् ≤ २ ; र्२े + ३ब् ≥ ६,र् े, ब् ≥ ०",
-      "explanation_hindi": "र्े ≤ २ ; ब् ≤ २ ; र्२े + ३ब् ≥ ६,र् े, ब् ≥ ०",
+      "explanation_english": "For (3, 1): 2(3) + 3(1) = 9 ≥ 6 and both coordinates are non-negative. The other points fail 2x + 3y ≥ 6 or x ≥ 0.",
+      "explanation_hindi": "सही उत्तर (a) है। (3, 1) के लिए: 2(3) + 3(1) = 9 ≥ 6 और दोनों निर्देशांक अऋणात्मक हैं। अन्य बिंदु 2x + 3y ≥ 6 या x ≥ 0 पूरा नहीं करते।",
       "topic": "Mathematics",
       "subject": "Mathematics",
       "language": "bilingual",
@@ -2608,7 +2608,11 @@
             "TGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (A) (3, 1)"
+      ]
     },
     {
       "id": "tgt_mathematics_q1845",

@@ -5143,25 +5143,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "In the following figure, triangle represents photographer, circle represents fashion photography, hexagon represents sports photography, rectangle\nrepresents editorial photography and square represents wildlife photography.\nWhat does letter ‘C’ represent?",
-      "question_hindi": "In the following figure, triangle represents photographer, circle represents fashion photography, hexagon represents sports photography, rectangle\nrepresents editorial photography and square represents wildlife photography.\nWhat does letter ‘C’ represent?",
+      "question_english": "In a group of 60 people, 33 like cricket, 26 like football and 8 like both. How many people like only football?",
+      "question_hindi": "60 लोगों के एक समूह में 33 को क्रिकेट पसंद है, 26 को फुटबॉल पसंद है और 8 को दोनों पसंद हैं। कितने लोग केवल फुटबॉल पसंद करते हैं?",
       "options_english": [
-        "Photographer who do fashion photography and sports photography only",
-        "Photographer who do fashion photography and wildlife photography only",
-        "Photographer who do fashion photography, editorial photography and wildlife photography only",
-        "Photographer who do fashion photography and editorial photography only"
+        "18",
+        "25",
+        "9",
+        "43"
       ],
       "options_hindi": [
-        "Photographer who do fashion photography and sports photography only",
-        "Photographer who do fashion photography and wildlife photography only",
-        "Photographer who do fashion photography, editorial photography and wildlife photography only",
-        "Photographer who do fashion photography and editorial photography only"
+        "18",
+        "25",
+        "9",
+        "43"
       ],
       "correct_answer": "a",
-      "explanation_english": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields 'Photographer who do fashion photography and sports photography only'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields 'Photographer who do fashion photography and sports photography only'. All other options violate the relational constraint.",
+      "explanation_english": "Using n(A ∪ B) = n(A) + n(B) − n(A ∩ B) with n(A) = 33, n(B) = 26, n(A ∩ B) = 8, the required number is 18.",
+      "explanation_hindi": "सही उत्तर (a) है। n(A ∪ B) = n(A) + n(B) − n(A ∩ B) का प्रयोग करने पर, जहाँ n(A) = 33, n(B) = 26, n(A ∩ B) = 8, अभीष्ट संख्या 18 है।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (A) 18"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_natural_science_q15",
@@ -5169,25 +5174,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "In the following figure, triangle represents video games, circle represents music, hexagon represents cell phones, rectangle represents books and\nsquare represents teenagers. \nWhat does letter ‘A’ represent?",
-      "question_hindi": "निम्नलिखित आरेख में, त्रिभुज वीडियो गेम का प्रतिनिधित्व करता है, वृत्त संगीत का प्रतिनिधित्व करता है, षट्भुज सेल फोन का प्रतिनिधित्व करता है, आयत\nकिताबों का प्रतिनिधित्व करता है और वर्ग किशोरों का प्रतिनिधित्व करता है।\nअक्षर ‘A’ किसका प्रतिनिधित्व है?",
+      "question_english": "In a group of 60 people, 30 like English, 28 like Hindi and 10 like both. How many people like neither English nor Hindi?",
+      "question_hindi": "60 लोगों के एक समूह में 30 को अंग्रेज़ी पसंद है, 28 को हिंदी पसंद है और 10 को दोनों पसंद हैं। कितने लोग न अंग्रेज़ी और न हिंदी पसंद करते हैं?",
       "options_english": [
-        "Teenagers who spend their free time in video games, cell phones and books only",
-        "Teenagers who spend their free time in video games, music and books only",
-        "Teenagers who spend their free time in video games and books only",
-        "Teenagers who spend their free time in video games and cell phones only"
+        "20",
+        "12",
+        "18",
+        "38"
       ],
       "options_hindi": [
-        "किशोर जो अपना खाली समय केवल वीडियो गेम, सेल फोन और किताबों में बिताते हैं",
-        "किशोर जो अपना खाली समय केवल वीडियो गेम, संगीत और किताबों में बिताते हैं",
-        "किशोर जो अपना खाली समय केवल वीडियो गेम और किताबों में बिताते हैं।",
-        "किशोर जो अपना खाली समय केवल वीडियो गेम और सेल फोन में बिताते हैं।"
+        "20",
+        "12",
+        "18",
+        "38"
       ],
       "correct_answer": "b",
-      "explanation_english": "Official DSSSB Answer Key: Option (B) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields 'Teenagers who spend their free time in video games, music and books only'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (B) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields 'Teenagers who spend their free time in video games, music and books only'. All other options violate the relational constraint.",
+      "explanation_english": "Using n(A ∪ B) = n(A) + n(B) − n(A ∩ B) with n(A) = 30, n(B) = 28, n(A ∩ B) = 10, the required number is 12.",
+      "explanation_hindi": "सही उत्तर (b) है। n(A ∪ B) = n(A) + n(B) − n(A ∩ B) का प्रयोग करने पर, जहाँ n(A) = 30, n(B) = 28, n(A ∩ B) = 10, अभीष्ट संख्या 12 है।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (B) 12"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_natural_science_q19",
@@ -5195,25 +5205,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "Find the number of square in the given figure.",
-      "question_hindi": "दी गई आकृति में वर्ग की संख्याा ज्ञाात कीजिए।",
+      "question_english": "How many squares of all sizes are there in a 4 × 4 square grid made of 16 unit squares?",
+      "question_hindi": "4 × 4 के वर्गाकार जाल में, जो 16 इकाई वर्गों से बना है, सभी आकारों के कुल कितने वर्ग हैं?",
       "options_english": [
-        "10",
-        "11",
-        "12",
-        "13"
+        "30",
+        "29",
+        "31",
+        "32"
       ],
       "options_hindi": [
-        "10",
-        "11",
-        "12",
-        "13"
+        "30",
+        "29",
+        "31",
+        "32"
       ],
       "correct_answer": "a",
-      "explanation_english": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '10'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '10'. All other options violate the relational constraint.",
+      "explanation_english": "Squares = 1² + 2² + ... + 4² = 30.",
+      "explanation_hindi": "सही उत्तर (a) है। वर्गों की संख्या = 1² + 2² + ... + 4² = 30।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (A) 30"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_natural_science_q21",

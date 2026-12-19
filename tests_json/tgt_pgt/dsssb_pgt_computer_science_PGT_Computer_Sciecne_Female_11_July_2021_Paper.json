@@ -13111,8 +13111,8 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "Consider the following graph.\nWhat is the weight of minimum spanning tree?",
-      "question_hindi": "Consider the following graph.\nWhat is the weight of minimum spanning tree?",
+      "question_english": "A graph has vertices A, B, C, D, E with weighted edges: A-B = 10, A-C = 20, B-C = 25, B-D = 15, C-D = 30, C-E = 5, D-E = 40. What is the weight of the minimum spanning tree?",
+      "question_hindi": "एक ग्राफ में शीर्ष A, B, C, D, E हैं और भारित किनारे हैं: A-B = 10, A-C = 20, B-C = 25, B-D = 15, C-D = 30, C-E = 5, D-E = 40। न्यूनतम स्पैनिंग ट्री का भार क्या है?",
       "options_english": [
         "50",
         "60",
@@ -13126,10 +13126,15 @@
         "80"
       ],
       "correct_answer": "a",
-      "explanation_english": "Official DSSSB Answer Key: Option (A) is correct: '50'.\nDiscipline & Pedagogical Context (Computer Science): Directly tests the required curriculum concept under Computer Science.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (A) is correct: '50'.\nDiscipline & Pedagogical Context (Computer Science): Directly tests the required curriculum concept under Computer Science.",
+      "explanation_english": "Kruskal's algorithm picks C-E (5), A-B (10), B-D (15) and A-C (20), giving a total weight of 50.",
+      "explanation_hindi": "सही उत्तर (a) है। क्रुस्कल एल्गोरिदम C-E (5), A-B (10), B-D (15) और A-C (20) चुनता है, जिससे कुल भार 50 होता है।",
       "section": "Discipline 8",
-      "topic": "Discipline 8"
+      "topic": "Discipline 8",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (A) 50"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_pgt_computer_science_q242",

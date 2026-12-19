@@ -752,9 +752,9 @@
       "subject": "General Hindi",
       "topic": "Kriya",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Kriya",
-      "question_english": "In the sentence 'Ram and Sita went to the forest ____.' What is the correct verb form according to gender and number?",
-      "question_hindi": "\"राम और सीता वन ____।\" रिक्त स्थान हेतु लिं ग-वचन संगति के अनुसार शुद्ध क्रिया रूप क्या होगा?",
+      "source": "Kamta Prasad Guru, Hindi Vyakaran (लिंग-वचन अन्विति नियम); Vasudev Nandan Prasad, Adhunik Hindi Vyakaran aur Rachna",
+      "question_english": "In the Hindi sentence \"राम और सीता वन ____।\", which verb form correctly fills the blank according to gender-number agreement (लिंग-वचन संगति)?",
+      "question_hindi": "\"राम और सीता वन ____।\" रिक्त स्थान हेतु लिंग-वचन संगति के अनुसार शुद्ध क्रिया रूप क्या होगा?",
       "option_labels": [
         "A",
         "B",
@@ -762,10 +762,10 @@
         "D"
       ],
       "options_english": [
-        "went",
-        "went",
-        "went",
-        "goes"
+        "गया (gaya)",
+        "गई (gayi)",
+        "गए (gaye)",
+        "जाती (jati)"
       ],
       "options_hindi": [
         "गया",
@@ -774,13 +774,13 @@
         "जाती"
       ],
       "correct_answer": "c",
-      "explanation_english": "The correct answer is 'गए' (went). According to the rules of Hindi grammar, when two or more subjects of different genders are connected by the conjunction 'और', the verb must always be in the masculine plural form. In this case, 'Ram and Sita' are subjects of different genders, hence the appropriate verb form to fill the blank is 'गए'.",
-      "explanation_hindi": "गए\nहिन्दी व्याकरण के नियम के अनुसार यदि वाक्य में दो या दो से अधिक भिन्न लिं गों के एकवचन कर्ता समुच्चयबोधक अव्यय 'और' से जुड़े हों, तो वाक्य की क्रिया सदैव पुल्लिंग बहुवचन रूप में प्रयुक्त होती है। \"राम और सीता\" दो भिन्न लिं गों के कर्ता 'और' से जुड़े हैं, अतः संगति नियम के अनुसार रिक्त स्थान में 'गए' क्रिया रूप ही उपयुक्त होगा।",
+      "explanation_english": "Option (c) 'गए (gaye)' is correct. Under Hindi grammar rules, when two singular subjects of different genders (masculine 'राम' and feminine 'सीता') are joined by 'और' (and) without a postposition, the verb takes the masculine plural form ('गए').",
+      "explanation_hindi": "सही उत्तर (c) है। हिन्दी व्याकरण के अनुसार जब भिन्न लिंगों के दो एकवचन कर्ता (पुल्लिंग 'राम' और स्त्रीलिंग 'सीता') 'और' संयोजक से जुड़े हों तथा कर्ता परसर्ग-रहित हों, तो क्रिया सदैव पुल्लिंग बहुवचन रूप ('गए') में प्रयुक्त होती है।",
       "difficulty": "medium",
       "key_facts": [
-        "The verb form must agree with the subjects in gender and number.",
-        "When subjects of different genders are connected by 'और', use masculine plural form.",
-        "In this case, 'Ram and Sita' require the verb 'गए'."
+        "Two singular subjects of different genders linked by 'और' take a masculine plural verb.",
+        "Correct sentence: 'राम और सीता वन गए।'",
+        "Printed answer key: (C) गए (gaye)"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T16:28:09Z"

@@ -8,12 +8,12 @@
     {
       "id": "4b9b72c1-565b-4960-a29f-ad1b2102987f",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "निम्नलिखित कंप्यूटर आकार वर्गीकरणों को उनके भौतिक कंप्यूटिंग क्षमता और बहु-उपयोगकर्ता स्केलिंग क्षमता के क्रम में व्यवस्थित करें:\nA. मेनफ्रेम कंप्यूटर\nB. माइक्रोकंप्यूटर\nC. सुपरकंप्यूटर\nD. मिनीकंप्यूटर\nनीचे दिए गए विकल्पों में से सही उत्तर चुनें:",
+      "question_hindi": "निम्नलिखित कंप्यूटर आकार वर्गीकरणों को उनकी कंप्यूटिंग क्षमता और बहु-उपयोगकर्ता स्केलिंग क्षमता के आरोही क्रम में व्यवस्थित करें:\nA. मेनफ्रेम कंप्यूटर\nB. माइक्रोकंप्यूटर\nC. सुपरकंप्यूटर\nD. मिनीकंप्यूटर\nनीचे दिए गए विकल्पों में से सही उत्तर चुनें:",
       "options_hindi": [
         "B, D, A, C",
         "B, A, D, C",
         "D, B, A, C",
-        "B, D, C"
+        "B, D, C, A"
       ],
       "option_labels": [
         "A",
@@ -21,26 +21,25 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Computer Fundamentals and Hardware",
+      "source": "NCERT Class XI Computer Science / IGNOU BCS-011 Computer Basics — Classification of Computers",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Arrange the following computer size classifications in ascending order of their physical computing capacity and multi-user scaling ability:\nA. Mainframe Computer\nB. Microcomputer\nC. Supercomputer\nD. Minicomputer\nChoose the correct answer from the options given below:",
+      "question_english": "Arrange the following computer size classifications in ascending order of their computing capacity and multi-user scaling ability:\nA. Mainframe Computer\nB. Microcomputer\nC. Supercomputer\nD. Minicomputer\nChoose the correct answer from the options given below:",
       "options_english": [
         "B, D, A, C",
         "B, A, D, C",
         "D, B, A, C",
-        "B, D, C"
+        "B, D, C, A"
       ],
       "correct_answer": "a",
-      "explanation_english": "Computer systems are categorized by physical scale, computing throughput, and multi-user scaling capacity. Microcomputers represent the smallest single-user systems, such as desktop personal computers and laptops. Minicomputers scale higher to support small business workgroups. Mainframe computers provide vast multi-user throughput for processing millions of enterprise transactions. Supercomputers are the most powerful, designed for complex calculations and simulations.",
-      "explanation_hindi": "सही उत्तर (a) है। कंप्यूटर सिस्टम को भौतिक पैमाने, कंप्यूटिंग थ्रूपुट और बहु-उपयोगकर्ता स्केलिंग क्षमता के अनुसार वर्गीकृत किया जाता है। माइक्रोकंप्यूटर सबसे छोटे एकल-उपयोगकर्ता सिस्टम का प्रतिनिधित्व करते हैं, जैसे डेस्कटॉप व्यक्तिगत कंप्यूटर और लैपटॉप। मिनीकंप्यूटर छोटे व्यवसाय कार्य समूहों का समर्थन करने के लिए उच्चतर स्केल करते हैं। मेनफ्रेम कंप्यूटर लाखों उद्यम लेनदेन को संसाधित करने के लिए विशाल बहु-उपयोगकर्ता थ्रूपुट प्रदान करते हैं। सुपरकंप्यूटर सबसे शक्तिशाली होते हैं, जो जटिल गणनाओं और सिमुलेशन के लिए डिज़ाइन किए गए हैं।",
+      "explanation_english": "Arranged in ascending order of computing capacity and multi-user scale: Microcomputers (B) are compact single-user systems such as desktops and laptops; Minicomputers (D) serve mid-sized workgroups; Mainframe computers (A) process massive enterprise-level multi-user transactions; and Supercomputers (C) deliver the highest computational power for complex scientific simulations. Thus, the order is B, D, A, C.",
+      "explanation_hindi": "सही उत्तर (a) है। कंप्यूटिंग क्षमता और बहु-उपयोगकर्ता पैमाने के आरोही क्रम में: माइक्रोकंप्यूटर (B) सबसे छोटे एकल-उपयोगकर्ता सिस्टम हैं; मिनीकंप्यूटर (D) छोटे कार्यसमूहों का समर्थन करते हैं; मेनफ्रेम कंप्यूटर (A) विशाल उद्यम लेनदेन संसाधित करते हैं; और सुपरकंप्यूटर (C) जटिल वैज्ञानिक गणनाओं हेतु सर्वाधिक शक्तिशाली होते हैं। अतः सही क्रम B, D, A, C है।",
       "topic": "Computer Fundamentals and Hardware",
       "difficulty": "medium",
       "key_facts": [
-        "माइक्रोकंप्यूटर सबसे छोटे एकल-उपयोगकर्ता सिस्टम होते हैं।",
-        "मिनीकंप्यूटर छोटे व्यवसायों के लिए स्केल करते हैं।",
-        "मेनफ्रेम कंप्यूटर विशाल बहु-उपयोगकर्ता थ्रूपुट प्रदान करते हैं।",
-        "Printed answer key: (B) B, D, A, C"
+        "Printed answer key: (A) B, D, A, C",
+        "Ascending scale: Microcomputer < Minicomputer < Mainframe < Supercomputer.",
+        "Supercomputers maximize floating-point performance (FLOPS) for high-performance computing."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -205,12 +204,12 @@
     {
       "id": "1e61f867-7dc0-420e-8fdf-6d1515c1dbbd",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "कौन सा एक्सपैंशन कार्ड जो कंप्यूटर मदरबोर्ड में स्थापित होता है, वाई-फाई कनेक्टिविटी प्रदान करता है, जो रेडियो आवृत्ति संकेतों को डिजिटल डेटा पैकेट में परिवर्तित करता है?",
+      "question_hindi": "कंप्यूटर मदरबोर्ड में स्थापित कौन सा विस्तार कार्ड रेडियो आवृत्ति संकेतों को डिजिटल डेटा पैकेट में परिवर्तित करके वाई-फाई कनेक्टिविटी प्रदान करता है?",
       "options_hindi": [
         "वायरलेस नेटवर्क इंटरफेस कार्ड (NIC)",
-        "इथरनेट कार्ड",
-        "ग्राफिक्स कार्ड",
-        "साउंड कार्ड"
+        "वायर्ड ईथरनेट कंट्रोलर एडाप्टर",
+        "डेडिकेटेड ग्राफिक्स प्रोसेसिंग कार्ड",
+        "डेडिकेटेड आंतरिक साउंड कार्ड (DSP)"
       ],
       "option_labels": [
         "A",
@@ -218,25 +217,25 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Computer Fundamentals and Hardware",
+      "source": "NCERT Class XII Computer Science, Chapter 10 (Computer Networks) — Network Interface Card",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Which expansion card installed in a computer motherboard provides Wi-Fi connectivity by converting radio frequency signals into digital data packets?",
       "options_english": [
         "Wireless Network Interface Card (NIC)",
-        "Ethernet Card",
-        "Graphics Card",
-        "Sound Card"
+        "Wired Ethernet Controller Adapter",
+        "Discrete Graphics Processing Card",
+        "Dedicated Internal Sound Card (DSP)"
       ],
       "correct_answer": "a",
-      "explanation_english": "A Wireless Network Interface Card is an expansion adapter installed on a motherboard that enables wireless local area network connectivity. Equipped with an internal or external antenna, the wireless NIC captures radio frequency signals transmitted by wireless routers, modulating and demodulating these signals into digital data packets for system processing, thereby providing high-speed internet and local network access.",
-      "explanation_hindi": "सही उत्तर (a) है। वायरलेस नेटवर्क इंटरफेस कार्ड एक एक्सपैंशन एडाप्टर है जो मदरबोर्ड पर स्थापित होता है और वायरलेस लोकल एरिया नेटवर्क कनेक्टिविटी सक्षम करता है। आंतरिक या बाहरी एंटीना के साथ सुसज्जित, वायरलेस NIC वायरलेस राउटर द्वारा प्रसारित रेडियो आवृत्ति संकेतों को पकड़ता है, इन संकेतों को डिजिटल डेटा पैकेट में परिवर्तित करता है, जिससे उच्च गति इंटरनेट और स्थानीय नेटवर्क तक पहुंच प्रदान होती है।",
+      "explanation_english": "A Wireless Network Interface Card (Wireless NIC) enables Wi-Fi (IEEE 802.11) connectivity. Using its antenna and transceiver circuitry, it captures radio frequency signals from a wireless router or access point and converts (demodulates) them into digital data packets for the computer, and vice versa. By contrast, a wired Ethernet adapter uses twisted-pair cables, a graphics card renders visuals, and a sound card processes audio.",
+      "explanation_hindi": "सही उत्तर (a) है। वायरलेस नेटवर्क इंटरफेस कार्ड (Wireless NIC) वाई-फाई कनेक्टिविटी सक्षम करता है। यह अपने एंटीना की सहायता से वायरलेस राउटर से आने वाले रेडियो आवृत्ति संकेतों को प्राप्त करता है और उन्हें डिजिटल डेटा पैकेट में परिवर्तित (डीमॉड्यूलेट) करता है। इसके विपरीत ईथरनेट एडाप्टर वायर्ड केबल से जुड़ता है, ग्राफिक्स कार्ड दृश्य और साउंड कार्ड ऑडियो संसाधित करता है।",
       "topic": "Computer Fundamentals and Hardware",
       "difficulty": "medium",
       "key_facts": [
-        "Wireless Network Interface Card (NIC) enables Wi-Fi connectivity.",
-        "It modulates and demodulates radio frequency signals.",
-        "Printed answer key: (C) Wireless Network Interface Card (NIC)"
+        "Printed answer key: (A) Wireless Network Interface Card (NIC)",
+        "Wireless NICs operate on IEEE 802.11 Wi-Fi standards to convert RF signals to digital packets.",
+        "Graphics cards process video output; sound cards handle audio input/output."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

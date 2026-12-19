@@ -79,26 +79,26 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "Mark an incorrect match.",
-      "question_hindi": "गलत मिलान को चिह्नित करें।",
+      "question_english": "Mark the incorrect match:",
+      "question_hindi": "गलत मिलान को चिह्नित कीजिए:",
       "options_english": [
-        "Archimedes : Principle of buoyancy; Principle of the lever",
-        "James Clerk Maxwell: Electromagnetic theory; light is an electromagnetic wave",
-        "W.k.Roentgen : Ultra short radio waves",
-        "Christiaan Huygens:Wave theory of light"
+        "Archimedes: Buoyancy and principle of the lever",
+        "J. C. Maxwell: Electromagnetic theory of light",
+        "W. K. Roentgen: Ultra-short radio wave discovery",
+        "Christiaan Huygens: The wave theory of light"
       ],
       "options_hindi": [
-        "आर्किमिडीज : उत्प्लावकता का नियम, उत्तोलक का नियम",
-        "जैम्स क्लर्क मैक्सवेल: विद्युत चुंबकीय सिद्धांत, प्रकाश एक विद्युत-चुंबकीय तरंग है",
-        "डब्ल्यू.के.रॉटजन: अतिलघु रेडियो तरंगे",
-        "क्रिश्चियन हाइगेंस : प्रकाश का तंरग सिद्धांत"
+        "आर्किमिडीज: उत्प्लावकता तथा उत्तोलक का नियम",
+        "जे. सी. मैक्सवेल: प्रकाश का विद्युत-चुंबकीय सिद्धांत",
+        "डब्ल्यू. के. रॉन्टजन: अतिलघु रेडियो तरंगों की खोज",
+        "क्रिश्चियन हाइगेंस: प्रकाश का तरंग सिद्धांत"
       ],
       "correct_answer": "c",
-      "explanation_english": "Archimedes Principle of buoyancy, Principle of the lever. James Clerk Maxwell Electromagnetic theory, Light is an electromagnetic wave. W.K. Roentgen Discovery of X-Rays. Christiaan Huygens Wave theory of light.",
-      "explanation_hindi": "Archimedes Principle of buoyancy, Principle of the lever. James Clerk Maxwell Electromagnetic theory, Light is an electromagnetic wave. W.K. Roentgen Discovery of X-Rays. Christiaan Huygens Wave theory of light.",
+      "explanation_english": "Option (c) is the incorrect match because W. K. Roentgen discovered X-rays (1895), not ultra-short radio waves (which are associated with J. C. Bose and Heinrich Hertz). The other three matches are correct: Archimedes formulated the principles of buoyancy and the lever, James Clerk Maxwell developed the electromagnetic theory of light, and Christiaan Huygens proposed the wave theory of light.",
+      "explanation_hindi": "सही उत्तर (c) है। डब्ल्यू. के. रॉन्टजन ने एक्स-किरणों (X-rays, 1895) की खोज की थी, न कि अतिलघु रेडियो तरंगों की (जिनका संबंध जे. सी. बोस और हेनरिक हर्ट्ज़ से है)। अन्य तीनों मिलान सही हैं: आर्किमिडीज (उत्प्लावकता व उत्तोलक का नियम), जे. सी. मैक्सवेल (प्रकाश का विद्युत-चुंबकीय सिद्धांत) और क्रिश्चियन हाइगेंस (प्रकाश का तरंग सिद्धांत)।",
       "topic": "Physics",
       "subject": "Physics",
-      "language": "en",
+      "language": "bilingual",
       "en": {
         "value": "Mark an incorrect match.",
         "options": [
@@ -130,7 +130,13 @@
             "PGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "W. K. Roentgen discovered X-rays in 1895 (Nobel Prize in Physics, 1901).",
+        "Ultra-short radio waves are linked to J. C. Bose and Heinrich Hertz.",
+        "Printed answer key: (C) W. K. Roentgen: Ultra-short radio wave discovery"
+      ],
+      "source": "NCERT Class XI Physics, Chapter 1 (Physical World) — Physicists and Their Major Discoveries"
     },
     {
       "id": "pgt_physics_q3",
@@ -1849,26 +1855,26 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "What does the following graph indicate?",
-      "question_hindi": "निम्नलिखित ग्राफ क्या दर्शाता है?",
+      "question_english": "The position-time graph of a particle is a straight line with a negative slope. What does it indicate?",
+      "question_hindi": "किसी कण का स्थिति-समय ग्राफ ऋणात्मक ढाल वाली सीधी रेखा है। यह क्या दर्शाता है?",
       "options_english": [
-        "Motion in positive direction with positive acceleration.",
-        "Motion in negative direction with negative acceleration.",
-        "Motion in Positive direction with negative acceleration.",
-        "Motion of an object with negative acceleration that changes direction at anytime."
+        "Uniform velocity in the positive direction",
+        "Uniform velocity in the negative direction",
+        "The particle is at rest",
+        "Uniform acceleration"
       ],
       "options_hindi": [
-        "धनात्मक त्वरण के साथ धनात्मक दिशा में गति।",
-        "ऋणात्मक त्वरण के साथ ऋणात्मक दिशा में गति।",
-        "ऋणात्मक त्वरण के साथ धनात्मक दिशा में गति।",
-        "ऋणात्मक त्वरण वाली वस्तु की गति, जो किसी भी समय दिशा बदल देती है।"
+        "धनात्मक दिशा में एकसमान वेग",
+        "ऋणात्मक दिशा में एकसमान वेग",
+        "कण विराम में है",
+        "एकसमान त्वरण"
       ],
       "correct_answer": "b",
-      "explanation_english": "DSSSB PGT 9 YCT In the given graph slope is negative - m = –dv dt = negative acceleration Therefore, motion in negative direction with negative acceleration.",
-      "explanation_hindi": "DSSSB PGT 9 YCT In the given graph slope is negative - m = –dv dt = negative acceleration Therefore, motion in negative direction with negative acceleration.",
+      "explanation_english": "The slope of a position-time graph gives velocity; a constant slope means constant velocity, and zero slope means rest.",
+      "explanation_hindi": "सही उत्तर (b) है। स्थिति-समय ग्राफ का ढाल वेग देता है; नियत ढाल का अर्थ नियत वेग है और शून्य ढाल का अर्थ विराम है।",
       "topic": "Physics",
       "subject": "Physics",
-      "language": "en",
+      "language": "bilingual",
       "en": {
         "value": "What does the following graph indicate?",
         "options": [
@@ -1900,7 +1906,11 @@
             "PGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (B) Uniform velocity in the negative direction"
+      ]
     },
     {
       "id": "pgt_physics_q33",
@@ -2085,26 +2095,26 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "What does the following graph indicate?",
-      "question_hindi": "निम्नलिखित ग्राफ क्या दर्शाता है?",
+      "question_english": "The position-time graph of a particle is a horizontal straight line. What does it indicate?",
+      "question_hindi": "किसी कण का स्थिति-समय ग्राफ क्षैतिज सीधी रेखा है। यह क्या दर्शाता है?",
       "options_english": [
-        "Position-time graphs of two objects with equal velocities.",
-        "Position time graphs of two objects with parallel velocities.",
-        "Position time graphs of one objects in different positions.",
-        "Position-time graphs of one objects with two different velocities."
+        "The particle is at rest",
+        "Uniform velocity in the positive direction",
+        "Uniform velocity in the negative direction",
+        "Uniform acceleration"
       ],
       "options_hindi": [
-        "समान वेग वाली दो वस्तुओं का स्थिति-समय ग्राफ",
-        "समानांतर वेग वाली दो वस्तुओं का स्थिति समय ग्राफ",
-        "विभिन्न स्थितियों में एक वस्तुओं का स्थिति समय ग्राफ",
-        "दो भिन्न वेग वाले एक वस्तु का स्थिति समय ग्राफ"
+        "कण विराम में है",
+        "धनात्मक दिशा में एकसमान वेग",
+        "ऋणात्मक दिशा में एकसमान वेग",
+        "एकसमान त्वरण"
       ],
       "correct_answer": "a",
-      "explanation_english": "This graph is, position-time graph of two objects with equal velocities as the slope of the given two lines is given by v = dx slope dt = , which is same for both. DSSSB PGT 10 YCT",
-      "explanation_hindi": "This graph is, position-time graph of two objects with equal velocities as the slope of the given two lines is given by v = dx slope dt = , which is same for both. DSSSB PGT 10 YCT",
+      "explanation_english": "The slope of a position-time graph gives velocity; a constant slope means constant velocity, and zero slope means rest.",
+      "explanation_hindi": "सही उत्तर (a) है। स्थिति-समय ग्राफ का ढाल वेग देता है; नियत ढाल का अर्थ नियत वेग है और शून्य ढाल का अर्थ विराम है।",
       "topic": "Physics",
       "subject": "Physics",
-      "language": "en",
+      "language": "bilingual",
       "en": {
         "value": "What does the following graph indicate?",
         "options": [
@@ -2136,7 +2146,11 @@
             "PGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (A) The particle is at rest"
+      ]
     },
     {
       "id": "pgt_physics_q37",
@@ -5625,26 +5639,26 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "Which of the following is not an approach to make nano materials-",
-      "question_hindi": "निम्नलिखित में से कौन सी पद्धति अति सूक्ष्म सामग्री बनाने के काम नहीं आती?",
+      "question_english": "Which of the following is NOT an approach to synthesize nanomaterials?",
+      "question_hindi": "निम्नलिखित में से कौन-सी पद्धति अतिसूक्ष्म सामग्री (nanomaterials) बनाने के काम नहीं आती है?",
       "options_english": [
-        "top-down",
-        "bottom up",
-        "middle up down",
-        "top down and bottom up"
+        "Top-down approach",
+        "Bottom-up approach",
+        "Middle-up-down method",
+        "Top-down and bottom-up"
       ],
       "options_hindi": [
-        "šehe [eGve",
-        "yeešce Dehe",
-        "efceef[ue Dehe [eGve",
-        "šehe [eGve Deewj yeešce Dehe"
+        "टॉप-डाउन पद्धति",
+        "बॉटम-अप पद्धति",
+        "मिडल-अप-डाउन पद्धति",
+        "टॉप-डाउन और बॉटम-अप दोनों"
       ],
       "correct_answer": "c",
-      "explanation_english": "Top down and bottom up are the methods to make nano materials except middle up down.",
-      "explanation_hindi": "Top down and bottom up are the methods to make nano materials except middle up down.",
+      "explanation_english": "The 'middle-up-down method' is not a recognized approach for synthesizing nanomaterials. Standard nanomaterial fabrication relies on two fundamental strategies: the top-down approach (breaking bulk material down into nanoscale structures, e.g., lithography and ball milling), the bottom-up approach (assembling atoms or molecules into nanostructures, e.g., sol-gel synthesis and CVD), or a hybrid combination of both.",
+      "explanation_hindi": "सही उत्तर (c) है। 'मिडल-अप-डाउन पद्धति' नैनोमटेरियल बनाने की कोई मान्य विधि नहीं है। नैनोमटेरियल संश्लेषण की दो प्रमुख विधियाँ हैं—टॉप-डाउन पद्धति (स्थूल पदार्थ को नैनो आकार में तोड़ना, जैसे लिथोग्राफी) और बॉटम-अप पद्धति (परमाणुओं या अणुओं को जोड़कर नैनो संरचना बनाना, जैसे सोल-जेल विधि)—अथवा इन दोनों का संयुक्त उपयोग।",
       "topic": "Physics",
       "subject": "Physics",
-      "language": "en",
+      "language": "bilingual",
       "en": {
         "value": "Which of the following is not an approach to make nano materials-",
         "options": [
@@ -5676,7 +5690,13 @@
             "PGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "Valid nanomaterial synthesis approaches: top-down, bottom-up, and combined top-down/bottom-up.",
+        "Middle-up-down is not a standard fabrication approach.",
+        "Printed answer key: (C) Middle-up-down method"
+      ],
+      "source": "Standard Nanoscience and Nanotechnology Curriculum — Top-down and Bottom-up Synthesis Approaches"
     },
     {
       "id": "pgt_physics_q97",

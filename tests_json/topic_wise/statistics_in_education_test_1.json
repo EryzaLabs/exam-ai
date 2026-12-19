@@ -701,12 +701,12 @@
     {
       "id": "6c009abf-2e94-4e34-8050-ca6b0b54b916",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "परीक्षा की विश्वसनीयता और सांख्यिकीय विश्लेषण के संबंध में निम्नलिखित कथनों पर विचार करें:\nI. विश्वसनीयता अक्सर सहसंबंध का उपयोग करके मापी जाती है",
+      "question_hindi": "किसी परीक्षण की विश्वसनीयता का आकलन करने के लिए सामान्यतः निम्नलिखित में से किसका प्रयोग किया जाता है?",
       "options_hindi": [
-        "I and II only",
-        "I, III, and IV only",
-        "I and III only",
-        "II and III only"
+        "माध्य विचलन",
+        "क्रोनबैक का अल्फा, एक सहसंबंध-आधारित गुणांक",
+        "शतमक क्रम",
+        "मानक प्राप्तांक (z-score)"
       ],
       "option_labels": [
         "A",
@@ -717,22 +717,21 @@
       "source": "AI-generated from supplied reference material; Statistics in Education",
       "subject": "Educational Policies & Measurement",
       "language": "bilingual",
-      "question_english": "Consider the following statements regarding test\nreliability and statistical analysis:\nI. Reliability is often measured using correlation",
+      "question_english": "Which of the following is commonly used to estimate the reliability of a test?",
       "options_english": [
-        "I and II only",
-        "I, III, and IV only",
-        "I and III only",
-        "II and III only"
+        "Mean deviation",
+        "Cronbach's alpha, a correlation-based coefficient",
+        "Percentile rank",
+        "Standard score (z-score)"
       ],
       "correct_answer": "b",
-      "explanation_english": "Test reliability is evaluated using correlation\ncoefficients, such as Pearson's r, in methods like\nCronbach's alpha. These coefficients provide a measure of the consistency of test scores across different administrations. Statements I, III, and IV are correct as they reflect the various aspects of reliability assessment.",
-      "explanation_hindi": "सही उत्तर (b) है। परीक्षा की विश्वसनीयता का मूल्यांकन सहसंबंध गुणांक, जैसे कि पियर्सन का r, और क्रोनबैक का अल्फा जैसे तरीकों का उपयोग करके किया जाता है। ये गुणांक विभिन्न प्रशासनों के बीच परीक्षा स्कोर की स्थिरता का माप प्रदान करते हैं। कथन I, III, और IV सही हैं क्योंकि वे विश्वसनीयता मूल्यांकन के विभिन्न पहलुओं को दर्शाते हैं।",
+      "explanation_english": "Reliability is estimated with correlation-based coefficients such as Pearson's r and Cronbach's alpha, which show the consistency of scores.",
+      "explanation_hindi": "सही उत्तर (b) है। विश्वसनीयता का आकलन पियर्सन r और क्रोनबैक अल्फा जैसे सहसंबंध-आधारित गुणांकों से किया जाता है, जो अंकों की संगति दर्शाते हैं।",
       "topic": "Statistics in Education",
       "difficulty": "medium",
       "key_facts": [
-        "Test reliability is measured using correlation coefficients.",
-        "Pearson's r and Cronbach's alpha are common methods.",
-        "Printed answer key: (B) I, III, and IV only"
+        "Reliability is estimated with correlation-based coefficients such as Pearson's r and Cronbach's alpha, which show the consistency of scores..",
+        "Printed answer key: (B) Cronbach's alpha, a correlation-based coefficient"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

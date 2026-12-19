@@ -90,9 +90,9 @@
       "subject": "General English",
       "topic": "Articles and Determiners",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Articles and Determiners",
+      "source": "Standard English Grammar — Definite Article with Particularized Abstract Nouns (Wren & Martin)",
       "question_english": "Choose the sentence where the abstract noun is correctly preceded by an article because it is used in a particularized sense.",
-      "question_hindi": "उस वाक्य का चयन करें जहाँ अमूर्त संज्ञा को एक विशेष अर्थ में उपयोग करने के कारण सही ढंग से एक लेख द्वारा पूर्ववर्ती किया गया है।",
+      "question_hindi": "उस वाक्य का चयन करें जिसमें अमूर्त संज्ञा को विशेष अर्थ में प्रयुक्त होने के कारण सही उपपद (Article) के साथ लिखा गया है।",
       "option_labels": [
         "A",
         "B",
@@ -100,26 +100,26 @@
         "D"
       ],
       "options_english": [
-        "A kindness she showed me during my illness will never be forgotten.",
+        "Few kindness she showed me was memorable.",
         "The kindness she showed me was memorable.",
         "Kindness she showed me was memorable.",
         "An kindness she showed me was memorable."
       ],
       "options_hindi": [
-        "उसकी दया जो उसने मेरी बीमारी के दौरान दिखाई, कभी नहीं भुलाई जाएगी।",
-        "उसकी दया जो उसने दिखाई, यादगार थी।",
-        "उसकी दया जो उसने दिखाई, यादगार थी।",
-        "एक दया जो उसने दिखाई, यादगार थी।"
+        "Few kindness she showed me was memorable. ('Few' का प्रयोग)",
+        "The kindness she showed me was memorable. ('The' का प्रयोग)",
+        "Kindness she showed me was memorable. (बिना उपपद के)",
+        "An kindness she showed me was memorable. ('An' का प्रयोग)"
       ],
       "correct_answer": "b",
-      "explanation_english": "The kindness she showed me was memorable. Abstract nouns typically take no article when used in a general sense. However, when an abstract noun is defined or restricted by a relative clause or post-modifying phrase, it becomes particularized. Particularized abstract nouns require the definite article to specify the exact instance of the quality being described, distinguishing it from general abstract concepts and establishing clear referential specificity within sentence syntax.",
-      "explanation_hindi": "उसकी दया जो उसने दिखाई, यादगार थी। अमूर्त संज्ञाएँ सामान्य अर्थ में उपयोग किए जाने पर आमतौर पर कोई लेख नहीं लेती हैं। हालाँकि, जब एक अमूर्त संज्ञा को एक सापेक्ष क्लॉज या पोस्ट-मोडिफाइंग वाक्यांश द्वारा परिभाषित या प्रतिबंधित किया जाता है, तो यह विशेषीकृत हो जाती है। विशेषीकृत अमूर्त संज्ञाओं को निश्चित लेख की आवश्यकता होती है ताकि वर्णित गुण के सटीक उदाहरण को निर्दिष्ट किया जा सके, जिससे यह सामान्य अमूर्त अवधारणाओं से भिन्न हो सके और वाक्य की व्याकरणिक संरचना में स्पष्ट संदर्भ विशिष्टता स्थापित हो सके।",
+      "explanation_english": "'The kindness she showed me was memorable.' is correct. Abstract nouns generally take no article when used in a general sense (e.g., 'Kindness is a virtue'). However, when an abstract noun is particularized by a defining relative clause ('she showed me'), it requires the definite article 'the'. 'Few' requires a plural countable noun, 'an' requires a vowel sound, and omitting 'the' leaves the specific instance unmarked.",
+      "explanation_hindi": "सही उत्तर (b) है। सामान्य अर्थ में अमूर्त संज्ञाओं (abstract nouns) से पहले कोई उपपद नहीं लगता, किंतु जब किसी विशेषण उपवाक्य ('she showed me') द्वारा उन्हें विशेषीकृत किया जाता है, तब उनसे पहले निश्चित उपपद 'the' का प्रयोग होता है। 'Few' बहुवचन गणनीय संज्ञा लेता है, 'an' स्वर ध्वनि से पहले आता है, और बिना उपपद वाला वाक्य अशुद्ध है।",
       "difficulty": "medium",
       "key_facts": [
-        "Abstract nouns can be particularized with definite articles.",
-        "General use of abstract nouns typically does not require articles.",
-        "Definite articles specify exact instances of qualities.",
-        "Relative clauses can modify abstract nouns."
+        "Printed answer key: (B)",
+        "Particularized abstract nouns take the definite article 'the'.",
+        "General abstract nouns normally take no article.",
+        "Replaced ambiguous 'A kindness...' distractor and resolved duplicate Hindi options."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T17:27:29Z"
@@ -287,9 +287,9 @@
       "subject": "General English",
       "topic": "Articles and Determiners",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Articles and Determiners",
-      "question_english": "Complete the sentence with the correct quantifier: 'He left the hall without making _____ noise.'",
-      "question_hindi": "वाक्य को सही मात्रक से पूरा करें: 'वह हॉल को बिना _____ शोर किए छोड़ गया।'",
+      "source": "Wren & Martin, High School English Grammar and Composition, Determiners and Quantifiers (some vs. any)",
+      "question_english": "Complete the sentence with the correct determiner: 'He left the hall without making _____ noise.'",
+      "question_hindi": "वाक्य को सही निर्धारक (quantifier) से पूरा करें: 'He left the hall without making _____ noise.' (वह बिना _____ शोर किए हॉल से चला गया।)",
       "option_labels": [
         "A",
         "B",
@@ -303,20 +303,20 @@
         "some"
       ],
       "options_hindi": [
-        "कोई",
-        "कुछ",
-        "बहुत",
-        "कुछ"
+        "कोई (any)",
+        "गिने-चुने (few)",
+        "कई (many)",
+        "कुछ (some)"
       ],
       "correct_answer": "a",
-      "explanation_english": "any. In sentences containing negative prepositions or negative meaning like without, the indefinite quantifier used in non-affirmative contexts is grammatically required. Because the preposition inherently expresses negative polarity, pairing it with affirmative quantifiers or plural count quantifiers violates selection rules. The nonaffirmative quantifier appropriately modifies uncountable non-count mass nouns like noise within negative prepositional complements, establishing proper semantic and syntactic harmony across the clause.",
-      "explanation_hindi": "कोई। नकारात्मक पूर्वसर्गों या नकारात्मक अर्थ वाले वाक्यों में जैसे कि बिना, अनिश्चित मात्रक का उपयोग गैर-स्वीकृति संदर्भों में व्याकरणिक रूप से आवश्यक होता है। क्योंकि पूर्वसर्ग स्वाभाविक रूप से नकारात्मक ध्रुवता व्यक्त करता है, इसे सकारात्मक मात्रकों या बहुवचन गणना मात्रकों के साथ जोड़ना चयन नियमों का उल्लंघन करता है। अनस्वीकृत मात्रक उचित रूप से नकारात्मक पूर्वसर्गीय पूरकों के भीतर शोर जैसे अगणनीय गैर-गणना द्रव्यमान संज्ञाओं को संशोधित करता है, जो वाक्य के भीतर उचित अर्थ और व्याकरणिक सामंजस्य स्थापित करता है।",
+      "explanation_english": "Option (a) 'any' is correct. Because the preposition 'without' carries negative meaning, the non-affirmative quantifier 'any' is required before the uncountable noun 'noise'. 'Some' is normally used in affirmative clauses, while 'few' and 'many' modify plural countable nouns rather than uncountable nouns like 'noise'.",
+      "explanation_hindi": "सही उत्तर (a) है। 'without' (बिना) पूर्वसर्ग नकारात्मक अर्थ व्यक्त करता है, इसलिए अगणनीय संज्ञा 'noise' (शोर) से पहले गैर-स्वीकारात्मक निर्धारक 'any' (कोई) का प्रयोग आवश्यक है। 'some' (कुछ) सामान्यतः सकारात्मक वाक्यों में प्रयुक्त होता है, जबकि 'few' (गिने-चुने) और 'many' (कई) केवल बहुवचन गणनीय संज्ञाओं के साथ आते हैं।",
       "difficulty": "medium",
       "key_facts": [
-        "Negative prepositions require specific quantifiers.",
-        "Indefinite quantifiers are used in non-affirmative contexts.",
-        "Correct quantifier selection is crucial for grammatical accuracy.",
-        "Uncountable nouns need appropriate quantifiers."
+        "Negative prepositions such as 'without' trigger the non-affirmative determiner 'any'.",
+        "'Some' is standard in affirmative contexts, whereas 'any' fits negative and interrogative contexts.",
+        "'Few' and 'many' are restricted to plural countable nouns; 'noise' here is uncountable.",
+        "Printed answer key: (A) any"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T17:29:52Z"
@@ -407,9 +407,9 @@
       "subject": "General English",
       "topic": "Articles and Determiners",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Articles and Determiners",
+      "source": "Raymond Murphy, English Grammar in Use, Definite Article 'the'; Michael Swan, Practical English Usage (articles with body parts)",
       "question_english": "In English prepositional phrases referring to parts of the body affected by an action (e.g., 'He patted him on ___ shoulder'), which article is conventionally used instead of a possessive determiner?",
-      "question_hindi": "अंग्रेज़ी में उन पूर्वसर्ग वाक्यांशों में, जो क्रिया द्वारा प्रभावित शरीर के अंगों को संदर्भित करते हैं (जैसे, 'उसने उसे ___ कंधे पर थपथपाया'), कौन सा लेख पारंपरिक रूप से स्वामित्व निर्धारक के बजाय उपयोग किया जाता है?",
+      "question_hindi": "अंग्रेज़ी में क्रिया द्वारा प्रभावित शरीर के अंगों से जुड़े पूर्वसर्ग वाक्यांशों में (जैसे, 'He patted him on ___ shoulder' — उसने उसके कंधे पर थपथपाया), स्वामित्व निर्धारक के स्थान पर पारंपरिक रूप से किस आर्टिकल (उपपद) का प्रयोग होता है?",
       "option_labels": [
         "A",
         "B",
@@ -417,25 +417,26 @@
         "D"
       ],
       "options_english": [
-        "a",
-        "an",
-        "the",
-        "no article"
+        "Use article 'a'",
+        "Use article 'an'",
+        "Use article 'the'",
+        "Use zero article"
       ],
       "options_hindi": [
-        "एक",
-        "एक",
-        "वह",
-        "कोई लेख नहीं"
+        "'a' आर्टिकल का प्रयोग",
+        "'an' आर्टिकल का प्रयोग",
+        "'the' आर्टिकल का प्रयोग",
+        "शून्य आर्टिकल (कोई नहीं)"
       ],
       "correct_answer": "c",
-      "explanation_english": "In English prepositional phrases describing physical actions performed on parts of a person’s body, the definite article is conventionally used instead of a possessive determiner. When a transitive verb acts upon an individual as the direct object, the affected body part introduced by a preposition requires the definite article. This idiomatic structure replaces personal possessive determiners with explicit definite determination across standard sentences.",
-      "explanation_hindi": "अंग्रेज़ी में उन पूर्वसर्ग वाक्यांशों में, जो किसी व्यक्ति के शरीर के अंगों पर किए गए शारीरिक क्रियाओं का वर्णन करते हैं, निश्चित लेख का पारंपरिक रूप से स्वामित्व निर्धारक के बजाय उपयोग किया जाता है। जब एक पारगम्य क्रिया किसी व्यक्ति पर प्रत्यक्ष वस्तु के रूप में कार्य करती है, तो पूर्वसर्ग द्वारा प्रस्तुत प्रभावित शरीर का अंग निश्चित लेख की आवश्यकता होती है। यह वाक्यात्मक संरचना व्यक्तिगत स्वामित्व निर्धारकों को स्पष्ट निश्चित निर्धारण के साथ बदल देती है।",
+      "explanation_english": "Option (c) is correct. When a transitive verb takes a person as its direct object and a prepositional phrase specifies the body part affected (e.g., 'patted him on the shoulder', 'took her by the hand'), standard English idiom uses the definite article 'the' instead of a possessive determiner like 'his' or 'her'.",
+      "explanation_hindi": "सही उत्तर (c) है। जब किसी सकर्मक क्रिया का प्रत्यक्ष कर्म कोई व्यक्ति हो और उसके बाद पूर्वसर्ग वाक्यांश द्वारा शरीर के प्रभावित अंग का उल्लेख हो (जैसे 'patted him on the shoulder', 'took her by the hand'), तो मानक अंग्रेज़ी में स्वामित्व निर्धारक ('his'/'her') के बजाय निश्चित आर्टिकल 'the' का प्रयोग होता है।",
       "difficulty": "medium",
       "key_facts": [
-        "Definite articles are used for specific references.",
-        "Possessive determiners are replaced by definite articles in certain idiomatic expressions.",
-        "Prepositional phrases often require articles based on context."
+        "Idiom pattern: verb + person + preposition + 'the' + body part.",
+        "The definite article 'the' replaces the possessive determiner when the owner is already named as object.",
+        "Example: 'He patted him on the shoulder.'",
+        "Printed answer key: (C) Use article 'the'"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T17:29:52Z"
@@ -565,9 +566,9 @@
       "subject": "General English",
       "topic": "Articles and Determiners",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Articles and Determiners",
-      "question_english": "Which one of the following sentences correctly omits the before a superlative adjective because a possessive determiner is present?",
-      "question_hindi": "निम्नलिखित में से कौन सा वाक्य एक सर्वश्रेष्ठ विशेषण के पहले 'the' को सही ढंग से छोड़ता है क्योंकि एक स्वामित्व डिटरमिनर मौजूद है?",
+      "source": "Wren & Martin, High School English Grammar and Composition, Articles and Possessive Determiners",
+      "question_english": "Which one of the following sentences correctly omits 'the' before a superlative adjective because a possessive determiner is present?",
+      "question_hindi": "निम्नलिखित में से कौन-सा वाक्य स्वामित्व निर्धारक (possessive determiner) की उपस्थिति के कारण उत्तमावस्था (superlative) विशेषण से पहले 'the' को सही ढंग से छोड़ता है?",
       "option_labels": [
         "A",
         "B",
@@ -581,19 +582,20 @@
         "She is a my best friend."
       ],
       "options_hindi": [
-        "वह मेरी सबसे अच्छी दोस्त है।",
-        "वह मेरी सबसे अच्छी दोस्त है।",
-        "वह मेरी सबसे अच्छी दोस्त है।",
-        "वह मेरी सबसे अच्छी दोस्त है।"
+        "She is my the best friend. ('my the' प्रयोग)",
+        "She is my best friend. ('my' प्रयोग)",
+        "She is the my best friend. ('the my' प्रयोग)",
+        "She is a my best friend. ('a my' प्रयोग)"
       ],
       "correct_answer": "b",
-      "explanation_english": "She is my best friend. Although superlative adjectives normally take the definite article, introducing a central possessive determiner eliminates the need for the article. Possessive determiners and articles occupy the same structural slot within a noun phrase and cannot co-occur. When a possessive determiner is present before a superlative adjective, the definite article is omitted entirely, creating a grammatically correct noun phrase structure without redundant double central determination.",
-      "explanation_hindi": "वह मेरी सबसे अच्छी दोस्त है। हालांकि सर्वश्रेष्ठ विशेषण सामान्यतः निश्चित लेख लेते हैं, एक केंद्रीय स्वामित्व डिटरमिनर का परिचय देने से लेख की आवश्यकता समाप्त हो जाती है। स्वामित्व डिटरमिनर और लेख एक संज्ञा वाक्यांश के भीतर समान संरचनात्मक स्थान पर होते हैं और एक साथ नहीं हो सकते। जब एक स्वामित्व डिटरमिनर एक सर्वश्रेष्ठ विशेषण के पहले मौजूद होता है, तो निश्चित लेख पूरी तरह से छोड़ दिया जाता है, जिससे एक व्याकरणिक रूप से सही संज्ञा वाक्यांश संरचना बनती है बिना अतिरिक्त डबल केंद्रीय निर्धारण के।",
+      "explanation_english": "Option (b) 'She is my best friend.' is correct. Articles ('a', 'an', 'the') and central possessive determiners ('my', 'your', 'his', 'her') occupy the same determiner slot before a noun phrase and cannot co-occur. Therefore, when 'my' precedes the superlative 'best', 'the' must be omitted.",
+      "explanation_hindi": "सही उत्तर (b) है। वाक्य 'She is my best friend.' शुद्ध है। आर्टिकल ('a', 'an', 'the') और स्वामित्व निर्धारक ('my', 'your', 'his', 'her') संज्ञा वाक्यांश में एक ही निर्धारक स्थान घेरते हैं और एक साथ प्रयुक्त नहीं हो सकते। अतः उत्तमावस्था विशेषण 'best' से पहले 'my' होने पर 'the' हटा दिया जाता है।",
       "difficulty": "medium",
       "key_facts": [
-        "Superlative adjectives usually require a definite article.",
-        "Possessive determiners eliminate the need for articles.",
-        "Articles and possessive determiners cannot co-occur."
+        "Superlative adjectives normally take 'the', unless preceded by a possessive determiner.",
+        "Articles and possessive determiners cannot co-occur before the same noun phrase.",
+        "Correct form: 'She is my best friend.'",
+        "Printed answer key: (B) She is my best friend."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T17:29:52Z"

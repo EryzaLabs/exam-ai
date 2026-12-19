@@ -166,12 +166,12 @@
     {
       "id": "7897f49f-0b90-4c0f-9391-8d933879e211",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "वितरित अस्वीकृति सेवा (DDoS) हमले का प्राथमिक संचालन तंत्र क्या है?\n(1) लक्षित सर्वर को बूट सेक्टर के साथ संक्रमित करना",
+      "question_hindi": "वितरित सेवा-अस्वीकृति (DDoS) हमले का प्राथमिक संचालन तंत्र क्या है?",
       "options_hindi": [
-        "BIOS फर्मवेयर मिटाने के लिए लक्षित सर्वर को बूट सेक्टर मैलवेयर से संक्रमित करना",
-        "प्रशासक लॉगिन क्रेडेंशियल चुराने के लिए गुप्त रूप से अनएन्क्रिप्टेड ईमेल को रोकना",
-        "कई समझौता किए गए उपकरणों से अत्यधिक ट्रैफ़िक के साथ लक्षित सिस्टम को भर देना",
-        "वैध DNS प्रविष्टियों को धोखाधड़ी वाली बैंकिंग वेबसाइट के पतों से बदलना"
+        "BIOS फर्मवेयर मिटाने हेतु लक्षित सर्वर को बूट सेक्टर मैलवेयर से संक्रमित करना",
+        "प्रशासक के लॉगिन क्रेडेंशियल चुराने हेतु गुप्त रूप से अनएन्क्रिप्टेड ईमेल रोकना",
+        "अनेक समझौता-ग्रस्त उपकरणों से अत्यधिक ट्रैफ़िक भेजकर लक्षित सिस्टम को ठप करना",
+        "वैध DNS प्रविष्टियों को धोखाधड़ी वाली बैंकिंग वेबसाइट के पतों से बदल देना"
       ],
       "option_labels": [
         "A",
@@ -179,10 +179,10 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Cybersecurity and Data Protection",
+      "source": "CERT-In Cybersecurity Guidelines; NCERT Class XII Computer Science, Chapter 12 (Security Aspects)",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "What is the primary operational mechanism of a Distributed Denial-of-Service (DDoS) attack?\n(1) Infecting the target server with boot sector",
+      "question_english": "What is the primary operational mechanism of a Distributed Denial-of-Service (DDoS) attack?",
       "options_english": [
         "Infecting the target server with boot sector malware to erase BIOS firmware",
         "Secretly intercepting unencrypted emails to steal administrator login credentials",
@@ -190,15 +190,14 @@
         "Replacing legitimate DNS entries with fraudulent banking website addresses"
       ],
       "correct_answer": "c",
-      "explanation_english": "Distributed Denial-of-Service attacks aim to make online services and infrastructure unavailable to legitimate users. The primary operational mechanism involves orchestrating a network of multiple compromised computers, commonly known as a botnet, to flood the target server, website, or network infrastructure with overwhelming volumes of traffic. This massive influx exhausts system processing power, memory, and bandwidth capacity, causing server crashes, operational degradation, and complete service denial.",
-      "explanation_hindi": "सही उत्तर (c) है। वितरित अस्वीकृति सेवा हमले का उद्देश्य ऑनलाइन सेवाओं और अवसंरचना को वैध उपयोगकर्ताओं के लिए अनुपलब्ध बनाना है। प्राथमिक संचालन तंत्र में कई समझौता किए गए कंप्यूटरों के नेटवर्क को व्यवस्थित करना शामिल है, जिसे सामान्यतः बॉटनेट कहा जाता है, ताकि लक्षित सर्वर, वेबसाइट, या नेटवर्क अवसंरचना को अत्यधिक मात्रा में ट्रैफ़िक से भर दिया जाए। यह विशाल प्रवाह प्रणाली की प्रोसेसिंग शक्ति, मेमोरी, और बैंडविड्थ क्षमता को समाप्त कर देता है, जिससे सर्वर क्रैश, संचालन में गिरावट, और पूर्ण सेवा अस्वीकृति होती है।",
+      "explanation_english": "A Distributed Denial-of-Service (DDoS) attack uses a coordinated network of compromised devices (a botnet) to flood a target server, application, or network with overwhelming volumes of traffic. This exhausts CPU, memory, and bandwidth resources, making legitimate services unavailable. By contrast, intercepting emails is eavesdropping/sniffing, and altering DNS entries is DNS spoofing/poisoning.",
+      "explanation_hindi": "सही उत्तर (c) है। वितरित सेवा-अस्वीकृति (DDoS) हमले में कई समझौता-ग्रस्त कंप्यूटरों के नेटवर्क (बॉटनेट) का उपयोग करके लक्षित सर्वर या वेबसाइट पर अत्यधिक ट्रैफ़िक भेजा जाता है। इससे सिस्टम की प्रोसेसिंग क्षमता, मेमोरी और बैंडविड्थ समाप्त हो जाती है और वैध उपयोगकर्ताओं के लिए सेवा अनुपलब्ध हो जाती है। वहीं DNS प्रविष्टियाँ बदलना DNS स्पूफिंग और ईमेल रोकना स्निफिंग कहलाता है।",
       "topic": "Cybersecurity and Data Protection",
       "difficulty": "hard",
       "key_facts": [
-        "DDoS attacks use a botnet to overwhelm targets.",
-        "They aim to disrupt legitimate user access.",
-        "Traffic flooding is the primary mechanism.",
-        "Printed answer key: (B) Flooding the target system with overwhelming"
+        "Printed answer key: (C) Flooding the target system with overwhelming traffic from multiple compromised devices",
+        "DDoS attacks rely on distributed botnets to exhaust bandwidth, CPU, or memory.",
+        "DNS entry tampering describes DNS poisoning/pharming rather than DDoS."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

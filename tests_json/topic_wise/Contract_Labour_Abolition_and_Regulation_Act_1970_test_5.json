@@ -550,12 +550,12 @@
     {
       "id": "9136a662-a134-4939-be02-9c9371d6e99d",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "एक प्रतिष्ठान 18 प्रत्यक्ष श्रमिकों और 25 संविदा श्रमिकों को रोजगार देता है। क्या संविदा श्रम अधिनियम लागू होता है?",
+      "question_hindi": "एक प्रतिष्ठान 18 प्रत्यक्ष श्रमिकों और 25 संविदा श्रमिकों को रोजगार देता है। क्या संविदा श्रम (विनियमन और उत्सादन) अधिनियम, 1970 लागू होता है?",
       "options_hindi": [
-        "हाँ, क्योंकि संविदा श्रमिकों की संख्या 20 या अधिक है।",
-        "नहीं, क्योंकि प्रत्यक्ष श्रमिकों की संख्या अधिक है।",
-        "हाँ, लेकिन यह केवल सरकारी संस्थानों पर लागू होता है।",
-        "नहीं, क्योंकि संविदा श्रमिकों की संख्या 18 है।"
+        "हाँ, क्योंकि नियोजित संविदा श्रमिकों की संख्या 20 या अधिक है।",
+        "नहीं, क्योंकि नियोजित प्रत्यक्ष श्रमिकों की संख्या 20 से कम है।",
+        "हाँ, लेकिन केवल तभी जब यह सरकारी स्वामित्व वाला संस्थान हो।",
+        "नहीं, क्योंकि यह अधिनियम केवल प्रत्यक्ष कर्मचारियों को कवर करता है।"
       ],
       "option_labels": [
         "A",
@@ -563,25 +563,23 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Contract Labour Abolition and Regulation Act 1970",
+      "source": "Contract Labour (Regulation and Abolition) Act, 1970, Section 1(4)(a)",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "An establishment employs 18 direct workers and 25 contract workers. Does the Contract Labour Abolition and Regulation Act apply?",
+      "question_english": "An establishment employs 18 direct workers and 25 contract workers. Does the Contract Labour (Regulation and Abolition) Act, 1970 apply?",
       "options_english": [
-        "Yes, because the number of contract workers is 20 or more.",
-        "No, because the number of direct workers is higher.",
-        "Yes, but it only applies to government institutions.",
-        "No, because the number of contract workers is 18."
+        "Yes, because contract workers employed are 20 or more.",
+        "No, because direct workers employed are fewer than 20.",
+        "Yes, but only if it is a government-owned entity.",
+        "No, because the Act covers only direct employees."
       ],
       "correct_answer": "a",
-      "explanation_english": "The correct answer is 'Yes, because the number of contract workers is 20 or more.' Section 1(4)(a) specifies that the Act applies to any establishment employing twenty or more workmen as contract labour on any day of the preceding twelve months. The count of direct employees is irrelevant for determining applicability; since twenty-five contract workers are deployed, the numerical threshold is satisfied and the establishment is fully covered.",
-      "explanation_hindi": "सही उत्तर (a) है। यह सही है कि संविदा श्रमिकों की संख्या 20 या अधिक है। धारा 1(4)(क) के अनुसार, यह अधिनियम किसी भी प्रतिष्ठान पर लागू होता है जो पिछले बारह महीनों में किसी दिन 20 या अधिक श्रमिकों को संविदा श्रम के रूप में रोजगार देता है। प्रत्यक्ष कर्मचारियों की संख्या लागूता के निर्धारण के लिए अप्रासंगिक है; चूंकि 25 संविदा श्रमिक तैनात हैं, संख्या का मानदंड पूरा होता है और प्रतिष्ठान पूरी तरह से कवर होता है।",
+      "explanation_english": "The correct answer is (a) Yes, because contract workers employed are 20 or more. Under Section 1(4)(a) of the Contract Labour (Regulation and Abolition) Act, 1970, the Act applies to every establishment in which twenty or more workmen are employed as contract labour on any day of the preceding twelve months. The number of direct workers is irrelevant for determining applicability, and the Act covers both public and private establishments.",
+      "explanation_hindi": "सही उत्तर (a) है। संविदा श्रम (विनियमन और उत्सादन) अधिनियम, 1970 की धारा 1(4)(क) के अनुसार, यह अधिनियम प्रत्येक ऐसे प्रतिष्ठान पर लागू होता है जिसमें पिछले बारह महीनों में किसी भी दिन 20 या अधिक कर्मकार संविदा श्रम के रूप में नियोजित रहे हों। प्रत्यक्ष श्रमिकों की संख्या इसकी लागूता के निर्धारण के लिए अप्रासंगिक है, और यह अधिनियम सरकारी व निजी दोनों प्रतिष्ठानों पर लागू होता है।",
       "topic": "Contract Labour Abolition and Regulation Act 1970",
       "difficulty": "easy",
       "key_facts": [
-        "Section 1(4)(a) applies to establishments with 20 or more contract workers.",
-        "Direct employee count does not affect applicability.",
-        "Printed answer key: (C) Yes, because the number of contract workers is 20 or more."
+        "['Printed answer key: (A) Yes, because contract workers employed are 20 or more.', 'Section 1(4)(a) of the 1970 Act specifies a threshold of 20 or more contract workmen.', \"Direct employee count does not affect the Act's applicability.\"]"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

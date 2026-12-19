@@ -4504,23 +4504,23 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "The series given by 1",
-      "question_hindi": "(2. 3) + 2/(3. 4) + 3(4. 5) +...is ...",
+      "question_english": "The series Σ 1/(n(n+1)) for n = 1 to ∞ converges to:",
+      "question_hindi": "श्रेणी Σ 1/(n(n+1)), n = 1 से ∞ तक, किसमें अभिसरित होती है?",
       "options_english": [
-        "म्दहन्ीुाहू",
-        "्ग्न्ीुाहू",
-        "देम्ग्त्त्aूो fग्हग्ूात्ब्",
-        "देम्ग्त्त्aूो ग्हfग्हग्ूात्ब्"
+        "1/2",
+        "1",
+        "2",
+        "The series diverges"
       ],
       "options_hindi": [
-        "म्दहन्ीुाहू",
-        "्ग्न्ीुाहू",
-        "देम्ग्त्त्aूो fग्हग्ूात्ब्",
-        "देम्ग्त्त्aूो ग्हfग्हग्ूात्ब्"
+        "1/2",
+        "1",
+        "2",
+        "श्रेणी अपसारी है"
       ],
       "correct_answer": "b",
-      "explanation_english": "S = 1 2 3 ... 2.3 3.4 4.5 + + + S = ( )( ) n 1 n n 1 n 2 ∞ = + + ∑ S = 1 1 n n 1 n 2   −   + +   ∑ S = 1 1 1 1 1 1 2 3 ... 2 3 3 4 4 5     − + − + − +         S = 1 1 1 1 ... 2 3 4 5 + + + + S = n 1 1 n 1 ∞ = + ∑ or S = n 2 1 n ∞ =∑ Harmonic series, thus diverges.",
-      "explanation_hindi": "S = 1 2 3 ... 2.3 3.4 4.5 + + + S = ( )( ) n 1 n n 1 n 2 ∞ = + + ∑ S = 1 1 n n 1 n 2   −   + +   ∑ S = 1 1 1 1 1 1 2 3 ... 2 3 3 4 4 5     − + − + − +         S = 1 1 1 1 ... 2 3 4 5 + + + + S = n 1 1 n 1 ∞ = + ∑ or S = n 2 1 n ∞ =∑ Harmonic series, thus diverges.",
+      "explanation_english": "1/(n(n+1)) = 1/n − 1/(n+1), so the partial sums telescope to 1 − 1/(N+1), which tends to 1.",
+      "explanation_hindi": "सही उत्तर (b) है। 1/(n(n+1)) = 1/n − 1/(n+1), अतः आंशिक योग 1 − 1/(N+1) बनता है, जो 1 की ओर जाता है।",
       "topic": "Mathematics",
       "subject": "Mathematics",
       "language": "bilingual",
@@ -4555,7 +4555,11 @@
             "TGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "1/(n(n+1)) = 1/n − 1/(n+1), so the partial sums telescope to 1 − 1/(N+1), which tends to 1..",
+        "Printed answer key: (B) 1"
+      ]
     },
     {
       "id": "tgt_mathematics_q578",
@@ -5271,23 +5275,23 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "If u and v are continuous on [a, b] and have equal finite derivatives in [a, b], then u – v is...",
-      "question_hindi": "If u and v are continuous on [a, b] and have equal finite derivatives in [a, b], then u – v is...",
+      "question_english": "If u and v are continuous on [a, b] and have equal finite derivatives in [a, b], then u − v is:",
+      "question_hindi": "यदि u और v, [a, b] पर संतत हैं और [a, b] में उनके परिमित अवकलज समान हैं, तो u − v होगा:",
       "options_english": [
-        "fग्हग्ूा",
-        "f",
-        "ु",
-        "म्दहेूaहू"
+        "A strictly increasing function",
+        "A strictly decreasing function",
+        "Unbounded",
+        "A constant function"
       ],
       "options_hindi": [
-        "fग्हग्ूा",
-        "g",
-        "ु",
-        "म्दहेूaहू"
+        "एक निरंतर वर्धमान फलन",
+        "एक निरंतर ह्रासमान फलन",
+        "अपरिबद्ध",
+        "एक अचर फलन"
       ],
       "correct_answer": "d",
-      "explanation_english": "If u and v are continuous functions on [a, b] and have equal derivatives that is u' = v' ⇒ u'(x) = v'(x) ∀x ∈ [a, b] then on considering the function w = u – v defined by w(x) = u(x) – v(x); ∀x ∈ [a, b] we get dw w ' u ' v' dx = = − ⇒ w' (x) = u'(x) – v'(x) ; ∀x ∈ [a, b] ( ) ( ) { } u' x v' x = ∵ So, w'(x) = 0 ; ∀x ∈ [a, b] Hence, w is a constant function.",
-      "explanation_hindi": "If u and v are continuous functions on [a, b] and have equal derivatives that is u' = v' ⇒ u'(x) = v'(x) ∀x ∈ [a, b] then on considering the function w = u – v defined by w(x) = u(x) – v(x); ∀x ∈ [a, b] we get dw w ' u ' v' dx = = − ⇒ w' (x) = u'(x) – v'(x) ; ∀x ∈ [a, b] ( ) ( ) { } u' x v' x = ∵ So, w'(x) = 0 ; ∀x ∈ [a, b] Hence, w is a constant function.",
+      "explanation_english": "If w = u − v has w' = 0 throughout [a, b], then by the mean value theorem w is constant.",
+      "explanation_hindi": "सही उत्तर (d) है। यदि w = u − v का अवकलज [a, b] में शून्य है, तो माध्यमान प्रमेय से w अचर है।",
       "topic": "Mathematics",
       "subject": "Mathematics",
       "language": "bilingual",
@@ -5322,7 +5326,11 @@
             "TGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "If w = u − v has w' = 0 throughout [a, b], then by the mean value theorem w is constant..",
+        "Printed answer key: (D) A constant function"
+      ]
     },
     {
       "id": "tgt_mathematics_q591",

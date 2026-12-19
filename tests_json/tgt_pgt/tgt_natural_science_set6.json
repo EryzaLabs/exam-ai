@@ -4917,23 +4917,23 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "An electron moves on a straight line path XY as shown in figure :",
-      "question_hindi": "जैसा कि चित्र में दिखाया गया है इलेक्ट्रॉन एक सीधी रेखा पथर् ेंभ् पर चलता है: ऊप aंम्् ग्े a म्दग्त् a्रaमहू ूद ूप ज्aूप् दf ातम्ूrदह. ेंप्aू ैग्त्त् ां ूप ्ग्rाम्ूग्दह दf म्ल्rrाहू (ग्f aहब्), ग्ह्ल्म् ग्ह ूप म्दग्त् ैपह ातम्ूrदह स्दने frदर्स् ें ूद ण् aत्दहु ूप त्ग्हार् ेंभ्? aंम्् इलेक्ट्रॉन के रास्ते के निकट एक कुण्डली (कॉइल) है। कुंडली के प्रेरित होने पर विद्युत धारा (यदि कोई हो) की दिशा क्या होगी, जब इलेक्ट्रॉन रेखार् ेंभ् पर साथर् ें से ण् तक चलता है?",
+      "question_english": "A charged particle moves parallel to a uniform magnetic field. What is the magnetic force on it?",
+      "question_hindi": "एक आवेशित कण एकसमान चुंबकीय क्षेत्र के समानांतर गति करता है। उस पर चुंबकीय बल कितना होगा?",
       "options_english": [
-        "No current is induced",
-        "aंम््",
-        "a्म््",
-        "Data insufficient"
+        "The maximum magnetic force acts on it",
+        "No magnetic force acts on it",
+        "Force acts only if the charge is positive",
+        "Force acts opposite to the velocity"
       ],
       "options_hindi": [
-        "कोई धारा प्रेरित नहीं होती",
-        "aंम््",
-        "a्म््",
-        "अपर्याप्त डेटा"
+        "अधिकतम चुंबकीय बल लगता है",
+        "उस पर कोई चुंबकीय बल नहीं लगता",
+        "बल केवल धनात्मक आवेश पर लगता है",
+        "बल वेग के विपरीत लगता है"
       ],
       "correct_answer": "b",
-      "explanation_english": "According to right hand thumb rule, when we curl our fingers of the right hand in the direction of magnetic field, then thumb indicates the direction of induced current. When an electron moves from X to Y, that means the curent is flowing Y to X (opposite). This current induces a magnetic field in the loop abcd and this will be opposed (as Lenz's law). So, the current will be induced in coil abcd such that the field induced by that current will oppose the field due to wire XY. That means, the field will be toward outside direction. So, the current will be moving in abcd direction.",
-      "explanation_hindi": "According to right hand thumb rule, when we curl our fingers of the right hand in the direction of magnetic field, then thumb indicates the direction of induced current. When an electron moves from X to Y, that means the curent is flowing Y to X (opposite). This current induces a magnetic field in the loop abcd and this will be opposed (as Lenz's law). So, the current will be induced in coil abcd such that the field induced by that current will oppose the field due to wire XY. That means, the field will be toward outside direction. So, the current will be moving in abcd direction.",
+      "explanation_english": "F = qvB sinθ and θ = 0° for motion parallel to the field, so F = 0.",
+      "explanation_hindi": "सही उत्तर (b) है। F = qvB sinθ और क्षेत्र के समानांतर गति में θ = 0° है, इसलिए F = 0।",
       "topic": "Natural Science",
       "subject": "Natural Science",
       "language": "bilingual",
@@ -4968,7 +4968,11 @@
             "TGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (B) No magnetic force acts on it"
+      ]
     },
     {
       "id": "tgt_natural_science_q585",

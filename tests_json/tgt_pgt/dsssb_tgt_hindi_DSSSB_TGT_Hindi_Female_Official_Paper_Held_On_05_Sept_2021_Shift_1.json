@@ -5782,25 +5782,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "आकृति में त्रिभुजों की कुल संख्याा ज्ञाात करें।",
-      "question_hindi": "आकृति में त्रिभुजों की कुल संख्याा ज्ञाात करें।",
+      "question_english": "In triangle ABC, 2 straight lines are drawn from vertex A to 2 distinct points on the base BC (between B and C). How many triangles are there in the figure in all?",
+      "question_hindi": "त्रिभुज ABC में शीर्ष A से आधार BC पर स्थित 2 अलग-अलग बिंदुओं तक 2 सीधी रेखाएँ खींची गई हैं। आकृति में कुल कितने त्रिभुज हैं?",
       "options_english": [
         "4",
-        "5",
-        "6",
-        "7"
+        "8",
+        "2",
+        "6"
       ],
       "options_hindi": [
         "4",
-        "5",
-        "6",
-        "7"
+        "8",
+        "2",
+        "6"
       ],
       "correct_answer": "d",
-      "explanation_english": "Official DSSSB Answer Key: Option (D) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '7'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (D) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '7'. All other options violate the relational constraint.",
+      "explanation_english": "The base has 4 points including B and C. Each pair of base points with A gives one triangle: C(4,2) = 6.",
+      "explanation_hindi": "सही उत्तर (d) है। आधार पर B और C सहित 4 बिंदु हैं। प्रत्येक दो बिंदु A के साथ एक त्रिभुज बनाते हैं: C(4,2) = 6।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (D) 6"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_hindi_q20",

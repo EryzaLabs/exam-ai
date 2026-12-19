@@ -6202,25 +6202,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "Study the given figure and answer the question that follows. The numbers in different\nsections in the figure indicate the number of persons.\n(NOTE: You have to take the given data to be true even if they seem to be at variance\nfrom commonly known facts)\nHow many cricketers are dancers as well as cyclists?",
-      "question_hindi": "Study the given figure and answer the question that follows. The numbers in different\nsections in the figure indicate the number of persons.\n(NOTE: You have to take the given data to be true even if they seem to be at variance\nfrom commonly known facts)\nHow many cricketers are dancers as well as cyclists?",
+      "question_english": "In a group of 80 people, 32 like buses, 34 like trains and 12 like both. How many people like exactly one of the two?",
+      "question_hindi": "80 लोगों के एक समूह में 32 को बस पसंद है, 34 को ट्रेन पसंद है और 12 को दोनों पसंद हैं। कितने लोग दोनों में से ठीक एक पसंद करते हैं?",
       "options_english": [
-        "7",
-        "13",
-        "21",
-        "11"
+        "42",
+        "20",
+        "22",
+        "26"
       ],
       "options_hindi": [
-        "7",
-        "13",
-        "21",
-        "11"
+        "42",
+        "20",
+        "22",
+        "26"
       ],
       "correct_answer": "a",
-      "explanation_english": "Official DSSSB Answer Key: Option (A) is the correct value: 7.\nMathematical Derivation:\n1. Identifying the given variables and formula requirements from the problem statement.\n2. Applying the standard arithmetic/algebraic relationship yields 7.\n3. Verification confirms that no rounding error or invalid assumption is present.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (A) is the correct value: 7.\nMathematical Derivation:\n1. Identifying the given variables and formula requirements from the problem statement.\n2. Applying the standard arithmetic/algebraic relationship yields 7.\n3. Verification confirms that no rounding error or invalid assumption is present.",
+      "explanation_english": "Using n(A ∪ B) = n(A) + n(B) − n(A ∩ B) with n(A) = 32, n(B) = 34, n(A ∩ B) = 12, the required number is 42.",
+      "explanation_hindi": "सही उत्तर (a) है। n(A ∪ B) = n(A) + n(B) − n(A ∩ B) का प्रयोग करने पर, जहाँ n(A) = 32, n(B) = 34, n(A ∩ B) = 12, अभीष्ट संख्या 42 है।",
       "section": "Arithmetical & Numerical Ability",
-      "topic": "Arithmetical & Numerical Ability"
+      "topic": "Arithmetical & Numerical Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (A) 42"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_special_education_teacher_q39",

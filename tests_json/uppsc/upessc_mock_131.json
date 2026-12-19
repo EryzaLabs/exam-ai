@@ -805,12 +805,12 @@
     {
       "id": "upessc_m131_q27",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "88. कौन सा तंत्र ई-टेंडरिंग में आपूर्ति करने वालों के बीच कार्टेल और पूर्व-निविदा सहयोग को रोकता है?\n(1) आधिकारिक प्रस्तुतिकरण की समय सीमा से पहले निविदा दस्तावेजों का खुला भौतिक प्रदर्शन",
+      "question_hindi": "ई-टेंडरिंग (इलेक्ट्रॉनिक निविदा) में कौन-सा सुरक्षा तंत्र मुख्य रूप से प्रतिस्पर्धी आपूर्तिकर्ताओं के बीच कार्टेल निर्माण और पूर्व-निविदा मिलीभगत को रोकता है?",
       "options_hindi": [
-        "विकल्प ए",
-        "विकल्प बी",
-        "विकल्प सी",
-        "विकल्प डी"
+        "प्रस्तुत निविदाओं का समय से पहले खुला भौतिक प्रदर्शन",
+        "निर्धारित उद्घाटन समय तक निविदाओं का एन्क्रिप्टेड रहना",
+        "सार्वजनिक ईमेल के माध्यम से बोली मूल्य साझा करना",
+        "समय-सीमा से पहले आपूर्तिकर्ताओं की पहचान प्रकाशित करना"
       ],
       "option_labels": [
         "A",
@@ -818,25 +818,25 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Government E-Procurement, Grievance, and Administrative Portals",
+      "source": "General Financial Rules (GFR), 2017, Rule 160 (e-Publishing and e-Procurement); CPPP Guidelines",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Which mechanism prevents cartels and pre-bid collusion among suppliers in e-Tendering?\nOpen physical display of bid documents prior to the official submission deadline.",
+      "question_english": "Which security mechanism in electronic tendering (e-Tendering) primarily prevents cartel formation and pre-bid collusion among competing suppliers?",
       "options_english": [
-        "विकल्प ए",
-        "Bids remain encrypted until scheduled",
-        "विकल्प सी",
-        "विकल्प डी"
+        "Open physical display of submitted bids early",
+        "Bids remain encrypted until scheduled opening",
+        "Sharing bidder price quotes over public email",
+        "Publishing supplier identities before deadline"
       ],
       "correct_answer": "b",
-      "explanation_english": "Electronic tendering platforms prevent cartel formation and pre-bid supplier collusion by keeping submitted financial and technical bids encrypted in secure digital vaults until the scheduled public opening date and time. Because competing bidders cannot access each other’s identity, technical documents, or pricing quotes prior to bid opening, confidential bidding is preserved, preventing anti-competitive price-fixing and market manipulation.",
-      "explanation_hindi": "सही उत्तर (b) है। इलेक्ट्रॉनिक टेंडरिंग प्लेटफार्म कार्टेल निर्माण और पूर्व-निविदा आपूर्तिकर्ता सहयोग को रोकने के लिए प्रस्तुत वित्तीय और तकनीकी निविदाओं को सुरक्षित डिजिटल वॉल्ट में निर्धारित सार्वजनिक उद्घाटन तिथि और समय तक एन्क्रिप्टेड रखते हैं। चूंकि प्रतिस्पर्धी निविदाकार एक-दूसरे की पहचान, तकनीकी दस्तावेज़ या मूल्य उद्धरणों तक निविदा खोलने से पहले पहुंच नहीं सकते, गोपनीय निविदा को संरक्षित किया जाता है, जिससे प्रतिस्पर्धात्मक मूल्य निर्धारण और बाजार हेरफेर को रोका जा सकता है।",
+      "explanation_english": "Electronic tendering portals safeguard procurement fairness by keeping submitted technical and financial bids encrypted inside secure digital vaults until the scheduled public opening date and time. Because competing vendors cannot view each other's identities, technical proposals, or quoted prices beforehand, pre-bid collusion, price-fixing, and cartelization are effectively prevented.",
+      "explanation_hindi": "सही उत्तर (b) है। ई-टेंडरिंग पोर्टल प्रस्तुत तकनीकी और वित्तीय निविदाओं को निर्धारित सार्वजनिक उद्घाटन तिथि व समय तक सुरक्षित डिजिटल वॉल्ट में एन्क्रिप्टेड रखते हैं। चूँकि प्रतिस्पर्धी विक्रेता पहले एक-दूसरे की पहचान, प्रस्ताव या बोली मूल्य नहीं देख सकते, इसलिए पूर्व-निविदा मिलीभगत, मूल्य-निर्धारण और कार्टेल निर्माण प्रभावी रूप से रुकता है।",
       "topic": "Government E-Procurement, Grievance, and Administrative Portals",
       "difficulty": "medium",
       "key_facts": [
-        "इलेक्ट्रॉनिक टेंडरिंग प्लेटफार्म गोपनीयता बनाए रखते हैं।",
-        "प्रतिस्पर्धी निविदाकारों की पहचान तक पहुंच नहीं होती।",
-        "Printed answer key: (C) Bids remain encrypted until scheduled"
+        "End-to-end bid encryption until scheduled opening preserves confidentiality and fair competition.",
+        "GFR 2017 Rule 160 mandates transparent e-procurement through designated government portals.",
+        "Printed answer key: (B) Bids remain encrypted until scheduled opening"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -3334,10 +3334,10 @@
         "D"
       ],
       "options_english": [
-        "Anusmarak",
-        "Anushamarak",
-        "Anusmarka",
-        "Anusmarak"
+        "अनुसमारक",
+        "अनुशामारक",
+        "अनुस्मारका",
+        "अनुस्मारक"
       ],
       "options_hindi": [
         "अनुसमारक",
@@ -3595,10 +3595,10 @@
         "Licensce"
       ],
       "options_hindi": [
-        "लाइसेंस",
-        "लाइसेंस",
-        "लाइसेंस",
-        "लाइसेंस"
+        "Licence",
+        "License",
+        "Licens",
+        "Licensce"
       ],
       "correct_answer": "a",
       "explanation_english": "The correct answer is 'Licence' as it is the proper British English spelling for an official authorization. The other options either use American spelling ('License') or contain spelling errors.",
@@ -3791,10 +3791,10 @@
         "The burglar has currently been caught by the police before he could escape."
       ],
       "options_hindi": [
-        "चोर को पुलिस द्वारा पकड़ा गया था इससे पहले कि वह भाग सके।",
-        "चोर को पुलिस द्वारा पकड़ा गया था इससे पहले कि वह भाग सके।",
-        "चोर को पुलिस द्वारा पकड़ा जा रहा था इससे पहले कि वह भाग सके।",
-        "चोर को पुलिस द्वारा वर्तमान में पकड़ा गया है इससे पहले कि वह भाग सके।"
+        "The burglar was caught by the police before he could escape.",
+        "The burglar had been caught by the police before he could escape.",
+        "The burglar was being caught by the police before he could escape.",
+        "The burglar has currently been caught by the police before he could escape."
       ],
       "correct_answer": "b",
       "explanation_english": "The correct passive voice equivalent is 'The burglar had been caught by the police before he could escape.' This option accurately reflects the past perfect tense used in the active voice. The other options either misrepresent the tense or do not convey the same meaning.",

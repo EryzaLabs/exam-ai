@@ -610,26 +610,26 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "A process is said to be 'spontaneous' at all temperature when",
-      "question_hindi": "सभी तापमानों में प्रक्रिया को ‘स्वाभाविक’ बताया जाता है, जब",
+      "question_english": "A process is said to be spontaneous at all temperatures when:",
+      "question_hindi": "एक प्रक्रिया को सभी तापमानों पर स्वतःप्रवर्तित (spontaneous) कहा जाता है, जब:",
       "options_english": [
-        "∆Η < 0 and ∆S > 0",
-        "∆Η > 0 and ∆S > 0",
-        "∆Η > 0 and ∆S < 0",
-        "∆Η < 0 and ∆S < 0"
+        "ΔH < 0 and ΔS > 0",
+        "ΔH > 0 and ΔS > 0",
+        "ΔH > 0 and ΔS < 0",
+        "ΔH < 0 and ΔS < 0"
       ],
       "options_hindi": [
-        "∆Η < 0 Deewj ∆S > 0",
-        "∆Η > 0 Deewj ∆S > 0",
-        "∆Η > 0 Deewj ∆S < 0",
-        "∆Η < 0 Deewj ∆S < 0"
+        "ΔH < 0 और ΔS > 0",
+        "ΔH > 0 और ΔS > 0",
+        "ΔH > 0 और ΔS < 0",
+        "ΔH < 0 और ΔS < 0"
       ],
       "correct_answer": "a",
-      "explanation_english": "A spontaneous process refers to a reaction that occur naturally on its own without any external intervention. For a process to be spontaneous at all temperatures, the change in enthalpy (∆H) should be negative indicating that the process releases heat or DSSSB PGT 157 YCT energy. The change in entropy (∆S) should be positive. This means that the system becomes more disorder and random. For a spontaneous reaction, the sign ∆G must be negative as it relates enthalpy, entropy and temperature. ∆G = ∆Η – T∆S When ∆H < 0 and ∆S > 0 ∆G = – x – y ∴ ∆G will be negative. ∵ The process will be spontaneous if ∆G is –ve Thus, the correct answer is option (c).",
-      "explanation_hindi": "A spontaneous process refers to a reaction that occur naturally on its own without any external intervention. For a process to be spontaneous at all temperatures, the change in enthalpy (∆H) should be negative indicating that the process releases heat or DSSSB PGT 157 YCT energy. The change in entropy (∆S) should be positive. This means that the system becomes more disorder and random. For a spontaneous reaction, the sign ∆G must be negative as it relates enthalpy, entropy and temperature. ∆G = ∆Η – T∆S When ∆H < 0 and ∆S > 0 ∆G = – x – y ∴ ∆G will be negative. ∵ The process will be spontaneous if ∆G is –ve Thus, the correct answer is option (c).",
+      "explanation_english": "A process is spontaneous when its Gibbs free energy change (ΔG) is negative. From the relation ΔG = ΔH - TΔS (where absolute temperature T > 0), ΔG is negative at all temperatures only when the enthalpy change is negative (ΔH < 0, exothermic) and the entropy change is positive (ΔS > 0, increase in disorder). Therefore, option (a) is correct.",
+      "explanation_hindi": "सही उत्तर (a) है। कोई प्रक्रिया तब स्वतःप्रवर्तित (spontaneous) होती है जब उसके गिब्स मुक्त ऊर्जा परिवर्तन (ΔG) का मान ऋणात्मक हो। समीकरण ΔG = ΔH - TΔS (जहाँ परम ताप T > 0) के अनुसार, सभी तापमानों पर ΔG ऋणात्मक तभी होगा जब एन्थैल्पी परिवर्तन ऋणात्मक (ΔH < 0, ऊष्माक्षेपी) तथा एन्ट्रॉपी परिवर्तन धनात्मक (ΔS > 0, अव्यवस्था में वृद्धि) हो।",
       "topic": "Chemistry",
       "subject": "Chemistry",
-      "language": "en",
+      "language": "bilingual",
       "en": {
         "value": "A process is said to be 'spontaneous' at all temperature when",
         "options": [
@@ -661,7 +661,13 @@
             "PGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "Gibbs-Helmholtz relation: ΔG = ΔH - TΔS; spontaneous if ΔG < 0.",
+        "Always spontaneous at all T when ΔH < 0 and ΔS > 0.",
+        "Printed answer key: (A) ΔH < 0 and ΔS > 0"
+      ],
+      "source": "NCERT Class XI Chemistry, Chapter 5 (Thermodynamics) — Gibbs Energy Change and Spontaneity"
     },
     {
       "id": "pgt_chemistry_q812",

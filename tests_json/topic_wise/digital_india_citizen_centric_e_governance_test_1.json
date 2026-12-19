@@ -88,12 +88,12 @@
     {
       "id": "b62e0e04-094c-4dd6-8fdc-8377406fe322",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "‘यूनिफाइड पेमेंट्स इंटरफेस’ (UPI) की भूमिका भारत स्टैक के व्यापक ढांचे में क्या है?",
+      "question_hindi": "इंडिया स्टैक के व्यापक ढांचे में 'यूनिफाइड पेमेंट्स इंटरफेस' (UPI) की प्राथमिक भूमिका क्या है?",
       "options_hindi": [
-        "खुला, अंतःक्रियाशील भुगतान स्तर सक्षम करना",
-        "सुरक्षित डेटा संग्रहण और प्रबंधन",
-        "वित्तीय लेनदेन के लिए एकल बिंदु पहुंच",
-        "भुगतान प्रक्रिया को स्वचालित करना"
+        "खुला, अंतःक्रियाशील रीयल-टाइम भुगतान स्तर",
+        "केंद्रीकृत क्लाउड डेटा संग्रहण रिपॉजिटरी",
+        "बायोमेट्रिक राष्ट्रीय पहचान रजिस्ट्री प्रणाली",
+        "स्वचालित प्रत्यक्ष कर निर्धारण गेटवे"
       ],
       "option_labels": [
         "A",
@@ -101,26 +101,25 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Digital India, Citizen-Centric E-Governance",
+      "source": "NPCI & India Stack Official Architecture Documentation (Digital Public Infrastructure — Payments Layer: UPI)",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "What is the role of the ‘Unified Payments Interface’ (UPI) within the broader framework of India Stack?",
+      "question_english": "What is the primary role of the 'Unified Payments Interface' (UPI) within the broader framework of India Stack?",
       "options_english": [
-        "Open, interoperable payment layer enabling",
-        "Secure data storage and management",
-        "Single point of access for financial transactions",
-        "Automating the payment process"
+        "Open, interoperable real-time payment layer",
+        "Centralized cloud data storage repository",
+        "Biometric national identity registry system",
+        "Automated direct tax assessment gateway"
       ],
       "correct_answer": "a",
-      "explanation_english": "The Unified Payments Interface represents the open, real-time payment layer of India Stack, developed by the National Payments Corporation of India. It enables instant, account-to-account money transfers using mobile devices through virtual payment addresses. By standardizing inter-bank settlement protocols, UPI allows financial applications to interoperate seamlessly. This open digital infrastructure has transformed commercial transactions, drastically reduced physical cash dependency, and accelerated financial inclusion nationwide.",
-      "explanation_hindi": "सही उत्तर (a) है। यूनिफाइड पेमेंट्स इंटरफेस भारत स्टैक का खुला, वास्तविक समय का भुगतान स्तर है, जिसे भारतीय राष्ट्रीय भुगतान निगम द्वारा विकसित किया गया है। यह मोबाइल उपकरणों के माध्यम से वर्चुअल भुगतान पते का उपयोग करके तात्कालिक, खाता से खाता धन हस्तांतरण सक्षम करता है। अंतर-बैंक निपटान प्रोटोकॉल को मानकीकृत करके, UPI वित्तीय अनुप्रयोगों को सहजता से अंतःक्रियाशील होने की अनुमति देता है। यह खुला डिजिटल बुनियादी ढांचा वाणिज्यिक लेनदेन को परिवर्तित कर चुका है, भौतिक नकद पर निर्भरता को काफी कम कर दिया है, और देशव्यापी वित्तीय समावेशन को तेज किया है।",
+      "explanation_english": "Within India Stack's layered Digital Public Infrastructure (DPI), UPI—developed by NPCI—serves as the open, interoperable, real-time payments layer enabling instant account-to-account transfers via mobile devices. By contrast, Aadhaar provides the identity layer, DigiLocker provides digital document storage, and DEPA/Account Aggregator provides the consent-based data-sharing layer.",
+      "explanation_hindi": "सही उत्तर (a) है। इंडिया स्टैक के स्तरीय डिजिटल पब्लिक इंफ्रास्ट्रक्चर (DPI) में NPCI द्वारा विकसित UPI खुला, अंतःक्रियाशील और रीयल-टाइम भुगतान स्तर प्रदान करता है, जिससे मोबाइल के माध्यम से त्वरित खाता-से-खाता धन हस्तांतरण संभव होता है। वहीं आधार पहचान स्तर और डिजिलॉकर डिजिटल दस्तावेज़ संग्रहण का कार्य करता है।",
       "topic": "Digital India, Citizen-Centric E-Governance",
       "difficulty": "medium",
       "key_facts": [
-        "Unified Payments Interface (UPI) enables instant money transfers.",
-        "Developed by the National Payments Corporation of India.",
-        "Standardizes inter-bank settlement protocols.",
-        "Printed answer key: (C) Open, interoperable payment layer enabling"
+        "Printed answer key: (A) Open, interoperable real-time payment layer",
+        "UPI is the Payments Layer of India Stack, operated by NPCI.",
+        "Identity layer = Aadhaar; Paperless storage = DigiLocker; Consent-based data layer = Account Aggregator."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

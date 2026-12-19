@@ -597,9 +597,9 @@
       "subject": "General Hindi",
       "topic": "Kriya",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Kriya",
-      "question_english": "To identify whether a verb is 'transitive' or 'intransitive', if asking 'what' or 'to whom' yields no possible or direct object/person, the verb is considered:",
-      "question_hindi": "क्रिया के 'सकर्मक' या 'अकर्मक' होने की पहचान हेतु 'क्या' या 'किसको' प्रश्न करने पर यदि उत्तर में कोई संभावित या प्रत्यक्ष वस्तु/व्यक्ति प्राप्त न हो, तो क्रिया मानी जाती है:",
+      "source": "Kamta Prasad Guru, Hindi Vyakaran (क्रिया: सकर्मक एवं अकर्मक भेद); Vasudev Nandan Prasad, Adhunik Hindi Vyakaran aur Rachna",
+      "question_english": "To identify whether a verb is transitive (सकर्मक) or intransitive (अकर्मक), if asking 'what' (क्या) or 'to whom' (किसको) yields no direct object/person, the verb is considered:",
+      "question_hindi": "क्रिया के 'सकर्मक' या 'अकर्मक' होने की पहचान हेतु 'क्या' या 'किसको' प्रश्न करने पर यदि उत्तर में कोई संभावित या प्रत्यक्ष वस्तु/व्यक्ति (कर्म) प्राप्त न हो, तो क्रिया मानी जाती है:",
       "option_labels": [
         "A",
         "B",
@@ -610,22 +610,23 @@
         "Intransitive",
         "Ditransitive",
         "Transitive",
-        "Transitive"
+        "Causative"
       ],
       "options_hindi": [
         "अकर्मक",
         "द्विकर्मक",
         "सकर्मक",
-        "सकर्मक"
+        "प्रेरणार्थक"
       ],
       "correct_answer": "a",
-      "explanation_english": "An intransitive verb is identified by asking questions like 'what', 'to whom', or 'by whom'. If these questions yield no direct or possible answer (object), the verb is considered intransitive. Conversely, if there is a direct or possible answer, the verb is transitive, as it indicates an action that transfers to an object.",
-      "explanation_hindi": "अकर्मक क्रिया की सकर्मकता या अकर्मकता की पहचान करने के लिए क्रिया पद के साथ 'क्या', 'किसको' या 'किसने' जैसे प्रश्न पूछे जाते हैं। यदि इन प्रश्नों का कोई प्रत्यक्ष या संभावित उत्तर (कर्म) प्राप्त होता है, तो क्रिया सकर्मक होती है। इसके विपरीत यदि इन प्रश्नों का कोई उत्तर प्राप्त नहीं होता, तो क्रिया अकर्मक मानी जाती है क्योंकि उसका फल कर्ता तक ही सीमित रहता है।",
+      "explanation_english": "Option (a) 'Intransitive' (अकर्मक) is correct. Asking 'what' (क्या) or 'to whom' (किसको) tests for an object. When no direct or implied object is obtained, the effect of the action remains confined to the subject, making the verb intransitive.",
+      "explanation_hindi": "सही उत्तर (a) है। क्रिया पद के साथ 'क्या' या 'किसको' प्रश्न पूछने पर यदि कोई प्रत्यक्ष या संभावित उत्तर (कर्म) प्राप्त हो, तो क्रिया सकर्मक होती है; यदि कोई कर्म प्राप्त न हो और क्रिया का फल कर्ता तक सीमित रहे, तो वह अकर्मक क्रिया कहलाती है।",
       "difficulty": "medium",
       "key_facts": [
-        "Intransitive verbs do not have a direct object.",
-        "Asking 'what' or 'to whom' helps identify verb types.",
-        "If no answer is found, the verb is intransitive."
+        "Intransitive (अकर्मक) verbs lack a direct object; action remains with the subject.",
+        "Transitive (सकर्मक) verbs answer 'क्या' (what) or 'किसको' (to whom).",
+        "Ditransitive (द्विकर्मक) verbs take two objects; causative (प्रेरणार्थक) verbs express causing someone else to act.",
+        "Printed answer key: (A) Intransitive (अकर्मक)"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T16:27:13Z"

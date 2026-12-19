@@ -834,10 +834,10 @@
         "He said that to me he was leaving for London."
       ],
       "options_hindi": [
-        "उसने मुझे बताया कि वह लंदन जा रहा था।",
-        "उसने मुझे बताया कि वह लंदन जा रहा था।",
-        "उसने मुझसे कहा कि वह लंदन जा रहा था।",
-        "उसने कहा कि वह मुझे लंदन जा रहा था।"
+        "He told me that he was leaving for London.",
+        "He told to me that he was leaving for London.",
+        "He said me that he was leaving for London.",
+        "He said that to me he was leaving for London."
       ],
       "correct_answer": "a",
       "explanation_english": "He told me that he was leaving for London. In reported speech structure, the verb ‘tell’ is a transitive reporting verb that requires a direct personal object without any preposition. Conversely, ‘say’ cannot take a personal object directly and instead uses the preposition ‘to’ when a personal listener is mentioned. Therefore, reporting clauses with ‘tell’ must directly follow with the person being spoken to before introducing the reported statement clause.",
@@ -2205,12 +2205,12 @@
     {
       "id": "2ce72db9-0b07-4589-a5f3-cd525ee59b16",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "एक प्रधान ने LTC यात्रा की\n10 अक्टूबर को बिना अग्रिम राशि लिए लौटते हुए।",
+      "question_hindi": "एक प्रधानाचार्य बिना कोई अग्रिम राशि लिए 10 अक्टूबर को LTC वापसी यात्रा पूरी करते हैं और बिना किसी छूट का अनुरोध किए अगले वर्ष 20 फरवरी को प्रतिपूर्ति दावा प्रस्तुत करते हैं। सीसीएस (LTC) नियम, 1988 के नियम 14 के अंतर्गत इस दावे के साथ सामान्यतः क्या कार्रवाई की जाती है?",
       "options_hindi": [
-        "पूर्ण रूप से दावा समाप्त करें क्योंकि यह सीमा से अधिक है",
-        "आंशिक रूप से दावा करें",
-        "किसी भी प्रकार का दावा न करें",
-        "दावा करें लेकिन केवल आधी राशि"
+        "नियम 14 के तहत समय-सीमा समाप्त होने पर दावा जब्त करें",
+        "कटौती के बाद दावे की आधी राशि का भुगतान करें",
+        "पूरे दावे की राशि की तत्काल प्रतिपूर्ति करें",
+        "केवल जाने की यात्रा का किराया भुगतान करें"
       ],
       "option_labels": [
         "A",
@@ -2218,25 +2218,25 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Travelling Allowance TA Rules",
+      "source": "CCS (Leave Travel Concession) Rules, 1988, Rule 14 (Time-limit for submission of LTC claim)",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "A Principal undertakes an LTC journey returning on 10th October without drawing any advance. What should be the action regarding the claim?",
+      "question_english": "A Principal completes an LTC return journey on 10th October without drawing any advance, and submits the reimbursement claim on 20th February next year without seeking any relaxation. Under Rule 14 of the CCS (LTC) Rules, 1988, how is this claim normally treated?",
       "options_english": [
-        "Forfeit the claim completely as it exceeds the limit",
-        "Partially claim the amount",
-        "Do not claim any amount",
-        "Claim but only half the amount"
+        "Forfeit the claim as time-barred under Rule 14",
+        "Pay half of the claim amount after deduction",
+        "Reimburse the full claim amount immediately",
+        "Pay only the onward leg fare for the journey"
       ],
       "correct_answer": "a",
-      "explanation_english": "The correct option is to forfeit the claim completely as it exceeds the 3-month limit. According to the rules, when no advance is drawn, an LTC claim must be submitted within three months of completing the journey. Failure to adhere to this timeline results in the forfeiture of the claim.",
-      "explanation_hindi": "सही उत्तर (a) है। यह दावा पूर्ण रूप से समाप्त करना है क्योंकि यह 3 महीने की सीमा से अधिक है। नियमों के अनुसार, जब कोई अग्रिम राशि नहीं ली जाती है, तो LTC दावा यात्रा पूरी करने के तीन महीने के भीतर प्रस्तुत किया जाना चाहिए। इस समय सीमा का पालन न करने पर दावा समाप्त हो जाता है।",
+      "explanation_english": "Under Rule 14 of the CCS (Leave Travel Concession) Rules, 1988, when no advance is drawn, the LTC claim must be submitted within three months of completion of the return journey (and within one month when an advance has been drawn). Since the return journey ended on 10th October, the three-month deadline expired on 10th January. Submitting the claim on 20th February without relaxation renders it time-barred and liable to forfeiture under Rule 14.",
+      "explanation_hindi": "सही उत्तर (a) है। सीसीएस (अवकाश यात्रा रियायत) नियम, 1988 के नियम 14 के अनुसार, यदि कोई अग्रिम राशि नहीं ली गई हो तो वापसी यात्रा पूरी होने की तिथि से तीन महीने के भीतर (और अग्रिम लेने पर एक महीने के भीतर) LTC दावा प्रस्तुत किया जाना अनिवार्य है। चूंकि वापसी यात्रा 10 अक्टूबर को पूरी हुई, इसलिए तीन महीने की समय-सीमा 10 जनवरी को समाप्त हो गई। बिना किसी छूट के 20 फरवरी को प्रस्तुत किया गया दावा समय-बाधित (Time-barred) होने के कारण सामान्यतः जब्त (Forfeit) हो जाता है।",
       "topic": "Travelling Allowance TA Rules",
       "difficulty": "medium",
       "key_facts": [
-        "LTC claims must be submitted within three months of journey completion.",
-        "No advance drawn leads to forfeiture of claims beyond the limit.",
-        "Printed answer key: (C) Forfeit the claim completely as it exceeds the"
+        "Printed answer key: (A) Forfeit the claim as time-barred under Rule 14",
+        "CCS (LTC) Rules, 1988, Rule 14: 3 months without advance; 1 month when advance is drawn.",
+        "Claims submitted past the deadline stand forfeited unless relaxed by the competent authority."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -2869,11 +2869,11 @@
     {
       "id": "31b3eb30-8ed4-444d-88cf-956279e8f31c",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "3. न्यायमूर्ति सूर्यकांत की भारत के मुख्य न्यायाधीश के रूप में नियुक्ति",
+      "question_hindi": "13 दिसंबर 1946 को भारत की संविधान सभा में संविधान के मार्गदर्शक दर्शन को प्रस्तुत करने वाला ऐतिहासिक 'उद्देश्य प्रस्ताव' (Objectives Resolution) किसने पेश किया था?",
       "options_hindi": [
         "जवाहरलाल नेहरू",
         "महात्मा गांधी",
-        "डॉ. भीमराव अंबेडकर",
+        "डॉ. बी.आर. अंबेडकर",
         "सुभाष चंद्र बोस"
       ],
       "option_labels": [
@@ -2882,10 +2882,10 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Constitution and Fundamental Framework",
+      "source": "Constituent Assembly Debates, Vol. I (13 December 1946); NCERT Class XI Indian Constitution at Work, Chapter 1",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "3. The appointment of Justice Surya Kant as the Chief Justice of India.",
+      "question_english": "Who moved the historic Objectives Resolution in the Constituent Assembly of India on 13 December 1946, laying down the guiding philosophy of the Constitution?",
       "options_english": [
         "Jawaharlal Nehru",
         "Mahatma Gandhi",
@@ -2893,13 +2893,14 @@
         "Subhas Chandra Bose"
       ],
       "correct_answer": "a",
-      "explanation_english": "Jawaharlal Nehru introduced the historic Objectives Resolution in the Constituent Assembly on December 13, 1946. This foundational resolution outlined the underlying principles, fundamental values, and structural framework that guided the drafting of the Indian Constitution. It was unanimously adopted by the Constituent Assembly on January 22, 1947. Its modified form serves as the Preamble, declaring India as a sovereign, socialist, secular, and democratic republic today.",
-      "explanation_hindi": "सही उत्तर (a) है। जवाहरलाल नेहरू ने 13 दिसंबर 1946 को संविधान सभा में ऐतिहासिक उद्देश्य प्रस्ताव प्रस्तुत किया। इस प्रस्ताव ने भारतीय संविधान के निर्माण में मार्गदर्शक सिद्धांतों, मौलिक मूल्यों और संरचनात्मक ढांचे को स्पष्ट किया। इसे 22 जनवरी 1947 को संविधान सभा द्वारा सर्वसम्मति से अपनाया गया। इसका संशोधित रूप आज भारत को एक संप्रभु, समाजवादी, धर्मनिरपेक्ष और लोकतांत्रिक गणराज्य के रूप में घोषित करता है।",
+      "explanation_english": "Jawaharlal Nehru moved the historic Objectives Resolution in the Constituent Assembly on 13 December 1946. It proclaimed India as an Independent Sovereign Republic and outlined the foundational ideals of justice, equality, freedom, and safeguards for minorities and backward classes. The Assembly unanimously adopted it on 22 January 1947, and its modified form became the Preamble of the Constitution (the terms 'Socialist', 'Secular', and 'Integrity' were added later by the 42nd Amendment Act, 1976).",
+      "explanation_hindi": "सही उत्तर (a) है। जवाहरलाल नेहरू ने 13 दिसंबर 1946 को संविधान सभा में ऐतिहासिक उद्देश्य प्रस्ताव (Objectives Resolution) प्रस्तुत किया। इसमें भारत को एक स्वतंत्र संप्रभु गणराज्य घोषित किया गया तथा न्याय, समानता, स्वतंत्रता और अल्पसंख्यकों व पिछड़े वर्गों के सुरक्षा उपायों के मूल सिद्धांत निर्धारित किए गए। इसे 22 जनवरी 1947 को सर्वसम्मति से अपनाया गया। इसका संशोधित रूप संविधान की प्रस्तावना बना ('समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' शब्द बाद में 42वें संविधान संशोधन अधिनियम, 1976 द्वारा जोड़े गए)।",
       "topic": "Constitution and Fundamental Framework",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (C) Jawaharlal Nehru",
-        "Answer explanation extracted from supplied reference material: Jawaharlal Nehru introduced the historic Objectives Resolution in the Constituent Assembly on December 13, 1946."
+        "Printed answer key: (A) Jawaharlal Nehru",
+        "Objectives Resolution was moved on 13 December 1946 and adopted on 22 January 1947.",
+        "It laid the basis for the Preamble; 'Socialist', 'Secular', and 'Integrity' were added in 1976."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

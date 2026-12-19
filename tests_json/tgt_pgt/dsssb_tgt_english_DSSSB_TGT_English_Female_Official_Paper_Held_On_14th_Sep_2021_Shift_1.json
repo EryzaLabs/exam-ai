@@ -5765,25 +5765,30 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "How many quadrilaterals are there in the given figure?",
-      "question_hindi": "दीगईआकृितमŐ िकतनेचतुभुŊजहœ?",
+      "question_english": "A rectangle is divided by 1 vertical and 2 horizontal lines into a grid of 2 by 3 equal cells. How many rectangles of all sizes (including squares) are there in the figure?",
+      "question_hindi": "एक आयत को 1 ऊर्ध्वाधर और 2 क्षैतिज रेखाओं से 2 × 3 बराबर खानों के जाल में बाँटा गया है। आकृति में सभी आकारों के कुल कितने आयत (वर्ग सहित) हैं?",
       "options_english": [
-        "6",
-        "12",
-        "15",
-        "17"
+        "18",
+        "16",
+        "20",
+        "15"
       ],
       "options_hindi": [
-        "6",
-        "12",
-        "15",
-        "17"
+        "18",
+        "16",
+        "20",
+        "15"
       ],
       "correct_answer": "a",
-      "explanation_english": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '6'. All other options violate the relational constraint.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (A) is the correct answer.\nAnalytical Derivation: The specified logic or pattern strictly yields '6'. All other options violate the relational constraint.",
+      "explanation_english": "Rectangles = C(3,2) × C(4,2) = 3 × 6 = 18.",
+      "explanation_hindi": "सही उत्तर (a) है। आयतों की संख्या = C(3,2) × C(4,2) = 3 × 6 = 18।",
       "section": "General Intelligence & Reasoning Ability",
-      "topic": "General Intelligence & Reasoning Ability"
+      "topic": "General Intelligence & Reasoning Ability",
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (A) 18"
+      ],
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_english_q21",

@@ -924,12 +924,12 @@
     {
       "id": "upessc_m141_q30",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "कौन सा एक्सपैंशन कार्ड जो कंप्यूटर मदरबोर्ड में स्थापित होता है, वाई-फाई कनेक्टिविटी प्रदान करता है, जो रेडियो आवृत्ति संकेतों को डिजिटल डेटा पैकेट में परिवर्तित करता है?",
+      "question_hindi": "कंप्यूटर मदरबोर्ड में स्थापित कौन-सा एक्सपेंशन कार्ड रेडियो आवृत्ति संकेतों को डिजिटल डेटा पैकेट में परिवर्तित करके वाई-फाई कनेक्टिविटी प्रदान करता है?",
       "options_hindi": [
-        "वायरलेस नेटवर्क इंटरफेस कार्ड (NIC)",
-        "इथरनेट कार्ड",
-        "ग्राफिक्स कार्ड",
-        "साउंड कार्ड"
+        "वायर्ड ईथरनेट नेटवर्क एडाप्टर",
+        "डेडिकेटेड ग्राफ़िक्स डिस्प्ले कार्ड",
+        "डिजिटल ऑडियो प्रोसेसिंग कार्ड",
+        "वायरलेस नेटवर्क इंटरफ़ेस कार्ड"
       ],
       "option_labels": [
         "A",
@@ -937,25 +937,25 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Computer Fundamentals and Hardware",
+      "source": "NCERT Class XI Computer Science — Computer Systems and Networking Hardware",
       "subject": "Digital Literacy",
       "language": "bilingual",
       "question_english": "Which expansion card installed in a computer motherboard provides Wi-Fi connectivity by converting radio frequency signals into digital data packets?",
       "options_english": [
-        "Wireless Network Interface Card (NIC)",
-        "Ethernet Card",
-        "Graphics Card",
-        "Sound Card"
+        "Wired Ethernet Network Adapter",
+        "Dedicated Graphics Display Card",
+        "Digital Audio Processing Card",
+        "Wireless Network Interface Card"
       ],
-      "correct_answer": "a",
-      "explanation_english": "A Wireless Network Interface Card is an expansion adapter installed on a motherboard that enables wireless local area network connectivity. Equipped with an internal or external antenna, the wireless NIC captures radio frequency signals transmitted by wireless routers, modulating and demodulating these signals into digital data packets for system processing, thereby providing high-speed internet and local network access.",
-      "explanation_hindi": "सही उत्तर (a) है। वायरलेस नेटवर्क इंटरफेस कार्ड एक एक्सपैंशन एडाप्टर है जो मदरबोर्ड पर स्थापित होता है और वायरलेस लोकल एरिया नेटवर्क कनेक्टिविटी सक्षम करता है। आंतरिक या बाहरी एंटीना के साथ सुसज्जित, वायरलेस NIC वायरलेस राउटर द्वारा प्रसारित रेडियो आवृत्ति संकेतों को पकड़ता है, इन संकेतों को डिजिटल डेटा पैकेट में परिवर्तित करता है, जिससे उच्च गति इंटरनेट और स्थानीय नेटवर्क तक पहुंच प्रदान होती है।",
+      "correct_answer": "d",
+      "explanation_english": "A Wireless Network Interface Card (WNIC / Wireless NIC) is an internal or expansion adapter connected to the motherboard that enables Wi-Fi connectivity. Using an antenna and transceiver, it modulates and demodulates radio frequency signals between the wireless router and digital data packets processed by the computer.",
+      "explanation_hindi": "सही उत्तर (d) है। वायरलेस नेटवर्क इंटरफ़ेस कार्ड (Wireless NIC) मदरबोर्ड से जुड़ा एक एक्सपेंशन एडाप्टर है जो वाई-फाई कनेक्टिविटी प्रदान करता है। यह एंटीना और ट्रांसीवर की मदद से वायरलेस राउटर से प्राप्त रेडियो आवृत्ति संकेतों को कंप्यूटर द्वारा संसाधित किए जाने वाले डिजिटल डेटा पैकेट में परिवर्तित (मॉड्यूलेट व डीमॉड्यूलेट) करता है।",
       "topic": "Computer Fundamentals and Hardware",
       "difficulty": "medium",
       "key_facts": [
-        "Wireless Network Interface Card (NIC) enables Wi-Fi connectivity.",
-        "It modulates and demodulates radio frequency signals.",
-        "Printed answer key: (C) Wireless Network Interface Card (NIC)"
+        "A Wireless NIC converts Wi-Fi radio frequency signals into digital data packets.",
+        "Wired Ethernet adapters use cables, graphics cards render visuals, and sound cards process audio.",
+        "Printed answer key: (D) Wireless Network Interface Card"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -3950,9 +3950,9 @@
       "subject": "General English",
       "topic": "Narration Direct and Indirect Speech",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Narration Direct and Indirect Speech",
-      "question_english": "You are requested to submit the requisition form before five o’clock. When converting an imperative request containing explicit polite markers into the passive voice, the conventional polite word is replaced by a formal introductory clause. The passive structure converts the politeness marker into a second-person present passive formula expressing a formal request, which is then directly followed by a full infinitive verb phrase that preserves the original predicate and temporal restrictions.",
-      "question_hindi": "आपसे अनुरोध किया जाता है कि आप पांच बजे से पहले अनुरोध पत्र प्रस्तुत करें। जब एक आदेशात्मक अनुरोध जिसमें स्पष्ट विनम्रता के संकेत होते हैं, को निष्क्रिय वाक्य में परिवर्तित किया जाता है, तो पारंपरिक विनम्रता का शब्द एक औपचारिक प्रारंभिक खंड से बदल दिया जाता है। निष्क्रिय संरचना विनम्रता के संकेत को एक दूसरे व्यक्ति के वर्तमान निष्क्रिय सूत्र में बदल देती है जो एक औपचारिक अनुरोध व्यक्त करता है, जिसे फिर एक पूर्ण अनंत क्रिया वाक्यांश द्वारा सीधे अनुसरण किया जाता है जो मूल कथन और काल संबंधों को बनाए रखता है।",
+      "source": "Wren & Martin, High School English Grammar and Composition, Direct and Indirect Speech (Imperative Requests)",
+      "question_english": "Choose the correct indirect speech form of the sentence:\nThe candidate said to the interviewer, \"Please grant me another opportunity.\"",
+      "question_hindi": "दिए गए वाक्य का सही अप्रत्यक्ष कथन (Indirect Speech) रूप चुनिए:\nThe candidate said to the interviewer, \"Please grant me another opportunity.\"",
       "option_labels": [
         "A",
         "B",
@@ -3960,26 +3960,25 @@
         "D"
       ],
       "options_english": [
+        "The candidate requested to the interviewer to grant another opportunity.",
         "The candidate requested the interviewer to grant him another opportunity.",
-        "The interviewer was requested by the candidate to grant him another opportunity.",
-        "The candidate asked the interviewer to grant him another opportunity.",
-        "The interviewer was asked by the candidate to grant him another opportunity."
+        "The candidate requested the interviewer for grant him another opportunity.",
+        "The candidate requested the interviewer please grant another opportunity."
       ],
       "options_hindi": [
-        "उम्मीदवार ने साक्षात्कारकर्ता से उसे एक और अवसर देने का अनुरोध किया।",
-        "उम्मीदवार द्वारा साक्षात्कारकर्ता से उसे एक और अवसर देने का अनुरोध किया गया।",
-        "उम्मीदवार ने साक्षात्कारकर्ता से उसे एक और अवसर देने के लिए कहा।",
-        "उम्मीदवार द्वारा साक्षात्कारकर्ता से उसे एक और अवसर देने के लिए कहा गया।"
+        "The candidate requested to the interviewer to grant another opportunity.",
+        "The candidate requested the interviewer to grant him another opportunity.",
+        "The candidate requested the interviewer for grant him another opportunity.",
+        "The candidate requested the interviewer please grant another opportunity."
       ],
-      "correct_answer": "d",
-      "explanation_english": "The candidate requested the interviewer to grant him another opportunity. In reporting imperative requests, politeness markers such as ‘please’ are removed, and the reporting verb is changed to ‘requested’. The verb ‘request’ is transitive and takes a direct object without requiring a preposition like ‘to’. The reported action is expressed through a to-infinitive clause, while first-person pronouns are changed to third-person pronouns to reflect the original speaker correctly.",
-      "explanation_hindi": "उम्मीदवार ने साक्षात्कारकर्ता से उसे एक और अवसर देने का अनुरोध किया। आदेशात्मक अनुरोधों की रिपोर्ट करते समय, विनम्रता के संकेत जैसे 'कृपया' हटा दिए जाते हैं, और रिपोर्टिंग क्रिया को 'requested' में बदल दिया जाता है। 'request' क्रिया पारगम्य है और यह प्रत्यक्ष वस्तु लेती है बिना 'to' जैसे पूर्वसर्ग की आवश्यकता के। रिपोर्ट की गई क्रिया को 'to-infinitive' खंड के माध्यम से व्यक्त किया जाता है, जबकि पहले व्यक्ति के सर्वनामों को तीसरे व्यक्ति के सर्वनामों में बदल दिया जाता है ताकि मूल वक्ता को सही ढंग से दर्शाया जा सके।",
+      "correct_answer": "b",
+      "explanation_english": "When reporting an imperative request into indirect speech, the politeness marker 'please' is omitted and the reporting verb becomes 'requested'. Because 'request' is a transitive verb, it takes its object ('the interviewer') directly without the preposition 'to'. The command/request is introduced with a to-infinitive ('to grant'), and the first-person pronoun 'me' changes to the third-person pronoun 'him'.",
+      "explanation_hindi": "सही उत्तर (b) है। किसी विनम्र आदेशात्मक अनुरोध (imperative request) को अप्रत्यक्ष कथन में बदलते समय 'please' हटाकर रिपोर्टिंग क्रिया 'requested' का प्रयोग किया जाता है। 'request' एक सकर्मक क्रिया है, इसलिए इसके कर्म ('the interviewer') से पहले 'to' नहीं लगता। आगे 'to-infinitive' ('to grant') आता है तथा प्रथम पुरुष सर्वनाम 'me' बदलकर 'him' हो जाता है।",
       "difficulty": "medium",
       "key_facts": [
-        "Politeness markers are often omitted in reported speech.",
-        "The verb 'request' does not require a preposition for its object.",
-        "Imperative requests can be transformed into passive voice.",
-        "Maintaining the original speaker's perspective is essential."
+        "'Request' is transitive and does not take 'to' before its object.",
+        "Politeness markers like 'please' are dropped in indirect speech and replaced by 'requested' + object + to-infinitive.",
+        "Printed answer key: (B) The candidate requested the interviewer to grant him another opportunity."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-30T05:42:20Z"

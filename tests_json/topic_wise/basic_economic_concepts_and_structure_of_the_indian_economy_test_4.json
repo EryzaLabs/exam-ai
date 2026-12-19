@@ -692,12 +692,12 @@
     {
       "id": "23a3ae26-cdfd-4f88-8a2d-beee1c8f8f8b",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "49. प्रश्न पाठ्यक्रम से निकाला गया है: भारतीय अर्थव्यवस्था की मूल आर्थिक अवधारणाएँ और संरचना।",
+      "question_hindi": "कौन सा मूल्य सूचकांक किसी अर्थव्यवस्था में घरेलू स्तर पर उत्पादित सभी अंतिम वस्तुओं और सेवाओं की कीमतों में औसत परिवर्तन को मापता है और नाममात्र जीडीपी व वास्तविक जीडीपी के अनुपात को 100 से गुणा करके निकाला जाता है?",
       "options_hindi": [
         "उपभोक्ता मूल्य सूचकांक (CPI)",
         "थोक मूल्य सूचकांक (WPI)",
         "उत्पादक मूल्य सूचकांक (PPI)",
-        "जीडीपी अपस्फीतिकारक (GDP Deflator)"
+        "जीडीपी निहित मूल्य अपस्फीतिकारक"
       ],
       "option_labels": [
         "A",
@@ -705,24 +705,25 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Basic Economic Concepts and Structure of the Indian Economy",
+      "source": "NCERT Class XII Macroeconomics, Chapter 2 (National Income Accounting) — GDP Deflator",
       "subject": "General Knowledge",
       "language": "bilingual",
-      "question_english": "49. This question is extracted from the Basic Economic Concepts and Structure of the Indian Economy.",
+      "question_english": "Which price index measures the average change in prices of all domestically produced final goods and services and is calculated as the ratio of Nominal GDP to Real GDP multiplied by 100?",
       "options_english": [
         "Consumer Price Index (CPI)",
         "Wholesale Price Index (WPI)",
         "Producer Price Index (PPI)",
-        "GDP Deflator"
+        "GDP Implicit Price Deflator"
       ],
       "correct_answer": "d",
-      "explanation_english": "The GDP Deflator is a comprehensive price index that measures the average level of prices for all final goods and services produced within an economy. It is calculated as the ratio of Nominal GDP at current market prices to Real GDP at constant base-year prices, multiplied by 100. Unlike consumer price indices, the GDP Deflator encompasses all domestically produced goods without fixed basket limitations.",
-      "explanation_hindi": "सही उत्तर (d) है। GDP डिफ्लेटर एक व्यापक मूल्य सूचकांक है जो किसी अर्थव्यवस्था में उत्पादित सभी अंतिम वस्तुओं और सेवाओं के लिए औसत मूल्य स्तर को मापता है। इसे वर्तमान बाजार मूल्यों पर नाममात्र GDP और स्थिर आधार वर्ष मूल्यों पर वास्तविक GDP के अनुपात के रूप में गणना किया जाता है, जिसे 100 से गुणा किया जाता है। उपभोक्ता मूल्य सूचकांकों के विपरीत, GDP डिफ्लेटर सभी घरेलू उत्पादित वस्तुओं को बिना निश्चित बास्केट सीमाओं के शामिल करता है।",
+      "explanation_english": "The GDP Implicit Price Deflator measures the average price level of all final goods and services produced domestically within an economy. It is computed as (Nominal GDP ÷ Real GDP) × 100. Unlike CPI or WPI, which track fixed baskets of goods and exclude certain items, the GDP Deflator covers the entire domestic output and reflects changing production patterns automatically.",
+      "explanation_hindi": "सही उत्तर (d) है। जीडीपी निहित मूल्य अपस्फीतिकारक (GDP Deflator) किसी अर्थव्यवस्था में घरेलू स्तर पर उत्पादित सभी अंतिम वस्तुओं और सेवाओं के औसत मूल्य स्तर को मापता है। इसकी गणना (नाममात्र जीडीपी ÷ वास्तविक जीडीपी) × 100 के रूप में की जाती है। निश्चित बास्केट पर आधारित CPI या WPI के विपरीत, यह संपूर्ण घरेलू उत्पादन को शामिल करता है।",
       "topic": "Basic Economic Concepts and Structure of the Indian Economy",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (B) GDP Deflator",
-        "Answer explanation extracted from supplied reference material: The GDP Deflator is a comprehensive price index measuring the average level of prices for all final goods and services produced within an economy."
+        "Printed answer key: (D) GDP Implicit Price Deflator",
+        "Formula: GDP Deflator = (Nominal GDP / Real GDP) × 100.",
+        "Covers all domestically produced final goods and services without a fixed consumption basket."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

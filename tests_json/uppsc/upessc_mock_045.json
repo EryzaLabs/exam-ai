@@ -3545,10 +3545,10 @@
         "D"
       ],
       "options_english": [
-        "I did not understand your words.",
-        "I did not understand your words.",
-        "I did not understand your words.",
-        "I was not able to understand your words."
+        "मेरे से आपकी बात समझ नहीं आई।",
+        "मुझे आपकी बात समझ में नहीं आई।",
+        "मुझको आपकी बात समझ ना आई।",
+        "मेरे द्वारा आपकी बात नहीं समझी गई।"
       ],
       "options_hindi": [
         "मेरे से आपकी बात समझ नहीं आई।",
@@ -4012,8 +4012,8 @@
       "topic": "Active and Passive Voice",
       "language": "bilingual",
       "source": "AI-generated from supplied reference material; Active and Passive Voice",
-      "question_english": "Statements A, C, and D are correct regarding subject-verb agreement. Statement A is correct as plural-form singular nouns like 'mathematics' take singular verbs. Statement C is correct because nouns like 'cattle' are singular in form but take plural verbs. Statement D is correct since collective nouns take singular or plural verbs depending on unified or individual action. Statement B is false because paired nouns take plural verbs unless preceded by 'a pair of'.",
-      "question_hindi": "वाक्य-क्रिया संधि के संबंध में कथन A, C और D सही हैं। कथन A सही है क्योंकि बहुवचन रूप के एकवचन संज्ञाएँ जैसे 'गणित' एकवचन क्रियाएँ लेती हैं। कथन C सही है क्योंकि 'पशुओं' जैसी संज्ञाएँ एकवचन रूप में होती हैं लेकिन बहुवचन क्रियाएँ लेती हैं। कथन D सही है क्योंकि सामूहिक संज्ञाएँ एकीकृत या व्यक्तिगत क्रिया के आधार पर एकवचन या बहुवचन क्रियाएँ लेती हैं। कथन B गलत है क्योंकि युग्मित संज्ञाएँ 'एक जोड़ी' से पहले नहीं आने पर बहुवचन क्रियाएँ लेती हैं।",
+      "question_english": "Which of the following statements about subject-verb agreement is correct?",
+      "question_hindi": "कर्ता-क्रिया सहमति (subject-verb agreement) के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
       "option_labels": [
         "A",
         "B",
@@ -4021,26 +4021,24 @@
         "D"
       ],
       "options_english": [
-        "Correct",
-        "Incorrect",
-        "Correct",
-        "Correct"
+        "Paired nouns like 'scissors' take singular verbs unless preceded by 'a pair of'.",
+        "Plural-form nouns like 'mathematics' take plural verbs.",
+        "Collective nouns can take a singular or plural verb depending on unified or individual action.",
+        "Nouns like 'cattle' always take singular verbs."
       ],
       "options_hindi": [
-        "सही",
-        "गलत",
-        "सही",
-        "सही"
+        "Paired nouns like 'scissors' take singular verbs unless preceded by 'a pair of'.",
+        "Plural-form nouns like 'mathematics' take plural verbs.",
+        "Collective nouns can take a singular or plural verb depending on unified or individual action.",
+        "Nouns like 'cattle' always take singular verbs."
       ],
       "correct_answer": "c",
-      "explanation_english": "The correct answer is C because it accurately describes the nature of nouns like 'cattle' which, despite being singular in form, take plural verbs. Statements A and D are also correct, but statement B is incorrect as it misrepresents the rule regarding paired nouns.",
-      "explanation_hindi": "सही उत्तर C है क्योंकि यह 'पशुओं' जैसी संज्ञाओं की प्रकृति को सही ढंग से वर्णित करता है, जो कि एकवचन रूप में होते हुए भी बहुवचन क्रियाएँ लेते हैं। कथन A और D भी सही हैं, लेकिन कथन B गलत है क्योंकि यह युग्मित संज्ञाओं के नियम को गलत तरीके से प्रस्तुत करता है।",
+      "explanation_english": "Collective nouns take a singular verb when the group acts as a unit and a plural verb when members act individually. 'Mathematics' takes a singular verb, 'cattle' takes a plural verb, and paired nouns take a plural verb unless preceded by 'a pair of'.",
+      "explanation_hindi": "सही उत्तर (c) है। सामूहिक संज्ञा एकीकृत क्रिया में एकवचन और व्यक्तिगत क्रिया में बहुवचन क्रिया लेती है। 'Mathematics' एकवचन क्रिया लेता है, 'cattle' बहुवचन क्रिया लेता है, और युग्म संज्ञाएँ 'a pair of' के बिना बहुवचन क्रिया लेती हैं।",
       "difficulty": "medium",
       "key_facts": [
-        "Plural-form singular nouns take singular verbs.",
-        "Nouns like 'cattle' are singular in form but take plural verbs.",
-        "Collective nouns can take singular or plural verbs based on context.",
-        "Paired nouns take plural verbs unless preceded by 'a pair of'."
+        "Collective nouns: singular for unity, plural for individual action.",
+        "Printed answer key: (C) Collective nouns can take a singular or plural verb depending on unified or individual action."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-30T05:41:30Z"

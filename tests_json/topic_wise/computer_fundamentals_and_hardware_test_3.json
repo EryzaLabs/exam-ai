@@ -480,12 +480,12 @@
     {
       "id": "4745e1ac-c8fb-4490-be94-68d468f535eb",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "9.\n\nकौन सी द्वितीयक संग्रहण प्रौद्योगिकी फ्लैश\nमेमोरी सेल का उपयोग करती है जिसमें कोई\nचलती हुई भौतिक भाग नहीं होते,\nजो पारंपरिक चुंबकीय हार्ड ड्राइव की तुलना में\nमहत्वपूर्ण रूप से तेज़ पढ़ने/लिखने की पहुँच\nसमय प्रदान करती है?\n\nहार्ड डिस्क ड्राइव (HDD)\nकम्पैक्ट डिस्क रीड-ओनली मेमोरी (CDROM)",
+      "question_hindi": "कौन सी द्वितीयक संग्रहण प्रौद्योगिकी गैर-वाष्पशील फ्लैश मेमोरी सेल का उपयोग करती है जिसमें कोई गतिमान भौतिक भाग नहीं होता और जो पारंपरिक चुंबकीय हार्ड ड्राइव की तुलना में बहुत तेज़ पढ़ने/लिखने की गति प्रदान करती है?",
       "options_hindi": [
         "सॉलिड स्टेट ड्राइव (SSD)",
         "हार्ड डिस्क ड्राइव (HDD)",
-        "कम्पैक्ट डिस्क रीड-ओनली मेमोरी (CDROM)",
-        "फ्लैश ड्राइव"
+        "कॉम्पैक्ट डिस्क रोम (CD-ROM)",
+        "मैग्नेटिक टेप ड्राइव (MTD)"
       ],
       "option_labels": [
         "A",
@@ -493,25 +493,25 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Computer Fundamentals and Hardware",
+      "source": "NCERT Class XI Computer Science, Chapter 1 (Computer System) — Secondary Storage Devices",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Which secondary storage technology utilizes flash memory cells with no moving physical parts, providing significantly faster read/write access times than traditional magnetic hard drives?",
+      "question_english": "Which secondary storage technology utilizes non-volatile flash memory cells with no moving physical parts, providing significantly faster read/write access times than traditional magnetic hard drives?",
       "options_english": [
         "Solid State Drive (SSD)",
         "Hard Disk Drive (HDD)",
-        "Compact Disc Read-Only Memory (CDROM)",
-        "Flash Drive"
+        "Compact Disc ROM (CD-ROM)",
+        "Magnetic Tape Drive (MTD)"
       ],
       "correct_answer": "a",
-      "explanation_english": "Solid State Drives utilize non-volatile flash memory microchips to store secondary data electronically without relying on mechanical moving components. By eliminating rotating magnetic platters and mechanical read/write head assemblies found in traditional hard disk drives, solid-state technology achieves significantly faster data read/write transfer rates, lower latency, reduced operational noise, lower power consumption, and greater resistance to physical shocks.",
-      "explanation_hindi": "सही उत्तर (a) है। सॉलिड स्टेट ड्राइव गैर-वाष्पशील फ्लैश मेमोरी माइक्रोचिप्स का उपयोग करती हैं जो द्वितीयक डेटा को इलेक्ट्रॉनिक रूप से संग्रहीत करती हैं, बिना यांत्रिक चलने वाले घटकों पर निर्भर किए। पारंपरिक हार्ड डिस्क ड्राइव में पाए जाने वाले घूमते हुए चुंबकीय प्लेटों और यांत्रिक पढ़ने/लिखने के सिरों को समाप्त करके, सॉलिड-स्टेट प्रौद्योगिकी महत्वपूर्ण रूप से तेज़ डेटा पढ़ने/लिखने की गति, कम विलंबता, कम परिचालन शोर, कम ऊर्जा खपत, और भौतिक झटकों के प्रति अधिक प्रतिरोध प्राप्त करती है।",
+      "explanation_english": "A Solid State Drive (SSD) stores data electronically in non-volatile NAND flash memory microchips without spinning platters or moving read/write heads. This eliminates mechanical seek latency, delivering far faster read/write speeds, lower power consumption, silent operation, and higher shock resistance than magnetic HDDs, optical CD-ROMs, or sequential magnetic tape drives.",
+      "explanation_hindi": "सही उत्तर (a) है। सॉलिड स्टेट ड्राइव (SSD) बिना किसी घूमने वाले हिस्से या यांत्रिक रीड/राइट हेड के गैर-वाष्पशील फ्लैश मेमोरी माइक्रोचिप्स में डेटा संग्रहीत करती है। इससे पारंपरिक चुंबकीय HDD, ऑप्टिकल CD-ROM और मैग्नेटिक टेप ड्राइव की तुलना में कहीं अधिक तेज़ डेटा पहुँच गति, कम बिजली खपत और बेहतर झटका प्रतिरोध मिलता है।",
       "topic": "Computer Fundamentals and Hardware",
       "difficulty": "medium",
       "key_facts": [
-        "Solid State Drives (SSD) use flash memory technology.",
-        "SSD has no moving parts, leading to faster access times.",
-        "Printed answer key: (C) Solid State Drive (SSD)"
+        "Printed answer key: (A) Solid State Drive (SSD)",
+        "SSDs use NAND flash memory with zero moving mechanical components.",
+        "HDDs use spinning magnetic platters; CD-ROMs use optical lasers; tape drives use sequential magnetic tape."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

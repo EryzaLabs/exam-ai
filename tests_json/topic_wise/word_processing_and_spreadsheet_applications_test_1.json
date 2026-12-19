@@ -362,12 +362,12 @@
     {
       "id": "c831d521-0241-4f44-8e19-81fc118877d3",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नीचे दो कथन दिए गए हैं: एक को असर्शन (A) के रूप में लेबल किया गया है और दूसरे को कारण (R) के रूप में लेबल किया गया है। \nअसर्शन (A): वर्ड प्रोसेसिंग दस्तावेज़ों में तालिकाएँ संरचित तालिका डेटा को साफ़ तरीके से प्रस्तुत करने के लिए उपयोग की जाती हैं। \nकारण (R): तालिकाओं में चित्र डालने से दस्तावेज़ का फॉर्मेटिंग स्थायी रूप से बाधित हो जाता है।",
+      "question_hindi": "नीचे दो कथन दिए गए हैं: एक को अभिकथन (A) और दूसरे को कारण (R) कहा गया है।\nअभिकथन (A): वर्ड प्रोसेसिंग दस्तावेज़ों में संरचित तालिकाबद्ध डेटा को स्पष्ट रूप से प्रस्तुत करने के लिए तालिकाओं का उपयोग किया जाता है।\nकारण (R): तालिकाओं में चित्र डालने से दस्तावेज़ की फ़ॉर्मेटिंग स्थायी रूप से बाधित हो जाती है।",
       "options_hindi": [
-        "A सही है लेकिन R गलत है।",
-        "A गलत है लेकिन R सही है।",
-        "दोनों A और R सही हैं और R, A का कारण है।",
-        "दोनों A और R सही हैं लेकिन R, A का कारण नहीं है।"
+        "A सही है, जबकि R गलत है।",
+        "A गलत है, जबकि R सही है।",
+        "दोनों सही हैं; R, A की सही व्याख्या है।",
+        "दोनों सही हैं; R, A की व्याख्या नहीं करता।"
       ],
       "option_labels": [
         "A",
@@ -375,24 +375,25 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; Word Processing and Spreadsheet Applications",
+      "source": "NCERT Class IX Information and Communication Technology (ICT) / LibreOffice Writer User Guide, Tables and Images",
       "subject": "Digital Literacy",
       "language": "bilingual",
-      "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). \nAssertion (A): Tables are used in word processing documents to present structured tabular data cleanly. \nReason (R): Inserting images into tables disrupts document formatting permanently.",
+      "question_english": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).\nAssertion (A): Tables are used in word processing documents to present structured tabular data cleanly.\nReason (R): Inserting images into tables disrupts document formatting permanently.",
       "options_english": [
-        "A is true but R is false.",
-        "A is false but R is true.",
-        "Both A and R are true and R is the reason for A.",
-        "Both A and R are true but R is not the reason for A."
+        "A is true, whereas R is false",
+        "A is false, whereas R is true",
+        "Both true; R rightly explains A",
+        "Both true; R fails to explain A"
       ],
       "correct_answer": "a",
-      "explanation_english": "Tables provide structured grid environments within word documents, ideal for organizing textual lists, numerical figures, and tabular comparisons clearly. While insertion of complex elements requires basic formatting, placing images inside table cells does not permanently disrupt document formatting. Modern word processors allow images to be scaled, aligned, and constrained within individual table cells seamlessly, enhancing document presentation without damaging overall structural integrity.",
-      "explanation_hindi": "सही उत्तर (a) है। तालिकाएँ वर्ड दस्तावेज़ों में संरचित ग्रिड वातावरण प्रदान करती हैं, जो पाठ सूची, संख्यात्मक आंकड़े और तालिका तुलना को स्पष्ट रूप से व्यवस्थित करने के लिए आदर्श हैं। जटिल तत्वों को डालने के लिए बुनियादी फॉर्मेटिंग की आवश्यकता होती है, लेकिन तालिका कोशिकाओं के अंदर चित्र डालने से दस्तावेज़ का फॉर्मेटिंग स्थायी रूप से बाधित नहीं होता है। आधुनिक वर्ड प्रोसेसर चित्रों को व्यक्तिगत तालिका कोशिकाओं के भीतर सहजता से स्केल, संरेखित और सीमित करने की अनुमति देते हैं, जिससे दस्तावेज़ की प्रस्तुति में सुधार होता है बिना समग्र संरचनात्मक अखंडता को नुकसान पहुँचाए।",
+      "explanation_english": "Assertion (A) is true because tables provide a structured grid in word processors for organizing text, numerical figures, and comparisons clearly. Reason (R) is false because inserting images inside table cells does not permanently disrupt formatting; modern word processors allow images to be resized, aligned, wrapped, and anchored cleanly within cells while preserving layout integrity.",
+      "explanation_hindi": "सही उत्तर (a) है। अभिकथन (A) सत्य है क्योंकि वर्ड प्रोसेसर में तालिकाएँ पाठ, संख्यात्मक आँकड़ों और तुलनाओं को स्पष्ट रूप से व्यवस्थित करने के लिए संरचित ग्रिड प्रदान करती हैं। कारण (R) असत्य है क्योंकि तालिका की कोशिकाओं (सेल्स) में चित्र डालने से फ़ॉर्मेटिंग स्थायी रूप से बाधित नहीं होती; आधुनिक वर्ड प्रोसेसर चित्रों को आकार बदलने, संरेखित करने और सेल के भीतर व्यवस्थित रखने की सुविधा देते हैं।",
       "topic": "Word Processing and Spreadsheet Applications",
       "difficulty": "medium",
       "key_facts": [
-        "Tables are essential for organizing data in word processing documents.",
-        "Printed answer key: (C) A is true but R is false."
+        "Tables organize textual and numerical data in structured rows and columns.",
+        "Images inside table cells can be resized, aligned, and anchored without permanently breaking layout.",
+        "Printed answer key: (A) A is true, whereas R is false"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"

@@ -6654,25 +6654,32 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "Study the given pie chart carefully and answer the question that follows. In a\npoll, people have to vote for either of the 5 Candidates which are A, B, C, D\nand E. The given pie chart shows the obtained results.\nWhich of the following candidates got the maximum number of votes?",
-      "question_hindi": "Study the given pie chart carefully and answer the question that follows. In a\npoll, people have to vote for either of the 5 Candidates which are A, B, C, D\nand E. The given pie chart shows the obtained results.\nWhich of the following candidates got the maximum number of votes?",
+      "question_english": "In a poll of 2,500 valid votes cast among five candidates A, B, C, D, and E, A received 22%, B received 16%, C received 26%, D received 20%, and E received the remaining percentage. By how many votes did the winning candidate defeat the runner-up?",
+      "question_hindi": "पाँच उम्मीदवारों A, B, C, D और E के बीच डाले गए 2,500 वैध मतों के एक मतदान में A को 22%, B को 16%, C को 26%, D को 20% और E को शेष प्रतिशत मत मिले। विजयी उम्मीदवार ने दूसरे स्थान के उम्मीदवार को कितने मतों से हराया?",
       "options_english": [
-        "B",
-        "A",
-        "D",
-        "C"
+        "150 votes",
+        "250 votes",
+        "125 votes",
+        "100 votes"
       ],
       "options_hindi": [
-        "B",
-        "A",
-        "D",
-        "C"
+        "150 मत",
+        "250 मत",
+        "125 मत",
+        "100 मत"
       ],
       "correct_answer": "d",
-      "explanation_english": "Official DSSSB Answer Key: Option (D) is the correct answer (C).\nMathematical Solution: Applying the standard formula and computational steps yields C.",
-      "explanation_hindi": "Official DSSSB Answer Key: Option (D) is the correct answer (C).\nMathematical Solution: Applying the standard formula and computational steps yields C.",
+      "explanation_english": "Total valid votes = 2,500. Candidate E received 100% - (22% + 16% + 26% + 20%) = 16%. Thus the winner is C with 26% (0.26 × 2,500 = 650 votes), and the runner-up is A with 22% (0.22 × 2,500 = 550 votes). The margin of victory is 650 - 550 = 100 votes (4% of 2,500).",
+      "explanation_hindi": "सही उत्तर (d) है। कुल वैध मत = 2,500। उम्मीदवार E को 100% - (22% + 16% + 26% + 20%) = 16% मत मिले। अतः विजेता C (26% = 650 मत) और उपविजेता A (22% = 550 मत) हैं। जीत का अंतर = 650 - 550 = 100 मत (2,500 का 4%)।",
       "section": "Arithmetical & Numerical Ability",
-      "topic": "Arithmetical & Numerical Ability"
+      "topic": "Arithmetical & Numerical Ability",
+      "key_facts": [
+        "Winner C = 26% (650 votes); runner-up A = 22% (550 votes); E = 16% (400 votes).",
+        "Margin = 4% of 2,500 = 100 votes.",
+        "Printed answer key: (D) 100 votes"
+      ],
+      "source": "Practice replacement — Arithmetical & Numerical Ability (Percentages, NCERT Class VIII Mathematics, Ch. 7)",
+      "language": "bilingual"
     },
     {
       "id": "dsssb_tgt_english_q49",

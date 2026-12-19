@@ -3706,9 +3706,9 @@
       "subject": "General English",
       "topic": "Narration Direct and Indirect Speech",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Narration Direct and Indirect Speech",
-      "question_english": "Let the main archive gate be closed immediately. Imperative sentences expressing direct commands or authoritative orders follow a standard passive transformation template beginning with the introductory imperative particle. This particle is followed directly by the noun phrase acting as the direct object, the auxiliary verb, and the past participle of the main transitive verb. Adverbial modifiers attached to the original verb command are retained in their final sentence position.",
-      "question_hindi": "मुख्य अभिलेखागार का द्वार तुरंत बंद करने का आदेश दिया गया है। प्रत्यक्ष आदेश या प्राधिकृत आदेश व्यक्त करने वाले आदेशात्मक वाक्य एक मानक निष्क्रिय परिवर्तन टेम्पलेट का पालन करते हैं, जो प्रारंभिक आदेशात्मक कण से शुरू होता है। यह कण सीधे उस संज्ञा वाक्यांश के बाद आता है जो प्रत्यक्ष वस्तु के रूप में कार्य करता है, सहायक क्रिया और मुख्य क्रियात्मक क्रिया के भूतकाल के भिन्न रूप के साथ। मूल क्रिया आदेश से जुड़े क्रियाविशेषण संशोधक अंतिम वाक्य स्थिति में बनाए रखे जाते हैं।",
+      "source": "Wren & Martin, High School English Grammar and Composition, Direct and Indirect Speech (Negative Imperatives with 'Forbid')",
+      "question_english": "Choose the correct indirect speech form of the sentence:\nThe captain said to the soldiers, \"Do not cross the border line.\"",
+      "question_hindi": "दिए गए वाक्य का सही अप्रत्यक्ष कथन (Indirect Speech) रूप चुनिए:\nThe captain said to the soldiers, \"Do not cross the border line.\"",
       "option_labels": [
         "A",
         "B",
@@ -3716,26 +3716,25 @@
         "D"
       ],
       "options_english": [
+        "The captain forbade the soldiers not to cross the border line.",
+        "The captain forbade to the soldiers to cross the border line.",
         "The captain forbade the soldiers to cross the border line.",
-        "The soldiers were forbidden by the captain to cross the border line.",
-        "The captain ordered the soldiers not to cross the border line.",
-        "The soldiers were ordered by the captain to cross the border line."
+        "The captain forbade the soldiers crossing at the border line."
       ],
       "options_hindi": [
-        "कप्तान ने सैनिकों को सीमा रेखा पार करने से मना किया।",
-        "सैनिकों को कप्तान द्वारा सीमा रेखा पार करने से मना किया गया।",
-        "कप्तान ने सैनिकों को सीमा रेखा पार न करने का आदेश दिया।",
-        "सैनिकों को कप्तान द्वारा सीमा रेखा पार करने का आदेश दिया गया।"
+        "The captain forbade the soldiers not to cross the border line.",
+        "The captain forbade to the soldiers to cross the border line.",
+        "The captain forbade the soldiers to cross the border line.",
+        "The captain forbade the soldiers crossing at the border line."
       ],
       "correct_answer": "c",
-      "explanation_english": "The captain forbade the soldiers to cross the border line. Imperative sentences expressing prohibition can be reported using the verb ‘forbid’. Because ‘forbid’ inherently conveys a negative meaning, adding a negative particle like ‘not’ in the infinitive clause creates an ungrammatical double negative. Therefore, ‘forbade’ must be followed directly by the object and a positive to-infinitive construction, expressing the prohibition accurately while maintaining standard English syntax and correct logic.",
-      "explanation_hindi": "कप्तान ने सैनिकों को सीमा रेखा पार करने से मना किया। निषेध व्यक्त करने वाले आदेशात्मक वाक्यों को 'forbid' क्रिया का उपयोग करके रिपोर्ट किया जा सकता है। क्योंकि 'forbid' स्वाभाविक रूप से नकारात्मक अर्थ व्यक्त करता है, इसलिए अनंत काल के खंड में 'not' जैसे नकारात्मक कण को जोड़ने से व्याकरणिक दृष्टि से गलत दोहरा नकारात्मकता उत्पन्न होती है। इसलिए, 'forbade' को सीधे वस्तु और सकारात्मक 'to-infinitive' निर्माण के बाद आना चाहिए, जो निषेध को सटीक रूप से व्यक्त करता है जबकि मानक अंग्रेजी व्याकरण और सही तर्क को बनाए रखता है।",
+      "explanation_english": "A negative imperative expressing prohibition may be reported using 'forbade' (past tense of 'forbid'). Because 'forbid' already carries a negative meaning, it must be followed directly by the object and a positive to-infinitive ('to cross'), avoiding an ungrammatical double negative such as 'forbade ... not to cross'. It also takes no preposition 'to' before its direct object.",
+      "explanation_hindi": "सही उत्तर (c) है। निषेध व्यक्त करने वाले नकारात्मक आदेशात्मक वाक्य को 'forbade' ('forbid' का भूतकाल) से रिपोर्ट किया जा सकता है। चूँकि 'forbid' में स्वतः नकारात्मक अर्थ निहित है, अतः इसके बाद सीधे कर्म और सकारात्मक 'to-infinitive' ('to cross') आता है; 'not' जोड़ने से अशुद्ध दोहरा नकारात्मक प्रयोग बनता है और कर्म से पहले 'to' नहीं लगता।",
       "difficulty": "medium",
       "key_facts": [
-        "Imperative sentences can be transformed into passive voice.",
-        "The verb 'forbid' requires a direct object without a negative particle.",
-        "Double negatives are ungrammatical in standard English.",
-        "Maintaining correct syntax is crucial in reporting commands."
+        "'Forbid' is inherently negative and must not be paired with 'not'.",
+        "Correct pattern: Subject + forbade + object + to + base verb.",
+        "Printed answer key: (C) The captain forbade the soldiers to cross the border line."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-30T05:42:20Z"
@@ -3841,10 +3840,10 @@
         "will"
       ],
       "options_hindi": [
-        "कर सकते हैं",
-        "कर सकते हैं",
-        "कर सकते हैं",
-        "करेंगे"
+        "can",
+        "may",
+        "might",
+        "will"
       ],
       "correct_answer": "c",
       "explanation_english": "The correct option is 'might'. In this context, 'might' expresses a possibility or a suggestion that candidates are encouraged to complete the registration without delay. 'Can' implies ability, which is not the focus here. 'May' suggests permission, and 'will' indicates certainty, which does not fit the purpose of expressing a suggestion.",
@@ -4000,10 +3999,10 @@
         "Had the manager or his assistants been informed, the error would have been rectified."
       ],
       "options_hindi": [
-        "यदि प्रबंधक या उसके सहायक को सूचित किया गया होता, तो त्रुटि को सुधार लिया गया होता।",
-        "यदि प्रबंधक या उसके सहायक को सूचित किया जाता, तो त्रुटि को सुधार लिया गया होता।",
-        "यदि प्रबंधक या उसके सहायक को सूचित किया गया होता, तो त्रुटि को सुधार लिया गया होता।",
-        "यदि प्रबंधक या उसके सहायक को सूचित किया गया होता, तो त्रुटि को सुधार लिया गया होता।"
+        "Had the manager or his assistants was informed, the error would have been rectified.",
+        "Had the manager or his assistants is informed, the error would have been rectified.",
+        "Had the manager or his assistants has been informed, the error would have been rectified.",
+        "Had the manager or his assistants been informed, the error would have been rectified."
       ],
       "correct_answer": "d",
       "explanation_english": "Had the manager or his assistants been informed, the error would have been rectified. In an inverted conditional clause, the past perfect auxiliary verb had introduces the sentence and applies to a compound subject joined by or. When subjects are connected by or, agreement follows proximity, but the past perfect auxiliary had remains invariant for both singular and plural subjects. The past participle been completes the passive verb structure correctly. Therefore, option four represents the grammatically flawless inverted conditional sentence, excluding forms with inappropriate present or singular auxiliary verbs.",

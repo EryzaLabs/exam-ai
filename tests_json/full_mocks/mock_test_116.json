@@ -470,10 +470,10 @@
         "D"
       ],
       "options_english": [
-        "Pratinayukti",
-        "Prattinayukti",
-        "Pratinayukti",
-        "Pratinayukti"
+        "प्रतीनियुक्ति",
+        "प्रत्तिनियुक्ति",
+        "प्रतिनियुक्ती",
+        "प्रतिनियुक्ति"
       ],
       "options_hindi": [
         "प्रतीनियुक्ति",
@@ -925,12 +925,12 @@
     {
       "id": "45c8646f-430d-4261-b882-088725ce10b5",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नीचे दो कथन दिए गए हैं, एक को\nAssertion (A) और दूसरे को Reason (R) के रूप में लेबल किया गया है।\n\nकक्षा के लिए मूल्यांकन उपकरण क्या हैं?",
+      "question_hindi": "नीचे दो कथन दिए गए हैं, एक अभिकथन (A) के रूप में और दूसरा कारण (R) के रूप में।\nअभिकथन (A): सीखने के लिए आकलन (Assessment for Learning) तब विद्यार्थियों की अभिप्रेरणा बढ़ाता है जब प्रतिपुष्टि रचनात्मक और क्रियान्वित करने योग्य हो।\nकारण (R): यह ध्यान संख्यात्मक असफलता अंकित करने से हटाकर सुधार का मार्गदर्शन करने पर केंद्रित करता है।",
       "options_hindi": [
-        "केवल I और II",
-        "केवल I, II और III",
-        "केवल II, III और IV",
-        "I, II, III और IV"
+        "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+        "A सत्य है, परंतु R असत्य है",
+        "A असत्य है, परंतु R सत्य है"
       ],
       "option_labels": [
         "A",
@@ -941,23 +941,21 @@
       "source": "AI-generated from supplied reference material; Assessment for Learning",
       "subject": "Pedagogy in Education",
       "language": "bilingual",
-      "question_english": "Given below are two statements, one labelled as\nAssertion (A) and the other as Reason (R).\n\nWhat are the assessment tools for a classroom?",
+      "question_english": "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).\nAssertion (A): Assessment for Learning improves student motivation when feedback is constructive and actionable.\nReason (R): It shifts the focus from marking numerical failure to guiding improvement.",
       "options_english": [
-        "I and II only",
-        "I, II and III only",
-        "II, III and IV only",
-        "I, II, III and IV"
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
       ],
       "correct_answer": "a",
-      "explanation_english": "The correct answer is that both Assertion (A) and Reason (R) are true, and R provides the correct explanation for A. Assessment for Learning enhances student motivation and self-esteem by shifting focus from numerical failure toward constructive, actionable steps for improvement. When feedback emphasizes individual growth, effort, and clear pathways to achieve success, learners feel empowered and capable. Recognizing progress over static ranking preserves self-esteem, rendering the provided reason a correct explanation for the assertion.",
-      "explanation_hindi": "सही उत्तर (a) है। दोनों A और R सत्य हैं और R A के लिए सही व्याख्या प्रदान करता है। सीखने के लिए मूल्यांकन छात्रों की प्रेरणा और आत्म-सम्मान को बढ़ाता है, क्योंकि यह संख्यात्मक विफलता से रचनात्मक, क्रियाशील सुधार के कदमों की ओर ध्यान केंद्रित करता है। जब फीडबैक व्यक्तिगत विकास, प्रयास और सफलता प्राप्त करने के स्पष्ट मार्गों पर जोर देता है, तो शिक्षार्थी सशक्त और सक्षम महसूस करते हैं। प्रगति को स्थिर रैंकिंग के बजाय पहचानना आत्म-सम्मान को बनाए रखता है, जिससे प्रदान की गई व्याख्या सही होती है।",
+      "explanation_english": "Both statements are true. Constructive, actionable feedback that guides improvement rather than only recording failure raises motivation, so R explains A.",
+      "explanation_hindi": "सही उत्तर (a) है। दोनों कथन सत्य हैं। रचनात्मक और क्रियान्वित करने योग्य प्रतिपुष्टि, जो केवल असफलता दर्ज करने के बजाय सुधार का मार्ग दिखाती है, अभिप्रेरणा बढ़ाती है, अतः R, A की सही व्याख्या है।",
       "topic": "Assessment for Learning",
       "difficulty": "medium",
       "key_facts": [
-        "Assessment for Learning enhances student motivation.",
-        "Printed answer key: (A) Both A and R are true and R is the correct.",
-        "Focus on constructive feedback rather than numerical grading.",
-        "Empowers learners by recognizing individual growth."
+        "Assessment for Learning uses constructive feedback.",
+        "Printed answer key: (A) Both A and R are true and R is the correct explanation of A"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -1193,7 +1191,7 @@
     {
       "id": "7761c50d-4460-4cee-bac8-3c234df5a929",
       "created_at": "2026-10-20T19:00:00.000+00:00",
-      "question_hindi": "सेवानिवृत्ति प्रपत्रों (retirement papers) को संसाधित करते समय, कार्यालयाध्यक्ष (Head of Office) यह पाते हैं कि सेवानिवृत्त होने वाले कर्मचारी पर सरकारी बकाया (जैसे वेतन का अधिक भुगतान या असमायोजित अग्रिम) लंबित है। सीसीएस (पेंशन) नियमों के अनुसार, इस बकाया राशि की वसूली किस प्रकार की जानी चाहिए?",
+      "question_hindi": "सेवानिवृत्ति प्रपत्रों को संसाधित करते समय कार्यालयाध्यक्ष (Head of Office) यह पाते हैं कि सेवानिवृत्त होने वाले कर्मचारी पर सरकारी बकाया (जैसे वेतन का अधिक भुगतान या असमायोजित अग्रिम) लंबित है। CCS (पेंशन) नियम, 2021 के अनुसार इस बकाया राशि की वसूली किस प्रकार की जानी चाहिए?",
       "options_hindi": [
         "यदि सेवानिवृत्ति के समय कुल बकाया राशि ₹50,000 से कम हो तो कार्यालयाध्यक्ष द्वारा इसे अनिवार्य रूप से माफ कर दिया जाना चाहिए।",
         "इनकी वसूली केवल पेंशन के महंगाई राहत (Dearness Relief) घटक से मासिक कटौती के माध्यम से ही की जा सकती है।",
@@ -1206,10 +1204,10 @@
         "C",
         "D"
       ],
-      "source": "AI-generated from supplied reference material; CCS Pension Rules, 2021 and NPS",
+      "source": "Central Civil Services (Pension) Rules, 2021, Rules 67, 68 & 69 (DoPPW, Government of India)",
       "subject": "UPSC Principal Paper",
       "language": "bilingual",
-      "question_english": "While processing retirement papers, a Head of Office (HOO) notices that the retiring official has outstanding government dues (such as an overpayment of pay or unadjusted advances). Under the CCS (Pension) Rules, how should these dues be recovered?",
+      "question_english": "While processing retirement papers, a Head of Office (HOO) notices that the retiring official has outstanding government dues (such as an overpayment of pay or unadjusted advances). Under the CCS (Pension) Rules, 2021, how should these dues be recovered?",
       "options_english": [
         "They must be fully waived by the Head of Office if the total outstanding amount is less than ₹50,000 at retirement.",
         "They can strictly only be recovered through monthly deductions from the Dearness Relief component of the pension.",
@@ -1217,13 +1215,15 @@
         "They can be assessed and recovered from the Retirement Gratuity without requiring the employee's explicit consent."
       ],
       "correct_answer": "d",
-      "explanation_english": "Under Rule 67 and Rule 69 of the Central Civil Services (Pension) Rules, 2021 (corresponding to Rules 71, 72, and 73 of the CCS (Pension) Rules, 1972):\n1. Recovery from Gratuity without Consent: It is the statutory duty of the Head of Office (HOO) to ascertain and assess all Government dues payable by a retiring government servant. Outstanding Government dues (including overpayment of pay and allowances, unadjusted advances like LTC/TA/computer advance, license fee or damages for government accommodation) can be assessed and recovered directly from the Retirement Gratuity / Death Gratuity without requiring the explicit consent of the government servant.\n2. Protection of Pension: In sharp contrast to gratuity, Government dues cannot be recovered from the monthly pension or Dearness Relief without the express written consent of the pensioner, unless a formal presidential order is issued following disciplinary or judicial proceedings under Rule 8.\n3. Timelines: The Head of Office must assess government dues at least two months prior to retirement and report them to the Accounts Officer so that the amount can be adjusted at the time of gratuity disbursement.",
-      "explanation_hindi": "केंद्रीय सिविल सेवा (पेंशन) नियम, 2021 के नियम 67 एवं नियम 69 [CCS (Pension) Rules, 1972 के नियम 71, 72 और 73 के अनुरूप] के तहत:\n1. बिना सहमति उपदान से वसूली: कार्यालयाध्यक्ष (Head of Office) का यह वैधानिक कर्तव्य है कि वह सेवानिवृत्त होने वाले कर्मचारी से देय सभी सरकारी बकाया (जैसे वेतन और भत्तों का अधिक भुगतान, असमायोजित अग्रिम, सरकारी आवास का लाइसेंस शुल्क या क्षतिपूर्ति शुल्क आदि) का निर्धारण करे। इन सरकारी बकायों को कर्मचारी की किसी स्पष्ट या पूर्व सहमति के बिना सीधे 'सेवानिवृत्ति उपदान' (Retirement Gratuity) से समायोजित और वसूल किया जा सकता है।\n2. पेंशन की सुरक्षा: उपदान के विपरीत, मासिक पेंशन या महंगाई राहत (Dearness Relief) से किसी सरकारी बकाया की वसूली पेंशनभोगी की स्पष्ट लिखित सहमति के बिना नहीं की जा सकती, जब तक कि नियम 8 के अधीन अनुशासनात्मक या न्यायिक कार्यवाही में राष्ट्रपति का औपचारिक आदेश न हो।\n3. समय-सीमा: कार्यालयाध्यक्ष को सेवानिवृत्ति से कम से कम 2 माह पूर्व बकायों का आकलन कर वेतन एवं लेखा कार्यालय (PAO) को सूचित करना होता है ताकि उपदान भुगतान के समय कटौती की जा सके।",
+      "explanation_english": "Under Rules 67 and 69 of the Central Civil Services (Pension) Rules, 2021 (superseding the 1972 Rules):\n1. Recovery from Gratuity without Consent: The Head of Office must ascertain and assess all Government dues (overpayment of pay and allowances, unadjusted advances, licence fee/damages for government accommodation under Rule 68, and other dues under Rule 69). Such dues may be adjusted and recovered directly from Retirement Gratuity without requiring the employee's explicit consent.\n2. Protection of Pension: By contrast, Government dues cannot be recovered from monthly pension or Dearness Relief without the pensioner's written consent, save under a formal Presidential order following Rule 8 proceedings.\n3. Timeline: Non-accommodation Government dues are assessed and reported to the Accounts Officer at least two months prior to retirement for adjustment before final gratuity disbursement.",
+      "explanation_hindi": "सही उत्तर (d) है। केंद्रीय सिविल सेवा (पेंशन) नियम, 2021 के नियम 67 एवं नियम 69 (जिन्होंने पूर्ववर्ती 1972 नियमों का स्थान लिया) के तहत:\n1. बिना सहमति उपदान से वसूली: कार्यालयाध्यक्ष (Head of Office) का दायित्व है कि वह सेवानिवृत्त होने वाले कर्मचारी पर देय सभी सरकारी बकाया (वेतन/भत्तों का अधिक भुगतान, असमायोजित अग्रिम, नियम 68 के तहत आवास शुल्क आदि) का आकलन करे। इन्हें कर्मचारी की स्पष्ट सहमति के बिना सीधे 'सेवानिवृत्ति उपदान' (Retirement Gratuity) से समायोजित एवं वसूल किया जा सकता है।\n2. पेंशन की सुरक्षा: उपदान के विपरीत, मासिक पेंशन या महंगाई राहत से सरकारी बकाया की वसूली पेंशनभोगी की लिखित सहमति के बिना नहीं की जा सकती, जब तक कि नियम 8 की कार्यवाही में राष्ट्रपति का औपचारिक आदेश न हो।\n3. समय-सीमा: आवास से भिन्न सरकारी बकायों का आकलन कर सेवानिवृत्ति से कम से कम दो माह पूर्व लेखा अधिकारी को सूचित किया जाता है।",
       "topic": "CCS Pension Rules, 2021 and NPS",
       "difficulty": "medium",
       "key_facts": [
-        "Printed answer key: (D) They can be assessed and recovered from the Retirement Gratuity without explicit consent.",
-        "Answer explanation extracted from supplied reference material: Under the Central Civil Services (Pension) Rules, outstanding government dues, such as overpayments of pay and allowances or unrecovered advances, can be assessed and recovered directly from the retiring employee’s Retirement Gratuity without requiring explicit consent, ensuring government accounts are settled prior to issuing final terminal payment receipts."
+        "Rules 67 & 69, CCS (Pension) Rules, 2021: dues may be adjusted from Retirement Gratuity without explicit consent.",
+        "Rule 68 deals specifically with dues pertaining to Government accommodation.",
+        "Monthly pension/DR cannot be deducted without written consent except under a Rule 8 Presidential order.",
+        "Printed answer key: (D) They can be assessed and recovered from the Retirement Gratuity without requiring the employee's explicit consent."
       ],
       "ai_processed": true,
       "processed_at": "2026-10-20T19:00:00.000+00:00"

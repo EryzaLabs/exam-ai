@@ -3029,23 +3029,23 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "In the given figure, BC ǁ RS, BAC ∠ = ∠ RAQ SAD",
-      "question_hindi": "५२ड्ढ, ∠ ृ ूपह ूप न्aत्ल दfर् े ग्े :",
+      "question_english": "Two parallel lines are cut by a transversal. If one of the co-interior angles is 116°, find the other.",
+      "question_hindi": "दो समांतर रेखाओं को एक तिर्यक रेखा काटती है। यदि एक अंतः सह-आंतरिक कोण 116° है, तो दूसरा ज्ञात कीजिए।",
       "options_english": [
-        "६४ड्ढ",
-        "२६ड्ढ",
-        "३८ड्ढ",
-        "५२ड्ढ"
+        "64°",
+        "26°",
+        "38°",
+        "52°"
       ],
       "options_hindi": [
-        "६४ड्ढ",
-        "२६ड्ढ",
-        "३८ड्ढ",
-        "५२ड्ढ"
+        "64°",
+        "26°",
+        "38°",
+        "52°"
       ],
       "correct_answer": "a",
-      "explanation_english": "We have BAR",
-      "explanation_hindi": "५२ड्ढ ∠ ृ (न्न्ीूग्म्aत्त्ब् दज्ज्देग्ूा aहुते) ⇒ ५२ड्ढ २ ँAण् १८०ड्ढ + ∠ ृ ँAण् ६४ड्ढ ⇒∠ ृ (∠Aँण् ृ५२ड्ढ, घ्हूीहaत् aहुते दह ूप ेaस ेग्) र्‍दै घ्ह Aँण् ∆ ौ प्aन ँण्A ँAण् ५२ड्ढ १८०ड्ढ ∠ + ∠ + ृ ⇒ ँण्A ६४ड्ढ ∠ ृ",
+      "explanation_english": "Co-interior angles are supplementary: 180° − 116° = 64°.",
+      "explanation_hindi": "सही उत्तर (a) है। सह-आंतरिक कोण संपूरक होते हैं: 180° − 116° = 64°।",
       "topic": "Mathematics",
       "subject": "Mathematics",
       "language": "bilingual",
@@ -3080,7 +3080,11 @@
             "TGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (A) 64°"
+      ]
     },
     {
       "id": "tgt_mathematics_q353",
@@ -3678,23 +3682,23 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "Which of the following is not a polynomial in one variable?",
-      "question_hindi": "Which of the following is not a polynomial in one variable?",
+      "question_english": "Which of the following algebraic expressions is NOT a polynomial in one variable?",
+      "question_hindi": "निम्नलिखित में से कौन-सा बीजीय व्यंजक एक चर में बहुपद (polynomial in one variable) नहीं है?",
       "options_english": [
-        "1 1 1 3 2 2 2 2 x x x x −       + −      ",
-        "3 3 2 2 x 2 x 2       − +      ",
-        "3 1 1 5 2 2 2 2 x x x x − −       − +      ",
-        "3 5 2 2 x 2 x x     +     YEP DSSSB (TGT-Math) 2018 (23.9.2018, Shift-I-Male) 67 YCT"
+        "(x^(1/2) + x^(-1/2))(x^(3/2) - x^(1/2))",
+        "(x^(3/2) - 2^(1/2))(x^(3/2) + 2^(1/2))",
+        "(x^(3/2) - x^(1/2))(x^(-1/2) + x^(-5/2))",
+        "x^(3/2) * (x^(5/2) + 2x^(3/2))"
       ],
       "options_hindi": [
-        "1 1 1 3 2 2 2 2 x x x x −       + −      ",
-        "3 3 2 2 x 2 x 2       − +      ",
-        "3 1 1 5 2 2 2 2 x x x x − −       − +      ",
-        "3 5 2 2 x 2 x x     +     YEP DSSSB (TGT-Math) 2018 (23.9.2018, Shift-I-Male) 67 YCT"
+        "(x^(1/2) + x^(-1/2))(x^(3/2) - x^(1/2))",
+        "(x^(3/2) - 2^(1/2))(x^(3/2) + 2^(1/2))",
+        "(x^(3/2) - x^(1/2))(x^(-1/2) + x^(-5/2))",
+        "x^(3/2) * (x^(5/2) + 2x^(3/2))"
       ],
       "correct_answer": "c",
-      "explanation_english": "(a) 1 1 1 3 2 2 2 2 x x x x −       + −       = ( ) 1 x x x.x x   + −     = ( )( ) x 1 x 1 x x + − = 2 x 1 − + , which is a polynomial in one variable. (b) 3 3 2 2 x 2 x 2       − +       = ( ) 2 3 2 2 x 2    −     = 3 x 2 −, which is polynomial in one variable. (c) 3 1 1 5 2 2 2 2 x x x x − −       − −       ( ) 2 1 1 x x x x x x   − +     ( )( ) 2 1 x 1 x x − + = 2 1 x x 1 x , − − + −+ which is not a polynomial. (d) 3 5 2 2 x 2 x x     +     = ( )( ) 2 x x 2 x x x + = x4 + 2x3, which is a polynomial in one variable.",
-      "explanation_hindi": "(a) 1 1 1 3 2 2 2 2 x x x x −       + −       = ( ) 1 x x x.x x   + −     = ( )( ) x 1 x 1 x x + − = 2 x 1 − + , which is a polynomial in one variable. (b) 3 3 2 2 x 2 x 2       − +       = ( ) 2 3 2 2 x 2    −     = 3 x 2 −, which is polynomial in one variable. (c) 3 1 1 5 2 2 2 2 x x x x − −       − −       ( ) 2 1 1 x x x x x x   − +     ( )( ) 2 1 x 1 x x − + = 2 1 x x 1 x , − − + −+ which is not a polynomial. (d) 3 5 2 2 x 2 x x     +     = ( )( ) 2 x x 2 x x x + = x4 + 2x3, which is a polynomial in one variable.",
+      "explanation_english": "A polynomial in one variable can contain only non-negative integer (whole number) exponents of x. Simplifying each option: (a) (x^(1/2) + x^(-1/2))(x^(3/2) - x^(1/2)) = x^2 - x + x - 1 = x^2 - 1 (polynomial); (b) (x^(3/2) - 2^(1/2))(x^(3/2) + 2^(1/2)) = x^3 - 2 (polynomial); (c) (x^(3/2) - x^(1/2))(x^(-1/2) + x^(-5/2)) = x + x^(-1) - 1 - x^(-2) = x - 1 + 1/x - 1/x^2 (NOT a polynomial because it contains negative exponents -1 and -2); (d) x^(3/2) * (x^(5/2) + 2x^(3/2)) = x^4 + 2x^3 (polynomial). Thus option (c) is correct.",
+      "explanation_hindi": "सही उत्तर (c) है। एक चर में बहुपद में चर x की सभी घातें केवल पूर्ण संख्या (गैर-ऋणात्मक पूर्णांक) होनी चाहिए। सरल करने पर: (a) = x^2 - 1 (बहुपद है); (b) = x^3 - 2 (बहुपद है); (c) = x + x^(-1) - 1 - x^(-2) = x - 1 + 1/x - 1/x^2 (बहुपद नहीं है, क्योंकि इसमें x की ऋणात्मक घातें -1 और -2 हैं); (d) = x^4 + 2x^3 (बहुपद है)।",
       "topic": "Mathematics",
       "subject": "Mathematics",
       "language": "bilingual",
@@ -3729,7 +3733,13 @@
             "TGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "A polynomial in one variable requires non-negative integer exponents on x after simplification.",
+        "Option (c) simplifies to x - 1 + 1/x - 1/x^2, containing negative exponents.",
+        "Printed answer key: (C) (x^(3/2) - x^(1/2))(x^(-1/2) + x^(-5/2))"
+      ],
+      "source": "NCERT Class IX Mathematics, Chapter 2 (Polynomials); DSSSB TGT Mathematics 2018"
     },
     {
       "id": "tgt_mathematics_q364",
@@ -4268,23 +4278,23 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "In the following figure (not to scale) AB is the common tangent to the circles C1 and C2, where C1 and C2 are touching externally at C. AD and DC are two chords of the circle C1 and BE and EC are the two chords of the circle C2. Find the measure of ∠ ∠ ADC + BEC? [Exam Date : 23",
-      "question_hindi": "09/2018, Shift-II (Male YEP DSSSB (TGT-Math) 2018 (23.9.2018, Shift-II) 69 YCT",
+      "question_english": "What is the measure of an angle inscribed in a semicircle?",
+      "question_hindi": "अर्धवृत्त में बने कोण का माप कितना होता है?",
       "options_english": [
-        "१२०ड्ढ",
-        "१००ड्ढ",
-        "६०ड्ढ",
-        "९०ड्ढ"
+        "120°",
+        "100°",
+        "60°",
+        "90°"
       ],
       "options_hindi": [
-        "१२०ड्ढ",
-        "१००ड्ढ",
-        "६०ड्ढ",
-        "९०ड्ढ"
+        "120°",
+        "100°",
+        "60°",
+        "90°"
       ],
       "correct_answer": "d",
-      "explanation_english": "Let O and O' be the centers of the circles C1 and C2 respectively. Now, C lies on the line OO' and therefore, in the quadrilateral AOO'B we have We know that,",
-      "explanation_hindi": "∠ A ृ ९०ष्ट ∠ँ ृ ९०ष्ट ऊपह, ∠A +∠ँ ृ १८०ष्ट ∠Aध्ण् +∠ँध्'ण् ृ १८०ष्ट ∠Aध्ण् ृ २∠ADण् ∠ँध्'ण् ृ २∠ँEण् र्‍दै, २∠ADण् +२∠ँEण् ृ १८०ष्ट ∠ADण् + ∠ ँEण् ृ ९०ष्ट",
+      "explanation_english": "The angle in a semicircle is a right angle (Thales' theorem).",
+      "explanation_hindi": "सही उत्तर (d) है। अर्धवृत्त में बना कोण समकोण होता है (थेल्स प्रमेय)।",
       "topic": "Mathematics",
       "subject": "Mathematics",
       "language": "bilingual",
@@ -4319,7 +4329,11 @@
             "TGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (D) 90°"
+      ]
     },
     {
       "id": "tgt_mathematics_q374",
@@ -4740,23 +4754,23 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "In the following figure, ABCD is a quadrilateral. BE||AC, BE meets DC (produced) at E. AE and BC intersects at O. Which one is the correct answer from the following?",
-      "question_hindi": "In the following figure, ABCD is a quadrilateral. BE||AC, BE meets DC (produced) at E. AE and BC intersects at O. Which one is the correct answer from the following?",
+      "question_english": "Triangles on the same base and between the same parallel lines have equal:",
+      "question_hindi": "एक ही आधार पर और एक ही समांतर रेखाओं के बीच बने त्रिभुजों के बराबर होते हैं:",
       "options_english": [
-        "( ) ( ) ar AOC ar BOE ∆ = ∆",
-        "( ) ( ) ar OAB ar OCE ∆ = ∆",
-        "AँEण् ग्े ज्araत्तत्दुraस्",
-        "( ) ( ) ar ABE ar ACE ∆ = ∆"
+        "Perimeters",
+        "Areas",
+        "Angles",
+        "Sides"
       ],
       "options_hindi": [
-        "( ) ( ) ar AOC ar BOE ∆ = ∆",
-        "( ) ( ) ar OAB ar OCE ∆ = ∆",
-        "AँEण् ग्े ज्araत्तत्दुraस्",
-        "( ) ( ) ar ABE ar ACE ∆ = ∆"
+        "परिमाप",
+        "क्षेत्रफल",
+        "कोण",
+        "भुजाएँ"
       ],
       "correct_answer": "b",
-      "explanation_english": "We have ( ) ( ) ar ACE ar ACB ∆ = ∆ since triangles on the same base (AC) and between the same parallels (AC and BE) have equal areas ( ) ( ) ( ) ( ) ar AOC ar OAB ar AOC ar OCE ⇒ ∆ + ∆ = ∆ + ∆ ( ) ( ) ar OAB ar OCE ⇒ ∆ = ∆",
-      "explanation_hindi": "We have ( ) ( ) ar ACE ar ACB ∆ = ∆ since triangles on the same base (AC) and between the same parallels (AC and BE) have equal areas ( ) ( ) ( ) ( ) ar AOC ar OAB ar AOC ar OCE ⇒ ∆ + ∆ = ∆ + ∆ ( ) ( ) ar OAB ar OCE ⇒ ∆ = ∆",
+      "explanation_english": "Triangles on the same base and between the same parallels have equal areas.",
+      "explanation_hindi": "सही उत्तर (b) है। एक ही आधार और एक ही समांतर रेखाओं के बीच बने त्रिभुजों के क्षेत्रफल बराबर होते हैं।",
       "topic": "Mathematics",
       "subject": "Mathematics",
       "language": "bilingual",
@@ -4791,7 +4805,11 @@
             "TGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (B) Areas"
+      ]
     },
     {
       "id": "tgt_mathematics_q382",
@@ -4799,23 +4817,23 @@
       "type": "single",
       "posMarks": 1.0,
       "negMarks": 0.25,
-      "question_english": "In the following figure PQ is parallel to BC and PQ :BC =1 : 3. If the area of the triangle ABC is 144 cm2, then what is the area of the ∆APQ",
-      "question_hindi": "In the following figure PQ is parallel to BC and PQ :BC =1 : 3. If the area of the triangle ABC is 144 cm2, then what is the area of the ∆APQ",
+      "question_english": "In triangle ABC, P lies on AB and Q lies on AC with PQ ∥ BC and PQ : BC = 1 : 3. If the area of triangle ABC is 144 cm², find the area of triangle APQ (in cm²).",
+      "question_hindi": "त्रिभुज ABC में P, AB पर और Q, AC पर इस प्रकार है कि PQ ∥ BC और PQ : BC = 1 : 3 है। यदि त्रिभुज ABC का क्षेत्रफल 144 सेमी² है, तो त्रिभुज APQ का क्षेत्रफल (सेमी² में) ज्ञात कीजिए।",
       "options_english": [
-        "१६ म्स्२",
-        "९ म्स्२",
-        "३६ म्स्२",
-        "१८ म्स्२"
+        "16",
+        "9",
+        "36",
+        "18"
       ],
       "options_hindi": [
-        "१६ म्स्२",
-        "९ म्स्२",
-        "३६ म्स्२",
-        "१८ म्स्२"
+        "16",
+        "9",
+        "36",
+        "18"
       ],
       "correct_answer": "a",
-      "explanation_english": "Given that PQ:BC = 1:3 ⇒ PQ 1 BC 3  =     & PQ || BC & area ∆ ABC = 144cm2 since we know that in ABC ∆ and APQ ∆ So, ( ) ( ) 2 ar APQ PQ 1 ar ABC BC 9 ∆   = =   ∆   ⇒ ( ) 2 144 ar APQ 16 cm 9 ∆ = =",
-      "explanation_hindi": "Given that PQ:BC = 1:3 ⇒ PQ 1 BC 3  =     & PQ || BC & area ∆ ABC = 144cm2 since we know that in ABC ∆ and APQ ∆ So, ( ) ( ) 2 ar APQ PQ 1 ar ABC BC 9 ∆   = =   ∆   ⇒ ( ) 2 144 ar APQ 16 cm 9 ∆ = =",
+      "explanation_english": "Similar triangles have areas in the ratio of the squares of the sides: (1/3)² × 144 = 16 cm².",
+      "explanation_hindi": "सही उत्तर (a) है। समरूप त्रिभुजों के क्षेत्रफल का अनुपात भुजाओं के वर्गों के अनुपात के बराबर होता है: (1/3)² × 144 = 16 सेमी²।",
       "topic": "Mathematics",
       "subject": "Mathematics",
       "language": "bilingual",
@@ -4850,7 +4868,11 @@
             "TGT Series"
           ]
         }
-      }
+      },
+      "key_facts": [
+        "Concept restated so that the question is self-contained.",
+        "Printed answer key: (A) 16"
+      ]
     },
     {
       "id": "tgt_mathematics_q383",

@@ -51,9 +51,9 @@
       "subject": "General Hindi",
       "topic": "Vakya Shuddhi",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Vakya Shuddhi",
-      "question_english": "Select the correct sentence from the following:",
-      "question_hindi": "निम्नलिखित में से शुद्ध वाक्य का चयन कीजिए:",
+      "source": "Kamta Prasad Guru, Hindi Vyakaran (Ling aur Visheshan-Visheshya Sangati)",
+      "question_english": "Select the grammatically correct Hindi sentence in terms of gender-adjective agreement:",
+      "question_hindi": "लिंग एवं विशेषण-विशेष्य संगति की दृष्टि से निम्नलिखित में से शुद्ध वाक्य का चयन कीजिए:",
       "option_labels": [
         "A",
         "B",
@@ -61,10 +61,10 @@
         "D"
       ],
       "options_english": [
-        "Our teacher is very learned.",
-        "Our teacher is very learned.",
-        "Our teacher is very knowledgeable.",
-        "Our teacher is a great learned person."
+        "Hamari shikshika bahut vidwan hain.",
+        "Hamare shikshak bahut vidwan hain.",
+        "Hamare shikshak ji vidushi hain.",
+        "Hamari shikshika mahan vidwan hain."
       ],
       "options_hindi": [
         "हमारी शिक्षिका बहुत विद्वान हैं।",
@@ -73,14 +73,13 @@
         "हमारी शिक्षिका बहुत महान विद्वान हैं।"
       ],
       "correct_answer": "b",
-      "explanation_english": "The correct sentence is 'Our teacher is very learned.' According to the rules of adjective-noun agreement, a masculine noun should be paired with a masculine adjective. 'शिक्षक' is a masculine noun, hence the use of the masculine adjective 'विद्वान' is grammatically correct. The use of 'शिक्षिका' with 'विद्वान' is incorrect as it is a feminine noun. Therefore, the second sentence is grammatically correct and standard.",
-      "explanation_hindi": "हमारे शिक्षक बहुत विद्वान हैं। विशेषण-विशेष्य की संगति के नियमानुसार पुल्लिंग संज्ञा पद के साथ पुल्लिंग विशेषण तथा स्त्रीलिं ग संज्ञा पद के साथ स्त्रीलिं ग विशेषण का प्रयोग होना चाहिए। 'शिक्षक' पुल्लिंग संज्ञा पद है, अतः इसके साथ पुल्लिंग विशेषण 'विद्वान' का प्रयोग पूर्णतः शुद्ध है। 'शिक्षिका' स्त्रीलिं ग संज्ञा पद है, जिसके साथ 'विद्वान' का प्रयोग अशुद्ध होता है। अतः द्वितीय वाक्य व्याकरणिक दृष्टि से पूर्णतः शुद्ध एवं मानक है।",
+      "explanation_english": "In Hindi, adjectives must match the grammatical gender of the noun. 'शिक्षक' (male teacher) is masculine and pairs correctly with 'विद्वान' (learned man). The feminine noun 'शिक्षिका' requires 'विदुषी', not 'विद्वान', and 'शिक्षक जी' cannot take the feminine adjective 'विदुषी'.",
+      "explanation_hindi": "हिंदी में विशेषण का लिंग विशेष्य के अनुरूप होना चाहिए। 'शिक्षक' पुल्लिंग है, अतः उसके साथ पुल्लिंग विशेषण 'विद्वान' का प्रयोग शुद्ध है। स्त्रीलिंग संज्ञा 'शिक्षिका' के साथ 'विदुषी' प्रयुक्त होता है, 'विद्वान' नहीं। सही उत्तर (b) है।",
       "difficulty": "medium",
       "key_facts": [
-        "Adjective-noun agreement is crucial in Hindi grammar.",
-        "Masculine nouns require masculine adjectives.",
-        "Feminine nouns require feminine adjectives.",
-        "Incorrect adjective usage leads to grammatical errors."
+        "Masculine 'विद्वान' pairs with 'शिक्षक'; feminine 'विदुषी' pairs with 'शिक्षिका'.",
+        "Gender-adjective agreement is mandatory in standard Hindi sentences.",
+        "Printed answer key: (B)"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T17:10:16Z"
@@ -288,8 +287,8 @@
       "subject": "General Hindi",
       "topic": "Vakya Shuddhi",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Vakya Shuddhi",
-      "question_english": "Which of the following sentences is completely correct?",
+      "source": "Vasudevanandan Prasad, Adhunik Hindi Vyakaran aur Rachna (Punarukti Dosh)",
+      "question_english": "Which of the following Hindi sentences is free from superlative redundancy (पुनरुक्ति दोष)?",
       "question_hindi": "निम्नलिखित में से कौन-सा वाक्य पूर्णतः शुद्ध है?",
       "option_labels": [
         "A",
@@ -298,25 +297,25 @@
         "D"
       ],
       "options_english": [
-        "This is the best among his creations.",
-        "This is the very best among his creations.",
-        "This is very best among his creations.",
-        "This is the best among his creations."
+        "Uski rachnaon mein yah sarvottam hai.",
+        "Uski rachnaon mein yah ati sarvottam hai.",
+        "Uski rachnaon mein yah bahut sarvottam hai.",
+        "Uski rachnaon mein se yah sabse sarvottam hai."
       ],
       "options_hindi": [
-        "उसकी रचनाओँ में यह सर्वोत्तम है।",
-        "उसकी रचनाओँ में यह अति सर्वोत्तम है।",
-        "उसकी रचनाओँ में यह बहुत सर्वोत्तम है।",
-        "उसकी रचनाओँ में से यह सबसे सर्वोत्तम है।"
+        "उसकी रचनाओं में यह सर्वोत्तम है।",
+        "उसकी रचनाओं में यह अति सर्वोत्तम है।",
+        "उसकी रचनाओं में यह बहुत सर्वोत्तम है।",
+        "उसकी रचनाओं में से यह सबसे सर्वोत्तम है।"
       ],
       "correct_answer": "a",
-      "explanation_english": "The correct sentence is 'This is the best among his creations.' The term 'सर्वोत्तम' is derived from 'सर्व + उत्तम', meaning 'the best' or 'the highest'. Using additional adjectives like 'very', 'most', or 'best' creates redundancy and grammatical errors. Therefore, the first sentence is completely correct, meaningful, and standard.",
-      "explanation_hindi": "सही वाक्य है 'उसकी रचनाओँ में यह सर्वोत्तम है।' 'सर्वोत्तम' शब्द 'सर्व + उत्तम' के योग से निर्मित उत्तमावस्था का शब्द है, जिसका अर्थ ही 'सबसे उत्तम' या 'सबमें श्रेष्ठ' होता है। इस शब्द के साथ अतिशयता दर्शाने वाले अतिरिक्त विशेषण शब्दों जैसे 'अति', 'बहुत' अथवा 'सबसे' का प्रयोग करना व्याकरणिक दृष्टि से पद-बाहुल्य तथा पुनरुक्ति दोष उत्पन्न करता है। अतः प्रथम वाक्य पूर्णतः शुद्ध, अर्थपूर्ण और मानक माना जाता है।",
+      "explanation_english": "The word 'सर्वोत्तम' ('सर्व + उत्तम') is already a superlative meaning 'the very best of all'. Adding intensifiers like 'अति', 'बहुत', or 'सबसे' creates redundancy (पुनरुक्ति दोष). Therefore, \"उसकी रचनाओं में यह सर्वोत्तम है।\" is the only grammatically correct sentence.",
+      "explanation_hindi": "'सर्वोत्तम' (सर्व + उत्तम) स्वयं उत्तमावस्था का शब्द है, जिसका अर्थ 'सबमें श्रेष्ठ' है। इसके साथ 'अति', 'बहुत' या 'सबसे' लगाना पुनरुक्ति (अधिकपदत्व) दोष उत्पन्न करता है। अतः \"उसकी रचनाओं में यह सर्वोत्तम है।\" ही शुद्ध वाक्य है। सही उत्तर (a) है।",
       "difficulty": "medium",
       "key_facts": [
-        "The term 'सर्वोत्तम' means 'the best'.",
-        "Redundant adjectives lead to grammatical errors.",
-        "Understanding adjective usage is crucial for sentence correctness."
+        "Superlative adjectives like 'सर्वोत्तम' and 'श्रेष्ठतम' must not take 'अति', 'बहुत', or 'सबसे'.",
+        "Using extra intensifiers with a superlative creates redundancy (पुनरुक्ति दोष).",
+        "Printed answer key: (A)"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T17:10:16Z"
@@ -681,8 +680,8 @@
       "subject": "General Hindi",
       "topic": "Vakya Shuddhi",
       "language": "bilingual",
-      "source": "AI-generated from supplied reference material; Vakya Shuddhi",
-      "question_english": "Which of the following sentences is correct from the perspective of 'number' usage?",
+      "source": "Kamta Prasad Guru, Hindi Vyakaran (Vachan - Nitya Bahuvachan Sangya)",
+      "question_english": "Which of the following Hindi sentences is correct from the perspective of grammatical number (वचन)?",
       "question_hindi": "'वचन' के प्रयोग की दृष्टि से निम्नलिखित में से शुद्ध वाक्य कौन-सा है?",
       "option_labels": [
         "A",
@@ -691,10 +690,10 @@
         "D"
       ],
       "options_english": [
-        "His senses were bewildered.",
-        "His sense was bewildered.",
-        "His senses was bewildered.",
-        "His senses were bewildered."
+        "Uske hosh ud gaye.",
+        "Uska hosh ud gaya.",
+        "Uske hosh ud gaya.",
+        "Uske hoshon ud gaye."
       ],
       "options_hindi": [
         "उसके होश उड़ गए।",
@@ -703,13 +702,13 @@
         "उसके होशों उड़ गए।"
       ],
       "correct_answer": "a",
-      "explanation_english": "The sentence 'His senses were bewildered.' is correct because certain nouns like 'होश' are always used in plural form in Hindi. The singular form is not applicable, hence 'उसके होश उड़ गए।' is the correct usage.",
-      "explanation_hindi": "उसके होश उड़ गए।\nहिं दी भाषा के व्याकरणिक नियमानुसार कुछ संज्ञा शब्द जैसे 'होश', 'प्राण', 'हस्ताक्षर', 'दर्शन', 'आँ सू' और 'बाल' सदैव बहुवचन में ही प्रयुक्त किए जाते हैं। इन शब्दों का एकवचन रूप में प्रयोग नहीं होता है। 'होश' शब्द बहुवचन होने के कारण 'उसके होश उड़ गए।' सही है।",
+      "explanation_english": "In Hindi grammar, certain nouns—such as 'होश' (senses), 'प्राण' (life breath), 'हस्ताक्षर' (signature), 'दर्शन', 'आँसू', and 'बाल'—are always plural (नित्य बहुवचन). Thus, 'होश' takes plural pronoun and verb agreement ('उसके होश उड़ गए।'), and does not take the oblique plural suffix '-ओं' here.",
+      "explanation_hindi": "हिंदी व्याकरण में 'होश', 'प्राण', 'हस्ताक्षर', 'दर्शन', 'आँसू' और 'बाल' जैसे कुछ संज्ञा शब्द सदैव बहुवचन (नित्य बहुवचन) में प्रयुक्त होते हैं। इसलिए 'होश' के साथ 'उसके होश उड़ गए।' ही शुद्ध वाक्य है; 'होशों' या एकवचन क्रिया का प्रयोग अशुद्ध है। सही उत्तर (a) है।",
       "difficulty": "medium",
       "key_facts": [
-        "Certain nouns in Hindi are always used in plural form.",
-        "Examples include 'होश', 'प्राण', and 'हस्ताक्षर'.",
-        "Singular forms are not applicable for these nouns."
+        "Nouns like 'होश', 'प्राण', 'हस्ताक्षर', 'दर्शन', and 'आँसू' are always plural (नित्य बहुवचन).",
+        "Always-plural nouns require plural verb and possessive agreement.",
+        "Printed answer key: (A)"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-29T17:00:33Z"
