@@ -62,16 +62,16 @@ exports.DAILY_NOTES_CATALOG = [
                 "id": "day2_notes_en",
                 "label": "Day 2 Study Notes (English PDF)",
                 "language": "English",
-                "filename": "day2_nep_stages_english.pdf",
-                "pages": 8,
+                "filename": "day2_nep_stages_notes_english.pdf",
+                "pages": 12,
                 "kind": "notes"
             },
             {
                 "id": "day2_notes_hi",
                 "label": "Day 2 Study Notes (Hindi PDF)",
                 "language": "Hindi",
-                "filename": "day2_nep_stages_hindi.pdf",
-                "pages": 8,
+                "filename": "day2_nep_stages_notes_hindi.pdf",
+                "pages": 12,
                 "kind": "notes"
             }
         ],
@@ -95,16 +95,16 @@ exports.DAILY_NOTES_CATALOG = [
                 "id": "day3_notes_en",
                 "label": "Day 3 Study Notes (English PDF)",
                 "language": "English",
-                "filename": "day3_nep_governance_english.pdf",
-                "pages": 8,
+                "filename": "day3_nep_governance_notes_english.pdf",
+                "pages": 12,
                 "kind": "notes"
             },
             {
                 "id": "day3_notes_hi",
                 "label": "Day 3 Study Notes (Hindi PDF)",
                 "language": "Hindi",
-                "filename": "day3_nep_governance_hindi.pdf",
-                "pages": 8,
+                "filename": "day3_nep_governance_notes_hindi.pdf",
+                "pages": 12,
                 "kind": "notes"
             }
         ],
@@ -128,16 +128,16 @@ exports.DAILY_NOTES_CATALOG = [
                 "id": "day4_notes_en",
                 "label": "Day 4 Study Notes (English PDF)",
                 "language": "English",
-                "filename": "day4_ccs_conduct_english.pdf",
-                "pages": 8,
+                "filename": "day4_ccs_conduct_notes_english.pdf",
+                "pages": 12,
                 "kind": "notes"
             },
             {
                 "id": "day4_notes_hi",
                 "label": "Day 4 Study Notes (Hindi PDF)",
                 "language": "Hindi",
-                "filename": "day4_ccs_conduct_hindi.pdf",
-                "pages": 8,
+                "filename": "day4_ccs_conduct_notes_hindi.pdf",
+                "pages": 12,
                 "kind": "notes"
             }
         ],
@@ -161,16 +161,16 @@ exports.DAILY_NOTES_CATALOG = [
                 "id": "day5_notes_en",
                 "label": "Day 5 Study Notes (English PDF)",
                 "language": "English",
-                "filename": "day5_ccs_cca_english.pdf",
-                "pages": 8,
+                "filename": "day5_ccs_cca_notes_english.pdf",
+                "pages": 12,
                 "kind": "notes"
             },
             {
                 "id": "day5_notes_hi",
                 "label": "Day 5 Study Notes (Hindi PDF)",
                 "language": "Hindi",
-                "filename": "day5_ccs_cca_hindi.pdf",
-                "pages": 8,
+                "filename": "day5_ccs_cca_notes_hindi.pdf",
+                "pages": 12,
                 "kind": "notes"
             }
         ],
