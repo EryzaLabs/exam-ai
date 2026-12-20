@@ -13,7 +13,7 @@
   "duration_minutes": 15,
   "total_questions": 12,
   "totalQuestions": 12,
-  "created_at": "2026-12-14T18:36:56.505398+00:00",
+  "created_at": "2026-12-20T18:37:03.112432+00:00",
   "questions": [
     {
       "id": 1,
@@ -21,9 +21,9 @@
       "question_hindi": "टीडीएस रिटर्न (फॉर्म 24Q) दाखिल करने के लिए निम्नलिखित तिमाही समय सीमाओं पर विचार करें:\nI. तिमाही 1 (अप्रैल-जून) - 31 जुलाई\nII. तिमाही 2 (जुलाई-सितंबर) - 31 अक्टूबर\nIII. तिमाही 3 (अक्टूबर-दिसंबर) - 31 जनवरी\nIV. तिमाही 4 (जनवरी-मार्च) - 30 अप्रैल\nउपरोक्त में से कौन सी समय सीमा वर्तमान आयकर नियमों के अनुसार गलत रूप से बताई गई है?",
       "options_hindi": [
         "तिमाही 1",
-        "तिमाही 2",
+        "तिमाही 4",
         "तिमाही 3",
-        "तिमाही 4"
+        "तिमाही 2"
       ],
       "option_labels": [
         "A",
@@ -37,18 +37,18 @@
       "question_english": "Consider the following quarterly deadlines for filing TDS returns (Form 24Q): I. Quarter 1 (April-June) - 31st July II. Quarter 2 (July-September) - 31st October III. Quarter 3 (October-December) - 31st January IV. Quarter 4 (January-March) - 30th April Which of the above deadlines is INCORRECTLY stated as per current Income Tax Rules?",
       "options_english": [
         "Quarter 1",
-        "Quarter 2",
+        "Quarter 4",
         "Quarter 3",
-        "Quarter 4"
+        "Quarter 2"
       ],
-      "correct_answer": "d",
+      "correct_answer": "b",
       "explanation_english": "The quarterly deadlines for filing TDS returns for the first three quarters ending June, September, and December are July thirty-first, October thirty-first, and January thirty-first, respectively. However, for Quarter 4 ending March thirty-first, the statutory due date is May thirty-first, making an April thirtieth deadline incorrect under Income Tax Rules.",
-      "explanation_hindi": "सही उत्तर (d) है। पहले तीन तिमाहियों के लिए टीडीएस रिटर्न दाखिल करने की समय सीमाएँ क्रमशः 31 जुलाई, 31 अक्टूबर और 31 जनवरी हैं। हालाँकि, मार्च अंत में समाप्त होने वाली चौथी तिमाही के लिए, वैधानिक समय सीमा 31 मई है, जिससे 30 अप्रैल की समय सीमा आयकर नियमों के तहत गलत हो जाती है।",
+      "explanation_hindi": "सही उत्तर (b) है। पहले तीन तिमाहियों के लिए टीडीएस रिटर्न दाखिल करने की समय सीमाएँ क्रमशः 31 जुलाई, 31 अक्टूबर और 31 जनवरी हैं। हालाँकि, मार्च अंत में समाप्त होने वाली चौथी तिमाही के लिए, वैधानिक समय सीमा 31 मई है, जिससे 30 अप्रैल की समय सीमा आयकर नियमों के तहत गलत हो जाती है।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "medium",
       "key_facts": [
         "TDS return deadlines are specified under Income Tax Rules.",
-        "Printed answer key: (d) Quarter 4"
+        "Printed answer key: (B) Quarter 4"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
@@ -95,12 +95,12 @@
     {
       "id": 3,
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "सरकारी कर्मचारियों से संबंधित निम्नलिखित कर छूटों पर विचार करें:\nI. मृत्यु-सह-सेवानिवृत्ति ग्रेच्युटी (DCRG) सरकारी कर्मचारियों के लिए पूर्णतः कर-मुक्त है।\nII. सेवानिवृत्ति के समय प्राप्त अवकाश नकदीकरण सरकारी कर्मचारियों के लिए पूर्णतः कर-मुक्त है।\nIII. पेंशन का संराशीकृत (commuted) मूल्य सरकारी कर्मचारियों के लिए पूर्णतः कर-मुक्त है।\nउपरोक्त में से कौन-से कथन सही हैं?",
+      "question_hindi": "जीएसटी ढांचे के संबंध में निम्नलिखित बयानों पर विचार करें:\nI. जीएसटी एक गंतव्य-आधारित उपभोग कर है। \nII. जीएसटी के तहत निर्माता और खुदरा विक्रेता के बीच इनपुट कर क्रेडिट श्रृंखला टूट जाती है। \nIII. IGST अंतर-राज्य आपूर्ति और आयात पर केंद्रीय सरकार द्वारा लगाया जाता है। \nIV. मानव उपभोग के लिए शराब पूरी तरह से जीएसटी ढांचे के तहत समाहित है। \nउपरोक्त में से कौन से बयान सही हैं?",
       "options_hindi": [
-        "केवल I और II",
-        "केवल II और III",
-        "I, II और III",
-        "केवल I और III"
+        "केवल II और IV",
+        "केवल I, II और III",
+        "केवल I और III",
+        "केवल I, III और IV"
       ],
       "option_labels": [
         "A",
@@ -108,32 +108,109 @@
         "C",
         "D"
       ],
-      "source": "Income-tax Act, 1961, Sections 10(10)(i), 10(10A)(i), and 10(10AA)(i) (retained under the Income-tax Act, 2025)",
+      "source": "AI-generated from supplied reference material; Income Tax and GST Basics for School Administration",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Consider the following exemptions relevant to government employees:\nI. Death-cum-retirement gratuity (DCRG) is fully exempt for government employees.\nII. Leave encashment received at the time of retirement is fully exempt for government employees.\nIII. Commuted value of pension is fully exempt for government employees.\nWhich of the statements given above are correct?",
+      "question_english": "Consider the following statements regarding the GST framework:\nI. GST is a destination-based consumption tax.\nII. The input tax credit chain is broken between the manufacturer and the retailer under GST.\nIII. IGST is levied by the Central Government on inter-state supplies and imports.\nIV. Alcohol for human consumption is completely subsumed under the GST framework.\nWhich of the statements given above are correct?",
       "options_english": [
-        "I and II only",
-        "II and III only",
-        "I, II, and III",
-        "I and III only"
+        "II and IV only",
+        "I, II, and III only",
+        "I and III only",
+        "I, III, and IV only"
       ],
       "correct_answer": "c",
-      "explanation_english": "All three statutory retirement benefits enjoy full income-tax exemption for Central and State Government employees under Sections 10(10)(i), 10(10AA)(i), and 10(10A)(i) of the Income-tax Act, 1961 (provisions retained for government employees under the Income-tax Act, 2025). Specifically, DCRG, leave encashment received on retirement, and commuted value of pension are all wholly exempt from income tax for government servants.",
-      "explanation_hindi": "सही उत्तर (c) है। आयकर अधिनियम, 1961 की धारा 10(10)(i), 10(10AA)(i) और 10(10A)(i) (जिनके प्रावधान आयकर अधिनियम, 2025 में सरकारी कर्मचारियों हेतु यथावत रखे गए हैं) के अंतर्गत केंद्र और राज्य सरकार के कर्मचारियों को प्राप्त ये तीनों वैधानिक सेवानिवृत्ति लाभ—मृत्यु-सह-सेवानिवृत्ति ग्रेच्युटी (DCRG), सेवानिवृत्ति पर अवकाश नकदीकरण और पेंशन का संराशीकृत मूल्य—पूर्णतः कर-मुक्त हैं।",
+      "explanation_english": "Goods and Services Tax is a destination-based consumption tax where Integrated GST is levied by the Central Government on inter-state transactions and imports. An uninterrupted input tax credit chain flows across supply chains. Alcoholic liquor for human consumption remains constitutionally excluded from the GST framework and is taxed under state levies.",
+      "explanation_hindi": "सही उत्तर (c) है। वस्तु एवं सेवा कर एक गंतव्य-आधारित उपभोग कर है जहाँ एकीकृत जीएसटी अंतर-राज्य लेन-देन और आयात पर केंद्रीय सरकार द्वारा लगाया जाता है। इनपुट कर क्रेडिट श्रृंखला आपूर्ति श्रृंखलाओं में निर्बाध रूप से प्रवाहित होती है। मानव उपभोग के लिए शराब जीएसटी ढांचे से संवैधानिक रूप से बाहर है और इसे राज्य करों के तहत कर लगाया जाता है।",
       "topic": "Income Tax and GST Basics for School Administration",
       "difficulty": "medium",
       "key_facts": [
-        "Income-tax Act, 1961 Sec. 10(10)(i): DCRG exemption for government employees.",
-        "Income-tax Act, 1961 Sec. 10(10AA)(i): Leave encashment exemption on retirement.",
-        "Income-tax Act, 1961 Sec. 10(10A)(i): Commuted pension exemption.",
-        "Printed answer key: (C) I, II, and III"
+        "GST is a destination-based consumption tax.",
+        "Printed answer key: (C) I and III only"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
       "id": 4,
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "3। \n\nएक वेतनभोगी व्यक्ति के लिए कराधान के मूल सिद्धांतों के संबंध में निम्नलिखित कथनों पर विचार करें:\nI. कुल आय को सकल कुल आय से अध्याय VI-A के तहत कटौतियों की अनुमति देने के बाद गणना की जाती है।\nII. आय को प्राप्ति के आधार पर या अधिग्रहण के आधार पर, जो भी पहले हो, कर लगाया जाता है।\nIII. यदि किसी व्यक्ति की अनुमानित कर देयता वर्ष के लिए ₹10,000 या उससे अधिक है, तो उसे अग्रिम कर का भुगतान करने के लिए उत्तरदायी है।\nउपरोक्त में से कौन से कथन सही हैं?",
+      "options_hindi": [
+        "केवल I और II",
+        "केवल II और III",
+        "केवल I और III",
+        "I, II और III"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; Income Tax and GST Basics for School Administration",
+      "subject": "Financial Administration and Office Procedure",
+      "language": "bilingual",
+      "question_english": "Consider the following statements regarding the basic concept of taxation for a salaried individual:\nI. Total Income is calculated after allowing deductions under Chapter VI-A from the Gross Total Income.\nII. Income is taxed on receipt basis or accrual basis, whichever is earlier.\nIII. An individual is liable to pay Advance Tax if their estimated tax liability for the year is ₹10,000 or more.\nWhich of the statements given above is/are correct?",
+      "options_english": [
+        "I and II only",
+        "II and III only",
+        "I and III only",
+        "I, II, and III"
+      ],
+      "correct_answer": "d",
+      "explanation_english": "Total income is determined after subtracting Chapter VI-A deductions from gross total income. Income under salaries is taxable on due or receipt basis, whichever occurs earlier. Furthermore, advance tax provisions mandate that any individual whose estimated tax liability equals or exceeds ten thousand rupees in a financial year must pay tax in advance.",
+      "explanation_hindi": "सही उत्तर (d) है। कुल आय को सकल कुल आय से अध्याय VI-A के तहत कटौतियों को घटाने के बाद निर्धारित किया जाता है। वेतन के अंतर्गत आय को देय या प्राप्ति के आधार पर कर लगाया जाता है, जो भी पहले हो। इसके अलावा, अग्रिम कर प्रावधानों के अनुसार, किसी भी व्यक्ति को जिसकी अनुमानित कर देयता वित्तीय वर्ष में दस हजार रुपये या उससे अधिक है, अग्रिम कर का भुगतान करना आवश्यक है।",
+      "topic": "Income Tax and GST Basics for School Administration",
+      "difficulty": "medium",
+      "key_facts": [
+        "Chapter VI-A allows for specific deductions from gross total income.",
+        "Advance tax is applicable if estimated tax liability is ₹10,000 or more.",
+        "Printed answer key: (d) I, II, and III"
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
+      "id": 5,
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "एक प्रधान द्वारा प्राप्त होने वाले आय के निम्नलिखित घटकों पर विचार करें:\nI. महंगाई भत्ता\nII. परिवहन भत्ता\nIII. कानूनी उत्तराधिकारी द्वारा प्राप्त पारिवारिक पेंशन\nIV. घर का किराया भत्ता\nउपरोक्त में से कौन से घटक “वेतन से आय” के तहत आंके जाते हैं?",
+      "options_hindi": [
+        "केवल I, II और IV",
+        "केवल I और IV",
+        "केवल II, III और IV",
+        "I, II, III और IV"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; Income Tax and GST Basics for School Administration",
+      "subject": "Financial Administration and Office Procedure",
+      "language": "bilingual",
+      "question_english": "Consider the following components of income a Principal might receive:\nI. Dearness Allowance\nII. Transport Allowance\nIII. Family Pension received by the legal heir\nIV. House Rent Allowance\nWhich of the components listed above are assessed under the head “Income from Salaries”?",
+      "options_english": [
+        "I, II, and IV only",
+        "I and IV only",
+        "II, III, and IV only",
+        "I, II, III, and IV"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "Dearness allowance, transport allowance, and house rent allowance are components paid by an employer to an active employee and are categorized under the head Salaries. Conversely, family pension received by a legal heir is paid after the employee’s death and is assessed under the head Income from Other Sources due to lack of employment.",
+      "explanation_hindi": "सही उत्तर (a) है। महंगाई भत्ता, परिवहन भत्ता, और घर का किराया भत्ता एक नियोक्ता द्वारा एक सक्रिय कर्मचारी को दिए जाने वाले घटक हैं और इन्हें वेतन के तहत वर्गीकृत किया जाता है। इसके विपरीत, कानूनी उत्तराधिकारी द्वारा प्राप्त पारिवारिक पेंशन कर्मचारी की मृत्यु के बाद दी जाती है और इसे रोजगार की कमी के कारण अन्य स्रोतों से आय के तहत आंका जाता है।",
+      "topic": "Income Tax and GST Basics for School Administration",
+      "difficulty": "medium",
+      "key_facts": [
+        "Section 15 of the Income Tax Act defines income from salaries.",
+        "Printed answer key: (A) I, II, and IV only",
+        "Family pension is assessed under Income from Other Sources.",
+        "Components like dearness allowance are taxable under salaries."
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
+      "id": 6,
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "जब एक नया\nगैर-उपभोग्य संपत्ति (जैसे, एक स्टील की अलमारी) स्कूल द्वारा खरीदी जाती है, तो क्रियाओं का क्रम व्यवस्थित करें:\nI. निरीक्षण अधिकारी द्वारा प्राप्ति और अच्छी स्थिति का प्रमाणन।\nII. संबंधित विभाग/शिक्षक को संपत्ति का वितरण।\nIII. गैर-उपभोग्य स्टॉक रजिस्टर में आइटम और इसकी लागत का प्रविष्टि।\nIV. आपूर्तिकर्ता द्वारा आइटम का वितरण।",
       "options_hindi": [
@@ -172,123 +249,7 @@
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
-      "id": 5,
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "जीएसटी ढांचे के संबंध में निम्नलिखित बयानों पर विचार करें:\nI. जीएसटी एक गंतव्य-आधारित उपभोग कर है। \nII. जीएसटी के तहत निर्माता और खुदरा विक्रेता के बीच इनपुट कर क्रेडिट श्रृंखला टूट जाती है। \nIII. IGST अंतर-राज्य आपूर्ति और आयात पर केंद्रीय सरकार द्वारा लगाया जाता है। \nIV. मानव उपभोग के लिए शराब पूरी तरह से जीएसटी ढांचे के तहत समाहित है। \nउपरोक्त में से कौन से बयान सही हैं?",
-      "options_hindi": [
-        "केवल I और III",
-        "केवल I, II और III",
-        "केवल II और IV",
-        "केवल I, III और IV"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Income Tax and GST Basics for School Administration",
-      "subject": "Financial Administration and Office Procedure",
-      "language": "bilingual",
-      "question_english": "Consider the following statements regarding the GST framework:\nI. GST is a destination-based consumption tax.\nII. The input tax credit chain is broken between the manufacturer and the retailer under GST.\nIII. IGST is levied by the Central Government on inter-state supplies and imports.\nIV. Alcohol for human consumption is completely subsumed under the GST framework.\nWhich of the statements given above are correct?",
-      "options_english": [
-        "I and III only",
-        "I, II, and III only",
-        "II and IV only",
-        "I, III, and IV only"
-      ],
-      "correct_answer": "a",
-      "explanation_english": "Goods and Services Tax is a destination-based consumption tax where Integrated GST is levied by the Central Government on inter-state transactions and imports. An uninterrupted input tax credit chain flows across supply chains. Alcoholic liquor for human consumption remains constitutionally excluded from the GST framework and is taxed under state levies.",
-      "explanation_hindi": "सही उत्तर (a) है। वस्तु एवं सेवा कर एक गंतव्य-आधारित उपभोग कर है जहाँ एकीकृत जीएसटी अंतर-राज्य लेन-देन और आयात पर केंद्रीय सरकार द्वारा लगाया जाता है। इनपुट कर क्रेडिट श्रृंखला आपूर्ति श्रृंखलाओं में निर्बाध रूप से प्रवाहित होती है। मानव उपभोग के लिए शराब जीएसटी ढांचे से संवैधानिक रूप से बाहर है और इसे राज्य करों के तहत कर लगाया जाता है।",
-      "topic": "Income Tax and GST Basics for School Administration",
-      "difficulty": "medium",
-      "key_facts": [
-        "GST is a destination-based consumption tax.",
-        "Printed answer key: (A) I and III only"
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
-      "id": 6,
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "एक संपत्ति रजिस्टर के रखरखाव के संबंध में निम्नलिखित बयानों पर विचार करें:\nI. एक निश्चित संपत्तियों का रजिस्टर फॉर्म GFR-22 में रखा जाना चाहिए।\nII. भूमि, भवन, संयंत्र और मशीनरी को निश्चित संपत्तियों के रूप में वर्गीकृत किया जाता है।\nIII. संपत्ति रजिस्टर में लागत, अधिग्रहण की तारीख और स्थान जैसी जानकारी की आवश्यकता होती है।\nIV. निश्चित संपत्तियों की किसी भी भौतिक सत्यापन की आवश्यकता नहीं होती।\nउपरोक्त में से कौन से बयान सही हैं?",
-      "options_hindi": [
-        "I, III और IV",
-        "I, II और III",
-        "II, III और IV",
-        "I, II, III और IV"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; General Financial Rules GFR 2017",
-      "subject": "Financial Administration and Office Procedure",
-      "language": "bilingual",
-      "question_english": "Consider the following statements regarding the maintenance of an Asset Register:\nI. A Register of Fixed Assets should be maintained in Form GFR-22.\nII. Land, buildings, plant, and machinery are classified as fixed assets.\nIII. The asset register requires details like cost, date of acquisition, and location.\nIV. Fixed assets do not require any physical verification.\nWhich of the statements given above are correct?",
-      "options_english": [
-        "I, III and IV",
-        "I, II and III",
-        "II, III and IV",
-        "I, II, III and IV"
-      ],
-      "correct_answer": "b",
-      "explanation_english": "Fixed assets including land, buildings, plant, and machinery must be recorded in Form GFR-22, capturing acquisition costs, purchase dates, and physical locations. Contrary to ignoring physical checks, financial rules explicitly mandate periodic physical verification of all fixed assets to ensure structural existence, prevent unauthorized removal, and reconcile physical inventory with account registers.",
-      "explanation_hindi": "सही उत्तर (b) है। निश्चित संपत्तियों जैसे भूमि, भवन, संयंत्र और मशीनरी को फॉर्म GFR-22 में दर्ज किया जाना चाहिए, जिसमें अधिग्रहण की लागत, खरीद की तारीखें और भौतिक स्थान शामिल हैं। भौतिक सत्यापन की अनदेखी करने के विपरीत, वित्तीय नियम सभी निश्चित संपत्तियों के लिए समय-समय पर भौतिक सत्यापन की स्पष्ट रूप से आवश्यकता करते हैं ताकि संरचनात्मक अस्तित्व सुनिश्चित किया जा सके, अनधिकृत निकासी को रोका जा सके, और भौतिक सूची को खाता रजिस्टरों के साथ मिलाया जा सके।",
-      "topic": "General Financial Rules GFR 2017",
-      "difficulty": "medium",
-      "key_facts": [
-        "Fixed assets must be recorded in Form GFR-22.",
-        "Periodic physical verification of fixed assets is mandatory.",
-        "Printed answer key: (B) I, II and III"
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
       "id": 7,
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "3। \n\nएक वेतनभोगी व्यक्ति के लिए कराधान के मूल सिद्धांतों के संबंध में निम्नलिखित कथनों पर विचार करें:\nI. कुल आय को सकल कुल आय से अध्याय VI-A के तहत कटौतियों की अनुमति देने के बाद गणना की जाती है।\nII. आय को प्राप्ति के आधार पर या अधिग्रहण के आधार पर, जो भी पहले हो, कर लगाया जाता है।\nIII. यदि किसी व्यक्ति की अनुमानित कर देयता वर्ष के लिए ₹10,000 या उससे अधिक है, तो उसे अग्रिम कर का भुगतान करने के लिए उत्तरदायी है।\nउपरोक्त में से कौन से कथन सही हैं?",
-      "options_hindi": [
-        "केवल I और II",
-        "केवल II और III",
-        "I, II और III",
-        "केवल I और III"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Income Tax and GST Basics for School Administration",
-      "subject": "Financial Administration and Office Procedure",
-      "language": "bilingual",
-      "question_english": "Consider the following statements regarding the basic concept of taxation for a salaried individual:\nI. Total Income is calculated after allowing deductions under Chapter VI-A from the Gross Total Income.\nII. Income is taxed on receipt basis or accrual basis, whichever is earlier.\nIII. An individual is liable to pay Advance Tax if their estimated tax liability for the year is ₹10,000 or more.\nWhich of the statements given above is/are correct?",
-      "options_english": [
-        "I and II only",
-        "II and III only",
-        "I, II, and III",
-        "I and III only"
-      ],
-      "correct_answer": "c",
-      "explanation_english": "Total income is determined after subtracting Chapter VI-A deductions from gross total income. Income under salaries is taxable on due or receipt basis, whichever occurs earlier. Furthermore, advance tax provisions mandate that any individual whose estimated tax liability equals or exceeds ten thousand rupees in a financial year must pay tax in advance.",
-      "explanation_hindi": "सही उत्तर (c) है। कुल आय को सकल कुल आय से अध्याय VI-A के तहत कटौतियों को घटाने के बाद निर्धारित किया जाता है। वेतन के अंतर्गत आय को देय या प्राप्ति के आधार पर कर लगाया जाता है, जो भी पहले हो। इसके अलावा, अग्रिम कर प्रावधानों के अनुसार, किसी भी व्यक्ति को जिसकी अनुमानित कर देयता वित्तीय वर्ष में दस हजार रुपये या उससे अधिक है, अग्रिम कर का भुगतान करना आवश्यक है।",
-      "topic": "Income Tax and GST Basics for School Administration",
-      "difficulty": "medium",
-      "key_facts": [
-        "Chapter VI-A allows for specific deductions from gross total income.",
-        "Advance tax is applicable if estimated tax liability is ₹10,000 or more.",
-        "Printed answer key: (C) I, II, and III"
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
-      "id": 8,
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "एक शैक्षणिक संस्थान (उच्च माध्यमिक स्तर तक) को प्रदान की गई सेवाओं पर विचार करें:\nI. छात्रों, शिक्षकों और कर्मचारियों का परिवहन।\nII. खानपान, जिसमें केंद्रीय या राज्य सरकार द्वारा प्रायोजित कोई मध्याह्न भोजन योजना शामिल है।\nIII. ऐसी शैक्षणिक संस्थान में सुरक्षा या सफाई या हाउसकीपिंग सेवाएँ।\nजीएसटी कानूनों के तहत, उपरोक्त में से कौन सी सेवाएँ स्कूल को प्रदान की गई हैं जो जीएसटी से मुक्त हैं?",
       "options_hindi": [
@@ -326,54 +287,14 @@
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
-      "id": 9,
+      "id": 8,
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "एक प्रधान द्वारा प्राप्त होने वाले आय के निम्नलिखित घटकों पर विचार करें:\nI. महंगाई भत्ता\nII. परिवहन भत्ता\nIII. कानूनी उत्तराधिकारी द्वारा प्राप्त पारिवारिक पेंशन\nIV. घर का किराया भत्ता\nउपरोक्त में से कौन से घटक “वेतन से आय” के तहत आंके जाते हैं?",
+      "question_hindi": "एक संपत्ति रजिस्टर के रखरखाव के संबंध में निम्नलिखित बयानों पर विचार करें:\nI. एक निश्चित संपत्तियों का रजिस्टर फॉर्म GFR-22 में रखा जाना चाहिए।\nII. भूमि, भवन, संयंत्र और मशीनरी को निश्चित संपत्तियों के रूप में वर्गीकृत किया जाता है।\nIII. संपत्ति रजिस्टर में लागत, अधिग्रहण की तारीख और स्थान जैसी जानकारी की आवश्यकता होती है।\nIV. निश्चित संपत्तियों की किसी भी भौतिक सत्यापन की आवश्यकता नहीं होती।\nउपरोक्त में से कौन से बयान सही हैं?",
       "options_hindi": [
-        "केवल I और IV",
-        "केवल I, II और IV",
-        "केवल II, III और IV",
-        "I, II, III और IV"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Income Tax and GST Basics for School Administration",
-      "subject": "Financial Administration and Office Procedure",
-      "language": "bilingual",
-      "question_english": "Consider the following components of income a Principal might receive:\nI. Dearness Allowance\nII. Transport Allowance\nIII. Family Pension received by the legal heir\nIV. House Rent Allowance\nWhich of the components listed above are assessed under the head “Income from Salaries”?",
-      "options_english": [
-        "I and IV only",
-        "I, II, and IV only",
-        "II, III, and IV only",
-        "I, II, III, and IV"
-      ],
-      "correct_answer": "b",
-      "explanation_english": "Dearness allowance, transport allowance, and house rent allowance are components paid by an employer to an active employee and are categorized under the head Salaries. Conversely, family pension received by a legal heir is paid after the employee’s death and is assessed under the head Income from Other Sources due to lack of employment.",
-      "explanation_hindi": "सही उत्तर (b) है। महंगाई भत्ता, परिवहन भत्ता, और घर का किराया भत्ता एक नियोक्ता द्वारा एक सक्रिय कर्मचारी को दिए जाने वाले घटक हैं और इन्हें वेतन के तहत वर्गीकृत किया जाता है। इसके विपरीत, कानूनी उत्तराधिकारी द्वारा प्राप्त पारिवारिक पेंशन कर्मचारी की मृत्यु के बाद दी जाती है और इसे रोजगार की कमी के कारण अन्य स्रोतों से आय के तहत आंका जाता है।",
-      "topic": "Income Tax and GST Basics for School Administration",
-      "difficulty": "medium",
-      "key_facts": [
-        "Section 15 of the Income Tax Act defines income from salaries.",
-        "Printed answer key: (B) I, II, and IV only",
-        "Family pension is assessed under Income from Other Sources.",
-        "Components like dearness allowance are taxable under salaries."
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
-      "id": 10,
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "4।\n\nसामान्य वित्तीय नियम 2017 के आवेदन के संबंध में निम्नलिखित कथनों पर विचार करें:\nI. ये नियम स्वायत्त निकायों पर लागू होते हैं, सिवाय इसके कि उनके अपने नियमों को सरकार द्वारा अनुमोदित किया गया हो।\nII. GFR 2017 सभी पूर्व संस्करणों को प्रतिस्थापित करता है।",
-      "options_hindi": [
-        "II and III only",
-        "I and II only",
-        "I and III only",
-        "I and II"
+        "I, II, III और IV",
+        "I, III और IV",
+        "II, III और IV",
+        "I, II और III"
       ],
       "option_labels": [
         "A",
@@ -384,67 +305,28 @@
       "source": "AI-generated from supplied reference material; General Financial Rules GFR 2017",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Consider the following statements regarding the application of the General Financial Rules 2017:\nI. The rules are deemed to be applicable to Autonomous Bodies except to the extent that their own rules have been approved by the Government.\nII. GFR 2017 supersedes all earlier versions of financial rules.",
+      "question_english": "Consider the following statements regarding the maintenance of an Asset Register:\nI. A Register of Fixed Assets should be maintained in Form GFR-22.\nII. Land, buildings, plant, and machinery are classified as fixed assets.\nIII. The asset register requires details like cost, date of acquisition, and location.\nIV. Fixed assets do not require any physical verification.\nWhich of the statements given above are correct?",
       "options_english": [
-        "II and III only",
-        "I and II only",
-        "I and III only",
-        "I and II"
+        "I, II, III and IV",
+        "I, III and IV",
+        "II, III and IV",
+        "I, II and III"
       ],
       "correct_answer": "d",
-      "explanation_english": "The General Financial Rules 2017 automatically apply to autonomous bodies unless those organizations have framed their own specific financial rules approved by the Central Government. Furthermore, the 2017 framework completely replaced and superseded all pre-existing versions of financial rules. However, state governments operate under their own autonomous constitutional powers and financial guidelines, meaning central financial rules are not mandatory for them.",
-      "explanation_hindi": "सही उत्तर (d) है। सामान्य वित्तीय नियम 2017 स्वायत्त निकायों पर स्वचालित रूप से लागू होते हैं, जब तक कि उन संगठनों ने अपने विशेष वित्तीय नियम नहीं बनाए हैं जिन्हें केंद्रीय सरकार द्वारा अनुमोदित किया गया हो। इसके अलावा, 2017 का ढांचा सभी पूर्व-निर्मित वित्तीय नियमों को पूरी तरह से प्रतिस्थापित और अधिसूचित करता है। हालाँकि, राज्य सरकारें अपनी स्वायत्त संवैधानिक शक्तियों और वित्तीय दिशानिर्देशों के तहत कार्य करती हैं, जिसका अर्थ है कि केंद्रीय वित्तीय नियम उनके लिए अनिवार्य नहीं हैं।",
+      "explanation_english": "Fixed assets including land, buildings, plant, and machinery must be recorded in Form GFR-22, capturing acquisition costs, purchase dates, and physical locations. Contrary to ignoring physical checks, financial rules explicitly mandate periodic physical verification of all fixed assets to ensure structural existence, prevent unauthorized removal, and reconcile physical inventory with account registers.",
+      "explanation_hindi": "सही उत्तर (d) है। निश्चित संपत्तियों जैसे भूमि, भवन, संयंत्र और मशीनरी को फॉर्म GFR-22 में दर्ज किया जाना चाहिए, जिसमें अधिग्रहण की लागत, खरीद की तारीखें और भौतिक स्थान शामिल हैं। भौतिक सत्यापन की अनदेखी करने के विपरीत, वित्तीय नियम सभी निश्चित संपत्तियों के लिए समय-समय पर भौतिक सत्यापन की स्पष्ट रूप से आवश्यकता करते हैं ताकि संरचनात्मक अस्तित्व सुनिश्चित किया जा सके, अनधिकृत निकासी को रोका जा सके, और भौतिक सूची को खाता रजिस्टरों के साथ मिलाया जा सके।",
       "topic": "General Financial Rules GFR 2017",
       "difficulty": "medium",
       "key_facts": [
-        "GFR 2017 स्वायत्त निकायों पर लागू होते हैं जब तक कि उनके अपने नियम नहीं हैं।",
-        "GFR 2017 सभी पूर्व संस्करणों को प्रतिस्थापित करता है।",
-        "Printed answer key: (D) I and II"
+        "Fixed assets must be recorded in Form GFR-22.",
+        "Periodic physical verification of fixed assets is mandatory.",
+        "Printed answer key: (D) I, II and III"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
     {
-      "id": 11,
-      "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "TAN के संबंध में निम्नलिखित कथनों पर विचार करें:\nI. यह आयकर विभाग द्वारा जारी किया गया 10-अंकीय अल्फ़ान्यूमेरिक संख्या है।\nII. हर व्यक्ति जिसे स्रोत पर कर काटने (TDS) के लिए उत्तरदायी है, को धारा 203A के तहत TAN प्राप्त करना आवश्यक है।\nIII. एक DDO अपने व्यक्तिगत PAN का उपयोग कर्मचारियों के TDS जमा करने के लिए स्कूल के TAN के बजाय कर सकता है।\nIV. एक ही TAN का उपयोग स्रोत पर कर कटौती (TDS) और स्रोत पर कर संग्रह (TCS) दोनों के लिए किया जा सकता है।\nउपरोक्त में से कौन से कथन सही हैं?",
-      "options_hindi": [
-        "I, II, और IV केवल",
-        "I, II, और III केवल",
-        "I, III, और IV केवल",
-        "II, III, और IV केवल"
-      ],
-      "option_labels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "source": "AI-generated from supplied reference material; Income Tax and GST Basics for School Administration",
-      "subject": "Financial Administration and Office Procedure",
-      "language": "bilingual",
-      "question_english": "Consider the following statements regarding TAN:\nI. It is a 10-digit alphanumeric number issued by the Income Tax Department.\nII. Every person liable to deduct tax at source (TDS) must obtain a TAN under Section 203A.\nIII. A DDO can use their personal PAN instead of the school’s TAN for depositing the TDS of employees.\nIV. The same TAN can be used for both Tax Deduction at Source (TDS) and Tax Collection at Source (TCS).\nWhich of the statements given above are correct?",
-      "options_english": [
-        "I, II, and IV only",
-        "I, II, and III only",
-        "I, III, and IV only",
-        "II, III, and IV only"
-      ],
-      "correct_answer": "a",
-      "explanation_english": "TAN is a ten-character alphanumeric number issued under Section 203A, which must be obtained by every entity liable to deduct or collect tax at source. The same TAN is used for both TDS and TCS transactions. However, a DDO cannot substitute their personal PAN for the office TAN during tax compliance.",
-      "explanation_hindi": "सही उत्तर (a) है। TAN एक दस-अंकीय अल्फ़ान्यूमेरिक संख्या है जो धारा 203A के तहत जारी की जाती है, जिसे हर उस इकाई द्वारा प्राप्त करना आवश्यक है जो स्रोत पर कर काटने या संग्रह करने के लिए उत्तरदायी है। एक ही TAN का उपयोग TDS और TCS लेनदेन दोनों के लिए किया जाता है। हालाँकि, एक DDO अपने व्यक्तिगत PAN का उपयोग कार्यालय TAN के स्थान पर कर अनुपालन के दौरान नहीं कर सकता।",
-      "topic": "Income Tax and GST Basics for School Administration",
-      "difficulty": "medium",
-      "key_facts": [
-        "TAN is mandatory for TDS and TCS as per Section 203A.",
-        "A DDO must use the school's TAN, not their personal PAN.",
-        "Printed answer key: (A) I, II, and IV only"
-      ],
-      "ai_processed": true,
-      "processed_at": "2026-10-27T00:00:00.000+00:00"
-    },
-    {
-      "id": 12,
+      "id": 9,
       "created_at": "2026-10-27T00:00:00.000+00:00",
       "question_hindi": "सामान्य वित्तीय नियम।\nIII. राज्य सरकारें कानूनी रूप से बाध्य हैं\nGFR 2017 को बिना किसी संशोधन के अपनाने के लिए।\nउपरोक्त में से कौन से कथन सही हैं?",
       "options_hindi": [
@@ -477,6 +359,122 @@
       "key_facts": [
         "GFR 2017 mandates adherence by all government entities.",
         "Printed answer key: (A) Both (A) and (R) are true and (R) is the correct explanation of (A)."
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
+      "id": 10,
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "सरकारी कर्मचारियों से संबंधित निम्नलिखित छूटों पर विचार करें:\nI. मृत्यु-सह-सेवानिवृत्ति ग्रेच्युटी (DCRG) सरकारी कर्मचारियों के लिए पूरी तरह से कर-मुक्त है।\nII. सेवानिवृत्ति के समय प्राप्त अवकाश नकदीकरण सरकारी कर्मचारियों के लिए पूरी तरह से कर-मुक्त है।\nIII. पेंशन का संराशीकृत (कम्यूटेड) मूल्य सरकारी कर्मचारियों के लिए पूरी तरह से कर-मुक्त है।\nउपरोक्त में से कौन-से कथन सही हैं?",
+      "options_hindi": [
+        "I, II और III",
+        "केवल II और III",
+        "केवल I और II",
+        "केवल I और III"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; Income Tax and GST Basics for School Administration",
+      "subject": "Financial Administration and Office Procedure",
+      "language": "bilingual",
+      "question_english": "Consider the following exemptions relevant to government employees:\nI. Death-cum-retirement gratuity (DCRG) is fully exempt for government employees.\nII. Leave encashment received at the time of retirement is fully exempt for government employees.\nIII. Commuted value of pension is fully exempt for government employees.\nWhich of the statements given above are correct?",
+      "options_english": [
+        "I, II, and III",
+        "II and III only",
+        "I and II only",
+        "I and III only"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "The correct answer is (a). Under the Income Tax Act, statutory retirement benefits received by Central and State government employees enjoy complete tax exemption. Specifically, death-cum-retirement gratuity (DCRG), leave encashment received at retirement, and the commuted value of pension are all fully exempt from income tax for government employees.",
+      "explanation_hindi": "सही उत्तर (a) है। आयकर अधिनियम के तहत केंद्र और राज्य सरकार के कर्मचारियों को मिलने वाले वैधानिक सेवानिवृत्ति लाभों पर पूर्ण कर छूट प्राप्त होती है। विशेष रूप से, मृत्यु-सह-सेवानिवृत्ति ग्रेच्युटी (DCRG), सेवानिवृत्ति के समय प्राप्त अवकाश नकदीकरण और पेंशन का संराशीकृत मूल्य सरकारी कर्मचारियों के लिए पूरी तरह से कर-मुक्त हैं।",
+      "topic": "Income Tax and GST Basics for School Administration",
+      "difficulty": "medium",
+      "key_facts": [
+        "Printed answer key: (A) I, II, and III. Under the Income Tax Act, Section 10(10) exempts DCRG, Section 10(10AA) exempts retirement leave encashment, and Section 10(10A) exempts commuted pension in full for government employees."
+      ],
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00"
+    },
+    {
+      "id": 11,
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "GFR 2017 के तहत मानक खरीद चक्र में निम्नलिखित चरणों का सही कालानुक्रमिक क्रम क्या है?\nI. बोलियों का मूल्यांकन\nII. निविदा जांच का प्रकाशन\nIII. अनुबंध का पुरस्कार\nIV. विशिष्टताओं और बोली दस्तावेजों की तैयारी",
+      "options_hindi": [
+        "IV → II → I → III",
+        "II → IV → I → III",
+        "IV → I → II → III",
+        "I → IV → II → III"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "General Financial Rules (GFR) 2017, Chapter 6 (Procurement of Goods and Services); Manual for Procurement of Goods 2017.",
+      "subject": "Financial Administration and Office Procedure",
+      "language": "bilingual",
+      "question_english": "What is the correct chronological sequence of the following steps in the standard procurement cycle under GFR 2017?\nI. Evaluation of Bids\nII. Publication of Tender Enquiry\nIII. Award of Contract\nIV. Preparation of Specifications and Bid Documents",
+      "options_english": [
+        "IV → II → I → III",
+        "II → IV → I → III",
+        "IV → I → II → III",
+        "I → IV → II → III"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct. The standard procurement cycle under GFR 2017 follows a logical sequence: first, the procuring entity prepares detailed specifications and bid documents (IV); second, the tender enquiry is published to invite bids (II); third, received bids are evaluated technically and financially (I); finally, the contract is awarded to the successful bidder (III). Options (b), (c), and (d) violate this mandatory procedural order.",
+      "explanation_hindi": "विकल्प (a) सही है। GFR 2017 के तहत मानक खरीद चक्र एक तार्किक क्रम का पालन करता है: पहले, खरीद इकाई विस्तृत विशिष्टताओं और बोली दस्तावेजों को तैयार करती है (IV); दूसरे, बोलियां आमंत्रित करने के लिए निविदा जांच प्रकाशित की जाती है (II); तीसरे, प्राप्त बोलियों का तकनीकी और वित्तीय मूल्यांकन किया जाता है (I); अंत में, अनुबंध सफल बोलीदाता को प्रदान किया जाता है (III)। विकल्प (b), (c), और (d) इस अनिवार्य प्रक्रियात्मक क्रम का उल्लंघन करते हैं। सही उत्तर (a) है।",
+      "topic": "General Financial Rules GFR 2017",
+      "difficulty": "medium",
+      "key_facts": "Printed answer key: (A) — GFR 2017 Procurement Cycle: Specifications Preparation → Tender Publication → Bid Evaluation → Contract Award.",
+      "ai_processed": true,
+      "processed_at": "2026-10-27T00:00:00.000+00:00",
+      "repair_type": "practice_replacement",
+      "repair_reasons": [
+        "broken_regarding_template",
+        "garbage_boilerplate_options"
+      ]
+    },
+    {
+      "id": 12,
+      "created_at": "2026-10-27T00:00:00.000+00:00",
+      "question_hindi": "4।\n\nसामान्य वित्तीय नियम 2017 के आवेदन के संबंध में निम्नलिखित कथनों पर विचार करें:\nI. ये नियम स्वायत्त निकायों पर लागू होते हैं, सिवाय इसके कि उनके अपने नियमों को सरकार द्वारा अनुमोदित किया गया हो।\nII. GFR 2017 सभी पूर्व संस्करणों को प्रतिस्थापित करता है।",
+      "options_hindi": [
+        "I and III only",
+        "I and II only",
+        "I and II",
+        "II and III only"
+      ],
+      "option_labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "AI-generated from supplied reference material; General Financial Rules GFR 2017",
+      "subject": "Financial Administration and Office Procedure",
+      "language": "bilingual",
+      "question_english": "Consider the following statements regarding the application of the General Financial Rules 2017:\nI. The rules are deemed to be applicable to Autonomous Bodies except to the extent that their own rules have been approved by the Government.\nII. GFR 2017 supersedes all earlier versions of financial rules.",
+      "options_english": [
+        "I and III only",
+        "I and II only",
+        "I and II",
+        "II and III only"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "The General Financial Rules 2017 automatically apply to autonomous bodies unless those organizations have framed their own specific financial rules approved by the Central Government. Furthermore, the 2017 framework completely replaced and superseded all pre-existing versions of financial rules. However, state governments operate under their own autonomous constitutional powers and financial guidelines, meaning central financial rules are not mandatory for them.",
+      "explanation_hindi": "सही उत्तर (c) है। सामान्य वित्तीय नियम 2017 स्वायत्त निकायों पर स्वचालित रूप से लागू होते हैं, जब तक कि उन संगठनों ने अपने विशेष वित्तीय नियम नहीं बनाए हैं जिन्हें केंद्रीय सरकार द्वारा अनुमोदित किया गया हो। इसके अलावा, 2017 का ढांचा सभी पूर्व-निर्मित वित्तीय नियमों को पूरी तरह से प्रतिस्थापित और अधिसूचित करता है। हालाँकि, राज्य सरकारें अपनी स्वायत्त संवैधानिक शक्तियों और वित्तीय दिशानिर्देशों के तहत कार्य करती हैं, जिसका अर्थ है कि केंद्रीय वित्तीय नियम उनके लिए अनिवार्य नहीं हैं।",
+      "topic": "General Financial Rules GFR 2017",
+      "difficulty": "medium",
+      "key_facts": [
+        "GFR 2017 स्वायत्त निकायों पर लागू होते हैं जब तक कि उनके अपने नियम नहीं हैं।",
+        "GFR 2017 सभी पूर्व संस्करणों को प्रतिस्थापित करता है।",
+        "Printed answer key: (C) I and II"
       ],
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
