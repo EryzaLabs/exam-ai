@@ -270,17 +270,20 @@ def main():
     while len(selected) < q_count and overflow:
         selected.append(overflow.pop(0))
     for i, q in enumerate(selected, 1):
-        q["id"] = i
+        # Preserve each question's original unique ID so old attempts/submissions never collide
+        if not q.get("id"):
+            q["id"] = f"{slug if 'slug' in locals() else 'q'}_{i}"
 
-    slug = re.sub(r"[^a-z0-9]+", "_", group_label.lower()).strip("_")[:48]
-    filename = f"hourly_{slug}.json"
+    slug = re.sub(r"[^a-z0-9]+", "_", group_label.lower()).strip("_")[:40]
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M")
+    filename = f"hourly_{slug}_{stamp}.json"
     test_id = f"custom_mocks/{filename}"
     out_path = os.path.join(CUSTOM_DIR, filename)
-    card_png = os.path.join(CARD_DIR, f"hourly_{slug}.png")
+    card_png = os.path.join(CARD_DIR, f"hourly_{slug}_{stamp}.png")
 
     payload = {
-        "test_id": f"hourly_{slug}",
-        "_id": f"hourly_{slug}",
+        "test_id": f"hourly_{slug}_{stamp}",
+        "_id": f"hourly_{slug}_{stamp}",
         "test_name": f"Hot Topic Practice: {group_label} ({len(selected)} Qs)",
         "title": f"Hot Topic Practice: {group_label} ({len(selected)} Qs)",
         "type": "custom_mock",
