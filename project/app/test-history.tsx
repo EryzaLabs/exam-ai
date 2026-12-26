@@ -1,4 +1,4 @@
-import React, { useEffect, useState, useMemo } from 'react';
+import React, { useCallback, useEffect, useState, useMemo } from 'react';
 import {
   View,
   Text,
@@ -9,7 +9,7 @@ import {
   ActivityIndicator,
   Platform,
 } from 'react-native';
-import { useRouter } from 'expo-router';
+import { useRouter, useFocusEffect } from 'expo-router';
 import { TestProgressService, TestResult } from '@/services/test-progress-service';
 import {
   ChevronRight,
@@ -38,11 +38,7 @@ export default function TestHistoryScreen() {
   const router = useRouter();
   const { colors, typography, radii } = useChalkboardTheme();
 
-  useEffect(() => {
-    loadHistory();
-  }, []);
-
-  const loadHistory = async () => {
+  const loadHistory = useCallback(async () => {
     try {
       setLoading(true);
       const data = await TestProgressService.getTestHistory();
@@ -52,7 +48,17 @@ export default function TestHistoryScreen() {
     } finally {
       setLoading(false);
     }
-  };
+  }, []);
+
+  useEffect(() => {
+    loadHistory();
+  }, [loadHistory]);
+
+  useFocusEffect(
+    useCallback(() => {
+      loadHistory();
+    }, [loadHistory])
+  );
 
   const filteredAndSortedHistory = useMemo(() => {
     let result = [...history];

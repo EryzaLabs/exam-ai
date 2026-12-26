@@ -340,16 +340,18 @@ export const TestProgressService = {
     const historyMap = new Map<string, TestResult>();
     const historyIdsKey = this.getScopedHistoryIdsKey();
 
-    // 1. Load from AsyncStorage first (scoped to current user)
+    // 1. Load from AsyncStorage first (scoped to current user) in parallel
     try {
       const rawIds = await AsyncStorage.getItem(historyIdsKey);
       if (rawIds) {
         const ids: string[] = JSON.parse(rawIds);
-        for (const id of ids) {
-          const item = await AsyncStorage.getItem(this.getScopedResultKey(id));
+        const items = await Promise.all(
+          ids.map((id) => AsyncStorage.getItem(this.getScopedResultKey(id)).catch(() => null))
+        );
+        for (const item of items) {
           if (item) {
             const parsed = JSON.parse(item) as TestResult;
-            historyMap.set(parsed.attemptId, parsed);
+            if (parsed?.attemptId) historyMap.set(parsed.attemptId, parsed);
           }
         }
       }
@@ -357,16 +359,21 @@ export const TestProgressService = {
       console.warn('AsyncStorage getTestHistory error:', storageErr);
     }
 
-    // 2. Fetch from Firestore
+    // 2. Fetch from Firestore (authoritative — overrides stale local cache)
     try {
       const user = auth.currentUser;
       if (user) {
         const historyRef = collection(db, 'users', user.uid, 'history');
-        const q = query(historyRef, orderBy('date', 'desc'));
-        const querySnapshot = await getDocs(q);
+        let querySnapshot;
+        try {
+          querySnapshot = await getDocs(query(historyRef, orderBy('date', 'desc')));
+        } catch {
+          querySnapshot = await getDocs(historyRef);
+        }
         querySnapshot.forEach((d) => {
           const data = d.data() as TestResult;
-          historyMap.set(data.attemptId, data);
+          const key = data?.attemptId || d.id;
+          if (key) historyMap.set(key, data);
         });
       }
     } catch (e) {
@@ -380,20 +387,31 @@ export const TestProgressService = {
   
   async getTestResult(attemptId: string): Promise<TestResult | undefined> {
     try {
-      // 1. Check local AsyncStorage (scoped to current user)
+      // 1. When logged in, prefer fresh data from Firestore so regraded scores show up
+      const user = auth.currentUser;
+      if (user) {
+        try {
+          const docRef = doc(db, 'users', user.uid, 'history', safeDocId(attemptId));
+          const docSnap = await getDoc(docRef);
+          if (docSnap.exists()) {
+            const fresh = docSnap.data() as TestResult;
+            const serialized = JSON.stringify(fresh);
+            const resultKey = this.getScopedResultKey(attemptId);
+            if (typeof window !== 'undefined' && window.localStorage) {
+              try { window.localStorage.setItem(resultKey, serialized); } catch {}
+            }
+            AsyncStorage.setItem(resultKey, serialized).catch(() => {});
+            return fresh;
+          }
+        } catch (fsErr) {
+          console.warn('Firestore getTestResult fallback to cache:', fsErr);
+        }
+      }
+
+      // 2. Fallback to local AsyncStorage (offline / guest / just submitted)
       const cached = await AsyncStorage.getItem(this.getScopedResultKey(attemptId));
       if (cached) {
         return JSON.parse(cached) as TestResult;
-      }
-
-      // 2. Check Firestore
-      const user = auth.currentUser;
-      if (user) {
-        const docRef = doc(db, 'users', user.uid, 'history', safeDocId(attemptId));
-        const docSnap = await getDoc(docRef);
-        if (docSnap.exists()) {
-          return docSnap.data() as TestResult;
-        }
       }
 
       return undefined;
