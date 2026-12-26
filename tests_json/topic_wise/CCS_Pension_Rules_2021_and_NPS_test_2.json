@@ -163,10 +163,10 @@
     {
       "id": "02b743c2-0e80-41ea-b542-9ecf1290d0dd",
       "created_at": "2026-10-27T00:00:00.000+00:00",
-      "question_hindi": "नीचे दो कथन दिए गए हैं, एक को\nअसर्शन (A) और दूसरे को कारण (R) के रूप में लेबल किया गया है:\nअसर्शन (A): एकीकृत पेंशन योजना (UPS) के तहत\nसुनिश्चित परिवार पेंशन की गणना उस पेंशन के 60%\nपर की जाती है जो कर्मचारी को मिल रही थी।",
+      "question_hindi": "नीचे दो कथन दिए गए हैं, एक को अभिकथन (A) और दूसरे को कारण (R) कहा गया है:\nअभिकथन (A): एकीकृत पेंशन योजना (UPS) के तहत सुनिश्चित पारिवारिक पेंशन, कर्मचारी की मृत्यु से ठीक पहले मिल रही पेंशन के 60% के बराबर निर्धारित की गई है।\nकारण (R): यह पारंपरिक पेंशन मानदंडों में सामान्य पारिवारिक पेंशन की 30% दर की तुलना में परिवार को अधिक वित्तीय सुरक्षा प्रदान करता है।",
       "options_hindi": [
-        "दोनों A और R सत्य हैं और R सही है",
-        "दोनों A और R सत्य हैं लेकिन R सही नहीं है",
+        "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
+        "A और R दोनों सत्य हैं लेकिन R, A की सही व्याख्या नहीं है",
         "A सत्य है लेकिन R असत्य है",
         "A असत्य है लेकिन R सत्य है"
       ],
@@ -179,23 +179,19 @@
       "source": "AI-generated from supplied reference material; CCS Pension Rules 2021 and NPS",
       "subject": "Financial Administration and Office Procedure",
       "language": "bilingual",
-      "question_english": "Given below are two statements, one labeled as\nAssertion (A) and the other as Reason (R):\nAssertion (A): Under the Unified Pension Scheme\n(UPS), the Assured Family Pension is calculated\nat 60% of the pension that the employee was receiving.",
+      "question_english": "Given below are two statements, one labeled as Assertion (A) and the other as Reason (R):\nAssertion (A): Under the Unified Pension Scheme (UPS), the Assured Family Pension is fixed at 60% of the pension the employee was drawing immediately before demise.\nReason (R): This provides greater financial security to the family compared to the standard 30% normal family pension rate under traditional pension norms.",
       "options_english": [
-        "Both A and R are true and R is the correct",
-        "Both A and R are true but R is not correct",
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
         "A is true but R is false",
         "A is false but R is true"
       ],
       "correct_answer": "a",
-      "explanation_english": "The correct answer is option A. Under the Unified Pension Scheme, the Assured Family Pension is fixed at sixty percent of the pension the employee was receiving or entitled to draw before demise. This provision represents a significant enhancement over the standard Old Pension Scheme, where normal family pension is calculated at thirty percent of basic pay. Therefore, both the assertion and the reason are true, and the reason correctly explains the assertion.",
-      "explanation_hindi": "सही उत्तर (a) है। एकीकृत पेंशन योजना के तहत, सुनिश्चित परिवार पेंशन उस पेंशन का साठ प्रतिशत निर्धारित किया गया है जो कर्मचारी को मृत्यु से पहले मिल रही थी या उसे प्राप्त करने का अधिकार था। यह प्रावधान सामान्य पुरानी पेंशन योजना की तुलना में महत्वपूर्ण सुधार का प्रतिनिधित्व करता है, जहां सामान्य परिवार पेंशन मूल वेतन का तीस प्रतिशत होता है। इसलिए, दोनों कथन सत्य हैं और कारण सही है।",
+      "explanation_english": "Option (A) is correct. Under the Unified Pension Scheme (UPS), Assured Family Pension is 60% of the pension drawn immediately before the employee's demise, enhancing family income security compared with the standard 30% normal family pension rate.",
+      "explanation_hindi": "सही उत्तर (a) है। UPS के तहत सुनिश्चित पारिवारिक पेंशन मृत्यु से पूर्व मिल रही पेंशन का 60% है, जो सामान्य 30% पारिवारिक पेंशन दर से अधिक वित्तीय सुरक्षा प्रदान करती है।",
       "topic": "CCS Pension Rules 2021 and NPS",
       "difficulty": "medium",
-      "key_facts": [
-        "Unified Pension Scheme provides 60% of the pension as Assured Family Pension.",
-        "Old Pension Scheme provides only 30% of basic pay as family pension.",
-        "Printed answer key: (A) Both A and R are true and R is the correct"
-      ],
+      "key_facts": "Printed answer key: (A) — UPS Assured Family Pension is 60% of pension drawn before demise.",
       "ai_processed": true,
       "processed_at": "2026-10-27T00:00:00.000+00:00"
     },
