@@ -23,6 +23,7 @@ import {
 } from 'lucide-react-native';
 import { useAuth } from '@/context/auth-context';
 import { useSub } from '@/context/subscription-context';
+import { useLanguage } from '@/context/language-context';
 import { useExam } from '@/context/exam-context';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import { TestProgressService, TestResult } from '@/services/test-progress-service';
@@ -41,6 +42,7 @@ export default function AnalyticsScreen() {
   const { user } = useAuth();
   const { isSubscribed } = useSub();
   const { examMode, examInfo } = useExam();
+  const { t: translate } = useLanguage();
   const { colors, typography, radii } = useChalkboardTheme();
 
   const [loading, setLoading] = useState(true);
@@ -216,7 +218,7 @@ export default function AnalyticsScreen() {
   }
 
   return (
-    <AppShell maxWidth={840}>
+    <AppShell maxWidth={Platform.OS === 'web' ? 1040 : 840}>
       <ScrollView
         contentContainerStyle={styles.scrollContent}
         showsVerticalScrollIndicator={false}
@@ -232,10 +234,10 @@ export default function AnalyticsScreen() {
               },
             ]}
           >
-            Performance Analytics
+            {translate('Your progress','आपकी प्रगति')}
           </Text>
           <Text style={[styles.screenSubtitle, { color: colors.muted }]}>
-            Detailed diagnostic insights across your mock tests and practice sets.
+            {translate('Compare attempts and identify topics to revisit.', 'प्रयासों की तुलना करें और दोहराने वाले विषय पहचानें।')}
           </Text>
 
           {/* Date range filter chips */}
@@ -508,6 +510,7 @@ const styles = StyleSheet.create({
     fontWeight: '700',
     letterSpacing: -0.4,
     marginBottom: 6,
+    ...(Platform.OS === 'web' ? { fontSize: 30, lineHeight: 39, letterSpacing: -0.8 } : {}),
   },
   screenSubtitle: {
     fontSize: 14,

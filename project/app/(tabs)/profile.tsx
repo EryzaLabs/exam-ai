@@ -326,6 +326,7 @@ export default function ProfileScreen() {
         contentContainerStyle={styles.content}
         showsVerticalScrollIndicator={false}
       >
+        {Platform.OS === 'web' && <Text accessibilityRole="header" style={{fontFamily:'AstraSerif, Georgia, serif', fontSize:30, fontWeight:'700', color:colors.text, marginBottom:20}}>{t('Your account','आपका खाता')}</Text>}
         {/* Section 1: Account Header / Guest Prompt */}
         {!user ? (
           <Card style={styles.guestCard}>

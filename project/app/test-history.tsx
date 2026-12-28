@@ -224,7 +224,7 @@ export default function TestHistoryScreen() {
   };
 
   return (
-    <AppShell maxWidth={760}>
+    <AppShell maxWidth={Platform.OS === 'web' ? 980 : 760}>
       <View style={[styles.container, { backgroundColor: colors.bg }]}>
         {/* Header */}
         <View style={[styles.header, { borderBottomColor: colors.line }]}>
@@ -331,7 +331,7 @@ const styles = StyleSheet.create({
     marginLeft: -4,
   },
   headerTitle: {
-    fontSize: 20,
+    fontSize: Platform.OS === 'web' ? 26 : 20,
     fontWeight: '700',
   },
   filtersContainer: {

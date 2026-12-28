@@ -105,6 +105,11 @@ export default function ExamPicker() {
     router.push(`/exam/${examId}` as any);
   };
 
+  if (Platform.OS === 'web') {
+    const { Landing } = require('@/components/web/StudyHome') as typeof import('@/components/web/StudyHome');
+    return <Landing cards={EXAM_CARDS} sampleMocks={sampleMocks} onSelect={handleSelectExam}/>;
+  }
+
   const renderIcon = (id: string) => {
     switch (id) {
       case 'upsc':
@@ -136,7 +141,6 @@ export default function ExamPicker() {
                 styles.headline,
                 {
                   color: colors.text,
-                  fontFamily: Platform.OS === 'web' ? typography.headingFamily : undefined,
                 },
               ]}
             >
@@ -190,7 +194,6 @@ export default function ExamPicker() {
                       styles.cardTitle,
                       {
                         color: colors.text,
-                        fontFamily: Platform.OS === 'web' ? typography.headingFamily : undefined,
                       },
                     ]}
                   >
@@ -227,7 +230,6 @@ export default function ExamPicker() {
                 styles.sampleHeading,
                 {
                   color: colors.text,
-                  fontFamily: Platform.OS === 'web' ? typography.headingFamily : undefined,
                 },
               ]}
             >

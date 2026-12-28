@@ -223,6 +223,7 @@ export default function LoginScreen() {
           showsVerticalScrollIndicator={false}
           keyboardShouldPersistTaps="handled"
         >
+          <View nativeID="astra-login" style={{ width:'100%', alignItems:'center' }}>
           <Card style={styles.authCard}>
             {/* Header */}
             <View style={styles.headerBox}>
@@ -345,6 +346,7 @@ export default function LoginScreen() {
               </Text>
             </TouchableOpacity>
           </Card>
+          </View>
         </ScrollView>
       </KeyboardAvoidingView>
     </SafeAreaView>
@@ -411,7 +413,7 @@ const styles = StyleSheet.create({
   },
   title: {
     fontFamily: Platform.select({
-      web: "'Newsreader', Georgia, serif",
+      web: "AstraSerif, Georgia, serif",
       default: 'serif',
     }),
     fontSize: 28,

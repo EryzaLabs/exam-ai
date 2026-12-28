@@ -27,6 +27,7 @@ import UpiPaymentModal from '@/components/chalkboard/UpiPaymentModal';
 import RazorpayQrModal from '@/components/chalkboard/RazorpayQrModal';
 import CommunityPromptModal from '@/components/chalkboard/CommunityPromptModal';
 
+if (Platform.OS === 'web') require('../styles/astra.css');
 SplashScreen.preventAutoHideAsync();
 
 import ResponsiveContainer from '@/components/ResponsiveContainer';

@@ -907,7 +907,7 @@ const styles = StyleSheet.create({
   },
   title: {
     fontFamily: Platform.select({
-      web: "'Newsreader', Georgia, serif",
+      web: 'AstraSerif, Georgia, serif',
       default: 'serif',
     }),
     fontSize: 17,
@@ -1014,7 +1014,7 @@ const styles = StyleSheet.create({
   },
   vidyaHeroTitle: {
     fontFamily: Platform.select({
-      web: "'Newsreader', Georgia, serif",
+      web: 'AstraSerif, Georgia, serif',
       default: 'serif',
     }),
     fontSize: 18,

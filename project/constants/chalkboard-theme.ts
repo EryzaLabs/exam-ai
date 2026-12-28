@@ -1,3 +1,4 @@
+import { Platform } from 'react-native';
 import { useMemo } from 'react';
 import { useTheme } from '@/context/theme-context';
 
@@ -60,25 +61,27 @@ export const ChalkboardTokens = {
 } as const;
 
 export const ChalkboardTypography = {
-  headingFamily: 'Newsreader, Georgia, "Noto Sans Devanagari", "Times New Roman", serif',
-  bodyFamily: 'Inter, "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
+  headingFamily: 'AstraSerif, Newsreader, Georgia, "Noto Sans Devanagari", "Times New Roman", serif',
+  bodyFamily: 'Astra, Inter, "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
   baseSize: 16,
   minSize: 13.5,
 };
 
 export const ChalkboardRadii = {
-  card: 14,
+  card: Platform.OS === 'web' ? 17 : 14,
   button: 10,
   pill: 9999,
   input: 8,
 };
 
 export function useChalkboardTheme() {
-  const { isDark, toggleTheme, setTheme } = useTheme();
+  const { isDark, toggleTheme, setTheme, colors: palette } = useTheme();
 
   const colors = useMemo(() => {
-    return isDark ? ChalkboardTokens.dark : ChalkboardTokens.light;
-  }, [isDark]);
+    const base = isDark ? ChalkboardTokens.dark : ChalkboardTokens.light;
+    if (Platform.OS !== 'web') return base;
+    return { ...base, ...palette, dangerBg: palette.errorBg };
+  }, [isDark, palette]);
 
   return {
     isDark,

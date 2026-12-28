@@ -2,6 +2,8 @@ import React, { useEffect, useState, useCallback } from 'react';
 import {
   View,
   Text,
+  TextInput,
+  useWindowDimensions,
   StyleSheet,
   ScrollView,
   TouchableOpacity,
@@ -23,6 +25,7 @@ import {
   Sparkles,
   Crown,
 } from 'lucide-react-native';
+import { useLanguage } from '@/context/language-context';
 import { useAuth } from '@/context/auth-context';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import AppShell from '@/components/chalkboard/AppShell';
@@ -63,9 +66,16 @@ interface DailyNoteEntry {
 
 export default function DailyNotesScreen() {
   const { user } = useAuth();
-  const { colors, radii } = useChalkboardTheme();
+  const { t } = useLanguage();
+  const { width } = useWindowDimensions();
+  const compact = Platform.OS === 'web' && width < 570;
+  const [filter, setFilter] = useState('');
+  const { colors, radii, typography } = useChalkboardTheme();
   const [loading, setLoading] = useState(true);
   const [items, setItems] = useState<DailyNoteEntry[]>([]);
+  const matching = items.filter(item =>
+    [item.title, item.chapter, item.description, String(item.day)].some(field => field?.toLowerCase().includes(filter.trim().toLowerCase()))
+  );
   const [hasNotesAccess, setHasNotesAccess] = useState(false);
   const [isExistingMockSubscriber, setIsExistingMockSubscriber] = useState(false);
   const [viewerVisible, setViewerVisible] = useState(false);
@@ -205,6 +215,14 @@ export default function DailyNotesScreen() {
         contentContainerStyle={styles.container}
         showsVerticalScrollIndicator={false}
       >
+        {Platform.OS === 'web' ? <>
+          <Text accessibilityRole="header" style={{color:colors.text, fontFamily:typography.headingFamily, fontSize:30, fontWeight:'700'}}>{t('Daily notes','दैनिक नोट्स')}</Text>
+          <Text style={{color:colors.muted, fontSize:16}}>{t('Read a chapter in English or Hindi, then take its mock test.', 'अध्याय अंग्रेज़ी या हिंदी में पढ़ें और फिर उसका मॉक टेस्ट दें।')}</Text>
+          <TextInput value={filter} onChangeText={setFilter} accessibilityLabel={t('Search notes','नोट्स खोजें')}
+            placeholder={t('Search by chapter or day','अध्याय या दिन खोजें')} placeholderTextColor={colors.muted}
+            style={{backgroundColor:colors.surface, color:colors.text, fontSize:16, borderColor:colors.line, borderWidth:1, borderRadius:12, padding:15}}/>
+          {!hasNotesAccess && !loading && <Button variant="secondary" title={t('Compare notes and mock plans','नोट्स और मॉक प्लान देखें')} onPress={()=>router.push('/premium')}/>}
+        </> : <>
         {/* Header */}
         <View style={styles.headerRow}>
           <View style={{ flex: 1 }}>
@@ -280,6 +298,7 @@ export default function DailyNotesScreen() {
           )}
         </Card>
 
+        </>}
         {errorMsg ? (
           <Card style={{ padding: 16, borderColor: '#ef4444', borderWidth: 1 }}>
             <Text style={{ color: '#dc2626', fontWeight: '600' }}>{errorMsg}</Text>
@@ -293,7 +312,11 @@ export default function DailyNotesScreen() {
           </View>
         ) : (
           <View style={{ gap: 16 }}>
-            {items.map((entry) => {
+            {!matching.length && !errorMsg && <Card>
+              <Text style={{color:colors.muted}}>{filter ? t('No matching chapters.','कोई अध्याय नहीं मिला।') : t('No notes available yet.','अभी नोट्स उपलब्ध नहीं हैं।')}</Text>
+              {filter ? <Button style={{marginTop:10}} title={t('Clear search','खोज हटाएँ')} onPress={()=>setFilter('')}/> : null}
+            </Card>}
+            {matching.map((entry) => {
               const unlocked = entry.isFreePreview || hasNotesAccess;
               return (
                 <Card key={entry.id} style={{ ...styles.dayCard, borderColor: colors.line }}>
@@ -320,6 +343,7 @@ export default function DailyNotesScreen() {
                         key={pdf.id}
                         style={[
                           styles.pdfRow,
+                          compact && {flexDirection:'column', alignItems:'stretch'},
                           { backgroundColor: colors.bg, borderColor: colors.line, borderRadius: radii.card },
                         ]}
                       >
@@ -334,7 +358,8 @@ export default function DailyNotesScreen() {
                         </View>
                         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
                           <TouchableOpacity
-                            style={[styles.iconBtn, { backgroundColor: colors.accent }]}
+                            style={[styles.iconBtn, { backgroundColor: Platform.OS === 'web' ? '#08634f' : colors.accent }]}
+                            accessibilityRole="button"
                             onPress={() => handleOpenPdf(entry, pdf, false)}
                           >
                             {unlocked ? <Eye size={14} color="#fff" /> : <Lock size={14} color="#fff" />}
@@ -345,6 +370,7 @@ export default function DailyNotesScreen() {
                           {unlocked && Platform.OS === 'web' && (
                             <TouchableOpacity
                               style={[styles.iconBtn, { backgroundColor: colors.surface, borderColor: colors.line, borderWidth: 1 }]}
+                              accessibilityRole="button" accessibilityLabel={t('Download ','डाउनलोड ')+pdf.label}
                               onPress={() => handleOpenPdf(entry, pdf, true)}
                             >
                               <Download size={14} color={colors.text} />
@@ -359,6 +385,7 @@ export default function DailyNotesScreen() {
                   <View
                     style={[
                       styles.mockBox,
+                      compact && {flexDirection:'column', alignItems:'stretch'},
                       { backgroundColor: colors.bg, borderColor: colors.line, borderRadius: radii.card },
                     ]}
                   >
@@ -371,8 +398,9 @@ export default function DailyNotesScreen() {
                     <TouchableOpacity
                       style={[
                         styles.mockBtn,
-                        { backgroundColor: unlocked ? '#10b981' : colors.accent },
+                        { backgroundColor: Platform.OS === 'web' ? '#08634f' : unlocked ? '#10b981' : colors.accent },
                       ]}
+                      accessibilityRole="button"
                       onPress={() => handleStartMock(entry)}
                     >
                       {unlocked ? <Play size={14} color="#fff" /> : <Crown size={14} color="#fff" />}

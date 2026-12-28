@@ -254,6 +254,7 @@ const styles = StyleSheet.create({
   screenTitle: {
     fontSize: 24,
     fontWeight: '700',
+    ...(Platform.OS === 'web' ? { fontSize: 30, lineHeight: 39, letterSpacing: -0.8 } : {}),
   },
   screenSubtitle: {
     fontSize: 14,

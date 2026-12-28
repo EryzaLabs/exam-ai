@@ -1,4 +1,5 @@
 import React, { createContext, useContext, useEffect, useState } from 'react';
+import { Platform } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
 const STORAGE_KEY = '@astra_theme_preference';
@@ -143,6 +144,23 @@ export const DarkColors = {
   premiumDesc: '#9bb0a5',
 };
 
+// Web uses an emerald action colour so text links also meet contrast on white.
+const webLight = {
+  ...LightColors,
+  bg:'#f6f8f6', background:'#f6f8f6', surface2:'#ebf3ef', surfaceInput:'#f6f8f6',
+  border:'#dee7e2', line:'#dee7e2', cardBorder:'#dee7e2',
+  text:'#162d27', textPrimary:'#162d27', textSecondary:'#5a6d65', muted:'#5a6d65',
+  accent:'#08634f', accentText:'#ffffff', accentHover:'#054437', accentLight:'#e1f4ec',
+  success:'#087452', successBg:'#e5f6ee', hero:'#e5f4ec',
+};
+const webDark = {
+  ...DarkColors,
+  bg:'#0e1b18', background:'#0e1b18', surface:'#172924', surface2:'#20372f',
+  line:'#2e4840', border:'#2e4840', cardBorder:'#2e4840',
+  text:'#edf6f1', textPrimary:'#edf6f1', textSecondary:'#abc0b6', muted:'#abc0b6',
+  accent:'#92e3c4', accentText:'#103027', accentHover:'#aff0d7',
+};
+
 export type ThemeColors = typeof LightColors;
 
 interface ThemeContextType {
@@ -163,6 +181,7 @@ export const useTheme = () => useContext(ThemeContext);
 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
   const [isDark, setIsDark] = useState<boolean>(false);
+  const palette = Platform.OS === 'web' ? (isDark ? webDark : webLight) : (isDark ? DarkColors : LightColors);
   const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
@@ -183,7 +202,8 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     if (typeof document !== 'undefined') {
-      const bg = isDark ? DarkColors.background : LightColors.background;
+      const bg = palette.background;
+      document.documentElement.dataset.astra = isDark ? 'dark' : 'light';
       document.body.style.backgroundColor = bg;
       if (document.documentElement) {
         document.documentElement.style.backgroundColor = bg;
@@ -209,7 +229,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     <ThemeContext.Provider
       value={{
         isDark,
-        colors: isDark ? DarkColors : LightColors,
+        colors: palette,
         toggleTheme,
         setTheme,
       }}

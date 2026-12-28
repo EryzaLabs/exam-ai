@@ -1322,6 +1322,12 @@ export default function MockTestScreen() {
         </View>
       </View>
 
+      {Platform.OS === 'web' && <View accessibilityRole="progressbar" accessibilityLabel="Questions answered"
+        accessibilityValue={{min:0, max:questions.length, now:stats.answered}}
+        style={{height:5,backgroundColor:colors.surface2}}>
+        <View style={{height:5,backgroundColor:colors.accent,width:`${(100 * stats.answered) / Math.max(1, questions.length)}%`}}/>
+      </View>}
+
       {/* Main Examination View (Two-column on wide screens) */}
       <View style={styles.workspaceRow}>
         {/* Left Column: Active Question */}
@@ -1343,7 +1349,7 @@ export default function MockTestScreen() {
               ]}
             >
               {/* Question Sub-Header */}
-              <View style={[styles.qHeaderRow, { borderBottomColor: colors.line }]}>
+              <View style={[styles.qHeaderRow, isNarrow && Platform.OS === 'web' && {flexWrap:'wrap',gap:8}, { borderBottomColor: colors.line }]}>
                 <View style={styles.qNumWrap}>
                   <Text style={[styles.qIndexText, { color: colors.text }]}>
                     Question {currentQuestionIndex + 1} of {questions.length}
@@ -1452,11 +1458,14 @@ export default function MockTestScreen() {
                       style={[
                         styles.optionBtn,
                         {
-                          backgroundColor: isSelected ? colors.surface2 : colors.surface,
+                          backgroundColor: isSelected ? (Platform.OS === 'web' ? colors.successBg : colors.surface2) : colors.surface,
                           borderColor: isSelected ? colors.accent : colors.line,
                           borderRadius: radii.button,
                         },
                       ]}
+                      accessibilityRole="radio"
+                      accessibilityState={{ checked: isSelected }}
+                      accessibilityLabel={letter + '. ' + cleanHtml(opt)}
                       onPress={() => handleSelectOption(idx)}
                       activeOpacity={0.7}
                     >
@@ -1494,7 +1503,7 @@ export default function MockTestScreen() {
             </View>
 
             {/* Bottom Actions Row */}
-            <View style={styles.bottomControls}>
+            <View testID="exam-actions" style={styles.bottomControls}>
               <Button
                 title="Previous"
                 variant="secondary"
@@ -1504,7 +1513,7 @@ export default function MockTestScreen() {
                 icon={<ChevronLeft size={16} color={colors.text} />}
               />
 
-              <View style={styles.middleButtons}>
+              <View style={[styles.middleButtons, Platform.OS === 'web' && width < 660 && {width:'100%', justifyContent:'center', flexWrap:'wrap'}]}>
                 {currentState?.selectedOption !== null && currentState?.selectedOption !== undefined && (
                   <Button
                     title="Clear"
@@ -1775,7 +1784,8 @@ const styles = StyleSheet.create({
     borderWidth: 1,
   },
   timerText: {
-    fontSize: 14,
+    fontVariant:['tabular-nums'],
+    fontSize: Platform.OS === 'web' ? 16 : 14,
     letterSpacing: 0.5,
   },
   paletteTriggerBtn: {
@@ -1792,6 +1802,7 @@ const styles = StyleSheet.create({
     fontWeight: '600',
   },
   workspaceRow: {
+    ...(Platform.OS === 'web' ? {maxWidth:1320, width:'100%', alignSelf:'center'} : {}),
     flex: 1,
     flexDirection: 'row',
     minWidth: 0,
@@ -1805,7 +1816,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   questionCenterWrapper: {
-    maxWidth: 780,
+    maxWidth: Platform.OS === 'web' ? 860 : 780,
     width: '100%',
   },
   questionBox: {
@@ -1891,8 +1902,8 @@ const styles = StyleSheet.create({
   },
   optionLabel: {
     flex: 1,
-    fontSize: 14.5,
-    lineHeight: 21,
+    fontSize: Platform.OS === 'web' ? 16 : 14.5,
+    lineHeight: Platform.OS === 'web' ? 24 : 21,
   },
   kbdNum: {
     paddingHorizontal: 6,
@@ -1917,7 +1928,7 @@ const styles = StyleSheet.create({
     gap: 8,
   },
   desktopPaletteRail: {
-    width: 280,
+    width: Platform.OS === 'web' ? 310 : 280,
     borderLeftWidth: 1,
     flexDirection: 'column',
   },

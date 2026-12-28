@@ -400,7 +400,7 @@ export default function TestResultScreen() {
   }
 
   return (
-    <AppShell maxWidth={840}>
+    <AppShell maxWidth={Platform.OS === 'web' ? 1000 : 840}>
       <ScrollView
         contentContainerStyle={styles.scrollContent}
         showsVerticalScrollIndicator={false}
@@ -422,7 +422,7 @@ export default function TestResultScreen() {
           <View style={{ marginBottom: 14 }}>
             <Text
               style={{
-                fontSize: 20,
+                fontSize: Platform.OS === 'web' ? 27 : 20,
                 fontWeight: '700',
                 color: colors.text,
                 fontFamily: Platform.OS === 'web' ? typography.headingFamily : undefined,
@@ -435,7 +435,7 @@ export default function TestResultScreen() {
         ) : null}
 
         {/* Section 1: Score & Performance Summary Card */}
-        <Card style={styles.scoreCard}>
+        <Card isHero={Platform.OS === 'web'} style={styles.scoreCard}>
           <View style={styles.scoreSummaryRow}>
             {/* Score Ring */}
             <ProgressRing

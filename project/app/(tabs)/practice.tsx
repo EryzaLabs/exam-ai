@@ -8,6 +8,7 @@ import {
   TextInput,
   ActivityIndicator,
   Platform,
+  useWindowDimensions,
 } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import {
@@ -46,6 +47,8 @@ export interface TopicGroup {
 }
 
 export default function PracticeScreen() {
+  const { width } = useWindowDimensions();
+  const compact = Platform.OS === 'web' && width < 700;
   const { user } = useAuth();
   const { isSubscribed } = useSub();
   const { examMode, examInfo } = useExam();
@@ -163,6 +166,9 @@ export default function PracticeScreen() {
       setSelectedTopicGroup(group);
     } else if (group && group.papers.length === 1) {
       startPaperTest(group.papers[0]);
+    } else if (Platform.OS === 'web') {
+      setTopicSearchQuery(topicName);
+      requestAnimationFrame(() => document.getElementById('syllabus-topics-section')?.scrollIntoView({ block:'start' }));
     } else {
       const fallbackPaper = INITIAL_TOPIC_PAPERS[0] || INITIAL_PAPERS_CATALOG[0];
       if (fallbackPaper) startPaperTest(fallbackPaper);
@@ -206,7 +212,7 @@ export default function PracticeScreen() {
         )}
 
         {/* 4 Clear Entry Cards */}
-        <View style={styles.cardsGrid}>
+        <View style={[styles.cardsGrid, compact && { flexDirection:'column', flexWrap:'nowrap' }]}>
           {/* 1. Quick Practice */}
           <Card
             isHero
@@ -230,15 +236,15 @@ export default function PracticeScreen() {
                 },
               ]}
             >
-              Quick Practice
+              {t('Quick practice', 'त्वरित अभ्यास')}
             </Text>
             <Text style={[styles.cardDescription, { color: colors.muted }]}>
-              Random syllabus test to test your recall under timed CBT conditions.
+              {t('Start a timed paper from your syllabus.', 'अपने पाठ्यक्रम से समयबद्ध पेपर शुरू करें।')}
             </Text>
 
             <View style={[styles.cardFooter, { borderTopColor: colors.line }]}>
               <Text style={[styles.cardActionText, { color: colors.accent }]}>
-                Start quick session
+                {t('Start practice', 'अभ्यास शुरू करें')}
               </Text>
               <ArrowRight size={14} color={colors.accent} />
             </View>
@@ -271,15 +277,15 @@ export default function PracticeScreen() {
                 },
               ]}
             >
-              Topic Wise Practice
+              {t('Practise by topic', 'विषयवार अभ्यास')}
             </Text>
             <Text style={[styles.cardDescription, { color: colors.muted }]}>
-              Drill down by syllabus subject. Choose official question sets per topic.
+              {t('Find a question set for a specific topic.', 'किसी खास विषय का प्रश्न सेट खोजें।')}
             </Text>
 
             <View style={[styles.cardFooter, { borderTopColor: colors.line }]}>
               <Text style={[styles.cardActionText, { color: colors.accent }]}>
-                Browse syllabus topics
+                {t('Choose a topic', 'विषय चुनें')}
               </Text>
               <ArrowRight size={14} color={colors.accent} />
             </View>
@@ -307,15 +313,15 @@ export default function PracticeScreen() {
                 },
               ]}
             >
-              Custom Test Builder
+              {t('Custom test', 'कस्टम टेस्ट')}
             </Text>
             <Text style={[styles.cardDescription, { color: colors.muted }]}>
-              Build your own examination. Choose question count, duration, and syllabus topics.
+              {t('Choose the topics, duration and number of questions.', 'विषय, अवधि और प्रश्नों की संख्या चुनें।')}
             </Text>
 
             <View style={[styles.cardFooter, { borderTopColor: colors.line }]}>
               <Text style={[styles.cardActionText, { color: colors.accent }]}>
-                Build custom test
+                {t('Build a test', 'टेस्ट बनाएँ')}
               </Text>
               <ArrowRight size={14} color={colors.accent} />
             </View>
@@ -346,15 +352,15 @@ export default function PracticeScreen() {
                 },
               ]}
             >
-              AI Custom Generator
+              {t('AI practice', 'एआई अभ्यास')}
             </Text>
             <Text style={[styles.cardDescription, { color: colors.muted }]}>
-              Enter any concept or topic. AI crafts focused questions with deep derivations.
+              {t('Describe a concept to generate practice questions.', 'अभ्यास प्रश्न बनाने के लिए अवधारणा लिखें।')}
             </Text>
 
             <View style={[styles.cardFooter, { borderTopColor: colors.line }]}>
               <Text style={[styles.cardActionText, { color: colors.accent }]}>
-                Generate with AI
+                {t('Generate questions', 'प्रश्न बनाएँ')}
               </Text>
               <ArrowRight size={14} color={colors.accent} />
             </View>
@@ -372,7 +378,7 @@ export default function PracticeScreen() {
               },
             ]}
           >
-            Syllabus Topics & Practice Sets
+            {t('Practice sets', 'अभ्यास सेट')}
           </Text>
           <Text style={[styles.sectionSubtitle, { color: colors.muted }]}>
             {isSubscribed
@@ -390,7 +396,8 @@ export default function PracticeScreen() {
             <Search size={15} color={colors.muted} />
             <TextInput
               style={[styles.topicSearchInput, { color: colors.text }]}
-              placeholder="Filter topics..."
+              accessibilityLabel={t('Search topics','विषय खोजें')}
+              placeholder={t('Filter topics','विषय खोजें')}
               placeholderTextColor={colors.muted}
               value={topicSearchQuery}
               onChangeText={setTopicSearchQuery}
@@ -399,6 +406,12 @@ export default function PracticeScreen() {
 
           {/* Topic Rows */}
           <View style={styles.topicRowsList}>
+            {Platform.OS === 'web' && !filteredTopicGroups.length && (
+              <Card>
+                <Text style={{color:colors.text, marginBottom:16}}>{t('No matching practice sets. Try a shorter topic name.', 'कोई अभ्यास सेट नहीं मिला। छोटा नाम आज़माएँ।')}</Text>
+                <Button title={t('Show all topics','सभी विषय देखें')} onPress={() => setTopicSearchQuery('')}/>
+              </Card>
+            )}
             {filteredTopicGroups.map((group, idx) => (
               <Card
                 key={idx}
@@ -509,7 +522,7 @@ export default function PracticeScreen() {
 
 const styles = StyleSheet.create({
   scrollContent: {
-    padding: 24,
+    padding: Platform.OS === 'web' ? 16 : 24,
     paddingBottom: 48,
   },
   headerBlock: {
@@ -520,6 +533,7 @@ const styles = StyleSheet.create({
     fontWeight: '700',
     marginBottom: 6,
     letterSpacing: -0.3,
+    ...(Platform.OS === 'web' ? { fontSize: 30, lineHeight: 39, letterSpacing: -0.8 } : {}),
   },
   screenSubtitle: {
     fontSize: 14,
@@ -542,8 +556,9 @@ const styles = StyleSheet.create({
     marginBottom: 32,
   },
   entryCard: {
-    flex: 1,
-    minWidth: 280,
+    flex: Platform.OS === 'web' ? 0 : 1,
+    ...(Platform.OS === 'web' ? { flexGrow:1 } : {}),
+    minWidth: Platform.OS === 'web' ? '45%' : 280,
     padding: 20,
     justifyContent: 'space-between',
   },
@@ -566,8 +581,8 @@ const styles = StyleSheet.create({
     marginBottom: 6,
   },
   cardDescription: {
-    fontSize: 13,
-    lineHeight: 18,
+    fontSize: Platform.OS === 'web' ? 15 : 13,
+    lineHeight: Platform.OS === 'web' ? 22 : 18,
     marginBottom: 16,
   },
   cardFooter: {

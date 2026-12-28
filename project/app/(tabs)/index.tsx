@@ -312,11 +312,12 @@ export default function HomeScreen() {
 
   const suggestedPapers = useMemo(() => {
     const filtered = catalogPapers.filter((p: any) => {
+      if (Platform.OS === 'web' && examMode === 'uppsc') return p.series === 'uppsc' || p.filename?.startsWith('uppsc/');
       if (examMode === 'pgt') return p.series === 'pgt' || p.filename?.includes('pgt');
       if (examMode === 'tgt') return p.series === 'tgt' || p.filename?.includes('tgt');
       return p.filename?.includes('full_mocks/') || p.series === 'upsc';
     });
-    const base = filtered.length > 0 ? filtered : catalogPapers;
+    const base = filtered.length > 0 || Platform.OS === 'web' ? filtered : catalogPapers;
     const attemptedKeys = new Set(
       testHistory.flatMap((h: any) => [h.testId, h.filename].filter(Boolean))
     );
@@ -341,6 +342,17 @@ export default function HomeScreen() {
   // 1. GUEST STATE
   if (showFirstVisitPicker) {
     return <ExamPicker />;
+  }
+
+  if (Platform.OS === 'web') {
+    const { Dashboard } = require('@/components/web/StudyHome') as typeof import('@/components/web/StudyHome');
+    return <Dashboard
+      name={profile?.displayName || user?.displayName}
+      activeTests={activeTests} history={testHistory} accuracy={overallAccuracy}
+      questions={totalAttemptedQuestions} minutes={totalMinutesSpent}
+      streak={streakInfo.currentStreak} weak={weakTopics.find(topic => topic.total > 0)}
+      suggestions={suggestedPapers} quizzes={importantQuizzes}
+    />;
   }
 
   const hasPastAttempts = testHistory.length > 0;
@@ -558,7 +570,6 @@ export default function HomeScreen() {
                       styles.warmUpTitle,
                       {
                         color: colors.text,
-                        fontFamily: Platform.OS === 'web' ? typography.headingFamily : undefined,
                       },
                     ]}
                   >
@@ -598,7 +609,6 @@ export default function HomeScreen() {
                           styles.goalHeadline,
                           {
                             color: colors.text,
-                            fontFamily: Platform.OS === 'web' ? typography.headingFamily : undefined,
                           },
                         ]}
                       >
@@ -621,7 +631,6 @@ export default function HomeScreen() {
                       styles.sectionHeaderTitle,
                       {
                         color: colors.text,
-                        fontFamily: Platform.OS === 'web' ? typography.headingFamily : undefined,
                       },
                     ]}
                   >
@@ -706,7 +715,6 @@ export default function HomeScreen() {
                         styles.continueTitle,
                         {
                           color: colors.text,
-                          fontFamily: Platform.OS === 'web' ? typography.headingFamily : undefined,
                         },
                       ]}
                       numberOfLines={1}
@@ -755,7 +763,6 @@ export default function HomeScreen() {
                       styles.recommendedTitle,
                       {
                         color: colors.text,
-                        fontFamily: Platform.OS === 'web' ? typography.headingFamily : undefined,
                       },
                     ]}
                   >
@@ -848,7 +855,6 @@ export default function HomeScreen() {
                         styles.sectionHeaderTitle,
                         {
                           color: colors.text,
-                          fontFamily: Platform.OS === 'web' ? typography.headingFamily : undefined,
                         },
                       ]}
                     >

@@ -7,6 +7,7 @@ import {
   Image,
   ActivityIndicator,
   useWindowDimensions,
+  Platform,
   Linking,
 } from 'react-native';
 import { router } from 'expo-router';
@@ -34,12 +35,17 @@ export default function BooksStorefrontScreen() {
   const [error, setError] = useState<string | null>(null);
   const [catalog, setCatalog] = useState<DigitalBookCatalogResponse | null>(null);
 
+  const [retry, setRetry] = useState(0);
   useEffect(() => {
+    let current = true;
+    setError(null);
+    setLoading(true);
     fetchDigitalCatalog()
-      .then((res) => setCatalog(res))
-      .catch((err) => setError(err?.message || 'Unable to load digital books'))
-      .finally(() => setLoading(false));
-  }, []);
+      .then((res) => { if (current) setCatalog(res); })
+      .catch((err) => { if (current) setError(err?.message || 'Unable to load digital books'); })
+      .finally(() => { if (current) setLoading(false); });
+    return () => { current = false; };
+  }, [retry]);
 
   if (loading) {
     return (
@@ -102,7 +108,9 @@ export default function BooksStorefrontScreen() {
               <Text style={{ fontSize: 15, fontWeight: '600', color: colors.muted, textDecorationLine: 'line-through' }}>
                 MRP {mrpStr}
               </Text>
-              <Pill label={t('85% OFF', '85% छूट')} variant="accent" />
+              {catalog && catalog.mrpPaise && catalog.mrpPaise > catalog.pricePaise ? (
+                <Pill label={Math.round(100*(1-catalog.pricePaise/catalog.mrpPaise))+t('% off','% छूट')} variant="accent" />
+              ) : null}
               <Text style={{ fontSize: 12.5, fontWeight: '600', color: colors.muted }}>
                 {t('one-time • instant PDF download', 'एक बार भुगतान • तुरंत PDF डाउनलोड')}
               </Text>
@@ -142,7 +150,7 @@ export default function BooksStorefrontScreen() {
   return (
     <AppShell maxWidth={980}>
       <ScrollView contentContainerStyle={styles.container} showsVerticalScrollIndicator={false}>
-        <View style={styles.headerRow}>
+        <View style={[styles.headerRow, Platform.OS === 'web' && !isWide && {flexDirection:'column', alignItems:'stretch'}]}>
           <View style={{ flex: 1 }}>
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginBottom: 6 }}>
               <BookOpen size={20} color={colors.accent} />
@@ -160,7 +168,7 @@ export default function BooksStorefrontScreen() {
               )}
             </Text>
             <Text style={[styles.pageSub, { color: colors.muted }]}>
-              {t(
+              {Platform.OS === 'web' ? t('Choose an edition and preview a chapter before buying.', 'खरीदने से पहले संस्करण चुनें और एक अध्याय देखें।') : t(
                 `Best for last-minute focused revision — includes a complete 10-Day Study Plan. Instant PDF download just for ${priceStr} per edition.`,
                 `तेज़ और सटीक रिवीजन के लिए सर्वोत्तम — 10-दिवसीय अध्ययन योजना शामिल। केवल ${priceStr} में तुरंत PDF डाउनलोड।`
               )}
@@ -179,7 +187,17 @@ export default function BooksStorefrontScreen() {
 
         {error ? (
           <Card style={{ borderColor: colors.danger, marginBottom: 16 }}>
-            <Text style={{ color: colors.danger }}>{error}</Text>
+            {Platform.OS === 'web' ? <>
+              <Text style={{color:colors.text, fontSize:16, marginBottom:16}}>
+                {t('The store is temporarily unavailable. You can still read a sample.', 'स्टोर अभी उपलब्ध नहीं है। आप नमूना पढ़ सकते हैं।')}
+              </Text>
+              <View style={{flexDirection:'row', gap:10, flexWrap:'wrap'}}>
+                <Button title={t('Try again','फिर कोशिश करें')} variant="primary" onPress={()=>setRetry(value=>value+1)}/>
+                {(['english','hindi'] as const).map(lang=>
+                  <Button key={lang} title={lang==='english'?'English sample':'हिंदी नमूना'}
+                    onPress={()=>window.open('/samples/books/astra-principal-'+lang+'-2027-sample.pdf','_blank','noopener,noreferrer')}/>)}
+              </View>
+            </> : <Text style={{ color: colors.danger }}>{error}</Text>}
           </Card>
         ) : null}
 
@@ -208,7 +226,7 @@ export default function BooksStorefrontScreen() {
 
 const styles = StyleSheet.create({
   center: { flex: 1, justifyContent: 'center', alignItems: 'center', padding: 40 },
-  container: { paddingBottom: 48 },
+  container: { paddingBottom: 48, ...(Platform.OS === 'web' ? { paddingHorizontal:16, paddingTop:28 } : {}) },
   headerRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start', gap: 16, flexWrap: 'wrap', marginBottom: 20 },
   eyebrow: { fontSize: 12, fontWeight: '800', letterSpacing: 0.7 },
   pageTitle: { fontSize: 28, fontWeight: '800', lineHeight: 34, marginBottom: 6 },

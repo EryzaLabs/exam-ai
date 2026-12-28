@@ -23,6 +23,7 @@ import {
   Folder,
   ChevronRight,
 } from 'lucide-react-native';
+import { useLanguage } from '@/context/language-context';
 import { useAuth } from '@/context/auth-context';
 import { useSub } from '@/context/subscription-context';
 import { useExam, EXAMS, ExamTarget } from '@/context/exam-context';
@@ -41,6 +42,7 @@ import SeriesCard from '@/components/chalkboard/SeriesCard';
 import OfferCard from '@/components/chalkboard/OfferCard';
 
 export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
+  const { t } = useLanguage();
   const { user } = useAuth();
   const { isSubscribed } = useSub();
   const { examMode, setExamMode, examInfo, formatTestTitle } = useExam();
@@ -63,6 +65,14 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
   useEffect(() => {
     setVisibleLimit(50);
   }, [selectedType, examMode, searchQuery, selectedSeriesId, selectedTopicName]);
+
+  useEffect(() => {
+    if (Platform.OS !== 'web') return;
+    setSelectedSeriesId(null);
+    setSelectedTopicName(null);
+    setSearchQuery(params.q || '');
+    setSelectedType(params.category === 'topic' || params.category === 'pyq' || params.category === 'full' ? params.category : 'all');
+  }, [examMode, params.q, params.category]);
 
   // Sync examMode if examId param passed in URL
   useEffect(() => {
@@ -323,6 +333,9 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
     return pool;
   }, [papers, examMode, examPapers, selectedSeriesId, selectedType, selectedTopicName, extractTopicName, searchQuery]);
 
+  const showSeries = !selectedSeriesId && seriesList.length > 1 &&
+    (Platform.OS !== 'web' || (!searchQuery.trim() && selectedType === 'all'));
+
   // Start / Resume / Review test
   const handleStartTest = (paper: ServerPaper) => {
     const hasActive =
@@ -334,6 +347,7 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
       router.push({
         pathname: '/mock-test',
         params: {
+          ...(Platform.OS === 'web' ? { resume: 'true' } : {}),
           testId: paper.testId || paper.id,
           filename: paper.filename,
         },
@@ -411,7 +425,7 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
   }
 
   return (
-    <AppShell maxWidth={840}>
+    <AppShell maxWidth={Platform.OS === 'web' ? 1060 : 840}>
       <ScrollView
         contentContainerStyle={styles.scrollContent}
         showsVerticalScrollIndicator={false}
@@ -439,13 +453,18 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
               },
             ]}
           >
-            {selectedSeriesId
+            {Platform.OS === 'web' && !selectedSeriesId
+              ? (examMode === 'all' ? t('Test library','टेस्ट संग्रह') : activeExamInfo.shortName + t(' tests',' टेस्ट'))
+              : selectedSeriesId
               ? seriesList.find((s) => s.id === selectedSeriesId)?.title || 'Series Tests'
               : `${activeExamInfo.shortName} Test Series`}
           </Text>
 
           <Text style={[styles.screenSubtitle, { color: colors.muted }]}>
-            {selectedSeriesId
+            {Platform.OS === 'web' ? (showSeries
+              ? t('Choose a subject to see its papers.', 'पेपर देखने के लिए विषय चुनें।')
+              : t('Find a paper, resume a test or review an attempt.', 'पेपर खोजें, टेस्ट जारी रखें या अपने उत्तर देखें।'))
+              : selectedSeriesId
               ? isSubscribed
                 ? 'Complete timed mock examinations and previous year solved papers. Full access unlocked.'
                 : 'Complete timed mock examinations and previous year solved papers. Free samples are available below.'
@@ -454,7 +473,7 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
         </View>
 
         {/* 1. SERIES LIST (When no specific subject is selected in multi-subject exams) */}
-        {!selectedSeriesId && seriesList.length > 1 ? (
+        {showSeries ? (
           <View style={styles.seriesGrid}>
             {seriesList.map((series) => (
               <SeriesCard
@@ -484,7 +503,9 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
                 <Search size={16} color={colors.muted} />
                 <TextInput
                   style={[styles.searchInput, { color: colors.text }]}
-                  placeholder="Search papers by year, shift, or topic..."
+                  accessibilityLabel={t('Search tests','टेस्ट खोजें')}
+                  placeholder={t('Search papers by year, shift or topic','वर्ष, शिफ्ट या विषय खोजें')}
+                  clearButtonMode="while-editing"
                   placeholderTextColor={colors.muted}
                   value={searchQuery}
                   onChangeText={setSearchQuery}
@@ -492,6 +513,14 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
               </View>
             </View>
 
+            {Platform.OS === 'web' && !!searchQuery.trim() && (
+              <View style={{flexDirection:'row', justifyContent:'space-between', alignItems:'center'}}>
+                <Text accessibilityLiveRegion="polite" style={{color:colors.muted}}>
+                  {selectedType === 'topic' && !selectedTopicName ? topicGroups.length : filteredTests.length} {t('results','परिणाम')}
+                </Text>
+                <Button variant="ghost" size="sm" title={t('Clear search','खोज हटाएँ')} onPress={()=>setSearchQuery('')}/>
+              </View>
+            )}
             {/* Filter Chips */}
             <ScrollView
               horizontal
@@ -499,7 +528,7 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
               contentContainerStyle={styles.filterChipsRow}
             >
               <Chip
-                label="All Tests"
+                label={t('All tests','सभी टेस्ट')}
                 count={selectedSeriesId ? filteredTests.length : examPapers.length}
                 active={selectedType === 'all'}
                 onPress={() => {
@@ -509,7 +538,7 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
               />
               {(examMode === 'upsc' || examMode === 'uppsc' || examMode === 'all') && (
                 <Chip
-                  label="Full Mocks"
+                  label={t('Full mocks','पूर्ण मॉक')}
                   count={
                     examPapers.filter(
                       (p) =>
@@ -528,7 +557,7 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
               )}
               {(examMode === 'tgt' || examMode === 'pgt' || examMode === 'all') && (
                 <Chip
-                  label="Official Solved Papers"
+                  label={t('Solved papers','हल किए पेपर')}
                   count={examPapers.filter((p) => p.isPYQ || p.filename?.includes('tgt_pgt')).length}
                   active={selectedType === 'pyq'}
                   onPress={() => {
@@ -538,7 +567,7 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
                 />
               )}
               <Chip
-                label="Topic Wise"
+                label={t('Topic wise','विषयवार')}
                 count={topicGroups.length}
                 active={selectedType === 'topic'}
                 onPress={() => {
@@ -635,7 +664,7 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
                   activeAttempts.get(paper.testId || '') ||
                   activeAttempts.get(paper.filename);
 
-                const status = comp ? 'completed' : inProg ? 'in-progress' : 'not-started';
+                const status = Platform.OS === 'web' && inProg ? 'in-progress' : comp ? 'completed' : inProg ? 'in-progress' : 'not-started';
                 const score = comp ? Math.round(comp.accuracy || 0) : undefined;
                 const displayTitle = formatTestTitle ? formatTestTitle(paper.title, paper.filename) : paper.title;
 
@@ -789,6 +818,7 @@ const styles = StyleSheet.create({
     fontWeight: '700',
     letterSpacing: -0.4,
     marginBottom: 6,
+    ...(Platform.OS === 'web' ? { fontSize: 30, lineHeight: 39, letterSpacing: -0.8 } : {}),
   },
   screenSubtitle: {
     fontSize: 14,
@@ -826,7 +856,7 @@ const styles = StyleSheet.create({
     paddingVertical: 2,
   },
   testList: {
-    gap: 6,
+    gap: Platform.OS === 'web' ? 10 : 6,
   },
   topicCard: {
     flexDirection: 'row',

@@ -532,7 +532,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   innerWrapper: {
-    maxWidth: 820,
+    maxWidth: Platform.OS === 'web' ? 1060 : 820,
     width: '100%',
   },
 });

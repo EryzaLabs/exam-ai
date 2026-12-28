@@ -1,6 +1,12 @@
+import { Platform } from 'react-native';
 import { auth } from './firebaseConfig';
 
-const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || 'http://localhost:5670/api';
+// Match the paper catalog on deployed web builds when no URL was injected.
+const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || (
+  Platform.OS === 'web' && !__DEV__
+    ? 'https://astra-backend.eryzalabs.cloud/api'
+    : 'http://localhost:5670/api'
+);
 
 export interface ShippingPinRule {
   prefix: string;
