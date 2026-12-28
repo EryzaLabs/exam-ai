@@ -230,14 +230,31 @@ export default function BookEditionDetailScreen() {
                   </View>
                 ))}
               </View>
-              <Button
-                title={t('Preview Free Sample PDF (1 page)', 'निःशुल्क नमूना PDF देखें (1 पृष्ठ)')}
-                variant="secondary"
-                size="sm"
-                onPress={() => Linking.openURL(edition.samplePdfUrl)}
-                icon={<FileText size={15} color={colors.text} />}
-                style={{ marginTop: 6 }}
-              />
+              <View style={{ gap: 8, marginTop: 6 }}>
+                <Button
+                  title={t('Preview Free Sample PDF (1 page)', 'निःशुल्क नमूना PDF देखें (1 पृष्ठ)')}
+                  variant="secondary"
+                  size="sm"
+                  onPress={() => Linking.openURL(edition.samplePdfUrl)}
+                  icon={<FileText size={15} color={colors.text} />}
+                />
+                <Button
+                  title={t(
+                    'Preview Chapter Sample: Measurement & Evaluation (4 pages)',
+                    'अध्याय नमूना देखें: मापन एवं मूल्यांकन (4 पृष्ठ)'
+                  )}
+                  variant="secondary"
+                  size="sm"
+                  onPress={() =>
+                    Linking.openURL(
+                      slug === 'hindi'
+                        ? '/samples/books/astra-measurement-eval-hindi-sample.pdf'
+                        : '/samples/books/astra-measurement-eval-english-sample.pdf'
+                    )
+                  }
+                  icon={<FileText size={15} color={colors.text} />}
+                />
+              </View>
             </Card>
           </View>
         </View>
