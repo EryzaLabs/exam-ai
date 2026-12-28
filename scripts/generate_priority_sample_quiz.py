@@ -133,25 +133,40 @@ def render_card_png(topic_label, poll_q, out_png_path):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--count", type=int, default=12, help="Questions per mini test (10-15)")
+    parser.add_argument("--source", choices=["auto", "important", "topic_wise"], default="auto", help="Question source pool")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--send-telegram", action="store_true", help="Send PNG card + Quiz Poll via Telegram Bot API")
     parser.add_argument("--send-whatsapp", action="store_true", help="Upload PNG card + send to WhatsApp groups via Beeper Desktop API")
     args = parser.parse_args()
     q_count = max(10, min(15, args.count))
 
-    all_files = sorted(glob.glob(os.path.join(TOPIC_DIR, "*.json")))
     hist = load_history()
-    recent = set(hist.get("recent_topics", [])[-10:])
-    candidates = [p for p in PRIORITY_PATTERNS if p[0] not in recent] or PRIORITY_PATTERNS
-
     rng = random.Random()
-    group_label, regexes = rng.choice(candidates)
-    matched_files = [
-        fp for fp in all_files
-        if any(re.search(rx, os.path.basename(fp), re.I) for rx in regexes)
-    ]
-    if not matched_files:
-        raise RuntimeError(f"No matching files found for {group_label}")
+    imp_files = sorted(glob.glob(os.path.join(CUSTOM_DIR, "imp_*.json")))
+    use_important = (args.source == "important") or (args.source == "auto" and len(imp_files) > 0)
+
+    if use_important and imp_files:
+        recent_imp = set(hist.get("recent_important", [])[-max(1, len(imp_files) - 1):])
+        imp_candidates = [fp for fp in imp_files if os.path.basename(fp) not in recent_imp] or imp_files
+        chosen_fp = rng.choice(imp_candidates)
+        matched_files = [chosen_fp]
+        with open(chosen_fp, "r", encoding="utf-8") as cf:
+            meta = json.load(cf)
+        group_label = (meta.get("topic") or meta.get("title") or os.path.basename(chosen_fp)).replace(" (Important Quiz)", "")
+        if not args.dry_run:
+            hist["recent_important"] = (hist.get("recent_important", []) + [os.path.basename(chosen_fp)])[-30:]
+            save_history(hist)
+    else:
+        all_files = sorted(glob.glob(os.path.join(TOPIC_DIR, "*.json")))
+        recent = set(hist.get("recent_topics", [])[-10:])
+        candidates = [p for p in PRIORITY_PATTERNS if p[0] not in recent] or PRIORITY_PATTERNS
+        group_label, regexes = rng.choice(candidates)
+        matched_files = [
+            fp for fp in all_files
+            if any(re.search(rx, os.path.basename(fp), re.I) for rx in regexes)
+        ]
+        if not matched_files:
+            raise RuntimeError(f"No matching files found for {group_label}")
 
     pool = []
     seen = set()

@@ -397,6 +397,79 @@ export default function HomeScreen() {
     </Card>
   );
 
+  const [showAllImportant, setShowAllImportant] = useState(false);
+
+  const importantQuizzes = useMemo(() => {
+    const list = (catalogPapers || []).filter((p: any) => {
+      const fn = String(p?.filename || '');
+      return fn.startsWith('custom_mocks/') && (p.isImportant || fn.includes('imp_') || fn.includes('hourly_') || fn.includes('upsc_') || fn.includes('upessc_'));
+    });
+    const rank = (fn: string) => {
+      if (fn.startsWith('custom_mocks/imp_')) return 0;
+      if (fn.startsWith('custom_mocks/upsc_') || fn.startsWith('custom_mocks/upessc_')) return 1;
+      return 2;
+    };
+    return [...list].sort((a: any, b: any) => {
+      const ra = rank(String(a.filename || ''));
+      const rb = rank(String(b.filename || ''));
+      if (ra !== rb) return ra - rb;
+      return String(b.filename || '').localeCompare(String(a.filename || ''));
+    });
+  }, [catalogPapers]);
+
+  const renderImportantQuizzes = () => {
+    if (importantQuizzes.length === 0) return null;
+    const visible = showAllImportant ? importantQuizzes : importantQuizzes.slice(0, 6);
+    return (
+      <View style={{ marginTop: 18, gap: 10 }}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 8 }}>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+            <Text style={{ fontSize: 15, fontWeight: '800', color: colors.text }}>
+              {t('Important Quizzes (Free)', 'महत्वपूर्ण क्विज़ (निःशुल्क)')}
+            </Text>
+            <Pill label={`${importantQuizzes.length}`} variant="accent" />
+          </View>
+          {importantQuizzes.length > 6 ? (
+            <TouchableOpacity onPress={() => setShowAllImportant((v) => !v)}>
+              <Text style={{ fontSize: 12.5, fontWeight: '700', color: colors.accent }}>
+                {showAllImportant
+                  ? t('Show less', 'कम दिखाएँ')
+                  : t(`View all (${importantQuizzes.length})`, `सभी देखें (${importantQuizzes.length})`)}
+              </Text>
+            </TouchableOpacity>
+          ) : null}
+        </View>
+        <View style={{ gap: 8 }}>
+          {visible.map((q: any, idx: number) => (
+            <Card key={q.filename || q.id || idx} style={{ padding: 13 }}>
+              <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
+                <View style={{ flex: 1 }}>
+                  <Text style={{ fontSize: 13.5, fontWeight: '700', color: colors.text }} numberOfLines={2}>
+                    {q.title || q.testName || q.filename}
+                  </Text>
+                  <Text style={{ fontSize: 12, color: colors.muted, marginTop: 2 }}>
+                    {(q.totalQuestions || 12)} {t('questions', 'प्रश्न')} • {t('Free', 'निःशुल्क')}
+                  </Text>
+                </View>
+                <Button
+                  title={t('Start Quiz', 'शुरू करें')}
+                  variant="primary"
+                  size="sm"
+                  onPress={() =>
+                    router.push({
+                      pathname: '/mock-test',
+                      params: { filename: q.filename },
+                    } as any)
+                  }
+                />
+              </View>
+            </Card>
+          ))}
+        </View>
+      </View>
+    );
+  };
+
   const renderSuggestedPapers = (heading: string) => {
     if (suggestedPapers.length === 0) return null;
     return (
@@ -569,6 +642,7 @@ export default function HomeScreen() {
 
                   {/* 2 Free Sample Mock Tests directly on Home for new users */}
                   {renderSuggestedPapers(t('2 Free Sample Mock Tests', '2 मुफ़्त सैंपल मॉक टेस्ट'))}
+                  {renderImportantQuizzes()}
                 </View>
 
                 {/* Book Preorders Promo */}
@@ -871,6 +945,7 @@ export default function HomeScreen() {
 
                 {/* Suggested Mock Papers for returning users */}
                 {renderSuggestedPapers(t('Suggested Mock Papers', 'सुझाए गए मॉक पेपर'))}
+                {renderImportantQuizzes()}
 
                 {/* Non-buyers only see the offer once at the bottom */}
                 {!isSubscribed && (

@@ -1,0 +1,1121 @@
+{
+  "test_id": "imp_educational_measurement_policies_test_3",
+  "_id": "imp_educational_measurement_policies_test_3",
+  "test_name": "Educational Measurement Policies Test 3 (Important Quiz)",
+  "title": "Educational Measurement Policies Test 3 (Important Quiz)",
+  "type": "custom_mock",
+  "category": "important",
+  "isImportant": true,
+  "exam": "upsc",
+  "examBoard": "UPSC / DoE Delhi Principal & VP",
+  "topic": "Educational Measurement Policies Test 3",
+  "isFree": true,
+  "isAlwaysFree": true,
+  "price": 0,
+  "duration_minutes": 50,
+  "total_questions": 50,
+  "totalQuestions": 50,
+  "created_at": "2026-12-28T15:57:16.104651+00:00",
+  "questions": [
+    {
+      "id": "imp_educational_measurement_policies_test_3_001",
+      "question_english": "On a test with mean 70 and standard deviation 10, a student scores 85. What is the student's T- score (using T = 50 + 10Z)?",
+      "question_hindi": "On a test with mean 70 and standard deviation 10, a student scores 85. What is the student's T- score (using T = 50 + 10Z)?",
+      "options_english": [
+        "T = 60",
+        "T = 65",
+        "T = 35",
+        "T = 50 (a) T = 60 (b) T = 65 (c) T = 35 (d) T = 50"
+      ],
+      "options_hindi": [
+        "T = 60",
+        "T = 65",
+        "T = 35",
+        "T = 50 (a) T = 60 (b) T = 65 (c) T = 35 (d) T = 50"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "First, Z = (X−M)/σ = (85−70)/10 = 1.5. Then T = 50 + 10Z = 50 + 15 = 65.",
+      "explanation_hindi": "First, Z = (X−M)/σ = (85−70)/10 = 1.5. Then T = 50 + 10Z = 50 + 15 = 65.",
+      "key_facts": "Verified answer key: (B)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_002",
+      "question_english": "A grouped frequency distribution has class intervals of width 10 and a small N. The uncorrected Standard Deviation is calculated as 12. Applying Sheppard's Correction (subtracting h²/12, where h = class width) to the VARIANCE, what is the corrected Standard Deviation (rounded to one decimal)?",
+      "question_hindi": "A grouped frequency distribution has class intervals of width 10 and a small N. The uncorrected Standard Deviation is calculated as 12. Applying Sheppard's Correction (subtracting h²/12, where h = class width) to the VARIANCE, what is the corrected Standard Deviation (rounded to one decimal)?",
+      "options_english": [
+        "10.8",
+        "12.0",
+        "9.2",
+        "11.6"
+      ],
+      "options_hindi": [
+        "10.8",
+        "12.0",
+        "9.2",
+        "11.6"
+      ],
+      "correct_answer": "d",
+      "explanation_english": "Option (d) is correct.",
+      "explanation_hindi": "Option (d) is correct.",
+      "key_facts": "Verified answer key: (D)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_003",
+      "question_english": "For a test item, 32 out of 50 students in the upper-scoring group answered correctly, and 18 out of 50 in the lower-scoring group answered correctly. What is this item's discrimination index?",
+      "question_hindi": "For a test item, 32 out of 50 students in the upper-scoring group answered correctly, and 18 out of 50 in the lower-scoring group answered correctly. What is this item's discrimination index?",
+      "options_english": [
+        "D = 0.24",
+        "D = 0.32",
+        "D = 0.28",
+        "D = 0.36"
+      ],
+      "options_hindi": [
+        "D = 0.24",
+        "D = 0.32",
+        "D = 0.28",
+        "D = 0.36"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "D = (Correct in upper − Correct in lower)/n in one group = (32−18)/50 = 14/50 = 0.28.",
+      "explanation_hindi": "D = (Correct in upper − Correct in lower)/n in one group = (32−18)/50 = 14/50 = 0.28.",
+      "key_facts": "Verified answer key: (C)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_004",
+      "question_english": "A test item is answered correctly by 90 out of 150 students. What is the item's difficulty index?",
+      "question_hindi": "A test item is answered correctly by 90 out of 150 students. What is the item's difficulty index?",
+      "options_english": [
+        "0.60",
+        "0.50",
+        "0.40",
+        "0.75 (a) 0.60 (b) 0.50 (c) 0.40 (d) 0.75"
+      ],
+      "options_hindi": [
+        "0.60",
+        "0.50",
+        "0.40",
+        "0.75 (a) 0.60 (b) 0.50 (c) 0.40 (d) 0.75"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "Difficulty index = 90/150 = 0.60.",
+      "explanation_hindi": "Difficulty index = 90/150 = 0.60.",
+      "key_facts": "Verified answer key: (A)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_005",
+      "question_english": "Two examiners rank 6 essays. The sum of squared rank differences (ΣD²) between their rankings is 10. Using Spearman's Rank Difference formula, what is the coefficient of correlation between the two examiners' rankings?",
+      "question_hindi": "Two examiners rank 6 essays. The sum of squared rank differences (ΣD²) between their rankings is 10. Using Spearman's Rank Difference formula, what is the coefficient of correlation between the two examiners' rankings?",
+      "options_english": [
+        "ρ = 0.71",
+        "ρ = 0.86",
+        "ρ = 0.90",
+        "ρ = 0.94"
+      ],
+      "options_hindi": [
+        "ρ = 0.71",
+        "ρ = 0.86",
+        "ρ = 0.90",
+        "ρ = 0.94"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "ρ = 1 − (6ΣD²)/(N(N²−1)) = 1 − (6×10)/(6×35) = 1 − 60/210 = 1 − 0.286 = 0.714 ≈ 0.71.",
+      "explanation_hindi": "ρ = 1 − (6ΣD²)/(N(N²−1)) = 1 − (6×10)/(6×35) = 1 − 60/210 = 1 − 0.286 = 0.714 ≈ 0.71.",
+      "key_facts": "Verified answer key: (A)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_006",
+      "question_english": "A 50-item test is split into two 25-item halves, giving a half-test correlation of 0.40. Using the Spearman-Brown formula, what is the estimated reliability of the full 50-item test?",
+      "question_hindi": "A 50-item test is split into two 25-item halves, giving a half-test correlation of 0.40. Using the Spearman-Brown formula, what is the estimated reliability of the full 50-item test?",
+      "options_english": [
+        "0.40",
+        "0.20",
+        "0.57",
+        "0.80"
+      ],
+      "options_hindi": [
+        "0.40",
+        "0.20",
+        "0.57",
+        "0.80"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "r(full) = 2r(half)/(1+r(half)) = (2×0.40)/1.40 = 0.80/1.40 = 0.57.",
+      "explanation_hindi": "r(full) = 2r(half)/(1+r(half)) = (2×0.40)/1.40 = 0.80/1.40 = 0.57.",
+      "key_facts": "Verified answer key: (C)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_007",
+      "question_english": "Is a private unaided school in violation of the RTE Act by charging a fee at admission? Statement 1: The school charged a one-time, non- refundable 'capitation fee' of ₹50,000, disclosed in writing to parents in advance. Statement 2: The school charged the standard tuition fee applicable to all students, as approved by the state fee- regulation authority. Which one of the following is correct?",
+      "question_hindi": "Is a private unaided school in violation of the RTE Act by charging a fee at admission? Statement 1: The school charged a one-time, non- refundable 'capitation fee' of ₹50,000, disclosed in writing to parents in advance. Statement 2: The school charged the standard tuition fee applicable to all students, as approved by the state fee- regulation authority. Which one of the following is correct?",
+      "options_english": [
+        "Statement 1 alone is sufficient",
+        "Statement 2 alone is sufficient",
+        "Both statements together are required",
+        "Neither statement is sufficient"
+      ],
+      "options_hindi": [
+        "Statement 1 alone is sufficient",
+        "Statement 2 alone is sufficient",
+        "Both statements together are required",
+        "Neither statement is sufficient"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "Statement 1 alone is sufficient: the RTE Act prohibits capitation fees OUTRIGHT, regardless of advance disclosure or transparency — disclosure does not legalize it. Statement 2 alone describes lawful, regulator-approved tuition, which is not a violation at all — so it cannot establish a violation.",
+      "explanation_hindi": "Statement 1 alone is sufficient: the RTE Act prohibits capitation fees OUTRIGHT, regardless of advance disclosure or transparency — disclosure does not legalize it. Statement 2 alone describes lawful, regulator-approved tuition, which is not a violation at all — so it cannot establish a violation.",
+      "key_facts": "Verified answer key: (A)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_008",
+      "question_english": "For a distribution, should Sheppard's Correction be applied when computing the Standard Deviation from grouped data? Statement 1: The class intervals are wide and N (sample size) is small. Statement 2: The distribution's scores were originally continuous (not discrete) before being grouped into class intervals. Which one of the following is correct?",
+      "question_hindi": "For a distribution, should Sheppard's Correction be applied when computing the Standard Deviation from grouped data? Statement 1: The class intervals are wide and N (sample size) is small. Statement 2: The distribution's scores were originally continuous (not discrete) before being grouped into class intervals. Which one of the following is correct?",
+      "options_english": [
+        "Statement 1 alone is sufficient",
+        "Statement 2 alone is sufficient",
+        "Both statements together are required",
+        "Neither statement is sufficient"
+      ],
+      "options_hindi": [
+        "Statement 1 alone is sufficient",
+        "Statement 2 alone is sufficient",
+        "Both statements together are required",
+        "Neither statement is sufficient"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct.",
+      "explanation_hindi": "Option (a) is correct.",
+      "key_facts": "Verified answer key: (A)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_009",
+      "question_english": "Two variables X and Y show a correlation. Should this be interpreted as 'high correlation' per the standard rule-of-thumb table? Statement 1: The correlation coefficient is +0.42. Statement 2: The relationship between X and Y is statistically significant at the 0.05 level. Which one of the following is correct?",
+      "question_hindi": "Two variables X and Y show a correlation. Should this be interpreted as 'high correlation' per the standard rule-of-thumb table? Statement 1: The correlation coefficient is +0.42. Statement 2: The relationship between X and Y is statistically significant at the 0.05 level. Which one of the following is correct?",
+      "options_english": [
+        "Statement 1 alone is sufficient",
+        "Statement 2 alone is sufficient",
+        "Both statements together are required",
+        "Neither statement is sufficient"
+      ],
+      "options_hindi": [
+        "Statement 1 alone is sufficient",
+        "Statement 2 alone is sufficient",
+        "Both statements together are required",
+        "Neither statement is sufficient"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "l Statement 1 alone is sufficient: +0.42 falls in the ±0.30-0.49 band, which the standard rule-of-thumb a table classifies as 'low correlation', NOT high — so this alone answers the question (with a 'no'). Statement 2 (statistical significance) is a separate concept entirely — a weak correlation can still be statistically significant with a large enough sample, so it says nothing about the correlation's strength classification.",
+      "explanation_hindi": "l Statement 1 alone is sufficient: +0.42 falls in the ±0.30-0.49 band, which the standard rule-of-thumb a table classifies as 'low correlation', NOT high — so this alone answers the question (with a 'no'). Statement 2 (statistical significance) is a separate concept entirely — a weak correlation can still be statistically significant with a large enough sample, so it says nothing about the correlation's strength classification.",
+      "key_facts": "Verified answer key: (A)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_010",
+      "question_english": "Is a state government's implementation of the RTE Act's PTR (Pupil- Teacher Ratio) requirement compliant with the Schedule's timeline? Statement 1: The Schedule requires the specified PTR to be achieved within three years of the Act's commencement. Statement 2: The state achieved the specified PTR five years after the Act's commencement. Which one of the following is correct?",
+      "question_hindi": "Is a state government's implementation of the RTE Act's PTR (Pupil- Teacher Ratio) requirement compliant with the Schedule's timeline? Statement 1: The Schedule requires the specified PTR to be achieved within three years of the Act's commencement. Statement 2: The state achieved the specified PTR five years after the Act's commencement. Which one of the following is correct?",
+      "options_english": [
+        "Statement 1 alone is sufficient",
+        "Statement 2 alone is sufficient",
+        "Both statements together are required",
+        "Neither statement is sufficient"
+      ],
+      "options_hindi": [
+        "Statement 1 alone is sufficient",
+        "Statement 2 alone is sufficient",
+        "Both statements together are required",
+        "Neither statement is sufficient"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct.",
+      "explanation_hindi": "Option (c) is correct.",
+      "key_facts": "Verified answer key: (C)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_011",
+      "question_english": "Which of the following statements about the Central Advisory Board of Education (CABE) are correct? 1. CABE was first established in 1921. 2. CABE was reorganized in 1935 on the Hartog Committee's recommendation. 3. The Government of India Act, 1919 (not 1935) abolished Diarchy and gave Provincial Autonomy. 4. Sir John Sargent's 1944 memorandum was submitted through CABE, not by bypassing it. Select the correct answer using the code given below",
+      "question_hindi": "Which of the following statements about the Central Advisory Board of Education (CABE) are correct? 1. CABE was first established in 1921. 2. CABE was reorganized in 1935 on the Hartog Committee's recommendation. 3. The Government of India Act, 1919 (not 1935) abolished Diarchy and gave Provincial Autonomy. 4. Sir John Sargent's 1944 memorandum was submitted through CABE, not by bypassing it. Select the correct answer using the code given below",
+      "options_english": [
+        "1 and 2 only",
+        "1, 2 and 4 only",
+        "2, 3 and 4 only",
+        "1, 3 and 4 only"
+      ],
+      "options_hindi": [
+        "1 and 2 only",
+        "1, 2 and 4 only",
+        "2, 3 and 4 only",
+        "1, 3 and 4 only"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "1, 2 and 4 are correct — CABE was established 1921, reorganized 1935 on Hartog's recommendation, and Sargent's 1944 memorandum went through CABE. Statement 3 is false — it was the Government of India Act, 1935 (not 1919) that abolished Diarchy and introduced Provincial Autonomy; the 1919 Act had introduced Diarchy in the first place.",
+      "explanation_hindi": "1, 2 and 4 are correct — CABE was established 1921, reorganized 1935 on Hartog's recommendation, and Sargent's 1944 memorandum went through CABE. Statement 3 is false — it was the Government of India Act, 1935 (not 1919) that abolished Diarchy and introduced Provincial Autonomy; the 1919 Act had introduced Diarchy in the first place.",
+      "key_facts": "Verified answer key: (B)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_012",
+      "question_english": "Which of the following are true statements about Standardized tests, per the standard strengths/weaknesses comparison? 1. Norms are always perfectly suited to any local population, regardless of context. 2. They are typically expensive and time-consuming to develop. 3. They typically require a large, representative standardization sample. 4. They may not align precisely with a specific local curriculum. Select the correct answer using the code given below",
+      "question_hindi": "Which of the following are true statements about Standardized tests, per the standard strengths/weaknesses comparison? 1. Norms are always perfectly suited to any local population, regardless of context. 2. They are typically expensive and time-consuming to develop. 3. They typically require a large, representative standardization sample. 4. They may not align precisely with a specific local curriculum. Select the correct answer using the code given below",
+      "options_english": [
+        "1, 2 and 3 only",
+        "2, 3 and 4 only",
+        "1, 3 and 4 only",
+        "1, 2, 3 and 4"
+      ],
+      "options_hindi": [
+        "1, 2 and 3 only",
+        "2, 3 and 4 only",
+        "1, 3 and 4 only",
+        "1, 2, 3 and 4"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct.",
+      "explanation_hindi": "Option (b) is correct.",
+      "key_facts": "Verified answer key: (B)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_013",
+      "question_english": "Which of the following are true statements about early Indian educational institutions established under colonial rule? 1. Calcutta Madarsa (1781) was an early step in Orientalist- supported education. 2. Fort William College (1800) was established at Calcutta. 3. Benaras Sanskrit College (1791) was established at Benaras. 4. Fort St. George College (1818) was established at Madras. Select the correct answer using the code given below",
+      "question_hindi": "Which of the following are true statements about early Indian educational institutions established under colonial rule? 1. Calcutta Madarsa (1781) was an early step in Orientalist- supported education. 2. Fort William College (1800) was established at Calcutta. 3. Benaras Sanskrit College (1791) was established at Benaras. 4. Fort St. George College (1818) was established at Madras. Select the correct answer using the code given below",
+      "options_english": [
+        "1, 2 and 3 only",
+        "2, 3 and 4 only",
+        "1, 3 and 4 only",
+        "1, 2, 3 and 4"
+      ],
+      "options_hindi": [
+        "1, 2 and 3 only",
+        "2, 3 and 4 only",
+        "1, 3 and 4 only",
+        "1, 2, 3 and 4"
+      ],
+      "correct_answer": "d",
+      "explanation_english": "All four are accurate: Calcutta Madarsa (1781, Orientalist education), Fort William College (1800, Calcutta), Benaras Sanskrit College (1791, Benaras), Fort St. George College (1818, Madras).",
+      "explanation_hindi": "All four are accurate: Calcutta Madarsa (1781, Orientalist education), Fort William College (1800, Calcutta), Benaras Sanskrit College (1791, Benaras), Fort St. George College (1818, Madras).",
+      "key_facts": "Verified answer key: (D)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_014",
+      "question_english": "Which of the following are genuine RTE Act Section-to-provision matches? 1. Section 12(1)(c) — 25% reservation for weaker/disadvantaged sections in unaided private schools. 2. Section 21 — SMC composition of at least 75% parents/guardians, 50% women. 3. Section 16 — no child shall be expelled before completing elementary education, even if held back. 4. Section 25 — PTR specified in the Schedule to be achieved within five years of the Act's commencement. Select the correct answer using the code given below",
+      "question_hindi": "Which of the following are genuine RTE Act Section-to-provision matches? 1. Section 12(1)(c) — 25% reservation for weaker/disadvantaged sections in unaided private schools. 2. Section 21 — SMC composition of at least 75% parents/guardians, 50% women. 3. Section 16 — no child shall be expelled before completing elementary education, even if held back. 4. Section 25 — PTR specified in the Schedule to be achieved within five years of the Act's commencement. Select the correct answer using the code given below",
+      "options_english": [
+        "1, 2 and 3 only",
+        "2, 3 and 4 only",
+        "1, 3 and 4 only",
+        "1, 2, 3 and 4"
+      ],
+      "options_hindi": [
+        "1, 2 and 3 only",
+        "2, 3 and 4 only",
+        "1, 3 and 4 only",
+        "1, 2, 3 and 4"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct.",
+      "explanation_hindi": "Option (a) is correct.",
+      "key_facts": "Verified answer key: (A)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_015",
+      "question_english": "Which of the following are correctly described data-gathering tools? 1. Interview — carries a risk of the 'Hawthorne effect', where subjects alter behaviour when aware of being observed. 2. Questionnaire — items are typically written in the third person, e.g. 'Does he/she think...'. 3. Checklist — flexible, adaptable, can include non-verbal behaviour, usable with non-readers. 4. Observation schedule — records behaviour via direct observation against predetermined categories. Select the correct answer using the code given below",
+      "question_hindi": "Which of the following are correctly described data-gathering tools? 1. Interview — carries a risk of the 'Hawthorne effect', where subjects alter behaviour when aware of being observed. 2. Questionnaire — items are typically written in the third person, e.g. 'Does he/she think...'. 3. Checklist — flexible, adaptable, can include non-verbal behaviour, usable with non-readers. 4. Observation schedule — records behaviour via direct observation against predetermined categories. Select the correct answer using the code given below",
+      "options_english": [
+        "1, 3 and 4 only",
+        "1, 2 and 3 only",
+        "2, 3 and 4 only",
+        "1, 2, 3 and 4"
+      ],
+      "options_hindi": [
+        "1, 3 and 4 only",
+        "1, 2 and 3 only",
+        "2, 3 and 4 only",
+        "1, 2, 3 and 4"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "1, 3 and 4 are correctly described. Statement 2 is false — questionnaire items are typically written in the SECOND person ('Do you think...'), not the third person; this is precisely what distinguishes them from more clinical, observer-recorded tools.",
+      "explanation_hindi": "1, 3 and 4 are correctly described. Statement 2 is false — questionnaire items are typically written in the SECOND person ('Do you think...'), not the third person; this is precisely what distinguishes them from more clinical, observer-recorded tools.",
+      "key_facts": "Verified answer key: (A)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_016",
+      "question_english": "Arrange the following developments in colonial/early Indian education administration in their correct chronological order: 1. Calcutta Madarsa established. 2. Government of India Act introduces Diarchy. 3. Hartog Committee recommends CABE's reorganization. 4. Sargent's post-war reconstruction memorandum submitted. Select the correct order using the code given below",
+      "question_hindi": "Arrange the following developments in colonial/early Indian education administration in their correct chronological order: 1. Calcutta Madarsa established. 2. Government of India Act introduces Diarchy. 3. Hartog Committee recommends CABE's reorganization. 4. Sargent's post-war reconstruction memorandum submitted. Select the correct order using the code given below",
+      "options_english": [
+        "2, 1, 3, 4",
+        "1, 2, 3, 4",
+        "1, 3, 2, 4",
+        "2, 3, 1, 4"
+      ],
+      "options_hindi": [
+        "2, 1, 3, 4",
+        "1, 2, 3, 4",
+        "1, 3, 2, 4",
+        "2, 3, 1, 4"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct.",
+      "explanation_hindi": "Option (b) is correct.",
+      "key_facts": "Verified answer key: (B)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_017",
+      "question_english": "Arrange the following steps of computing a Z- score and then a T-score in the correct SEQUENCE: 1. Compute the raw score's deviation from the mean (X − M). 2. Obtain the raw score X and the distribution's mean M and SD (σ). 3. Multiply the Z-score by 10 and add 50. 4. Divide the deviation by the standard deviation to get Z. Select the correct order using the code given below",
+      "question_hindi": "Arrange the following steps of computing a Z- score and then a T-score in the correct SEQUENCE: 1. Compute the raw score's deviation from the mean (X − M). 2. Obtain the raw score X and the distribution's mean M and SD (σ). 3. Multiply the Z-score by 10 and add 50. 4. Divide the deviation by the standard deviation to get Z. Select the correct order using the code given below",
+      "options_english": [
+        "1, 2, 4, 3",
+        "2, 4, 1, 3",
+        "2, 1, 4, 3",
+        "2, 1, 3, 4"
+      ],
+      "options_hindi": [
+        "1, 2, 4, 3",
+        "2, 4, 1, 3",
+        "2, 1, 4, 3",
+        "2, 1, 3, 4"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "Correct sequence: obtain X, M, σ (2) → compute deviation X−M (1) → divide by σ to get Z (4) → multiply by 10 and add 50 to get T (3). So: 2, 1, 4, 3.",
+      "explanation_hindi": "Correct sequence: obtain X, M, σ (2) → compute deviation X−M (1) → divide by σ to get Z (4) → multiply by 10 and add 50 to get T (3). So: 2, 1, 4, 3.",
+      "key_facts": "Verified answer key: (C)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_018",
+      "question_english": "Arrange the following Five Year Plan-era education milestones in their correct chronological order: 1. Third Five Year Plan's proposals regarding multipurpose schools. 2. First Five Year Plan's targets for children aged 6-11. 3. 8th Five Year Plan's Literacy Mission targeting specific districts. 4. Sargent's 1944 post-war reconstruction memorandum. Select the correct order using the code given below",
+      "question_hindi": "Arrange the following Five Year Plan-era education milestones in their correct chronological order: 1. Third Five Year Plan's proposals regarding multipurpose schools. 2. First Five Year Plan's targets for children aged 6-11. 3. 8th Five Year Plan's Literacy Mission targeting specific districts. 4. Sargent's 1944 post-war reconstruction memorandum. Select the correct order using the code given below",
+      "options_english": [
+        "2, 4, 1, 3",
+        "4, 1, 2, 3",
+        "2, 1, 4, 3",
+        "4, 2, 1, 3"
+      ],
+      "options_hindi": [
+        "2, 4, 1, 3",
+        "4, 1, 2, 3",
+        "2, 1, 4, 3",
+        "4, 2, 1, 3"
+      ],
+      "correct_answer": "d",
+      "explanation_english": "Option (d) is correct.",
+      "explanation_hindi": "Option (d) is correct.",
+      "key_facts": "Verified answer key: (D)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_019",
+      "question_english": "All of the following are genuine components of the standard rule-of-thumb correlation interpretation table EXCEPT",
+      "question_hindi": "All of the following are genuine components of the standard rule-of-thumb correlation interpretation table EXCEPT",
+      "options_english": [
+        "±0.00 to ±0.10 is 'markedly low/negligible'",
+        "±0.30 to ±0.49 is 'low correlation'",
+        "±0.90 to ±1.00 is 'very high correlation'",
+        "±0.30 to ±0.49 is 'high correlation'"
+      ],
+      "options_hindi": [
+        "±0.00 to ±0.10 is 'markedly low/negligible'",
+        "±0.30 to ±0.49 is 'low correlation'",
+        "±0.90 to ±1.00 is 'very high correlation'",
+        "±0.30 to ±0.49 is 'high correlation'"
+      ],
+      "correct_answer": "d",
+      "explanation_english": "2 Option (d) is false and is the exception — ±0.30 to k ±0.49 is correctly classified as 'low correlation', not 'high correlation' (which is why option (b) correctly states the same band as 'low'). This item deliberately restates the same band twice with contradictory labels to test whether the candidate catches the inconsistency.",
+      "explanation_hindi": "2 Option (d) is false and is the exception — ±0.30 to k ±0.49 is correctly classified as 'low correlation', not 'high correlation' (which is why option (b) correctly states the same band as 'low'). This item deliberately restates the same band twice with contradictory labels to test whether the candidate catches the inconsistency.",
+      "key_facts": "Verified answer key: (D)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_020",
+      "question_english": "All of the following are true statements about Educational Diagnosis EXCEPT",
+      "question_hindi": "All of the following are true statements about Educational Diagnosis EXCEPT",
+      "options_english": [
+        "It covers cognitive factors impacting academic achievement",
+        "It covers 'Personality' — an individual's attitudes, interests, and emotional adjustment",
+        "It covers health-related factors affecting learning",
+        "It covers ONLY cognitive factors, disregarding emotional, health, or social factors entirely"
+      ],
+      "options_hindi": [
+        "It covers cognitive factors impacting academic achievement",
+        "It covers 'Personality' — an individual's attitudes, interests, and emotional adjustment",
+        "It covers health-related factors affecting learning",
+        "It covers ONLY cognitive factors, disregarding emotional, health, or social factors entirely"
+      ],
+      "correct_answer": "d",
+      "explanation_english": "Option (d) is correct.",
+      "explanation_hindi": "Option (d) is correct.",
+      "key_facts": "Verified answer key: (D)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_021",
+      "question_english": "All of the following are genuine features of the Vedic-age education system EXCEPT",
+      "question_hindi": "All of the following are genuine features of the Vedic-age education system EXCEPT",
+      "options_english": [
+        "Education was initially open to all Varnas",
+        "Education became restricted to selective Varnas with the passage of time",
+        "Gargi and Maitreyi are named as prominent women who participated in Vedic-age educational debates",
+        "Education remained equally open to all Varnas throughout the entire Vedic period, with no later restriction"
+      ],
+      "options_hindi": [
+        "Education was initially open to all Varnas",
+        "Education became restricted to selective Varnas with the passage of time",
+        "Gargi and Maitreyi are named as prominent women who participated in Vedic-age educational debates",
+        "Education remained equally open to all Varnas throughout the entire Vedic period, with no later restriction"
+      ],
+      "correct_answer": "d",
+      "explanation_english": "h Option (d) is false and is the exception — this directly contradicts option (b), which correctly states that access became restricted to selective Varnas over time. Options (a)-(c) are genuine, accurate features.",
+      "explanation_hindi": "h Option (d) is false and is the exception — this directly contradicts option (b), which correctly states that access became restricted to selective Varnas over time. Options (a)-(c) are genuine, accurate features.",
+      "key_facts": "Verified answer key: (D)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_022",
+      "question_english": "Consider the following statements: 1. The Z- score formula is Z = (X − M) / σ, representing a raw score's deviation from the mean divided by the standard deviation. 2. The T-score, calculated as T = 50 + 10Z, means higher Z-scores produce higher T-scores. Which of the statements given above is/are correct?",
+      "question_hindi": "Consider the following statements: 1. The Z- score formula is Z = (X − M) / σ, representing a raw score's deviation from the mean divided by the standard deviation. 2. The T-score, calculated as T = 50 + 10Z, means higher Z-scores produce higher T-scores. Which of the statements given above is/are correct?",
+      "options_english": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "options_hindi": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct.",
+      "explanation_hindi": "Option (c) is correct.",
+      "key_facts": "Verified answer key: (C)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_023",
+      "question_english": "Consider the following statements: 1. Per the RTE Act, private, unaided schools may charge capitation fees as long as the amount is disclosed transparently to parents in advance. 2. Per the RTE Act, a school found collecting capitation fees is punishable with a fine that may extend to ten times the capitation fee charged. Which of the statements given above is/are correct?",
+      "question_hindi": "Consider the following statements: 1. Per the RTE Act, private, unaided schools may charge capitation fees as long as the amount is disclosed transparently to parents in advance. 2. Per the RTE Act, a school found collecting capitation fees is punishable with a fine that may extend to ten times the capitation fee charged. Which of the statements given above is/are correct?",
+      "options_english": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "options_hindi": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "Statement 2 is true. Statement 1 is false — capitation fees are prohibited outright under the Act, regardless of disclosure; there is no transparency-based exemption.",
+      "explanation_hindi": "Statement 2 is true. Statement 1 is false — capitation fees are prohibited outright under the Act, regardless of disclosure; there is no transparency-based exemption.",
+      "key_facts": "Verified answer key: (B)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_024",
+      "question_english": "Consider the following statements: 1. The four steps in diagnosing and remedying learning difficulties are: identify the individual/group with difficulties, identify the specific nature of the difficulty, determine the causal factors, and apply remedial measures. 2. The 'Individualized Education Programme' (IEP) remediation strategy trains high-performing students to become peer trainers for classmates. 3. Per the source, 'Peer Group Learning' involves hiring external tutors from outside the school to work one-on-one with struggling students. How many of the statements given above are correct?",
+      "question_hindi": "Consider the following statements: 1. The four steps in diagnosing and remedying learning difficulties are: identify the individual/group with difficulties, identify the specific nature of the difficulty, determine the causal factors, and apply remedial measures. 2. The 'Individualized Education Programme' (IEP) remediation strategy trains high-performing students to become peer trainers for classmates. 3. Per the source, 'Peer Group Learning' involves hiring external tutors from outside the school to work one-on-one with struggling students. How many of the statements given above are correct?",
+      "options_english": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "options_hindi": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct.",
+      "explanation_hindi": "Option (a) is correct.",
+      "key_facts": "Verified answer key: (A)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_025",
+      "question_english": "Consider the following statements: 1. Per NEP 2020, school governance will separate policymaking, operations, regulation, and academic matters into four distinct bodies/functions. 2. Per NEP 2020, the State School Standards Authority (SSSA) is responsible for academic matters and curriculum, while SCERT handles regulation and accreditation. Which of the statements given above is/are correct?",
+      "question_hindi": "Consider the following statements: 1. Per NEP 2020, school governance will separate policymaking, operations, regulation, and academic matters into four distinct bodies/functions. 2. Per NEP 2020, the State School Standards Authority (SSSA) is responsible for academic matters and curriculum, while SCERT handles regulation and accreditation. Which of the statements given above is/are correct?",
+      "options_english": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "options_hindi": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "Statement 1 is true. Statement 2 reverses the roles — the SSSA handles regulation/accreditation, while SCERT (via the State Curriculum, academics, and teacher training frameworks) handles academic matters and curriculum.",
+      "explanation_hindi": "Statement 1 is true. Statement 2 reverses the roles — the SSSA handles regulation/accreditation, while SCERT (via the State Curriculum, academics, and teacher training frameworks) handles academic matters and curriculum.",
+      "key_facts": "Verified answer key: (A)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_026",
+      "question_english": "Consider the following statements: 1. A developmental (working) e-portfolio's primary objective is to judge competency in specific skills/courses for evaluation. 2. A rubric is a set of unified criteria for assessing students' work that includes descriptions of the level of performance for each criterion. Which of the statements given above is/are correct?",
+      "question_hindi": "Consider the following statements: 1. A developmental (working) e-portfolio's primary objective is to judge competency in specific skills/courses for evaluation. 2. A rubric is a set of unified criteria for assessing students' work that includes descriptions of the level of performance for each criterion. Which of the statements given above is/are correct?",
+      "options_english": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "options_hindi": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct.",
+      "explanation_hindi": "Option (b) is correct.",
+      "key_facts": "Verified answer key: (B)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_027",
+      "question_english": "Consider the following statements: 1. Per the Policy, the weight of each textbook may be printed on the textbook by the publishers, along with the GSM (Grams per Square Meter) of the paper. 2. Per the Policy, Children with Special Needs (CWSN) should each carry a heavier, reinforced single set of textbooks specially designed for durability. Which of the statements given above is/are correct?",
+      "question_hindi": "Consider the following statements: 1. Per the Policy, the weight of each textbook may be printed on the textbook by the publishers, along with the GSM (Grams per Square Meter) of the paper. 2. Per the Policy, Children with Special Needs (CWSN) should each carry a heavier, reinforced single set of textbooks specially designed for durability. Which of the statements given above is/are correct?",
+      "options_english": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "options_hindi": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "Statement 1 is true. Statement 2 is false — the Policy recommends a DOUBLE SET of textbooks (one for home, one for school) for CWSN specifically to reduce the need to carry books back and forth, not a single heavier reinforced set.",
+      "explanation_hindi": "Statement 1 is true. Statement 2 is false — the Policy recommends a DOUBLE SET of textbooks (one for home, one for school) for CWSN specifically to reduce the need to carry books back and forth, not a single heavier reinforced set.",
+      "key_facts": "Verified answer key: (A)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_028",
+      "question_english": "Consider the following statements: 1. Akbar's curriculum reforms removed Logic, Arithmetic, and Astronomy from the primary school curriculum, focusing purely on religious instruction. 2. During the medieval period, Sikandar Lodhi was the first ruler to open Maktabs and Madarsas to Hindus as well as Muslims. Which of the statements given above is/are correct?",
+      "question_hindi": "Consider the following statements: 1. Akbar's curriculum reforms removed Logic, Arithmetic, and Astronomy from the primary school curriculum, focusing purely on religious instruction. 2. During the medieval period, Sikandar Lodhi was the first ruler to open Maktabs and Madarsas to Hindus as well as Muslims. Which of the statements given above is/are correct?",
+      "options_english": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "options_hindi": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct.",
+      "explanation_hindi": "Option (b) is correct.",
+      "key_facts": "Verified answer key: (B)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_029",
+      "question_english": "Consider the following statements: 1. Norm- referenced test items are generally chosen for average difficulty value, with very easy and very difficult items rejected. 2. A criterion-referenced test measures a general category of competencies and can cover many norm-referenced tests within it. Which of the statements given above is/are correct?",
+      "question_hindi": "Consider the following statements: 1. Norm- referenced test items are generally chosen for average difficulty value, with very easy and very difficult items rejected. 2. A criterion-referenced test measures a general category of competencies and can cover many norm-referenced tests within it. Which of the statements given above is/are correct?",
+      "options_english": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "options_hindi": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "Statement 1 is true. Statement 2 is false — the description (a general competency category covering many narrower tests) matches a norm-referenced test's broad scope; criterion-referenced tests are instead narrowly focused on specific, well-defined objectives.",
+      "explanation_hindi": "Statement 1 is true. Statement 2 is false — the description (a general competency category covering many narrower tests) matches a norm-referenced test's broad scope; criterion-referenced tests are instead narrowly focused on specific, well-defined objectives.",
+      "key_facts": "Verified answer key: (A)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_030",
+      "question_english": "Consider the following statements: 1. Per NEP 2020, National Institutes will be set up within a university campus for Pali, Persian, and Prakrit, alongside Sanskrit. 2. Per NEP 2020, India has lost fewer than 20 languages in the last 50 years, and UNESCO has declared no Indian languages 'endangered'. Which of the statements given above is/are correct?",
+      "question_hindi": "Consider the following statements: 1. Per NEP 2020, National Institutes will be set up within a university campus for Pali, Persian, and Prakrit, alongside Sanskrit. 2. Per NEP 2020, India has lost fewer than 20 languages in the last 50 years, and UNESCO has declared no Indian languages 'endangered'. Which of the statements given above is/are correct?",
+      "options_english": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "options_hindi": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "Option (a) is correct.",
+      "explanation_hindi": "Option (a) is correct.",
+      "key_facts": "Verified answer key: (A)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_031",
+      "question_english": "Consider the following statements: 1. Bivariate distribution consists of paired measures on two variables for each individual, unlike a univariate distribution which has measures on only one variable. 2. Partial correlation studies the relationship between two variables while holding a third influencing variable constant. 3. Multiple correlation studies the relationship between exactly two variables only, making it identical in scope to simple correlation. How many of the statements given above are correct?",
+      "question_hindi": "Consider the following statements: 1. Bivariate distribution consists of paired measures on two variables for each individual, unlike a univariate distribution which has measures on only one variable. 2. Partial correlation studies the relationship between two variables while holding a third influencing variable constant. 3. Multiple correlation studies the relationship between exactly two variables only, making it identical in scope to simple correlation. How many of the statements given above are correct?",
+      "options_english": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "options_hindi": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "k Statements 1 and 2 are true. Statement 3 is false — multiple correlation studies the relationship between THREE OR MORE variables, not exactly two; it is broader in scope than simple correlation, not identical to it.",
+      "explanation_hindi": "k Statements 1 and 2 are true. Statement 3 is false — multiple correlation studies the relationship between THREE OR MORE variables, not exactly two; it is broader in scope than simple correlation, not identical to it.",
+      "key_facts": "Verified answer key: (B)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_032",
+      "question_english": "Consider the following statements: 1. All students in all schools will have the option of learning at least four years of a classical language of India during Grades 6-12. 2. Per NEP 2020, Sanskrit's classical literature is described as greater in volume than the combined literature of Latin and Greek. Which of the statements given above is/are correct?",
+      "question_hindi": "Consider the following statements: 1. All students in all schools will have the option of learning at least four years of a classical language of India during Grades 6-12. 2. Per NEP 2020, Sanskrit's classical literature is described as greater in volume than the combined literature of Latin and Greek. Which of the statements given above is/are correct?",
+      "options_english": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "options_hindi": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct.",
+      "explanation_hindi": "Option (c) is correct.",
+      "key_facts": "Verified answer key: (C)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_033",
+      "question_english": "Consider the following statements: 1. Per the RTE Act, monitoring of the child's right to education is entrusted to the National and State Commissions for Protection of Child Rights. 2. Per the RTE Act, a local authority must decide a grievance complaint within a period of six months. 3. Per the RTE Act, both the National Advisory Council and each State Advisory Council shall have a maximum of fifteen members each. How many of the statements given above are correct?",
+      "question_hindi": "Consider the following statements: 1. Per the RTE Act, monitoring of the child's right to education is entrusted to the National and State Commissions for Protection of Child Rights. 2. Per the RTE Act, a local authority must decide a grievance complaint within a period of six months. 3. Per the RTE Act, both the National Advisory Council and each State Advisory Council shall have a maximum of fifteen members each. How many of the statements given above are correct?",
+      "options_english": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "options_hindi": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "Statements 1 and 3 are true. Statement 2 is false — the actual timeline for a local authority to decide a grievance complaint is THREE months, not six.",
+      "explanation_hindi": "Statements 1 and 3 are true. Statement 2 is false — the actual timeline for a local authority to decide a grievance complaint is THREE months, not six.",
+      "key_facts": "Verified answer key: (B)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_034",
+      "question_english": "Assertion (A): The Coefficient of Variation (CV) is particularly useful for comparing the standard deviations of groups whose means are almost equal. Reason (R): Range is considered the most statistically robust measure of dispersion, since it accounts for every score in a distribution. Which one of the following is correct in respect of the above?",
+      "question_hindi": "Assertion (A): The Coefficient of Variation (CV) is particularly useful for comparing the standard deviations of groups whose means are almost equal. Reason (R): Range is considered the most statistically robust measure of dispersion, since it accounts for every score in a distribution. Which one of the following is correct in respect of the above?",
+      "options_english": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "options_hindi": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct.",
+      "explanation_hindi": "Option (c) is correct.",
+      "key_facts": "Verified answer key: (C)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_035",
+      "question_english": "Assertion (A): A student's Cumulative Record is organised under only THREE categorical headings: personal information, scholastic achievements, and physical health. Reason (R): The Physical Health section alone records over a dozen distinct parameters including height, weight, chest measurement, physical defects, blood group, and chronic diseases. Which one of the following is correct in respect of the above?",
+      "question_hindi": "Assertion (A): A student's Cumulative Record is organised under only THREE categorical headings: personal information, scholastic achievements, and physical health. Reason (R): The Physical Health section alone records over a dozen distinct parameters including height, weight, chest measurement, physical defects, blood group, and chronic diseases. Which one of the following is correct in respect of the above?",
+      "options_english": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "options_hindi": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "A is false — the Cumulative Record has FIVE categorical headings, not three; it also includes co- scholastic activities and habits/interests/attitudes. R is true and correctly describes the depth of the Physical Health section.",
+      "explanation_hindi": "A is false — the Cumulative Record has FIVE categorical headings, not three; it also includes co- scholastic activities and habits/interests/attitudes. R is true and correctly describes the depth of the Physical Health section.",
+      "key_facts": "Verified answer key: (C)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_036",
+      "question_english": "Assertion (A): Sigmund Freud developed the sociometric technique to study the relationship between social structures and psychological well- being. Reason (R): In a sociogram, a student not selected by anyone is called an 'isolate', while a student liked by most is called a 'star'. Which one of the following is correct in respect of the above?",
+      "question_hindi": "Assertion (A): Sigmund Freud developed the sociometric technique to study the relationship between social structures and psychological well- being. Reason (R): In a sociogram, a student not selected by anyone is called an 'isolate', while a student liked by most is called a 'star'. Which one of the following is correct in respect of the above?",
+      "options_english": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "options_hindi": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correct_answer": "d",
+      "explanation_english": "Option (d) is correct.",
+      "explanation_hindi": "Option (d) is correct.",
+      "key_facts": "Verified answer key: (D)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_037",
+      "question_english": "Assertion (A): An anecdotal record is a report of a student's behaviour recorded via informal observation, in the form of anecdotes. Reason (R): If an anecdotal record includes the recorder's interpretation of the event, this interpretation must be separated from the factual description and clearly identified as such. Which one of the following is correct in respect of the above?",
+      "question_hindi": "Assertion (A): An anecdotal record is a report of a student's behaviour recorded via informal observation, in the form of anecdotes. Reason (R): If an anecdotal record includes the recorder's interpretation of the event, this interpretation must be separated from the factual description and clearly identified as such. Which one of the following is correct in respect of the above?",
+      "options_english": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "options_hindi": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "Both true, and R explains a genuine methodological safeguard, but it explains a PRACTICE surrounding anecdotal records rather than explaining why A's basic definition holds — R does not explain A.",
+      "explanation_hindi": "Both true, and R explains a genuine methodological safeguard, but it explains a PRACTICE surrounding anecdotal records rather than explaining why A's basic definition holds — R does not explain A.",
+      "key_facts": "Verified answer key: (B)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_038",
+      "question_english": "Assertion (A): In the Vedic period, education was initially open to all Varnas, but became restricted to selective Varnas only with the passage of time. Reason (R): Gargi, Gayatri, and Maitreyi are named as prominent women seers who participated in Vedic-age educational debates and 'Parishads'. Which one of the following is correct in respect of the above?",
+      "question_hindi": "Assertion (A): In the Vedic period, education was initially open to all Varnas, but became restricted to selective Varnas only with the passage of time. Reason (R): Gargi, Gayatri, and Maitreyi are named as prominent women seers who participated in Vedic-age educational debates and 'Parishads'. Which one of the following is correct in respect of the above?",
+      "options_english": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "options_hindi": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct.",
+      "explanation_hindi": "Option (b) is correct.",
+      "key_facts": "Verified answer key: (B)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_039",
+      "question_english": "Assertion (A): Per the RTE Act, no child shall be required to pass any Board examination till completion of elementary education. Reason (R): This is consistent with the Act's broader curriculum principle that evaluation should be comprehensive and continuous, and free the child of fear, trauma, and anxiety. Which one of the following is correct in respect of the above?",
+      "question_hindi": "Assertion (A): Per the RTE Act, no child shall be required to pass any Board examination till completion of elementary education. Reason (R): This is consistent with the Act's broader curriculum principle that evaluation should be comprehensive and continuous, and free the child of fear, trauma, and anxiety. Which one of the following is correct in respect of the above?",
+      "options_english": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "options_hindi": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "Both true, and R correctly explains A: exempting elementary-stage children from Board exams is a direct application of the Act's broader principle of fear-free, comprehensive-continuous evaluation.",
+      "explanation_hindi": "Both true, and R correctly explains A: exempting elementary-stage children from Board exams is a direct application of the Act's broader principle of fear-free, comprehensive-continuous evaluation.",
+      "key_facts": "Verified answer key: (A)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_040",
+      "question_english": "Assertion (A): Per NEP 2020, the redesigned holistic progress card will reflect student progress in cognitive, affective, and psychomotor domains. Reason (R): This three-domain framework is drawn directly from Bloom's Taxonomy, which NEP 2020 explicitly credits by name as its source for the progress card's structure. Which one of the following is correct in respect of the above?",
+      "question_hindi": "Assertion (A): Per NEP 2020, the redesigned holistic progress card will reflect student progress in cognitive, affective, and psychomotor domains. Reason (R): This three-domain framework is drawn directly from Bloom's Taxonomy, which NEP 2020 explicitly credits by name as its source for the progress card's structure. Which one of the following is correct in respect of the above?",
+      "options_english": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "options_hindi": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct.",
+      "explanation_hindi": "Option (c) is correct.",
+      "key_facts": "Verified answer key: (C)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_041",
+      "question_english": "Assertion (A): Per NEP 2020, Special Education Zones (SEZs) are to be declared only in urban metropolitan regions, regardless of SEDG population density. Reason (R): Declaring an area an SEZ ensures that all education-related government schemes are implemented to their maximum extent in that region. Which one of the following is correct in respect of the above?",
+      "question_hindi": "Assertion (A): Per NEP 2020, Special Education Zones (SEZs) are to be declared only in urban metropolitan regions, regardless of SEDG population density. Reason (R): Declaring an area an SEZ ensures that all education-related government schemes are implemented to their maximum extent in that region. Which one of the following is correct in respect of the above?",
+      "options_english": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "options_hindi": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correct_answer": "d",
+      "explanation_english": "A is false — SEZs are declared in regions with LARGE SEDG populations (which may be rural or urban), not restricted to urban metropolitan areas. R is true and correctly describes the functional purpose of SEZ declaration.",
+      "explanation_hindi": "A is false — SEZs are declared in regions with LARGE SEDG populations (which may be rural or urban), not restricted to urban metropolitan areas. R is true and correctly describes the functional purpose of SEZ declaration.",
+      "key_facts": "Verified answer key: (D)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_042",
+      "question_english": "Assertion (A): Per Raza (2010), colonial education was characterized by a highly pyramidical structure, with a low school-to-higher- education transition rate. Reason (R): Colonial education, per the same characterization, quantitatively covered the vast majority of India's population, ensuring broad-based access across all social classes. Which one of the following is correct in respect of the above?",
+      "question_hindi": "Assertion (A): Per Raza (2010), colonial education was characterized by a highly pyramidical structure, with a low school-to-higher- education transition rate. Reason (R): Colonial education, per the same characterization, quantitatively covered the vast majority of India's population, ensuring broad-based access across all social classes. Which one of the following is correct in respect of the above?",
+      "options_english": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "options_hindi": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "Option (c) is correct.",
+      "explanation_hindi": "Option (c) is correct.",
+      "key_facts": "Verified answer key: (C)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_043",
+      "question_english": "Assertion (A): Sheppard's Correction is applied to adjust for 'grouping error' when calculating Standard Deviation from a frequency distribution. Reason (R): Scores within each class interval are represented by the interval's midpoint, but they tend to lie unevenly around it, especially when intervals are wide and N is small — this inflates the calculated SD without correction. Which one of the following is correct in respect of the above?",
+      "question_hindi": "Assertion (A): Sheppard's Correction is applied to adjust for 'grouping error' when calculating Standard Deviation from a frequency distribution. Reason (R): Scores within each class interval are represented by the interval's midpoint, but they tend to lie unevenly around it, especially when intervals are wide and N is small — this inflates the calculated SD without correction. Which one of the following is correct in respect of the above?",
+      "options_english": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "options_hindi": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "Both true, and R correctly explains why Sheppard's 2 Correction is necessary — the midpoint-representation assumption genuinely introduces grouping error, which the correction adjusts for.",
+      "explanation_hindi": "Both true, and R correctly explains why Sheppard's 2 Correction is necessary — the midpoint-representation assumption genuinely introduces grouping error, which the correction adjusts for.",
+      "key_facts": "Verified answer key: (A)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_044",
+      "question_english": "Assertion (A): Per the RTE Act, if a Head- teacher delays issuing a transfer certificate, the new school may lawfully deny the child admission on that ground. Reason (R): The delaying Head- teacher is instead made liable for disciplinary action under this provision. Which one of the following is correct in respect of the above?",
+      "question_hindi": "Assertion (A): Per the RTE Act, if a Head- teacher delays issuing a transfer certificate, the new school may lawfully deny the child admission on that ground. Reason (R): The delaying Head- teacher is instead made liable for disciplinary action under this provision. Which one of the following is correct in respect of the above?",
+      "options_english": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "options_hindi": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correct_answer": "d",
+      "explanation_english": "Option (d) is correct.",
+      "explanation_hindi": "Option (d) is correct.",
+      "key_facts": "Verified answer key: (D)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_045",
+      "question_english": "Assertion (A): Per the School Bag Policy, keeping a digital weighing machine on school premises is entirely optional, left to each school's discretion with no specific recommendation. Reason (R): For Classes I to V, the Policy recommends teachers check bag weight randomly every three months, on a day selected for the whole class. Which one of the following is correct in respect of the above?",
+      "question_hindi": "Assertion (A): Per the School Bag Policy, keeping a digital weighing machine on school premises is entirely optional, left to each school's discretion with no specific recommendation. Reason (R): For Classes I to V, the Policy recommends teachers check bag weight randomly every three months, on a day selected for the whole class. Which one of the following is correct in respect of the above?",
+      "options_english": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "options_hindi": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correct_answer": "d",
+      "explanation_english": "l A is false — the Policy specifically recommends a every school keep a digital weighing machine; it is not left entirely to discretion. R is true and correctly describes the Policy's random quarterly bag-weight check recommendation for Classes I-V.",
+      "explanation_hindi": "l A is false — the Policy specifically recommends a every school keep a digital weighing machine; it is not left entirely to discretion. R is true and correctly describes the Policy's random quarterly bag-weight check recommendation for Classes I-V.",
+      "key_facts": "Verified answer key: (D)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_046",
+      "question_english": "Match List I with List II: List I (A) NETF (National Educational Technology Forum) (B) NTA (National Testing Agency) (C) NRF (National Research Foundation) (D) HEGC (Higher Education Grants Council) List II (1) Governed by a rotating Board of Governors of top researchers (2) Funding based on Institutional Development Plans (3) Platform for exchanging ideas on technology use in education (4) Offers a common aptitude test plus specialized subject exams for university entrance Choose the correct combination",
+      "question_hindi": "Match List I with List II: List I (A) NETF (National Educational Technology Forum) (B) NTA (National Testing Agency) (C) NRF (National Research Foundation) (D) HEGC (Higher Education Grants Council) List II (1) Governed by a rotating Board of Governors of top researchers (2) Funding based on Institutional Development Plans (3) Platform for exchanging ideas on technology use in education (4) Offers a common aptitude test plus specialized subject exams for university entrance Choose the correct combination",
+      "options_english": [
+        "A-4, B-3, C-1, D-2",
+        "A-3, B-4, C-1, D-2",
+        "A-3, B-4, C-2, D-1",
+        "A-1, B-2, C-3, D-4"
+      ],
+      "options_hindi": [
+        "A-4, B-3, C-1, D-2",
+        "A-3, B-4, C-1, D-2",
+        "A-3, B-4, C-2, D-1",
+        "A-1, B-2, C-3, D-4"
+      ],
+      "correct_answer": "b",
+      "explanation_english": "Option (b) is correct.",
+      "explanation_hindi": "Option (b) is correct.",
+      "key_facts": "Verified answer key: (B)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_047",
+      "question_english": "Match List I with List II: List I (A) Calcutta Madarsa (1781) (B) Fort William College (1800) (C) Benaras Sanskrit College (1791) (D) Fort St. George College (1818) List II (1) Established at Madras (2) Established at Calcutta (3) An early step in Orientalist-supported education (4) Established at Benaras Choose the correct combination",
+      "question_hindi": "Match List I with List II: List I (A) Calcutta Madarsa (1781) (B) Fort William College (1800) (C) Benaras Sanskrit College (1791) (D) Fort St. George College (1818) List II (1) Established at Madras (2) Established at Calcutta (3) An early step in Orientalist-supported education (4) Established at Benaras Choose the correct combination",
+      "options_english": [
+        "A-1, B-2, C-4, D-3",
+        "A-3, B-1, C-4, D-2",
+        "A-3, B-2, C-4, D-1",
+        "A-2, B-3, C-1, D-4"
+      ],
+      "options_hindi": [
+        "A-1, B-2, C-4, D-3",
+        "A-3, B-1, C-4, D-2",
+        "A-3, B-2, C-4, D-1",
+        "A-2, B-3, C-1, D-4"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "A-3, B-2, C-4, D-1 correctly matches each institution to its accurate description/location.",
+      "explanation_hindi": "A-3, B-2, C-4, D-1 correctly matches each institution to its accurate description/location.",
+      "key_facts": "Verified answer key: (C)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_048",
+      "question_english": "Match List I with List II: List I (A) Norm- referenced test (B) Criterion-referenced test (C) Achievement test (D) Aptitude test List II (1) Can be carried out within a single school, class, or section (2) Organised on a vast population, e.g., a State (3) Relies heavily on content validation procedures (4) Relies heavily on predictive criterion validation Choose the correct combination",
+      "question_hindi": "Match List I with List II: List I (A) Norm- referenced test (B) Criterion-referenced test (C) Achievement test (D) Aptitude test List II (1) Can be carried out within a single school, class, or section (2) Organised on a vast population, e.g., a State (3) Relies heavily on content validation procedures (4) Relies heavily on predictive criterion validation Choose the correct combination",
+      "options_english": [
+        "A-1, B-2, C-3, D-4",
+        "A-2, B-1, C-4, D-3",
+        "A-2, B-1, C-3, D-4",
+        "A-4, B-2, C-3, D-1"
+      ],
+      "options_hindi": [
+        "A-1, B-2, C-3, D-4",
+        "A-2, B-1, C-4, D-3",
+        "A-2, B-1, C-3, D-4",
+        "A-4, B-2, C-3, D-1"
+      ],
+      "correct_answer": "c",
+      "explanation_english": "A-2, B-1, C-3, D-4 correctly matches each test type to its accurate characteristic.",
+      "explanation_hindi": "A-2, B-1, C-3, D-4 correctly matches each test type to its accurate characteristic.",
+      "key_facts": "Verified answer key: (C)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_049",
+      "question_english": "Match List I with List II: List I (A) Radhakrishnan Commission recommendation (B) Mudaliar Commission recommendation (C) Kothari Commission target (D) NPE 1968 provision List II (1) Three-Language Formula for non-Hindi- speaking states (2) Diversification of secondary education into multipurpose streams (3) 6% of national income for education (4) 10+2+3 structure of education Choose the correct combination",
+      "question_hindi": "Match List I with List II: List I (A) Radhakrishnan Commission recommendation (B) Mudaliar Commission recommendation (C) Kothari Commission target (D) NPE 1968 provision List II (1) Three-Language Formula for non-Hindi- speaking states (2) Diversification of secondary education into multipurpose streams (3) 6% of national income for education (4) 10+2+3 structure of education Choose the correct combination",
+      "options_english": [
+        "A-2, B-1, C-3, D-4",
+        "A-1, B-2, C-4, D-3",
+        "A-2, B-1, C-4, D-3",
+        "A-1, B-2, C-3, D-4"
+      ],
+      "options_hindi": [
+        "A-2, B-1, C-3, D-4",
+        "A-1, B-2, C-4, D-3",
+        "A-2, B-1, C-4, D-3",
+        "A-1, B-2, C-3, D-4"
+      ],
+      "correct_answer": "d",
+      "explanation_english": "A-1, B-2, C-3, D-4 is correct: Radhakrishnan Commission (Three-Language Formula), Mudaliar Commission (multipurpose secondary streams), Kothari Commission (6% target), NPE 1968 (10+2+3 structure).",
+      "explanation_hindi": "A-1, B-2, C-3, D-4 is correct: Radhakrishnan Commission (Three-Language Formula), Mudaliar Commission (multipurpose secondary streams), Kothari Commission (6% target), NPE 1968 (10+2+3 structure).",
+      "key_facts": "Verified answer key: (D)",
+      "language": "en"
+    },
+    {
+      "id": "imp_educational_measurement_policies_test_3_050",
+      "question_english": "Match List I with List II: List I (A) Section 12(1)(c) (B) Section 21 (C) Section 16 (D) Section 27 List II (1) No child shall be expelled before completing elementary education, even if held back (2) SMC composition: at least 75% parents/guardians, 50% women (3) 25% reservation for weaker/disadvantaged sections in unaided private schools (4) Restricts teacher deployment to census, disaster relief, and election duties only Choose the correct combination",
+      "question_hindi": "Match List I with List II: List I (A) Section 12(1)(c) (B) Section 21 (C) Section 16 (D) Section 27 List II (1) No child shall be expelled before completing elementary education, even if held back (2) SMC composition: at least 75% parents/guardians, 50% women (3) 25% reservation for weaker/disadvantaged sections in unaided private schools (4) Restricts teacher deployment to census, disaster relief, and election duties only Choose the correct combination",
+      "options_english": [
+        "A-3, B-2, C-1, D-4",
+        "A-1, B-2, C-3, D-4",
+        "A-3, B-1, C-2, D-4",
+        "A-2, B-3, C-1, D-4"
+      ],
+      "options_hindi": [
+        "A-3, B-2, C-1, D-4",
+        "A-1, B-2, C-3, D-4",
+        "A-3, B-1, C-2, D-4",
+        "A-2, B-3, C-1, D-4"
+      ],
+      "correct_answer": "a",
+      "explanation_english": "A-3, B-2, C-1, D-4 correctly matches each RTE Section number to its actual provision.",
+      "explanation_hindi": "A-3, B-2, C-1, D-4 correctly matches each RTE Section number to its actual provision.",
+      "key_facts": "Verified answer key: (A)",
+      "language": "en"
+    }
+  ]
+}
