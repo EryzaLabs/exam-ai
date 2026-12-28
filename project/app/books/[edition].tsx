@@ -94,12 +94,20 @@ export default function BookEditionDetailScreen() {
 
     try {
       setSubmitting(true);
-      const orderResp = await createDigitalBookOrder({
+      const orderResp: any = await createDigitalBookOrder({
         skus,
         buyerName: buyerName.trim(),
         email: email.trim(),
         phone: phone.trim(),
       });
+
+      if (orderResp.alreadyOwned && orderResp.order) {
+        setPaidOrder(orderResp.order);
+        router.replace(
+          `/books/order?id=${encodeURIComponent(orderResp.order.id)}&token=${encodeURIComponent(orderResp.order.accessToken)}` as any
+        );
+        return;
+      }
 
       const scriptOk = await loadRazorpayCheckoutScript();
       if (!scriptOk || !(window as any).Razorpay) {

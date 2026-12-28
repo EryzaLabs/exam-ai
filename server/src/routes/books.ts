@@ -1608,6 +1608,38 @@ router.get('/digital/catalog', (_req: Request, res: Response) => {
   });
 });
 
+async function reconcilePendingDigitalOrders(
+  orders: Record<string, DigitalBookOrder>,
+  matcher: (o: DigitalBookOrder) => boolean
+): Promise<boolean> {
+  const pending = Object.values(orders).filter((o) => o.status === 'created' && matcher(o));
+  if (pending.length === 0) return false;
+  let changed = false;
+  try {
+    const gw = getBookGateway();
+    for (const o of pending.slice(0, 5)) {
+      try {
+        const pays = await gw.fetchOrderPayments(o.gatewayOrderId);
+        const cap = (pays || []).find(
+          (p) => p.status === 'captured' && p.amount === o.amountPaise && String(p.currency || 'INR').toUpperCase() === 'INR'
+        );
+        if (cap) {
+          const now = new Date().toISOString();
+          o.status = 'paid';
+          o.gatewayPaymentId = cap.id;
+          o.paidAt = now;
+          o.updatedAt = now;
+          orders[o.id] = o;
+          await syncDigitalOrderToFirestore(o);
+          changed = true;
+        }
+      } catch {}
+    }
+    if (changed) saveDigitalOrders(orders);
+  } catch {}
+  return changed;
+}
+
 router.post('/digital/create-order', optionalAuth, async (req: AuthenticatedRequest, res: Response) => {
   try {
     const rawSkus: string[] = Array.isArray(req.body?.skus)
@@ -1635,6 +1667,23 @@ router.post('/digital/create-order', optionalAuth, async (req: AuthenticatedRequ
     }
     if (!email || !email.includes('@')) {
       return res.status(400).json({ error: 'Please enter a valid email address.' });
+    }
+
+    // Auto-reconcile any stuck orders for this buyer and prevent duplicate payment
+    const existingOrders = loadDigitalOrders();
+    const isBuyer = (o: DigitalBookOrder) =>
+      o.email === email || Boolean(req.authUid && o.uid === req.authUid);
+    await reconcilePendingDigitalOrders(existingOrders, isBuyer);
+    const alreadyPaid = Object.values(existingOrders).find(
+      (o) => o.status === 'paid' && isBuyer(o) && skus.every((s) => o.skus.includes(s))
+    );
+    if (alreadyPaid) {
+      return res.json({
+        alreadyOwned: true,
+        order: formatPublicDigitalOrder(alreadyPaid),
+        digitalOrder: formatPublicDigitalOrder(alreadyPaid),
+        accessToken: signDigitalAccessToken(alreadyPaid.id),
+      });
     }
 
     const amountPaise = skus.length * DIGITAL_BOOK_PRICE_PAISE;
@@ -1733,21 +1782,25 @@ router.post('/digital/verify-payment', optionalAuth, async (req: AuthenticatedRe
   }
 });
 
-router.get('/digital/my-orders', optionalAuth, (req: AuthenticatedRequest, res: Response) => {
+router.get('/digital/my-orders', optionalAuth, async (req: AuthenticatedRequest, res: Response) => {
   const orders = loadDigitalOrders();
   const qOrderId = String(req.query.id || '').trim();
   const qToken = String(req.query.token || '').trim();
   const authUid = req.authUid || null;
   const authEmail = (req.authEmail || '').trim().toLowerCase();
 
-  const matched = Object.values(orders).filter((o) => {
+  const matchesOwner = (o: DigitalBookOrder) => {
     if (qOrderId && qToken && o.id === qOrderId && verifyDigitalAccessToken(o.id, qToken)) {
       return true;
     }
     if (authUid && o.uid === authUid) return true;
     if (authEmail && o.email === authEmail) return true;
     return false;
-  });
+  };
+
+  await reconcilePendingDigitalOrders(orders, matchesOwner);
+
+  const matched = Object.values(orders).filter(matchesOwner);
 
   matched.sort((a, b) => String(b.createdAt).localeCompare(String(a.createdAt)));
   return res.json({
