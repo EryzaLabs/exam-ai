@@ -103,7 +103,7 @@ export default function AdminAnalyticsScreen() {
               onPress={() => router.push('/admin-books' as any)}
               style={[styles.refreshBtn, { backgroundColor: colors.surface, borderColor: colors.accent }]}
             >
-              <Text style={{ fontSize: 12.5, fontWeight: '700', color: colors.accent }}>Book Preorders</Text>
+              <Text style={{ fontSize: 12.5, fontWeight: '700', color: colors.accent }}>Books</Text>
             </TouchableOpacity>
             <TouchableOpacity
               onPress={loadSummary}
@@ -320,6 +320,64 @@ export default function AdminAnalyticsScreen() {
                   </Text>
                 </View>
               ))}
+            </Card>
+
+            {/* Digital Books (2027 PDFs) */}
+            <Card style={{ gap: 12 }}>
+              <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
+                <Text style={[styles.sectionTitle, { color: colors.text }]}>
+                  Digital Books (2027 PDFs)
+                </Text>
+                <Pill label={`₹${data?.digitalBooks?.totalRevenue ?? 0} total`} variant="accent" />
+              </View>
+              <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10 }}>
+                {[
+                  { label: 'Paid Orders', val: String(data?.digitalBooks?.paidOrders ?? 0) },
+                  { label: 'Revenue', val: `₹${data?.digitalBooks?.totalRevenue ?? 0}` },
+                  { label: 'English PDF', val: String(data?.digitalBooks?.editions?.EN ?? 0) },
+                  { label: 'Hindi PDF', val: String(data?.digitalBooks?.editions?.HI ?? 0) },
+                  { label: 'Unpaid / Created', val: String(data?.digitalBooks?.pendingOrders ?? 0) },
+                ].map((stat) => (
+                  <View
+                    key={stat.label}
+                    style={{
+                      flexGrow: 1,
+                      minWidth: 120,
+                      borderWidth: 1,
+                      borderColor: colors.line,
+                      backgroundColor: colors.surface2,
+                      borderRadius: 10,
+                      padding: 12,
+                    }}
+                  >
+                    <Text style={{ fontSize: 11.5, fontWeight: '600', color: colors.muted }}>{stat.label}</Text>
+                    <Text style={{ fontSize: 20, fontWeight: '800', color: colors.text, marginTop: 2 }}>{stat.val}</Text>
+                  </View>
+                ))}
+              </View>
+              {Array.isArray(data?.digitalBooks?.recentPaid) && data.digitalBooks.recentPaid.length > 0 ? (
+                <View style={{ gap: 4, marginTop: 4 }}>
+                  <Text style={{ fontSize: 12.5, fontWeight: '700', color: colors.muted, marginBottom: 4 }}>
+                    Recent Paid Buyers ({data.digitalBooks.recentPaid.length})
+                  </Text>
+                  {data.digitalBooks.recentPaid.map((b: any) => (
+                    <View key={b.id} style={[styles.funnelRow, { borderBottomColor: colors.line }]}>
+                      <View style={{ flex: 1, gap: 2 }}>
+                        <Text style={{ fontSize: 13, fontWeight: '700', color: colors.text }}>
+                          {b.buyerName} · ₹{b.amountInr} ({(b.skus || []).map((s: string) => s.replace('ASTRA-DIGITAL-', '')).join(', ')})
+                        </Text>
+                        <Text style={{ fontSize: 11.5, color: colors.muted }}>
+                          {b.email}{b.phone ? ` · ${b.phone}` : ''}{b.paidAt ? ` · ${new Date(b.paidAt).toLocaleString('en-IN')}` : ''}
+                        </Text>
+                      </View>
+                    </View>
+                  ))}
+                </View>
+              ) : (
+                <Text style={{ fontSize: 13, color: colors.muted }}>
+                  No paid digital book orders yet.
+                </Text>
+              )}
             </Card>
 
             {/* Exam-Wise Breakdown */}
