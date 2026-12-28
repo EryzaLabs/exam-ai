@@ -72,6 +72,32 @@ export default function HomeScreen() {
   const [testHistory, setTestHistory] = useState<TestResult[]>([]);
   const [profile, setProfile] = useState<any>(null);
   const [catalogPapers, setCatalogPapers] = useState<any[]>([]);
+  const [showAllImportant, setShowAllImportant] = useState(false);
+
+  const importantQuizzes = useMemo(() => {
+    const list = (catalogPapers || []).filter((p: any) => {
+      const fn = String(p?.filename || '');
+      return (
+        fn.startsWith('custom_mocks/') &&
+        (p.isImportant ||
+          fn.includes('imp_') ||
+          fn.includes('hourly_') ||
+          fn.includes('upsc_') ||
+          fn.includes('upessc_'))
+      );
+    });
+    const rank = (fn: string) => {
+      if (fn.startsWith('custom_mocks/imp_')) return 0;
+      if (fn.startsWith('custom_mocks/upsc_') || fn.startsWith('custom_mocks/upessc_')) return 1;
+      return 2;
+    };
+    return [...list].sort((a: any, b: any) => {
+      const ra = rank(String(a.filename || ''));
+      const rb = rank(String(b.filename || ''));
+      if (ra !== rb) return ra - rb;
+      return String(b.filename || '').localeCompare(String(a.filename || ''));
+    });
+  }, [catalogPapers]);
 
   const loadData = useCallback(async () => {
     if (authLoading) {
@@ -396,26 +422,6 @@ export default function HomeScreen() {
       </View>
     </Card>
   );
-
-  const [showAllImportant, setShowAllImportant] = useState(false);
-
-  const importantQuizzes = useMemo(() => {
-    const list = (catalogPapers || []).filter((p: any) => {
-      const fn = String(p?.filename || '');
-      return fn.startsWith('custom_mocks/') && (p.isImportant || fn.includes('imp_') || fn.includes('hourly_') || fn.includes('upsc_') || fn.includes('upessc_'));
-    });
-    const rank = (fn: string) => {
-      if (fn.startsWith('custom_mocks/imp_')) return 0;
-      if (fn.startsWith('custom_mocks/upsc_') || fn.startsWith('custom_mocks/upessc_')) return 1;
-      return 2;
-    };
-    return [...list].sort((a: any, b: any) => {
-      const ra = rank(String(a.filename || ''));
-      const rb = rank(String(b.filename || ''));
-      if (ra !== rb) return ra - rb;
-      return String(b.filename || '').localeCompare(String(a.filename || ''));
-    });
-  }, [catalogPapers]);
 
   const renderImportantQuizzes = () => {
     if (importantQuizzes.length === 0) return null;
