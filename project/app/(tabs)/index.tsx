@@ -337,38 +337,38 @@ export default function HomeScreen() {
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
           <BookOpen size={18} color={colors.accent} />
           <Text accessibilityRole="header" style={{ fontSize: 15.5, fontWeight: '800', color: colors.text }}>
-            {t('Astra Physical Books — Preorders Open Now', 'अस्त्रा मुद्रित पुस्तकें — प्रीऑर्डर शुरू')}
+            {t('Astra Digital Revision Books — 2027 Edition', 'अस्त्रा डिजिटल रिवीजन पुस्तकें — 2027 संस्करण')}
           </Text>
         </View>
-        <Pill label="PREORDER ONLY / केवल प्रीऑर्डर" variant="accent" />
+        <Pill label={t('DIGITAL PDF • ₹149', 'डिजिटल PDF • ₹149')} variant="accent" />
       </View>
 
       <View style={{ flexDirection: 'row', gap: 14, alignItems: 'center', flexWrap: 'wrap', marginBottom: 12 }}>
         <View style={{ flexDirection: 'row', gap: 8 }}>
           <Image
-            source={{ uri: '/images/books/astra-principal-english.webp' }}
+            source={{ uri: '/images/books/astra-principal-english-2027.webp' }}
             style={{ width: 54, height: 74, borderRadius: 6, backgroundColor: colors.surface2 }}
             resizeMode="contain"
-            accessibilityLabel="English Edition book cover"
+            accessibilityLabel="English Digital Edition book cover"
           />
           <Image
-            source={{ uri: '/images/books/astra-principal-hindi.webp' }}
+            source={{ uri: '/images/books/astra-principal-hindi-2027.webp' }}
             style={{ width: 54, height: 74, borderRadius: 6, backgroundColor: colors.surface2 }}
             resizeMode="contain"
-            accessibilityLabel="Hindi Edition book cover"
+            accessibilityLabel="Hindi Digital Edition book cover"
           />
         </View>
         <View style={{ flex: 1, minWidth: 210 }}>
           <Text style={{ fontSize: 13.5, fontWeight: '700', color: colors.text, lineHeight: 19 }}>
             {t(
-              'UPSC Principal & Vice Principal: Study Notes & Mock Tests (English & हिंदी Editions)',
-              'यूपीएससी प्रधानाचार्य और उप-प्रधानाचार्य: अध्ययन नोट्स और मॉक टेस्ट (अंग्रेज़ी और हिंदी संस्करण)'
+              'Principal & VP Compact Revision Guide 2027 (English & हिंदी PDFs)',
+              'प्रधानाचार्य एवं उप-प्रधानाचार्य कॉम्पैक्ट रिवीजन गाइड 2027 (अंग्रेज़ी और हिंदी PDF)'
             )}
           </Text>
           <Text style={{ fontSize: 12.5, color: colors.muted, lineHeight: 18, marginTop: 4 }}>
             {t(
-              'Preorders close 15 Dec 2026. Delivery by 20 Dec 2026 for eligible PIN codes if the print target is met. ₹599 including shipping: ₹149 refundable now, ₹450 later. Full refund if we don’t print.',
-              'प्रीऑर्डर 15 दिसम्बर 2026 को बंद होंगे। प्रिंट लक्ष्य पूरा होने पर पात्र पिन कोड के लिए 20 दिसम्बर 2026 तक डिलीवरी। शिपिंग सहित ₹599: अभी ₹149 वापसी योग्य, बाद में ₹450। छपाई न होने पर पूरा रिफंड।'
+              'Best for fast revision — includes a complete 10-Day Study Plan. Instant PDF download just for ₹149 per edition (English 300 pp • Hindi 299 pp).',
+              'तेज़ रिवीजन के लिए सर्वोत्तम — 10-दिवसीय अध्ययन योजना शामिल। केवल ₹149 में तुरंत PDF डाउनलोड (अंग्रेज़ी 300 पृष्ठ • हिंदी 299 पृष्ठ)।'
             )}
           </Text>
         </View>
@@ -376,19 +376,19 @@ export default function HomeScreen() {
 
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
         <Button
-          title={t('Reserve English Edition', 'अंग्रेज़ी संस्करण आरक्षित करें')}
+          title={t('Get English PDF • ₹149', 'अंग्रेज़ी PDF लें • ₹149')}
           variant="primary"
           size="sm"
           onPress={() => router.push('/books/english' as any)}
         />
         <Button
-          title={t('Reserve Hindi Edition', 'हिंदी संस्करण आरक्षित करें')}
+          title={t('Get Hindi PDF • ₹149', 'हिंदी PDF लें • ₹149')}
           variant="secondary"
           size="sm"
           onPress={() => router.push('/books/hindi' as any)}
         />
         <Button
-          title={t('View Both Books', 'दोनों पुस्तकें देखें')}
+          title={t('View Both Editions', 'दोनों संस्करण देखें')}
           variant="secondary"
           size="sm"
           onPress={() => router.push('/books' as any)}

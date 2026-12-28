@@ -108,6 +108,128 @@ export async function fetchBookCatalog(): Promise<BookCatalogResponse> {
   return res.json();
 }
 
+// ============================================================================
+// Digital Books (2027 Compact Revision Guides — ₹149 instant PDF download)
+// ============================================================================
+
+export type DigitalBookSku = 'ASTRA-DIGITAL-EN' | 'ASTRA-DIGITAL-HI';
+
+export interface DigitalBookEdition {
+  sku: DigitalBookSku;
+  slug: 'english' | 'hindi';
+  editionCode: 'EN' | 'HI';
+  format: 'digital_pdf';
+  pricePaise: number;
+  titleEn: string;
+  titleHi: string;
+  subtitleEn: string;
+  subtitleHi: string;
+  editionLabelEn: string;
+  editionLabelHi: string;
+  highlightsEn: string[];
+  highlightsHi: string[];
+  coverImagePath: string;
+  samplePdfUrl: string;
+  pageCount: number;
+}
+
+export interface DigitalBookCatalogResponse {
+  format: 'digital_pdf';
+  pricePaise: number;
+  comboPricePaise: number;
+  editions: DigitalBookEdition[];
+}
+
+export interface DigitalBookDownloadItem {
+  sku: DigitalBookSku;
+  slug: 'english' | 'hindi';
+  labelEn: string;
+  labelHi: string;
+  pageCount: number;
+  filename: string;
+  downloadPath: string;
+}
+
+export interface DigitalBookOrderPublic {
+  id: string;
+  skus: DigitalBookSku[];
+  email: string;
+  buyerName: string;
+  phone: string;
+  amountPaise: number;
+  currency: 'INR';
+  status: 'created' | 'paid' | 'failed';
+  paidAt: string | null;
+  createdAt: string;
+  accessToken: string;
+  downloads: DigitalBookDownloadItem[];
+}
+
+export async function fetchDigitalCatalog(): Promise<DigitalBookCatalogResponse> {
+  const res = await fetch(`${API_BASE_URL}/books/digital/catalog`);
+  if (!res.ok) throw new Error('Failed to load digital books catalog');
+  return res.json();
+}
+
+export async function createDigitalBookOrder(payload: {
+  skus: DigitalBookSku[];
+  buyerName: string;
+  email: string;
+  phone: string;
+}): Promise<{
+  orderId: string;
+  keyId: string;
+  amountPaise: number;
+  currency: 'INR';
+  digitalOrder: DigitalBookOrderPublic;
+  accessToken: string;
+}> {
+  const headers = await getOptionalAuthHeaders();
+  const res = await fetch(`${API_BASE_URL}/books/digital/create-order`, {
+    method: 'POST',
+    headers,
+    body: JSON.stringify(payload),
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || 'Failed to create order');
+  return data;
+}
+
+export async function verifyDigitalBookPayment(payload: {
+  razorpay_order_id: string;
+  razorpay_payment_id: string;
+  razorpay_signature: string;
+}): Promise<{ ok: boolean; order: DigitalBookOrderPublic }> {
+  const headers = await getOptionalAuthHeaders();
+  const res = await fetch(`${API_BASE_URL}/books/digital/verify-payment`, {
+    method: 'POST',
+    headers,
+    body: JSON.stringify(payload),
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || 'Payment verification failed');
+  return data;
+}
+
+export async function fetchMyDigitalOrders(params?: {
+  id?: string;
+  token?: string;
+}): Promise<{ orders: DigitalBookOrderPublic[] }> {
+  const headers = await getOptionalAuthHeaders();
+  const qs = new URLSearchParams();
+  if (params?.id) qs.set('id', params.id);
+  if (params?.token) qs.set('token', params.token);
+  const url = `${API_BASE_URL}/books/digital/my-orders${qs.toString() ? `?${qs.toString()}` : ''}`;
+  const res = await fetch(url, { headers });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || 'Failed to load orders');
+  return data;
+}
+
+export function getDigitalDownloadUrl(downloadPath: string): string {
+  return `${API_BASE_URL}${downloadPath.startsWith('/') ? downloadPath : `/${downloadPath}`}`;
+}
+
 export async function fetchShippingQuote(pinCode: string): Promise<{
   pinCode: string;
   shippingPaise: number;

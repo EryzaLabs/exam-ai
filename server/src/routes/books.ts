@@ -25,6 +25,19 @@ import {
 } from '../services/book-preorder-store';
 import { getBookGateway } from '../services/book-gateway';
 import { queueBookEmail } from '../services/book-mailer';
+import {
+  DIGITAL_BOOK_EDITIONS,
+  DIGITAL_BOOK_PRICE_PAISE,
+  DigitalBookOrder,
+  DigitalBookSku,
+  getDigitalEdition,
+  getDigitalPdfPath,
+  loadDigitalOrders,
+  saveDigitalOrders,
+  signDigitalAccessToken,
+  syncDigitalOrderToFirestore,
+  verifyDigitalAccessToken,
+} from '../services/digital-books-store';
 
 const router = Router();
 
@@ -1545,6 +1558,238 @@ router.get('/admin/fulfillment-export', requireAdmin, (_req: Request, res: Respo
   res.setHeader('Content-Type', 'text/csv; charset=utf-8');
   res.setHeader('Content-Disposition', 'attachment; filename="astra-books-fulfillment.csv"');
   res.send([header, ...lines].join('\n'));
+});
+
+// ============================================================================
+// Digital Books (2027 Compact Revision Guides — ₹149 instant PDF download)
+// ============================================================================
+
+function formatPublicDigitalOrder(order: DigitalBookOrder) {
+  const token = signDigitalAccessToken(order.id);
+  return {
+    id: order.id,
+    skus: order.skus,
+    email: order.email,
+    buyerName: order.buyerName,
+    phone: order.phone,
+    amountPaise: order.amountPaise,
+    currency: order.currency,
+    status: order.status,
+    paidAt: order.paidAt,
+    createdAt: order.createdAt,
+    accessToken: token,
+    downloads:
+      order.status === 'paid'
+        ? order.skus.map((sku) => {
+            const ed = getDigitalEdition(sku);
+            return {
+              sku,
+              slug: ed?.slug || 'english',
+              labelEn: ed?.editionLabelEn || sku,
+              labelHi: ed?.editionLabelHi || sku,
+              pageCount: ed?.pageCount || 300,
+              filename: ed?.pdfFilename || `${sku}.pdf`,
+              downloadPath: `/books/digital/download/${encodeURIComponent(order.id)}/${encodeURIComponent(sku)}?token=${encodeURIComponent(token)}`,
+            };
+          })
+        : [],
+  };
+}
+
+router.get('/digital/catalog', (_req: Request, res: Response) => {
+  res.json({
+    format: 'digital_pdf',
+    pricePaise: DIGITAL_BOOK_PRICE_PAISE,
+    comboPricePaise: DIGITAL_BOOK_PRICE_PAISE * 2,
+    editions: DIGITAL_BOOK_EDITIONS.map(({ pdfFilename: _hidden, ...pub }) => pub),
+  });
+});
+
+router.post('/digital/create-order', optionalAuth, async (req: AuthenticatedRequest, res: Response) => {
+  try {
+    const rawSkus: string[] = Array.isArray(req.body?.skus)
+      ? req.body.skus
+      : req.body?.sku
+      ? [String(req.body.sku)]
+      : [];
+    const skus = Array.from(
+      new Set(
+        rawSkus
+          .map((s) => getDigitalEdition(s)?.sku)
+          .filter((s): s is DigitalBookSku => Boolean(s))
+      )
+    );
+    if (skus.length === 0) {
+      return res.status(400).json({ error: 'Please select a valid digital book edition.' });
+    }
+
+    const buyerName = String(req.body?.buyerName || '').trim();
+    const email = String(req.body?.email || req.authEmail || '').trim().toLowerCase();
+    const phone = String(req.body?.phone || '').replace(/[^\d+]/g, '').trim();
+
+    if (!buyerName || buyerName.length < 2) {
+      return res.status(400).json({ error: 'Please enter your full name.' });
+    }
+    if (!email || !email.includes('@')) {
+      return res.status(400).json({ error: 'Please enter a valid email address.' });
+    }
+
+    const amountPaise = skus.length * DIGITAL_BOOK_PRICE_PAISE;
+    const now = new Date().toISOString();
+    const orderId = `dbk_${Date.now()}_${crypto.randomBytes(3).toString('hex')}`;
+
+    const gw = getBookGateway();
+    const gwOrder = await gw.createOrder({
+      amountPaise,
+      currency: 'INR',
+      receipt: orderId,
+      notes: {
+        type: 'digital_book',
+        orderId,
+        skus: skus.join(','),
+        email,
+      },
+    });
+
+    const order: DigitalBookOrder = {
+      id: orderId,
+      skus,
+      uid: req.authUid || null,
+      email,
+      buyerName,
+      phone,
+      amountPaise,
+      currency: 'INR',
+      status: 'created',
+      gatewayOrderId: gwOrder.id,
+      gatewayPaymentId: null,
+      paidAt: null,
+      createdAt: now,
+      updatedAt: now,
+    };
+
+    const orders = loadDigitalOrders();
+    orders[order.id] = order;
+    saveDigitalOrders(orders);
+    await syncDigitalOrderToFirestore(order);
+
+    return res.json({
+      orderId: gwOrder.id,
+      keyId: gw.publicKeyId,
+      amountPaise,
+      currency: 'INR',
+      digitalOrder: formatPublicDigitalOrder(order),
+      accessToken: signDigitalAccessToken(order.id),
+    });
+  } catch (err: any) {
+    console.error('[DigitalBooks] create-order failed:', err?.message || err);
+    return res.status(500).json({ error: err?.message || 'Failed to create payment order.' });
+  }
+});
+
+router.post('/digital/verify-payment', optionalAuth, async (req: AuthenticatedRequest, res: Response) => {
+  try {
+    const orderId = String(req.body?.razorpay_order_id || '').trim();
+    const paymentId = String(req.body?.razorpay_payment_id || '').trim();
+    const signature = String(req.body?.razorpay_signature || '').trim();
+    if (!orderId || !paymentId || !signature) {
+      return res.status(400).json({ error: 'Missing payment verification parameters.' });
+    }
+
+    const gw = getBookGateway();
+    const valid = gw.verifyCheckoutSignature({ orderId, paymentId, signature });
+    if (!valid) {
+      return res.status(400).json({ error: 'Invalid payment signature.' });
+    }
+
+    const orders = loadDigitalOrders();
+    const order = Object.values(orders).find((o) => o.gatewayOrderId === orderId);
+    if (!order) {
+      return res.status(404).json({ error: 'Digital book order not found.' });
+    }
+
+    if (order.status !== 'paid') {
+      const now = new Date().toISOString();
+      order.status = 'paid';
+      order.gatewayPaymentId = paymentId;
+      order.paidAt = now;
+      order.updatedAt = now;
+      if (!order.uid && req.authUid) order.uid = req.authUid;
+      orders[order.id] = order;
+      saveDigitalOrders(orders);
+      await syncDigitalOrderToFirestore(order);
+    }
+
+    return res.json({
+      ok: true,
+      order: formatPublicDigitalOrder(order),
+    });
+  } catch (err: any) {
+    console.error('[DigitalBooks] verify-payment failed:', err?.message || err);
+    return res.status(500).json({ error: err?.message || 'Payment verification failed.' });
+  }
+});
+
+router.get('/digital/my-orders', optionalAuth, (req: AuthenticatedRequest, res: Response) => {
+  const orders = loadDigitalOrders();
+  const qOrderId = String(req.query.id || '').trim();
+  const qToken = String(req.query.token || '').trim();
+  const authUid = req.authUid || null;
+  const authEmail = (req.authEmail || '').trim().toLowerCase();
+
+  const matched = Object.values(orders).filter((o) => {
+    if (qOrderId && qToken && o.id === qOrderId && verifyDigitalAccessToken(o.id, qToken)) {
+      return true;
+    }
+    if (authUid && o.uid === authUid) return true;
+    if (authEmail && o.email === authEmail) return true;
+    return false;
+  });
+
+  matched.sort((a, b) => String(b.createdAt).localeCompare(String(a.createdAt)));
+  return res.json({
+    orders: matched.map(formatPublicDigitalOrder),
+  });
+});
+
+router.get('/digital/download/:orderId/:sku', optionalAuth, (req: AuthenticatedRequest, res: Response) => {
+  const orderId = String(req.params.orderId || '').trim();
+  const skuParam = String(req.params.sku || '').trim();
+  const token = String(req.query.token || '').trim();
+  const ed = getDigitalEdition(skuParam);
+  if (!ed) {
+    return res.status(404).json({ error: 'Edition not found.' });
+  }
+
+  const orders = loadDigitalOrders();
+  const order = orders[orderId];
+  if (!order) {
+    return res.status(404).json({ error: 'Order not found.' });
+  }
+  if (order.status !== 'paid') {
+    return res.status(403).json({ error: 'Payment not completed for this order.' });
+  }
+  if (!order.skus.includes(ed.sku)) {
+    return res.status(403).json({ error: 'This edition is not included in your order.' });
+  }
+
+  const tokenOk = verifyDigitalAccessToken(order.id, token);
+  const ownerOk =
+    (req.authUid && order.uid === req.authUid) ||
+    (req.authEmail && order.email === req.authEmail.toLowerCase());
+  if (!tokenOk && !ownerOk) {
+    return res.status(403).json({ error: 'Access denied.' });
+  }
+
+  const pdfPath = getDigitalPdfPath(ed.sku);
+  if (!pdfPath) {
+    return res.status(503).json({ error: 'Digital PDF file is currently unavailable on the server.' });
+  }
+
+  res.setHeader('Content-Type', 'application/pdf');
+  res.setHeader('Content-Disposition', `attachment; filename="${ed.pdfFilename}"`);
+  res.setHeader('Cache-Control', 'private, no-store');
+  return res.sendFile(pdfPath);
 });
 
 export default router;
