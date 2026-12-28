@@ -10,6 +10,7 @@ export interface DigitalBookEdition {
   slug: 'english' | 'hindi';
   editionCode: 'EN' | 'HI';
   format: 'digital_pdf';
+  mrpPaise: number;
   pricePaise: number;
   titleEn: string;
   titleHi: string;
@@ -42,6 +43,7 @@ export interface DigitalBookOrder {
   updatedAt: string;
 }
 
+export const DIGITAL_BOOK_MRP_PAISE = 99900; // ₹999 MRP
 export const DIGITAL_BOOK_PRICE_PAISE = 14900; // ₹149 per digital edition
 
 export const DIGITAL_BOOK_EDITIONS: DigitalBookEdition[] = [
@@ -50,6 +52,7 @@ export const DIGITAL_BOOK_EDITIONS: DigitalBookEdition[] = [
     slug: 'english',
     editionCode: 'EN',
     format: 'digital_pdf',
+    mrpPaise: DIGITAL_BOOK_MRP_PAISE,
     pricePaise: DIGITAL_BOOK_PRICE_PAISE,
     titleEn: 'Astra Principal & VP Compact Revision Guide 2027 (Digital PDF)',
     titleHi: 'अस्त्रा प्रधानाचार्य एवं उप-प्रधानाचार्य कॉम्पैक्ट रिवीजन गाइड 2027 (अंग्रेज़ी PDF)',
@@ -83,6 +86,7 @@ export const DIGITAL_BOOK_EDITIONS: DigitalBookEdition[] = [
     slug: 'hindi',
     editionCode: 'HI',
     format: 'digital_pdf',
+    mrpPaise: DIGITAL_BOOK_MRP_PAISE,
     pricePaise: DIGITAL_BOOK_PRICE_PAISE,
     titleEn: 'अस्त्रा प्रधानाचार्य एवं उप-प्रधानाचार्य कॉम्पैक्ट रिवीजन गाइड 2027 (हिंदी PDF)',
     titleHi: 'अस्त्रा प्रधानाचार्य एवं उप-प्रधानाचार्य कॉम्पैक्ट रिवीजन गाइड 2027 (हिंदी PDF)',

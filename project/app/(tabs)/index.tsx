@@ -340,7 +340,7 @@ export default function HomeScreen() {
             {t('Astra Digital Revision Books — 2027 Edition', 'अस्त्रा डिजिटल रिवीजन पुस्तकें — 2027 संस्करण')}
           </Text>
         </View>
-        <Pill label={t('DIGITAL PDF • ₹149', 'डिजिटल PDF • ₹149')} variant="accent" />
+        <Pill label={t('DIGITAL PDF • ₹149 (MRP ₹999)', 'डिजिटल PDF • ₹149 (MRP ₹999)')} variant="accent" />
       </View>
 
       <View style={{ flexDirection: 'row', gap: 14, alignItems: 'center', flexWrap: 'wrap', marginBottom: 12 }}>
@@ -367,8 +367,8 @@ export default function HomeScreen() {
           </Text>
           <Text style={{ fontSize: 12.5, color: colors.muted, lineHeight: 18, marginTop: 4 }}>
             {t(
-              'Best for fast revision — includes a complete 10-Day Study Plan. Instant PDF download just for ₹149 per edition (English 300 pp • Hindi 299 pp).',
-              'तेज़ रिवीजन के लिए सर्वोत्तम — 10-दिवसीय अध्ययन योजना शामिल। केवल ₹149 में तुरंत PDF डाउनलोड (अंग्रेज़ी 300 पृष्ठ • हिंदी 299 पृष्ठ)।'
+              'Best for fast revision — includes a complete 10-Day Study Plan. Instant PDF download just for ₹149 (MRP ₹999, 85% OFF) per edition (English 300 pp • Hindi 299 pp).',
+              'तेज़ रिवीजन के लिए सर्वोत्तम — 10-दिवसीय अध्ययन योजना शामिल। केवल ₹149 (MRP ₹999, 85% छूट) में तुरंत PDF डाउनलोड (अंग्रेज़ी 300 पृष्ठ • हिंदी 299 पृष्ठ)।'
             )}
           </Text>
         </View>

@@ -27,6 +27,7 @@ import { getBookGateway } from '../services/book-gateway';
 import { queueBookEmail } from '../services/book-mailer';
 import {
   DIGITAL_BOOK_EDITIONS,
+  DIGITAL_BOOK_MRP_PAISE,
   DIGITAL_BOOK_PRICE_PAISE,
   DigitalBookOrder,
   DigitalBookSku,
@@ -1599,7 +1600,9 @@ function formatPublicDigitalOrder(order: DigitalBookOrder) {
 router.get('/digital/catalog', (_req: Request, res: Response) => {
   res.json({
     format: 'digital_pdf',
+    mrpPaise: DIGITAL_BOOK_MRP_PAISE,
     pricePaise: DIGITAL_BOOK_PRICE_PAISE,
+    comboMrpPaise: DIGITAL_BOOK_MRP_PAISE * 2,
     comboPricePaise: DIGITAL_BOOK_PRICE_PAISE * 2,
     editions: DIGITAL_BOOK_EDITIONS.map(({ pdfFilename: _hidden, ...pub }) => pub),
   });

@@ -56,6 +56,7 @@ export default function BooksStorefrontScreen() {
 
   const editions = catalog?.editions || [];
   const priceStr = catalog ? formatPaise(catalog.pricePaise) : '₹149';
+  const mrpStr = catalog?.mrpPaise ? formatPaise(catalog.mrpPaise) : '₹999';
 
   const renderEditionCard = (ed: DigitalBookEdition) => {
     const title = isHindi ? ed.titleHi : ed.titleEn;
@@ -96,9 +97,13 @@ export default function BooksStorefrontScreen() {
           </Text>
 
           <View style={[styles.priceBox, { backgroundColor: colors.surface2, borderColor: colors.line }]}>
-            <View style={{ flexDirection: 'row', alignItems: 'baseline', gap: 8 }}>
+            <View style={{ flexDirection: 'row', alignItems: 'baseline', gap: 8, flexWrap: 'wrap' }}>
               <Text style={[styles.priceMain, { color: colors.text }]}>{priceStr}</Text>
-              <Text style={{ fontSize: 13, fontWeight: '600', color: colors.muted }}>
+              <Text style={{ fontSize: 15, fontWeight: '600', color: colors.muted, textDecorationLine: 'line-through' }}>
+                MRP {mrpStr}
+              </Text>
+              <Pill label={t('85% OFF', '85% छूट')} variant="accent" />
+              <Text style={{ fontSize: 12.5, fontWeight: '600', color: colors.muted }}>
                 {t('one-time • instant PDF download', 'एक बार भुगतान • तुरंत PDF डाउनलोड')}
               </Text>
             </View>

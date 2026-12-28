@@ -170,6 +170,7 @@ export default function BookEditionDetailScreen() {
   const totalPaise = includeBoth ? catalog.pricePaise * 2 : catalog.pricePaise;
   const totalStr = formatPaise(totalPaise);
   const singleStr = formatPaise(catalog.pricePaise);
+  const mrpStr = formatPaise(catalog.mrpPaise || 99900);
   const highlights = isHindi ? edition.highlightsHi : edition.highlightsEn;
 
   return (
@@ -211,12 +212,16 @@ export default function BookEditionDetailScreen() {
             </Text>
 
             <Card style={{ backgroundColor: colors.surface2, gap: 8 }}>
-              <Text style={{ color: colors.text, fontSize: 28, fontWeight: '800' }}>
-                {singleStr}{' '}
-                <Text style={{ fontSize: 13.5, fontWeight: '600', color: colors.muted }}>
+              <View style={{ flexDirection: 'row', alignItems: 'baseline', gap: 10, flexWrap: 'wrap' }}>
+                <Text style={{ color: colors.text, fontSize: 28, fontWeight: '800' }}>{singleStr}</Text>
+                <Text style={{ fontSize: 16, fontWeight: '600', color: colors.muted, textDecorationLine: 'line-through' }}>
+                  MRP {mrpStr}
+                </Text>
+                <Pill label={t('85% OFF', '85% छूट')} variant="accent" />
+                <Text style={{ fontSize: 13, fontWeight: '600', color: colors.muted }}>
                   {t('one-time payment • lifetime PDF access', 'एक बार भुगतान • आजीवन PDF एक्सेस')}
                 </Text>
-              </Text>
+              </View>
               <View style={{ gap: 6, marginTop: 4 }}>
                 {highlights.map((h, i) => (
                   <View key={i} style={{ flexDirection: 'row', alignItems: 'center', gap: 7 }}>

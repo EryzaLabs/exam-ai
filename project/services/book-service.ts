@@ -119,6 +119,7 @@ export interface DigitalBookEdition {
   slug: 'english' | 'hindi';
   editionCode: 'EN' | 'HI';
   format: 'digital_pdf';
+  mrpPaise: number;
   pricePaise: number;
   titleEn: string;
   titleHi: string;
@@ -135,6 +136,7 @@ export interface DigitalBookEdition {
 
 export interface DigitalBookCatalogResponse {
   format: 'digital_pdf';
+  mrpPaise: number;
   pricePaise: number;
   comboPricePaise: number;
   editions: DigitalBookEdition[];
