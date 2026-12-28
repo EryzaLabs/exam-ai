@@ -347,6 +347,50 @@ export default function BookEditionDetailScreen() {
             </Text>
           </Card>
         )}
+
+        {/* Revision Plan & Full Index Preview */}
+        <Card style={{ marginTop: 18, gap: 12 }}>
+          <View style={{ gap: 4 }}>
+            <Text style={[styles.sectionTitle, { color: colors.text, fontFamily: typography.headingFamily }]}>
+              {t('Inside the Book: Revision Plan & Full Index', 'पुस्तक के अंदर: रिवीजन योजना और पूर्ण अनुक्रमणिका')}
+            </Text>
+            <Text style={{ color: colors.muted, fontSize: 13.5, lineHeight: 20 }}>
+              {t(
+                '42 chapters organized by priority (A / B / C), 10–12 day revision plan, 2 full 120-question mock tests with solutions, and a 490-topic A–Z index. Tap any page to view full size.',
+                'प्राथमिकता के अनुसार 42 अध्याय (A / B / C), 10–12 दिन की रिवीजन योजना, हल सहित 2 पूर्ण 120-प्रश्नों के मॉक टेस्ट और 490 विषयों की A–Z अनुक्रमणिका। बड़ा देखने के लिए किसी भी पृष्ठ पर टैप करें।'
+              )}
+            </Text>
+          </View>
+          <View style={[styles.indexGrid, isWide && styles.indexGridWide]}>
+            {[
+              {
+                uri: `/images/books/index-${slug === 'hindi' ? 'hi' : 'en'}-1.webp`,
+                label: t('Revision Plan', 'रिवीजन योजना'),
+              },
+              {
+                uri: `/images/books/index-${slug === 'hindi' ? 'hi' : 'en'}-2.webp`,
+                label: t('Chapters 01–21', 'अध्याय 01–21'),
+              },
+              {
+                uri: `/images/books/index-${slug === 'hindi' ? 'hi' : 'en'}-3.webp`,
+                label: t('Chapters 22–42 & Mocks', 'अध्याय 22–42 व मॉक'),
+              },
+            ].map((pg) => (
+              <TouchableOpacity
+                key={pg.uri}
+                onPress={() => Linking.openURL(pg.uri)}
+                style={[styles.indexCard, isWide && { flex: 1 }, { borderColor: colors.line, backgroundColor: colors.surface2 }]}
+                accessibilityRole="button"
+                accessibilityLabel={`Open ${pg.label}`}
+              >
+                <Image source={{ uri: pg.uri }} style={styles.indexImg} resizeMode="contain" />
+                <Text style={{ color: colors.text, fontSize: 12.5, fontWeight: '700', textAlign: 'center', paddingVertical: 6 }}>
+                  {pg.label}
+                </Text>
+              </TouchableOpacity>
+            ))}
+          </View>
+        </Card>
       </ScrollView>
     </AppShell>
   );
@@ -366,4 +410,8 @@ const styles = StyleSheet.create({
   label: { fontSize: 13, fontWeight: '700' },
   input: { borderWidth: 1, borderRadius: 10, paddingHorizontal: 12, paddingVertical: 10, fontSize: 14.5 },
   comboBox: { flexDirection: 'row', alignItems: 'center', gap: 10, borderWidth: 1, borderRadius: 10, padding: 12 },
+  indexGrid: { gap: 12 },
+  indexGridWide: { flexDirection: 'row', alignItems: 'stretch' },
+  indexCard: { borderWidth: 1, borderRadius: 12, overflow: 'hidden', padding: 6 },
+  indexImg: { width: '100%', aspectRatio: 1076 / 1521, borderRadius: 8 },
 });
