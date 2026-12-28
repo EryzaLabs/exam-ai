@@ -1789,8 +1789,12 @@ router.get('/digital/download/:orderId/:sku', optionalAuth, (req: AuthenticatedR
     return res.status(503).json({ error: 'Digital PDF file is currently unavailable on the server.' });
   }
 
+  const inline = String(req.query.inline || '') === '1';
   res.setHeader('Content-Type', 'application/pdf');
-  res.setHeader('Content-Disposition', `attachment; filename="${ed.pdfFilename}"`);
+  res.setHeader(
+    'Content-Disposition',
+    `${inline ? 'inline' : 'attachment'}; filename="${ed.pdfFilename}"`
+  );
   res.setHeader('Cache-Control', 'private, no-store');
   return res.sendFile(pdfPath);
 });

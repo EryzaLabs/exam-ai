@@ -247,15 +247,27 @@ export default function BookEditionDetailScreen() {
             <Text style={{ color: colors.accent, fontWeight: '800', fontSize: 15 }}>
               {t('Payment Confirmed — Your PDF Is Ready!', 'भुगतान सफल — आपकी PDF तैयार है!')}
             </Text>
-            {paidOrder.downloads.map((dl) => (
-              <Button
-                key={dl.sku}
-                title={t(`Download ${dl.labelEn} (${dl.pageCount} pages)`, `${dl.labelHi} डाउनलोड करें (${dl.pageCount} पृष्ठ)`)}
-                variant="primary"
-                onPress={() => Linking.openURL(getDigitalDownloadUrl(dl.downloadPath))}
-                icon={<Download size={16} color={colors.accentText} />}
-              />
-            ))}
+            {paidOrder.downloads.map((dl) => {
+              const dlUrl = getDigitalDownloadUrl(dl.downloadPath);
+              const viewUrl = `${dlUrl}${dlUrl.includes('?') ? '&' : '?'}inline=1`;
+              return (
+                <View key={dl.sku} style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+                  <Button
+                    title={t(`Download ${dl.labelEn} (${dl.pageCount} pages)`, `${dl.labelHi} डाउनलोड करें (${dl.pageCount} पृष्ठ)`)}
+                    variant="primary"
+                    onPress={() => Linking.openURL(dlUrl)}
+                    icon={<Download size={16} color={colors.accentText} />}
+                    style={{ flex: 1, minWidth: 220 }}
+                  />
+                  <Button
+                    title={t('Read Online', 'ऑनलाइन पढ़ें')}
+                    variant="secondary"
+                    onPress={() => Linking.openURL(viewUrl)}
+                    icon={<FileText size={16} color={colors.text} />}
+                  />
+                </View>
+              );
+            })}
           </Card>
         ) : (
           <Card style={{ marginTop: 18, gap: 12 }}>

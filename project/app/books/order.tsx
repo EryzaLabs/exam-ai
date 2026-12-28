@@ -102,18 +102,30 @@ export default function BookOrderScreen() {
 
                 {ord.status === 'paid' && ord.downloads.length > 0 ? (
                   <View style={{ gap: 8, marginTop: 4 }}>
-                    {ord.downloads.map((dl) => (
-                      <Button
-                        key={dl.sku}
-                        title={t(
-                          `Download ${dl.labelEn} (${dl.pageCount} pages PDF)`,
-                          `${dl.labelHi} डाउनलोड करें (${dl.pageCount} पृष्ठ PDF)`
-                        )}
-                        variant="primary"
-                        onPress={() => Linking.openURL(getDigitalDownloadUrl(dl.downloadPath))}
-                        icon={<Download size={16} color={colors.accentText} />}
-                      />
-                    ))}
+                    {ord.downloads.map((dl) => {
+                      const dlUrl = getDigitalDownloadUrl(dl.downloadPath);
+                      const viewUrl = `${dlUrl}${dlUrl.includes('?') ? '&' : '?'}inline=1`;
+                      return (
+                        <View key={dl.sku} style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+                          <Button
+                            title={t(
+                              `Download ${dl.labelEn} (${dl.pageCount} pp PDF)`,
+                              `${dl.labelHi} डाउनलोड करें (${dl.pageCount} पृष्ठ)`
+                            )}
+                            variant="primary"
+                            onPress={() => Linking.openURL(dlUrl)}
+                            icon={<Download size={16} color={colors.accentText} />}
+                            style={{ flex: 1, minWidth: 220 }}
+                          />
+                          <Button
+                            title={t('Read Online', 'ऑनलाइन पढ़ें')}
+                            variant="secondary"
+                            onPress={() => Linking.openURL(viewUrl)}
+                            icon={<BookOpen size={16} color={colors.text} />}
+                          />
+                        </View>
+                      );
+                    })}
                   </View>
                 ) : null}
               </Card>
