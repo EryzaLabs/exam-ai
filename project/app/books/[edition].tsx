@@ -231,7 +231,7 @@ export default function BookEditionDetailScreen() {
                 ))}
               </View>
               <Button
-                title={t('Preview Free Sample PDF (8 pages)', 'निःशुल्क नमूना PDF देखें (8 पृष्ठ)')}
+                title={t('Preview Free Sample PDF (1 page)', 'निःशुल्क नमूना PDF देखें (1 पृष्ठ)')}
                 variant="secondary"
                 size="sm"
                 onPress={() => Linking.openURL(edition.samplePdfUrl)}
