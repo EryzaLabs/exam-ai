@@ -108,7 +108,7 @@ function parsePipeMatchTable(src: string): ParsedQuestion | null {
 
 function parseAssertionReason(src: string): ParsedQuestion | null {
   const re =
-    /^(.*?)(Assertion\s*\(A\)|Statement\s*[-–]?\s*I\b|अभिकथन\s*\(A\)|कथन\s*\(?I\)?)\s*[:\-–.]\s*([\s\S]+?)\s*(Reason\s*\(R\)|Statement\s*[-–]?\s*II\b|कारण\s*\(R\)|तर्क\s*\(R\)|कथन\s*\(?II\)?)\s*[:\-–.]\s*([\s\S]+)$/i;
+    /^(.*?)(Assertion(?:\s*\(A\))?|Statement\s*[-–]?\s*I\b|अभिकथन(?:\s*\(A\))?|कथन\s*\(?I\)?)\s*[:\-–.]\s*([\s\S]+?)\s*(Reason(?:\s*\(R\))?|Statement\s*[-–]?\s*II\b|कारण(?:\s*\(R\))?|तर्क(?:\s*\(R\))?|कथन\s*\(?II\)?)\s*[:\-–.]\s*([\s\S]+)$/i;
   const m = src.match(re);
   if (!m) return null;
   const lead = m[1].trim();
@@ -221,6 +221,7 @@ function parseStatements(src: string): ParsedQuestion | null {
     tryExtractMarkers(src, ['1', '2', '3', '4', '5'], 'dot', tag) ||
     tryExtractMarkers(src, ['I', 'II', 'III', 'IV', 'V'], 'dot', tag) ||
     tryExtractMarkers(src, ['i', 'ii', 'iii', 'iv', 'v'], 'paren', tag) ||
+    tryExtractMarkers(src, ['1', '2', '3', '4', '5'], 'paren', tag) ||
     tryExtractMarkers(src, ['a', 'b', 'c', 'd', 'e'], 'paren', tag) ||
     tryExtractMarkers(src, ['A', 'B', 'C', 'D', 'E'], 'paren', tag) ||
     null
@@ -639,6 +640,43 @@ export default function FormattedQuestionText({
           </Text>
         ))}
       </View>
+    );
+  }
+
+  // Highlight fill-in-the-blank underscores (e.g., "____") inside standard questions
+  if (/_{3,}/.test(parsed.text)) {
+    const parts = parsed.text.split(/(_{3,})/g);
+    return (
+      <Text
+        style={[
+          {
+            color: colors.text,
+            fontFamily: headingFont,
+            fontSize: baseFontSize,
+            lineHeight: baseLineHeight,
+            fontWeight: '600',
+          },
+          style,
+        ]}
+      >
+        {parts.map((part, idx) =>
+          /^_{3,}$/.test(part) ? (
+            <Text
+              key={idx}
+              style={{
+                color: colors.accent,
+                fontWeight: '800',
+                letterSpacing: 1,
+                textDecorationLine: 'underline',
+              }}
+            >
+              {'  ______  '}
+            </Text>
+          ) : (
+            part
+          )
+        )}
+      </Text>
     );
   }
 
