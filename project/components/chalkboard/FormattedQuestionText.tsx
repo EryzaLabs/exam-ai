@@ -248,16 +248,57 @@ function parseMultiline(src: string): ParsedQuestion | null {
   return { kind: 'multiline', lines };
 }
 
+function parseLabeledStatements(src: string): ParsedQuestion | null {
+  const re =
+    /(?:^|[\s:?;.\n])((?:Statement|कथन)\s*[-–]?\s*(?:[1-5]|IV|III|II|I|V))\s*[:\-–.]\s+/gi;
+  const matches = [...src.matchAll(re)];
+  if (matches.length < 2) return null;
+
+  const positions = matches.map((m) => {
+    const label = m[1].trim();
+    const tokenOffset = m[0].toLowerCase().indexOf(label.toLowerCase());
+    const start = (m.index ?? 0) + Math.max(0, tokenOffset);
+    const bodyStart = (m.index ?? 0) + m[0].length;
+    return { label, start, bodyStart };
+  });
+
+  const lead = src.slice(0, positions[0].start).trim();
+  const items: Array<{ badge: string; body: string }> = [];
+  let tail = '';
+
+  for (let i = 0; i < positions.length; i++) {
+    const curr = positions[i];
+    const end = i + 1 < positions.length ? positions[i + 1].start : src.length;
+    const chunk = src.slice(curr.bodyStart, end).trim();
+    if (i === positions.length - 1) {
+      const split = splitTailQuestion(chunk);
+      if (split.main.length < 4) return null;
+      items.push({ badge: curr.label, body: split.main });
+      tail = split.tail;
+    } else {
+      if (chunk.length < 4) return null;
+      items.push({ badge: curr.label, body: chunk });
+    }
+  }
+
+  return { kind: 'statements', tag: 'Statements', lead, items, tail };
+}
+
 function parseQuestionText(raw: string): ParsedQuestion {
   const text = String(raw || '')
     .replace(/\r\n/g, '\n')
     .replace(/[ \t]+/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
     .trim();
 
   if (!text) return { kind: 'standard', text: '' };
 
   return (
     parsePipeMatchTable(text) ||
+    parseLabeledStatements(text) ||
     parseAssertionReason(text) ||
     parseStatements(text) ||
     parseMatchList(text) ||
