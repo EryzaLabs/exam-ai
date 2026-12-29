@@ -2,6 +2,7 @@ import React from 'react';
 import { View, Text, TouchableOpacity, StyleSheet, Platform } from 'react-native';
 import { Bookmark, Flag, Globe, CheckCircle2, AlertTriangle } from 'lucide-react-native';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
+import FormattedQuestionText from './FormattedQuestionText';
 import OptionButton from './OptionButton';
 
 export interface QuestionCardProps {
@@ -174,17 +175,7 @@ export default function QuestionCard({
 
       {/* Question Text */}
       <View style={styles.questionBody}>
-        <Text
-          style={[
-            styles.questionText,
-            {
-              color: colors.text,
-              fontFamily: Platform.OS === 'web' ? typography.headingFamily : undefined,
-            },
-          ]}
-        >
-          {cleanHtml(questionText)}
-        </Text>
+        <FormattedQuestionText text={cleanHtml(questionText)} />
       </View>
 
       {/* Options List */}

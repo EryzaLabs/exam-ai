@@ -1,0 +1,527 @@
+import React, { useMemo } from 'react';
+import { Platform, StyleSheet, Text, TextStyle, View } from 'react-native';
+import { useChalkboardTheme } from '@/constants/chalkboard-theme';
+
+export interface FormattedQuestionTextProps {
+  text: string;
+  style?: TextStyle;
+  compact?: boolean;
+}
+
+type ParsedQuestion =
+  | {
+      kind: 'assertion-reason';
+      lead: string;
+      assertionLabel: string;
+      assertionText: string;
+      reasonLabel: string;
+      reasonText: string;
+      tail: string;
+    }
+  | {
+      kind: 'statements';
+      lead: string;
+      items: Array<{ badge: string; body: string }>;
+      tail: string;
+    }
+  | {
+      kind: 'match';
+      lead: string;
+      leftTitle: string;
+      rightTitle: string;
+      leftRaw: string;
+      rightRaw: string;
+      tail: string;
+    }
+  | {
+      kind: 'passage';
+      context: string;
+      question: string;
+    }
+  | {
+      kind: 'standard';
+      text: string;
+    };
+
+const CLOSING_QUESTION_RE =
+  /(?:^|\s)((?:Which\s+(?:of\s+the\s+(?:above|following|statements)|one\s+of\s+the\s+following)|Select\s+the\s+correct|How\s+many\s+of\s+the\s+(?:above|statements)|Choose\s+the\s+correct|Identify\s+the\s+correct|In\s+the\s+light\s+of\s+the\s+above|उपर्युक्त\s+(?:में\s+से|कथनों)|निम्नलिखित\s+में\s+से\s+कौन|सही\s+(?:उत्तर|कूट|विकल्प)\s+(?:का\s+चयन|चुनिए))[^]*)$/i;
+
+function splitTailQuestion(raw: string): { main: string; tail: string } {
+  const m = raw.match(CLOSING_QUESTION_RE);
+  if (!m || m.index === undefined) return { main: raw.trim(), tail: '' };
+  const splitIdx = m.index;
+  const main = raw.slice(0, splitIdx).trim();
+  const tail = m[1].trim();
+  if (!main) return { main: raw.trim(), tail: '' };
+  return { main, tail };
+}
+
+function parseAssertionReason(src: string): ParsedQuestion | null {
+  const re =
+    /^(.*?)(Assertion\s*\(A\)|Statement\s*I|अभिकथन\s*\(A\)|कथन\s*\(?I\)?)\s*[:\-–.]\s*([\s\S]+?)\s*(Reason\s*\(R\)|Statement\s*II|कारण\s*\(R\)|तर्क\s*\(R\)|कथन\s*\(?II\)?)\s*[:\-–.]\s*([\s\S]+)$/i;
+  const m = src.match(re);
+  if (!m) return null;
+  const lead = m[1].trim();
+  const assertionLabel = m[2].trim();
+  const assertionText = m[3].trim();
+  const reasonLabel = m[4].trim();
+  const { main: reasonText, tail } = splitTailQuestion(m[5].trim());
+  if (assertionText.length < 6 || reasonText.length < 6) return null;
+  return {
+    kind: 'assertion-reason',
+    lead,
+    assertionLabel,
+    assertionText,
+    reasonLabel,
+    reasonText,
+    tail,
+  };
+}
+
+function parseMatchList(src: string): ParsedQuestion | null {
+  const re =
+    /^(.*?)(List\s*[-–]?\s*(?:I|1|A)|Column\s*[-–]?\s*(?:I|1|A)|सूची\s*[-–]?\s*(?:I|1|क))\s*[:\-–]?\s*([\s\S]+?)\s*(List\s*[-–]?\s*(?:II|2|B)|Column\s*[-–]?\s*(?:II|2|B)|सूची\s*[-–]?\s*(?:II|2|ख))\s*[:\-–]?\s*([\s\S]+)$/i;
+  const m = src.match(re);
+  if (!m) return null;
+  const lead = m[1].trim();
+  const leftTitle = m[2].trim();
+  const leftRaw = m[3].trim();
+  const rightTitle = m[4].trim();
+  const { main: rightRaw, tail } = splitTailQuestion(m[5].trim());
+  if (leftRaw.length < 4 || rightRaw.length < 4) return null;
+  return {
+    kind: 'match',
+    lead,
+    leftTitle,
+    rightTitle,
+    leftRaw,
+    rightRaw,
+    tail,
+  };
+}
+
+function tryExtractInlineStatements(
+  src: string,
+  markers: string[]
+): ParsedQuestion | null {
+  const positions: Array<{ badge: string; start: number; bodyStart: number }> = [];
+  let cursor = 0;
+
+  for (let i = 0; i < markers.length; i++) {
+    const label = markers[i];
+    const escaped = label.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const re =
+      i === 0
+        ? new RegExp(`(?:^|[\\s:;\\n])(${escaped})\\.\\s+`, 'g')
+        : new RegExp(`(?:[\\s;।.\\n])(${escaped})\\.\\s+`, 'g');
+    re.lastIndex = cursor;
+    const match = re.exec(src);
+    if (!match) {
+      if (i < 2) return null;
+      break;
+    }
+    const tokenOffset = match[0].indexOf(label);
+    const start = match.index + tokenOffset;
+    const bodyStart = match.index + match[0].length;
+    positions.push({ badge: label, start, bodyStart });
+    cursor = bodyStart;
+  }
+
+  if (positions.length < 2) return null;
+
+  const lead = src.slice(0, positions[0].start).trim();
+  // Require a sensible lead prompt (or first marker at start) so we don't split abbreviations like "e.g."
+  if (lead.length > 0 && !/[:\-–?\n]|statements?|निम्नलिखित|कथन|consider|read|regarding|about/i.test(lead)) {
+    return null;
+  }
+
+  const rawItems: Array<{ badge: string; body: string }> = [];
+  let tail = '';
+
+  for (let i = 0; i < positions.length; i++) {
+    const curr = positions[i];
+    const end = i + 1 < positions.length ? positions[i + 1].start : src.length;
+    const chunk = src.slice(curr.bodyStart, end).trim();
+    if (i === positions.length - 1) {
+      const split = splitTailQuestion(chunk);
+      if (split.main.length < 4) return null;
+      rawItems.push({ badge: curr.badge, body: split.main });
+      tail = split.tail;
+    } else {
+      if (chunk.length < 4) return null;
+      rawItems.push({ badge: curr.badge, body: chunk });
+    }
+  }
+
+  // Filter out false positives where segments are tiny option fragments
+  const avgLen = rawItems.reduce((sum, it) => sum + it.body.length, 0) / rawItems.length;
+  if (avgLen < 12) return null;
+
+  return { kind: 'statements', lead, items: rawItems, tail };
+}
+
+function parseStatements(src: string): ParsedQuestion | null {
+  return (
+    tryExtractInlineStatements(src, ['A', 'B', 'C', 'D', 'E']) ||
+    tryExtractInlineStatements(src, ['1', '2', '3', '4', '5']) ||
+    tryExtractInlineStatements(src, ['I', 'II', 'III', 'IV', 'V']) ||
+    null
+  );
+}
+
+function parsePassage(src: string): ParsedQuestion | null {
+  const parts = src
+    .split(/\n{2,}/)
+    .map((p) => p.trim())
+    .filter(Boolean);
+  if (parts.length < 2) return null;
+  const last = parts[parts.length - 1];
+  const context = parts.slice(0, -1).join('\n\n');
+  if (context.length < 60 || last.length < 10) return null;
+  return { kind: 'passage', context, question: last };
+}
+
+function parseQuestionText(raw: string): ParsedQuestion {
+  const text = String(raw || '')
+    .replace(/\r\n/g, '\n')
+    .replace(/[ \t]+/g, ' ')
+    .trim();
+
+  if (!text) return { kind: 'standard', text: '' };
+
+  return (
+    parseAssertionReason(text) ||
+    parseMatchList(text) ||
+    parseStatements(text) ||
+    parsePassage(text) || { kind: 'standard', text }
+  );
+}
+
+export default function FormattedQuestionText({
+  text,
+  style,
+  compact = false,
+}: FormattedQuestionTextProps) {
+  const { colors, radii, typography } = useChalkboardTheme();
+  const parsed = useMemo(() => parseQuestionText(text), [text]);
+
+  const headingFont = Platform.OS === 'web' ? typography.headingFamily : undefined;
+  const baseFontSize = compact ? 15 : 16.5;
+  const baseLineHeight = compact ? 22 : 24;
+
+  if (parsed.kind === 'assertion-reason') {
+    return (
+      <View style={styles.block}>
+        {parsed.lead ? (
+          <Text
+            style={[
+              styles.lead,
+              { color: colors.text, fontFamily: headingFont, fontSize: baseFontSize - 1, lineHeight: baseLineHeight - 1 },
+              style,
+            ]}
+          >
+            {parsed.lead}
+          </Text>
+        ) : null}
+
+        <View
+          style={[
+            styles.statementCard,
+            {
+              backgroundColor: colors.surface2,
+              borderColor: colors.line,
+              borderLeftColor: colors.accent,
+              borderLeftWidth: 3.5,
+              borderRadius: radii.button,
+            },
+          ]}
+        >
+          <View style={[styles.typeBadge, { backgroundColor: colors.accent }]}>
+            <Text style={[styles.typeBadgeText, { color: colors.accentText }]}>
+              {parsed.assertionLabel}
+            </Text>
+          </View>
+          <Text style={[styles.statementBody, { color: colors.text, fontSize: baseFontSize - 1.5, lineHeight: baseLineHeight - 2 }]}>
+            {parsed.assertionText}
+          </Text>
+        </View>
+
+        <View
+          style={[
+            styles.statementCard,
+            {
+              backgroundColor: colors.surface2,
+              borderColor: colors.line,
+              borderLeftColor: colors.muted,
+              borderLeftWidth: 3.5,
+              borderRadius: radii.button,
+            },
+          ]}
+        >
+          <View style={[styles.typeBadge, { backgroundColor: colors.surface, borderColor: colors.line, borderWidth: 1 }]}>
+            <Text style={[styles.typeBadgeText, { color: colors.text }]}>
+              {parsed.reasonLabel}
+            </Text>
+          </View>
+          <Text style={[styles.statementBody, { color: colors.text, fontSize: baseFontSize - 1.5, lineHeight: baseLineHeight - 2 }]}>
+            {parsed.reasonText}
+          </Text>
+        </View>
+
+        {parsed.tail ? (
+          <Text
+            style={[
+              styles.tail,
+              { color: colors.text, fontFamily: headingFont, fontSize: baseFontSize - 0.5, lineHeight: baseLineHeight - 1 },
+              style,
+            ]}
+          >
+            {parsed.tail}
+          </Text>
+        ) : null}
+      </View>
+    );
+  }
+
+  if (parsed.kind === 'statements') {
+    return (
+      <View style={styles.block}>
+        {parsed.lead ? (
+          <Text
+            style={[
+              styles.lead,
+              { color: colors.text, fontFamily: headingFont, fontSize: baseFontSize, lineHeight: baseLineHeight },
+              style,
+            ]}
+          >
+            {parsed.lead}
+          </Text>
+        ) : null}
+
+        <View style={styles.statementList}>
+          {parsed.items.map((item) => (
+            <View
+              key={item.badge}
+              style={[
+                styles.statementRow,
+                {
+                  backgroundColor: colors.surface2,
+                  borderColor: colors.line,
+                  borderRadius: radii.button,
+                },
+              ]}
+            >
+              <View
+                style={[
+                  styles.badgeCircle,
+                  { backgroundColor: colors.surface, borderColor: colors.accent },
+                ]}
+              >
+                <Text style={[styles.badgeText, { color: colors.text }]}>{item.badge}</Text>
+              </View>
+              <Text
+                style={[
+                  styles.statementBody,
+                  { color: colors.text, fontSize: baseFontSize - 1.5, lineHeight: baseLineHeight - 2 },
+                ]}
+              >
+                {item.body}
+              </Text>
+            </View>
+          ))}
+        </View>
+
+        {parsed.tail ? (
+          <Text
+            style={[
+              styles.tail,
+              { color: colors.text, fontFamily: headingFont, fontSize: baseFontSize - 0.5, lineHeight: baseLineHeight - 1 },
+              style,
+            ]}
+          >
+            {parsed.tail}
+          </Text>
+        ) : null}
+      </View>
+    );
+  }
+
+  if (parsed.kind === 'match') {
+    return (
+      <View style={styles.block}>
+        {parsed.lead ? (
+          <Text
+            style={[
+              styles.lead,
+              { color: colors.text, fontFamily: headingFont, fontSize: baseFontSize, lineHeight: baseLineHeight },
+              style,
+            ]}
+          >
+            {parsed.lead}
+          </Text>
+        ) : null}
+
+        <View style={styles.matchWrap}>
+          <View
+            style={[
+              styles.matchBox,
+              { backgroundColor: colors.surface2, borderColor: colors.line, borderRadius: radii.button },
+            ]}
+          >
+            <Text style={[styles.matchHeader, { color: colors.accent }]}>{parsed.leftTitle}</Text>
+            <Text style={[styles.statementBody, { color: colors.text, fontSize: baseFontSize - 1.5, lineHeight: baseLineHeight - 2 }]}>
+              {parsed.leftRaw}
+            </Text>
+          </View>
+          <View
+            style={[
+              styles.matchBox,
+              { backgroundColor: colors.surface2, borderColor: colors.line, borderRadius: radii.button },
+            ]}
+          >
+            <Text style={[styles.matchHeader, { color: colors.accent }]}>{parsed.rightTitle}</Text>
+            <Text style={[styles.statementBody, { color: colors.text, fontSize: baseFontSize - 1.5, lineHeight: baseLineHeight - 2 }]}>
+              {parsed.rightRaw}
+            </Text>
+          </View>
+        </View>
+
+        {parsed.tail ? (
+          <Text
+            style={[
+              styles.tail,
+              { color: colors.text, fontFamily: headingFont, fontSize: baseFontSize - 0.5, lineHeight: baseLineHeight - 1 },
+              style,
+            ]}
+          >
+            {parsed.tail}
+          </Text>
+        ) : null}
+      </View>
+    );
+  }
+
+  if (parsed.kind === 'passage') {
+    return (
+      <View style={styles.block}>
+        <View
+          style={[
+            styles.passageBox,
+            { backgroundColor: colors.surface2, borderColor: colors.line, borderRadius: radii.button },
+          ]}
+        >
+          <Text style={[styles.statementBody, { color: colors.muted, fontSize: baseFontSize - 2, lineHeight: baseLineHeight - 2 }]}>
+            {parsed.context}
+          </Text>
+        </View>
+        <Text
+          style={[
+            styles.tail,
+            { color: colors.text, fontFamily: headingFont, fontSize: baseFontSize, lineHeight: baseLineHeight },
+            style,
+          ]}
+        >
+          {parsed.question}
+        </Text>
+      </View>
+    );
+  }
+
+  return (
+    <Text
+      style={[
+        {
+          color: colors.text,
+          fontFamily: headingFont,
+          fontSize: baseFontSize,
+          lineHeight: baseLineHeight,
+          fontWeight: '600',
+        },
+        style,
+      ]}
+    >
+      {parsed.text}
+    </Text>
+  );
+}
+
+const styles = StyleSheet.create({
+  block: {
+    gap: 10,
+  },
+  lead: {
+    fontWeight: '700',
+  },
+  statementList: {
+    gap: 8,
+  },
+  statementRow: {
+    flexDirection: 'row',
+    alignItems: 'flex-start',
+    gap: 10,
+    paddingHorizontal: 11,
+    paddingVertical: 9,
+    borderWidth: 1,
+  },
+  badgeCircle: {
+    minWidth: 24,
+    height: 24,
+    borderRadius: 7,
+    borderWidth: 1.2,
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingHorizontal: 5,
+    marginTop: 1,
+    flexShrink: 0,
+  },
+  badgeText: {
+    fontSize: 12,
+    fontWeight: '800',
+  },
+  statementCard: {
+    paddingHorizontal: 12,
+    paddingVertical: 10,
+    borderWidth: 1,
+    gap: 6,
+  },
+  typeBadge: {
+    alignSelf: 'flex-start',
+    paddingHorizontal: 8,
+    paddingVertical: 3,
+    borderRadius: 6,
+  },
+  typeBadgeText: {
+    fontSize: 11.5,
+    fontWeight: '800',
+    letterSpacing: 0.2,
+  },
+  statementBody: {
+    flex: 1,
+    flexShrink: 1,
+    fontWeight: '500',
+  },
+  matchWrap: {
+    gap: 8,
+  },
+  matchBox: {
+    borderWidth: 1,
+    paddingHorizontal: 12,
+    paddingVertical: 9,
+    gap: 4,
+  },
+  matchHeader: {
+    fontSize: 12,
+    fontWeight: '800',
+    textTransform: 'uppercase',
+    letterSpacing: 0.5,
+  },
+  passageBox: {
+    borderWidth: 1,
+    paddingHorizontal: 12,
+    paddingVertical: 10,
+  },
+  tail: {
+    fontWeight: '700',
+    marginTop: 2,
+  },
+});

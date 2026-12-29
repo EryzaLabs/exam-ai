@@ -86,7 +86,9 @@ export default function Button({
           borderRadius: radii.button,
           minHeight: height,
           paddingHorizontal: paddingH,
+          paddingVertical: isSm ? 8 : 10,
           width: fullWidth ? '100%' : 'auto',
+          maxWidth: '100%',
           opacity: disabled ? 0.5 : 1,
         },
         style,
@@ -131,20 +133,27 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
+    flexShrink: 1,
+    overflow: 'hidden',
   },
   contentRow: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
     gap: 8,
+    flexShrink: 1,
+    maxWidth: '100%',
   },
   iconLeft: {
     marginRight: 2,
+    flexShrink: 0,
   },
   iconRight: {
     marginLeft: 2,
+    flexShrink: 0,
   },
   text: {
     textAlign: 'center',
+    flexShrink: 1,
   },
 });

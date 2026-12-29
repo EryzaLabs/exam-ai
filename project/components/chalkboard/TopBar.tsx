@@ -223,10 +223,12 @@ export default function TopBar({ onMenuToggle, showLogo = false }: TopBarProps) 
             style={[
               styles.searchIconBtn,
               {
+                width: isNarrow ? 34 : 'auto',
+                height: isNarrow ? 34 : 38,
                 backgroundColor: pathname.startsWith('/books') ? colors.accent : colors.surface,
                 borderColor: pathname.startsWith('/books') ? colors.accent : colors.line,
                 borderRadius: radii.button,
-                paddingHorizontal: 10,
+                paddingHorizontal: isNarrow ? 0 : 10,
                 flexDirection: 'row',
                 alignItems: 'center',
                 gap: 5,

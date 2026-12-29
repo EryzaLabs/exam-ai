@@ -63,6 +63,7 @@ import TopicBar from '@/components/chalkboard/TopicBar';
 import ProgressRing from '@/components/chalkboard/ProgressRing';
 import { maybePromptCommunity } from '@/components/chalkboard/CommunityPromptModal';
 import OfferCard from '@/components/chalkboard/OfferCard';
+import FormattedQuestionText from '@/components/chalkboard/FormattedQuestionText';
 
 const cleanHtml = (text?: string): string => {
   if (!text) return '';
@@ -955,17 +956,9 @@ export default function TestResultScreen() {
                   </View>
 
                   {/* Question Text */}
-                  <Text
-                    style={[
-                      styles.reviewQuestionText,
-                      {
-                        color: colors.text,
-                        fontFamily: Platform.OS === 'web' ? typography.headingFamily : undefined,
-                      },
-                    ]}
-                  >
-                    {cleanHtml(displayQuestion)}
-                  </Text>
+                  <View style={{ marginBottom: 12 }}>
+                    <FormattedQuestionText text={cleanHtml(displayQuestion)} compact />
+                  </View>
 
                   {/* Options */}
                   <View style={styles.reviewOptionsList}>

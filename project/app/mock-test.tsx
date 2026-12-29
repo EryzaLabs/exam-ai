@@ -44,6 +44,7 @@ import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import Button from '@/components/chalkboard/Button';
 import Modal from '@/components/chalkboard/Modal';
 import ReportQuestionModal, { ReportQuestionTarget } from '@/components/chalkboard/ReportQuestionModal';
+import FormattedQuestionText from '@/components/chalkboard/FormattedQuestionText';
 
 interface QuestionState {
   answered: boolean;
@@ -1427,17 +1428,7 @@ export default function MockTestScreen() {
 
               {/* Question Body Text */}
               <View style={styles.qTextContainer}>
-                <Text
-                  style={[
-                    styles.qText,
-                    {
-                      color: colors.text,
-                      fontFamily: Platform.OS === 'web' ? typography.headingFamily : undefined,
-                    },
-                  ]}
-                >
-                  {cleanHtml(qText)}
-                </Text>
+                <FormattedQuestionText text={cleanHtml(qText)} />
               </View>
 
               {/* Options */}
