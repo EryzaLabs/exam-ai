@@ -1485,64 +1485,132 @@ export default function MockTestScreen() {
             </View>
 
             {/* Bottom Actions Row */}
-            <View style={styles.bottomControls}>
-              <Button
-                title="Previous"
-                variant="secondary"
-                size="md"
-                onPress={handlePrevious}
-                disabled={currentQuestionIndex === 0}
-                icon={<ChevronLeft size={16} color={colors.text} />}
-              />
-
-              <View style={styles.middleButtons}>
-                {(() => {
-                  const hasSelection =
-                    currentState?.selectedOption !== null &&
-                    currentState?.selectedOption !== undefined;
-                  return (
-                    <View style={!hasSelection ? { opacity: 0.35 } : undefined}>
-                      <Button
-                        title="Clear"
-                        variant="ghost"
-                        size="sm"
-                        disabled={!hasSelection}
-                        onPress={handleClearResponse}
-                        icon={<RotateCcw size={13} color={colors.muted} />}
-                      />
-                    </View>
-                  );
-                })()}
-                <Button
-                  title={currentState?.marked ? 'Unmark' : 'Mark for Review'}
-                  variant="secondary"
-                  size="sm"
-                  onPress={handleToggleMark}
-                  icon={
-                    <Flag
-                      size={13}
-                      color={currentState?.marked ? colors.accent : colors.muted}
+            <View style={[styles.bottomControls, !isDesktop && { flexDirection: 'column', alignItems: 'stretch', gap: 10 }]}>
+              {!isDesktop ? (
+                <>
+                  <View style={[styles.middleButtons, { justifyContent: 'space-between', width: '100%' }]}>
+                    {(() => {
+                      const hasSelection =
+                        currentState?.selectedOption !== null &&
+                        currentState?.selectedOption !== undefined;
+                      return (
+                        <View style={!hasSelection ? { opacity: 0.35 } : undefined}>
+                          <Button
+                            title="Clear"
+                            variant="ghost"
+                            size="sm"
+                            disabled={!hasSelection}
+                            onPress={handleClearResponse}
+                            icon={<RotateCcw size={13} color={colors.muted} />}
+                          />
+                        </View>
+                      );
+                    })()}
+                    <Button
+                      title={currentState?.marked ? 'Unmark' : 'Mark for Review'}
+                      variant="secondary"
+                      size="sm"
+                      onPress={handleToggleMark}
+                      icon={
+                        <Flag
+                          size={13}
+                          color={currentState?.marked ? colors.accent : colors.muted}
+                        />
+                      }
                     />
-                  }
-                />
-              </View>
-
-              {currentQuestionIndex === questions.length - 1 ? (
-                <Button
-                  title="Submit Test"
-                  variant="primary"
-                  size="md"
-                  onPress={() => setShowSubmitConfirm(true)}
-                  iconRight={<Send size={15} color={colors.accentText} />}
-                />
+                  </View>
+                  <View style={{ flexDirection: 'row', gap: 10, width: '100%' }}>
+                    <Button
+                      title="Previous"
+                      variant="secondary"
+                      size="md"
+                      onPress={handlePrevious}
+                      disabled={currentQuestionIndex === 0}
+                      icon={<ChevronLeft size={16} color={colors.text} />}
+                      style={{ flex: 1 }}
+                    />
+                    {currentQuestionIndex === questions.length - 1 ? (
+                      <Button
+                        title="Submit Test"
+                        variant="primary"
+                        size="md"
+                        onPress={() => setShowSubmitConfirm(true)}
+                        iconRight={<Send size={15} color={colors.accentText} />}
+                        style={{ flex: 1 }}
+                      />
+                    ) : (
+                      <Button
+                        title="Save & Next"
+                        variant="primary"
+                        size="md"
+                        onPress={handleNext}
+                        iconRight={<ChevronRight size={16} color={colors.accentText} />}
+                        style={{ flex: 1 }}
+                      />
+                    )}
+                  </View>
+                </>
               ) : (
-                <Button
-                  title="Save & Next"
-                  variant="primary"
-                  size="md"
-                  onPress={handleNext}
-                  iconRight={<ChevronRight size={16} color={colors.accentText} />}
-                />
+                <>
+                  <Button
+                    title="Previous"
+                    variant="secondary"
+                    size="md"
+                    onPress={handlePrevious}
+                    disabled={currentQuestionIndex === 0}
+                    icon={<ChevronLeft size={16} color={colors.text} />}
+                  />
+
+                  <View style={styles.middleButtons}>
+                    {(() => {
+                      const hasSelection =
+                        currentState?.selectedOption !== null &&
+                        currentState?.selectedOption !== undefined;
+                      return (
+                        <View style={!hasSelection ? { opacity: 0.35 } : undefined}>
+                          <Button
+                            title="Clear"
+                            variant="ghost"
+                            size="sm"
+                            disabled={!hasSelection}
+                            onPress={handleClearResponse}
+                            icon={<RotateCcw size={13} color={colors.muted} />}
+                          />
+                        </View>
+                      );
+                    })()}
+                    <Button
+                      title={currentState?.marked ? 'Unmark' : 'Mark for Review'}
+                      variant="secondary"
+                      size="sm"
+                      onPress={handleToggleMark}
+                      icon={
+                        <Flag
+                          size={13}
+                          color={currentState?.marked ? colors.accent : colors.muted}
+                        />
+                      }
+                    />
+                  </View>
+
+                  {currentQuestionIndex === questions.length - 1 ? (
+                    <Button
+                      title="Submit Test"
+                      variant="primary"
+                      size="md"
+                      onPress={() => setShowSubmitConfirm(true)}
+                      iconRight={<Send size={15} color={colors.accentText} />}
+                    />
+                  ) : (
+                    <Button
+                      title="Save & Next"
+                      variant="primary"
+                      size="md"
+                      onPress={handleNext}
+                      iconRight={<ChevronRight size={16} color={colors.accentText} />}
+                    />
+                  )}
+                </>
               )}
             </View>
 

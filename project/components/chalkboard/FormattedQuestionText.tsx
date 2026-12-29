@@ -10,6 +10,14 @@ export interface FormattedQuestionTextProps {
 
 type ParsedQuestion =
   | {
+      kind: 'pipe-match';
+      lead: string;
+      leftTitle: string;
+      rightTitle: string;
+      rows: Array<{ left: string; right: string }>;
+      tail: string;
+    }
+  | {
       kind: 'assertion-reason';
       lead: string;
       assertionLabel: string;
@@ -20,6 +28,7 @@ type ParsedQuestion =
     }
   | {
       kind: 'statements';
+      tag: string;
       lead: string;
       items: Array<{ badge: string; body: string }>;
       tail: string;
@@ -39,12 +48,16 @@ type ParsedQuestion =
       question: string;
     }
   | {
+      kind: 'multiline';
+      lines: string[];
+    }
+  | {
       kind: 'standard';
       text: string;
     };
 
 const CLOSING_QUESTION_RE =
-  /(?:^|\s)((?:Which\s+(?:of\s+the\s+(?:above|following|statements)|one\s+of\s+the\s+following)|Select\s+the\s+correct|How\s+many\s+of\s+the\s+(?:above|statements)|Choose\s+the\s+correct|Identify\s+the\s+correct|In\s+the\s+light\s+of\s+the\s+above|उपर्युक्त\s+(?:में\s+से|कथनों)|निम्नलिखित\s+में\s+से\s+कौन|सही\s+(?:उत्तर|कूट|विकल्प)\s+(?:का\s+चयन|चुनिए))[^]*)$/i;
+  /(?:^|\s)((?:Which\s+(?:of\s+the\s+(?:above|following|statements)|one\s+of\s+the\s+following)|Select\s+the\s+correct|How\s+many\s+of\s+the\s+(?:above|statements|pairs)|Choose\s+the\s+correct|Identify\s+the\s+correct|In\s+the\s+light\s+of\s+the\s+above|Arrange\s+the\s+(?:above|following)|उपर्युक्त\s+(?:में\s+से|कथनों)|निम्नलिखित\s+में\s+से\s+कौन|सही\s+(?:उत्तर|कूट|विकल्प)\s+(?:का\s+चयन|चुनिए))[^]*)$/i;
 
 function splitTailQuestion(raw: string): { main: string; tail: string } {
   const m = raw.match(CLOSING_QUESTION_RE);
@@ -56,9 +69,46 @@ function splitTailQuestion(raw: string): { main: string; tail: string } {
   return { main, tail };
 }
 
+/**
+ * Matches:
+ * "Match List I with List II ...: List I | List II (A) SFS ... | (1) Selection ... (B) Non-SFS ... | (2) No ..."
+ */
+function parsePipeMatchTable(src: string): ParsedQuestion | null {
+  const headerRe =
+    /^(.*?)(List\s*[-–]?\s*(?:I|1|A)|Column\s*[-–]?\s*(?:I|1|A)|सूची\s*[-–]?\s*(?:I|1|क))\s*\|\s*(List\s*[-–]?\s*(?:II|2|B)|Column\s*[-–]?\s*(?:II|2|B)|सूची\s*[-–]?\s*(?:II|2|ख))\s*([\s\S]+)$/i;
+  const m = src.match(headerRe);
+  if (!m) return null;
+
+  const lead = m[1].trim();
+  const leftTitle = m[2].trim();
+  const rightTitle = m[3].trim();
+  const { main: rest, tail } = splitTailQuestion(m[4].trim());
+
+  // Split each row starting at (A), (B), (C), (D) or A., B., C., D.
+  const rowStarts = [...rest.matchAll(/(?:\(([A-E])\)|\b([A-E])\.)\s+/g)];
+  if (rowStarts.length < 2) return null;
+
+  const rows: Array<{ left: string; right: string }> = [];
+  for (let i = 0; i < rowStarts.length; i++) {
+    const startIdx = rowStarts[i].index ?? 0;
+    const endIdx = i + 1 < rowStarts.length ? (rowStarts[i + 1].index ?? rest.length) : rest.length;
+    const segment = rest.slice(startIdx, endIdx).trim();
+    const pipeIdx = segment.indexOf('|');
+    if (pipeIdx === -1) continue;
+    const left = segment.slice(0, pipeIdx).trim();
+    const right = segment.slice(pipeIdx + 1).trim();
+    if (left && right) {
+      rows.push({ left, right });
+    }
+  }
+
+  if (rows.length < 2) return null;
+  return { kind: 'pipe-match', lead, leftTitle, rightTitle, rows, tail };
+}
+
 function parseAssertionReason(src: string): ParsedQuestion | null {
   const re =
-    /^(.*?)(Assertion\s*\(A\)|Statement\s*I|अभिकथन\s*\(A\)|कथन\s*\(?I\)?)\s*[:\-–.]\s*([\s\S]+?)\s*(Reason\s*\(R\)|Statement\s*II|कारण\s*\(R\)|तर्क\s*\(R\)|कथन\s*\(?II\)?)\s*[:\-–.]\s*([\s\S]+)$/i;
+    /^(.*?)(Assertion\s*\(A\)|Statement\s*[-–]?\s*I\b|अभिकथन\s*\(A\)|कथन\s*\(?I\)?)\s*[:\-–.]\s*([\s\S]+?)\s*(Reason\s*\(R\)|Statement\s*[-–]?\s*II\b|कारण\s*\(R\)|तर्क\s*\(R\)|कथन\s*\(?II\)?)\s*[:\-–.]\s*([\s\S]+)$/i;
   const m = src.match(re);
   if (!m) return null;
   const lead = m[1].trim();
@@ -88,21 +138,16 @@ function parseMatchList(src: string): ParsedQuestion | null {
   const leftRaw = m[3].trim();
   const rightTitle = m[4].trim();
   const { main: rightRaw, tail } = splitTailQuestion(m[5].trim());
-  if (leftRaw.length < 4 || rightRaw.length < 4) return null;
-  return {
-    kind: 'match',
-    lead,
-    leftTitle,
-    rightTitle,
-    leftRaw,
-    rightRaw,
-    tail,
-  };
+  // Guard against false positives like "the first list I saw"
+  if (leftRaw.length < 6 || rightRaw.length < 6) return null;
+  return { kind: 'match', lead, leftTitle, rightTitle, leftRaw, rightRaw, tail };
 }
 
-function tryExtractInlineStatements(
+function tryExtractMarkers(
   src: string,
-  markers: string[]
+  markers: string[],
+  mode: 'dot' | 'paren',
+  tag: string
 ): ParsedQuestion | null {
   const positions: Array<{ badge: string; start: number; bodyStart: number }> = [];
   let cursor = 0;
@@ -110,17 +155,22 @@ function tryExtractInlineStatements(
   for (let i = 0; i < markers.length; i++) {
     const label = markers[i];
     const escaped = label.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const re =
-      i === 0
-        ? new RegExp(`(?:^|[\\s:;\\n])(${escaped})\\.\\s+`, 'g')
-        : new RegExp(`(?:[\\s;।.\\n])(${escaped})\\.\\s+`, 'g');
+    const pattern =
+      mode === 'dot'
+        ? i === 0
+          ? `(?:^|[\\s:;\\n])(${escaped})\\.\\s+`
+          : `(?:[\\s;।.\\n])(${escaped})\\.\\s+`
+        : i === 0
+          ? `(?:^|[\\s:;\\n])\\((${escaped})\\)\\s+`
+          : `(?:[\\s;।.,\\n])\\((${escaped})\\)\\s+`;
+    const re = new RegExp(pattern, 'g');
     re.lastIndex = cursor;
     const match = re.exec(src);
     if (!match) {
       if (i < 2) return null;
       break;
     }
-    const tokenOffset = match[0].indexOf(label);
+    const tokenOffset = match[0].indexOf(mode === 'dot' ? label : `(${label})`);
     const start = match.index + tokenOffset;
     const bodyStart = match.index + match[0].length;
     positions.push({ badge: label, start, bodyStart });
@@ -130,8 +180,12 @@ function tryExtractInlineStatements(
   if (positions.length < 2) return null;
 
   const lead = src.slice(0, positions[0].start).trim();
-  // Require a sensible lead prompt (or first marker at start) so we don't split abbreviations like "e.g."
-  if (lead.length > 0 && !/[:\-–?\n]|statements?|निम्नलिखित|कथन|consider|read|regarding|about/i.test(lead)) {
+  if (
+    lead.length > 0 &&
+    !/[:\-–?\n]|statements?|combinations?|निम्नलिखित|कथन|consider|read|regarding|about|true|following|order|sequence/i.test(
+      lead
+    )
+  ) {
     return null;
   }
 
@@ -153,18 +207,22 @@ function tryExtractInlineStatements(
     }
   }
 
-  // Filter out false positives where segments are tiny option fragments
   const avgLen = rawItems.reduce((sum, it) => sum + it.body.length, 0) / rawItems.length;
-  if (avgLen < 12) return null;
+  if (avgLen < 10) return null;
 
-  return { kind: 'statements', lead, items: rawItems, tail };
+  return { kind: 'statements', tag, lead, items: rawItems, tail };
 }
 
 function parseStatements(src: string): ParsedQuestion | null {
+  const isSeq = /\b(?:arrange|chronological|correct sequence|order of)\b/i.test(src);
+  const tag = isSeq ? 'Sequence / Order' : 'Statements';
   return (
-    tryExtractInlineStatements(src, ['A', 'B', 'C', 'D', 'E']) ||
-    tryExtractInlineStatements(src, ['1', '2', '3', '4', '5']) ||
-    tryExtractInlineStatements(src, ['I', 'II', 'III', 'IV', 'V']) ||
+    tryExtractMarkers(src, ['A', 'B', 'C', 'D', 'E'], 'dot', tag) ||
+    tryExtractMarkers(src, ['1', '2', '3', '4', '5'], 'dot', tag) ||
+    tryExtractMarkers(src, ['I', 'II', 'III', 'IV', 'V'], 'dot', tag) ||
+    tryExtractMarkers(src, ['i', 'ii', 'iii', 'iv', 'v'], 'paren', tag) ||
+    tryExtractMarkers(src, ['a', 'b', 'c', 'd', 'e'], 'paren', tag) ||
+    tryExtractMarkers(src, ['A', 'B', 'C', 'D', 'E'], 'paren', tag) ||
     null
   );
 }
@@ -181,6 +239,15 @@ function parsePassage(src: string): ParsedQuestion | null {
   return { kind: 'passage', context, question: last };
 }
 
+function parseMultiline(src: string): ParsedQuestion | null {
+  const lines = src
+    .split(/\n+/)
+    .map((l) => l.trim())
+    .filter(Boolean);
+  if (lines.length < 2) return null;
+  return { kind: 'multiline', lines };
+}
+
 function parseQuestionText(raw: string): ParsedQuestion {
   const text = String(raw || '')
     .replace(/\r\n/g, '\n')
@@ -190,10 +257,12 @@ function parseQuestionText(raw: string): ParsedQuestion {
   if (!text) return { kind: 'standard', text: '' };
 
   return (
+    parsePipeMatchTable(text) ||
     parseAssertionReason(text) ||
-    parseMatchList(text) ||
     parseStatements(text) ||
-    parsePassage(text) || { kind: 'standard', text }
+    parseMatchList(text) ||
+    parsePassage(text) ||
+    parseMultiline(text) || { kind: 'standard', text }
   );
 }
 
@@ -209,7 +278,88 @@ export default function FormattedQuestionText({
   const baseFontSize = compact ? 15 : 16.5;
   const baseLineHeight = compact ? 22 : 24;
 
+  if (parsed.kind === 'pipe-match') {
+    return (
+      <View style={styles.block}>
+        {parsed.lead ? (
+          <Text
+            style={[
+              styles.lead,
+              { color: colors.text, fontFamily: headingFont, fontSize: baseFontSize - 0.5, lineHeight: baseLineHeight - 1 },
+              style,
+            ]}
+          >
+            {parsed.lead}
+          </Text>
+        ) : null}
+
+        <View
+          style={[
+            styles.tableWrap,
+            { borderColor: colors.line, borderRadius: radii.button, backgroundColor: colors.surface2 },
+          ]}
+        >
+          <View
+            style={[
+              styles.tableRow,
+              styles.tableHeaderRow,
+              { borderBottomColor: colors.line, backgroundColor: colors.surface },
+            ]}
+          >
+            <Text style={[styles.tableHeaderCell, styles.tableLeftCell, { color: colors.accent, borderRightColor: colors.line }]}>
+              {parsed.leftTitle}
+            </Text>
+            <Text style={[styles.tableHeaderCell, styles.tableRightCell, { color: colors.accent }]}>
+              {parsed.rightTitle}
+            </Text>
+          </View>
+          {parsed.rows.map((row, idx) => (
+            <View
+              key={idx}
+              style={[
+                styles.tableRow,
+                idx < parsed.rows.length - 1 && { borderBottomWidth: 1, borderBottomColor: colors.line },
+              ]}
+            >
+              <Text
+                style={[
+                  styles.tableCell,
+                  styles.tableLeftCell,
+                  { color: colors.text, borderRightColor: colors.line, fontSize: baseFontSize - 2, lineHeight: baseLineHeight - 3 },
+                ]}
+              >
+                {row.left}
+              </Text>
+              <Text
+                style={[
+                  styles.tableCell,
+                  styles.tableRightCell,
+                  { color: colors.text, fontSize: baseFontSize - 2, lineHeight: baseLineHeight - 3 },
+                ]}
+              >
+                {row.right}
+              </Text>
+            </View>
+          ))}
+        </View>
+
+        {parsed.tail ? (
+          <Text
+            style={[
+              styles.tail,
+              { color: colors.text, fontFamily: headingFont, fontSize: baseFontSize - 0.5, lineHeight: baseLineHeight - 1 },
+              style,
+            ]}
+          >
+            {parsed.tail}
+          </Text>
+        ) : null}
+      </View>
+    );
+  }
+
   if (parsed.kind === 'assertion-reason') {
+    const isStatementPair = /statement|कथन/i.test(parsed.assertionLabel);
     return (
       <View style={styles.block}>
         {parsed.lead ? (
@@ -252,7 +402,7 @@ export default function FormattedQuestionText({
             {
               backgroundColor: colors.surface2,
               borderColor: colors.line,
-              borderLeftColor: colors.muted,
+              borderLeftColor: isStatementPair ? colors.accent : colors.muted,
               borderLeftWidth: 3.5,
               borderRadius: radii.button,
             },
@@ -427,6 +577,30 @@ export default function FormattedQuestionText({
     );
   }
 
+  if (parsed.kind === 'multiline') {
+    return (
+      <View style={{ gap: 6 }}>
+        {parsed.lines.map((line, i) => (
+          <Text
+            key={i}
+            style={[
+              {
+                color: colors.text,
+                fontFamily: headingFont,
+                fontSize: i === 0 ? baseFontSize : baseFontSize - 1,
+                lineHeight: i === 0 ? baseLineHeight : baseLineHeight - 1,
+                fontWeight: i === 0 || i === parsed.lines.length - 1 ? '700' : '500',
+              },
+              style,
+            ]}
+          >
+            {line}
+          </Text>
+        ))}
+      </View>
+    );
+  }
+
   return (
     <Text
       style={[
@@ -451,6 +625,38 @@ const styles = StyleSheet.create({
   },
   lead: {
     fontWeight: '700',
+  },
+  tableWrap: {
+    borderWidth: 1,
+    overflow: 'hidden',
+  },
+  tableRow: {
+    flexDirection: 'row',
+    alignItems: 'stretch',
+  },
+  tableHeaderRow: {
+    borderBottomWidth: 1,
+  },
+  tableHeaderCell: {
+    fontSize: 12,
+    fontWeight: '800',
+    textTransform: 'uppercase',
+    letterSpacing: 0.4,
+    paddingHorizontal: 10,
+    paddingVertical: 8,
+  },
+  tableCell: {
+    paddingHorizontal: 10,
+    paddingVertical: 9,
+    fontWeight: '500',
+  },
+  tableLeftCell: {
+    width: '44%',
+    borderRightWidth: 1,
+  },
+  tableRightCell: {
+    flex: 1,
+    flexShrink: 1,
   },
   statementList: {
     gap: 8,

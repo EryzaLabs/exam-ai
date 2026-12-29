@@ -549,7 +549,7 @@ export default function TestResultScreen() {
               } as any)
             }
             icon={<RotateCcw size={15} color={colors.text} />}
-            style={{ flex: 1 }}
+            style={{ flexGrow: 1, flexBasis: '45%', minWidth: 148 }}
           />
 
           {weakTopics.length > 0 && (
@@ -564,7 +564,7 @@ export default function TestResultScreen() {
                 } as any)
               }
               icon={<Zap size={15} color={colors.accentText} />}
-              style={{ flex: 1 }}
+              style={{ flexGrow: 1, flexBasis: '45%', minWidth: 148 }}
             />
           )}
 
@@ -580,7 +580,7 @@ export default function TestResultScreen() {
               })
             }
             icon={<Share2 size={15} color={colors.success} />}
-            style={{ flex: 1 }}
+            style={{ flexGrow: 1, flexBasis: '45%', minWidth: 148 }}
           />
           {params.filename ? (
             <Button
@@ -605,7 +605,7 @@ export default function TestResultScreen() {
                 }
               }}
               icon={<FileText size={15} color={colors.text} />}
-              style={{ flex: 1 }}
+              style={{ flexGrow: 1, flexBasis: '45%', minWidth: 148 }}
             />
           ) : null}
         </View>
