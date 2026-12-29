@@ -1505,15 +1505,23 @@ export default function MockTestScreen() {
               />
 
               <View style={styles.middleButtons}>
-                {currentState?.selectedOption !== null && currentState?.selectedOption !== undefined && (
-                  <Button
-                    title="Clear"
-                    variant="ghost"
-                    size="sm"
-                    onPress={handleClearResponse}
-                    icon={<RotateCcw size={13} color={colors.muted} />}
-                  />
-                )}
+                {(() => {
+                  const hasSelection =
+                    currentState?.selectedOption !== null &&
+                    currentState?.selectedOption !== undefined;
+                  return (
+                    <View style={!hasSelection ? { opacity: 0.35 } : undefined}>
+                      <Button
+                        title="Clear"
+                        variant="ghost"
+                        size="sm"
+                        disabled={!hasSelection}
+                        onPress={handleClearResponse}
+                        icon={<RotateCcw size={13} color={colors.muted} />}
+                      />
+                    </View>
+                  );
+                })()}
                 <Button
                   title={currentState?.marked ? 'Unmark' : 'Mark for Review'}
                   variant="secondary"
