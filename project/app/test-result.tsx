@@ -46,6 +46,7 @@ import { TestProgressService, TestResult } from '@/services/test-progress-servic
 import { addBookmark, buildBookmarkPayload } from '@/services/bookmark-service';
 import { useAuth } from '@/context/auth-context';
 import { useSub } from '@/context/subscription-context';
+import { canInitiateCheckout } from '@/config/checkout-policy';
 import { useExam } from '@/context/exam-context';
 import { useLanguage } from '@/context/language-context';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
@@ -611,7 +612,7 @@ export default function TestResultScreen() {
         </View>
 
         {/* Post-Submission Subscription Promo Banner */}
-        {!isSubscribed && (
+        {!isSubscribed && canInitiateCheckout() && (
           <Card
             style={{
               padding: 16,
@@ -1191,7 +1192,7 @@ export default function TestResultScreen() {
         )}
 
         {/* Section 5: Offer Card for Non-Buyers */}
-        {!isSubscribed && (
+        {!isSubscribed && canInitiateCheckout() && (
           <OfferCard
             cardHeading="Keep going with the full series"
             seriesName={
@@ -1295,16 +1296,29 @@ export default function TestResultScreen() {
               ))}
             </View>
 
-            <Button
-              title="Subscribe Now — Starting ₹49/mo"
-              variant="primary"
-              size="lg"
-              onPress={() => {
-                setShowSubModal(false);
-                router.push({ pathname: '/premium', params: { plan: 'combo_monthly' } } as any);
-              }}
-              style={{ marginBottom: 10 }}
-            />
+            {canInitiateCheckout() ? (
+              <Button
+                title="Subscribe Now — Starting ₹49/mo"
+                variant="primary"
+                size="lg"
+                onPress={() => {
+                  setShowSubModal(false);
+                  router.push({ pathname: '/premium', params: { plan: 'combo_monthly' } } as any);
+                }}
+                style={{ marginBottom: 10 }}
+              />
+            ) : (
+              <Button
+                title="Open My Books"
+                variant="secondary"
+                size="lg"
+                onPress={() => {
+                  setShowSubModal(false);
+                  router.push('/books/order' as any);
+                }}
+                style={{ marginBottom: 10 }}
+              />
+            )}
 
             <TouchableOpacity
               onPress={() => setShowSubModal(false)}

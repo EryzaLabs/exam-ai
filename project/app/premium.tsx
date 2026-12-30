@@ -48,6 +48,7 @@ import {
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useAuth } from '@/context/auth-context';
 import { useSub } from '@/context/subscription-context';
+import { canInitiateCheckout } from '@/config/checkout-policy';
 import { auth } from '@/services/firebaseConfig';
 import userService from '@/services/user-service';
 import { initiatePayment, initiateRazorpayQrPayment, PENDING_ORDER_STORAGE_KEY, verifyOrderWithServer } from '@/utils/cashfree';
@@ -2002,6 +2003,54 @@ export default function PremiumScreen() {
   }
 
   // On Mobile: Render clean native mobile layout with top header & sticky bottom purchase bar
+  // Play Store consumption-only build: preserve status & existing access,
+  // hide ALL checkout UI, sticky purchase bar, coupons, UPI, QR & payment modals.
+  if (!canInitiateCheckout()) {
+    return (
+      <SafeAreaView style={{ flex: 1, backgroundColor: colors.bg }}>
+        <ScrollView contentContainerStyle={{ padding: 24, gap: 16 }}>
+          <TouchableOpacity
+            onPress={() => router.back()}
+            style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}
+          >
+            <ArrowLeft size={18} color={colors.muted} />
+            <Text style={{ color: colors.muted, fontSize: 14, fontWeight: '600' }}>Back</Text>
+          </TouchableOpacity>
+          <View style={{ backgroundColor: colors.surface, borderColor: colors.line, borderWidth: 1, borderRadius: 16, padding: 20, gap: 12 }}>
+            <Text style={{ color: colors.text, fontSize: 22, fontWeight: '800' }}>
+              Your Astra Account Access
+            </Text>
+            <Text style={{ color: colors.muted, fontSize: 14, lineHeight: 20 }}>
+              {isSubscribed
+                ? `Active Plan: ${String(currentPlanId || 'Subscribed').replace(/_/g, ' ').toUpperCase()}`
+                : 'No active subscription found on this account yet.'}
+            </Text>
+            <Text style={{ color: colors.muted, fontSize: 13, lineHeight: 19 }}>
+              Any subscription or digital book linked to your account syncs automatically here.
+            </Text>
+            <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10, marginTop: 6 }}>
+              <TouchableOpacity
+                onPress={() => {
+                  refreshEntitlements().catch(() => {});
+                  refreshSubscription?.();
+                }}
+                style={{ backgroundColor: colors.accent, paddingHorizontal: 16, paddingVertical: 11, borderRadius: 10 }}
+              >
+                <Text style={{ color: colors.accentText, fontWeight: '800', fontSize: 13.5 }}>Refresh Access</Text>
+              </TouchableOpacity>
+              <TouchableOpacity
+                onPress={() => router.push('/books/order' as any)}
+                style={{ backgroundColor: colors.surface2, borderColor: colors.line, borderWidth: 1, paddingHorizontal: 16, paddingVertical: 11, borderRadius: 10 }}
+              >
+                <Text style={{ color: colors.text, fontWeight: '700', fontSize: 13.5 }}>My Books</Text>
+              </TouchableOpacity>
+            </View>
+          </View>
+        </ScrollView>
+      </SafeAreaView>
+    );
+  }
+
   return (
     <SafeAreaView style={[styles.mobileSafeArea, { backgroundColor: colors.bg }]} edges={['top', 'bottom']}>
       <StatusBar style={isDark ? 'light' : 'dark'} />

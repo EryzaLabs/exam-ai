@@ -7,17 +7,26 @@
     "development": {
       "developmentClient": true,
       "distribution": "internal",
-      "channel": "development"
+      "channel": "direct-preview",
+      "env": {
+        "ASTRA_FLAVOR": "direct"
+      }
     },
     "preview": {
       "distribution": "internal",
-      "channel": "preview",
+      "channel": "direct-preview",
+      "env": {
+        "ASTRA_FLAVOR": "direct"
+      },
       "android": {
         "buildType": "apk"
       }
     },
     "production": {
-      "channel": "production",
+      "channel": "play-production",
+      "env": {
+        "ASTRA_FLAVOR": "play"
+      },
       "android": {
         "buildType": "app-bundle"
       }

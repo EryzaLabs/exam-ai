@@ -29,6 +29,7 @@ import {
 import { auth, db } from '@/services/firebaseConfig';
 import { useAuth } from '@/context/auth-context';
 import { useSub } from '@/context/subscription-context';
+import { canInitiateCheckout } from '@/config/checkout-policy';
 import { getCacheSync, readCache, setCache } from '@/lib/screen-cache';
 import { useTheme } from '@/context/theme-context';
 import UserService, { UserProfile } from '@/services/user-service';
@@ -397,16 +398,27 @@ export default function ProfileScreen() {
                   {isHighestTier
                     ? 'Lifetime Pass (Highest Tier)'
                     : isSubscribed
-                    ? `${String(subscriptionData?.planId || subscriptionData?.plan || 'Active').replace(/_/g, ' ').toUpperCase()} — Upgrade available`
-                    : 'Free Plan — Unlock from ₹49'}
+                    ? `${String(subscriptionData?.planId || subscriptionData?.plan || 'Active').replace(/_/g, ' ').toUpperCase()}${canInitiateCheckout() ? ' — Upgrade available' : ' — Active'}`
+                    : canInitiateCheckout()
+                    ? 'Free Plan — Unlock from ₹49'
+                    : 'Free Plan'}
                 </Text>
               </View>
-              <Button
-                title={isHighestTier ? 'View Plan' : isSubscribed ? 'Upgrade' : 'See Plans'}
-                variant={isHighestTier ? 'secondary' : 'primary'}
-                size="sm"
-                onPress={() => router.push('/premium' as any)}
-              />
+              {canInitiateCheckout() ? (
+                <Button
+                  title={isHighestTier ? 'View Plan' : isSubscribed ? 'Upgrade' : 'See Plans'}
+                  variant={isHighestTier ? 'secondary' : 'primary'}
+                  size="sm"
+                  onPress={() => router.push('/premium' as any)}
+                />
+              ) : (
+                <Button
+                  title="My Books"
+                  variant="secondary"
+                  size="sm"
+                  onPress={() => router.push('/books/order' as any)}
+                />
+              )}
             </View>
 
             <View style={[styles.divider, { backgroundColor: colors.line }]} />
