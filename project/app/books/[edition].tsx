@@ -18,11 +18,14 @@ import AppShell from '@/components/chalkboard/AppShell';
 import Card from '@/components/chalkboard/Card';
 import Pill from '@/components/chalkboard/Pill';
 import Button from '@/components/chalkboard/Button';
+import { openInAppViewer } from '@/components/chalkboard/InAppViewerModal';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import { useLanguage } from '@/context/language-context';
 import { useAuth } from '@/context/auth-context';
+import { openNativeRazorpay } from '@/lib/nativeRazorpay';
 import {
   createDigitalBookOrder,
+  resolveBookAssetUrl,
   DigitalBookCatalogResponse,
   DigitalBookOrderPublic,
   fetchDigitalCatalog,
@@ -74,9 +77,19 @@ export default function BookEditionDetailScreen() {
       .finally(() => setLoading(false));
   }, []);
 
-  const slug = String(slugParam || 'english').toLowerCase() === 'hindi' ? 'hindi' : 'english';
-  const edition = catalog?.editions.find((e) => e.slug === slug);
-  const otherEdition = catalog?.editions.find((e) => e.slug !== slug);
+  const rawSlug = String(slugParam || 'english').toLowerCase();
+  const isUpessc = rawSlug.startsWith('upessc-');
+  const isHi = rawSlug.endsWith('hindi');
+  const slug = rawSlug;
+  const edition = catalog?.editions.find((e) => e.slug === slug) || catalog?.editions[0];
+  const pairedSlug = isUpessc
+    ? isHi
+      ? 'upessc-english'
+      : 'upessc-hindi'
+    : isHi
+    ? 'english'
+    : 'hindi';
+  const otherEdition = catalog?.editions.find((e) => e.slug === pairedSlug);
 
   const handleBuy = async () => {
     if (!edition || !catalog) return;
@@ -105,6 +118,36 @@ export default function BookEditionDetailScreen() {
         setPaidOrder(orderResp.order);
         router.replace(
           `/books/order?id=${encodeURIComponent(orderResp.order.id)}&token=${encodeURIComponent(orderResp.order.accessToken)}` as any
+        );
+        return;
+      }
+
+      if (Platform.OS !== 'web') {
+        const resp = await openNativeRazorpay({
+          key: orderResp.keyId,
+          amount: orderResp.amountPaise,
+          currency: orderResp.currency,
+          name: 'Astra Exam AI Books',
+          description:
+            skus.length === 2
+              ? 'English & Hindi Digital Revision Guides (2027)'
+              : `${edition.editionLabelEn} (2027 PDF)`,
+          order_id: orderResp.orderId,
+          prefill: {
+            name: buyerName.trim(),
+            email: email.trim(),
+            contact: phone.trim(),
+          },
+          theme: { color: '#f2c94c' },
+        });
+        const verified = await verifyDigitalBookPayment({
+          razorpay_order_id: resp.razorpay_order_id,
+          razorpay_payment_id: resp.razorpay_payment_id,
+          razorpay_signature: resp.razorpay_signature,
+        });
+        setPaidOrder(verified.order);
+        router.replace(
+          `/books/order?id=${encodeURIComponent(verified.order.id)}&token=${encodeURIComponent(verified.order.accessToken)}` as any
         );
         return;
       }
@@ -194,7 +237,7 @@ export default function BookEditionDetailScreen() {
         <View style={[styles.topLayout, isWide && styles.topLayoutWide]}>
           <View style={[styles.coverBox, { backgroundColor: colors.surface2, borderColor: colors.line }, isWide && { width: 320 }]}>
             <Image
-              source={{ uri: edition.coverImagePath }}
+              source={{ uri: resolveBookAssetUrl(edition.coverImagePath) }}
               style={styles.coverImg}
               resizeMode="contain"
               accessibilityLabel={`${edition.editionLabelEn} cover`}
@@ -243,25 +286,37 @@ export default function BookEditionDetailScreen() {
                   title={t('Preview Free Sample PDF (1 page)', 'निःशुल्क नमूना PDF देखें (1 पृष्ठ)')}
                   variant="secondary"
                   size="sm"
-                  onPress={() => Linking.openURL(edition.samplePdfUrl)}
-                  icon={<FileText size={15} color={colors.text} />}
-                />
-                <Button
-                  title={t(
-                    'Preview Chapter Sample: Measurement & Evaluation (4 pages)',
-                    'अध्याय नमूना देखें: मापन एवं मूल्यांकन (4 पृष्ठ)'
-                  )}
-                  variant="secondary"
-                  size="sm"
                   onPress={() =>
-                    Linking.openURL(
-                      slug === 'hindi'
-                        ? '/samples/books/astra-measurement-eval-hindi-sample.pdf'
-                        : '/samples/books/astra-measurement-eval-english-sample.pdf'
-                    )
+                    openInAppViewer({
+                      url: resolveBookAssetUrl(edition.samplePdfUrl),
+                      title: `${edition.editionLabelEn} Sample`,
+                      type: 'pdf',
+                    })
                   }
                   icon={<FileText size={15} color={colors.text} />}
                 />
+                {!isUpessc && (
+                  <Button
+                    title={t(
+                      'Preview Chapter Sample: Measurement & Evaluation (4 pages)',
+                      'अध्याय नमूना देखें: मापन एवं मूल्यांकन (4 पृष्ठ)'
+                    )}
+                    variant="secondary"
+                    size="sm"
+                    onPress={() =>
+                      openInAppViewer({
+                        url: resolveBookAssetUrl(
+                          slug === 'hindi'
+                            ? '/samples/books/astra-measurement-eval-hindi-sample.pdf'
+                            : '/samples/books/astra-measurement-eval-english-sample.pdf'
+                        ),
+                        title: t('Measurement & Evaluation Sample', 'मापन और मूल्यांकन सैंपल'),
+                        type: 'pdf',
+                      })
+                    }
+                    icon={<FileText size={15} color={colors.text} />}
+                  />
+                )}
               </View>
             </Card>
           </View>
@@ -287,7 +342,13 @@ export default function BookEditionDetailScreen() {
                   <Button
                     title={t('Read Online', 'ऑनलाइन पढ़ें')}
                     variant="secondary"
-                    onPress={() => Linking.openURL(viewUrl)}
+                    onPress={() =>
+                      openInAppViewer({
+                        url: viewUrl,
+                        title: dl.labelEn,
+                        type: 'pdf',
+                      })
+                    }
                     icon={<FileText size={16} color={colors.text} />}
                   />
                 </View>
@@ -401,21 +462,39 @@ export default function BookEditionDetailScreen() {
           <View style={[styles.indexGrid, isWide && styles.indexGridWide]}>
             {[
               {
-                uri: `/images/books/index-${slug === 'hindi' ? 'hi' : 'en'}-1.webp`,
-                label: t('Revision Plan', 'रिवीजन योजना'),
+                uri: resolveBookAssetUrl(
+                  isUpessc
+                    ? `/images/books/index-upessc-${isHi ? 'hi' : 'en'}-1.webp`
+                    : `/images/books/index-${isHi ? 'hi' : 'en'}-1.webp`
+                ),
+                label: t('Preview Page 1', 'पृष्ठ 1'),
               },
               {
-                uri: `/images/books/index-${slug === 'hindi' ? 'hi' : 'en'}-2.webp`,
-                label: t('Chapters 01–21', 'अध्याय 01–21'),
+                uri: resolveBookAssetUrl(
+                  isUpessc
+                    ? `/images/books/index-upessc-${isHi ? 'hi' : 'en'}-2.webp`
+                    : `/images/books/index-${isHi ? 'hi' : 'en'}-2.webp`
+                ),
+                label: t('Preview Page 2', 'पृष्ठ 2'),
               },
               {
-                uri: `/images/books/index-${slug === 'hindi' ? 'hi' : 'en'}-3.webp`,
-                label: t('Chapters 22–42 & Mocks', 'अध्याय 22–42 व मॉक'),
+                uri: resolveBookAssetUrl(
+                  isUpessc
+                    ? `/images/books/index-upessc-${isHi ? 'hi' : 'en'}-3.webp`
+                    : `/images/books/index-${isHi ? 'hi' : 'en'}-3.webp`
+                ),
+                label: t('Preview Page 3', 'पृष्ठ 3'),
               },
             ].map((pg) => (
               <TouchableOpacity
                 key={pg.uri}
-                onPress={() => Linking.openURL(pg.uri)}
+                onPress={() =>
+                  openInAppViewer({
+                    url: pg.uri,
+                    title: pg.label,
+                    type: 'image',
+                  })
+                }
                 style={[styles.indexCard, isWide && { flex: 1 }, { borderColor: colors.line, backgroundColor: colors.surface2 }]}
                 accessibilityRole="button"
                 accessibilityLabel={`Open ${pg.label}`}

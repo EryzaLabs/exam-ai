@@ -1,6 +1,15 @@
+import { Platform } from 'react-native';
 import { auth } from './firebaseConfig';
 
 const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || 'http://localhost:5670/api';
+const SITE_ORIGIN = 'https://astra.eryzalabs.cloud';
+
+export function resolveBookAssetUrl(assetPath: string | null | undefined): string {
+  if (!assetPath) return '';
+  if (/^https?:\/\//i.test(assetPath)) return assetPath;
+  if (Platform.OS === 'web') return assetPath;
+  return `${SITE_ORIGIN}${assetPath.startsWith('/') ? '' : '/'}${assetPath}`;
+}
 
 export interface ShippingPinRule {
   prefix: string;
@@ -112,11 +121,15 @@ export async function fetchBookCatalog(): Promise<BookCatalogResponse> {
 // Digital Books (2027 Compact Revision Guides — ₹149 instant PDF download)
 // ============================================================================
 
-export type DigitalBookSku = 'ASTRA-DIGITAL-EN' | 'ASTRA-DIGITAL-HI';
+export type DigitalBookSku =
+  | 'ASTRA-DIGITAL-EN'
+  | 'ASTRA-DIGITAL-HI'
+  | 'ASTRA-UPESSC-EN'
+  | 'ASTRA-UPESSC-HI';
 
 export interface DigitalBookEdition {
   sku: DigitalBookSku;
-  slug: 'english' | 'hindi';
+  slug: 'english' | 'hindi' | 'upessc-english' | 'upessc-hindi';
   editionCode: 'EN' | 'HI';
   format: 'digital_pdf';
   mrpPaise: number;

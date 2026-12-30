@@ -3,11 +3,15 @@ import fs from 'fs';
 import path from 'path';
 import { getFirestoreAdmin } from '../firebase-admin';
 
-export type DigitalBookSku = 'ASTRA-DIGITAL-EN' | 'ASTRA-DIGITAL-HI';
+export type DigitalBookSku =
+  | 'ASTRA-DIGITAL-EN'
+  | 'ASTRA-DIGITAL-HI'
+  | 'ASTRA-UPESSC-EN'
+  | 'ASTRA-UPESSC-HI';
 
 export interface DigitalBookEdition {
   sku: DigitalBookSku;
-  slug: 'english' | 'hindi';
+  slug: 'english' | 'hindi' | 'upessc-english' | 'upessc-hindi';
   editionCode: 'EN' | 'HI';
   format: 'digital_pdf';
   mrpPaise: number;
@@ -114,6 +118,74 @@ export const DIGITAL_BOOK_EDITIONS: DigitalBookEdition[] = [
     samplePdfUrl: '/samples/books/astra-principal-hindi-2027-sample.pdf',
     pdfFilename: 'astra-principal-hindi-2027.pdf',
     pageCount: 299,
+  },
+  {
+    sku: 'ASTRA-UPESSC-EN',
+    slug: 'upessc-english',
+    editionCode: 'EN',
+    format: 'digital_pdf',
+    mrpPaise: DIGITAL_BOOK_MRP_PAISE,
+    pricePaise: DIGITAL_BOOK_PRICE_PAISE,
+    titleEn: 'UPESSC Principal — Intermediate Colleges Revision Handbook (Expanded English PDF)',
+    titleHi: 'UPESSC प्रधानाचार्य — इंटरमीडिएट कॉलेज रिवीजन हैंडबुक (विस्तृत अंग्रेज़ी PDF)',
+    subtitleEn:
+      'Expanded 2026–27 Uttar Pradesh edition covering UPESSC Principal syllabus, administration, education policy, service rules & pedagogy in depth.',
+    subtitleHi:
+      'उत्तर प्रदेश 2026–27 विस्तृत संस्करण — UPESSC प्रधानाचार्य पाठ्यक्रम, प्रशासन, शिक्षा नीति, सेवा नियम और शिक्षाशास्त्र।',
+    editionLabelEn: 'UPESSC English (Expanded)',
+    editionLabelHi: 'UPESSC अंग्रेज़ी (विस्तृत)',
+    highlightsEn: [
+      'Instant PDF download right after payment',
+      '306 expanded, exam-focused pages (UPESSC 2026–27)',
+      'Covers Intermediate Colleges Principal syllabus in full',
+      'Works on phone, tablet, laptop & print-friendly',
+      'One-time ₹149 payment — lifetime access in My Books',
+    ],
+    highlightsHi: [
+      'भुगतान के तुरंत बाद PDF डाउनलोड',
+      '306 विस्तृत, परीक्षा-केंद्रित पृष्ठ (UPESSC 2026–27)',
+      'इंटरमीडिएट कॉलेज प्रधानाचार्य पाठ्यक्रम का पूर्ण कवरेज',
+      'मोबाइल, टैबलेट और लैपटॉप पर पढ़ सकते हैं',
+      'एक बार ₹149 — My Books में आजीवन एक्सेस',
+    ],
+    coverImagePath: '/images/books/astra-upessc-principal-english.webp',
+    samplePdfUrl: '/samples/books/astra-upessc-principal-english-sample.pdf',
+    pdfFilename: 'astra-upessc-principal-english.pdf',
+    pageCount: 306,
+  },
+  {
+    sku: 'ASTRA-UPESSC-HI',
+    slug: 'upessc-hindi',
+    editionCode: 'HI',
+    format: 'digital_pdf',
+    mrpPaise: DIGITAL_BOOK_MRP_PAISE,
+    pricePaise: DIGITAL_BOOK_PRICE_PAISE,
+    titleEn: 'UPESSC प्रधानाचार्य — इंटरमीडिएट कॉलेज त्वरित पुनरावृत्ति पुस्तक (विस्तृत हिन्दी PDF)',
+    titleHi: 'UPESSC प्रधानाचार्य — इंटरमीडिएट कॉलेज त्वरित पुनरावृत्ति पुस्तक (विस्तृत हिन्दी PDF)',
+    subtitleEn:
+      'Expanded 2026–27 Uttar Pradesh Hindi edition covering UPESSC Principal syllabus, administration, education policy, service rules & pedagogy.',
+    subtitleHi:
+      'उत्तर प्रदेश 2026–27 विस्तृत हिन्दी संस्करण — UPESSC प्रधानाचार्य पाठ्यक्रम, प्रशासन, शिक्षा नीति, सेवा नियम और शिक्षाशास्त्र।',
+    editionLabelEn: 'UPESSC Hindi (Expanded)',
+    editionLabelHi: 'UPESSC हिन्दी (विस्तृत)',
+    highlightsEn: [
+      'Instant PDF download right after payment',
+      '308 expanded, exam-focused pages (UPESSC 2026–27)',
+      'Clean Hindi typography — phone, tablet & laptop ready',
+      'Covers Intermediate Colleges Principal syllabus in full',
+      'One-time ₹149 payment — lifetime access in My Books',
+    ],
+    highlightsHi: [
+      'भुगतान के तुरंत बाद PDF डाउनलोड',
+      '308 विस्तृत, परीक्षा-केंद्रित पृष्ठ (UPESSC 2026–27)',
+      'स्पष्ट हिंदी फ़ॉन्ट — मोबाइल, टैबलेट और लैपटॉप पर उपयोगी',
+      'इंटरमीडिएट कॉलेज प्रधानाचार्य पाठ्यक्रम का पूर्ण कवरेज',
+      'एक बार ₹149 — My Books में आजीवन एक्सेस',
+    ],
+    coverImagePath: '/images/books/astra-upessc-principal-hindi.webp',
+    samplePdfUrl: '/samples/books/astra-upessc-principal-hindi-sample.pdf',
+    pdfFilename: 'astra-upessc-principal-hindi.pdf',
+    pageCount: 308,
   },
 ];
 
