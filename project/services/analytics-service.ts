@@ -2,7 +2,8 @@ import { Platform } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { auth } from './firebaseConfig';
 
-const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/api';
+import { API_BASE_URL } from '@/config/api';
+import { logNativeAnalyticsEvent } from '@/services/firebase-native';
 const VISITOR_ID_KEY = '@astra_visitor_id_v1';
 const ATTRIBUTION_KEY = '@astra_attribution_v1';
 export const REFERRAL_ATTRIBUTION_KEY = '@astra_referral_by_v1';
@@ -123,9 +124,20 @@ export async function trackFunnelEvent(
     return;
   }
   try {
+    const consent = await AsyncStorage.getItem('@astra_analytics_consent_v1');
+    if (consent === 'false') return;
+
     const visitorId = await getOrCreateVisitorId();
     const attribution = captureUrlAttribution();
     const uid = auth.currentUser?.uid;
+
+    // Forward sanitized event to real native Firebase Analytics SDK (Android)
+    logNativeAnalyticsEvent(event, {
+      ...(props?.exam_category ? { exam_id: String(props.exam_category).slice(0, 40) } : {}),
+      ...(props?.testId ? { test_id: String(props.testId).slice(0, 40) } : {}),
+      ...(props?.planId ? { plan_id: String(props.planId).slice(0, 40) } : {}),
+      ...(typeof props?.amount === 'number' ? { value: props.amount } : {}),
+    });
 
     await fetch(`${API_BASE_URL}/analytics/event`, {
       method: 'POST',

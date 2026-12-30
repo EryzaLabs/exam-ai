@@ -160,7 +160,7 @@ const styles = StyleSheet.create({
     marginLeft: 8,
   },
   body: {
-    flex: 1,
+    flexShrink: 1,
     minHeight: 0,
   },
 });

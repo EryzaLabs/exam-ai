@@ -15,6 +15,8 @@ import AppShell from '@/components/chalkboard/AppShell';
 import Card from '@/components/chalkboard/Card';
 import Pill from '@/components/chalkboard/Pill';
 import Button from '@/components/chalkboard/Button';
+import { openInAppViewer } from '@/components/chalkboard/InAppViewerModal';
+import { getCacheSync, readCache, setCache } from '@/lib/screen-cache';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import { useLanguage } from '@/context/language-context';
 import {
@@ -22,6 +24,7 @@ import {
   DigitalBookEdition,
   fetchDigitalCatalog,
   formatPaise,
+  resolveBookAssetUrl,
 } from '@/services/book-service';
 
 export default function BooksStorefrontScreen() {
@@ -30,14 +33,30 @@ export default function BooksStorefrontScreen() {
   const { width } = useWindowDimensions();
   const isWide = width >= 760;
 
-  const [loading, setLoading] = useState(true);
+  const cachedCatalogInit = getCacheSync<DigitalBookCatalogResponse>('books:digital-catalog');
+  const [loading, setLoading] = useState(!cachedCatalogInit);
   const [error, setError] = useState<string | null>(null);
-  const [catalog, setCatalog] = useState<DigitalBookCatalogResponse | null>(null);
+  const [catalog, setCatalog] = useState<DigitalBookCatalogResponse | null>(cachedCatalogInit);
 
   useEffect(() => {
+    if (!getCacheSync('books:digital-catalog')) {
+      readCache<DigitalBookCatalogResponse>('books:digital-catalog').then((disk) => {
+        if (disk) {
+          setCatalog(disk);
+          setLoading(false);
+        }
+      });
+    }
     fetchDigitalCatalog()
-      .then((res) => setCatalog(res))
-      .catch((err) => setError(err?.message || 'Unable to load digital books'))
+      .then((res) => {
+        setCatalog(res);
+        setCache('books:digital-catalog', res);
+      })
+      .catch((err) => {
+        if (!getCacheSync('books:digital-catalog')) {
+          setError(err?.message || 'Unable to load digital books');
+        }
+      })
       .finally(() => setLoading(false));
   }, []);
 
@@ -55,14 +74,21 @@ export default function BooksStorefrontScreen() {
   }
 
   const editions = catalog?.editions || [];
-  const priceStr = catalog ? formatPaise(catalog.pricePaise) : '₹149';
-  const mrpStr = catalog?.mrpPaise ? formatPaise(catalog.mrpPaise) : '₹999';
+  const defaultPriceStr = catalog ? formatPaise(catalog.pricePaise) : '';
 
   const renderEditionCard = (ed: DigitalBookEdition) => {
     const title = isHindi ? ed.titleHi : ed.titleEn;
     const subtitle = isHindi ? ed.subtitleHi : ed.subtitleEn;
     const label = isHindi ? ed.editionLabelHi : ed.editionLabelEn;
     const highlights = isHindi ? ed.highlightsHi : ed.highlightsEn;
+    const edPricePaise = typeof ed.pricePaise === 'number' ? ed.pricePaise : catalog?.pricePaise ?? 0;
+    const edMrpPaise = typeof ed.mrpPaise === 'number' ? ed.mrpPaise : catalog?.mrpPaise ?? 0;
+    const priceStr = ed.isFree || edPricePaise === 0 ? t('FREE', 'निःशुल्क') : formatPaise(edPricePaise);
+    const mrpStr = edMrpPaise > 0 ? formatPaise(edMrpPaise) : '';
+    const pctOff =
+      edMrpPaise > edPricePaise && edPricePaise > 0
+        ? Math.round(((edMrpPaise - edPricePaise) / edMrpPaise) * 100)
+        : 0;
 
     return (
       <Card
@@ -71,7 +97,7 @@ export default function BooksStorefrontScreen() {
       >
         <View style={[styles.coverFrame, { backgroundColor: colors.surface2, borderColor: colors.line }]}>
           <Image
-            source={{ uri: ed.coverImagePath }}
+            source={{ uri: resolveBookAssetUrl(ed.coverImagePath) }}
             style={styles.coverImage}
             resizeMode="contain"
             accessibilityLabel={`${ed.editionLabelEn} cover`}
@@ -82,10 +108,11 @@ export default function BooksStorefrontScreen() {
           <View style={styles.badgeRow}>
             <Pill label={t('DIGITAL PDF • INSTANT', 'डिजिटल PDF • तुरंत डाउनलोड')} variant="accent" />
             <Pill label={label} variant="neutral" />
+            {ed.isNew ? <Pill label={t('NEW', 'नया')} variant="accent" /> : null}
           </View>
 
           <Text style={[styles.metaText, { color: colors.muted }]}>
-            {ed.pageCount} {t('pages', 'पृष्ठ')} • {t('2027 Compact Revision Edition', '2027 कॉम्पैक्ट रिवीजन संस्करण')}
+            {ed.pageCount} {t('pages', 'पृष्ठ')} • {ed.editionYear || 2027} {t('Revision Edition', 'रिवीजन संस्करण')}
           </Text>
 
           <Text style={[styles.editionTitle, { color: colors.text, fontFamily: typography.headingFamily }]}>
@@ -99,10 +126,12 @@ export default function BooksStorefrontScreen() {
           <View style={[styles.priceBox, { backgroundColor: colors.surface2, borderColor: colors.line }]}>
             <View style={{ flexDirection: 'row', alignItems: 'baseline', gap: 8, flexWrap: 'wrap' }}>
               <Text style={[styles.priceMain, { color: colors.text }]}>{priceStr}</Text>
-              <Text style={{ fontSize: 15, fontWeight: '600', color: colors.muted, textDecorationLine: 'line-through' }}>
-                MRP {mrpStr}
-              </Text>
-              <Pill label={t('85% OFF', '85% छूट')} variant="accent" />
+              {edMrpPaise > edPricePaise && mrpStr ? (
+                <Text style={{ fontSize: 15, fontWeight: '600', color: colors.muted, textDecorationLine: 'line-through' }}>
+                  MRP {mrpStr}
+                </Text>
+              ) : null}
+              {pctOff > 0 ? <Pill label={t(`${pctOff}% OFF`, `${pctOff}% छूट`)} variant="accent" /> : null}
               <Text style={{ fontSize: 12.5, fontWeight: '600', color: colors.muted }}>
                 {t('one-time • instant PDF download', 'एक बार भुगतान • तुरंत PDF डाउनलोड')}
               </Text>
@@ -129,7 +158,13 @@ export default function BooksStorefrontScreen() {
               <Button
                 title={t('Preview Free Sample PDF', 'निःशुल्क नमूना PDF देखें')}
                 variant="secondary"
-                onPress={() => Linking.openURL(ed.samplePdfUrl)}
+                onPress={() =>
+                  openInAppViewer({
+                    url: resolveBookAssetUrl(ed.samplePdfUrl),
+                    title: `${ed.editionLabelEn} Sample`,
+                    type: 'pdf',
+                  })
+                }
                 icon={<FileText size={16} color={colors.text} />}
               />
             ) : null}
@@ -161,8 +196,8 @@ export default function BooksStorefrontScreen() {
             </Text>
             <Text style={[styles.pageSub, { color: colors.muted }]}>
               {t(
-                `Best for last-minute focused revision — includes a complete 10-Day Study Plan. Instant PDF download just for ${priceStr} per edition.`,
-                `तेज़ और सटीक रिवीजन के लिए सर्वोत्तम — 10-दिवसीय अध्ययन योजना शामिल। केवल ${priceStr} में तुरंत PDF डाउनलोड।`
+                `Best for last-minute focused revision — includes a complete 10-Day Study Plan. Instant PDF downloads${defaultPriceStr ? ` starting from ${defaultPriceStr}` : ''}.`,
+                `तेज़ और सटीक रिवीजन के लिए सर्वोत्तम — 10-दिवसीय अध्ययन योजना शामिल। तुरंत PDF डाउनलोड${defaultPriceStr ? ` ${defaultPriceStr} से शुरू` : ''}।`
               )}
             </Text>
           </View>

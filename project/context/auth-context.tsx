@@ -9,8 +9,10 @@ import { linkGuestSessionIfNeeded } from '@/services/guest-session-service';
 import { TestProgressService } from '@/services/test-progress-service';
 import AuthPromptModal from '@/components/AuthPromptModal';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { API_BASE_URL } from '@/config/api';
+import { clearUserScopedCaches } from '@/services/content-sync';
+import { unregisterDeviceTokenOnLogout } from '@/services/notification-service';
 
-const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/api';
 const CACHED_AUTH_USER_KEY = '@astra_cached_auth_user_v1';
 
 function readCachedWebUser(): User | null {
@@ -221,6 +223,8 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
             window.localStorage.removeItem(CACHED_AUTH_USER_KEY);
           }
           AsyncStorage.removeItem(CACHED_AUTH_USER_KEY).catch(() => {});
+          clearUserScopedCaches().catch(() => {});
+          unregisterDeviceTokenOnLogout().catch(() => {});
         } catch {}
         setIsSubscribed(false);
         setIsSubscriptionLoading(false);

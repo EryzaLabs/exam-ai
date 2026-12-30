@@ -1,4 +1,4 @@
-import React, { useEffect, useState, useCallback, useMemo } from 'react';
+import React, { useEffect, useState, useCallback, useMemo, useRef } from 'react';
 import {
   View,
   Text,
@@ -27,6 +27,8 @@ import {
   BookOpen,
 } from 'lucide-react-native';
 import { useAuth } from '@/context/auth-context';
+import { getCacheSync, isCacheFresh, readCache, setCache } from '@/lib/screen-cache';
+import AstraSplash from '@/components/chalkboard/AstraSplash';
 import { useSub } from '@/context/subscription-context';
 import { useExam, EXAMS } from '@/context/exam-context';
 import { useLanguage } from '@/context/language-context';
@@ -53,26 +55,54 @@ import {
   hasCompletedWalkthrough,
 } from '@/context/walkthrough-context';
 import { extractTestTopicAndSubject } from '@/utils/topic-resolver';
+import { useAppConfig } from '@/context/app-config-context';
+import { canInitiateCheckout } from '@/config/checkout-policy';
+import { DigitalBookEdition, fetchDigitalCatalog } from '@/services/book-service';
+import {
+  DynamicBookCarousel,
+  RemoteAnnouncementStrip,
+  RemotePromoCard,
+} from '@/components/home/SectionRegistry';
 
 const WEEK_DAYS = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
 
 export default function HomeScreen() {
   const { user, isLoading: authLoading } = useAuth();
-  const { isSubscribed } = useSub();
+  const { isSubscribed, isHighestTier } = useSub();
   const { examMode, examInfo } = useExam();
+  const { bootstrap, banners, homepageSections, isFeatureEnabled } = useAppConfig();
+  const showUpgradeOffers =
+    !isHighestTier && canInitiateCheckout(isFeatureEnabled('androidInAppCheckoutEnabled', true));
   const { startWalkthrough } = useWalkthrough();
-  const { t } = useLanguage();
+  const { t, isHindi } = useLanguage();
   const { colors, typography, radii } = useChalkboardTheme();
   const { width } = useWindowDimensions();
   const isDesktop = width >= 1024;
 
   const [loading, setLoading] = useState(true);
+  const hasLoadedRef = useRef(false);
   const [showFirstVisitPicker, setShowFirstVisitPicker] = useState<boolean | null>(null);
   const [activeTests, setActiveTests] = useState<SavedTestState[]>([]);
   const [testHistory, setTestHistory] = useState<TestResult[]>([]);
   const [profile, setProfile] = useState<any>(null);
   const [catalogPapers, setCatalogPapers] = useState<any[]>([]);
+  const [digitalBooks, setDigitalBooks] = useState<DigitalBookEdition[]>([]);
   const [showAllImportant, setShowAllImportant] = useState(false);
+
+  // Sync dynamic digital books whenever backend booksVersion changes
+  useEffect(() => {
+    let alive = true;
+    fetchDigitalCatalog(false)
+      .then((res) => {
+        if (alive && Array.isArray(res?.editions)) {
+          setDigitalBooks(res.editions);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, [bootstrap?.booksVersion]);
 
   const importantQuizzes = useMemo(() => {
     const list = (catalogPapers || []).filter((p: any) => {
@@ -105,10 +135,11 @@ export default function HomeScreen() {
     }
 
     try {
-      setLoading(true);
+      const cacheKey = user ? `home:${user.uid}` : null;
 
       // 1. Guest Check
       if (!user) {
+        if (!hasLoadedRef.current) setLoading(true);
         let savedExam: string | null = null;
         try {
           savedExam = await AsyncStorage.getItem(FIRST_VISIT_EXAM_STORAGE_KEY);
@@ -127,7 +158,23 @@ export default function HomeScreen() {
         return;
       }
 
-      // 2. Logged-in user data
+      // 1b. Instant cache hydration (memory first, then AsyncStorage)
+      if (cacheKey && !hasLoadedRef.current) {
+        const cached = getCacheSync<any>(cacheKey) || (await readCache<any>(cacheKey));
+        if (cached) {
+          setProfile(cached.profile ?? null);
+          setTestHistory(cached.testHistory ?? []);
+          setActiveTests(cached.activeTests ?? []);
+          if (Array.isArray(cached.catalogPapers)) setCatalogPapers(cached.catalogPapers);
+          setShowFirstVisitPicker(false);
+          hasLoadedRef.current = true;
+          setLoading(false);
+        } else {
+          setLoading(true);
+        }
+      }
+
+      // 2. Logged-in user data (background refresh)
       const [userProfile, history, saved, papersList] = await Promise.all([
         UserService.getUserProfile(user.uid),
         TestProgressService.getTestHistory(),
@@ -156,6 +203,14 @@ export default function HomeScreen() {
       setActiveTests(cleanSaved);
       if (Array.isArray(papersList)) setCatalogPapers(papersList);
       setShowFirstVisitPicker(false);
+      if (cacheKey) {
+        setCache(cacheKey, {
+          profile: userProfile,
+          testHistory: safeHistory,
+          activeTests: cleanSaved,
+          catalogPapers: Array.isArray(papersList) ? papersList : [],
+        });
+      }
 
       const done = await hasCompletedWalkthrough();
       if (!done) {
@@ -166,6 +221,7 @@ export default function HomeScreen() {
     } catch (err) {
       console.error('Failed to load dashboard data:', err);
     } finally {
+      hasLoadedRef.current = true;
       setLoading(false);
     }
   }, [user, authLoading]);
@@ -176,8 +232,9 @@ export default function HomeScreen() {
 
   useFocusEffect(
     useCallback(() => {
+      if (user && isCacheFresh(`home:${user.uid}`, 60_000)) return;
       loadData();
-    }, [loadData])
+    }, [loadData, user])
   );
 
   // Performance calculations
@@ -329,12 +386,9 @@ export default function HomeScreen() {
 
   if (authLoading || loading) {
     return (
-      <View style={[styles.centerLoading, { backgroundColor: colors.bg }]}>
-        <ActivityIndicator size="large" color={colors.accent} />
-        <Text style={[styles.loadingText, { color: colors.muted }]}>
-          {t('Loading your exam dashboard...', 'आपका परीक्षा डैशबोर्ड लोड हो रहा है...')}
-        </Text>
-      </View>
+      <AstraSplash
+        subtitle={t('UPSC  ·  UPESSC  ·  DSSSB  Exam Prep', 'UPSC  ·  UPESSC  ·  DSSSB  परीक्षा तैयारी')}
+      />
     );
   }
 
@@ -346,82 +400,55 @@ export default function HomeScreen() {
   const hasPastAttempts = testHistory.length > 0;
   const hasActiveResume = activeTests.length > 0;
   const currentExamInfo = EXAMS[examMode] || EXAMS.upsc;
-  const activeSeriesPrice = examMode === 'pgt' || examMode === 'tgt' ? 199 : 79;
-  const activeSeriesOriginal = examMode === 'pgt' || examMode === 'tgt' ? 999 : 299;
+  const activeSeriesPrice =
+    examMode === 'pgt' || examMode === 'tgt' ? 199 : isSubscribed ? 299 : 49;
+  const activeSeriesOriginal =
+    examMode === 'pgt' || examMode === 'tgt' ? 999 : isSubscribed ? 999 : 299;
 
-  const renderBookPreorderBanner = () => (
-    <Card
-      style={{
-        padding: 16,
-        marginBottom: 18,
-        borderColor: colors.accent,
-        borderWidth: 1.5,
-        backgroundColor: colors.surface,
-      }}
-    >
-      <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: 10, flexWrap: 'wrap', gap: 8 }}>
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-          <BookOpen size={18} color={colors.accent} />
-          <Text accessibilityRole="header" style={{ fontSize: 15.5, fontWeight: '800', color: colors.text }}>
-            {t('Astra Digital Revision Books — 2027 Edition', 'अस्त्रा डिजिटल रिवीजन पुस्तकें — 2027 संस्करण')}
-          </Text>
-        </View>
-        <Pill label={t('DIGITAL PDF • ₹149 (MRP ₹999)', 'डिजिटल PDF • ₹149 (MRP ₹999)')} variant="accent" />
-      </View>
+  const renderBookPreorderBanner = () => {
+    const promoSections = (homepageSections || []).filter(
+      (s) => s.enabled && s.type === 'promo_card'
+    );
+    const bookSection = (homepageSections || []).find(
+      (s) => s.enabled && s.type === 'book_carousel'
+    );
+    const filteredBooks =
+      bookSection?.source === 'featured_books'
+        ? digitalBooks.filter((b) => b.isFeatured !== false)
+        : digitalBooks;
+    const displayBooks = (filteredBooks.length > 0 ? filteredBooks : digitalBooks).slice(
+      0,
+      bookSection?.limit || 12
+    );
 
-      <View style={{ flexDirection: 'row', gap: 14, alignItems: 'center', flexWrap: 'wrap', marginBottom: 12 }}>
-        <View style={{ flexDirection: 'row', gap: 8 }}>
-          <Image
-            source={{ uri: '/images/books/astra-principal-english-2027.webp' }}
-            style={{ width: 54, height: 74, borderRadius: 6, backgroundColor: colors.surface2 }}
-            resizeMode="contain"
-            accessibilityLabel="English Digital Edition book cover"
+    return (
+      <View>
+        <RemoteAnnouncementStrip banners={banners} />
+        {displayBooks.length > 0 ? (
+          <DynamicBookCarousel
+            books={displayBooks}
+            title={
+              bookSection
+                ? isHindi
+                  ? bookSection.titleHi || bookSection.titleEn
+                  : bookSection.titleEn
+                : undefined
+            }
+            subtitle={
+              bookSection
+                ? isHindi
+                  ? bookSection.subtitleHi || bookSection.subtitleEn
+                  : bookSection.subtitleEn
+                : undefined
+            }
           />
-          <Image
-            source={{ uri: '/images/books/astra-principal-hindi-2027.webp' }}
-            style={{ width: 54, height: 74, borderRadius: 6, backgroundColor: colors.surface2 }}
-            resizeMode="contain"
-            accessibilityLabel="Hindi Digital Edition book cover"
-          />
-        </View>
-        <View style={{ flex: 1, minWidth: 210 }}>
-          <Text style={{ fontSize: 13.5, fontWeight: '700', color: colors.text, lineHeight: 19 }}>
-            {t(
-              'Principal & VP Compact Revision Guide 2027 (English & हिंदी PDFs)',
-              'प्रधानाचार्य एवं उप-प्रधानाचार्य कॉम्पैक्ट रिवीजन गाइड 2027 (अंग्रेज़ी और हिंदी PDF)'
-            )}
-          </Text>
-          <Text style={{ fontSize: 12.5, color: colors.muted, lineHeight: 18, marginTop: 4 }}>
-            {t(
-              'Best for fast revision — includes a complete 10-Day Study Plan. Instant PDF download just for ₹149 (MRP ₹999, 85% OFF) per edition (English 300 pp • Hindi 299 pp).',
-              'तेज़ रिवीजन के लिए सर्वोत्तम — 10-दिवसीय अध्ययन योजना शामिल। केवल ₹149 (MRP ₹999, 85% छूट) में तुरंत PDF डाउनलोड (अंग्रेज़ी 300 पृष्ठ • हिंदी 299 पृष्ठ)।'
-            )}
-          </Text>
-        </View>
+        ) : null}
+        {promoSections.map((sec) => (
+          <RemotePromoCard key={sec.id} section={sec} />
+        ))}
       </View>
-
-      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
-        <Button
-          title={t('Get English PDF • ₹149', 'अंग्रेज़ी PDF लें • ₹149')}
-          variant="primary"
-          size="sm"
-          onPress={() => router.push('/books/english' as any)}
-        />
-        <Button
-          title={t('Get Hindi PDF • ₹149', 'हिंदी PDF लें • ₹149')}
-          variant="secondary"
-          size="sm"
-          onPress={() => router.push('/books/hindi' as any)}
-        />
-        <Button
-          title={t('View Both Editions', 'दोनों संस्करण देखें')}
-          variant="secondary"
-          size="sm"
-          onPress={() => router.push('/books' as any)}
-        />
-      </View>
-    </Card>
-  );
+    );
+  };
 
   const renderImportantQuizzes = () => {
     if (importantQuizzes.length === 0) return null;
@@ -654,27 +681,37 @@ export default function HomeScreen() {
                 {/* Book Preorders Promo */}
                 {renderBookPreorderBanner()}
 
-                {/* Single Offer Card */}
-                {!isSubscribed && (
+                {/* Single Offer / Upgrade Card (shown until user owns Lifetime / highest tier, and only when checkout is allowed) */}
+                {showUpgradeOffers && (
                   <OfferCard
-                    cardHeading="Get the full series"
+                    cardHeading={isSubscribed ? 'Upgrade your pass' : 'Get the full series'}
                     seriesName={
-                      examMode === 'pgt' || examMode === 'tgt'
+                      isSubscribed
+                        ? 'Upgrade to Combo, Pro or Lifetime (₹299)'
+                        : examMode === 'pgt' || examMode === 'tgt'
                         ? `${currentExamInfo.shortName} Complete Pass 2026`
                         : `${currentExamInfo.shortName} Plans — Starting ₹49`
                     }
-                    description={currentExamInfo.tagline}
+                    description={
+                      isSubscribed
+                        ? 'Unlock Daily Study PDFs, Video Lectures, or switch to Lifetime access.'
+                        : currentExamInfo.tagline
+                    }
                     originalPrice={activeSeriesOriginal}
                     currentPrice={activeSeriesPrice}
                     planId={
-                      examMode === 'pgt'
+                      isSubscribed
+                        ? 'lifetime'
+                        : examMode === 'pgt'
                         ? 'pgt-series'
                         : examMode === 'tgt'
                         ? 'tgt-series'
                         : 'mocks_monthly'
                     }
                     ctaLabel={
-                      examMode === 'pgt' || examMode === 'tgt'
+                      isSubscribed
+                        ? 'Upgrade Plan'
+                        : examMode === 'pgt' || examMode === 'tgt'
                         ? undefined
                         : 'View all plans (from ₹49)'
                     }
@@ -953,28 +990,38 @@ export default function HomeScreen() {
                 {renderSuggestedPapers(t('Suggested Mock Papers', 'सुझाए गए मॉक पेपर'))}
                 {renderImportantQuizzes()}
 
-                {/* Non-buyers only see the offer once at the bottom */}
-                {!isSubscribed && (
+                {/* Shown until user owns Lifetime / highest tier */}
+                {!isHighestTier && (
                   <View style={{ marginTop: 24 }}>
                     <OfferCard
-                      cardHeading="Unlock unlimited full mocks"
+                      cardHeading={isSubscribed ? 'Upgrade your pass' : 'Unlock unlimited full mocks'}
                       seriesName={
-                        examMode === 'pgt' || examMode === 'tgt'
+                        isSubscribed
+                          ? 'Upgrade to Combo, Pro or Lifetime (₹299)'
+                          : examMode === 'pgt' || examMode === 'tgt'
                           ? `${currentExamInfo.shortName} Complete Pass`
                           : `${currentExamInfo.shortName} Plans — Starting ₹49`
                       }
-                      description="Get complete access to Daily PDFs, full-length mocks, solved previous papers, and video lectures."
+                      description={
+                        isSubscribed
+                          ? 'Unlock Daily Study PDFs, Video Lectures, or switch to Lifetime access.'
+                          : 'Get complete access to Daily PDFs, full-length mocks, solved previous papers, and video lectures.'
+                      }
                       originalPrice={activeSeriesOriginal}
                       currentPrice={activeSeriesPrice}
                       planId={
-                        examMode === 'pgt'
+                        isSubscribed
+                          ? 'lifetime'
+                          : examMode === 'pgt'
                           ? 'pgt-series'
                           : examMode === 'tgt'
                           ? 'tgt-series'
                           : 'mocks_monthly'
                       }
                       ctaLabel={
-                        examMode === 'pgt' || examMode === 'tgt'
+                        isSubscribed
+                          ? 'Upgrade Plan'
+                          : examMode === 'pgt' || examMode === 'tgt'
                           ? undefined
                           : 'View all plans (from ₹49)'
                       }

@@ -1,13 +1,13 @@
-import React from 'react';
+import React, { useMemo } from 'react';
 import {
   View,
   StyleSheet,
   useWindowDimensions,
-  SafeAreaView,
   Platform,
   TouchableOpacity,
   Text,
   Image,
+  PanResponder,
 } from 'react-native';
 import { MessageSquare } from 'lucide-react-native';
 import { router, usePathname } from 'expo-router';
@@ -15,7 +15,7 @@ import { useAuth } from '@/context/auth-context';
 import { useLanguage } from '@/context/language-context';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import SideNav from './SideNav';
-import BottomNav from './BottomNav';
+import BottomNav, { MOBILE_TABS } from './BottomNav';
 import TopBar from './TopBar';
 import SpotlightTarget from '@/components/SpotlightTarget';
 
@@ -45,8 +45,35 @@ export default function AppShell({
   // If user is guest and on guest flows, don't show desktop sidebar
   const showSidebar = isDesktop && !hideSidebar && user;
 
+  const activeTabIndex = MOBILE_TABS.findIndex((tab) =>
+    tab.path === '/'
+      ? pathname === '/' || pathname === '/index'
+      : pathname === tab.path || pathname.startsWith(`${tab.path}/`)
+  );
+
+  const swipeResponder = useMemo(
+    () =>
+      PanResponder.create({
+        onMoveShouldSetPanResponder: (_, gs) => {
+          if (Platform.OS === 'web' || isDesktop || activeTabIndex === -1) return false;
+          return Math.abs(gs.dx) > 22 && Math.abs(gs.dx) > Math.abs(gs.dy) * 1.8;
+        },
+        onPanResponderRelease: (_, gs) => {
+          if (activeTabIndex === -1) return;
+          const swipeLeft = gs.dx < -60 || (gs.dx < -30 && gs.vx < -0.45);
+          const swipeRight = gs.dx > 60 || (gs.dx > 30 && gs.vx > 0.45);
+          if (swipeLeft && activeTabIndex < MOBILE_TABS.length - 1) {
+            router.navigate(MOBILE_TABS[activeTabIndex + 1].path as any);
+          } else if (swipeRight && activeTabIndex > 0) {
+            router.navigate(MOBILE_TABS[activeTabIndex - 1].path as any);
+          }
+        },
+      }),
+    [isDesktop, activeTabIndex]
+  );
+
   return (
-    <SafeAreaView style={[styles.root, { backgroundColor: colors.bg }]}>
+    <View style={[styles.root, { backgroundColor: colors.bg }]}>
       <View style={styles.horizontalWrap}>
         {/* Desktop Sidebar */}
         {showSidebar && <SideNav />}
@@ -57,7 +84,7 @@ export default function AppShell({
           <TopBar showLogo={!showSidebar} />
 
           {/* Scrollable / Page Content */}
-          <View style={styles.contentWrap}>
+          <View style={styles.contentWrap} {...swipeResponder.panHandlers}>
             <View
               style={[
                 styles.innerContent,
@@ -102,7 +129,7 @@ export default function AppShell({
           {!isDesktop && <BottomNav />}
         </View>
       </View>
-    </SafeAreaView>
+    </View>
   );
 }
 

@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import {
   View,
   Text,
@@ -7,13 +7,16 @@ import {
   ActivityIndicator,
   TouchableOpacity,
   Linking,
+  AppState,
+  AppStateStatus,
 } from 'react-native';
-import { router, useLocalSearchParams } from 'expo-router';
-import { ArrowLeft, BookOpen, Download } from 'lucide-react-native';
+import { router, useFocusEffect, useLocalSearchParams } from 'expo-router';
+import { ArrowLeft, BookOpen, Download, RefreshCw } from 'lucide-react-native';
 import AppShell from '@/components/chalkboard/AppShell';
 import Card from '@/components/chalkboard/Card';
 import Pill from '@/components/chalkboard/Pill';
 import Button from '@/components/chalkboard/Button';
+import { openInAppViewer } from '@/components/chalkboard/InAppViewerModal';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import { useLanguage } from '@/context/language-context';
 import {
@@ -33,12 +36,33 @@ export default function BookOrderScreen() {
   const [orders, setOrders] = useState<DigitalBookOrderPublic[]>([]);
   const [error, setError] = useState<string | null>(null);
 
-  useEffect(() => {
-    fetchMyDigitalOrders({ id: id ? String(id) : undefined, token: token ? String(token) : undefined })
-      .then((res) => setOrders(res.orders || []))
-      .catch((err) => setError(err?.message || 'Unable to load your books'))
-      .finally(() => setLoading(false));
+  const loadOrders = useCallback(async () => {
+    try {
+      setError(null);
+      const res = await fetchMyDigitalOrders({
+        id: id ? String(id) : undefined,
+        token: token ? String(token) : undefined,
+      });
+      setOrders(res.orders || []);
+    } catch (err: any) {
+      setError(err?.message || 'Unable to load your books');
+    } finally {
+      setLoading(false);
+    }
   }, [id, token]);
+
+  useFocusEffect(
+    useCallback(() => {
+      loadOrders();
+    }, [loadOrders])
+  );
+
+  useEffect(() => {
+    const sub = AppState.addEventListener('change', (state: AppStateStatus) => {
+      if (state === 'active') loadOrders();
+    });
+    return () => sub.remove();
+  }, [loadOrders]);
 
   return (
     <AppShell maxWidth={860}>
@@ -50,11 +74,23 @@ export default function BookOrderScreen() {
           </Text>
         </TouchableOpacity>
 
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginBottom: 14 }}>
-          <BookOpen size={20} color={colors.accent} />
-          <Text style={[styles.title, { color: colors.text, fontFamily: typography.headingFamily }]}>
-            {t('My Digital Books', 'मेरी डिजिटल पुस्तकें')}
-          </Text>
+        <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8, marginBottom: 14, flexWrap: 'wrap' }}>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+            <BookOpen size={20} color={colors.accent} />
+            <Text style={[styles.title, { color: colors.text, fontFamily: typography.headingFamily }]}>
+              {t('My Digital Books', 'मेरी डिजिटल पुस्तकें')}
+            </Text>
+          </View>
+          <Button
+            title={t('Refresh', 'रिफ़्रेश')}
+            variant="secondary"
+            size="sm"
+            onPress={() => {
+              setLoading(true);
+              loadOrders();
+            }}
+            icon={<RefreshCw size={14} color={colors.text} />}
+          />
         </View>
 
         {loading ? (
@@ -72,8 +108,8 @@ export default function BookOrderScreen() {
             </Text>
             <Text style={{ color: colors.muted, fontSize: 13.5 }}>
               {t(
-                'Sign in with the email you used at checkout, or browse our 2027 Digital Revision Guides (₹149 each).',
-                'खरीदते समय उपयोग किए गए ईमेल से साइन इन करें, या हमारे 2027 डिजिटल रिवीजन गाइड (₹149) देखें।'
+                'Sign in with the email you used at checkout, or browse our Digital Revision Guides.',
+                'खरीदते समय उपयोग किए गए ईमेल से साइन इन करें, या हमारे डिजिटल रिवीजन गाइड देखें।'
               )}
             </Text>
             <Button
@@ -120,7 +156,13 @@ export default function BookOrderScreen() {
                           <Button
                             title={t('Read Online', 'ऑनलाइन पढ़ें')}
                             variant="secondary"
-                            onPress={() => Linking.openURL(viewUrl)}
+                            onPress={() =>
+                              openInAppViewer({
+                                url: viewUrl,
+                                title: dl.labelEn,
+                                type: 'pdf',
+                              })
+                            }
                             icon={<BookOpen size={16} color={colors.text} />}
                           />
                         </View>

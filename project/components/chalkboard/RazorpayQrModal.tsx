@@ -2,12 +2,11 @@ import React, { useEffect, useState } from 'react';
 import { View, Text, Image, ActivityIndicator, StyleSheet } from 'react-native';
 import { ShieldCheck, CheckCircle2, IndianRupee, QrCode } from 'lucide-react-native';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
+import { API_BASE_URL } from '@/config/api';
+import { canInitiateCheckout } from '@/config/checkout-policy';
 import { auth } from '@/services/firebaseConfig';
 import Modal from './Modal';
 import Button from './Button';
-
-const API_BASE_URL =
-  process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/api';
 
 export interface RazorpayQrParams {
   qrId: string;
@@ -20,6 +19,9 @@ type Resolver = (paid: boolean) => void;
 let activeHandler: ((params: RazorpayQrParams, resolve: Resolver) => void) | null = null;
 
 export function openRazorpayQrModal(params: RazorpayQrParams): Promise<boolean> {
+  if (!canInitiateCheckout()) {
+    return Promise.resolve(false);
+  }
   return new Promise((resolve) => {
     if (activeHandler) {
       activeHandler(params, resolve);

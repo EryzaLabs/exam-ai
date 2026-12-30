@@ -28,6 +28,8 @@ import {
 
 import { auth, db } from '@/services/firebaseConfig';
 import { useAuth } from '@/context/auth-context';
+import { useSub } from '@/context/subscription-context';
+import { getCacheSync, readCache, setCache } from '@/lib/screen-cache';
 import { useTheme } from '@/context/theme-context';
 import UserService, { UserProfile } from '@/services/user-service';
 import { SSCCGLService } from '@/services/ssc-cgl-service';
@@ -103,6 +105,7 @@ const DEFAULT_SERIES = [
 export default function ProfileScreen() {
   const router = useRouter();
   const { user, isSubscribed } = useAuth();
+  const { isHighestTier, subscriptionData } = useSub();
   const { colors, isDark } = useTheme();
   const { startWalkthrough } = useWalkthrough();
   const { lang, setLang, isHindi, t } = useLanguage();
@@ -205,11 +208,22 @@ export default function ProfileScreen() {
 
   const loadProfile = async () => {
     try {
-      setLoading(true);
+      const cacheKey = user ? `profile:${user.uid}` : null;
+      if (cacheKey && !profile) {
+        const cached = getCacheSync<UserProfile>(cacheKey) || (await readCache<UserProfile>(cacheKey));
+        if (cached) {
+          setProfile(cached);
+          if (cached.languagePreference) setLanguage(cached.languagePreference);
+          setLoading(false);
+        } else {
+          setLoading(true);
+        }
+      }
       const data = await UserService.getUserProfile();
       if (data) {
         setProfile(data);
         if (data.languagePreference) setLanguage(data.languagePreference);
+        if (cacheKey) setCache(cacheKey, data);
       }
     } catch (e) {
       console.warn('Error loading profile:', e);
@@ -374,6 +388,27 @@ export default function ProfileScreen() {
             </View>
 
             {/* Target Exam & Language Preferences */}
+            <View style={[styles.divider, { backgroundColor: colors.line }]} />
+
+            <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 12, marginBottom: 12 }}>
+              <View style={{ flex: 1 }}>
+                <Text style={[styles.prefLabel, { color: colors.muted }]}>Subscription & Plans</Text>
+                <Text style={{ color: colors.text, fontSize: 13.5, fontWeight: '700', marginTop: 2 }}>
+                  {isHighestTier
+                    ? 'Lifetime Pass (Highest Tier)'
+                    : isSubscribed
+                    ? `${String(subscriptionData?.planId || subscriptionData?.plan || 'Active').replace(/_/g, ' ').toUpperCase()} — Upgrade available`
+                    : 'Free Plan — Unlock from ₹49'}
+                </Text>
+              </View>
+              <Button
+                title={isHighestTier ? 'View Plan' : isSubscribed ? 'Upgrade' : 'See Plans'}
+                variant={isHighestTier ? 'secondary' : 'primary'}
+                size="sm"
+                onPress={() => router.push('/premium' as any)}
+              />
+            </View>
+
             <View style={[styles.divider, { backgroundColor: colors.line }]} />
 
             <View style={styles.prefGrid}>

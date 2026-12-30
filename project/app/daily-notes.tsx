@@ -23,6 +23,8 @@ import {
   Sparkles,
   Crown,
 } from 'lucide-react-native';
+import { openInAppViewer } from '@/components/chalkboard/InAppViewerModal';
+import { getCacheSync, readCache, setCache } from '@/lib/screen-cache';
 import { useAuth } from '@/context/auth-context';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import AppShell from '@/components/chalkboard/AppShell';
@@ -64,10 +66,18 @@ interface DailyNoteEntry {
 export default function DailyNotesScreen() {
   const { user } = useAuth();
   const { colors, radii } = useChalkboardTheme();
-  const [loading, setLoading] = useState(true);
-  const [items, setItems] = useState<DailyNoteEntry[]>([]);
-  const [hasNotesAccess, setHasNotesAccess] = useState(false);
-  const [isExistingMockSubscriber, setIsExistingMockSubscriber] = useState(false);
+  const notesCacheKey = `daily-notes:${user?.uid || 'guest'}`;
+  const cachedNotesInit = getCacheSync<{
+    items: DailyNoteEntry[];
+    hasNotesAccess: boolean;
+    isExistingMockSubscriber: boolean;
+  }>(notesCacheKey);
+  const [loading, setLoading] = useState(!cachedNotesInit);
+  const [items, setItems] = useState<DailyNoteEntry[]>(cachedNotesInit?.items || []);
+  const [hasNotesAccess, setHasNotesAccess] = useState(Boolean(cachedNotesInit?.hasNotesAccess));
+  const [isExistingMockSubscriber, setIsExistingMockSubscriber] = useState(
+    Boolean(cachedNotesInit?.isExistingMockSubscriber)
+  );
   const [viewerVisible, setViewerVisible] = useState(false);
   const [viewerTitle, setViewerTitle] = useState('');
   const [viewerFilename, setViewerFilename] = useState('');
@@ -85,7 +95,22 @@ export default function DailyNotesScreen() {
   }, []);
 
   const loadNotes = useCallback(async () => {
-    setLoading(true);
+    const key = `daily-notes:${user?.uid || 'guest'}`;
+    if (!getCacheSync(key)) {
+      const disk = await readCache<{
+        items: DailyNoteEntry[];
+        hasNotesAccess: boolean;
+        isExistingMockSubscriber: boolean;
+      }>(key);
+      if (disk) {
+        setItems(disk.items || []);
+        setHasNotesAccess(Boolean(disk.hasNotesAccess));
+        setIsExistingMockSubscriber(Boolean(disk.isExistingMockSubscriber));
+        setLoading(false);
+      } else {
+        setLoading(true);
+      }
+    }
     setErrorMsg('');
     try {
       const token = await getAuthToken();
@@ -94,18 +119,27 @@ export default function DailyNotesScreen() {
       const res = await fetch(`${API_URL}/notes`, { headers });
       const data = await res.json();
       if (data?.success && Array.isArray(data.items)) {
+        const nextHasNotes = Boolean(data.hasNotesAccess);
+        const nextExisting = Boolean(data.isSubscribed && !data.hasNotesAccess);
         setItems(data.items);
-        setHasNotesAccess(Boolean(data.hasNotesAccess));
-        setIsExistingMockSubscriber(Boolean(data.isSubscribed && !data.hasNotesAccess));
-      } else {
+        setHasNotesAccess(nextHasNotes);
+        setIsExistingMockSubscriber(nextExisting);
+        setCache(key, {
+          items: data.items,
+          hasNotesAccess: nextHasNotes,
+          isExistingMockSubscriber: nextExisting,
+        });
+      } else if (!getCacheSync(key)) {
         setErrorMsg(data?.error || 'Could not load daily notes.');
       }
     } catch (e: any) {
-      setErrorMsg(e?.message || 'Failed to connect to server.');
+      if (!getCacheSync(key)) {
+        setErrorMsg(e?.message || 'Failed to connect to server.');
+      }
     } finally {
       setLoading(false);
     }
-  }, [getAuthToken]);
+  }, [getAuthToken, user?.uid]);
 
   useEffect(() => {
     loadNotes();
@@ -120,7 +154,11 @@ export default function DailyNotesScreen() {
 
     const url = `${API_URL}/notes/pdf/${encodeURIComponent(pdf.filename)}${download ? '?download=1' : ''}`;
     if (Platform.OS !== 'web') {
-      Linking.openURL(url);
+      if (download) {
+        Linking.openURL(url);
+      } else {
+        openInAppViewer({ url, title: pdf.label, type: 'pdf' });
+      }
       return;
     }
 

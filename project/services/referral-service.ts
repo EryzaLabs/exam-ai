@@ -3,7 +3,7 @@ import { Platform } from 'react-native';
 import { REFERRAL_ATTRIBUTION_KEY } from './analytics-service';
 import { auth } from './firebaseConfig';
 
-const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/api';
+import { API_BASE_URL } from '@/config/api';
 
 async function getAuthHeaders(includeJson = false): Promise<Record<string, string>> {
   const headers: Record<string, string> = {};

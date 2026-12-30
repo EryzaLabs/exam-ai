@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import {
   View,
   Text,
@@ -15,7 +15,7 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { LinearGradient } from 'expo-linear-gradient';
-import { router, useLocalSearchParams } from 'expo-router';
+import { router, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import {
   ArrowLeft,
@@ -47,6 +47,7 @@ import {
 } from 'lucide-react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useAuth } from '@/context/auth-context';
+import { useSub } from '@/context/subscription-context';
 import { auth } from '@/services/firebaseConfig';
 import userService from '@/services/user-service';
 import { initiatePayment, initiateRazorpayQrPayment, PENDING_ORDER_STORAGE_KEY, verifyOrderWithServer } from '@/utils/cashfree';
@@ -172,7 +173,7 @@ const COMPARE_ROWS: Array<{ label: string; tiers: [boolean, boolean, boolean, bo
   { label: 'Other exams (UPPSC, TGT, PGT)', tiers: [false, false, false, true] },
 ];
 
-const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/api';
+import { API_BASE_URL } from '@/config/api';
 
 export default function PremiumScreen() {
   const { width } = useWindowDimensions();
@@ -180,6 +181,15 @@ export default function PremiumScreen() {
   const isTablet = width >= 640 && width < 1024;
   const { colors, isDark } = useChalkboardTheme();
   const { user, isSubscribed: authSubscribed, isSubscriptionLoading, refreshSubscription, requireAuth } = useAuth();
+  const { refreshEntitlements } = useSub();
+
+  // Auto-sync entitlements whenever user opens the Premium screen
+  useFocusEffect(
+    useCallback(() => {
+      refreshEntitlements().catch(() => {});
+      refreshSubscription?.();
+    }, [refreshEntitlements, refreshSubscription])
+  );
 
   const [loading, setLoading] = useState(false);
   const [localSubscribed, setLocalSubscribed] = useState<boolean | null>(null);

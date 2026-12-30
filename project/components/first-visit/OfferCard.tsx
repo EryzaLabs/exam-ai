@@ -16,9 +16,7 @@ import { useAuth } from '@/context/auth-context';
 import { auth } from '@/services/firebaseConfig';
 import { AstraLogo } from '@/components/chalkboard';
 import { requestCommunityPrompt } from '@/components/chalkboard/CommunityPromptModal';
-
-const API_BASE_URL =
-  process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/api';
+import { API_BASE_URL } from '@/config/api';
 
 export interface OfferCardProps {
   cardHeading?: string; // "Get the full series" or "Keep going with the full series"

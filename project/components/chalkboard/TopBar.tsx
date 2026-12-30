@@ -44,7 +44,7 @@ export interface TopBarProps {
   showLogo?: boolean;
 }
 
-export default function TopBar({ onMenuToggle, showLogo = false }: TopBarProps) {
+export default React.memo(function TopBar({ onMenuToggle, showLogo = false }: TopBarProps) {
   const { user } = useAuth();
   const { examMode } = useExam();
   const { startWalkthrough } = useWalkthrough();
@@ -518,7 +518,7 @@ export default function TopBar({ onMenuToggle, showLogo = false }: TopBarProps) 
       </Modal>
     </View>
   );
-}
+});
 
 const styles = StyleSheet.create({
   container: {

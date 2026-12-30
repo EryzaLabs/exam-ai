@@ -1,5 +1,6 @@
 import React from 'react';
-import { View, ViewStyle, StyleSheet, Platform, useWindowDimensions } from 'react-native';
+import { View, ViewStyle, StyleSheet, Platform, StatusBar, useWindowDimensions } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTheme } from '@/context/theme-context';
 
 interface ResponsiveContainerProps {
@@ -15,11 +16,25 @@ export default function ResponsiveContainer({
 }: ResponsiveContainerProps) {
   const { colors } = useTheme();
   const { width } = useWindowDimensions();
+  const insets = useSafeAreaInsets();
   const numericMaxWidth = typeof maxWidth === 'number' ? maxWidth : 1200;
   const isWideScreen = typeof maxWidth === 'number' ? width > maxWidth : false;
-  
+  const safeTop =
+    Platform.OS === 'android'
+      ? Math.max(insets.top, StatusBar.currentHeight || 0)
+      : Platform.OS === 'web'
+        ? 0
+        : insets.top;
+  const safeBottom = Platform.OS === 'android' ? insets.bottom : 0;
+
   return (
-    <View style={[styles.outerContainer, { backgroundColor: colors.background }, isWideScreen && { backgroundColor: colors.background }]}>
+    <View
+      style={[
+        styles.outerContainer,
+        { backgroundColor: colors.background, paddingTop: safeTop, paddingBottom: safeBottom },
+        isWideScreen && { backgroundColor: colors.background },
+      ]}
+    >
       <View
         style={[
           styles.innerContainer,

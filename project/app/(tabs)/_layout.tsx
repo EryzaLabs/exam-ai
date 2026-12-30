@@ -7,6 +7,8 @@ export default function TabLayout() {
       screenOptions={{
         headerShown: false,
         tabBarStyle: { display: 'none' },
+        animation: 'none',
+        lazy: true,
       }}
     >
       <Tabs.Screen name="index" options={{ title: 'Home' }} />

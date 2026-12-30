@@ -3,6 +3,8 @@ import fs from 'fs';
 import path from 'path';
 import { AuthenticatedRequest, optionalAuth } from '../middleware/auth';
 import { getSubscriptionAccess } from '../services/free-test-session';
+import { getPublishedNotes, loadNotesCatalogStore } from '../services/notes-catalog-store';
+import { loadCmsState } from '../services/cms-store';
 
 const router = Router();
 
@@ -1067,15 +1069,20 @@ export const DAILY_NOTES_CATALOG: DailyNoteEntry[] = [
 router.get('/', optionalAuth, async (req: AuthenticatedRequest, res: Response) => {
   try {
     const access = await getSubscriptionAccess(req.authUid);
+    const examId = String(req.query.examId || '').trim().toLowerCase() || undefined;
+    const store = loadNotesCatalogStore(DAILY_NOTES_CATALOG);
+    const cms = loadCmsState();
+    const items = getPublishedNotes(DAILY_NOTES_CATALOG, examId);
     return res.json({
       success: true,
+      notesVersion: Math.max(store.version || 1, cms.versions.notes || 1),
       isSubscribed: access.active,
       isLegacySubscriber: Boolean(access.isLegacySubscriber),
       hasNotesAccess: access.hasNotesAccess || Boolean(req.isAdmin),
       hasFullMocks: access.hasFullMocks || Boolean(req.isAdmin),
       hasVideoLectures: access.hasVideoLectures || Boolean(req.isAdmin),
       planId: access.planId || null,
-      items: DAILY_NOTES_CATALOG,
+      items,
     });
   } catch (error: any) {
     console.error('Error listing daily notes:', error);

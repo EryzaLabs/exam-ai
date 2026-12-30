@@ -28,6 +28,7 @@ import { makeRedirectUri } from 'expo-auth-session';
 import Svg, { Path } from 'react-native-svg';
 import { useTheme } from '@/context/theme-context';
 import { useAuth } from '@/context/auth-context';
+import { signInWithGoogleNative } from '@/lib/nativeGoogleAuth';
 import { Button, Card, ThemeToggle, AstraLogo } from '@/components/chalkboard';
 
 WebBrowser.maybeCompleteAuthSession();
@@ -78,18 +79,21 @@ export default function LoginScreen() {
   const [request, response, promptAsync] = Google.useIdTokenAuthRequest({
     clientId:
       process.env.EXPO_PUBLIC_GOOGLE_CLIENT_ID ||
-      '576822389770-t834upk5nngfmtm4v6d64k7tcef6kgrl.apps.googleusercontent.com',
+      '553691834402-qbns81rf3qo1tm99skd5ic6r97a0nc65.apps.googleusercontent.com',
     iosClientId: process.env.EXPO_PUBLIC_IOS_CLIENT_ID,
     androidClientId:
       process.env.EXPO_PUBLIC_ANDROID_CLIENT_ID ||
-      '576822389770-t834upk5nngfmtm4v6d64k7tcef6kgrl.apps.googleusercontent.com',
-    redirectUri: makeRedirectUri({ scheme: 'myapp' }),
+      '553691834402-2j644sof8vgbu1tej9eshicit6000a77.apps.googleusercontent.com',
+    webClientId:
+      process.env.EXPO_PUBLIC_GOOGLE_CLIENT_ID ||
+      '553691834402-qbns81rf3qo1tm99skd5ic6r97a0nc65.apps.googleusercontent.com',
   });
 
   useEffect(() => {
     if (response?.type === 'success') {
-      const { id_token } = response.params;
-      const credential = GoogleAuthProvider.credential(id_token);
+      const idToken = response.authentication?.idToken || response.params?.id_token;
+      if (!idToken) return;
+      const credential = GoogleAuthProvider.credential(idToken);
       setLoading(true);
       signInWithCredential(auth, credential)
         .then(() => {
@@ -120,6 +124,13 @@ export default function LoginScreen() {
         provider.setCustomParameters({ prompt: 'select_account' });
         await signInWithPopup(auth, provider);
         router.replace('/');
+      } else if (Platform.OS === 'android') {
+        const result = await signInWithGoogleNative();
+        if (!result.cancelled && result.idToken) {
+          const credential = GoogleAuthProvider.credential(result.idToken);
+          await signInWithCredential(auth, credential);
+          router.replace('/');
+        }
       } else {
         if (request) {
           await promptAsync();

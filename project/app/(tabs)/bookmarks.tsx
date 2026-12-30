@@ -12,6 +12,7 @@ import {
 import { Bookmark as BookmarkIcon, Trash2, ArrowLeft, ExternalLink, Sparkles } from 'lucide-react-native';
 import { collection, getDocs, deleteDoc, doc } from 'firebase/firestore';
 import { db, auth } from '@/services/firebaseConfig';
+import { getCacheSync, readCache, setCache } from '@/lib/screen-cache';
 import { router } from 'expo-router';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import AppShell from '@/components/chalkboard/AppShell';
@@ -51,11 +52,21 @@ export default function BookmarksScreen() {
 
   const loadBookmarks = async () => {
     try {
-      setLoading(true);
       const user = auth.currentUser;
       if (!user) {
         setBookmarks([]);
         return;
+      }
+
+      const cacheKey = `bookmarks:${user.uid}`;
+      if (bookmarks.length === 0) {
+        const cached = getCacheSync<Bookmark[]>(cacheKey) || (await readCache<Bookmark[]>(cacheKey));
+        if (cached && cached.length > 0) {
+          setBookmarks(cached);
+          setLoading(false);
+        } else {
+          setLoading(true);
+        }
       }
 
       const bookmarksRef = collection(db, `users/${user.uid}/bookmarks`);
@@ -72,6 +83,7 @@ export default function BookmarksScreen() {
       );
 
       setBookmarks(bookmarksData);
+      setCache(cacheKey, bookmarksData);
     } catch (error) {
       console.error('Error loading bookmarks:', error);
       setBookmarks([]);

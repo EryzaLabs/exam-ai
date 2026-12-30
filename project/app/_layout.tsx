@@ -20,12 +20,17 @@ import { SubscriptionProvider } from '@/context/subscription-context';
 import { ThemeProvider } from '@/context/theme-context';
 import { LanguageProvider } from '@/context/language-context';
 import { ExamProvider, useExam } from '@/context/exam-context';
+import { AppConfigProvider } from '@/context/app-config-context';
 import { WalkthroughProvider } from '@/context/walkthrough-context';
 import FirstTimeWalkthrough from '@/components/FirstTimeWalkthrough';
 import PhonePromptModal from '@/components/chalkboard/PhonePromptModal';
 import UpiPaymentModal from '@/components/chalkboard/UpiPaymentModal';
 import RazorpayQrModal from '@/components/chalkboard/RazorpayQrModal';
+import InAppViewerModal from '@/components/chalkboard/InAppViewerModal';
 import CommunityPromptModal from '@/components/chalkboard/CommunityPromptModal';
+import AppUpdatePrompt from '@/components/chalkboard/AppUpdatePrompt';
+import ErrorBoundary from '@/components/ErrorBoundary';
+import { checkAndDownloadOtaUpdate } from '@/services/ota-update-service';
 
 SplashScreen.preventAutoHideAsync();
 
@@ -218,6 +223,10 @@ export default function RootLayout() {
   useEffect(() => {
     if (fontsLoaded || fontError) {
       SplashScreen.hideAsync();
+      // Background non-blocking OTA update check on native release builds
+      if (Platform.OS !== 'web') {
+        checkAndDownloadOtaUpdate().catch(() => {});
+      }
     }
   }, [fontsLoaded, fontError]);
 
@@ -226,33 +235,47 @@ export default function RootLayout() {
   }
 
   return (
+    <ErrorBoundary>
     <ThemeProvider>
       <SafeAreaProvider>
         <AuthProvider>
           <SubscriptionProvider>
             <LanguageProvider>
-              <ExamProvider>
-                <WalkthroughProvider>
-                  <DynamicWebTitle />
-                  <ResponsiveContainer>
-                    <Stack screenOptions={{ headerShown: false }}>
-                      <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-                      <Stack.Screen name="(auth)" options={{ headerShown: false }} />
-                      <Stack.Screen name="+not-found" />
-                    </Stack>
-                    <StatusBar style="auto" backgroundColor="transparent" translucent={true} />
-                  </ResponsiveContainer>
-                  <FirstTimeWalkthrough />
-                  <PhonePromptModal />
-                  <UpiPaymentModal />
-                  <RazorpayQrModal />
-                  <CommunityPromptModal />
-                </WalkthroughProvider>
-              </ExamProvider>
+              <AppConfigProvider>
+                <ExamProvider>
+                  <WalkthroughProvider>
+                    <DynamicWebTitle />
+                    <ResponsiveContainer>
+                      <Stack
+                        screenOptions={{
+                          headerShown: false,
+                          animation: Platform.OS === 'android' ? 'fade_from_bottom' : 'default',
+                          animationDuration: 140,
+                        }}
+                      >
+                        <Stack.Screen name="(tabs)" options={{ headerShown: false, animation: 'none' }} />
+                        <Stack.Screen name="test-list" options={{ headerShown: false, animation: 'none' }} />
+                        <Stack.Screen name="daily-notes" options={{ headerShown: false, animation: 'none' }} />
+                        <Stack.Screen name="(auth)" options={{ headerShown: false }} />
+                        <Stack.Screen name="+not-found" />
+                      </Stack>
+                      <StatusBar style="auto" backgroundColor="transparent" translucent={true} />
+                    </ResponsiveContainer>
+                    <FirstTimeWalkthrough />
+                    <PhonePromptModal />
+                    <UpiPaymentModal />
+                    <RazorpayQrModal />
+                    <InAppViewerModal />
+                    <CommunityPromptModal />
+                    <AppUpdatePrompt />
+                  </WalkthroughProvider>
+                </ExamProvider>
+              </AppConfigProvider>
             </LanguageProvider>
           </SubscriptionProvider>
         </AuthProvider>
       </SafeAreaProvider>
     </ThemeProvider>
+    </ErrorBoundary>
   );
 }

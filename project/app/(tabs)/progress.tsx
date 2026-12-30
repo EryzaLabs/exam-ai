@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo, useCallback } from 'react';
+import React, { useState, useEffect, useMemo, useCallback, useRef } from 'react';
 import {
   View,
   Text,
@@ -22,6 +22,7 @@ import {
   AlertCircle,
 } from 'lucide-react-native';
 import { useAuth } from '@/context/auth-context';
+import { getCacheSync, isCacheFresh, readCache, setCache } from '@/lib/screen-cache';
 import { useSub } from '@/context/subscription-context';
 import { useExam } from '@/context/exam-context';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
@@ -44,6 +45,7 @@ export default function AnalyticsScreen() {
   const { colors, typography, radii } = useChalkboardTheme();
 
   const [loading, setLoading] = useState(true);
+  const hasLoadedRef = useRef(false);
   const [testHistory, setTestHistory] = useState<TestResult[]>([]);
   const [profile, setProfile] = useState<any>(null);
   const [dateRange, setDateRange] = useState<'7d' | '30d' | 'all'>('30d');
@@ -51,19 +53,36 @@ export default function AnalyticsScreen() {
 
   const loadData = useCallback(async () => {
     try {
-      setLoading(true);
       if (!user) {
         setLoading(false);
         return;
       }
 
-      const p = await UserService.getUserProfile(user.uid);
-      const h = await TestProgressService.getTestHistory();
+      const cacheKey = `progress:${user.uid}`;
+      if (!hasLoadedRef.current) {
+        const cached = getCacheSync<any>(cacheKey) || (await readCache<any>(cacheKey));
+        if (cached) {
+          setProfile(cached.profile ?? null);
+          setTestHistory(cached.testHistory ?? []);
+          hasLoadedRef.current = true;
+          setLoading(false);
+        } else {
+          setLoading(true);
+        }
+      }
+
+      const [p, h] = await Promise.all([
+        UserService.getUserProfile(user.uid),
+        TestProgressService.getTestHistory(),
+      ]);
+      const safeHistory = h || [];
       setProfile(p);
-      setTestHistory(h || []);
+      setTestHistory(safeHistory);
+      setCache(cacheKey, { profile: p, testHistory: safeHistory });
     } catch (e) {
       console.warn('Analytics load error:', e);
     } finally {
+      hasLoadedRef.current = true;
       setLoading(false);
     }
   }, [user]);
@@ -74,8 +93,9 @@ export default function AnalyticsScreen() {
 
   useFocusEffect(
     useCallback(() => {
+      if (user && isCacheFresh(`progress:${user.uid}`, 60_000)) return;
       loadData();
-    }, [loadData])
+    }, [loadData, user])
   );
 
   // Date range filtering

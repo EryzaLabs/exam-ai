@@ -9,6 +9,8 @@ const fs_1 = __importDefault(require("fs"));
 const path_1 = __importDefault(require("path"));
 const auth_1 = require("../middleware/auth");
 const free_test_session_1 = require("../services/free-test-session");
+const notes_catalog_store_1 = require("../services/notes-catalog-store");
+const cms_store_1 = require("../services/cms-store");
 const router = (0, express_1.Router)();
 const NOTES_PDF_DIR = [
     path_1.default.resolve(process.cwd(), 'data/notes_pdfs'),
@@ -1045,15 +1047,20 @@ exports.DAILY_NOTES_CATALOG = [
 router.get('/', auth_1.optionalAuth, async (req, res) => {
     try {
         const access = await (0, free_test_session_1.getSubscriptionAccess)(req.authUid);
+        const examId = String(req.query.examId || '').trim().toLowerCase() || undefined;
+        const store = (0, notes_catalog_store_1.loadNotesCatalogStore)(exports.DAILY_NOTES_CATALOG);
+        const cms = (0, cms_store_1.loadCmsState)();
+        const items = (0, notes_catalog_store_1.getPublishedNotes)(exports.DAILY_NOTES_CATALOG, examId);
         return res.json({
             success: true,
+            notesVersion: Math.max(store.version || 1, cms.versions.notes || 1),
             isSubscribed: access.active,
             isLegacySubscriber: Boolean(access.isLegacySubscriber),
             hasNotesAccess: access.hasNotesAccess || Boolean(req.isAdmin),
             hasFullMocks: access.hasFullMocks || Boolean(req.isAdmin),
             hasVideoLectures: access.hasVideoLectures || Boolean(req.isAdmin),
             planId: access.planId || null,
-            items: exports.DAILY_NOTES_CATALOG,
+            items,
         });
     }
     catch (error) {

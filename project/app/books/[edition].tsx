@@ -22,6 +22,8 @@ import { openInAppViewer } from '@/components/chalkboard/InAppViewerModal';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
 import { useLanguage } from '@/context/language-context';
 import { useAuth } from '@/context/auth-context';
+import { useAppConfig } from '@/context/app-config-context';
+import { canInitiateCheckout } from '@/config/checkout-policy';
 import { openNativeRazorpay } from '@/lib/nativeRazorpay';
 import {
   createDigitalBookOrder,
@@ -51,6 +53,10 @@ export default function BookEditionDetailScreen() {
   const { colors, typography } = useChalkboardTheme();
   const { t, isHindi } = useLanguage();
   const { user } = useAuth();
+  const { isFeatureEnabled } = useAppConfig();
+  const inAppCheckoutAllowed = canInitiateCheckout(
+    isFeatureEnabled('androidInAppCheckoutEnabled', true)
+  );
   const { width } = useWindowDimensions();
   const isWide = width >= 780;
 
@@ -77,19 +83,23 @@ export default function BookEditionDetailScreen() {
       .finally(() => setLoading(false));
   }, []);
 
-  const rawSlug = String(slugParam || 'english').toLowerCase();
-  const isUpessc = rawSlug.startsWith('upessc-');
-  const isHi = rawSlug.endsWith('hindi');
-  const slug = rawSlug;
-  const edition = catalog?.editions.find((e) => e.slug === slug) || catalog?.editions[0];
-  const pairedSlug = isUpessc
-    ? isHi
-      ? 'upessc-english'
-      : 'upessc-hindi'
-    : isHi
-    ? 'english'
-    : 'hindi';
-  const otherEdition = catalog?.editions.find((e) => e.slug === pairedSlug);
+  const slug = String(slugParam || '').trim().toLowerCase();
+  // Strict lookup: NEVER fall back to another product for an unknown slug!
+  const edition = catalog?.editions.find(
+    (e) =>
+      e.slug.toLowerCase() === slug ||
+      e.sku.toLowerCase() === slug ||
+      (e.id && e.id.toLowerCase() === slug)
+  );
+  // Only offer a bundle when an explicit bundle contains this book's SKU
+  const matchingBundle = edition
+    ? (catalog?.bundles || []).find((b) => b.enabled && b.skus.includes(edition.sku))
+    : undefined;
+  const otherEdition = matchingBundle
+    ? catalog?.editions.find(
+        (e) => matchingBundle.skus.includes(e.sku) && e.sku !== edition?.sku
+      )
+    : undefined;
 
   const handleBuy = async () => {
     if (!edition || !catalog) return;
@@ -103,12 +113,14 @@ export default function BookEditionDetailScreen() {
       return;
     }
 
-    const skus = includeBoth && otherEdition ? [edition.sku, otherEdition.sku] : [edition.sku];
+    const skus =
+      includeBoth && matchingBundle ? matchingBundle.skus : [edition.sku];
 
     try {
       setSubmitting(true);
       const orderResp: any = await createDigitalBookOrder({
         skus,
+        bundleId: includeBoth && matchingBundle ? matchingBundle.id : undefined,
         buyerName: buyerName.trim(),
         email: email.trim(),
         phone: phone.trim(),
@@ -129,9 +141,9 @@ export default function BookEditionDetailScreen() {
           currency: orderResp.currency,
           name: 'Astra Exam AI Books',
           description:
-            skus.length === 2
-              ? 'English & Hindi Digital Revision Guides (2027)'
-              : `${edition.editionLabelEn} (2027 PDF)`,
+            includeBoth && matchingBundle
+              ? matchingBundle.titleEn
+              : `${edition.editionLabelEn} (${edition.editionYear || 2027} PDF)`,
           order_id: orderResp.orderId,
           prefill: {
             name: buyerName.trim(),
@@ -218,10 +230,19 @@ export default function BookEditionDetailScreen() {
     );
   }
 
-  const totalPaise = includeBoth ? catalog.pricePaise * 2 : catalog.pricePaise;
+  const unitPricePaise =
+    typeof edition.pricePaise === 'number' ? edition.pricePaise : catalog.pricePaise;
+  const unitMrpPaise =
+    typeof edition.mrpPaise === 'number' ? edition.mrpPaise : catalog.mrpPaise || 0;
+  const totalPaise =
+    includeBoth && matchingBundle ? matchingBundle.bundlePricePaise : unitPricePaise;
   const totalStr = formatPaise(totalPaise);
-  const singleStr = formatPaise(catalog.pricePaise);
-  const mrpStr = formatPaise(catalog.mrpPaise || 99900);
+  const singleStr = unitPricePaise === 0 ? t('FREE', 'निःशुल्क') : formatPaise(unitPricePaise);
+  const mrpStr = unitMrpPaise > 0 ? formatPaise(unitMrpPaise) : '';
+  const pctOff =
+    unitMrpPaise > unitPricePaise && unitPricePaise > 0
+      ? Math.round(((unitMrpPaise - unitPricePaise) / unitMrpPaise) * 100)
+      : 0;
   const highlights = isHindi ? edition.highlightsHi : edition.highlightsEn;
 
   return (
@@ -251,7 +272,7 @@ export default function BookEditionDetailScreen() {
             </View>
 
             <Text style={{ color: colors.muted, fontSize: 12.5, fontWeight: '600' }}>
-              {edition.pageCount} {t('pages', 'पृष्ठ')} • {t('2027 Revision Edition', '2027 रिवीजन संस्करण')} • {t('Includes 10-Day Study Plan', '10-दिवसीय अध्ययन योजना शामिल')}
+              {edition.pageCount} {t('pages', 'पृष्ठ')} • {edition.editionYear || 2027} {t('Revision Edition', 'रिवीजन संस्करण')}
             </Text>
 
             <Text style={[styles.title, { color: colors.text, fontFamily: typography.headingFamily }]}>
@@ -265,10 +286,14 @@ export default function BookEditionDetailScreen() {
             <Card style={{ backgroundColor: colors.surface2, gap: 8 }}>
               <View style={{ flexDirection: 'row', alignItems: 'baseline', gap: 10, flexWrap: 'wrap' }}>
                 <Text style={{ color: colors.text, fontSize: 28, fontWeight: '800' }}>{singleStr}</Text>
-                <Text style={{ fontSize: 16, fontWeight: '600', color: colors.muted, textDecorationLine: 'line-through' }}>
-                  MRP {mrpStr}
-                </Text>
-                <Pill label={t('85% OFF', '85% छूट')} variant="accent" />
+                {unitMrpPaise > unitPricePaise && mrpStr ? (
+                  <Text style={{ fontSize: 16, fontWeight: '600', color: colors.muted, textDecorationLine: 'line-through' }}>
+                    MRP {mrpStr}
+                  </Text>
+                ) : null}
+                {pctOff > 0 ? (
+                  <Pill label={t(`${pctOff}% OFF`, `${pctOff}% छूट`)} variant="accent" />
+                ) : null}
                 <Text style={{ fontSize: 13, fontWeight: '600', color: colors.muted }}>
                   {t('one-time payment • lifetime PDF access', 'एक बार भुगतान • आजीवन PDF एक्सेस')}
                 </Text>
@@ -282,41 +307,27 @@ export default function BookEditionDetailScreen() {
                 ))}
               </View>
               <View style={{ gap: 8, marginTop: 6 }}>
-                <Button
-                  title={t('Preview Free Sample PDF (1 page)', 'निःशुल्क नमूना PDF देखें (1 पृष्ठ)')}
-                  variant="secondary"
-                  size="sm"
-                  onPress={() =>
-                    openInAppViewer({
-                      url: resolveBookAssetUrl(edition.samplePdfUrl),
-                      title: `${edition.editionLabelEn} Sample`,
-                      type: 'pdf',
-                    })
-                  }
-                  icon={<FileText size={15} color={colors.text} />}
-                />
-                {!isUpessc && (
+                {(edition.samplePdfUrls && edition.samplePdfUrls.length > 0
+                  ? edition.samplePdfUrls
+                  : edition.samplePdfUrl
+                  ? [{ url: edition.samplePdfUrl, labelEn: 'Preview Free Sample PDF', labelHi: 'निःशुल्क नमूना PDF देखें' }]
+                  : []
+                ).map((sample, idx) => (
                   <Button
-                    title={t(
-                      'Preview Chapter Sample: Measurement & Evaluation (4 pages)',
-                      'अध्याय नमूना देखें: मापन एवं मूल्यांकन (4 पृष्ठ)'
-                    )}
+                    key={`${sample.url}-${idx}`}
+                    title={isHindi ? sample.labelHi || sample.labelEn : sample.labelEn}
                     variant="secondary"
                     size="sm"
                     onPress={() =>
                       openInAppViewer({
-                        url: resolveBookAssetUrl(
-                          slug === 'hindi'
-                            ? '/samples/books/astra-measurement-eval-hindi-sample.pdf'
-                            : '/samples/books/astra-measurement-eval-english-sample.pdf'
-                        ),
-                        title: t('Measurement & Evaluation Sample', 'मापन और मूल्यांकन सैंपल'),
+                        url: resolveBookAssetUrl(sample.url),
+                        title: isHindi ? sample.labelHi || sample.labelEn : sample.labelEn,
                         type: 'pdf',
                       })
                     }
                     icon={<FileText size={15} color={colors.text} />}
                   />
-                )}
+                ))}
               </View>
             </Card>
           </View>
@@ -354,6 +365,23 @@ export default function BookEditionDetailScreen() {
                 </View>
               );
             })}
+          </Card>
+        ) : !inAppCheckoutAllowed ? (
+          <Card style={{ marginTop: 18, gap: 10 }}>
+            <Text style={[styles.sectionTitle, { color: colors.text, fontFamily: typography.headingFamily }]}>
+              {t('Access Your Purchased Books', 'अपनी खरीदी हुई पुस्तकें खोलें')}
+            </Text>
+            <Text style={{ color: colors.muted, fontSize: 13.5, lineHeight: 20 }}>
+              {t(
+                'Already own this edition? Sign in with your account email and open My Books to read or download immediately. In-app checkout is currently disabled for this app distribution.',
+                'क्या यह संस्करण पहले से आपके पास है? अपने खाते के ईमेल से साइन इन करें और तुरंत पढ़ने या डाउनलोड करने के लिए My Books खोलें।'
+              )}
+            </Text>
+            <Button
+              title={t('Open My Books', 'मेरी पुस्तकें खोलें')}
+              variant="secondary"
+              onPress={() => router.push('/books/order' as any)}
+            />
           </Card>
         ) : (
           <Card style={{ marginTop: 18, gap: 12 }}>
@@ -404,7 +432,7 @@ export default function BookEditionDetailScreen() {
               />
             </View>
 
-            {otherEdition ? (
+            {matchingBundle && otherEdition ? (
               <TouchableOpacity
                 onPress={() => setIncludeBoth((v) => !v)}
                 style={[
@@ -417,10 +445,9 @@ export default function BookEditionDetailScreen() {
               >
                 <CheckCircle2 size={18} color={includeBoth ? colors.accent : colors.muted} />
                 <Text style={{ color: colors.text, fontSize: 13.5, flex: 1 }}>
-                  {t(
-                    `Also add ${otherEdition.editionLabelEn} (+${singleStr} — get both English & Hindi PDFs for ${formatPaise(catalog.pricePaise * 2)})`,
-                    `${otherEdition.editionLabelHi} भी जोड़ें (+${singleStr} — दोनों संस्करण ${formatPaise(catalog.pricePaise * 2)} में)`
-                  )}
+                  {isHindi
+                    ? `${matchingBundle.titleHi || matchingBundle.titleEn} — ${formatPaise(matchingBundle.bundlePricePaise)}`
+                    : `${matchingBundle.titleEn} — ${formatPaise(matchingBundle.bundlePricePaise)}`}
                 </Text>
               </TouchableOpacity>
             ) : null}
@@ -460,32 +487,10 @@ export default function BookEditionDetailScreen() {
             </Text>
           </View>
           <View style={[styles.indexGrid, isWide && styles.indexGridWide]}>
-            {[
-              {
-                uri: resolveBookAssetUrl(
-                  isUpessc
-                    ? `/images/books/index-upessc-${isHi ? 'hi' : 'en'}-1.webp`
-                    : `/images/books/index-${isHi ? 'hi' : 'en'}-1.webp`
-                ),
-                label: t('Preview Page 1', 'पृष्ठ 1'),
-              },
-              {
-                uri: resolveBookAssetUrl(
-                  isUpessc
-                    ? `/images/books/index-upessc-${isHi ? 'hi' : 'en'}-2.webp`
-                    : `/images/books/index-${isHi ? 'hi' : 'en'}-2.webp`
-                ),
-                label: t('Preview Page 2', 'पृष्ठ 2'),
-              },
-              {
-                uri: resolveBookAssetUrl(
-                  isUpessc
-                    ? `/images/books/index-upessc-${isHi ? 'hi' : 'en'}-3.webp`
-                    : `/images/books/index-${isHi ? 'hi' : 'en'}-3.webp`
-                ),
-                label: t('Preview Page 3', 'पृष्ठ 3'),
-              },
-            ].map((pg) => (
+            {(edition.previewImages || []).map((img) => ({
+              uri: resolveBookAssetUrl(img.url),
+              label: t(img.labelEn || 'Preview', img.labelHi || img.labelEn || 'पृष्ठ'),
+            })).map((pg) => (
               <TouchableOpacity
                 key={pg.uri}
                 onPress={() =>

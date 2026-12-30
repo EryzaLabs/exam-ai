@@ -328,6 +328,10 @@ function parsePaperCatalogEntry(fileObj, rawContent) {
         hasAnswers: true,
         ...(topic ? { topic } : {}),
         ...(fileData.exam ? { series: fileData.exam } : {}),
+        ...(fileData.category ? { category: fileData.category } : {}),
+        ...(fileData.isImportant || fileObj.filename.startsWith('custom_mocks/imp_') || fileObj.filename.startsWith('custom_mocks/hourly_')
+            ? { isImportant: true }
+            : {}),
         ...(isExplicitFree
             ? { isFree: true, isAlwaysFree: true, isFreeSample: true, price: 0 }
             : {}),

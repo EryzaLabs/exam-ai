@@ -38,6 +38,9 @@ import guestSessionRoutes from './routes/guest-session';
 import growthRoutes from './routes/growth';
 import notesRoutes from './routes/notes';
 import booksRoutes, { runBookPreorderReconciliationJob } from './routes/books';
+import { publicAppRouter, adminCmsRouter } from './routes/app-config';
+import { notificationsRouter, adminNotificationsRouter } from './routes/notifications';
+import { accountRouter } from './routes/account';
 import { validateProductionConfig } from './config/validate-env';
 
 // Initialize Express app
@@ -80,7 +83,7 @@ app.use((req, res, next) => {
     'Access-Control-Allow-Headers',
     'Content-Type, Authorization, X-Requested-With, Accept, Origin, Range, x-guest-session, x-admin-secret, X-API-Key'
   );
-  res.setHeader('Access-Control-Expose-Headers', 'Content-Range, X-Content-Range');
+  res.setHeader('Access-Control-Expose-Headers', 'Content-Range, X-Content-Range, ETag');
 
   if (req.method === 'OPTIONS') {
     return res.sendStatus(204);
@@ -158,6 +161,11 @@ app.use('/api/guest', guestLimiter, guestSessionRoutes);
 app.use('/api/growth', growthRoutes);
 app.use('/api/notes', notesRoutes);
 app.use('/api/books', booksRoutes);
+app.use('/api/app', publicAppRouter);
+app.use('/api/admin/cms', adminCmsRouter);
+app.use('/api/notifications', notificationsRouter);
+app.use('/api/admin/notifications', adminNotificationsRouter);
+app.use('/api/account', accountRouter);
 
 // Health check
 app.get('/health', (req, res) => {

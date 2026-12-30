@@ -39,6 +39,7 @@ import Button from '@/components/chalkboard/Button';
 import TestRow from '@/components/chalkboard/TestRow';
 import SeriesCard from '@/components/chalkboard/SeriesCard';
 import OfferCard from '@/components/chalkboard/OfferCard';
+import { getCacheSync, readCache, setCache } from '@/lib/screen-cache';
 
 export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
   const { user } = useAuth();
@@ -47,10 +48,19 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
   const { colors, typography, radii } = useChalkboardTheme();
   const params = useLocalSearchParams<{ q?: string; category?: string; examId?: string }>();
 
-  const [loading, setLoading] = useState(true);
-  const [papers, setPapers] = useState<ServerPaper[]>([]);
-  const [completedAttempts, setCompletedAttempts] = useState<Map<string, any>>(new Map());
-  const [activeAttempts, setActiveAttempts] = useState<Map<string, any>>(new Map());
+  const cachedTestsInit = getCacheSync<{
+    papers: ServerPaper[];
+    historyEntries: Array<[string, any]>;
+    activeEntries: Array<[string, any]>;
+  }>('test-list:catalog');
+  const [loading, setLoading] = useState(!cachedTestsInit);
+  const [papers, setPapers] = useState<ServerPaper[]>(cachedTestsInit?.papers || []);
+  const [completedAttempts, setCompletedAttempts] = useState<Map<string, any>>(
+    () => new Map(cachedTestsInit?.historyEntries || [])
+  );
+  const [activeAttempts, setActiveAttempts] = useState<Map<string, any>>(
+    () => new Map(cachedTestsInit?.activeEntries || [])
+  );
 
   const [searchQuery, setSearchQuery] = useState(params.q || '');
   const [selectedType, setSelectedType] = useState<'all' | 'full' | 'pyq' | 'topic'>(
@@ -58,10 +68,10 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
   );
   const [selectedSeriesId, setSelectedSeriesId] = useState<string | null>(null);
   const [selectedTopicName, setSelectedTopicName] = useState<string | null>(null);
-  const [visibleLimit, setVisibleLimit] = useState(50);
+  const [visibleLimit, setVisibleLimit] = useState(18);
 
   useEffect(() => {
-    setVisibleLimit(50);
+    setVisibleLimit(18);
   }, [selectedType, examMode, searchQuery, selectedSeriesId, selectedTopicName]);
 
   // Sync examMode if examId param passed in URL
@@ -93,7 +103,23 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
 
     const loadData = async () => {
       try {
-        setLoading(true);
+        const cacheKey = 'test-list:catalog';
+        const hasSync = Boolean(getCacheSync(cacheKey));
+        if (!hasSync) {
+          const disk = await readCache<{
+            papers: ServerPaper[];
+            historyEntries: Array<[string, any]>;
+            activeEntries: Array<[string, any]>;
+          }>(cacheKey);
+          if (disk && !isCancelled) {
+            setPapers(disk.papers || []);
+            setCompletedAttempts(new Map(disk.historyEntries || []));
+            setActiveAttempts(new Map(disk.activeEntries || []));
+            setLoading(false);
+          } else if (!isCancelled && papers.length === 0) {
+            setLoading(true);
+          }
+        }
 
         let list: ServerPaper[] = [];
         try {
@@ -118,6 +144,12 @@ export default function TestListScreen({ isTab = false }: { isTab?: boolean }) {
         inProgress.forEach((p) => {
           if (p.testId) activeMap.set(p.testId, p);
           if (p.filename) activeMap.set(p.filename, p);
+        });
+
+        setCache(cacheKey, {
+          papers: list,
+          historyEntries: Array.from(historyMap.entries()),
+          activeEntries: Array.from(activeMap.entries()),
         });
 
         if (!isCancelled) {

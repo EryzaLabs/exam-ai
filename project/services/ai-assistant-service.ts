@@ -5,7 +5,7 @@
 
 import { Platform } from 'react-native';
 
-const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/api';
+import { API_BASE_URL } from '@/config/api';
 const DIRECT_HACKCLUB_URL = 'https://ai.hackclub.com/proxy/v1/chat/completions';
 const HACKCLUB_API_KEY = process.env.EXPO_PUBLIC_VLM_API_KEY || '';
 const MODEL = 'openai/gpt-4o-mini';

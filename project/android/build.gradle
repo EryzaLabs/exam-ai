@@ -9,6 +9,9 @@ buildscript {
     classpath('com.android.tools.build:gradle')
     classpath('com.facebook.react:react-native-gradle-plugin')
     classpath('org.jetbrains.kotlin:kotlin-gradle-plugin')
+    classpath('com.google.gms:google-services:4.4.2')
+    classpath('com.google.firebase:firebase-crashlytics-gradle:3.0.3')
+    classpath('com.google.firebase:perf-plugin:1.4.2')
   }
 }
 
@@ -20,5 +23,16 @@ allprojects {
   }
 }
 
+ext {
+  ndkVersion = "30.0.16248370"
+}
+
 apply plugin: "expo-root-project"
+rootProject.ext.ndkVersion = "30.0.16248370"
 apply plugin: "com.facebook.react.rootproject"
+
+subprojects { subproject ->
+  subproject.plugins.withId("com.android.library") {
+    subproject.android.ndkVersion = "30.0.16248370"
+  }
+}

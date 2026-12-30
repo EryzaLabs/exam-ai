@@ -15,7 +15,7 @@ export const MOBILE_TABS = [
   { label: 'Profile', labelHi: 'प्रोफ़ाइल', path: '/profile', icon: User },
 ];
 
-export default function BottomNav() {
+export default React.memo(function BottomNav() {
   const pathname = usePathname();
   const { colors } = useChalkboardTheme();
   const { isHindi } = useLanguage();
@@ -55,7 +55,10 @@ export default function BottomNav() {
           <TouchableOpacity
             key={item.path}
             style={styles.tabItem}
-            onPress={() => router.push(item.path as any)}
+            onPress={() => {
+              if (active) return;
+              router.navigate(item.path as any);
+            }}
             activeOpacity={0.7}
             accessibilityRole="tab"
             accessibilityState={{ selected: active }}
@@ -92,7 +95,7 @@ export default function BottomNav() {
       })}
     </View>
   );
-}
+});
 
 const styles = StyleSheet.create({
   bar: {

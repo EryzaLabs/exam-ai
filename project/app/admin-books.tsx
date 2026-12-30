@@ -148,6 +148,12 @@ export default function AdminBooksScreen() {
               icon={<RefreshCw size={15} color={colors.text} />}
             />
             <Button
+              title="Open Dynamic CMS"
+              variant="secondary"
+              size="sm"
+              onPress={() => router.push('/admin-cms' as any)}
+            />
+            <Button
               title="Fulfillment CSV"
               variant="primary"
               size="sm"

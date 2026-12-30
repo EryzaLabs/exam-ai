@@ -19,7 +19,7 @@ import Card from '@/components/chalkboard/Card';
 import Chip from '@/components/chalkboard/Chip';
 import Pill from '@/components/chalkboard/Pill';
 
-const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/api';
+import { API_BASE_URL } from '@/config/api';
 
 export default function AdminAnalyticsScreen() {
   const { colors, typography } = useChalkboardTheme();

@@ -10,6 +10,7 @@ const path_1 = __importDefault(require("path"));
 const auth_1 = require("../middleware/auth");
 const payment_ledger_1 = require("../services/payment-ledger");
 const firebase_admin_1 = require("../firebase-admin");
+const digital_books_store_1 = require("../services/digital-books-store");
 const router = (0, express_1.Router)();
 const DATA_DIR = path_1.default.resolve(__dirname, '../../data');
 const EVENTS_FILE = path_1.default.join(DATA_DIR, 'analytics_events.jsonl');
@@ -308,10 +309,57 @@ router.get('/summary', auth_1.requireAdmin, async (req, res) => {
         }))
             .sort((a, b) => b.attempts - a.attempts)
             .slice(0, 10);
+        // Digital books (2027 PDF) sales summary
+        const allDigitalOrders = Object.values((0, digital_books_store_1.loadDigitalOrders)());
+        const paidDigitalOrders = allDigitalOrders.filter((o) => o.status === 'paid');
+        const pendingDigitalOrders = allDigitalOrders.filter((o) => o.status !== 'paid');
+        let digitalBooksRevenueInr = 0;
+        let digitalBooksWindowRevenueInr = 0;
+        let digitalBooksWindowPaid = 0;
+        let enCopies = 0;
+        let hiCopies = 0;
+        for (const o of paidDigitalOrders) {
+            const amt = Math.round((o.amountPaise || 0) / 100);
+            digitalBooksRevenueInr += amt;
+            const paidMs = Date.parse(o.paidAt || o.createdAt || '');
+            if (!Number.isNaN(paidMs) && paidMs >= cutoff) {
+                digitalBooksWindowPaid += 1;
+                digitalBooksWindowRevenueInr += amt;
+            }
+            for (const s of o.skus || []) {
+                if (s === 'ASTRA-DIGITAL-EN')
+                    enCopies += 1;
+                if (s === 'ASTRA-DIGITAL-HI')
+                    hiCopies += 1;
+            }
+        }
+        const recentPaidDigitalBooks = [...paidDigitalOrders]
+            .sort((a, b) => String(b.paidAt || b.createdAt || '').localeCompare(String(a.paidAt || a.createdAt || '')))
+            .slice(0, 25)
+            .map((o) => ({
+            id: o.id,
+            buyerName: o.buyerName,
+            email: o.email,
+            phone: o.phone || '',
+            skus: o.skus || [],
+            amountInr: Math.round((o.amountPaise || 0) / 100),
+            paidAt: o.paidAt || o.createdAt,
+            gatewayPaymentId: o.gatewayPaymentId || null,
+        }));
         return res.json({
             success: true,
             windowDays: days,
             totalEvents: events.length,
+            digitalBooks: {
+                totalOrders: allDigitalOrders.length,
+                paidOrders: paidDigitalOrders.length,
+                pendingOrders: pendingDigitalOrders.length,
+                totalRevenue: digitalBooksRevenueInr,
+                windowPaidOrders: digitalBooksWindowPaid,
+                windowRevenue: digitalBooksWindowRevenueInr,
+                editions: { EN: enCopies, HI: hiCopies },
+                recentPaid: recentPaidDigitalBooks,
+            },
             platform: {
                 totalUsers,
                 activeUsers24h: active24h.size,

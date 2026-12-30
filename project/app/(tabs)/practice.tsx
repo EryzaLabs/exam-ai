@@ -8,6 +8,7 @@ import {
   TextInput,
   ActivityIndicator,
   Platform,
+  useWindowDimensions,
 } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import {
@@ -51,6 +52,8 @@ export default function PracticeScreen() {
   const { examMode, examInfo } = useExam();
   const { t } = useLanguage();
   const { colors, typography, radii } = useChalkboardTheme();
+  const { width } = useWindowDimensions();
+  const isWide = width >= 700;
   const params = useLocalSearchParams<{ topic?: string }>();
 
   const [loading, setLoading] = useState(false);
@@ -206,7 +209,7 @@ export default function PracticeScreen() {
         )}
 
         {/* 4 Clear Entry Cards */}
-        <View style={styles.cardsGrid}>
+        <View style={[styles.cardsGrid, isWide && styles.cardsGridWide]}>
           {/* 1. Quick Practice */}
           <Card
             isHero
@@ -536,16 +539,22 @@ const styles = StyleSheet.create({
     fontSize: 13,
   },
   cardsGrid: {
+    flexDirection: 'column',
+    gap: 12,
+    marginBottom: 28,
+  },
+  cardsGridWide: {
     flexDirection: 'row',
     flexWrap: 'wrap',
     gap: 14,
-    marginBottom: 32,
   },
   entryCard: {
-    flex: 1,
-    minWidth: 280,
-    padding: 20,
+    width: '100%',
+    padding: 18,
     justifyContent: 'space-between',
+    ...(Platform.OS === 'web'
+      ? ({ flex: 1, minWidth: 260 } as any)
+      : {}),
   },
   cardTopRow: {
     flexDirection: 'row',

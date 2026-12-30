@@ -26,19 +26,23 @@ import {
 import { getBookGateway } from '../services/book-gateway';
 import { queueBookEmail } from '../services/book-mailer';
 import {
-  DIGITAL_BOOK_EDITIONS,
+  calculateDigitalOrderTotalPaise,
   DIGITAL_BOOK_MRP_PAISE,
   DIGITAL_BOOK_PRICE_PAISE,
   DigitalBookOrder,
   DigitalBookSku,
+  getActiveDigitalBundles,
+  getAllDigitalEditions,
   getDigitalEdition,
   getDigitalPdfPath,
+  loadDigitalCatalogStore,
   loadDigitalOrders,
   saveDigitalOrders,
   signDigitalAccessToken,
   syncDigitalOrderToFirestore,
   verifyDigitalAccessToken,
 } from '../services/digital-books-store';
+import { computeETag, loadCmsState } from '../services/cms-store';
 
 const router = Router();
 
@@ -1582,14 +1586,15 @@ function formatPublicDigitalOrder(order: DigitalBookOrder) {
     downloads:
       order.status === 'paid'
         ? order.skus.map((sku) => {
-            const ed = getDigitalEdition(sku);
+            const ed = getDigitalEdition(sku, true);
             return {
               sku,
-              slug: ed?.slug || 'english',
+              slug: ed?.slug || sku,
               labelEn: ed?.editionLabelEn || sku,
               labelHi: ed?.editionLabelHi || sku,
-              pageCount: ed?.pageCount || 300,
+              pageCount: ed?.pageCount || 0,
               filename: ed?.pdfFilename || `${sku}.pdf`,
+              pdfVersion: ed?.pdfVersion || 1,
               downloadPath: `/books/digital/download/${encodeURIComponent(order.id)}/${encodeURIComponent(sku)}?token=${encodeURIComponent(token)}`,
             };
           })
@@ -1597,15 +1602,47 @@ function formatPublicDigitalOrder(order: DigitalBookOrder) {
   };
 }
 
-router.get('/digital/catalog', (_req: Request, res: Response) => {
-  res.json({
+router.get('/digital/catalog', (req: Request, res: Response) => {
+  const store = loadDigitalCatalogStore();
+  const cms = loadCmsState();
+  const examId = String(req.query.examId || '').trim().toLowerCase();
+  const allEditions = getAllDigitalEditions(false);
+  const filteredEditions =
+    examId && examId !== 'all'
+      ? allEditions.filter((e) => e.examId.toLowerCase() === examId)
+      : allEditions;
+  const bundles = getActiveDigitalBundles();
+
+  const payload = {
+    schemaVersion: 1,
+    booksVersion: Math.max(store.version || 1, cms.versions.books || 1),
+    updatedAt: store.updatedAt,
     format: 'digital_pdf',
-    mrpPaise: DIGITAL_BOOK_MRP_PAISE,
-    pricePaise: DIGITAL_BOOK_PRICE_PAISE,
-    comboMrpPaise: DIGITAL_BOOK_MRP_PAISE * 2,
-    comboPricePaise: DIGITAL_BOOK_PRICE_PAISE * 2,
-    editions: DIGITAL_BOOK_EDITIONS.map(({ pdfFilename: _hidden, ...pub }) => pub),
-  });
+    // Backward-compatible legacy summary fields
+    mrpPaise: filteredEditions[0]?.mrpPaise ?? DIGITAL_BOOK_MRP_PAISE,
+    pricePaise: filteredEditions[0]?.pricePaise ?? DIGITAL_BOOK_PRICE_PAISE,
+    comboMrpPaise: bundles[0]?.mrpPaise ?? DIGITAL_BOOK_MRP_PAISE * 2,
+    comboPricePaise: bundles[0]?.bundlePricePaise ?? DIGITAL_BOOK_PRICE_PAISE * 2,
+    editions: filteredEditions.map(({ pdfFilename: _hidden, ...pub }) => pub),
+    bundles,
+  };
+
+  const etag = computeETag(payload);
+  res.setHeader('ETag', etag);
+  res.setHeader('Cache-Control', 'public, max-age=30, stale-while-revalidate=60');
+  if (req.headers['if-none-match'] === etag) {
+    return res.status(304).end();
+  }
+  return res.json(payload);
+});
+
+router.get('/digital/edition/:slug', (req: Request, res: Response) => {
+  const ed = getDigitalEdition(req.params.slug, false);
+  if (!ed) {
+    return res.status(404).json({ error: 'Digital book edition not found.' });
+  }
+  const { pdfFilename: _hidden, ...pub } = ed;
+  return res.json({ success: true, edition: pub });
 });
 
 async function reconcilePendingDigitalOrders(
@@ -1647,16 +1684,12 @@ router.post('/digital/create-order', optionalAuth, async (req: AuthenticatedRequ
       : req.body?.sku
       ? [String(req.body.sku)]
       : [];
-    const skus = Array.from(
-      new Set(
-        rawSkus
-          .map((s) => getDigitalEdition(s)?.sku)
-          .filter((s): s is DigitalBookSku => Boolean(s))
-      )
-    );
-    if (skus.length === 0) {
-      return res.status(400).json({ error: 'Please select a valid digital book edition.' });
+    const bundleId = req.body?.bundleId ? String(req.body.bundleId).trim() : null;
+    const pricing = calculateDigitalOrderTotalPaise(rawSkus, bundleId);
+    if (!pricing.valid) {
+      return res.status(400).json({ error: pricing.error || 'Please select a valid digital book edition.' });
     }
+    const skus = pricing.skus;
 
     const buyerName = String(req.body?.buyerName || '').trim();
     const email = String(req.body?.email || req.authEmail || '').trim().toLowerCase();
@@ -1686,9 +1719,41 @@ router.post('/digital/create-order', optionalAuth, async (req: AuthenticatedRequ
       });
     }
 
-    const amountPaise = skus.length * DIGITAL_BOOK_PRICE_PAISE;
+    const amountPaise = pricing.amountPaise;
     const now = new Date().toISOString();
     const orderId = `dbk_${Date.now()}_${crypto.randomBytes(3).toString('hex')}`;
+
+    // Free digital book order — unlock immediately without charging
+    if (amountPaise === 0) {
+      const freeOrder: DigitalBookOrder = {
+        id: orderId,
+        skus,
+        uid: req.authUid || null,
+        email,
+        buyerName,
+        phone,
+        amountPaise: 0,
+        currency: 'INR',
+        status: 'paid',
+        gatewayOrderId: `free_${orderId}`,
+        gatewayPaymentId: null,
+        bundleId: pricing.bundleApplied,
+        paidAt: now,
+        createdAt: now,
+        updatedAt: now,
+      };
+      const orders = loadDigitalOrders();
+      orders[freeOrder.id] = freeOrder;
+      saveDigitalOrders(orders);
+      await syncDigitalOrderToFirestore(freeOrder);
+      return res.json({
+        alreadyOwned: false,
+        freeUnlocked: true,
+        order: formatPublicDigitalOrder(freeOrder),
+        digitalOrder: formatPublicDigitalOrder(freeOrder),
+        accessToken: signDigitalAccessToken(freeOrder.id),
+      });
+    }
 
     const gw = getBookGateway();
     const gwOrder = await gw.createOrder({

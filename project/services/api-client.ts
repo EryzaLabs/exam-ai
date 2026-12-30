@@ -3,7 +3,7 @@
  * Use this in the React Native app to connect to backend
  */
 
-const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/api';
+import { API_BASE_URL } from '@/config/api';
 const API_KEY = process.env.API_KEY; // Optional
 
 interface FetchOptions extends RequestInit {

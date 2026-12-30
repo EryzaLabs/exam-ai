@@ -1,15 +1,8 @@
-import { Platform } from 'react-native';
 import { auth } from './firebaseConfig';
+import { API_BASE_URL, resolveAssetUrl } from '@/config/api';
+import { fetchWithSync } from './content-sync';
 
-const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || 'http://localhost:5670/api';
-const SITE_ORIGIN = 'https://astra.eryzalabs.cloud';
-
-export function resolveBookAssetUrl(assetPath: string | null | undefined): string {
-  if (!assetPath) return '';
-  if (/^https?:\/\//i.test(assetPath)) return assetPath;
-  if (Platform.OS === 'web') return assetPath;
-  return `${SITE_ORIGIN}${assetPath.startsWith('/') ? '' : '/'}${assetPath}`;
-}
+export const resolveBookAssetUrl = resolveAssetUrl;
 
 export interface ShippingPinRule {
   prefix: string;
@@ -121,19 +114,35 @@ export async function fetchBookCatalog(): Promise<BookCatalogResponse> {
 // Digital Books (2027 Compact Revision Guides — ₹149 instant PDF download)
 // ============================================================================
 
-export type DigitalBookSku =
-  | 'ASTRA-DIGITAL-EN'
-  | 'ASTRA-DIGITAL-HI'
-  | 'ASTRA-UPESSC-EN'
-  | 'ASTRA-UPESSC-HI';
+export type DigitalBookSku = string;
+
+export interface DigitalBookSample {
+  id: string;
+  labelEn: string;
+  labelHi: string;
+  url: string;
+  pageCount?: number;
+}
+
+export interface DigitalBookPreviewImage {
+  url: string;
+  labelEn?: string;
+  labelHi?: string;
+}
 
 export interface DigitalBookEdition {
+  id?: string;
   sku: DigitalBookSku;
-  slug: 'english' | 'hindi' | 'upessc-english' | 'upessc-hindi';
-  editionCode: 'EN' | 'HI';
+  slug: string;
+  examId?: string;
+  productGroupId?: string;
+  language?: string;
+  editionCode: string;
+  editionYear?: number;
   format: 'digital_pdf';
   mrpPaise: number;
   pricePaise: number;
+  isFree?: boolean;
   titleEn: string;
   titleHi: string;
   subtitleEn: string;
@@ -144,24 +153,52 @@ export interface DigitalBookEdition {
   highlightsHi: string[];
   coverImagePath: string;
   samplePdfUrl: string;
+  samplePdfUrls?: DigitalBookSample[];
+  previewImages?: DigitalBookPreviewImage[];
+  pdfVersion?: number;
   pageCount: number;
+  isFeatured?: boolean;
+  isNew?: boolean;
+  isPublished?: boolean;
+  sortOrder?: number;
+  contentVersion?: number;
+  updatedAt?: string;
+}
+
+export interface DigitalBookBundle {
+  id: string;
+  slug: string;
+  titleEn: string;
+  titleHi: string;
+  descriptionEn?: string;
+  descriptionHi?: string;
+  skus: DigitalBookSku[];
+  bundlePricePaise: number;
+  mrpPaise: number;
+  enabled: boolean;
 }
 
 export interface DigitalBookCatalogResponse {
+  schemaVersion?: number;
+  booksVersion?: number;
+  updatedAt?: string;
   format: 'digital_pdf';
   mrpPaise: number;
   pricePaise: number;
+  comboMrpPaise?: number;
   comboPricePaise: number;
   editions: DigitalBookEdition[];
+  bundles?: DigitalBookBundle[];
 }
 
 export interface DigitalBookDownloadItem {
   sku: DigitalBookSku;
-  slug: 'english' | 'hindi';
+  slug: string;
   labelEn: string;
   labelHi: string;
   pageCount: number;
   filename: string;
+  pdfVersion?: number;
   downloadPath: string;
 }
 
@@ -180,14 +217,24 @@ export interface DigitalBookOrderPublic {
   downloads: DigitalBookDownloadItem[];
 }
 
-export async function fetchDigitalCatalog(): Promise<DigitalBookCatalogResponse> {
-  const res = await fetch(`${API_BASE_URL}/books/digital/catalog`);
-  if (!res.ok) throw new Error('Failed to load digital books catalog');
-  return res.json();
+export async function fetchDigitalCatalog(forceRefresh = false): Promise<DigitalBookCatalogResponse> {
+  const { data } = await fetchWithSync<DigitalBookCatalogResponse>({
+    cacheKey: 'books:digital-catalog:v2',
+    url: `${API_BASE_URL}/books/digital/catalog`,
+    ttlMs: 30_000,
+    forceRefresh,
+    validate: (d): d is DigitalBookCatalogResponse =>
+      Boolean(d && typeof d === 'object' && Array.isArray(d.editions)),
+  });
+  if (!data) {
+    throw new Error('Failed to load digital books catalog');
+  }
+  return data;
 }
 
 export async function createDigitalBookOrder(payload: {
   skus: DigitalBookSku[];
+  bundleId?: string;
   buyerName: string;
   email: string;
   phone: string;
@@ -198,6 +245,8 @@ export async function createDigitalBookOrder(payload: {
   currency: 'INR';
   digitalOrder: DigitalBookOrderPublic;
   accessToken: string;
+  alreadyOwned?: boolean;
+  freeUnlocked?: boolean;
 }> {
   const headers = await getOptionalAuthHeaders();
   const res = await fetch(`${API_BASE_URL}/books/digital/create-order`, {

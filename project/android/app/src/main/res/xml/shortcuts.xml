@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+  <shortcut
+    android:shortcutId="start_practice"
+    android:enabled="true"
+    android:icon="@mipmap/ic_launcher"
+    android:shortcutShortLabel="@string/shortcut_practice_short"
+    android:shortcutLongLabel="@string/shortcut_practice_long">
+    <intent
+      android:action="android.intent.action.VIEW"
+      android:data="myapp://practice" />
+  </shortcut>
+  <shortcut
+    android:shortcutId="mock_tests"
+    android:enabled="true"
+    android:icon="@mipmap/ic_launcher"
+    android:shortcutShortLabel="@string/shortcut_tests_short"
+    android:shortcutLongLabel="@string/shortcut_tests_long">
+    <intent
+      android:action="android.intent.action.VIEW"
+      android:data="myapp://test-list" />
+  </shortcut>
+  <shortcut
+    android:shortcutId="daily_notes"
+    android:enabled="true"
+    android:icon="@mipmap/ic_launcher"
+    android:shortcutShortLabel="@string/shortcut_notes_short"
+    android:shortcutLongLabel="@string/shortcut_notes_long">
+    <intent
+      android:action="android.intent.action.VIEW"
+      android:data="myapp://daily-notes" />
+  </shortcut>
+  <shortcut
+    android:shortcutId="my_books"
+    android:enabled="true"
+    android:icon="@mipmap/ic_launcher"
+    android:shortcutShortLabel="@string/shortcut_books_short"
+    android:shortcutLongLabel="@string/shortcut_books_long">
+    <intent
+      android:action="android.intent.action.VIEW"
+      android:data="myapp://books/order" />
+  </shortcut>
+</shortcuts>

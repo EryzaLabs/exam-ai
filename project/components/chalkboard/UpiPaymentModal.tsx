@@ -14,12 +14,11 @@ import {
 import QRCode from 'qrcode';
 import { Copy, Check, ExternalLink, ShieldCheck, IndianRupee, Tag, X } from 'lucide-react-native';
 import { useChalkboardTheme } from '@/constants/chalkboard-theme';
+import { API_BASE_URL } from '@/config/api';
+import { canInitiateCheckout } from '@/config/checkout-policy';
 import { auth } from '@/services/firebaseConfig';
 import Modal from './Modal';
 import Button from './Button';
-
-const API_BASE_URL =
-  process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/api';
 
 export interface UpiPaymentParams {
   uid?: string;
@@ -42,6 +41,13 @@ type Resolver = (res: UpiPaymentResult) => void;
 let activeHandler: ((params: UpiPaymentParams, resolve: Resolver) => void) | null = null;
 
 export function requestUpiPaymentModal(params: UpiPaymentParams): Promise<UpiPaymentResult> {
+  if (!canInitiateCheckout()) {
+    return Promise.resolve({
+      submitted: false,
+      cancelled: true,
+      message: 'In-app checkout is disabled in this distribution build.',
+    });
+  }
   return new Promise((resolve) => {
     if (activeHandler) {
       activeHandler(params, resolve);

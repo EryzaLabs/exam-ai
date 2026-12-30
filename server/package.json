@@ -12,6 +12,7 @@
     "process-folder": "tsx src/cli/process-folder.ts",
     "db:stats": "tsx src/cli/db-stats.ts",
     "migrate:s3": "tsx scripts/migrate-to-s3.ts",
+    "migrate:cms": "node dist/cli/migrate-cms.js",
     "estimate:costs": "tsx ../estimate-costs.ts"
   },
   "dependencies": {

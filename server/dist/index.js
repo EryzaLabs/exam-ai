@@ -69,6 +69,9 @@ const guest_session_1 = __importDefault(require("./routes/guest-session"));
 const growth_1 = __importDefault(require("./routes/growth"));
 const notes_1 = __importDefault(require("./routes/notes"));
 const books_1 = __importStar(require("./routes/books"));
+const app_config_1 = require("./routes/app-config");
+const notifications_1 = require("./routes/notifications");
+const account_1 = require("./routes/account");
 const validate_env_1 = require("./config/validate-env");
 // Initialize Express app
 const app = (0, express_1.default)();
@@ -104,7 +107,7 @@ app.use((req, res, next) => {
     res.setHeader('Access-Control-Allow-Credentials', 'true');
     res.setHeader('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE, OPTIONS, PATCH');
     res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization, X-Requested-With, Accept, Origin, Range, x-guest-session, x-admin-secret, X-API-Key');
-    res.setHeader('Access-Control-Expose-Headers', 'Content-Range, X-Content-Range');
+    res.setHeader('Access-Control-Expose-Headers', 'Content-Range, X-Content-Range, ETag');
     if (req.method === 'OPTIONS') {
         return res.sendStatus(204);
     }
@@ -175,6 +178,11 @@ app.use('/api/guest', guestLimiter, guest_session_1.default);
 app.use('/api/growth', growth_1.default);
 app.use('/api/notes', notes_1.default);
 app.use('/api/books', books_1.default);
+app.use('/api/app', app_config_1.publicAppRouter);
+app.use('/api/admin/cms', app_config_1.adminCmsRouter);
+app.use('/api/notifications', notifications_1.notificationsRouter);
+app.use('/api/admin/notifications', notifications_1.adminNotificationsRouter);
+app.use('/api/account', account_1.accountRouter);
 // Health check
 app.get('/health', (req, res) => {
     res.json({

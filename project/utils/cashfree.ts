@@ -5,6 +5,8 @@ import { auth } from '@/services/firebaseConfig';
 import { requestPhoneNumberModal } from '@/components/chalkboard/PhonePromptModal';
 import { requestUpiPaymentModal } from '@/components/chalkboard/UpiPaymentModal';
 import { openRazorpayQrModal } from '@/components/chalkboard/RazorpayQrModal';
+import { openNativeRazorpay } from '@/lib/nativeRazorpay';
+import { canInitiateCheckout } from '@/config/checkout-policy';
 
 const USE_DIRECT_UPI = process.env.EXPO_PUBLIC_DIRECT_UPI === 'true';
 const RAZORPAY_KEY_ID = process.env.EXPO_PUBLIC_RAZORPAY_KEY_ID || '';
@@ -36,8 +38,7 @@ const loadRazorpayScript = (): Promise<boolean> => {
   });
 };
 
-const API_BASE_URL =
-  process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000/api';
+import { API_BASE_URL } from '@/config/api';
 export const PENDING_ORDER_STORAGE_KEY = '@astra_pending_payment_order';
 
 /**
@@ -122,6 +123,10 @@ export const initiateRazorpayQrPayment = async (
   onError: (error: string) => void,
   optionsInput?: InitiatePaymentOptions
 ) => {
+  if (!canInitiateCheckout()) {
+    onError('In-app checkout is disabled in this distribution build.');
+    return;
+  }
   try {
     if (!auth.currentUser) {
       onError('Please log in before making a purchase.');
@@ -183,6 +188,10 @@ export const initiatePayment = async (
   onError: (error: string) => void,
   optionsInput?: InitiatePaymentOptions
 ) => {
+  if (!canInitiateCheckout()) {
+    onError('In-app checkout is disabled in this distribution build.');
+    return;
+  }
   try {
     if (!auth.currentUser) {
       onError('Please log in before making a purchase.');
@@ -230,11 +239,13 @@ export const initiatePayment = async (
 
     const currentUid = optionsInput?.userId || auth.currentUser?.uid;
 
-    // 1. Razorpay Standard Web Checkout (default on web unless Direct UPI is explicitly enabled)
-    if (Platform.OS === 'web' && !USE_DIRECT_UPI) {
-      await loadRazorpayScript();
-      if (!(window as any).Razorpay) {
-        throw new Error('Razorpay SDK is not available after script injection');
+    // 1. Razorpay Checkout (Web SDK on web, Native SDK on Android/iOS)
+    if (!USE_DIRECT_UPI) {
+      if (Platform.OS === 'web') {
+        await loadRazorpayScript();
+        if (!(window as any).Razorpay) {
+          throw new Error('Razorpay SDK is not available after script injection');
+        }
       }
 
       const orderHeaders: Record<string, string> = { 'Content-Type': 'application/json' };
@@ -274,6 +285,56 @@ export const initiatePayment = async (
           createdAt: Date.now(),
         })
       ).catch(() => {});
+
+      if (Platform.OS !== 'web') {
+        try {
+          const rzpResponse = await openNativeRazorpay({
+            key: key_id || RAZORPAY_KEY_ID,
+            amount,
+            currency: currency || 'INR',
+            name: 'Astra Exam AI',
+            description: `${optionsInput?.planId || 'Premium'} Pass`,
+            order_id,
+            prefill: {
+              name: optionsInput?.userName || 'Aspirant',
+              email: optionsInput?.userEmail || 'aspirant@exam-ai.com',
+              contact: userPhone || '9999999999',
+            },
+            theme: { color: '#f2c94c' },
+          });
+
+          const verifyHeaders: Record<string, string> = { 'Content-Type': 'application/json' };
+          const freshToken = await auth.currentUser?.getIdToken().catch(() => null);
+          if (freshToken) verifyHeaders.Authorization = `Bearer ${freshToken}`;
+
+          const verifyRes = await fetch(`${API_BASE_URL}/payment/razorpay/verify-payment`, {
+            method: 'POST',
+            headers: verifyHeaders,
+            body: JSON.stringify({
+              razorpay_order_id: rzpResponse.razorpay_order_id,
+              razorpay_payment_id: rzpResponse.razorpay_payment_id,
+              razorpay_signature: rzpResponse.razorpay_signature,
+              uid: currentUid,
+              plan_id: optionsInput?.planId,
+              subject: optionsInput?.subject,
+              customer_email: optionsInput?.userEmail,
+              customer_phone: userPhone,
+            }),
+          });
+          const verifyData = await verifyRes.json().catch(() => ({}));
+          if (verifyRes.ok && verifyData?.success) {
+            await AsyncStorage.removeItem(PENDING_ORDER_STORAGE_KEY).catch(() => {});
+            onSuccess();
+          } else {
+            onError(verifyData?.error || 'Payment signature verification failed');
+          }
+        } catch (err: any) {
+          const desc =
+            err?.error?.description || err?.description || err?.message || 'Payment cancelled by user';
+          onError(desc);
+        }
+        return;
+      }
 
       const rzp = new (window as any).Razorpay({
         key: key_id || RAZORPAY_KEY_ID,
